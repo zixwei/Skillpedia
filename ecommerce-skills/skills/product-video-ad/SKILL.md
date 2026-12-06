@@ -7,7 +7,7 @@ description: 商品短视频广告。卖点 → 分镜脚本 → 分段生成 �
 
 从卖点到成片：写分镜 → 逐镜生成 → 拼接 → 上字幕。
 
-和 [main-image-video](../main-image-video/skill.md) 的分工：那个是主图位的 3 秒单镜，
+和 [main-image-video](../main-image-video/SKILL.md) 的分工：那个是主图位的 3 秒单镜，
 这个是**多镜串联的完整广告**，15–30 秒，用于投流。
 
 ---
@@ -26,7 +26,7 @@ description: 商品短视频广告。卖点 → 分镜脚本 → 分段生成 �
 | --- | --- |
 | 配音配乐 | 脚本给文案，配音配乐请用剪辑软件 |
 | 精确卡点 | 生成模型的时长是档位，卡音乐点请后期调 |
-| 真人口播 | 用 [ugc-testimonial](../ugc-testimonial/skill.md) |
+| 真人口播 | 用 [ugc-testimonial](../ugc-testimonial/SKILL.md) |
 
 ---
 

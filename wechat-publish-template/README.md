@@ -23,7 +23,7 @@ git clone https://github.com/limin112/minli-skill.git .claude/skills/minli-skill
 
 只想要这一个 skill，就把本文件夹单独拷到 `~/.claude/skills/wechat-publish-template/` 下。
 
-安装细节（含 Windows 注意事项）见[合集 README](../../README.md#安装)。下次启动 Claude Code 即生效。
+安装细节（含 Windows 注意事项）见[合集 README](../README.md#安装)。下次启动 Claude Code 即生效。
 
 ## 使用
 

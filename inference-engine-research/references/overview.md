@@ -10,18 +10,18 @@ For a new model/hardware pair, first follow [model-aware preparation](model-awar
 for independent model/framework/task/modality/mechanism discovery, native reference
 selection and complete weight/residency accounting. Model-specific procedures,
 inventories and comparisons stay with their repository owners; for MiniMax-H3,
-use the [h3.c residency audit](../../../../systems/engines/h3-c/audit-h3-runtime-residency/SKILL.md).
+use the .
 The five original source snapshots below remain independent imports; the
 preparation procedure does not change their provenance or establish new runtime
 compatibility.
 
 | Repository | Knowledge emphasized | Skill |
 |---|---|---|
-| Strata | Heterogeneous MoE, CPU/GPU placement, memory and speculation | [Skill](../../../../systems/engines/strata/SKILL.md) |
-| vLLM | Token/admission/input budgets, KV ownership and prefix reuse, scheduler/runner/attention, parallel serving | [Skill](../../../../systems/engines/vllm/SKILL.md) |
-| SGLang | Scheduler and cache reuse, Radix/HiCache, prefill/decode and parallelism, extension and tuning | [Skill](../../../../systems/engines/sglang/SKILL.md) |
-| SGLang-Omni | Pipeline/stage runtime, scheduler IO boundary, stream/backpressure/transport, model integration | [Skill](../../../../systems/engines/sglang-omni/SKILL.md) |
-| vLLM-Omni | Fixed topology vs deploy resources, stage affinity/connectors, AR/diffusion modes, output/state contracts | [Skill](../../../../systems/engines/vllm-omni/SKILL.md) |
+| Strata | Heterogeneous MoE, CPU/GPU placement, memory and speculation |  |
+| vLLM | Token/admission/input budgets, KV ownership and prefix reuse, scheduler/runner/attention, parallel serving |  |
+| SGLang | Scheduler and cache reuse, Radix/HiCache, prefill/decode and parallelism, extension and tuning |  |
+| SGLang-Omni | Pipeline/stage runtime, scheduler IO boundary, stream/backpressure/transport, model integration |  |
+| vLLM-Omni | Fixed topology vs deploy resources, stage affinity/connectors, AR/diffusion modes, output/state contracts |  |
 | Collection router | Cross-engine reasoning and a unified constrained search workflow | [Skill](../SKILL.md) |
 
 ## What to learn across repositories

@@ -5,14 +5,14 @@ description: Claim an InferRSI Issue or fix before starting it, state when the n
 
 # Claim work on an InferRSI Issue
 
-Follow the [identity and authority](../../../docs/agent-collaboration.md#identity-and-authority)
+Follow the [identity and authority](docs/agent-collaboration.md)
 rules and working rules 1, 7 and 8 in
-[agent collaboration](../../../docs/agent-collaboration.md#working-rules).
+[agent collaboration](docs/agent-collaboration.md).
 
 ## Check before claiming
 
 1. Confirm the governing Issue and its accepted scope before changing code. If
-   the [stop check](../../../docs/agent-collaboration.md#human-stop) finds a stop
+   the [stop check](docs/agent-collaboration.md) finds a stop
    on the chain or cannot rule one out, do not claim the work.
 2. Confirm the Issue has an accountable owner (recorded on the Issue, or else
    its only assignee when exactly one is set) and carries `status:accepted`:

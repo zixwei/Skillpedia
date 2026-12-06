@@ -16,7 +16,7 @@ Markdown 초안을 위챗 공식계정 편집기에 바로 붙여 넣을 수 있
 
 ## 설치
 
-이 Skill은 [**minli-skill**](../../README.ko.md) 모음의 일부이며 모음과 함께 설치됩니다:
+이 Skill은 [**minli-skill**](../README.ko.md) 모음의 일부이며 모음과 함께 설치됩니다:
 
 ```bash
 cd ~
@@ -25,7 +25,7 @@ git clone https://github.com/limin112/minli-skill.git .claude/skills/minli-skill
 
 이 Skill 하나만 필요하면 이 폴더만 `~/.claude/skills/wechat-publish-template/`에 복사하세요.
 
-설치 세부 사항(Windows 주의점 포함)은 [모음 README](../../README.ko.md#설치)를 보세요. 다음에 Claude Code를 시작하면 적용됩니다.
+설치 세부 사항(Windows 주의점 포함)은 [모음 README](../README.ko.md#설치)를 보세요. 다음에 Claude Code를 시작하면 적용됩니다.
 
 ## 사용법
 

@@ -139,7 +139,7 @@ An elaborate illustrated cutaway of a fictional overthinker’s brain shaped lik
 ```
 
 - Visual QA: The labelled departments, citation forklift, awkward-handshake cinema, coffee machinery, sleeping staff and ignored deadline alarm are visible. The floor structure is not an exact six-storey building; this is a satirical cutaway, not a validated floor plan.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md#second-round-six-community-candidates).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md#second-round-six-community-candidates).
 
 ### Animation and website variation of No. 167
 
@@ -176,4 +176,4 @@ A deadpan flat-pack furniture assembly instruction sheet for assembling a living
 ```
 
 - Visual QA: The parts list, six numbered stages, spare screw, fire sneeze, eaten hex key, broken sofa and warning are readable. The drawing is a fantasy joke, not mechanically meaningful assembly guidance.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md#second-round-six-community-candidates).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md#second-round-six-community-candidates).

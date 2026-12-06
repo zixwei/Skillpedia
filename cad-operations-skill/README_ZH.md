@@ -188,7 +188,7 @@ print(res["summary_zh"], "-> 修改句柄:", res["modified_handles"])
 </p>
 </details>
 
-**案例出口**　[查看示例输入 (`project_brief.md`)](examples/project_brief.md) · [二维出图指南](companion-skills/cad-2d-geometry/references/new-drawing-workflow.md) · [三维与 SolidWorks 指南](references/solidworks-mcp.md) · [局部修订指南](references/revision-tools.md)
+**案例出口**　[查看示例输入 (`project_brief.md`)](examples/project_brief.md) · [二维出图指南](../cad-2d-geometry/references/new-drawing-workflow.md) · [三维与 SolidWorks 指南](references/solidworks-mcp.md) · [局部修订指南](references/revision-tools.md)
 
 ---
 
@@ -284,7 +284,7 @@ print(res["summary_zh"], "-> 修改句柄:", res["modified_handles"])
 </p>
 </details>
 
-**案例出口**　[查看参数化污水厂输入 (`wwtp_hydraulic_spec.json`)](examples/wwtp_hydraulic_spec.json) · [打开原尺寸高程样图](assets/showcase/municipal-elevation-2d.png) · [环境给排水子技能](companion-skills/cad-environmental-water/SKILL.md) · [查看底图局部修订指南](references/revision-tools.md) · [查看审图与本机环境指南](references/review-and-environment.md)
+**案例出口**　[查看参数化污水厂输入 (`wwtp_hydraulic_spec.json`)](examples/wwtp_hydraulic_spec.json) · [打开原尺寸高程样图](assets/showcase/municipal-elevation-2d.png) · [环境给排水子技能](../cad-environmental-water/SKILL.md) · [查看底图局部修订指南](references/revision-tools.md) · [查看审图与本机环境指南](references/review-and-environment.md)
 
 ---
 
@@ -334,7 +334,7 @@ print(res["summary_zh"], "-> 修改句柄:", res["modified_handles"])
       <img src="assets/cards/card-2d-gbt.svg" width="216" alt="2D Blueprints"/>
     </td>
     <td>
-      <b>GB/T 与 ISO 二维参数化制图及天正/暖通引擎</b> — 解析 <code>.md</code> / <code>.doc</code> / <code>.docx</code> / <code>.pdf</code> / <code>.csv</code>（含 OMML 公式与尺寸三分类预检），动态还原天正 <code>PROXYGRAPHICS=0</code> 建筑底图，内置机械、<code>GB/T 50114</code> 暖通供暖、电气、路面、污水厂高程与 ISO 英文标准预设，原生输出矢量粗糙度、形位公差、国标明细表及 100 分制 Rubric 评分。<a href="companion-skills/cad-2d-geometry/SKILL.md">详情 →</a>
+      <b>GB/T 与 ISO 二维参数化制图及天正/暖通引擎</b> — 解析 <code>.md</code> / <code>.doc</code> / <code>.docx</code> / <code>.pdf</code> / <code>.csv</code>（含 OMML 公式与尺寸三分类预检），动态还原天正 <code>PROXYGRAPHICS=0</code> 建筑底图，内置机械、<code>GB/T 50114</code> 暖通供暖、电气、路面、污水厂高程与 ISO 英文标准预设，原生输出矢量粗糙度、形位公差、国标明细表及 100 分制 Rubric 评分。<a href="../cad-2d-geometry/SKILL.md">详情 →</a>
     </td>
   </tr>
   <tr>
@@ -383,7 +383,7 @@ print(res["summary_zh"], "-> 修改句柄:", res["modified_handles"])
 
 ## 通用能力与接入
 
-仓库采用「轻量总路由 + 9 个配套专业子技能」按需加载架构：[cad-operations](SKILL.md) 负责任务识别、安全门禁与路由分发；9 个配套子技能分别为 [cad-2d-planner](companion-skills/cad-2d-planner/SKILL.md)（项目书/公式表格解析与公差 DFM 预检）、[cad-2d-geometry](companion-skills/cad-2d-geometry/SKILL.md)（机械从零出图与特征图）、[cad-gb-standard](companion-skills/cad-gb-standard/SKILL.md)（机械国标图幅线宽与 `.cad-pack` 院标包）、[cad-font-annotation](companion-skills/cad-font-annotation/SKILL.md)（SHX 大字体与符号防乱码）、[cad-revision-and-acceptance](companion-skills/cad-revision-and-acceptance/SKILL.md)（局部精改、`modify_where` 批改、红线销项与分级验收）、[cad-civil-bridge-road](companion-skills/cad-civil-bridge-road/SKILL.md)（公路桥梁与道路断面）、[cad-hvac-heating](companion-skills/cad-hvac-heating/SKILL.md)（天正底图重构与 `GB/T 50114` 供暖施工图）、[cad-electrical-sld](companion-skills/cad-electrical-sld/SKILL.md)（变电主接线与短路二次图）及 [cad-environmental-water](companion-skills/cad-environmental-water/SKILL.md)（污水厂高程、管综防碰撞与暴雨调蓄）。
+仓库采用「轻量总路由 + 9 个配套专业子技能」按需加载架构：[cad-operations](SKILL.md) 负责任务识别、安全门禁与路由分发；9 个配套子技能分别为 [cad-2d-planner](../cad-2d-planner/SKILL.md)（项目书/公式表格解析与公差 DFM 预检）、[cad-2d-geometry](../cad-2d-geometry/SKILL.md)（机械从零出图与特征图）、[cad-gb-standard](../cad-gb-standard/SKILL.md)（机械国标图幅线宽与 `.cad-pack` 院标包）、[cad-font-annotation](../cad-font-annotation/SKILL.md)（SHX 大字体与符号防乱码）、[cad-revision-and-acceptance](../cad-revision-and-acceptance/SKILL.md)（局部精改、`modify_where` 批改、红线销项与分级验收）、[cad-civil-bridge-road](../cad-civil-bridge-road/SKILL.md)（公路桥梁与道路断面）、[cad-hvac-heating](../cad-hvac-heating/SKILL.md)（天正底图重构与 `GB/T 50114` 供暖施工图）、[cad-electrical-sld](../cad-electrical-sld/SKILL.md)（变电主接线与短路二次图）及 [cad-environmental-water](../cad-environmental-water/SKILL.md)（污水厂高程、管综防碰撞与暴雨调蓄）。
 
 | 通用模块 | 作用与入口 |
 | --- | --- |

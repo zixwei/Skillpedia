@@ -106,7 +106,7 @@ node scripts/video.mjs --mode storyboard --task ugc-testimonial \
 
 1. **先定人设**。问用户卖给谁，人设跟着买家画像走。
 2. **写脚本给用户确认**。口播文案比画面更决定转化。
-3. **锁脸**。多个口播镜头必须是同一个人，用 [brand-kit](../brand-kit/skill.md) 的 `model.reference`。
+3. **锁脸**。多个口播镜头必须是同一个人，用 [brand-kit](../brand-kit/SKILL.md) 的 `model.reference`。
 4. **`--dry-run` 过一遍**，再真跑。
 5. **配旁白**。生成的视频不做唇形同步，成片后用剪辑软件配一条旁白，比同期声自然。
 

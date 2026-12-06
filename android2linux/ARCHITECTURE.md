@@ -1,0 +1,330 @@
+# carlOS: the architecture
+
+How carlOS is put together: the system it runs on, the backend, the page, and the apps. It
+describes what is there now; [Next](#next) is what is planned and not built. `ROADMAP.md` has the
+features to come, `DEVELOPMENT.md` the commands, `apps/README.md` the app record. A change to how
+these pieces fit together updates this file in the same commit (`AGENTS.md`).
+
+## Contents
+
+- [In one picture](#in-one-picture)
+- [The system](#the-system)
+- [The backend](#the-backend)
+- [The page](#the-page)
+- [Apps](#apps)
+- [Next](#next)
+- [Decisions](#decisions)
+
+## In one picture
+
+```
+ the catalogue (apps/, on GitHub)                       packages.trycarlos.dev (signed apk)
+        │ App records, defaults, adapters                         │ carlos, carlos-release, ...
+        ▼                                                         ▼
+┌─ the page (shell/app: one Light app, installed in Chromium as an Isolated Web App) ──────────┐
+│  slots: apps · settings-pages        controllers: apps · windows · start · store · ...       │
+│  ┌ shell app ┐ ┌ shell app ┐ ┌ installed site / PWA ─────────────┐ ┌ the Browser ──────────┐ │
+│  │ Light view│ │ Light view│ │ window app:<id>                    │ │ tabs: controlled      │ │
+│  │ (Files…)  │ │ (Store…)  │ │ <controlledframe persist:app-<id>> │ │ frames, persist:web   │ │
+│  └───────────┘ └───────────┘ │ its adapter injected               │ │ blocking, downloads   │ │
+│                              └────────────────────────────────────┘ └───────────────────────┘ │
+└───────── one rpc channel (models, device, calls, events) over Chromium's DevTools pipe ───────┘
+                                                │
+┌─ the backend (shell/: TypeScript, one static binary from scriptc) ───────────────────────────┐
+│  host: ServiceHost (methods with checked arguments, declared events), run, readJson/writeJson,│
+│        platform facts, the loopback server (the page, keyed streams)                          │
+│  services: files · photos · music · camera · me · auth · messages · contacts · calls · modem ·│
+│            tasks · devices · network · session · power · settings · security · store ·        │
+│            terminal · shell                                                                    │
+└──────────────────────────────────────────────────────────────────────────────────────────────┘
+                                                │
+          Alpine Linux 3.24 (OpenRC) or postmarketOS v26.06 (systemd), from apk packages
+```
+
+## The system
+
+carlOS is a Linux distribution built from Alpine: Alpine Linux and postmarketOS with carlOS's own
+packages on top. Its own sealed NixOS images were dropped on 2026-12-02; they are kept under the
+tag `nixos-final`.
+
+- **Packages** (`packaging/apk/`), on OpenRC only (carlOS has no systemd path): `carlos` (the
+  backend, the page, `chromium-launch`, the session script and its desktop entry, with elogind,
+  polkit, D-Bus, greetd and udev), `carlos-autologin` (no login screen), `carlos-phone-screen`,
+  `carlos-release` (names the system carlOS in `os-release`), `carlos-bootsplash`,
+  `carlos-sample-music` (three free albums in `/usr/share/carlos/music`, to try Music), the device package
+  `carlos-xiaomi-excalibur`, `postmarketos-ui-carlos`, and `tqftpserv` (a newer one for Qualcomm
+  modems). They are built and signed in an Alpine VM on the Mac (`scripts/pmb-vm`,
+  `scripts/build-packages`) and published by `scripts/publish-packages` to packages.trycarlos.dev,
+  one repository per Alpine release.
+- **Images**: a phone's image (`scripts/phone-image`, pmbootstrap in the Alpine VM) and VM images
+  for a PC (`scripts/vm-image`), both from the same published packages.
+- **Start-up**: greetd starts `carlos-session` (autologin, or carlOS chosen on the login screen),
+  which runs `phone/session.sh`: sway on the seat, then the backend with the person's paths, which
+  starts Chromium through `chromium-launch` (no capabilities, the DevTools pipe on its stdio).
+  Chromium installs the page as an Isolated Web App and opens it full screen.
+- **Init**: OpenRC on Alpine, systemd on postmarketOS. The session finds which (systemd's user
+  services and journal, or a D-Bus session of its own, PipeWire, elogind's inhibit and syslog).
+- **State**: everything carlOS keeps is under the person's home, `~/.local/share/carlos`: the
+  browser profile, settings, messages, contacts, calls, tasks, the installed apps and their
+  adapters.
+
+## The backend
+
+`shell/` is TypeScript compiled by scriptc into one static binary. It starts Chromium, drives it
+over the DevTools protocol, serves the page, and answers the page on one rpc channel
+(`@lightstart/rpc`, carried by Light's desktop bridge as `$port` frames): carlOS's models, the
+device's readings and actions, the contract's methods and its events all travel on it. Web content
+never reaches it: only the page's own context at the page's origin may post on it.
+
+- **Services on one host.** Each module in `shell/src/` exports a service (`defineService`): the
+  methods the page may call, each with the kinds of its arguments, and the events it may push.
+  `shell/services.ts` lists them, and `ServiceHost` (`shell/host/host.ts`) registers them on the
+  app, checks every call's arguments before the module runs, refuses a method name declared twice,
+  and drops an event a service did not declare. The app serves them on the page's channel
+  (`app.callTable()`, in the same serve table as the models' and the actions'), and its events go
+  out as relayed frames on it.
+- **What services share**, in `shell/host/`: `run` and `runSync` for a command (a timeout that
+  kills, a secret on stdin, never a rejection), the validation helpers, `readJson` and `writeJson`
+  for state files, and `platform.ts`: what the system is (init, logind, network, audio, modem, root
+  runner), read once at start and written to the journal.
+- **The contract** is `shell/contract.ts`, the types the page and the backend both read. A parity
+  test (`shell/test/parity.test.ts`) holds the services, the contract and the page's demo backend
+  to the same methods and events.
+- **The system's tools**: NetworkManager (`nmcli`) for Wi-Fi and data, ModemManager (`mmcli`,
+  `gdbus`) for the modem, SMS and calls, PipeWire or PulseAudio for sound, logind or elogind for
+  power and brightness, sway's IPC for the screen, GStreamer and libcamera for the camera and
+  thumbnails, sysfs for the battery. A missing tool makes its feature answer `present: false`.
+- **Mobile data's access point** (`shell/src/apn.ts`, `shell/src/network.ts`): NetworkManager's own
+  lookup goes by the network the phone is on and fails when the carrier is missing, so the backend
+  resolves the APN itself from the SIM's home carrier (ModemManager's SIM operator code, and its
+  GID1 where the provider database lists one) in mobile-broadband-provider-info, and writes it into
+  the gsm connection; several carriers on one code, or none, ask the person instead of guessing.
+  Settings › Network shows why data is down and the access point in use, and takes one from the
+  carrier's list or typed (the password goes to nmcli on stdin). The connection retries twice, as
+  each failure lengthens the modem's back-off.
+- **The loopback server** (`shell/src/iwa.ts`, port 8471) serves the page for the IWA install on
+  Host `127.0.0.1`, the camera's and music's streams behind a per-run key, and each installed Light
+  app's current bundle on Host `<id>.apps.localhost` (a route without an extension is
+  `index.html`; every path is held inside the bundle's folder). Every app origin also gets the
+  shell's fonts, icons and wallpapers under `/.carlos/`, same-origin.
+- **System packages**: bundles shipped with carlOS in `--system-apps` (beside the page's folder),
+  in the installed layout, served like installed ones and never uninstalled; the built-in lock
+  screens and homes are these (`phone/build.sh` lays out the page's `locks/` and `homes/` as
+  `share/carlos-shell/apps/`). `lockLooks()` and `homeLooks()` list the lockscreen and home packages.
+- **Music** reads `~/Music` and a read-only system folder (`--music-system`, default
+  `/usr/share/carlos/music`, where `carlos-sample-music` installs), one album per folder with
+  its cover beside; the person's albums come first, and every stream is held inside the folder its
+  track was found in.
+- **Privilege**: the backend runs as the person. Power and brightness go through logind. Updates
+  and the disk's encryption expected a root runner that only the NixOS images had: on Alpine, the
+  Updates and Security pages have nothing behind them yet ([Next](#next)).
+
+## The page
+
+`shell/app/` is one Light app on Light's conventions (`shell/app/CONVENTIONS.md` has the rules, and
+`light check` holds them with the project's own rules in `shell/app/check/rules/`): models for the
+data, controllers for state and behaviour that never touch the page, views for drawing, `src/attach/`
+for the DOM helpers views own, `src/lib/` for pure logic. The same build runs on carlOS, in a
+browser tab on the demo backend (`?backend=demo`, what os.trycarlos.dev serves) and in the tests.
+
+- **Data.** Every collection carlOS keeps is a model of `@carlos/models` (`packages/carlos-models`):
+  the person's `setting` row (owned by the `preferences` controller) in `main`, and in `device` the
+  tasks, projects and duties, contacts, the call log, conversations and messages, photos, the music
+  library and the installed apps. The page is a Light worker app (`worker: true`): on carlOS the
+  backend opens the stores (JSON Lines files in its state folder) and serves them on the page's rpc
+  channel over the CDP bridge (`src/connect.js` picks it); in a tab and in the tests the demo's
+  worker (`src/worker.js`) keeps them, seeded from the demo's data. A plain add, edit or remove is
+  the model's own call, its rules in the model's hooks, and every `liveRows` follows the store's
+  changes; what is more than a row's write (toggling a task, reading a phrase into one, sending a
+  message, installing an app, …) is one of carlOS's actions (`@carlos/models/actions.ts`, asked with
+  `act(name, payload)`), which the backend and the demo's worker both answer. The choices the page
+  kept in its own IndexedDB before are carried into the backend's row once
+  (`src/lib/carry-over.js`). The device's state (the battery,
+  the modem, the network, the radios, the volume, the brightness, the privacy choices) is readings
+  the backend owns (`src/device.ts`: read at the start, the battery, the modem and the network again
+  every 30 seconds, the rest when asked and after a change) and mirrors to the page's `device`
+  controller over the same channel (`@carlos/models/device.ts`); a change is one of the device's
+  actions. What else the system reports (the displays, updates, the Wi-Fi networks, …) is a
+  `resource()` on the `settings` controller, read again on an event, a timer or a write's answer.
+- **The page and the controllers.** `carlos-root` is the one view that binds the document: the size
+  class and the zoom, the theme (`applyTheme`), the appearance, the body's classes, the long-press
+  menu, and the document's events (activity, the power key, visibility, the fields' focus for the
+  keyboard, the Browser's shortcuts); it also owns Music's audio element (`src/attach/audio.js`) and
+  the automation hooks (`src/attach/automation.js`).
+
+- **Slots and extensions.** The page leaves places open with Light's slots (`src/slots.js`): `apps`,
+  the shell's own apps as `App` records, and `settings-pages`, Settings' pages with the view that
+  draws each. Each shell app is an extension (`src/extensions/<id>.js`) that fills them; adding one
+  is that file, its views, its controller and its icon.
+- **One list of apps.** The `apps` controller holds the installed apps (from the backend, kept fresh
+  by its `installed` event) and `list`, every app the person has: the shell's and the installed
+  ones. Start, All apps, Search, the taskbar, the switcher, the desktop Start and the Browser's new
+  tab read it; no list of apps or sites is written in a view.
+- **Windows.** A shell app's window is its id, drawing `carlos-app-<id>`; an installed app's is
+  `app:<id>`, drawing `carlos-app-site`. On a phone every window is the whole screen and the bars
+  follow what the app declares, never what is on the screen (`src/lib/bars.js`): a shell app runs
+  edge to edge, its lists ending with the navigation bar's room (`--layout-navbar-clear`) and its
+  command bars above it, the buttons on a scrim of its ground (`--carlos-app-end`), the status bar
+  its top (`--carlos-app-top`), both by default its root's background; a site ends above the bar on a black band,
+  its status bar in its colour. Settings › Display's Text size sets the phone's zoom
+  (`src/lib/size.js`); every frame is held at zoom 1. On a phone a long press opens no desktop menu
+  outside text fields, in the page and in every controlled frame, unless Settings › About's
+  developer switch keeps it, with Inspect.
+- **The look: a theme and a layout** (`controllers/look.js`, design/GUIDELINES.md "Colour" and
+  "Layouts"). The theme is one system-wide choice: `design/system/tokens.mjs` derives every role
+  from a preset's seed and writes them as data (`packages/carlos-ui/theme/themes.js`, imported by
+  `src/lib/themes.js`); `@carlos/ui/theme/theme.js` (re-exported by `src/lib/theme.js`)
+  `lightThemeOf` makes a Light theme object of it, which `carlos-root` applies with `applyTheme`
+  (`src/theme.js` is the first paint), so every stylesheet and Light's components read it under
+  Light's names (`--canvas-background`, `--text-color`, `--color-primary`, the palette and each app's
+  tile as `--color-*`), and the bars, every app's page, the boot layer, the keypad, the tiles and
+  the lock and home packages all take it; the type, the layout's sizes, the spacing and the motion
+  are `src/styles/tokens.css` (`--font-*`, `--layout-*`, `--spacing-*`, `--motion-*`). Every
+  stylesheet scopes its rules through the views that draw them (`:where(<tag>) …`); `@carlos/ui/theme/theme.js` derives a seed tried
+  from the address bar (`theme`, `themeColor`, `themeInk`, `accent`). The layout (`src/lib/layouts.js`)
+  names a lock screen and a home: Mustache (its lock and home), Metro (Glance and the tiles),
+  Android to come; a lock or a home picked apart from it is the `setting` row's `lockLook` /
+  `homeLook`. On the demo backend in a tab, the page also follows the website that frames it: a
+  `{ carlos: "look", theme, layout }` message from trycarlos.dev or a local server switches them
+  as it runs, unsaved.
+- **One mark rule** (`src/lib/mark.js`, `carlos-app-mark`): an app is drawn by its picture, else its
+  glyph from the shell's icon set, else its letter, on its colour in the theme's app palette; a
+  colour too close to the ground to be told apart (ΔE under 30, `markOn`) draws as its glyph in the
+  ink.
+- **The lock** (`carlos-lock`, `#lock.lockscreen`) covers the screen while locked and hosts the
+  chosen lockscreen package: in a controlled frame on carlOS (`src/lib/light-frame.js`, shared with
+  Light apps), in a same-origin iframe from `/locks/<id>/` in a browser tab, where the page injects
+  the client and answers on the iframe's window through the same broker. The shell's fallback
+  (`carlos-lock-fallback`: the time, the date, Unlock) shows when there is no look or the package
+  has not called `lock.shown` within 3 s, and the shell's keypad (`carlos-lock-pin`, the package's
+  mark at its top) takes the PIN over either. Settings › Look (`carlos-settings-look`) chooses the
+  layout, the theme, the layout's own settings and a lock or a home apart from the layout;
+  Settings › Lock screen (`carlos-settings-lock`) the typeface looks draw with and what the lock
+  may show.
+- **The boot** hands over without a seam: Plymouth's splash (`carlos-bootsplash`), sway's
+  background and the page's first paint are the same mustache on cobalt, and `carlos-boot` keeps
+  it (on the theme's ground) until the lock look has drawn its first frame or the fallback shows.
+  The shell answers a look's `lock.shown` once that layer is gone, so Mustache, which starts on the
+  splash's picture, glides the mustache to its foot only when it can be seen.
+- **The home.** On a phone, Start shows the chosen home package (`carlos-home-frame`, in a controlled
+  frame on carlOS, an iframe from `/homes/<id>/` in a tab, like the lock), under the status and
+  navigation bars, which stay the shell's; a home that has not called `home.shown` within 4 s gives
+  way to the shell's own home, the tiles. Which home is the layout's (Mustache's by default);
+  its own settings, which the package declares, are in Settings › Look, and so is the tiles' style
+  (Solid, Glass, Tinted, Dark glass, Themed: the theme's ink on its ground).
+- **The tiles** are data (`src/lib/home.js`): tiles by kind and size, with places the apps pinned to
+  Start fill in order.
+- **Controlled frames** (`src/lib/frame.js`, shared by the Browser and installed apps): permission
+  requests denied, new windows opened in the Browser. The backend pauses every controlled frame as
+  it starts and gives it Chrome's identity (user agent and client hints) before its first request.
+
+## Apps
+
+Every app is one record, `App` in `shell/contract.ts` and `app.json` in `apps/` (`apps/README.md`
+has its fields): its kind, name, icon, colour, layouts, entry, adapter, what it uses and its
+version. `Installed` adds what the person chose: what it may use, a tile on Start, notifications.
+
+| Kind | What it is | Where it lives |
+|---|---|---|
+| `shell` | A view of the page | `src/extensions/<id>.js`; versioned with carlOS |
+| `site` | A website as an app, with an adapter when it needs a phone layout | the catalogue, or Add a site |
+| `pwa` | A site with a web manifest | the catalogue, or Add a site |
+| `light` | A Light app as a bundle of files, on an origin of its own | the catalogue (Notes, `apps/notes/`) |
+| `lockscreen` | A lock screen's look, a bundle like a Light app, drawing in the system theme (`lock` in its record: the theme it suggests, its mark, its preview) | built into carlOS (`--system-apps`): Mustache (`apps/lock-mustache`) and Glance (`apps/lock-glance`) |
+| `home` | A home, a bundle like a Light app, drawing in the system theme, with its own settings (`home` in its record: the theme it suggests, options with their choices, such as a layout) | built into carlOS (`--system-apps`): Mustache (`apps/home-mustache`) |
+
+- **The catalogue** is `apps/<id>/app.json`, gathered by `apps/catalogue.py` into
+  `apps/catalogue.json`. The backend fetches it from GitHub's `main` and keeps it for an hour;
+  `apps/defaults.json` names the apps a fresh machine starts with, installed once the catalogue
+  lists them.
+- **Installing** (the Store's backend, `shell/src/store.ts`) writes the record to the installed list
+  and fetches the app's adapter from the catalogue into the state folder; uninstalling removes both
+  and asks Chromium to clear the site's data by origin, which does not yet reach the app's own
+  partition ([Next](#next)).
+- **An installed site** opens in its own window, in a controlled frame with a partition of its own
+  (`persist:app-<id>`): its own storage and sign-in, apart from the Browser's and every other
+  app's. Its adapter is injected as content scripts on its origin.
+- **A Light app** is a bundle: a folder in the catalogue with the built app and `files.json`
+  (every file and its size, the version). Installing fetches every file into
+  `apps/<id>/<version>/` in the state folder and points `apps/<id>/current` at it, keeping the
+  previous version; the backend serves it at `http://<id>.apps.localhost:8471/`, and the page opens
+  it in its own window and partition like a site. `apps/README.md` has how to make one.
+- **The host API.** A Light app or a look speaks `@lightstart/rpc` with carlOS on
+  `window.carlos.port`, and `window.carlos` keeps `present`, `ready` (its name, version and granted
+  capabilities), `can`, `request(method, args)` and `on(name, fn)` over it (`@carlos/host` is the
+  client the apps import). The page (`src/lib/host-api.js`, the `host-api` controller) gives each
+  frame a session: a `Port` over the frame's carrier (a controlled frame's console line, checked
+  against a per-frame token the app cannot read, and `executeScript` back; a tab's iframe's
+  events), with one serve table of the host's methods, each behind the capability check against
+  the app's `granted` list and the arguments' checks. The values a frame follows are mirrors the
+  shell owns (`system.battery`, the lock's and the home's values below), the occurrences relayed
+  events. The three frame views attach a frame the same way (`attachFrame`). The methods:
+  `app.info` (always), `system.battery` (`system:battery`; `{ present, level, charging }`, also
+  mirrored), `system.network` (`system:network`; `{ online, wifi, cell }`), `notify`
+  (`notifications`; a title and a body shown as the app's notification). Anything else is refused
+  with a plain reason. `shell/test/light-app.e2e.test.ts` runs the whole chain in Chromium.
+- **The lock API.** A `lockscreen` package may call only `app.info` and `lock.*`, and no other kind
+  may call `lock.*`: `lock.info` (the system theme, its few colours and app palette, with the
+  looks' typeface; the privacy choices; whether a PIN is wanted), `lock.lines` and `lock.glance` (what waits, filtered by Settings' privacy choices in
+  `src/lib/lock-lines.js` and `lock-glance.js`, pushed again when they change), `lock.music`
+  (the song while one is loaded, with its position and the moment it was read, so a lock counts
+  the time left by its own clock; sent again only on another song, play or pause, or a seek;
+  nothing when Settings keeps music off the lock) with `lock.music.toggle`, `.next` and
+  `.previous`, which act without unlocking, `lock.unlock`
+  (the shell decides: `"open"`, or `"pin"` and its own keypad), `lock.opened` and `lock.shown`.
+  `lock.lines`, `lock.glance`, `lock.music` and `lock.theme` are mirrored, `lock.wake` and
+  `lock.pin` relayed. The shell owns locking: a package never sees a
+  digit, and `lock.opened` finishes only an opening the shell granted. A lock picked apart from the
+  layout, the typeface and privacy are the `setting` row's `lock*` fields (the `lock-look`
+  controller); the address bar's `lock` and `lockFont` try them without saving.
+- **The home API.** A `home` package may call only `app.info` and `home.*`, and no other kind may
+  call `home.*`: `home.info` (the system theme with the looks' typeface, its settings as chosen, the heights
+  the bars take, the person's name; pushed again when any changes), `home.lines` (the lock's lines,
+  unfiltered: a home is behind the lock), `home.apps` (its first block: the shell's set order, then
+  the apps on Start; every other app by name; the dock's four; each with its mark as a URL and what
+  it has to say, and whether the mark rule draws it in the ink, `src/lib/home-apps.js`),
+  `home.music` with its controls, `home.open(id)`, `home.search` and `home.shown`. A home picked
+  apart from the layout and its settings are the `setting` row's `home*` fields (the `home-look`
+  controller); `home` and `homeOptions` (`layout:words,marks:glyph`) in the address bar try them
+  without saving.
+- **A lock screen or home package** is built like Notes, with no router (one screen) and relative
+  asset paths, so its bundle works at the root of its own origin on carlOS and under `/locks/<id>/`
+  or `/homes/<id>/` in a tab; its build also copies it there into the page. It waits for `window.carlos` (a tab injects it
+  on load) and, opened on its own, answers itself through `@carlos/host/dev`'s stand-in (its `src/app.js`).
+- **The Store** (`carlos-app-store` and its parts, the `store` controller) follows its boards:
+  discover, categories, installed, an app's page, the install sheet. Search finds catalogue apps.
+
+## Next
+
+Planned, in this order; each ends tested, measured where it claims to save something, and checked
+on the phone.
+
+1. **Lock screens and homes, by finger on the phone**: Mustache's slide, the PIN, the music block
+   and the home's blocks checked on the device; the unlock as one movement when the lock and the
+   home are both Mustache (design/mobile HomeMustacheOpen); the tiles as a home package too; the
+   Store leaves lock screens and homes out (they are chosen in Settings).
+2. **More of the host API.** Files in an app's own folder (`files:own`), contacts, the person's
+   pictures, location; per-request prompts for what was not granted at install.
+3. **Versions and updates.** Versions on the backend, the page and each app; the catalogue signed
+   with the package key and a bundle's files checked against it; Update per app in the Store; a
+   rollback to the previous version, which is already kept.
+4. **The system's gaps.** A root runner in the `carlos` package (OpenRC and systemd), so Updates
+   runs `apk upgrade`; the Security page out until Alpine has an encryption story; Chromium's
+   managed policies in the package; host blocking for installed sites (it runs in the Browser's
+   frames only); uninstalling an app clears its own partition; downloads and permissions checked
+   in an app's own partition on the phone.
+5. **Later.** What the NixOS track had that Alpine could grow (`ROADMAP.md`, "Later, on Alpine").
+
+## Decisions
+
+- **An installed site is an app, not a tab**: its own window and partition, so uninstalling removes
+  exactly its data, at the cost of signing in once more.
+- **A runtime app runs in a frame, not as code inside the page**: isolation, its own storage and a
+  clean uninstall come free, the page's strict CSP stays, and Light's static generation stays as it
+  is.
+- **Backend method names are flat and checked**: `call.musicLibrary()`, with the host refusing a
+  name twice and the parity test holding the three lists equal, rather than names spaced by
+  service.
+- **The catalogue is a folder of `app.json` files in this repository**, published as one JSON.
+- **Alpine only** (2026-12-02): one system to build, package and test; the sealed system's ideas wait
+  in the roadmap.

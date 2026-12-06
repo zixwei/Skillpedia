@@ -6,7 +6,7 @@ a shop, an event, a trip or a product (卡点, 混剪, 音乐快剪).
 ## The music
 
 - Use the user's track, or a bed from the music service as
-  [audio guidance](../../video-studio/references/audio.md) describes. A track
+  [audio guidance](../../brag/references/audio.md) describes. A track
   the user did not supply needs the rights for where it will be posted; ask
   once if that is unclear.
 - Run `ovs beats <music> --fps <the video's frame rate>`.

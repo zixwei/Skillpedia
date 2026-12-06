@@ -22,7 +22,7 @@ means a proposed diagnostic action. None is a native/agent-efficacy result.
 | F1 / DOC | [`README.md`](https://github.com/NVIDIA/local-inference/blob/bce032c014bae34502ba22d3304fa084d5b40afe/README.md), [`docs/runtime-package-design.md`](https://github.com/NVIDIA/local-inference/blob/bce032c014bae34502ba22d3304fa084d5b40afe/docs/runtime-package-design.md) §§1–2 | Research-prototype SM120/SM121 scope; preparation/export/native ownership; nonportable live handles; independent payload/carrier versions |
 
 The generic addition belongs to the
-[weight-loading preparation reference](../../../../../playbooks/optimization/weight-loading-optimization/references/flare-preparation-boundary.md).
+[weight-loading preparation reference](../playbooks/optimization/weight-loading-optimization/references/flare-preparation-boundary.md).
 Exporter code, native package reconstruction, signing/security qualification,
 model recipes and CUDA kernels were not audited.
 

@@ -266,7 +266,7 @@ echo "SKU 数：$(wc -l < manifest.csv)"
 5. **`--dry-run` 估总价**：单价 × SKU 数。
 6. **全量跑**：5 路并发 + 3 次重试；SKU 很多时用 `--no-wait` 提交后统一轮询。
 7. **看汇总报告**：失败的单独重跑。
-8. **抽样质检**：随机抽 10% 过 [detect-task](../detect-task/skill.md)；不合格的 SKU 单独用 `gpt-image-2` 重跑。
+8. **抽样质检**：随机抽 10% 过 [detect-task](../detect-task/SKILL.md)；不合格的 SKU 单独用 `gpt-image-2` 重跑。
 
 ---
 

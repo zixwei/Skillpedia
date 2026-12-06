@@ -142,13 +142,12 @@ For more details on using the MusicGen model for inference using the 🤗 Transf
 
 The [MusicGenSolver](../audiocraft/solvers/musicgen.py) implements MusicGen's training pipeline.
 It defines an autoregressive language modeling task over multiple streams of discrete tokens
-extracted from a pre-trained EnCodec model (see [EnCodec documentation](./ENCODEC.md)
-for more details on how to train such model).
+extracted from a pre-trained EnCodec model (for more details on how to train such model).
 
 Note that **we do NOT provide any of the datasets** used for training MusicGen.
 We provide a dummy dataset containing just a few examples for illustrative purposes.
 
-Please read first the [TRAINING documentation](./TRAINING.md), in particular the Environment Setup section.
+Please read first the , in particular the Environment Setup section.
 
 
 **Warning:** As of version 1.1.0, a few breaking changes were introduced. Check the [CHANGELOG.md](../CHANGELOG.md)
@@ -181,7 +180,7 @@ dora grid musicgen.musicgen_melody_base_32khz --dry_run --init
 
 MusicGen's underlying dataset is an AudioDataset augmented with music-specific metadata.
 The MusicGen dataset implementation expects the metadata to be available as `.json` files
-at the same location as the audio files. Learn more in the [datasets section](./DATASETS.md).
+at the same location as the audio files. Learn more in the .
 
 
 ### Audio tokenizers
@@ -294,8 +293,7 @@ An example of generating and using this cache provided in the [musicgen.musicgen
 
 By default, evaluation stage is also computing the cross-entropy and the perplexity over the
 evaluation dataset. Indeed the objective metrics used for evaluation can be costly to run
-or require some extra dependencies. Please refer to the [metrics documentation](./METRICS.md)
-for more details on the requirements for each metric.
+or require some extra dependencies.
 
 We provide an off-the-shelf configuration to enable running the objective metrics
 for audio generation in
@@ -376,7 +374,7 @@ musicgen = audiocraft.models.MusicGen.get_pretrained('/checkpoints/my_audio_lm/'
 
 ### Learn more
 
-Learn more about AudioCraft training pipelines in the [dedicated section](./TRAINING.md).
+Learn more about AudioCraft training pipelines in the .
 
 ## FAQ
 

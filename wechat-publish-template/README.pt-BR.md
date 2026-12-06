@@ -16,7 +16,7 @@ Esta é uma [Claude Code Skill](https://docs.claude.com/en/docs/agents-and-tools
 
 ## Instalação
 
-Esta skill faz parte da coleção [**minli-skill**](../../README.pt-BR.md) e é instalada junto com ela:
+Esta skill faz parte da coleção [**minli-skill**](../README.pt-BR.md) e é instalada junto com ela:
 
 ```bash
 cd ~
@@ -25,7 +25,7 @@ git clone https://github.com/limin112/minli-skill.git .claude/skills/minli-skill
 
 Se você só quer esta skill, copie apenas esta pasta para `~/.claude/skills/wechat-publish-template/`.
 
-Os detalhes de instalação (incluindo observações sobre Windows) estão no [README da coleção](../../README.pt-BR.md#instalação). Passa a valer na próxima vez que o Claude Code for iniciado.
+Os detalhes de instalação (incluindo observações sobre Windows) estão no [README da coleção](../README.pt-BR.md#instalação). Passa a valer na próxima vez que o Claude Code for iniciado.
 
 ## Uso
 

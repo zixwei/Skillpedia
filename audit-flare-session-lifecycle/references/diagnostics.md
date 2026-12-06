@@ -79,7 +79,7 @@ references. A format/carrier version cannot substitute for either contract.
 required runtime; re-export with the matching preparation path when authorized.
 Do not edit a version number to silence validation or claim that Python graph
 handles can be reused in another process. See the existing loading owner's
-[preparation reference](../../../../../playbooks/optimization/weight-loading-optimization/references/flare-preparation-boundary.md).
+[preparation reference](../playbooks/optimization/weight-loading-optimization/references/flare-preparation-boundary.md).
 
 ## Cancelled request while restore is in flight
 

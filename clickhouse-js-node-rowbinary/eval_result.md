@@ -9,7 +9,7 @@
 **no-skill control** (own knowledge, no access to the skill). Each output was
 graded against that eval's assertions. 1 run per cell; graded by an LLM grader
 against the assertions (no live-ClickHouse ground truth — that is what
-[`skill-bench`](.claude/skills/skill-bench/SKILL.md) adds).
+`skill-bench` adds).
 
 ## Headline
 
@@ -98,7 +98,7 @@ Correctness gaps the model gets wrong unaided:
   concrete Dynamic tag bytes, which is where no-skill was actually shaky.
 - 1 run per (eval, config); per-eval deltas are point estimates, not
   variance-controlled. For server-truth correctness (decode vs what the live
-  ClickHouse server produced) use [`skill-bench`](.claude/skills/skill-bench/SKILL.md).
+  ClickHouse server produced) use `skill-bench`.
 
 _Raw per-assertion gradings, the benchmark JSON, and the interactive review
 viewer live in the sibling `…-workspace/iteration-1/` directory

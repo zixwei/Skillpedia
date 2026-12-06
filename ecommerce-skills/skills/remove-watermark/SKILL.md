@@ -7,7 +7,7 @@ description: 去水印去文字。带水印 / 文字 / logo 的图 → 干净图
 
 把图上的**水印、文字、角标、优惠券条、装饰边框**去掉，并把被挡住的画面补回来。
 
-最常见的用途是**给别的技能准备干净输入**：带文字的图丢给 [fission-pattern](../fission-pattern/skill.md) 或 [clothing-grass-planting](../clothing-grass-planting/skill.md)，那些文字会被复制到每一张衍生图里。
+最常见的用途是**给别的技能准备干净输入**：带文字的图丢给 [fission-pattern](../fission-pattern/SKILL.md) 或 [clothing-grass-planting](../clothing-grass-planting/SKILL.md)，那些文字会被复制到每一张衍生图里。
 
 ---
 

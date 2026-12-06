@@ -33,7 +33,7 @@ The same example is also inlined at the top of each `skills/<name>/skill.md`.
 
 ### On-model — put the product on a person
 
-#### [flat-lay](skills/flat-lay/skill.md) — Garment flat-lay → on-model catalog shot
+#### [flat-lay](skills/flat-lay/SKILL.md) — Garment flat-lay → on-model catalog shot
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/flat-lay/garment-flatlay.jpg" alt="input · garment flat-lay, 800×800" height="168"><br><sub>input · garment flat-lay, 800×800</sub></td>
@@ -56,7 +56,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [wear-everything](skills/wear-everything/skill.md) — Shoes / bags / accessories worn by a real model
+#### [wear-everything](skills/wear-everything/SKILL.md) — Shoes / bags / accessories worn by a real model
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/wear-everything/product-sunglasses.jpg" alt="input · tortoise rectangular sunglasses, 768×1024" height="168"><br><sub>input · tortoise rectangular sunglasses, 768×1024</sub></td>
@@ -79,7 +79,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [image-fusion](skills/image-fusion/skill.md) — Up to 8 separate items → one complete styled look
+#### [image-fusion](skills/image-fusion/SKILL.md) — Up to 8 separate items → one complete styled look
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/image-fusion/item-sweater.jpg" alt="input 1 · cable-knit sweater" height="168"><br><sub>input 1 · cable-knit sweater</sub></td>
@@ -105,7 +105,7 @@ dlazy seedream-5.0 \
 
 ### One image into many
 
-#### [one-shot](skills/one-shot/skill.md) — Swap model / background, keep the garment
+#### [one-shot](skills/one-shot/SKILL.md) — Swap model / background, keep the garment
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/one-shot/source-model.jpg" alt="input · source on-model shot, 768×1024" height="168"><br><sub>input · source on-model shot, 768×1024</sub></td>
@@ -127,7 +127,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [fission-pattern](skills/fission-pattern/skill.md) — One product image → a full variant set
+#### [fission-pattern](skills/fission-pattern/SKILL.md) — One product image → a full variant set
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/fission-pattern/product-watch.jpg" alt="input · product shot" height="168"><br><sub>input · product shot</sub></td>
@@ -151,7 +151,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-detail](skills/item-detail/skill.md) — Detail-page modules with typeset Chinese copy
+#### [item-detail](skills/item-detail/SKILL.md) — Detail-page modules with typeset Chinese copy
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-detail/product-flatlay.jpg" alt="input · product flat-lay, 800×800" height="168"><br><sub>input · product flat-lay, 800×800</sub></td>
@@ -174,7 +174,7 @@ dlazy seedream-5.0-pro \
 
 ### From scratch
 
-#### [creative-scene](skills/creative-scene/skill.md) — Text → image, plus pose / styling retargeting
+#### [creative-scene](skills/creative-scene/SKILL.md) — Text → image, plus pose / styling retargeting
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/creative-scene/example-output.jpg" alt="output · 3:4 / 2K · 18 credits" height="168"><br><sub>output · 3:4 / 2K · 18 credits</sub></td>
@@ -196,7 +196,7 @@ dlazy banana-pro \
 
 ### Scale and quality control
 
-#### [batch-image](skills/batch-image/skill.md) — CSV-driven batch pipeline
+#### [batch-image](skills/batch-image/SKILL.md) — CSV-driven batch pipeline
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/batch-image/sku-a-sweater.jpg" alt="input · SKU001 sweater" height="168"><br><sub>input · SKU001 sweater</sub></td>
@@ -225,7 +225,7 @@ done
 
 </details>
 
-#### [detect-task](skills/detect-task/skill.md) — Pre-launch AI-image QC
+#### [detect-task](skills/detect-task/SKILL.md) — Pre-launch AI-image QC
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/detect-task/candidate.jpg" alt="input · candidate (the flat-lay output)" height="168"><br><sub>input · candidate (the flat-lay output)</sub></td>
@@ -264,7 +264,7 @@ dlazy claude-sonnet-5 \
 
 ### Single-purpose edits
 
-#### [to-3d](skills/to-3d/skill.md) — Flat-lay → ghost-mannequin 3D shot
+#### [to-3d](skills/to-3d/SKILL.md) — Flat-lay → ghost-mannequin 3D shot
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/to-3d/garment-flatlay.jpg" alt="input · flat-lay, 800×800" height="168"><br><sub>input · flat-lay, 800×800</sub></td>
@@ -286,7 +286,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-extraction](skills/clothing-extraction/skill.md) — Any photo → clean product flat-lay
+#### [clothing-extraction](skills/clothing-extraction/SKILL.md) — Any photo → clean product flat-lay
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-extraction/source-photo.jpg" alt="input · street-style photo, 480×640" height="168"><br><sub>input · street-style photo, 480×640</sub></td>
@@ -308,7 +308,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [fabric-on-body](skills/fabric-on-body/skill.md) — Swap the fabric, keep the pattern
+#### [fabric-on-body](skills/fabric-on-body/SKILL.md) — Swap the fabric, keep the pattern
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/fabric-on-body/style-sheet.jpg" alt="input · style sheet, 800×800" height="168"><br><sub>input · style sheet, 800×800</sub></td>
@@ -331,7 +331,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-detail](skills/clothing-detail/skill.md) — Macro detail shot for a detail page
+#### [clothing-detail](skills/clothing-detail/SKILL.md) — Macro detail shot for a detail page
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-detail/garment-flatlay.jpg" alt="input · garment flat-lay, 800×800" height="168"><br><sub>input · garment flat-lay, 800×800</sub></td>
@@ -353,7 +353,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-grass-planting](skills/clothing-grass-planting/skill.md) — Same outfit, new model / scene / pose
+#### [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) — Same outfit, new model / scene / pose
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-grass-planting/source-outfit.jpg" alt="input · source outfit" height="168"><br><sub>input · source outfit</sub></td>
@@ -376,7 +376,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-selling-point](skills/item-selling-point/skill.md) — Product shot → converting main image with copy
+#### [item-selling-point](skills/item-selling-point/SKILL.md) — Product shot → converting main image with copy
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-selling-point/product-shoes.jpg" alt="input · product shot, 800×800" height="168"><br><sub>input · product shot, 800×800</sub></td>
@@ -397,7 +397,7 @@ dlazy seedream-5.0-pro \
 
 </details>
 
-#### [item-change-background](skills/item-change-background/skill.md) — Product → photorealistic lifestyle scene
+#### [item-change-background](skills/item-change-background/SKILL.md) — Product → photorealistic lifestyle scene
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-change-background/product-shoes.jpg" alt="input · white-background product shot, 800×800" height="168"><br><sub>input · white-background product shot, 800×800</sub></td>
@@ -419,7 +419,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [remove-watermark](skills/remove-watermark/skill.md) — Remove watermarks and promotional text
+#### [remove-watermark](skills/remove-watermark/SKILL.md) — Remove watermarks and promotional text
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/remove-watermark/source-watermarked.jpg" alt="input · promo image with frame, copy and badges" height="168"><br><sub>input · promo image with frame, copy and badges</sub></td>
@@ -443,7 +443,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [material-enhancement](skills/material-enhancement/skill.md) — Texture enhancement from a hi-res reference
+#### [material-enhancement](skills/material-enhancement/SKILL.md) — Texture enhancement from a hi-res reference
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/material-enhancement/source-image.jpg" alt="input · on-model shot to improve, 1024×1536" height="168"><br><sub>input · on-model shot to improve, 1024×1536</sub></td>
@@ -466,7 +466,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-repair](skills/item-repair/skill.md) — Snapshot → listing-ready retouch
+#### [item-repair](skills/item-repair/SKILL.md) — Snapshot → listing-ready retouch
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-repair/source-flatlay.jpg" alt="input · wrinkled flat-lay, 800×800" height="168"><br><sub>input · wrinkled flat-lay, 800×800</sub></td>
@@ -584,9 +584,9 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [flat-lay](skills/flat-lay/skill.md) | Garment flat-lay, worn | flat-lay + pose reference → on-model catalog shot | `gpt-image-2` |
-| [wear-everything](skills/wear-everything/skill.md) | Shoes, bags and accessories worn | product + model reference → worn-on-model shot | `gpt-image-2` |
-| [image-fusion](skills/image-fusion/skill.md) | Free styling across items | up to 8 separate items → one complete styled look | `seedream-5.0` |
+| [flat-lay](skills/flat-lay/SKILL.md) | Garment flat-lay, worn | flat-lay + pose reference → on-model catalog shot | `gpt-image-2` |
+| [wear-everything](skills/wear-everything/SKILL.md) | Shoes, bags and accessories worn | product + model reference → worn-on-model shot | `gpt-image-2` |
+| [image-fusion](skills/image-fusion/SKILL.md) | Free styling across items | up to 8 separate items → one complete styled look | `seedream-5.0` |
 
 </details>
 
@@ -599,9 +599,9 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [one-shot](skills/one-shot/skill.md) | Swap model / background | existing on-model shot → versions across demographics and scenes | `gpt-image-2` |
-| [fission-pattern](skills/fission-pattern/skill.md) | One image into a full set | product image + selling points → multi-angle, multi-scene set | `gpt-image-2` |
-| [item-detail](skills/item-detail/skill.md) | A whole detail page | product image + selling points → detail-page modules with typeset copy | `seedream-5.0-pro` |
+| [one-shot](skills/one-shot/SKILL.md) | Swap model / background | existing on-model shot → versions across demographics and scenes | `gpt-image-2` |
+| [fission-pattern](skills/fission-pattern/SKILL.md) | One image into a full set | product image + selling points → multi-angle, multi-scene set | `gpt-image-2` |
+| [item-detail](skills/item-detail/SKILL.md) | A whole detail page | product image + selling points → detail-page modules with typeset copy | `seedream-5.0-pro` |
 
 </details>
 
@@ -609,7 +609,7 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [creative-scene](skills/creative-scene/skill.md) | Creative generation, plus pose / styling retargeting | one sentence (optional reference) → image | `banana-pro` |
+| [creative-scene](skills/creative-scene/SKILL.md) | Creative generation, plus pose / styling retargeting | one sentence (optional reference) → image | `banana-pro` |
 
 ### Video — the other half of the asset set
 
@@ -620,9 +620,9 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Needs |
 | --- | --- | --- | --- |
-| [main-image-video](skills/main-image-video/skill.md) | Still main image into video | one product image → 3–5s clip | a video model |
-| [product-video-ad](skills/product-video-ad/skill.md) | Short-form video ad | selling points → storyboard → cut with subtitles | video model + ffmpeg |
-| [ugc-testimonial](skills/ugc-testimonial/skill.md) | Talking-head UGC video | product + persona → script and finished cut | video model + ffmpeg |
+| [main-image-video](skills/main-image-video/SKILL.md) | Still main image into video | one product image → 3–5s clip | a video model |
+| [product-video-ad](skills/product-video-ad/SKILL.md) | Short-form video ad | selling points → storyboard → cut with subtitles | video model + ffmpeg |
+| [ugc-testimonial](skills/ugc-testimonial/SKILL.md) | Talking-head UGC video | product + persona → script and finished cut | video model + ffmpeg |
 
 </details>
 
@@ -635,10 +635,10 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [batch-image](skills/batch-image/skill.md) | Multi-product batch pipeline | product list CSV → a whole batch on one visual system | `seedream-5.0` |
-| [detect-task](skills/detect-task/skill.md) | Pre-launch AI-image QC | candidate image → risk report + prompt fix sentences | `claude-sonnet-5` |
-| [platform-compliance](skills/platform-compliance/skill.md) | Marketplace spec check and auto-fix | candidate image → per-marketplace pass/reject report + fixed image | none (reads pixels) |
-| [brand-kit](skills/brand-kit/skill.md) | One visual system for the store | brand.yaml → constraints shared by every skill | none (spec only) |
+| [batch-image](skills/batch-image/SKILL.md) | Multi-product batch pipeline | product list CSV → a whole batch on one visual system | `seedream-5.0` |
+| [detect-task](skills/detect-task/SKILL.md) | Pre-launch AI-image QC | candidate image → risk report + prompt fix sentences | `claude-sonnet-5` |
+| [platform-compliance](skills/platform-compliance/SKILL.md) | Marketplace spec check and auto-fix | candidate image → per-marketplace pass/reject report + fixed image | none (reads pixels) |
+| [brand-kit](skills/brand-kit/SKILL.md) | One visual system for the store | brand.yaml → constraints shared by every skill | none (spec only) |
 
 </details>
 
@@ -651,8 +651,8 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [listing-optimizer](skills/listing-optimizer/skill.md) | Main-image A/B sets and review | product image + selling points → arms + hypotheses + review table | `gpt-image-2` |
-| [cross-border-localize](skills/cross-border-localize/skill.md) | Multi-region localization | one asset set → multi-locale copy, size charts, regional mains | `seedream-5.0-pro` |
+| [listing-optimizer](skills/listing-optimizer/SKILL.md) | Main-image A/B sets and review | product image + selling points → arms + hypotheses + review table | `gpt-image-2` |
+| [cross-border-localize](skills/cross-border-localize/SKILL.md) | Multi-region localization | one asset set → multi-locale copy, size charts, regional mains | `seedream-5.0-pro` |
 
 </details>
 
@@ -665,16 +665,16 @@ change, so check their current docs.
 
 | Skill | What it does | In → out | Model |
 | --- | --- | --- | --- |
-| [to-3d](skills/to-3d/skill.md) | Flat-lay into a 3D shot | flat-lay → ghost-mannequin dimensional shot | `gpt-image-2` |
-| [clothing-extraction](skills/clothing-extraction/skill.md) | Extract the product from any photo | model or street photo → clean flat-lay | `gpt-image-2` |
-| [fabric-on-body](skills/fabric-on-body/skill.md) | Swap the fabric | style sheet + fabric swatch → the same garment in a new material | `gpt-image-2` |
-| [clothing-detail](skills/clothing-detail/skill.md) | Craftsmanship close-up | garment image → macro shot of the weave or construction | `gpt-image-2` |
-| [clothing-grass-planting](skills/clothing-grass-planting/skill.md) | Same outfit, new model / scene / pose | outfit photo → social-commerce lifestyle shot | `gpt-image-2` |
-| [item-selling-point](skills/item-selling-point/skill.md) | Product shot into a main image | product image + selling points → converting main image with copy | `seedream-5.0-pro` |
-| [item-change-background](skills/item-change-background/skill.md) | Change the background | white-background product shot → photorealistic scene | `gpt-image-2` |
-| [remove-watermark](skills/remove-watermark/skill.md) | Remove watermarks and text | image with text or watermarks → clean image | `gpt-image-2` |
-| [material-enhancement](skills/material-enhancement/skill.md) | Texture enhancement | soft image + hi-res product shot → rebuilt texture | `gpt-image-2` |
-| [item-repair](skills/item-repair/skill.md) | Retouch and de-wrinkle | phone snapshot → listing-ready retouch | `gpt-image-2` |
+| [to-3d](skills/to-3d/SKILL.md) | Flat-lay into a 3D shot | flat-lay → ghost-mannequin dimensional shot | `gpt-image-2` |
+| [clothing-extraction](skills/clothing-extraction/SKILL.md) | Extract the product from any photo | model or street photo → clean flat-lay | `gpt-image-2` |
+| [fabric-on-body](skills/fabric-on-body/SKILL.md) | Swap the fabric | style sheet + fabric swatch → the same garment in a new material | `gpt-image-2` |
+| [clothing-detail](skills/clothing-detail/SKILL.md) | Craftsmanship close-up | garment image → macro shot of the weave or construction | `gpt-image-2` |
+| [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) | Same outfit, new model / scene / pose | outfit photo → social-commerce lifestyle shot | `gpt-image-2` |
+| [item-selling-point](skills/item-selling-point/SKILL.md) | Product shot into a main image | product image + selling points → converting main image with copy | `seedream-5.0-pro` |
+| [item-change-background](skills/item-change-background/SKILL.md) | Change the background | white-background product shot → photorealistic scene | `gpt-image-2` |
+| [remove-watermark](skills/remove-watermark/SKILL.md) | Remove watermarks and text | image with text or watermarks → clean image | `gpt-image-2` |
+| [material-enhancement](skills/material-enhancement/SKILL.md) | Texture enhancement | soft image + hi-res product shot → rebuilt texture | `gpt-image-2` |
+| [item-repair](skills/item-repair/SKILL.md) | Retouch and de-wrinkle | phone snapshot → listing-ready retouch | `gpt-image-2` |
 
 </details>
 
@@ -772,9 +772,9 @@ described in each skill's error-handling section.
 
 - **Generated output needs human review.** Every output is model inference. Occluded and reconstructed regions are not guaranteed to match the physical product — verify print placement, hardware details and size information by hand before listing.
 - **What these skills will not do** is written into each skill's capability-boundary section: no inventing features the product does not have, no fake promotions, no fabricated celebrity endorsement, no hiding product defects.
-- **Compliance**: skills that write copy ([item-detail](skills/item-detail/skill.md), [item-selling-point](skills/item-selling-point/skill.md)) need care around absolute claims and fake promotions. Run [detect-task](skills/detect-task/skill.md) and [platform-compliance](skills/platform-compliance/skill.md) before listing.
+- **Compliance**: skills that write copy ([item-detail](skills/item-detail/SKILL.md), [item-selling-point](skills/item-selling-point/SKILL.md)) need care around absolute claims and fake promotions. Run [detect-task](skills/detect-task/SKILL.md) and [platform-compliance](skills/platform-compliance/SKILL.md) before listing.
 - **Marketplace rules change.** What `check_listing.py` ships is the machine-checkable subset; the marketplace's current official documentation wins. Pass your own JSON with `--rules` to change the criteria.
-- **Labeling AI content**: [ugc-testimonial](skills/ugc-testimonial/skill.md) produces simulated endorsements — never present them as genuine buyer reviews, and check whether your target platform requires AI-generated content to be disclosed.
+- **Labeling AI content**: [ugc-testimonial](skills/ugc-testimonial/SKILL.md) produces simulated endorsements — never present them as genuine buyer reviews, and check whether your target platform requires AI-generated content to be disclosed.
 - **Video model IDs are not hardcoded.** They differ by backend and change often, and hardcoding them would only mislead — so you specify one explicitly via `DLAZY_VIDEO_MODEL`.
 
 ---

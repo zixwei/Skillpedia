@@ -21,7 +21,7 @@ Create a premium technical exploded-view illustration of a fictional mechanical 
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `2048x2048` · `2026-09-09`
 - Prompt attribution: Curated
 - Visual QA: Required headline strings and callouts 01–10 are present and readable. Additional specifications and mechanical geometry need engineering review before real-world use.
-- Run evidence: [Sunburst sample runs](../../../docs/sunburst-samples.md).
+- Run evidence: [Sunburst sample runs](../docs/sunburst-samples.md).
 
 ### No. 114 · Rocket Cutaway Diagram
 

@@ -14,7 +14,7 @@ Arc: the white model under gallery light → lights out, the lamp strikes, the p
 
 Native moves spent: *lights out, lamp on* at 1.8–2.4 s; *the hole* for 1940; *layers by time* for the growth; *the rising level* for heights; *the sun clock* plus a projected shadow trace and a range line as the signature; *the pick-out* for the roofs; *lights up* as the bookend.
 
-Every number on screen is computed by `demo/tools/prep.py` into `demo/data/stats.json`; every claim and its source is in [`demo/FACTS.md`](demo/FACTS.md).
+Every number on screen is computed by `demo/tools/prep.py` into `demo/data/stats.json`; every claim and its source is in `demo/FACTS.md`.
 
 ## Shots
 

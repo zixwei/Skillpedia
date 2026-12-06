@@ -131,7 +131,7 @@ Use the fictional adult 26-year-old character in the reference sheet. このキ�
 ```
 
 - Visual QA: The output has 24 illustrated inventory cells, short item descriptions and character reactions. The source character cues recur, but HUXING (the company name in the reference) is used like the character name. This is a fictional UI illustration, not a working inventory or a verified item-count system.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md#second-round-six-community-candidates).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md#second-round-six-community-candidates).
 
 ### No. 171 · Fire cursor: sprite sheet to local GIF
 
@@ -154,4 +154,4 @@ gpt-image animate --sheet sheet.png --columns 4 --rows 2 --duration 160 -f curso
 ```
 
 - Visual QA: actual alpha is present; eight distinct cells show changing flames and highlights. The sword tip shifts slightly between frames. This is an animation asset study, not a pixel-registered OS cursor or an installed `.cur`/`.ani` package.
-- [Interactive frame player](../../../docs/demos/sword-player.html) · [Workflow and checks](../../../docs/creative-workflows.md).
+- [Interactive frame player](../../../docs/demos/sword-player.html) · [Workflow and checks](../docs/creative-workflows.md).

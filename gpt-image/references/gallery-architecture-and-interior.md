@@ -83,4 +83,4 @@ gpt-image --model gpt-image-2.6-flare -i docs/character-design/character-sheet.p
 ```
 
 - Visual QA: Silver hair and glasses carry through; indoor clothing, posture and room are new. Tools, repair equipment and the skyline reflect the reference setting. Shared occupancy is suggested by foreground seating and objects but is not clearly established as a two-person household.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md).

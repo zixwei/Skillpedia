@@ -67,7 +67,7 @@ Palette: cream, charcoal black, crimson red, mustard-yellow accent. Pure flat gr
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `768x1024` · `2026-09-09`
 - Prompt attribution: Curated
 - Visual QA: The title, tagline, and credit wording are readable and correct; the knife-shaped shadow points down-right rather than up into the title as requested.
-- Run evidence: [Sunburst sample runs](../../../docs/sunburst-samples.md).
+- Run evidence: [Sunburst sample runs](../docs/sunburst-samples.md).
 
 ### No. 36 · Vogue-style fashion magazine cover
 

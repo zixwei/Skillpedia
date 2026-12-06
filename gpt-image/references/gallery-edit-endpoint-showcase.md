@@ -25,7 +25,7 @@ Make it a winter evening with heavy snowfall, snow dusted on the board and piece
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `1536x1024` · `2026-09-09`
 - Prompt attribution: Author: OpenAI · Source: [OpenAI Cookbook](https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image-gen-models-prompting-guide.ipynb)
 - Visual QA: Winter effects are visible, and the visible board and piece arrangement appears preserved on visual inspection; this is not a pixel-exact preservation check.
-- Run evidence: [Sunburst sample runs](../../../docs/sunburst-samples.md).
+- Run evidence: [Sunburst sample runs](../docs/sunburst-samples.md).
 
 ### No. 102 · Tea poster → metro lightbox mockup
 

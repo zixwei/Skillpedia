@@ -7,7 +7,7 @@
 [`evals/evals.json`](evals/evals.json), an isolated Sonnet subagent generated a parser
 **with the skill** and a **no-skill control**, scored by an Opus grader against the
 eval's assertions. 1 run per cell; no live-ClickHouse ground truth (use
-[`skill-bench`](.claude/skills/skill-bench/SKILL.md) for server truth).
+`skill-bench` for server truth).
 
 ## Headline
 

@@ -68,7 +68,7 @@ dlazy gpt-image-2 \
 | ✅ 纯白/纯色底商品图 | 抠图边界最干净 |
 | ✅ 商品完整、主视角 | 出画的部分放进场景后要靠编 |
 | ✅ 光线均匀 | 原图有强方向光时，新场景的光向必须跟它一致 |
-| ❌ 已在复杂场景里 | 先用 [clothing-extraction](../clothing-extraction/skill.md) 或抠图洗成白底 |
+| ❌ 已在复杂场景里 | 先用 [clothing-extraction](../clothing-extraction/SKILL.md) 或抠图洗成白底 |
 | ❌ 半透明/反光商品无参照 | 玻璃瓶、镜面商品要靠环境反光才真实，白底图信息不足 |
 
 ---

@@ -91,7 +91,7 @@ Output: JSONL — one finding per line — `jq`-friendly.
 
 ## Self-test
 
-Run the prompts in [`../../tests/smoke-test-prompts.md`](../../tests/smoke-test-prompts.md). Arsenal-targeted prompts are tagged in the test file.
+Run the prompts in `../../tests/smoke-test-prompts.md`. Arsenal-targeted prompts are tagged in the test file.
 
 ## License
 

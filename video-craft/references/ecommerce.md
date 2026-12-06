@@ -41,7 +41,7 @@ Distinguish what the available material can show:
 - Real product photos: use the observed shape, material and details; do not infer
   unseen parts or functionality from a still. Use the source roles and framing
   method in [design-system-importer](../../design-system-importer/SKILL.md) and
-  [timeline framing](../../video-studio/references/timeline.md) when choosing a complete view or detail.
+  [timeline framing](../../video-studio-orkas-ai/references/timeline.md) when choosing a complete view or detail.
 - Use footage: select observed setup, action and result when these answer the
   buying question. For example, a sink strainer's debris capture, removal and
   cleaning can form a useful sequence if those actions are actually visible;

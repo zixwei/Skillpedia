@@ -22,7 +22,7 @@ material).
 
 Pi-hole itself ships as a Docker image (works identically on any Linux
 family with a container engine — see
-[`linux-container-engine`](../../../12-containers-and-orchestration/linux-container-engine/SKILL.md))
+`linux-container-engine`)
 or as a bare-metal installer targeted mainly at Debian/Ubuntu-family hosts
 (Raspberry Pi OS, Debian, Ubuntu); the upstream installer does not offer
 first-class RHEL-family support the way this engine's BIND/Unbound coverage
@@ -81,12 +81,12 @@ services:
 Replace `<pinned-release-tag>` with a current Pi-hole release tag before
 deploying. Avoid `latest` for long-lived DNS infrastructure so upgrades are
 deliberate and reviewable — see
-[`linux-image-hygiene`](../../../12-containers-and-orchestration/linux-image-hygiene/SKILL.md)
+`linux-image-hygiene`
 for pinning and update discipline generally.
 
 Set `PIHOLE_WEBPASSWORD` in a `.env` file next to `docker-compose.yml`, chmod
 it to `600`, and keep it out of git — see
-[`linux-secrets`](../../../02-users-access-and-secrets/linux-secrets/SKILL.md).
+[`linux-secrets`](../02-users-access-and-secrets/linux-secrets/SKILL.md).
 
 Access web admin at: `http://<pi-ip>/admin`
 
@@ -274,7 +274,7 @@ pihole -g
 For read-only, layer-by-layer diagnosis when it is unclear whether the fault
 is Pi-hole, upstream DNS, or something else in the path, follow the DNS
 layer of the OSI diagnostic workflow in
-[`linux-troubleshooting`](../../../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md).
+[`linux-troubleshooting`](../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md).
 
 ## Anti-Patterns
 
@@ -318,5 +318,5 @@ layer of the OSI diagnostic workflow in
 - [`../../linux-network-admin/references/appliance-vlan-config.md`](../../linux-network-admin/references/appliance-vlan-config.md) —
   appliance-side DHCP/VLAN config that commonly points its DNS option at a
   Pi-hole IP.
-- [`../../../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md`](../../../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md) —
+- [`../../../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md`](../09-troubleshooting-and-recovery/linux-troubleshooting/SKILL.md) —
   read-only OSI-layer diagnostic workflow for DNS-path symptoms.
