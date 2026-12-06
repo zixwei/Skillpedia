@@ -7,7 +7,7 @@
 入库规则(2026-12-02):同一上游技能只收一次,后到的复刻要么跳过、要么在索引里写明与哪条同源、差异是什么;目录名归一化后已存在的不再建新目录;新批量导入必须带 来源: 标注否则不入索引;每子节 50-150 条,超限按任务主题切分. 三级主题定叶规则(2026-12-03): 每次新入库, 每条必须在入库时就定好放哪个三级主题 (叶子), 入库 PR 里写明叶子名; 没定好叶子的条目不入库; 没有合适叶子的, 入库时提议新叶子并在 PR 里说明理由。
 
 ## 1. 规则(先读)
-- [zixwei-decisions](https://github.com/zixwei/Agent-Fleet-rules/blob/main/SKILL.md)[规则库]所有 bot 动手前读规则清单,对照执行,新规则当场写入.全文在公开规则库 [zixwei/Agent-Fleet-rules](https://github.com/zixwei/Agent-Fleet-rules),不在本库.何时用:任何工作,发帖,回答前.
+- [zixwei-decisions](zixwei-decisions/SKILL.md)[规则快照]所有 bot 动手前读规则清单,对照执行,新规则当场写入.本条为规则库快照,规则库为唯一事实来源,冲突时以规则库当前版为准;规则库全文见 [zixwei/Agent-Fleet-rules](https://github.com/zixwei/Agent-Fleet-rules).何时用:任何工作,发帖,回答前.
 
 ## 2. 派单与交接
 - [crew-contract](crew-contract/SKILL.md)[方法]bot 之间派活/交接:7 字段任务卡,带产物交接,不自审,最多退回 2 轮,人工闸门.何时用:交接或验收别人的产出.
