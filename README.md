@@ -1,4 +1,4 @@
-# Agent-Fleet-skills
+# Skillpedia
 
 Agent-Fleet公开技能库:只放技能内容,不含任何记忆,不含舰队规则.
 
