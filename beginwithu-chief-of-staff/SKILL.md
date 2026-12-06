@@ -1,5 +1,5 @@
 ---
-name: chief-of-staff
+name: beginwithu-chief-of-staff
 description: "Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. Loads company context, synthesizes the answers and tracks decisions."
 license: MIT
 metadata:

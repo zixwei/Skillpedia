@@ -1,5 +1,5 @@
 ---
-name: senior-backend
+name: beginwithu-senior-backend
 description: "Build and fix backend services: REST or GraphQL APIs, auth, microservices, PostgreSQL queries, migrations and load tests. Use whenever the user's API is slow or broken, needs login or auth added, a schema change, or a new endpoint or service scaffolded."
 ---
 

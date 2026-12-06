@@ -1,5 +1,5 @@
 ---
-name: ponytail-audit
+name: senjuwoo-ponytail-audit
 description: "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first."
 homepage: https://github.com/DietrichGebert/ponytail
 license: MIT

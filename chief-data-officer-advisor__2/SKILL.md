@@ -1,5 +1,5 @@
 ---
-name: "chief-data-officer-advisor"
+name: chief-data-officer-advisor__2
 description: "Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a raise or M&A, or data hiring order. Runs ai_training_data_audit.py, data_product_strategy_picker.py and data_asset_valuator.py."
 license: MIT
 metadata:

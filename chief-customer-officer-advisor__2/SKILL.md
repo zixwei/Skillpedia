@@ -1,5 +1,5 @@
 ---
-name: "chief-customer-officer-advisor"
+name: chief-customer-officer-advisor__2
 description: "Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs named CSMs). Runs retention_decomposition_analyzer.py, customer_segmentation_designer.py and cs_coverage_calculator.py."
 license: MIT
 metadata:

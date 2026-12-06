@@ -1,5 +1,5 @@
 ---
-name: "arquiteto-de-empresa"
+name: arquiteto-de-empresa__2
 description: "Use when a founder wants to document or design a whole company as version-controlled markdown (company as code, a company wiki agents can read, an OKF bundle). Runs a 12-phase interview, scaffolds with scaffold_bundle.py and checks it with okf_linter.py."
 license: MIT
 metadata:

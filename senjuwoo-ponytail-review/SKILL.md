@@ -1,5 +1,5 @@
 ---
-name: ponytail-review
+name: senjuwoo-ponytail-review
 description: "Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it."
 homepage: https://github.com/DietrichGebert/ponytail
 license: MIT

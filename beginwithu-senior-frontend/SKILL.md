@@ -1,5 +1,5 @@
 ---
-name: senior-frontend
+name: beginwithu-senior-frontend
 description: "Build and review React, Next.js, TypeScript or Tailwind frontends: components, scaffolding, performance and bundle size. Use whenever the user wants a new component or app, a page feels slow, the bundle is too big, or asks for a frontend code review."
 ---
 

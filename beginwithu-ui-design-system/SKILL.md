@@ -1,5 +1,5 @@
 ---
-name: ui-design-system
+name: beginwithu-ui-design-system
 description: "Use when building a design system: tokens, component docs, responsive scales or developer handoff. Generates tokens with design_token_generator.py."
 ---
 

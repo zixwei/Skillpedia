@@ -1,5 +1,5 @@
 ---
-name: senior-architect
+name: beginwithu-senior-architect
 description: "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Load whenever the user asks should we split, which database, will it scale, or wants an ADR."
 ---
 
