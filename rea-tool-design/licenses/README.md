@@ -2,7 +2,7 @@
 
 Start with [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) for the distinction
 between distributed material and separately obtained tools. These files retain
-upstream texts; they do not change [REA's MIT license](../LICENSE).
+upstream texts; they do not change REA's MIT license.
 
 | Files                                                  | Provenance and scope                                                                                                                                                                                                                                                                                                     |
 | ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -22,9 +22,9 @@ upstream texts; they do not change [REA's MIT license](../LICENSE).
 | `upstream-sources.json`                                | Source URLs and SHA-256 digests for the new unchanged reference and supplemental texts. These digests identify the preserved local texts.                                                                                                                                                                                |
 
 Additional preserved originals live at
-[evmole/LICENSE](../third_party/evmole/LICENSE),
+evmole/LICENSE,
 [pwndbg/LICENSE.md](../third_party/pwndbg/LICENSE.md), and
-[the website dinosaur notice](../website/public/assets/licenses/dinosaur.txt).
+the website dinosaur notice.
 
 ## Collection scope and maintenance
 

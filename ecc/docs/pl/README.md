@@ -2,7 +2,6 @@
 
 # ECC
 
-![ECC — system operacyjny dla pracy agentowej, natywny dla środowisk agentów](../../assets/hero.png)
 
 > Tłumaczenie obejmuje przewodnik startowy i najważniejsze powierzchnie ECC. Źródło angielskie:
 > commit `8321021c54d670126ce3b2969d5deb880b4b0c2a` z gałęzi `main`.

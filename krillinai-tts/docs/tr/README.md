@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   İçerik üreticileri için açık kaynaklı yapay zekâ çalışma alanı ve Skills
@@ -27,7 +26,6 @@
 
 </div>
 
-![OpenCreator Agent çalışma alanı](../images/opencreator-home-en.png)
 
 ## Proje Özeti
 
@@ -61,7 +59,6 @@ Mevcut sürüm on içerik üretim aracı içerir. Kullanılabilir modeller ve se
 
 Dashboard'u açarak makale, Xiaohongshu gönderisi ve kısa video senaryosu yazın; çöp adam animasyonu oluşturun; video çevirin veya indirin; küçük resim, görsel ve video üretin; Text to Speech ile seslendirme yapın.
 
-![OpenCreator içerik üretim paneli](../images/product/opencreator-dashboard-en.png)
 
 > Yeni içerik üretim araçları sürekli eklenmektedir.
 
@@ -98,7 +95,6 @@ Koleksiyon, OpenCreator ve bağımsız üreticiler tarafından hazırlanan şabl
 
 Bir şablonu açarak örnek sonucu, istemi, ayarları, etiketleri, yazarı ve özgün kaynağı inceleyin. Kendi çalışmanızı başlatmak için **Use this template** seçeneğini kullanın, ardından girdileri çalışmanıza göre ayarlayın.
 
-![Örnek sonuç, ayarlar ve istem içeren görsel üretim şablonu ayrıntıları](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -124,7 +120,6 @@ OpenCreator, sabit araçlarla sınırlı kalmadan `SKILL.md` ile tanımlanan yer
 
 Görevleri doğal dille anlatın, gerektiğinde ayrıntılı kontrol için görsel araçlara geçin.
 
-![OpenCreator görüşmesi ve görsel çalışma alanı birlikte çalışır](../images/examples/opencreator-auto-clips-en.png)
 
 ### Ayrıntılı çalışma alanı kontrolleri
 
@@ -152,16 +147,16 @@ Gösterilen sağlayıcılar örnektir; gerçek kullanılabilirlik kimlik bilgile
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -171,10 +166,10 @@ Gösterilen sağlayıcılar örnektir; gerçek kullanılabilirlik kimlik bilgile
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -182,9 +177,9 @@ Gösterilen sağlayıcılar örnektir; gerçek kullanılabilirlik kimlik bilgile
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -192,8 +187,8 @@ Gösterilen sağlayıcılar örnektir; gerçek kullanılabilirlik kimlik bilgile
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -211,7 +206,6 @@ Aşağıdaki herkese açık örnekler, OpenCreator hâlâ KrillinAI adıyla bili
 
 Proje, aşağıdaki altyazı dosyasını 46 dakikalık yerel bir videodan tek çalıştırmada, elle altyazı düzeltmesi yapmadan oluşturdu. Yayımlanan sonuç; tam kapsam, üst üste binmeyen satırlar, doğal bölümlendirme ve yüksek kaliteli çeviri sunar.
 
-![OpenCreator altyazı hizalama örneği](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -245,7 +239,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Yerleşik altyazı düzenleyici; özgün ve çevrilmiş metinleri yan yana düzenleme, eşzamanlı video önizleme, oynatmayla bağlantılı dalga formu ve zaman çizelgesi ve özelleştirilebilir altyazı stilleri sunar.
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### Video İndirme
 
@@ -255,38 +248,34 @@ Desteklenen video kaynakları:
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 Kullanılabilirlik videoya ve bölgeye göre değişir; bazı kaynaklar platform çerezleri gerektirebilir.
 
-![OpenCreator Video Downloader format seçimi](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### Video Üretimi
 
 Seedance ile metin istemi veya referans görselden video üretin; model, en-boy oranı, çözünürlük ve süreyi ayarlayın, ardından her sürümü önizleyin, yeniden üretin veya indirin.
 
-![Seedance ile OpenCreator video üretimi](../images/examples/video-generation-seedance-en.png)
 
 ### Çöp Adam Animasyonu
 
 OpenCreator, bu özgün karakter koleksiyonunu [Stickman on Behance](https://www.behance.net/gallery/254715463/Stickman) eserinin yaratıcısı [Harbor Hsia](https://www.behance.net/xiaheyuan1) ile birlikte geliştirdi. Yerleşik karakter kadrosu, animasyon iş akışı boyunca karakter kimliklerini tutarlı tutar.
 
-![Sanatçılarla birlikte geliştirilen OpenCreator çöp adam karakterleri](../images/examples/stick-figure-characters.webp)
 
 Metin veya YouTube içeriğini; senaryo incelemesi, anlatım, zamanlama, storyboard görselleri, altyazılar, render ve indirilebilir video çıktısı içeren yönlendirmeli bir iş akışıyla eksiksiz animasyona dönüştürün.
 
-![OpenCreator çöp adam animasyonu örnek karesi](../images/examples/stick-figure-animation-frame.jpg)
 
 ## Hızlı Başlangıç
 
@@ -296,7 +285,6 @@ Metin veya YouTube içeriğini; senaryo incelemesi, anlatım, zamanlama, storybo
 
 İlk açılışta Desktop yerel Runtime'ı başlatır, varsayılan projeyi hazırlar ve yerel Codex yapılandırmanızı denetler. Kullanılabilir bir oturum veya API anahtarı ve model ayarları bulursa bunları yeniden kullanmak için **Use local Codex and continue** seçeneğini onaylayın. Aynı başlangıç akışında başka bir sağlayıcı da yapılandırabilirsiniz:
 
-![OpenCreator Desktop ilk açılış model sağlayıcısı kurulumu](../images/product/opencreator-codex-setup.png)
 
 Kurulumdan sonra görevi başlatmak için giriş alanına isteğinizi yazın. Sorun yaşarsanız [kullanıcı kılavuzu ve sorun giderme](../opencreator-user-guide-and-troubleshooting.md) belgesine bakın.
 
@@ -462,7 +450,6 @@ OpenCreator/
 
 Kullanılan model, transkripsiyon, ses ve görsel sağlayıcılarını **Settings → AI Services** bölümünden yapılandırın. Seçilen sağlayıcıya göre Base URL, API Key, model, proxy veya sağlayıcıya özel kimlik bilgileri istenir.
 
-![OpenCreator AI Services ayarları](../images/product/opencreator-ai-services-en.png)
 
 Kimlik bilgileri yerel Runtime'ın sistem kimlik bilgisi deposunda saklanır ve depoya kesinlikle commit edilmemelidir. Edge TTS gibi bazı yerel veya sistem tabanlı sağlayıcılar API anahtarı gerektirmez.
 
@@ -476,7 +463,6 @@ Abonelik planları OpenCreator içinde seçilir. Satın alma Stripe Checkout'u, 
 
 **Settings → Third-party Components** bölümünden kullanılan yt-dlp nightly sürümünü, OpenCreator ile paketlenmiş sürümü, kaynağını ve en yeni sürümü inceleyin. OpenCreator yedi günde bir güncelleme kontrolü yapar ancak otomatik kurulum yapmaz. Güncellemeler açık kullanıcı eylemi gerektirir; indirme, doğrulama veya kurulum başarısız olursa çalışan sürüm korunur.
 
-![OpenCreator üçüncü taraf bileşen ayarları](../images/product/opencreator-third-party-components-en.png)
 
 ### Runtime Ortam Değişkenleri
 
@@ -564,7 +550,6 @@ Kök `README.md` dosyası kanonik İngilizce belgedir. Bakımı yapılan çeviri
 
 <p>GitHub'da OpenCreator'a <strong>en az 109 ülke ve bölgeden</strong> kullanıcı yıldız vermiştir.</p>
 
-<img src="../images/star-coverage-map.svg" alt="OpenCreator GitHub yıldızlarının geldiği ülke ve bölgeleri gösteren dünya haritası" width="760" />
 
 ### Ekip
 
@@ -572,10 +557,10 @@ Her ekip üyesi kendi alanından, standartlarından, katkı incelemelerinden ve 
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />Kod ve hata düzeltmeleri</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Tasarım ve varlıklar</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills ve belgeler</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Kurumsal dağıtım</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />Kod ve hata düzeltmeleri</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Tasarım ve varlıklar</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills ve belgeler</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Kurumsal dağıtım</td>
   </tr>
 </table>
 
@@ -584,29 +569,6 @@ Her ekip üyesi kendi alanından, standartlarından, katkı incelemelerinden ve 
 Kod, belge, geri bildirim, issue, Skills, çizimler ve fikirleriyle katkı sağlayan herkese teşekkürler. Bu README listesi, GitHub'ın otomatik oluşturduğu Contributors grafiğinden bağımsız olarak yönetilir.
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### Katkı Sağlama
@@ -617,7 +579,7 @@ Katkılar şu alanlarda memnuniyetle karşılanır:
 | --- | --- | --- | --- |
 | Kod | Hata düzeltmeleri, üretim iş akışları ve ortak özellikler | `apps/web/`, `apps/daemon/` | Test içeren tek odaklı PR |
 | Skills | Yeniden kullanılabilir Agent iş akışları | [skills/](../../skills/) | `SKILL.md` ve isteğe bağlı referanslar içeren tek klasör → [rehber](../contributing/skills-contributing.md) |
-| Üretim şablonları | Görsel, video veya kapak şablonları | [template/](../../template/) | `template.json` ve varlıkları içeren klasör → [rehber](../contributing/templates-contributing.md) |
+| Üretim şablonları | Görsel, video veya kapak şablonları | template/ | `template.json` ve varlıkları içeren klasör → [rehber](../contributing/templates-contributing.md) |
 | Görsel ve tasarım | Özgün çizimler, ikonlar veya UI tasarımları | Kararlaştırılan varlık konumu | Önizleme, kaynak dosya ve lisans içeren PR |
 | Üçüncü taraf servisleri | AI veya medya sağlayıcısı desteği | İlgili Web veya Daemon modülü | Hata yönetimi, kimlik bilgisi güvenliği ve testler |
 | Belgeler ve çeviriler | Belge geliştirmeleri veya yeni yerel ayarlar | `README.md`, `docs/`, `docs/<locale>/` | Tek PR |

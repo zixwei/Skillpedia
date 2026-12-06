@@ -1,6 +1,6 @@
 # JustGoal: controlled harness evaluation and kernel acceptance
 
-Status: source-derived candidate. The [source record](justgoal-source.json)
+Status: source-derived candidate. The source record
 owns the pinned repository, paired paper, selected file identities, read regions
 and license dispositions. Benchmark outcomes below are author-reported. Native
 execution, numerical correctness and performance were not run locally; agent

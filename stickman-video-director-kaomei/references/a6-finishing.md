@@ -24,7 +24,7 @@ For the approved **720×1280 / 24fps** vertical layout (scale for other resoluti
 
 ## Reusable local finishing
 
-Use [a6_finish.py](../scripts/a6_finish.py) for deterministic title/caption packaging of an **already edited clean picture** plus its **approved synchronized final audio mix**. The Agent prepares the montage/mix and corrected alignment first; this tool does not generate clips, synthesize speech, choose semantic breaks, add SFX or read a private Flow URL. Do not claim this helper alone is the entire two-provider workflow.
+Use a6_finish.py for deterministic title/caption packaging of an **already edited clean picture** plus its **approved synchronized final audio mix**. The Agent prepares the montage/mix and corrected alignment first; this tool does not generate clips, synthesize speech, choose semantic breaks, add SFX or read a private Flow URL. Do not claim this helper alone is the entire two-provider workflow.
 
 Requirements: Python 3 with Pillow, FFmpeg/FFprobe, and Impact plus DIN Condensed Bold (or an explicitly approved close substitute passed by path). Do not install dependencies or substitute a different look silently. No external generation calls are made by this renderer.
 

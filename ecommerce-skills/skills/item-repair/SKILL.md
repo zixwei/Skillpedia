@@ -15,7 +15,6 @@ description: 商品精修、去褶皱。随手拍的商品图 → 可直接上�
 
 | 输入：原商品图 |
 | --- |
-| <img src="../../docs/item-repair/source-flatlay.jpg" width="280"> |
 | `source-flatlay.jpg` — 军绿麻花针织毛衣平铺图（袖身有随机褶皱、左右不完全对称），800×800 |
 
 实际执行的命令（平铺图精修 + 材质增强）：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/item-repair/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024，60 credits。随机褶皱被压平、肩线方正、两只袖子长度与角度对齐、下摆罗纹平整、光照均匀无高光斑；麻花与菱形织法、军绿色、罗纹结构与右袖织标保留且比原图更清晰，背景提纯为白底带柔和接地投影。
 

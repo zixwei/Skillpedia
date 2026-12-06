@@ -18,7 +18,7 @@ For other engines, identify the documented importer for that title and version. 
 
 ### Run local tools from a filesystem-capable host
 
-Use Python 3.11+ and the [host adapter](../scripts/game_model_tools.py) in the installed `openmotion-game` Skill or source checkout. The commands below assume the Skill directory is the working directory. Use trusted local installations of the indicated versions. The adapter checks the upstream entry script or release executable against its pinned SHA-256 before launching it. Check out Python sources with their original LF endings, including on Windows. Supply a specific, authorized project, fixture or pack. Keep output in a new directory outside the input, under an existing parent. Inspect the exit status, output manifest and emitted files before reporting delivery.
+Use Python 3.11+ and the host adapter in the installed `openmotion-game` Skill or source checkout. The commands below assume the Skill directory is the working directory. Use trusted local installations of the indicated versions. The adapter checks the upstream entry script or release executable against its pinned SHA-256 before launching it. Check out Python sources with their original LF endings, including on Windows. Supply a specific, authorized project, fixture or pack. Keep output in a new directory outside the input, under an existing parent. Inspect the exit status, output manifest and emitted files before reporting delivery.
 
 | Tool | Set up the host |
 | --- | --- |

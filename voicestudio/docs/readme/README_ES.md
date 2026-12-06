@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="Insignia de Trendshift que muestra dónde se ubica VoiceStudio entre los repositorios de tendencias" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>Patrocinadores estratégicos</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>Patrocinadores estratégicos</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>Patrocinador especial</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="Un recorrido por la aplicación: clonación de voz, diseño de voz, doblaje y gestión de modelos" width="100%" />
     </picture>
-  </a><br />
-  <sub>Espacio de trabajo de demostración · Tema oscuro predeterminado · <a href="../../docs/media/electron/voicestudio.mp4">Mira el recorrido en HD</a></sub>
+  <br />
+  <sub>Espacio de trabajo de demostración · Tema oscuro predeterminado · Mira el recorrido en HD</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="Espacio de trabajo de clonación de voz con la voz de demostración incluida" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">Clonación de voz</a></strong><br />
 Convierta una grabación de referencia limpia en un discurso con una voz familiar.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="Espacio de trabajo de doblaje de vídeo" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">Doblaje de vídeo</a></strong><br />
 Traduce y dobla videos con voz sincronizada con el original.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="Describir una voz en el espacio de trabajo de diseño de voz." width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">Diseño de voz</a></strong><br />
 Describe una voz con palabras y generala.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="Instalar y administrar modelos de voz locales" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">Modelos locales</a></strong><br />
 Elige tus motores y descarga solo los modelos que necesitas.
     </td>
@@ -95,8 +93,8 @@ Elige tus motores y descarga solo los modelos que necesitas.
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="Descripción general del espacio de trabajo" width="100%" /></a><br /><strong>Descripción general del espacio de trabajo</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="Paquetes de modelos" width="100%" /></a><br /><strong>Paquetes de modelos</strong></td>
+    <td width="50%"><br /><strong>Descripción general del espacio de trabajo</strong></td>
+    <td width="50%"><br /><strong>Paquetes de modelos</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@ Elige tus motores y descarga solo los modelos que necesitas.
 
 Comience con **VoiceStudio** (predeterminado, impulsado por k2-fsa/ OmniVoice), o elija entre docenas de otros motores en Model Manager. Consulte el [catálogo de características y motores](../../docs/feature-catalog.md).
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro y Cloud
 
@@ -117,7 +115,7 @@ Todo lo anterior es gratis, se ejecuta en tu propio hardware y no necesita cuent
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       Para trabajo pagado para clientes en más de un equipo.
       <ul>
         <li>Una licencia comercial para el código de VoiceStudio en tu trabajo con clientes, enviada por correo</li>
@@ -129,7 +127,7 @@ Todo lo anterior es gratis, se ejecuta en tu propio hardware y no necesita cuent
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Ver planes de Pro →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       Una API alojada de voz y doblaje, próximamente. No necesitas GPU.
       <ul>
         <li>Voz, diseño de voces y clonación de voz con consentimiento</li>
@@ -154,7 +152,7 @@ Los motores GGUF nativos también admiten aceleración Vulkan específica de cad
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · instalador</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · instalador</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ La interfaz de usuario de la aplicación se ejecuta en Intel; conéctelo a un ba
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 La [configuración experimental de Windows ROCm](../../docs/install/windows-rocm.md) admite determinadas GPU RDNA 2 RX 6000 con objetivos `gfx1030`, `gfx1031` o `gfx1032`; la RX 6500 XT (`gfx1034`) queda excluida. La compilación de CTranslate2 con versión fijada por separado incluye kernels nativos `gfx1031` para transcribir en la RX 6700 XT; la configuración comprueba su ejecución real en la GPU. Las pruebas de la RX 6700 XT también cubren la generación de voz nativa con Torch y PyTorch Whisper. En ROCm 10, faster-whisper usa un proceso de inferencia separado para seleccionar la CPU o recurrir a ella con seguridad. Otras tarjetas y cargas de trabajo conservan los límites de validación de la guía. Los perfiles de rendimiento validan los cambios de motor en un proceso secundario sin conexión antes de guardarlos, manteniendo la alternativa si falla un entorno instalado.
 
@@ -235,7 +233,7 @@ Interfaz de usuario de la aplicación nativa; El backend de Python x64 se ejecut
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ Abra http://localhost:3900 y utilice la clave API impresa a continuación.
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · Repositorio F-Droid</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · Repositorio F-Droid</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · descarga lateral</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA · descarga lateral</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ Habilidades para agentes: `npx skills add debpalash/VoiceStudio` (**voicestudio*
 VoiceStudio es gratuito y no depende de una nube de pago. Los patrocinadores hacen posibles las nuevas versiones: financian el tiempo de los mantenedores, el hardware de prueba, la firma de código y la infraestructura de publicación.
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 Para consultas sobre patrocinio, comuníquese con [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh).
@@ -576,4 +574,4 @@ Gracias a todos los que envían códigos, informes, traducciones e ideas. [Todos
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

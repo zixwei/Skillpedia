@@ -10,7 +10,7 @@ OpenMotion cloud deployments provide opt-in Web error monitoring and browser per
   - When `SENTRY_WEB_DSN` is unset, `api` injects no bootstrap script into Studio HTML and `@openmotion/observability/browser` never dynamically imports `@sentry/react` (zero extra JS downloaded, zero outbound requests).
 - **Pure OSI dependency tree**:
   - Only `@sentry/react` (MIT) is in root `devDependencies` (never installed into `prod-base` Node containers via `npm ci --omit=dev`).
-  - Deterministic Debug ID injection is implemented directly in [`packages/observability/vite.ts`](../packages/observability/vite.ts) with zero external build-plugin dependencies; SourceMap upload is performed externally in release CI via `sentry-cli` so no non-OSI CLI package enters `package-lock.json`.
+  - Deterministic Debug ID injection is implemented directly in `packages/observability/vite.ts` with zero external build-plugin dependencies; SourceMap upload is performed externally in release CI via `sentry-cli` so no non-OSI CLI package enters `package-lock.json`.
 - **Privacy & preview isolation**:
   - Sentry v11 automatic PII collection (`userInfo`, `cookies`, `httpHeaders`, `httpBodies`, `urlQueryParams`) is explicitly disabled.
   - Only opaque IDs (`user.id`, `workspace_id`, `project_id`) are attached — never emails, display names, or session cookies.
@@ -37,7 +37,7 @@ OpenMotion cloud deployments provide opt-in Web error monitoring and browser per
 
 ## 3. Runtime Configuration (Web Reporting)
 
-Studio is built once into a container image and configured at runtime via environment variables on the `api` service (never baked as `VITE_*` variables). All keys are validated by [`src/infra/config.ts`](../src/infra/config.ts):
+Studio is built once into a container image and configured at runtime via environment variables on the `api` service (never baked as `VITE_*` variables). All keys are validated by `src/infra/config.ts`:
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ docker compose -f deploy/docker-compose.yml up -d
 
 ### Cloud Kubernetes (`deploy/k8s/`)
 
-Set the values in [`deploy/k8s/configmap.yaml`](../deploy/k8s/configmap.yaml) (already mapped onto `openmotion-api` with `optional: true` in [`deploy/k8s/api-deployment.yaml`](../deploy/k8s/api-deployment.yaml)):
+Set the values in `deploy/k8s/configmap.yaml` (already mapped onto `openmotion-api` with `optional: true` in `deploy/k8s/api-deployment.yaml`):
 
 ```yaml
   SENTRY_WEB_DSN: "https://<public-key>@<sentry-host>/<project-id>"
@@ -84,7 +84,7 @@ Set the values in [`deploy/k8s/configmap.yaml`](../deploy/k8s/configmap.yaml) (a
 
 Production containers never ship `.map` files (`deploy/Dockerfile` strips `*.map` from `prod-base`, and `src/entrypoints/api.ts` returns `404` for `*.map` whenever `NODE_ENV=production`).
 
-When built with `STUDIO_SOURCEMAP=hidden` (or `SENTRY_DEBUG_IDS=true`), [`packages/observability/vite.ts`](../packages/observability/vite.ts) emits hidden `.js.map` files without `//# sourceMappingURL=` comments and appends deterministic TC39/Sentry Debug IDs to both `.js` chunks and `.js.map` files. Because Debug IDs are deterministic from chunk content, the `api` image and exported sourcemaps share identical Debug IDs.
+When built with `STUDIO_SOURCEMAP=hidden` (or `SENTRY_DEBUG_IDS=true`), `packages/observability/vite.ts` emits hidden `.js.map` files without `//# sourceMappingURL=` comments and appends deterministic TC39/Sentry Debug IDs to both `.js` chunks and `.js.map` files. Because Debug IDs are deterministic from chunk content, the `api` image and exported sourcemaps share identical Debug IDs.
 
 ### Option A: Docker Multi-Target Release Build (Recommended for Cloud CI)
 
@@ -195,13 +195,13 @@ find studio/build -type f -name '*.map' -delete
 
 ## 7. Desktop Shell Reporting
 
-The Electron shell reports main-process errors, renderer process exits and native crashes on its own, because the Studio page and its Web reporting are unavailable exactly when the shell fails to load it. The reporter lives in [`desktop/src/sentry.ts`](../desktop/src/sentry.ts) and has no SDK dependency.
+The Electron shell reports main-process errors, renderer process exits and native crashes on its own, because the Studio page and its Web reporting are unavailable exactly when the shell fails to load it. The reporter lives in `desktop/src/sentry.ts` and has no SDK dependency.
 
 - **Separate project**: use an **Electron** Sentry project distinct from the Web project. Events carry `release` (`openmotion-desktop@<version>`), `environment` (`production` for the `stable` channel, otherwise the channel name), `user.id` (the random per-install UUID while sharing is enabled), standard `contexts` (`os`, `runtime` Electron, `node`, `chrome`, `device`, `app`), bounded main-process `breadcrumbs` (max 50), and the `host_kind`, `release_channel`, `host_platform`, `host_arch` and `shell_version` tags.
 - **Native crashes (all processes)**: `crashReporter.start` passes Sentry-formatted minidump annotations via `globalExtra` (`sentry[release]`, `sentry[environment]`, `sentry[user][id]`, `sentry[tags][*]`, `sentry[contexts][*]`) so main, renderer, GPU and utility process minidumps all carry release, environment, user and runtime metadata.
 - **Shell performance transactions**: cold startup (`desktop.startup` with `electron.ready`, `window.create`, `studio.dom_ready`, `studio.did_finish_load`, `studio.load` spans and `app_cold_start` measurement) as well as `desktop.auth.handoff`, `desktop.updater.*` and `desktop.signed_config.refresh` are sent as Sentry `transaction` envelopes (subject to the same opt-out, rate limit and offline outbox).
 - **SourceMaps & Debug IDs**: `desktop/scripts/build.mjs` builds `dist/main.mjs` and `dist/preload.cjs` with `sourcemap: 'external'` and embeds deterministic TC39/Sentry Debug IDs into both the bundles and `.map` files. `electron-builder.yml` excludes `dist/**/*.map` from shipped archives, `sentry.ts` normalizes bundled stack frames to `app:///dist/...` with `debug_meta.images`, and `desktop-release.yml` uploads the maps via `sentry-cli sourcemaps upload` when `SENTRY_AUTH_TOKEN`, `SENTRY_ORG` and `SENTRY_DESKTOP_PROJECT` are configured.
-- **Build-time DSN**: [`desktop/scripts/build.mjs`](../desktop/scripts/build.mjs) validates `SENTRY_DESKTOP_DSN` and embeds it into `dist/main.mjs`. The preload bundle and renderer windows never receive it. Without the variable the shell builds with reporting off.
+- **Build-time DSN**: `desktop/scripts/build.mjs` validates `SENTRY_DESKTOP_DSN` and embeds it into `dist/main.mjs`. The preload bundle and renderer windows never receive it. Without the variable the shell builds with reporting off.
 - **Release gate**: `desktop-release.yml` passes the `SENTRY_DESKTOP_DSN` repository secret and sets `OPENMOTION_DESKTOP_REQUIRE_SENTRY_DSN=1`, so a release build fails instead of shipping without reporting when the secret is missing or malformed.
 - **Runtime override**: `SENTRY_DESKTOP_DSN` in the process environment takes precedence over the embedded value, for local development and ingest mocks.
 - **User control**: reporting follows the same **Share usage data** preference as desktop telemetry. The shell persists it and applies it before Studio loads, so a startup failure never reports for a user who turned sharing off; changing it mid-session also switches native crash dump upload. `DO_NOT_TRACK=1` and `OPENMOTION_TELEMETRY=0` disable reporting regardless of the preference.

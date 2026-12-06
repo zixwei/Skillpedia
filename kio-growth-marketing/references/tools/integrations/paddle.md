@@ -8,7 +8,7 @@ SaaS billing and payments platform with built-in tax compliance, acting as merch
 |-------------|-----------|-------|
 | API | ✓ | REST API for products, prices, subscriptions, transactions |
 | MCP | - | Not available |
-| CLI | ✓ | [paddle.js](../../../scripts/clis/paddle.js) |
+| CLI | ✓ | paddle.js |
 | SDK | ✓ | Node.js, Python, PHP, Go |
 
 ## Authentication

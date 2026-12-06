@@ -1,6 +1,5 @@
 # Rough Animation Pet Sketch Storyboard Style
 
-![Rough Animation Pet Sketch Storyboard Style preview](../../styles/rough-animation-pet-sketch-storyboard-style/preview-16x9.jpg)
 
 A loose animation development sketch style for comic pet scenes, built from warm beige paper, red-brown construction lines, scratchy dark burgundy contours, semi-transparent color wash, simple room props, and exaggerated animal expressions.
 

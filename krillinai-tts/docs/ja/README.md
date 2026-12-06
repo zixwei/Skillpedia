@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   クリエイターのためのオープンソース AI ワークスペース & Skills
@@ -27,7 +26,6 @@
 
 </div>
 
-![OpenCreator Agent ワークスペース](../images/opencreator-home-en.png)
 
 ## プロジェクト概要
 
@@ -72,7 +70,6 @@ Web が唯一のフロントエンド実装です。Desktop は同じ Web ビル
 
 Dashboard から、動画翻訳やダウンロード、サムネイル・画像生成、Text to Speechによるナレーション制作、Seedance による動画生成を開始できます。
 
-![OpenCreator 制作 Dashboard](../images/product/opencreator-dashboard-en.png)
 
 > 制作ツールは今後も順次追加されます。
 
@@ -118,7 +115,6 @@ Dashboard から、動画翻訳やダウンロード、サムネイル・画像�
 
 テンプレートを開くと、制作例に加えてプロンプト、設定、タグ、作者、元の公開元を確認できます。**このテンプレートを使用** を選んで制作を始め、必要に応じて入力を調整できます。
 
-![制作例・設定・プロンプトを含む画像制作テンプレートの詳細](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -172,16 +168,16 @@ OpenCreator は `SKILL.md` で定義されたローカルの Codex Skills に対
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -191,10 +187,10 @@ OpenCreator は `SKILL.md` で定義されたローカルの Codex Skills に対
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -202,9 +198,9 @@ OpenCreator は `SKILL.md` で定義されたローカルの Codex Skills に対
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -212,8 +208,8 @@ OpenCreator は `SKILL.md` で定義されたローカルの Codex Skills に対
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -231,7 +227,6 @@ OpenCreator は `SKILL.md` で定義されたローカルの Codex Skills に対
 
 このプロジェクトでは、46分のローカル動画から、字幕を手作業で調整することなく1回の実行で以下の字幕ファイルを生成しました。公開結果では、字幕の欠落や重複がなく、自然な文分割と高品質な翻訳を実現しています。
 
-![OpenCreator 字幕位置合わせの例](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -265,7 +260,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 内蔵の字幕エディターでは、原文と訳文を並べて編集し、動画を同期プレビューできます。再生と連動する波形・タイムラインや、カスタマイズ可能な字幕スタイルにも対応しています。
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### 動画ダウンロード
 
@@ -275,38 +269,34 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="抖音" width="24" height="24" /><br /><small><small>抖音</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="小紅書" width="24" height="24" /><br /><small><small>小紅書</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>抖音</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>小紅書</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 利用できるかどうかは動画や地域によって異なり、一部のサイトでは Cookie が必要な場合があります。OpenCreator はブラウザーの Cookie を自動で読み込みません。
 
-![OpenCreator 動画ダウンロードの形式選択](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### 動画生成
 
 Seedance を使用して、テキストプロンプトまたは参照画像から AI 動画を生成します。モデル、アスペクト比、解像度、長さを設定し、プロジェクトワークスペースで各バージョンのプレビュー、再生成、ダウンロードを行えます。
 
-![OpenCreator の Seedance 動画生成](../images/examples/video-generation-seedance-en.png)
 
 ### スティックフィギュアアニメーション
 
 OpenCreator は、[Stickman on Behance](https://www.behance.net/gallery/254715463/Stickman) の作者であるアーティスト [Harbor Hsia](https://www.behance.net/xiaheyuan1) と共同で、このオリジナルキャラクターコレクションを開発しました。内蔵のキャラクターにより、アニメーション制作を通じて一貫した人物像を保てます。
 
-![アーティストと共同開発した OpenCreator のスティックフィギュアキャラクター](../images/examples/stick-figure-characters.webp)
 
 テキストや YouTube コンテンツから、脚本の確認、ナレーション、タイミング調整、絵コンテ、字幕、レンダリングを経て、ダウンロードできるアニメーションを制作します。
 
-![OpenCreator スティックフィギュアアニメーションのサンプルフレーム](../images/examples/stick-figure-animation-frame.jpg)
 
 ## クイックスタート
 
@@ -316,7 +306,6 @@ OpenCreator は、[Stickman on Behance](https://www.behance.net/gallery/25471546
 
 初回起動時にローカル Runtime が起動し、デフォルトプロジェクトを準備して、ローカルの Codex 設定を確認します。利用可能なログイン情報または API キーとモデル設定が見つかった場合は、**ローカル Codex を使用して続行**を選んで引き継げます。同じ初期設定画面で別のモデルプロバイダーを設定することもできます。
 
-![OpenCreator Desktop の初回起動時のモデルプロバイダー設定](../images/product/opencreator-codex-setup.png)
 
 設定後、入力欄からタスクを開始できます。問題がある場合は[ユーザーガイド](../opencreator-user-guide-and-troubleshooting.md)を参照してください。
 
@@ -481,7 +470,6 @@ OpenCreator/
 
 **Settings → AI Services** を開き、現在のワークスペースで使用するモデル、文字起こし、音声、画像プロバイダーを設定します。今後追加予定の制作ツールに備えて、追加のサービスカテゴリが表示される場合があります。各カテゴリには、選択したプロバイダーに必要な Base URL、API Key、モデル、プロキシ、プロバイダー固有の認証情報だけが表示されます。
 
-![OpenCreator AI Services API Key 設定](../images/product/opencreator-ai-services-en.png)
 
 認証情報はローカル Runtime のシステム認証情報ストレージに保存され、リポジトリへコミットしてはいけません。Edge TTS など、一部のローカルまたはシステムベースのプロバイダーでは API Key は不要です。
 
@@ -489,7 +477,6 @@ OpenCreator/
 
 **設定 → サードパーティコンポーネント** を開くと、現在使用中の yt-dlp nightly バージョン、OpenCreator に同梱されたバージョン、その取得元、利用可能な最新版を確認できます。OpenCreator は7日ごとに更新を確認しますが、自動インストールは行いません。更新には明示的なユーザー操作が必要で、ダウンロード、検証、インストールに失敗した場合も現在動作しているバージョンを継続して使用できます。
 
-![OpenCreator のサードパーティコンポーネント設定](../images/product/opencreator-third-party-components-en.png)
 ### Runtime 環境変数
 
 ほとんどのユーザーは環境変数を設定する必要はありません。データを分離したい場合、特定の Codex 実行ファイルを使用したい場合、または管理対象プロジェクトのディレクトリを変更したい場合に使用します。
@@ -575,7 +562,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <p>OpenCreator は<strong>少なくとも109の国と地域</strong>の GitHub ユーザーから Star を獲得しています。</p>
 
-<img src="../images/star-coverage-map.svg" alt="OpenCreator に Star を付けた GitHub ユーザーの国と地域を示す世界地図" width="760" />
 
 ### チーム
 
@@ -583,10 +569,10 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />コードとバグ修正</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />デザインと素材</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills と文書</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />エンタープライズ向けデプロイ</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />コードとバグ修正</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />デザインと素材</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills と文書</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />エンタープライズ向けデプロイ</td>
   </tr>
 </table>
 
@@ -595,29 +581,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 本プロジェクトにコード、ドキュメント、フィードバック、Issue、Skills、デザイン、アイデアで参加してくださったすべての方に感謝します。
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### コントリビューション
@@ -628,7 +591,7 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 | --- | --- | --- | --- |
 | コード | 不具合修正、制作フローや共通機能の改善 | 対象を絞った変更、デモまたは再現手順、関連テスト | [Issue][contribute-issue] → [PR][contribute-pr]；`apps/web/` または `apps/daemon/` |
 | Skills | 再利用可能な Agent ワークフロー | `SKILL.md`、前提条件、使用例 | [Issue][contribute-issue] → `skills/` の [PR][contribute-pr] |
-| 制作テンプレート | 再利用可能な画像・動画・カバーテンプレート | `template.json`、カバーと制作例の素材、プロンプト、設定、出典、使用権 | [`template/`](../../template/) に [PR][contribute-pr] を提出。新形式は [Issue][contribute-issue] で相談 |
+| 制作テンプレート | 再利用可能な画像・動画・カバーテンプレート | `template.json`、カバーと制作例の素材、プロンプト、設定、出典、使用権 | `template/` に [PR][contribute-pr] を提出。新形式は [Issue][contribute-issue] で相談 |
 | イラスト・デザイン | オリジナルのイラスト、アイコン、UI | プレビュー、編集可能な元データ、ライセンス | [Issue][contribute-issue] → 保存先を決めて [PR][contribute-pr] |
 | 外部サービス連携 | AI・メディアサービスの対応 | 用途、設定、エラー処理、認証情報の保護、テスト | [Issue][contribute-issue] → Web / Daemon の [PR][contribute-pr] |
 

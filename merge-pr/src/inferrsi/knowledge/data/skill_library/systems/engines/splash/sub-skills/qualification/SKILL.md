@@ -71,7 +71,7 @@ before changing a mechanism. Do not import upstream release thresholds as defaul
 7. **Use matched rounds and retain counterexamples.** Compare on the same idle
    machine, power/charger, weights, workload, cache policy and quality contract.
    Keep baseline/candidate/candidate/baseline order and raw samples. The bundled
-   [round summarizer](scripts/summarize_rounds.py) reads existing positive
+   round summarizer reads existing positive
    lower-is-better samples and reports medians/change/spread only; it runs no
    engine and grants no PASS. Apply only the experiment's pre-frozen gates.
 

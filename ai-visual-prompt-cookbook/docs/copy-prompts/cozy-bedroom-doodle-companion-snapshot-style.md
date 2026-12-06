@@ -1,6 +1,5 @@
 # Cozy Bedroom Doodle Companion Snapshot Style
 
-![Cozy Bedroom Doodle Companion Snapshot Style preview](../../styles/cozy-bedroom-doodle-companion-snapshot-style/preview-16x9.jpg)
 
 A candid low-light home photo style with a large flat 2D cushion-doll companion composited into the lower foreground, creating a quiet late-night creative diary mood with warm room texture, screen glow, and tiny handwritten doodle marks.
 

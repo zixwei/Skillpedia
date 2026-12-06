@@ -158,7 +158,7 @@ That closure includes prebuilt native binaries, one of them under
 user's own package manager fetches them under their publishers' terms. The
 twenty-six packages whose licences fall outside this distribution's allowlist
 are reviewed individually in
-[`inventory/licence-review.json`](inventory/licence-review.json), and
+`inventory/licence-review.json`, and
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) names the LGPL component and
 the decision a *bundling* installer would still have to make.
 
@@ -307,7 +307,7 @@ runs the CLI through `npm exec`, `npx`, `pnpm` and a global install into a
 temporary prefix.
 
 It writes two inventories, because there are two questions.
-[`inventory/packed-artifacts.json`](inventory/packed-artifacts.json) is tracked
+`inventory/packed-artifacts.json` is tracked
 and says what a pack of this source is expected to produce — names, versions,
 access, file lists, dependency sets, exports and publish order — so packing
 does not dirty the worktree. `.release-artifacts/packed-artifacts.json` is
@@ -328,10 +328,10 @@ that fails when the committed copy has drifted.
 
 | Artifact | What it records |
 | --- | --- |
-| [`docs/sbom.json`](docs/sbom.json) | every first- and third-party package, read from the lockfile rather than the disk |
+| `docs/sbom.json` | every first- and third-party package, read from the lockfile rather than the disk |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | upstream licence text, the Harness closure, and the one LGPL component |
-| [`docs/release-manifest.json`](docs/release-manifest.json) | protocol versions, contract families and store schema |
-| [`inventory/`](inventory/) | the source inventory, parity register, provider inventory and licence review |
+| `docs/release-manifest.json` | protocol versions, contract families and store schema |
+| `inventory/` | the source inventory, parity register, provider inventory and licence review |
 | [`docs/spec-closure-matrix.md`](docs/spec-closure-matrix.md) | every specification claim and the artifact that closes it |
 | [`docs/implementation-status.md`](docs/implementation-status.md) | what is built, what is not, and what was measured |
 | [`docs/screenshot-manifest.md`](docs/screenshot-manifest.md) | every committed screenshot, with its hash and what it shows |
@@ -343,7 +343,7 @@ person runs: Web boot, Desktop boot, all seven modes, the Technology Center,
 diagnostics, Library search and refresh, degraded states, and narrow and wide
 layouts. The QA profile is built by `node scripts/manual-profile.mjs` into a
 directory you choose — `WATCH_MANUAL_ROOT` — and the screenshots in
-[`docs/screenshots/`](docs/screenshots/) are captured from a committed build,
+`docs/screenshots/` are captured from a committed build,
 hashed, and described in the manifest.
 
 ## Platform support and signing
@@ -399,7 +399,7 @@ signed distribution.
 | [docs/upstream-hero-extension-request.md](docs/upstream-hero-extension-request.md) | the one remaining upstream visual seam |
 | [docs/signing.md](docs/signing.md) | what a signed release still needs |
 | [docs/adr/](docs/adr/) | decisions that need a superseding ADR to change |
-| [docs/history/](docs/history/) | records of past runs, kept out of current navigation |
+| docs/history/ | records of past runs, kept out of current navigation |
 
 ## Attribution
 

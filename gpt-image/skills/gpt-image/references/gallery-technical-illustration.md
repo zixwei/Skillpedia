@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/technical-illustration/mechanical-watch-exploded-view.png`
 
-  <img src="../../../docs/technical-illustration/mechanical-watch-exploded-view.png" alt="mechanical watch exploded view" width="420"/>
 - Metadata: Technical Illustration · `square` · `1024x1024` · Curated
 
 ```text
@@ -17,7 +16,6 @@ Create a premium technical exploded-view illustration of a fictional mechanical 
 
 - Sunburst output using the same prompt: `docs/technical-illustration/meridian8-sunburst.png`
 
-  <img src="../../../docs/technical-illustration/meridian8-sunburst.png" alt="Sunburst Meridian 8 exploded assembly with numbered callouts" width="420"/>
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `2048x2048` · `2026-09-09`
 - Prompt attribution: Curated
 - Visual QA: Required headline strings and callouts 01–10 are present and readable. Additional specifications and mechanical geometry need engineering review before real-world use.
@@ -27,7 +25,6 @@ Create a premium technical exploded-view illustration of a fictional mechanical 
 
 - Image: `docs/technical-illustration/rocket-cutaway-launch-vehicle.png`
 
-  <img src="../../../docs/technical-illustration/rocket-cutaway-launch-vehicle.png" alt="rocket cutaway launch vehicle" width="420"/>
 - Metadata: Technical Illustration · `tall` · `2160x3840` · Curated
 
 ```text
@@ -38,7 +35,6 @@ Generate a highly detailed vertical cutaway illustration of a fictional two-stag
 
 - Image: `docs/technical-illustration/mechanical-keyboard-exploded-assembly.png`
 
-  <img src="../../../docs/technical-illustration/mechanical-keyboard-exploded-assembly.png" alt="mechanical keyboard exploded assembly" width="420"/>
 - Metadata: Technical Illustration · `wide` · `2048x1152` · Curated
 
 ```text
@@ -49,7 +45,6 @@ Design a crisp exploded-view product illustration of a custom mechanical keyboar
 
 - Image: `docs/technical-illustration/car-powertrain-transparent-cutaway.png`
 
-  <img src="../../../docs/technical-illustration/car-powertrain-transparent-cutaway.png" alt="car powertrain transparent cutaway" width="420"/>
 - Metadata: Technical Illustration · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -60,7 +55,6 @@ Create a high-detail transparent cutaway illustration of a fictional hybrid spor
 
 - Image: `docs/technical-illustration/smartphone-internals-layered-view.png`
 
-  <img src="../../../docs/technical-illustration/smartphone-internals-layered-view.png" alt="smartphone internals layered view" width="420"/>
 - Metadata: Technical Illustration · `portrait` · `1024x1536` · Curated
 
 ```text

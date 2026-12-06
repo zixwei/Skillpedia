@@ -1,6 +1,5 @@
 # Duotone Step Window Editorial
 
-![Duotone Step Window Editorial preview](../../styles/duotone-step-window-editorial/preview-16x9.jpg)
 
 Oversized regular-weight grotesk typography, emphatic event numerals and a continuous grainy action photograph selectively re-inked through hard-edged stepped color windows.
 

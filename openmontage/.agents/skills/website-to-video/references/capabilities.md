@@ -354,7 +354,7 @@ window.addEventListener("hf-seek", (e) => {
 
 ### Video compositing
 
-- `<video muted playsinline data-start="..." data-duration="..." data-track-index="..." src="...">`
+- `<video muted playsinline data-start="..." data-duration="..." data-track-index="...">`
 - HyperFrames extracts frames at render via videoFrameInjector (avoids unreliable headless `<video>` playback)
 - Linter forbids `<video>` with audio at the same time — split into separate `<video muted>` + `<audio>`
 - Video frame extraction uses FFmpeg
@@ -362,7 +362,7 @@ window.addEventListener("hf-seek", (e) => {
 
 ### Audio mixer
 
-- `<audio id="..." data-start="..." data-duration="..." data-volume="0.8" data-track-index="2" src="...">`
+- `<audio id="..." data-start="..." data-duration="..." data-volume="0.8" data-track-index="2">`
 - Multiple tracks mixed with `amix normalize=0` + per-track adelay + volume
 - Master audioGain from EngineConfig
 - Output: AAC 192kbps
@@ -615,7 +615,7 @@ npx hyperframes render --strict-variables  # error if unused / mismatched
 
 Two loading mechanisms:
 
-- **External file:** `data-composition-src="compositions/act-1.html"` — fetched at runtime
+- **External file:** `data-composition-src` — fetched at runtime
 - **Inline template:** `<template id="<id>-template">` — extracted by `loadInlineTemplateCompositions`
 
 Each sub-comp:

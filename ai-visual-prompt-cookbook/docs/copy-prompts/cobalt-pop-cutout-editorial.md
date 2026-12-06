@@ -1,6 +1,5 @@
 # Cobalt Pop Cutout Editorial
 
-![Cobalt Pop Cutout Editorial preview](../../styles/cobalt-pop-cutout-editorial/preview-16x9.jpg)
 
 A high-saturation editorial poster system that combines one low-angle full-body photographic cutout with oversized irregular orange display lettering, a cobalt-to-sky-blue field, flat green organic edge shapes, and tiny cream callouts. The look is playful, spacious, and street-culture adjacent without becoming grungy or collage-dense.
 

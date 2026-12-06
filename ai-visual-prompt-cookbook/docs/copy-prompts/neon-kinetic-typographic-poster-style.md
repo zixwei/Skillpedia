@@ -1,6 +1,5 @@
 # Neon Kinetic Typographic Poster
 
-![Neon Kinetic Typographic Poster preview](../../styles/neon-kinetic-typographic-poster-style/preview-16x9.jpg)
 
 A dramatic outdoor editorial poster style combining low-angle lifestyle photography, oversized warped neon typography, film grain, and high-energy youth-culture campaign design.
 

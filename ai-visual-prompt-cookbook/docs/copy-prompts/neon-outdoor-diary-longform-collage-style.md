@@ -1,6 +1,5 @@
 # Neon Outdoor Diary Longform Collage Style
 
-![Neon Outdoor Diary Longform Collage Style preview](../../styles/neon-outdoor-diary-longform-collage-style/preview-16x9.jpg)
 
 A tall mobile-first outdoor diary poster system with a charcoal black canvas, documentary action-photo cutouts, acid green kinetic headlines, ripped paper panels, hand-drawn arrows, sticker labels, numbered sections, and dense social-note pacing.
 

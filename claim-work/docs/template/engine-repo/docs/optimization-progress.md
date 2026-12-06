@@ -6,11 +6,10 @@ over development time, with phase bands and a named milestone for each measured
 configuration. This complements the final baseline comparison table; it does
 not replace quality results, failed trials or acceptance evidence.
 
-![Illustrative end-to-end throughput progress; synthetic values only](figures/end-to-end-optimization.svg)
 
 ## Included illustration and redraw command
 
-The [example CSV](figures/optimization-progress.example.csv) is entirely
+The example CSV is entirely
 synthetic. Its values, days and phase names are layout examples, not MiniCPM or
 Z.ai results, expected speedups, targets or a development schedule. All example
 rows are `INCONCLUSIVE` and have no evidence. The layout follows the phase and

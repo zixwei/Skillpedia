@@ -1,6 +1,5 @@
 # Grainy Envelope Flyer Collage
 
-![Grainy Envelope Flyer Collage preview](../../styles/grainy-envelope-flyer-collage/preview-16x9.jpg)
 
 A tactile event poster built around repeated photocopied flyers emerging from a saturated paper envelope, framed by cutout icons and spare black type.
 

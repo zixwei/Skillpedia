@@ -13,12 +13,12 @@ historical gate, result or original byte was changed.
 
 ## Retained evidence
 
-- [Summary](results/summary.json): key recorded conclusions, sample distributions
+- Summary: key recorded conclusions, sample distributions
   recomputed from published samples, and explicit coverage/availability limits.
-- [Index](results/trials.jsonl): 95 published record/attempt observations;
+- Index: 95 published record/attempt observations;
   every row has configuration references, status, conclusion, archive identity
   and an archive-relative JSON Pointer. These are not independent trial counts.
-- [Archive authority](results/artifacts.json): v2 URL/hash/size/source/retention
+- Archive authority: v2 URL/hash/size/source/retention
   and pinned replay inputs. The inventory references this document.
 - [Plan](plan/README.md), [patch](patch/README.md) and [validator](validator/README.md).
 

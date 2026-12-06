@@ -1,6 +1,5 @@
 # Watch Skill in OpenClaw
 
-<img src="../assets/agents/openclaw.webp" alt="OpenClaw lobster avatar cutting and splicing film" width="360">
 
 **Status: doc-verified ☑** — matches the openclaw.ai skills docs; not
 executed here.

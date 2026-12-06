@@ -1,6 +1,5 @@
 # Crimson Ink Manga Dossier
 
-![Crimson Ink Manga Dossier preview](../../styles/crimson-ink-manga-dossier/preview-16x9.jpg)
 
 A high-density manga editorial dossier poster built from one dramatically foreshortened illustrated hero, oversized distressed condensed headlines, modular newspaper sidebars, monochrome comic insets, and a strict crimson-black-warm-paper palette.
 

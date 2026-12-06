@@ -1,6 +1,5 @@
 # Urban Photo Ink Beast Collage Style
 
-![Urban Photo Ink Beast Collage Style preview](../../styles/urban-photo-ink-beast-collage-style/preview-16x9.jpg)
 
 A surreal editorial collage system that layers monumental flat-ink beasts and tiny theatrical figures over softly faded archival city photography, using black-and-white cut-paper masses, unruly hand-drawn contour work, and sparse cobalt, vermilion, lemon, and blush accents.
 

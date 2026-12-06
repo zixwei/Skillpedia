@@ -31,7 +31,7 @@ If image generation fails or is blocked, report the observed limitation and a sc
 
 ## Lock the anonymous actor model before new choreography
 
-Use the actual CrazyMei ordinary actor, not a fresh skeleton inferred from the words “stick figure.” The [original hook rig](../assets/b5/local-baselines/crazymei/choreography-source/16x9/hook.html) and [first scene](../assets/b5/local-baselines/crazymei/choreography-source/16x9/mistake-1.html) provide the drawing. A [small reusable port](../assets/b5/motion/mei-reference-rig.cjs) preserves that normal geometry; adapt its pose and story contacts rather than elongating its limbs. Run the [dependency-free SVG demo](../assets/b5/motion/mei-reference-rig-demo.cjs) with `node assets/b5/motion/mei-reference-rig-demo.cjs > comparison.svg` from the skill directory to see the source-angle, seated and reaching examples at the same head size. The port shifts the original hip to `(0,0)`; it does not change proportions. In the original model coordinates:
+Use the actual CrazyMei ordinary actor, not a fresh skeleton inferred from the words “stick figure.” The original hook rig and first scene provide the drawing. A small reusable port preserves that normal geometry; adapt its pose and story contacts rather than elongating its limbs. Run the dependency-free SVG demo with `node assets/b5/motion/mei-reference-rig-demo.cjs > comparison.svg` from the skill directory to see the source-angle, seated and reaching examples at the same head size. The port shifts the original hip to `(0,0)`; it does not change proportions. In the original model coordinates:
 
 | Part | Source geometry |
 | --- | --- |

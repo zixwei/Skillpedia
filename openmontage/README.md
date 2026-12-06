@@ -3,7 +3,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/monty-dark.svg">
-    <img src="assets/monty-light.svg" alt="Monty the Clapper — the official mascot of OpenMontage" width="200">
   </picture>
 </p>
 
@@ -36,7 +35,6 @@
   <a href="https://github.com/trending">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/repo-of-the-day-dark.svg">
-      <img alt="🏆 #1 Repository of the Day on GitHub Trending" src=".github/assets/repo-of-the-day-light.svg" height="60">
     </picture>
   </a>
 </p>
@@ -147,19 +145,19 @@ Chat tells you what the agent *said*. **Backlot shows you what the production is
 
 When a production starts, the agent opens it for you automatically. No setup, no reporting — the board derives everything from the project files the pipeline already writes.
 
-<p align="center"><img src="docs/images/backlot/board-live.png" alt="Backlot live board — assets generating" width="920"></p>
+<p align="center"></p>
 
 **The storyboard is now a real approval gate.** Asset generation pauses on a scene-by-scene contact sheet — takes, prompts, per-asset cost, quality scores — so you approve the visuals *before* the render, not after it's too late:
 
-<p align="center"><img src="docs/images/backlot/storyboard.png" alt="Backlot storyboard — filmstrip with takes and renders" width="920"></p>
+<p align="center"></p>
 
 Creative gates hold until you answer. The board shows what's waiting and why; you reply in chat:
 
-<p align="center"><img src="docs/images/backlot/script-gate.png" alt="Backlot script gate — awaiting approval" width="920"></p>
+<p align="center"></p>
 
 Every production on your machine, live-first, in the library:
 
-<p align="center"><img src="docs/images/backlot/library.png" alt="Backlot library" width="920"></p>
+<p align="center"></p>
 
 ```bash
 python -m backlot open                  # the library — every project on disk

@@ -92,13 +92,13 @@ lifetime spend by source (estimated tokens):
 ```
 
 Dollar estimates come from
-[`src/watch_skill/vision/prices.json`](../src/watch_skill/vision/prices.json)
+`src/watch_skill/vision/prices.json`
 — a dated data file, deliberately conservative, updated by editing the
 file (and its `as_of` date), never code.
 
 ## The receipts
 
-[`benchmarks/cost/`](../benchmarks/cost/) holds a scripted run — N
+`benchmarks/cost/` holds a scripted run — N
 videos, M questions, tokens and dollars per approach, on stated
 hardware — with its results committed. Re-run it yourself:
 

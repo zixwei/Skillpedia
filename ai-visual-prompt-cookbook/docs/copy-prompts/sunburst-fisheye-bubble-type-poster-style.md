@@ -1,6 +1,5 @@
 # Sunburst Fisheye Bubble Type Poster Style
 
-![Sunburst Fisheye Bubble Type Poster Style preview](../../styles/sunburst-fisheye-bubble-type-poster-style/preview-16x9.jpg)
 
 An ultra-low-angle fisheye summer lifestyle poster style with a close photographic subject, saturated cobalt sky, huge arched lemon-yellow bubble typography, warm orange type shading, Y2K accessories, and heavy analog grain.
 

@@ -2,7 +2,7 @@
 
 Source: [zuiho-kai/h3-metal](https://github.com/zuiho-kai/h3-metal/tree/4ba47a3eabdbebf801ac6664b31f8ec168bc57a8)
 at `4ba47a3eabdbebf801ac6664b31f8ec168bc57a8`, inspected 2026-10-28. The
-[identity record](source-identity.json) preserves whole-file Git blobs, SHA-256,
+identity record preserves whole-file Git blobs, SHA-256,
 sizes and selected inspected ranges. Hash identity is not exhaustive semantic
 inspection. The [provenance note](repo-provenance.md) distinguishes source,
 method, license resolution and missing execution.

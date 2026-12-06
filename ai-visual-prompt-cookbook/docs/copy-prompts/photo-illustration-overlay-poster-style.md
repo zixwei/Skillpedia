@@ -1,6 +1,5 @@
 # Photo Illustration Overlay Poster
 
-![Photo Illustration Overlay Poster preview](../../styles/photo-illustration-overlay-poster-style/preview-16x9.jpg)
 
 A realistic city photograph with an oversized, high-saturation, flat 2D cartoon figure composited on top, plus hand-drawn stars, sparks, arrows, and comic marks.
 

@@ -1,7 +1,7 @@
 # Xe-Forge: trial identity, evaluator evidence and candidate selection
 
 Status: source-derived candidate; empirical validation not_run. The ordinary
-[source record](xeforge-source.json) retains the paired repository/paper,
+source record retains the paired repository/paper,
 inspected regions, hashes, rights and exclusions. This reference interprets
 supplied records; it adds no optimizer, evaluator or runtime integration.
 

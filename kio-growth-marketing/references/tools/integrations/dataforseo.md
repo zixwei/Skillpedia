@@ -8,7 +8,7 @@ Comprehensive SEO data API for SERP results, keyword research, backlinks, and on
 |-------------|-----------|-------|
 | API | ✓ | SERP, Keywords Data, Backlinks, On-Page, Labs |
 | MCP | - | Not available |
-| CLI | ✓ | [dataforseo.js](../../../scripts/clis/dataforseo.js) |
+| CLI | ✓ | dataforseo.js |
 | SDK | ✓ | Python, TypeScript, PHP, Java, C# |
 
 ## Authentication

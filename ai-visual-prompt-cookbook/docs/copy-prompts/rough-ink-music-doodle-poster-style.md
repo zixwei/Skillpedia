@@ -1,6 +1,5 @@
 # Rough Ink Music Doodle Poster Style
 
-![Rough Ink Music Doodle Poster Style preview](../../styles/rough-ink-music-doodle-poster-style/preview-16x9.jpg)
 
 A rough hand-inked poster style built from oversized dark green-black brush lettering, pale blush paper, hot pink secondary type, naive mascot drawings, teal and pink flat fills, sharp yellow burst marks, scattered music-note doodles, and scanned risograph-like print texture.
 

@@ -1,6 +1,5 @@
 # Crayon Catalog Doodle Poster Style
 
-![Crayon Catalog Doodle Poster Style preview](../../styles/crayon-catalog-doodle-poster-style/preview-16x9.jpg)
 
 A sparse product-catalog poster system rendered like a child's wax-crayon drawing on folded white paper: huge rough red headline letters, simple green and warm-color doodle subjects, tiny black catalog captions, and lots of quiet blank space.
 

@@ -1,6 +1,5 @@
 # Electric Yellow Cutout Megatype Poster Style
 
-![Electric Yellow Cutout Megatype Poster Style preview](../../styles/electric-yellow-cutout-megatype-poster-style/preview-16x9.jpg)
 
 A high-impact pop advertising poster system that places one oversized photoreal cutout subject over monumental warped display lettering, using an electric-yellow field, black upper type, cobalt-blue lower type, severe cropping, and tiny editorial metadata for scale contrast.
 

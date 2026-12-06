@@ -10,7 +10,7 @@ API facts below were checked against Truelist's live spec ([truelist.io/spec.yam
 |-------------|-----------|-------|
 | API | ✓ | REST API: inline verification, batches, results, account |
 | MCP | ✓ | Official hosted server at `https://api.truelist.io/mcp` (OAuth sign-in, 7 tools). A self-hostable [truelist-mcp](https://github.com/Truelist-Labs/truelist-mcp) repo also exists |
-| CLI | [✓](../../../scripts/clis/truelist.js) | Zero-dependency Node.js CLI in this repo; Truelist also publishes a Go [truelist-cli](https://github.com/Truelist-Labs/truelist-cli) |
+| CLI | ✓ | Zero-dependency Node.js CLI in this repo; Truelist also publishes a Go [truelist-cli](https://github.com/Truelist-Labs/truelist-cli) |
 | SDK | ✓ | Official: Node/TypeScript, Python, Ruby, PHP, Go, Java, .NET; plus WordPress and n8n |
 
 ## Authentication

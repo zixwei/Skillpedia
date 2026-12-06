@@ -1,6 +1,5 @@
 # Oblique Interval
 
-![Oblique Interval preview](../../styles/oblique-interval/preview-16x9.jpg)
 
 White-ground cultural posters fusing receding saturated colour panels, sliced arc-cut curves and mobile black grotesk typography; ultramarine and signal red unify four distinct structures.
 

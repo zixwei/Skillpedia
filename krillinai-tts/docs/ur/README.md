@@ -5,7 +5,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   تخلیق کاروں کے لیے اوپن سورس AI ورک اسپیس اور Skills
@@ -29,7 +28,6 @@
 
 </div>
 
-![OpenCreator کا Agent ورک اسپیس](../images/opencreator-home-en.png)
 
 <a id="project-overview"></a>
 
@@ -80,7 +78,6 @@ Web واحد فرنٹ اینڈ ہے۔ Desktop وہی Web بلڈ لوڈ کرتا 
 
 Dashboard سے مضمون، Xiaohongshu پوسٹ یا مختصر ویڈیو اسکرپٹ لکھیں؛ اسٹک فگر اینیمیشن بنائیں؛ ویڈیو ترجمہ یا ڈاؤن لوڈ کریں؛ تھمب نیل، تصاویر یا ویڈیو بنائیں؛ Text to Speech سے وائس اوور تیار کریں۔
 
-![OpenCreator تخلیقی Dashboard](../images/product/opencreator-dashboard-en.png)
 
 > مزید تخلیقی ٹولز مسلسل شامل ہو رہے ہیں۔
 
@@ -128,7 +125,6 @@ Dashboard سے مضمون، Xiaohongshu پوسٹ یا مختصر ویڈیو اس
 
 سانچہ کھول کر نمونہ نتیجہ، پرامپٹ، ترتیبات، ٹیگ، مصنف اور اصل ماخذ دیکھیں۔ **Use this template** منتخب کرکے اپنے کام کے مطابق ان پٹ بدلیں۔
 
-![نمونہ، ترتیبات اور پرامپٹ سمیت تصویری سانچے کی تفصیل](../images/product/creation-templates-detail-apex-summit-en.png)
 
 <a id="skills"></a>
 
@@ -160,7 +156,6 @@ OpenCreator میں `SKILL.md` سے متعین مقامی Codex Skills کے ذر�
 
 کام عام زبان میں بتائیں؛ درست کنٹرول کے لیے بصری ٹولز کھولیں۔
 
-![OpenCreator گفتگو اور بصری ورک اسپیس کا اشتراک](../images/examples/opencreator-auto-clips-en.png)
 
 <a id="fine-grained-workspace-controls"></a>
 
@@ -200,16 +195,16 @@ Agent کو تبدیلی بتائیں اور عام زبان میں نتیجہ ب
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -221,10 +216,10 @@ Agent کو تبدیلی بتائیں اور عام زبان میں نتیجہ ب
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -234,9 +229,9 @@ Agent کو تبدیلی بتائیں اور عام زبان میں نتیجہ ب
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -246,8 +241,8 @@ Agent کو تبدیلی بتائیں اور عام زبان میں نتیجہ ب
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -269,7 +264,6 @@ Agent کو تبدیلی بتائیں اور عام زبان میں نتیجہ ب
 
 نیچے کی سب ٹائٹل فائل 46 منٹ کی مقامی ویڈیو سے ایک Run میں بنی، بغیر دستی اصلاح کے۔ شائع شدہ نتیجے میں مکمل احاطہ، غیر متداخل سطریں، قدرتی تقسیم اور معیاری ترجمہ نظر آتا ہے۔
 
-![OpenCreator سب ٹائٹل مطابقت کی مثال](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -309,7 +303,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 بلٹ اِن سب ٹائٹل ایڈیٹر اصل اور ترجمہ شدہ متن کی ساتھی ساتھی ترمیم، ہم آہنگ ویڈیو پری ویو، پلے بیک سے جُڑی ویو فارم اور ٹائم لائن، اور حسب ضرورت سب ٹائٹل اسٹائلز فراہم کرتا ہے۔
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 <a id="video-downloader"></a>
 
@@ -321,22 +314,21 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 دستیابی ویڈیو اور خطے کے مطابق بدلتی ہے؛ بعض ذرائع کو پلیٹ فارم کوکی چاہیے۔
 
-![OpenCreator ویڈیو ڈاؤن لوڈر میں فارمیٹ انتخاب](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 <a id="video-generation"></a>
 
@@ -344,7 +336,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Seedance سے متنی پرامپٹ یا حوالہ تصویر پر AI ویڈیو بنائیں۔ ماڈل، تناسب، ریزولیوشن اور دورانیہ مقرر کرکے منصوبے میں ہر ورژن دیکھیں، دوبارہ بنائیں یا ڈاؤن لوڈ کریں۔
 
-![Seedance سے OpenCreator ویڈیو تخلیق](../images/examples/video-generation-seedance-en.png)
 
 <a id="stick-figure-animation"></a>
 
@@ -352,11 +343,9 @@ Seedance سے متنی پرامپٹ یا حوالہ تصویر پر AI ویڈی�
 
 OpenCreator نے یہ اصل کرداروں کا مجموعہ مصور [Harbor Hsia](https://www.behance.net/xiaheyuan1)، [Behance پر Stickman](https://www.behance.net/gallery/254715463/Stickman) کے خالق، کے ساتھ تیار کیا۔ شامل کردار پورے اینیمیشن عمل میں یکساں شناخت رکھتے ہیں۔
 
-![مصور کے تعاون سے OpenCreator اسٹک فگر کردار](../images/examples/stick-figure-characters.webp)
 
 اسکرپٹ جائزے، بیان، وقت، اسٹوری بورڈ، سب ٹائٹل اور رینڈرنگ کے رہنما عمل سے متن یا YouTube مواد کو مکمل قابلِ ڈاؤن لوڈ اینیمیشن بنائیں۔
 
-![OpenCreator اسٹک فگر اینیمیشن کا فریم](../images/examples/stick-figure-animation-frame.jpg)
 
 <a id="quick-start"></a>
 
@@ -370,7 +359,6 @@ OpenCreator نے یہ اصل کرداروں کا مجموعہ مصور [Harbor H
 
 پہلی بار Desktop مقامی Runtime چلاتا، طے شدہ منصوبہ بناتا اور Codex ترتیب دیکھتا ہے۔ موزوں سائن اِن یا API key اور ماڈل ترتیبات ملیں تو **Use local Codex and continue** منتخب کریں۔ اسی عمل میں دوسرا فراہم کنندہ بھی طے کر سکتے ہیں:
 
-![Desktop پہلی بار ماڈل فراہم کنندہ کا سیٹ اپ](../images/product/opencreator-codex-setup.png)
 
 سیٹ اپ کے بعد ان پٹ خانے میں درخواست لکھیں۔ مسئلہ ہو تو [صارف رہنما اور خرابیوں کا حل](../opencreator-user-guide-and-troubleshooting.md) دیکھیں۔
 
@@ -584,7 +572,6 @@ OpenCreator/
 
 **Settings → AI Services** میں موجودہ ورک اسپیس کے ماڈل، نقل نویسی، آواز اور تصویر کے فراہم کنندگان طے کریں۔ آئندہ ٹولز کے لیے اضافی زمرے دکھ سکتے ہیں۔ ہر زمرہ منتخب خدمت کے ضروری خانے ہی دکھاتا ہے: Base URL، API Key، ماڈل، پراکسی یا مخصوص اسناد۔
 
-![OpenCreator AI خدمات کی API key ترتیبات](../images/product/opencreator-ai-services-en.png)
 
 اسناد مقامی Runtime کے سسٹم ذخیرے میں محفوظ ہوتی ہیں؛ کبھی ریپوزٹری میں commit نہ کریں۔ Edge TTS جیسی کچھ مقامی یا سسٹم خدمات کو API Key نہیں چاہیے۔
 
@@ -610,7 +597,6 @@ OpenCreator/
 
 **Settings → Third-party Components** میں فعال yt-dlp nightly، شامل ورژن، ماخذ اور تازہ ریلیز دیکھیں۔ ہر سات دن جانچ ہوتی ہے، خودکار تنصیب نہیں۔ اپ ڈیٹ صارف کی واضح کارروائی سے ہوتا ہے؛ ڈاؤن لوڈ، تصدیق یا تنصیب ناکام ہو تو کارآمد ورژن رہتا ہے۔
 
-![OpenCreator تیسرے فریق کے اجزا کی ترتیبات](../images/product/opencreator-third-party-components-en.png)
 
 <a id="runtime-environment-variables"></a>
 
@@ -720,7 +706,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <p><strong>کم از کم 109 ممالک اور خطوں</strong> کے GitHub صارفین نے OpenCreator کو اسٹار دیا ہے۔</p>
 
-<img src="../images/star-coverage-map.svg" alt="OpenCreator کو GitHub اسٹار دینے والے ممالک اور خطوں کا نقشہ" width="760" />
 
 <a id="the-crew"></a>
 
@@ -730,10 +715,10 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />کوڈ اور خرابیوں کی اصلاح</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ڈیزائن اور وسائل</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills اور دستاویزات</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />اداروں میں تنصیب</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />کوڈ اور خرابیوں کی اصلاح</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ڈیزائن اور وسائل</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills اور دستاویزات</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />اداروں میں تنصیب</td>
   </tr>
 </table>
 
@@ -745,29 +730,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 README کی یہ فہرست GitHub کے خودکار Contributors گراف سے الگ رکھی جاتی ہے۔
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 <a id="contributing"></a>
@@ -780,7 +742,7 @@ README کی یہ فہرست GitHub کے خودکار Contributors گراف سے 
 | --- | --- | --- | --- |
 | کوڈ | خرابی اصلاح، تخلیقی عمل، مشترکہ خصوصیات | `apps/web/`, `apps/daemon/` | ٹیسٹ سمیت ایک مرکوز PR |
 | Skills | قابلِ استعمال Agent عمل | [`skills/`](../../skills/) | `SKILL.md` اور اختیاری حوالوں والا فولڈر → [رہنما](../contributing/skills-contributing.md) |
-| تخلیقی سانچے | قابلِ استعمال تصویر، ویڈیو یا سرورق کی ترتیبات | [`template/`](../../template/) | `template.json` اور وسائل والا فولڈر → [رہنما](../contributing/templates-contributing.md) |
+| تخلیقی سانچے | قابلِ استعمال تصویر، ویڈیو یا سرورق کی ترتیبات | `template/` | `template.json` اور وسائل والا فولڈر → [رہنما](../contributing/templates-contributing.md) |
 | مصورانہ کام اور ڈیزائن | اصل تصاویر، آئیکن یا UI ڈیزائن | متفقہ وسائل کا مقام | پیش منظر، سورس اور لائسنس سمیت PR |
 | تیسرے فریق کا انضمام | AI یا میڈیا فراہم کنندہ کی معاونت | متعلقہ Web یا Daemon ماڈیول | خرابی انتظام، اسناد کے تحفظ اور ٹیسٹ سمیت PR |
 | دستاویزات اور تراجم | دستاویز کی بہتری یا نئی زبان | `README.md`, `docs/`, `docs/<locale>/` | ایک PR |

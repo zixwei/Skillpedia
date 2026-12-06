@@ -1,6 +1,5 @@
 # Scarlet Megatype Action Collage Style
 
-![Scarlet Megatype Action Collage Style preview](../../styles/scarlet-megatype-action-collage-style/preview-16x9.jpg)
 
 A high-impact action poster system built from a saturated scarlet field, oversized diagonal block typography, layered photographic cutout subjects, hard graphic shadows, compact editorial text blocks, and controlled print grain. It feels like a premium campaign key art poster for speed, pressure, and team momentum without preserving the original sports team, logo, phrase, or exact scene.
 

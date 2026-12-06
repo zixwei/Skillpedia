@@ -47,7 +47,7 @@ Python module alone does not register a dispatcher operator for export/compile.
    noncontiguous inputs when the contract supports them; reject them explicitly
    when it does not.
 
-Run the bundled [operator diagnostic](../scripts/custom_operator.py) for a tiny
+Run the bundled operator diagnostic for a tiny
 fresh-output scale operator with a fake implementation and registered gradient.
 Use `--check-registration` to add opcheck; the default compares eager values
 and double-precision gradcheck. The helper is an adapted public-API example,
@@ -95,7 +95,7 @@ release tooling and all-device qualification are external to this skill.
 Repository contribution policy is separate from a user runtime procedure.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`torch/_library/custom_ops.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/_library/custom_ops.py)
 - [`torch/library.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/library.py)

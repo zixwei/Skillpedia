@@ -1,6 +1,5 @@
 # Urban Transit Doodle Diary Style
 
-![Urban Transit Doodle Diary Style preview](../../styles/urban-transit-doodle-diary-style/preview-16x9.jpg)
 
 A raw urban snapshot treated like a personal visual diary, combining real public-space photography with bold hand-drawn comic overlays, handwritten travel notes, saturated cartoon faces, and a large foreground gesture.
 

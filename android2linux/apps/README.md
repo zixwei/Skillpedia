@@ -1,7 +1,7 @@
 # Apps
 
 carlOS's apps, and how to make one. Every app, whatever its kind, is one record (`app.json`
-here, `App` in [`shell/contract.ts`](../shell/contract.ts)); this folder is the catalogue the
+here, `App` in `shell/contract.ts`); this folder is the catalogue the
 Store installs from. [`ARCHITECTURE.md`](../ARCHITECTURE.md) has the design behind it.
 
 ## Contents
@@ -19,25 +19,25 @@ Store installs from. [`ARCHITECTURE.md`](../ARCHITECTURE.md) has the design behi
 <!-- CATALOGUE:START -->
 | App | What it is | Kind | Layouts | Last tested on |
 |---|---|---|---|---|
-| [ChatGPT](chatgpt/) | ChatGPT: OpenAI's assistant for questions, writing and ideas. | site | phone, desktop | not tested yet |
-| [Claude](claude/) | Claude: Anthropic's assistant for writing, thinking and working through problems. | site | phone, desktop | not tested yet |
-| [DeepSeek](deepseek/) | DeepSeek: a chat assistant for questions, writing and code. | site | phone, desktop | not tested yet |
-| [Element](element/) | Element: Matrix chat for secure conversations and rooms. | site | phone, desktop | not tested yet |
-| [Excalidraw](excalidraw/) | Excalidraw: a virtual whiteboard for diagrams that look drawn by hand. | pwa | phone, desktop | not tested yet |
-| [GitHub](github/) | GitHub: browse and manage the repositories you work on, in the browser. | site | phone, desktop | not tested yet |
-| [Hacker News](hacker-news/) | Hacker News: what the technology world is talking about, ranked by the community. | site | phone, desktop | not tested yet |
-| [Mustache](home-mustache/) | The lock opened: what waits in a few lines, and the apps as words in blocks you swipe, on the lock's cobalt and cream. | home | phone | not tested yet |
-| [Instagram](instagram/) | Instagram: photos, stories and reels from the people you follow. | site | phone, desktop | not tested yet |
-| [Lobsters](lobsters/) | Lobsters: a small, focused community's links on computing and technology. | site | phone, desktop | not tested yet |
-| [Glance](lock-glance/) | Start, locked: the person, the time, today, what waits and the projects, as tiles over the wallpaper. | lockscreen | phone, desktop | not tested yet |
-| [Mustache](lock-mustache/) | The time stacked large on the boot splash's cobalt, what waits in a few lines, and a mustache to slide into the lock. | lockscreen | phone, desktop | not tested yet |
-| [Notes](notes/) | Keep short notes: write, edit and delete them on your phone or desktop. | light | phone, desktop | not tested yet |
-| [Proton Mail](proton-mail/) | Proton Mail: encrypted email that keeps your messages private. | site | phone, desktop | not tested yet |
-| [Telegram](telegram/) | Telegram: fast messaging, groups and channels on the web. | site | phone, desktop | not tested yet |
-| [WhatsApp](whatsapp/) | WhatsApp Web with a phone layout: one pane at a time, a back button, a bottom bar. | site | phone, desktop | Xiaomi Redmi Note 9 Pro Max (excalibur), postmarketOS v26.06, Phosh (2026-11-21) |
+| ChatGPT | ChatGPT: OpenAI's assistant for questions, writing and ideas. | site | phone, desktop | not tested yet |
+| Claude | Claude: Anthropic's assistant for writing, thinking and working through problems. | site | phone, desktop | not tested yet |
+| DeepSeek | DeepSeek: a chat assistant for questions, writing and code. | site | phone, desktop | not tested yet |
+| Element | Element: Matrix chat for secure conversations and rooms. | site | phone, desktop | not tested yet |
+| Excalidraw | Excalidraw: a virtual whiteboard for diagrams that look drawn by hand. | pwa | phone, desktop | not tested yet |
+| GitHub | GitHub: browse and manage the repositories you work on, in the browser. | site | phone, desktop | not tested yet |
+| Hacker News | Hacker News: what the technology world is talking about, ranked by the community. | site | phone, desktop | not tested yet |
+| Mustache | The lock opened: what waits in a few lines, and the apps as words in blocks you swipe, on the lock's cobalt and cream. | home | phone | not tested yet |
+| Instagram | Instagram: photos, stories and reels from the people you follow. | site | phone, desktop | not tested yet |
+| Lobsters | Lobsters: a small, focused community's links on computing and technology. | site | phone, desktop | not tested yet |
+| Glance | Start, locked: the person, the time, today, what waits and the projects, as tiles over the wallpaper. | lockscreen | phone, desktop | not tested yet |
+| Mustache | The time stacked large on the boot splash's cobalt, what waits in a few lines, and a mustache to slide into the lock. | lockscreen | phone, desktop | not tested yet |
+| Notes | Keep short notes: write, edit and delete them on your phone or desktop. | light | phone, desktop | not tested yet |
+| Proton Mail | Proton Mail: encrypted email that keeps your messages private. | site | phone, desktop | not tested yet |
+| Telegram | Telegram: fast messaging, groups and channels on the web. | site | phone, desktop | not tested yet |
+| WhatsApp | WhatsApp Web with a phone layout: one pane at a time, a back button, a bottom bar. | site | phone, desktop | Xiaomi Redmi Note 9 Pro Max (excalibur), postmarketOS v26.06, Phosh (2026-11-21) |
 <!-- CATALOGUE:END -->
 
-`python3 apps/catalogue.py` writes the table above and [`catalogue.json`](catalogue.json) from
+`python3 apps/catalogue.py` writes the table above and `catalogue.json` from
 every `apps/<id>/app.json`. The Store fetches `catalogue.json` from this repository's `main`
 branch and keeps it for an hour.
 
@@ -45,7 +45,7 @@ branch and keeps it for an hour.
 
 | Kind | What it is | Where it comes from | Status |
 |---|---|---|---|
-| `shell` | A view of carlOS's own page: Files, Music, Settings | [`shell/app/`](../shell/app/), versioned with carlOS | Built |
+| `shell` | A view of carlOS's own page: Files, Music, Settings | `shell/app/`, versioned with carlOS | Built |
 | `site` | A website as an app, with an adapter when it needs a phone layout | This catalogue, or Add a site | Record, install and adapter in the backend; the Store's screens and the app's own window are next |
 | `pwa` | A site with a web manifest: its own name, icon and colour | This catalogue, or Add a site | As `site` |
 | `light` | A Light app as a bundle of files, in a frame of its own | This catalogue, or made by the Workshop | Built: a bundle in the catalogue, installed by the backend, served at its own origin |
@@ -53,7 +53,7 @@ branch and keeps it for an hour.
 
 ## Make a Light app
 
-A `light` record points at a folder beside it with the built app in it. [Notes](notes/) is the
+A `light` record points at a folder beside it with the built app in it. Notes is the
 first: a Light web app made with `light new web notes`, then turned into a notes list and editor.
 
 - `apps/notes/src/` is the app: a `note` model (its text, and when it was made and changed), a
@@ -122,7 +122,7 @@ old one.
 - `source`: set to `catalogue` by the generator, so it is not written here.
 
 The backend reads the same record and checks it the same way
-([`shell/src/store.ts`](../shell/src/store.ts)): a bad `id`, `kind`, `name` or `entry` refuses
+(`shell/src/store.ts`): a bad `id`, `kind`, `name` or `entry` refuses
 the app, and anything else that does not fit falls back to its empty value.
 
 ## Adapters

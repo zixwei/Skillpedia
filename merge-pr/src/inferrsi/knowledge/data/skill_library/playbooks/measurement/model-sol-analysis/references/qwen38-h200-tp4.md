@@ -10,7 +10,7 @@ and measured latency unavailable. [Model config](https://huggingface.co/Qwen/Qwe
 From the repository root, run the standard-library driver. The second command
 also verifies the pinned config and index and reads the headers of all 131
 safetensors shards with HTTP byte-range requests. The offline replay uses the
-recorded digest of the observed names, shapes and dtypes. [Inputs and source digests](qwen38-h200-tp4.json)
+recorded digest of the observed names, shapes and dtypes. Inputs and source digests
 
 ```bash
 skill=src/inferrsi/knowledge/data/skill_library/playbooks/measurement/model-sol-analysis
@@ -37,7 +37,7 @@ The resident ledger divides stored axes according to their placement, including
 partial KV-head replication and n-gram vocabulary ownership. `rank_logical_weight_bytes`
 counts checkpoint-format logical payload before kernel repacking, internal
 padding and dtype conversion. Real fit also depends on the KV pool, scratch
-buffers, CUDA graphs and allocator reserves. [Tensor ledger](../scripts/qwen38_h200_tp4.py)
+buffers, CUDA graphs and allocator reserves. Tensor ledger
 
 For the 12 QSA layers, one main KV head resides on each TP rank. The index stores
 one compressed key per completed four-token group and a separate four-row raw

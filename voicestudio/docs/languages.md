@@ -694,4 +694,4 @@ ISO 639-3 code, and training data duration (hours).
 
 *646 languages, 581k hours total.*
 
-Data source: [docs/lang_id_name_map.tsv](lang_id_name_map.tsv)
+Data source: docs/lang_id_name_map.tsv

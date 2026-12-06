@@ -1,6 +1,5 @@
 # Y2K Streetwear Sticker Collage Style
 
-![Y2K Streetwear Sticker Collage Style preview](../../styles/y2k-streetwear-sticker-collage-style/preview-16x9.jpg)
 
 A dense Y2K street-photo collage style with oversized cutout subjects, sticker props, loud comic typography, speech bubbles, saturated yellow-blue-green accents, and controlled high-contrast social-poster texture.
 

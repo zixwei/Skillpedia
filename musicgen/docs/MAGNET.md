@@ -27,8 +27,8 @@ AudioCraft requires a GPU with at least 16 GB of memory for running inference wi
 ## Usage
 
 We currently offer two ways to interact with MAGNeT:
-1. You can use the gradio demo locally by running [`python -m demos.magnet_app --share`](../demos/magnet_app.py).
-2. You can play with MAGNeT by running the jupyter notebook at [`demos/magnet_demo.ipynb`](../demos/magnet_demo.ipynb) locally (if you have a GPU).
+1. You can use the gradio demo locally by running `python -m demos.magnet_app --share`.
+2. You can play with MAGNeT by running the jupyter notebook at `demos/magnet_demo.ipynb` locally (if you have a GPU).
 
 ## API
 
@@ -65,7 +65,7 @@ Coming soon...
 
 ## Training
 
-The [MagnetSolver](../audiocraft/solvers/magnet.py) implements MAGNeT's training pipeline.
+The MagnetSolver implements MAGNeT's training pipeline.
 It defines a masked generation task over multiple streams of discrete tokens
 extracted from a pre-trained EnCodec model (see [EnCodec documentation](./ENCODEC.md)
 for more details on how to train such model).
@@ -79,17 +79,17 @@ Please read first the [TRAINING documentation](./TRAINING.md), in particular the
 ### Example configurations and grids
 
 We provide configurations to reproduce the released models and our research.
-MAGNeT solvers configuration are available in [config/solver/magnet](../config/solver/magnet),
+MAGNeT solvers configuration are available in config/solver/magnet,
 in particular:
 * MAGNeT model for text-to-music:
-[`solver=magnet/magnet_32khz`](../config/solver/magnet/magnet_32khz.yaml)
+`solver=magnet/magnet_32khz`
 * MAGNeT model for text-to-sound:
-[`solver=magnet/audio_magnet_16khz`](../config/solver/magnet/audio_magnet_16khz.yaml)
+`solver=magnet/audio_magnet_16khz`
 
 We provide 3 different scales, e.g. `model/lm/model_scale=small` (300M), or `medium` (1.5B), and `large` (3.3B).
 
 Please find some example grids to train MAGNeT at
-[audiocraft/grids/magnet](../audiocraft/grids/magnet/).
+audiocraft/grids/magnet.
 
 ```shell
 # text-to-music

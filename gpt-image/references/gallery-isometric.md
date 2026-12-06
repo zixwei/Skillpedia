@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/isometric/isometric-cafe.png`
 
-  <img src="../../../docs/isometric/isometric-cafe.png" alt="isometric cafe" width="420"/>
 - Metadata: Isometric · `square` · `1024x1024` · Author: EvoLinkAI · Source: [GitHub archive](https://github.com/EvoLinkAI/awesome-gpt-image-2-prompts)
 
 ```text
@@ -17,7 +16,6 @@ A detailed isometric 3D miniature scene of a two-block cafe district, clean geom
 
 - Sunburst cutaway adaptation: `docs/isometric/cafe-cutaway-sunburst.png`
 
-  <img src="../../../docs/isometric/cafe-cutaway-sunburst.png" alt="Sunburst night cafe district with cutaway interiors and rooftop greenhouse" width="420"/>
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `2048x2048` · `2026-09-09` · `/v1/images/edits`
 - Input reference: `docs/isometric/isometric-cafe.png` · Author: EvoLinkAI · Source: [GitHub archive](https://github.com/EvoLinkAI/awesome-gpt-image-2-prompts)
 - Adapted edit prompt: Curated
@@ -37,7 +35,6 @@ Use warm amber interiors against deep teal evening shadows, tactile brick, glaze
 
 - Image: `docs/isometric/isometric-fantasy-village.png`
 
-  <img src="../../../docs/isometric/isometric-fantasy-village.png" alt="isometric fantasy village" width="420"/>
 - Metadata: Isometric · `square` · `1024x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/midjourney/comments/1hkqr4x/isometric_maps_prompts_included/)
 
 ```text

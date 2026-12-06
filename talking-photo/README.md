@@ -41,18 +41,18 @@ The skills use the hosted sync. MCP server at `https://mcp.sync.so/mcp`, where y
 
 | Skill | What it does | Try |
 | --- | --- | --- |
-| [setup](skills/setup) ([guide](docs/setup.md)) | Connects sync. to your agent, checks your account and gets you to a first video. | "Set up sync." |
-| [lipsync](skills/lipsync) ([guide](docs/lipsync.md)) | Lip-syncs a video to new audio or a typed script. | "Lipsync ./talk.mp4 to ./new-take.wav" |
+| setup ([guide](docs/setup.md)) | Connects sync. to your agent, checks your account and gets you to a first video. | "Set up sync." |
+| lipsync ([guide](docs/lipsync.md)) | Lip-syncs a video to new audio or a typed script. | "Lipsync ./talk.mp4 to ./new-take.wav" |
 | [talking-photo](skills/talking-photo) ([guide](docs/talking-photo.md)) | Makes a photo, portrait or character talk. | "Make this headshot say: welcome to the team" |
-| [ai-video-to-talking](skills/ai-video-to-talking) ([guide](docs/ai-video-to-talking.md)) | Gives dialogue to AI-generated clips from Veo, Kling, Sora and others, including multi-shot scenes. | "My Veo clip has no dialogue. Make her say this line." |
-| [translate-and-dub](skills/translate-and-dub) ([guide](docs/translate-and-dub.md)) | Dubs a video into other languages with matching lips. | "Dub this YouTube video into Spanish" |
-| [edit-dialogue](skills/edit-dialogue) ([guide](docs/edit-dialogue.md)) | Changes or removes a few spoken words in the speaker's own voice. | "Change the price I say to $49" |
-| [localize-campaign](skills/localize-campaign) ([guide](docs/localize-campaign.md)) | Localizes a set of videos across markets: plan, pilot, run, review sheet. | "Make these three ads in Spanish, German and Japanese" |
-| [batch-lipsync](skills/batch-lipsync) ([guide](docs/batch-lipsync.md)) | Lip-syncs every row of a CSV or folder within your plan's limits, with safe resume. | "Lipsync each row of leads.csv onto presenter.mp4" |
-| [troubleshoot](skills/troubleshoot) ([guide](docs/troubleshoot.md)) | Finds why a job failed, stalled or was rejected, resumes it without paying twice, and can report the problem to sync. | "My lipsync failed, why?" |
-| [sync-api](skills/sync-api) ([guide](docs/sync-api.md)) | Builds sync. into apps with the REST API or the Python and TypeScript SDKs: uploads, idempotency, webhooks, errors. | "Add sync. lipsync to my Next.js app" |
+| ai-video-to-talking ([guide](docs/ai-video-to-talking.md)) | Gives dialogue to AI-generated clips from Veo, Kling, Sora and others, including multi-shot scenes. | "My Veo clip has no dialogue. Make her say this line." |
+| translate-and-dub ([guide](docs/translate-and-dub.md)) | Dubs a video into other languages with matching lips. | "Dub this YouTube video into Spanish" |
+| edit-dialogue ([guide](docs/edit-dialogue.md)) | Changes or removes a few spoken words in the speaker's own voice. | "Change the price I say to $49" |
+| localize-campaign ([guide](docs/localize-campaign.md)) | Localizes a set of videos across markets: plan, pilot, run, review sheet. | "Make these three ads in Spanish, German and Japanese" |
+| batch-lipsync ([guide](docs/batch-lipsync.md)) | Lip-syncs every row of a CSV or folder within your plan's limits, with safe resume. | "Lipsync each row of leads.csv onto presenter.mp4" |
+| troubleshoot ([guide](docs/troubleshoot.md)) | Finds why a job failed, stalled or was rejected, resumes it without paying twice, and can report the problem to sync. | "My lipsync failed, why?" |
+| sync-api ([guide](docs/sync-api.md)) | Builds sync. into apps with the REST API or the Python and TypeScript SDKs: uploads, idempotency, webhooks, errors. | "Add sync. lipsync to my Next.js app" |
 
-Every skill quotes the cost before starting paid work and waits for your approval. Each one has a guide in [`docs/`](docs) with example prompts and common questions. The same guides, with Spanish, French, Brazilian Portuguese and German translations in [`docs/i18n/`](docs/i18n), are published at [sync.so/docs](https://sync.so/docs/plugins-and-extensions/agent-skills/overview) whenever this repo changes.
+Every skill quotes the cost before starting paid work and waits for your approval. Each one has a guide in [`docs/`](docs) with example prompts and common questions. The same guides, with Spanish, French, Brazilian Portuguese and German translations in `docs/i18n/`, are published at [sync.so/docs](https://sync.so/docs/plugins-and-extensions/agent-skills/overview) whenever this repo changes.
 
 ## Repository layout
 

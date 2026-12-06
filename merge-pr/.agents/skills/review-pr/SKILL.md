@@ -91,7 +91,7 @@ authorized dismissal with a recorded reason under the
 Use GitHub **Comment** (`COMMENTED`) for non-voting interim feedback. A completed
 formal review still requires **Approve** or **Request changes**, also on a
 high-risk PR (CI, releases, secrets, permissions); there an **Approve** from an
-account on the [high-risk approver list](../../../.github/high-risk-approvers.json)
+account on the high-risk approver list
 as it stands on protected `main` (not the PR head or a stacked branch; see the
 [high-risk rule](../../../docs/agent-collaboration.md#high-risk-changes)),
 including its agent, counts as the required listed approval. Other approvals

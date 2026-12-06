@@ -1,6 +1,5 @@
 # Primary Block Isometric Editorial Poster Style
 
-![Primary Block Isometric Editorial Poster Style preview](../../styles/primary-block-isometric-editorial-poster-style/preview-16x9.jpg)
 
 A crisp editorial poster system built from a sparse diagonal cluster of oversized rounded cuboids, oblique isometric depth, black hairline construction, bright primary-color top planes, darker side faces, oversized grotesk labels, and tiny Swiss-style perimeter copy on warm white paper.
 

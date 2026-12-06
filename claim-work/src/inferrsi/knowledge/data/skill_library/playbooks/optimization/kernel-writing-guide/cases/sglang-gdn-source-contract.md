@@ -3,7 +3,7 @@
 These are four source-grounded prompts and rubrics, not observed failures,
 executed model/agent evaluations or performance results. State: candidate;
 native execution `not_run`; agent efficacy `not_evaluated`.
-The [case record](sglang-gdn-source-contract.json) owns source identity and scope.
+The case record owns source identity and scope.
 
 ## 1. A prefill flag does not replace both operators
 

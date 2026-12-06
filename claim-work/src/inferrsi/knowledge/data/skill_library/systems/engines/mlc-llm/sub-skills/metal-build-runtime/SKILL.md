@@ -22,7 +22,7 @@ Low-level Metal belongs to MLC's pinned TVM fork, not to MLC main alone.
    iPhone/macabi static tar, x86-64 dylib and generic suffix-based builds differ.
    macabi's host triple and Metal SDK are distinct. Preserve the literal
    explicit-prefix/colon-hint behavior instead of silently normalizing it.
-3. Use the [declaration helper](scripts/audit_apple_target_declarations.py) with
+3. Use the declaration helper with
    its [bounded schema](references/helper-contract.md):
 
    ```bash

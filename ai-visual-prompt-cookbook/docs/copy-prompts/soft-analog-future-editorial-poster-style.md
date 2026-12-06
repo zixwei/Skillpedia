@@ -1,6 +1,5 @@
 # Soft Analog Future Editorial Poster
 
-![Soft Analog Future Editorial Poster preview](../../styles/soft-analog-future-editorial-poster-style/preview-16x9.jpg)
 
 A quiet analog-future editorial poster style using warm cream paper, oversized black neo-grotesk typography, strict grid rules, retro technology still life, pale-blue translucent interface panels, botanical foreground accents, and tiny bilingual information design.
 

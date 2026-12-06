@@ -8,7 +8,7 @@ B2B contact database and intent data platform with 100M+ business contacts and c
 |-------------|-----------|-------|
 | API | ✓ | Contact Search, Company Search, Enrichment, Intent Data, Scoops |
 | MCP | ✓ | Official remote server at `https://mcp.zoominfo.com/mcp` (OAuth); search and lookup are free, enrichment uses data credits |
-| CLI | ✓ | [zoominfo.js](../../../scripts/clis/zoominfo.js) |
+| CLI | ✓ | zoominfo.js |
 | SDK | - | REST API only |
 
 ## Authentication

@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 3
 
-![Chromatic Gesture Characters — Part 3 preview](../../styles/chromatic-gesture-characters-part-03/preview-16x9.jpg)
 
 Part 3 of Chromatic Gesture Characters: keeps the exaggerated geometric figures, hot-pink clashes, grainy airbrush and off-white paper while exploring topiary gardening, freediving, a chess move and carrying stacked boxes.
 

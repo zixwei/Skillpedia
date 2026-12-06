@@ -47,6 +47,6 @@ For the LLM routes, keep the request path explicit: HTTP/Engine → TokenizerMan
 
 Prefer the smallest causal hypothesis and its observable check. Keep cache identities, request lifetime, allocation ownership, and collective participation intact. Verify output correctness before accepting a performance gain; report unmeasured effects as hypotheses. If a check fails, preserve the reproducer and return to a known baseline before adding another optimization.
 
-The [native candidate map](references/native-candidates.md) points to specialized repository skills when code changes need them. It does not import or execute those skills automatically. [Source map](references/source-map.md) holds checked, commit-pinned evidence; [routing metadata](references/repo-routing-metadata.json) records AREX classification.
+The [native candidate map](references/native-candidates.md) points to specialized repository skills when code changes need them. It does not import or execute those skills automatically. [Source map](references/source-map.md) holds checked, commit-pinned evidence; routing metadata records AREX classification.
 
 Scope excludes SGLang frontend language tutorials, diffusion paths beyond the bounded supplement, full deployment automation, and untested combinations across every accelerator. The supplement concerns this repository's multimodal_gen runtime, not SGLang-Omni. Load the relevant native implementation when extending beyond the evidenced paths.

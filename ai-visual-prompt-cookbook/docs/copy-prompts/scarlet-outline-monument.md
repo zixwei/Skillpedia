@@ -1,6 +1,5 @@
 # Scarlet Outline Monument
 
-![Scarlet Outline Monument preview](../../styles/scarlet-outline-monument/preview-16x9.jpg)
 
 Vermilion-red backgrounds with cool grey and black-and-white sculptural concept painting, exaggerated perspective and giant slanted serif type; solid letters hide behind the subject, thin outline letters cross the foreground, with sparse black engineering annotations.
 

@@ -1,6 +1,5 @@
 # Monochrome Xerox Sports Dossier
 
-![Monochrome Xerox Sports Dossier preview](../../styles/monochrome-xerox-sports-dossier/preview-16x9.jpg)
 
 A black-and-white photocopied editorial collage system with oversized cropped subjects, overlapping inset photo panels, huge distressed condensed type, micro dossier labels, paper grain, halftone, scratches, and a sparse sports-press-kit mood.
 

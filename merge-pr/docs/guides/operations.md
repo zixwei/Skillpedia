@@ -525,7 +525,7 @@ The public preparation, execution and assessment API remains
 `inferrsi.apps.storage.archive`, `artifact_reader` and `result`; the directory
 creation helper is `inferrsi.apps.storage.evidence_layout.ensure_evidence_layout`.
 The CLI entry remains `inferrsi.apps.cli:main`. See the
-[output contract](apps-output.md) and [migration inventory](../apps-module-migrations.json)
+[output contract](apps-output.md) and migration inventory
 for the retired Apps imports and their canonical storage paths.
 `inferrsi.apps.handoff.bridge`, `handoff.context_provider` and
 `handoff.candidate_provider` implement execution/evidence binding, context

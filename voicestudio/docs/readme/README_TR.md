@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="VoiceStudio&#x27;nun trend veri havuzları arasında nerede sıralandığını gösteren Trendshift rozeti" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>Stratejik sponsorlar</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>Stratejik sponsorlar</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>Özel sponsor</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="Uygulama turu: ses klonlama, ses tasarımı, dublaj ve model yönetimi" width="100%" />
     </picture>
-  </a><br />
-  <sub>Demo çalışma alanı · Varsayılan koyu tema · <a href="../../docs/media/electron/voicestudio.mp4">HD turunu izleyin</a></sub>
+  <br />
+  <sub>Demo çalışma alanı · Varsayılan koyu tema · HD turunu izleyin</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="Birlikte verilen demo sesiyle ses klonlama çalışma alanı" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">Ses klonlama</a></strong><br />
 Temiz bir referans kaydını tanıdık bir sesteki konuşmaya dönüştürün.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="Video dublaj çalışma alanı" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">Video dublaj</a></strong><br />
 Orijinaline göre zamanlanmış konuşmayla videoları çevirin ve dublaj yapın.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="Ses tasarımı çalışma alanındaki bir sesi tanımlayın" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">Ses tasarımı</a></strong><br />
 Bir sesi kelimelerle tanımlayın ve onu oluşturun.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="Yerel konuşma modellerini kurun ve yönetin" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">Yerel modeller</a></strong><br />
 Motorlarınızı seçin ve yalnızca ihtiyacınız olan modelleri indirin.
     </td>
@@ -95,8 +93,8 @@ Motorlarınızı seçin ve yalnızca ihtiyacınız olan modelleri indirin.
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="Çalışma alanına genel bakış" width="100%" /></a><br /><strong>Çalışma alanına genel bakış</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="Model paketleri" width="100%" /></a><br /><strong>Model paketleri</strong></td>
+    <td width="50%"><br /><strong>Çalışma alanına genel bakış</strong></td>
+    <td width="50%"><br /><strong>Model paketleri</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@ Motorlarınızı seçin ve yalnızca ihtiyacınız olan modelleri indirin.
 
 **VoiceStudio** (varsayılan, k2-fsa/ OmniVoice tarafından desteklenmektedir) ile başlayın veya Model Yöneticisindeki düzinelerce diğer motor arasından seçim yapın. [Özellikler ve motor kataloğuna](../../docs/feature-catalog.md) bakın.
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro ve Cloud
 
@@ -117,7 +115,7 @@ Yukarıdakilerin tümü ücretsizdir, kendi donanımınızda çalışır ve hesa
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       Birden fazla makinede ücretli müşteri işleri için.
       <ul>
         <li>Müşteri işlerinizde VoiceStudio kodu için e-postayla gönderilen Ticari Lisans</li>
@@ -129,7 +127,7 @@ Yukarıdakilerin tümü ücretsizdir, kendi donanımınızda çalışır ve hesa
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Pro planlarını görün →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       Barındırılan ses ve dublaj API'si çok yakında. GPU gerekmez.
       <ul>
         <li>Konuşma, ses tasarımı ve izinli ses klonlama</li>
@@ -154,7 +152,7 @@ Yerel GGUF motorları AMD, Intel ve NVIDIA GPU’larda motora özgü Vulkan hız
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · yükleyici</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · yükleyici</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ Uygulama kullanıcı arayüzü Intel'de çalışır; başka bir bilgisayardaki V
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 Deneysel [Windows ROCm kurulumu](../../docs/install/windows-rocm.md), `gfx1030`, `gfx1031` veya `gfx1032` hedefli belirli RDNA 2 RX 6000 GPU’ları destekler; RX 6500 XT (`gfx1034`) kapsam dışındadır. Sürümü ayrıca sabitlenen CTranslate2 derlemesi, RX 6700 XT üzerinde transkripsiyon için yerel `gfx1031` çekirdekleri içerir; kurulum GPU çekirdeklerinin gerçekten çalıştığını doğrular. RX 6700 XT testleri, yerel Torch konuşma üretimini ve PyTorch Whisper’ı da kapsar. ROCm 10 üzerinde faster-whisper, güvenli CPU seçimi ve CPU’ya geri dönüş için ayrı bir çıkarım süreci kullanır. Diğer kartlar ve iş yükleri kılavuzdaki doğrulama sınırlarına tabidir. Performans ön ayarları, değiştirilen motor seçimlerinin çalışma zamanı hazırlığını kaydetmeden önce çevrimdışı bir alt süreçte doğrular ve kurulu bir çalışma zamanı başarısız olursa geri dönüş seçeneğini korur.
 
@@ -235,7 +233,7 @@ Yerel uygulama kullanıcı arayüzü; x64 Python arka ucu CPU'da emülasyon alt�
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ http://localhost:3900'yu açın ve aşağıda yazılı olan API anahtarını kul
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · F-Droid deposu</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · F-Droid deposu</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · yandan yükleme</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA · yandan yükleme</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ Ajan becerileri: `npx skills add debpalash/VoiceStudio` (ses çalışmaları iç
 VoiceStudio ücretsizdir ve ücretli bir bulut hizmetine dayanmaz. Sponsorlar; bakımcıların zamanını, test donanımını, kod imzalamayı ve sürüm altyapısını finanse ederek geliştirme ve yeni sürümlerin devam etmesini sağlar.
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 Sponsorluk soruları için [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh) ile iletişime geçin.
@@ -576,4 +574,4 @@ Kod, rapor, çeviri ve fikir gönderen herkese teşekkür ederiz. [Katkıda bulu
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

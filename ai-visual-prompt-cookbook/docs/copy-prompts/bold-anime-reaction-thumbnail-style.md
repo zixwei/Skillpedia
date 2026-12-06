@@ -1,6 +1,5 @@
 # Bold Anime Reaction Thumbnail Style
 
-![Bold Anime Reaction Thumbnail Style preview](../../styles/bold-anime-reaction-thumbnail-style/preview-16x9.jpg)
 
 A high-impact anime web-thumbnail system with oversized reaction characters, bold yellow headline typography, hard black shadows, split-screen framing, a smaller glowing action insert, and clean cel-shaded illustration.
 

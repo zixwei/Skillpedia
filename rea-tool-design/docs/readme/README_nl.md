@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="Logo van REA: Reverse Engineer Anything" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@ uitleggen hoe een functie werkt, het bewijs laten zien en een versie voor jouw p
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Je codeeragent vraagt REA wat /usr/bin/true doet. REA opent het in Hopper, vindt het startpunt op 0x100000368 en laat de twee instructies zien: mov w0, #0x0 en ret. Het programma meldt succes en stopt." width="1000" />
 
 <sub>REA opent een echt programma in Hopper voor een agent. Bij het antwoord horen de instructies waarop het gebaseerd is.</sub>
 
@@ -78,21 +76,18 @@ welk bewijs REA teruggaf en hoe het resultaat is gecontroleerd.
 
 ### Dinosaurusgame: verander hoe snel hij loopt
 
-<a href="https://rea.tools/nl/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="De nagebouwde dinosaurusgame midden in een sprong met een snelheidsschuif, naast het antwoord van de agent: de snelheid begint bij 6 en groeit elke update met 0,001, zolang die onder 13 ligt." width="800" /></a>
 
 Vind de regel die de game sneller maakt en bouw hem daarna na met een
 snelheidsschuif. [Speel de nagebouwde game](https://rea.tools/nl/examples/dino-lab/)
 
 ### Notion: volg kopiëren van de pagina tot het klembord
 
-<a href="https://rea.tools/nl/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Het pad van de kopieeractie van Notion, van de pagina via de preload en het hoofdproces naar het klembord van Electron, verbonden door het kanaal notion:clipboard:write." width="800" /></a>
 
 Volg stap voor stap hoe de desktopapp van Notion tekst en HTML kopieert, met de
 code bij elke stap. [Lees de casestudy](https://rea.tools/nl/showcase/notion/)
 
 ### Aegis: bouw de inlogcodes van een Android-app na
 
-<a href="https://rea.tools/nl/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Een demo die een kloktijd omzet in een blok van 30 seconden en een code van zes cijfers, naast het antwoord van de agent: de app combineert het bloknummer met de sleutel van het account." width="800" /></a>
 
 Ontdek hoe de authenticator Aegis zijn inlogcodes van zes cijfers maakt en bouw
 de berekening daarna na met een klok die je kunt verzetten.
@@ -100,7 +95,6 @@ de berekening daarna na met een klok die je kunt verzetten.
 
 ### DX-Ball: achterhaal de geluidspanning van een game
 
-<a href="https://rea.tools/nl/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="De berekening van de geluidspanning in DX-Ball, van de functie op 0x00406400 tot onderhouden C-code die is gecontroleerd tegen 3.205 originele gevallen." width="800" /></a>
 
 Achterhaal hoe de positie van een steen bepaalt waar je de klap hoort, en
 controleer de nagebouwde C tegen het origineel in 3.205 gevallen.
@@ -109,7 +103,6 @@ controleer de nagebouwde C tegen het origineel in 3.205 gevallen.
 
 ### CTF: los een flag-checker op
 
-<a href="https://rea.tools/nl/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Een van de maskers van de flag-checker die één positie selecteert, naast het antwoord van de agent: 26 maskers geven 26 vergelijkingen, en die oplossen geeft de flag." width="800" /></a>
 
 Vind de controles in de masked squares-uitdaging van DownUnderCTF, zet ze om in
 vergelijkingen en bevestig de flag met het originele programma.
@@ -117,7 +110,6 @@ vergelijkingen en bevestig de flag met het originele programma.
 
 ### TH04: achterhaal de kogelringen van een DOS-game
 
-<a href="https://rea.tools/nl/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Twee ringen van 16 kogels, een vaste en een die op de speler is gericht, met 16 hoekeenheden tussen elke kogel." width="800" /></a>
 
 Ontdek hoe de PC-98-game een ring van kogels verdeelt en op de speler richt.
 [Lees de casestudy](https://rea.tools/nl/showcase/th04/) ·
@@ -203,7 +195,6 @@ het opzetten van je ontwikkelomgeving en de controles, en de
 Dank aan iedereen die REA gebruikt, bugs meldt, builds test en fixes bijdraagt.
 
 <a href="https://rea.tools/nl/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Bijdragers aan REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -228,7 +219,7 @@ onderzoeken.
 
 ## Licentie
 
-[MIT](../../LICENSE)
+MIT
 
 Code die voor REA is geschreven, valt onder de MIT-licentie. Materiaal van derden behoudt
 de eigen licenties en copyrightvermeldingen; zie

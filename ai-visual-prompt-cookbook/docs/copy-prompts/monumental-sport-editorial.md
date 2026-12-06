@@ -1,6 +1,5 @@
 # Monumental Sport Editorial
 
-![Monumental Sport Editorial preview](../../styles/monumental-sport-editorial/preview-16x9.jpg)
 
 A premium campaign-poster system built from lifelike athletic photography, monumental condensed white typography, warm stone neutrals, deep black shapes, and precise image-type collisions.
 

@@ -1,6 +1,5 @@
 # Jagged Red Street Photo Event Poster Style
 
-![Jagged Red Street Photo Event Poster Style preview](../../styles/jagged-red-street-photo-event-poster-style/preview-16x9.jpg)
 
 A high-impact street event poster system combining a black-and-white documentary photo core, oversized jagged red and black display lettering, thick white sticker-like gutters, and sparse three-color print energy.
 

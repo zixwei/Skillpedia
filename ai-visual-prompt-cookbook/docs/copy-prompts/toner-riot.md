@@ -1,6 +1,5 @@
 # Toner Riot
 
-![Toner Riot preview](../../styles/toner-riot/preview-16x9.jpg)
 
 Electric-green character key art crushed into coarse circular screen and acid-lime square dither, with industrial titles and abrupt straight print splices. The image emerges from damaged information, not polished illustration.
 

@@ -1,6 +1,5 @@
 # Burnt Orange Halftone Hero Collage
 
-![Burnt Orange Halftone Hero Collage preview](../../styles/burnt-orange-halftone-hero-collage/preview-16x9.jpg)
 
 A dense celebratory editorial poster system that combines one warm, flash-lit photographic hero cutout with burnt-orange screenprint panels, monumental condensed headline type, coarse halftone diagrams, dry-brush lettering, a looping foreground flourish, a monochrome base strip, and disciplined magazine microtype on aged cream paper.
 

@@ -1,6 +1,5 @@
 # Skyward Condensed Action
 
-![Skyward Condensed Action preview](../../styles/skyward-condensed-action/preview-16x9.jpg)
 
 Worm-eye airborne sports photography against expansive cool blue sky, with monumental ultra-condensed fluorescent uppercase type occluded by a sharply foreshortened human silhouette.
 

@@ -10,7 +10,7 @@ API facts below were checked against the [LinkedIn Marketing API docs](https://l
 |-------------|-----------|-------|
 | API | ✓ | Versioned Marketing API at `https://api.linkedin.com/rest` (accounts, campaigns, creatives, targeting, audiences, reporting) |
 | MCP | - | No official server; [Composio](composio.md) offers a LinkedIn toolkit |
-| CLI | [✓](../../../scripts/clis/linkedin-ads.js) | Zero-dependency Node.js CLI (versioned REST API) |
+| CLI | ✓ | Zero-dependency Node.js CLI (versioned REST API) |
 | SDK | - | API-only (community libraries available) |
 
 ## Authentication

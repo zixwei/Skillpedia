@@ -19,9 +19,8 @@
 
 **3 分钟口播，剪出 30 秒重点。**
 
-[观看参考片：Ali Abdaal · 5 tools I use every day](../library/skills/openmotion-presenter-story/assets/ali-abdaal-workflow-reference.mp4)
+观看参考片：Ali Abdaal · 5 tools I use every day
 
-![AI 口播精剪](readme/examples/talking-head.jpg)
 
 - **输入:** 你的录制素材＋字幕或时间码
 - **观察重点:** 结论前置，精简重复，用字幕与 B-roll 接住重点。
@@ -45,9 +44,8 @@
 
 **把零散片段，剪成一段 100 天故事。**
 
-[100 days with stickers and photo cards · Hyperframes catalog](https://www.instagram.com/reel/Dd6vHlQgpok/) · [▶ 完整参考](readme/media/hundred-days-story-reference.mp4)
+[100 days with stickers and photo cards · Hyperframes catalog](https://www.instagram.com/reel/Dd6vHlQgpok/) · ▶ 完整参考
 
-![AI 素材重组与改稿](readme/examples/story-recut.jpg)
 
 - **输入:** 片段、照片、旁白与故事梗概
 - **观察重点:** 用照片拼贴、章节和旁白重排故事，做出自己的叙事节奏。
@@ -71,9 +69,8 @@ readme/media/hundred-days-story-reference.mp4
 
 **让新功能，成为发布片的主角。**
 
-[Stripe Treasury · 00:21.50–00:26.50](https://x.com/stripe/status/2049621560743608481) · [可编辑的海岸胶片](../examples/brand-studies/stripe/index.html)
+[Stripe Treasury · 00:21.50–00:26.50](https://x.com/stripe/status/2049621560743608481) · 可编辑的海岸胶片
 
-![产品发布与功能演示](../examples/brand-studies/stripe/coast.jpg)
 
 - **输入:** 真实界面、功能简报与 Brandkit
 - **观察重点:** 功能揭示、界面特写、成果展示，组成一支完整发布片。
@@ -96,9 +93,8 @@ readme/media/hundred-days-story-reference.mp4
 
 **复刻节奏与结构，换成你的表达。**
 
-[观看参考片：Lovable: Aesthetics Update · @lovable_dev](readme/media/jake-lovable-reference.mp4)
+观看参考片：Lovable: Aesthetics Update · @lovable_dev
 
-![Viral video 复刻](readme/examples/viral-remix.jpg)
 
 - **输入:** 参考视频＋你的文案、画面与品牌
 - **观察重点:** 拆解开场、动态排版与转场，再重建成可修改的个人版本。
@@ -121,9 +117,8 @@ readme/media/jake-lovable-reference.mp4
 
 **一个复杂流程，讲成三个清楚步骤。**
 
-[观看参考片：Authorize Once, Everyone Connected](readme/media/remix-authorize-once-reference.mp4)
+观看参考片：Authorize Once, Everyone Connected
 
-![讲解与教程](readme/examples/explainer.jpg)
 
 - **输入:** 操作流程、脚本与准确的界面素材
 - **观察重点:** 每个场景只讲一步，用标注、连线与界面变化引导理解。
@@ -147,9 +142,8 @@ readme/media/remix-authorize-once-reference.mp4
 
 **让数字有重点，让变化被看见。**
 
-[Animated comparison bars · @Vintage_god](https://x.com/Vintage_god/status/2106817967967056165) · [▶ 完整参考](readme/media/M1128-clip.mp4)
+[Animated comparison bars · @Vintage_god](https://x.com/Vintage_god/status/2106817967967056165) · ▶ 完整参考
 
-![数据故事与动态图表](readme/examples/data-story.jpg)
 
 - **输入:** 你的数据、单位、出处与结论
 - **观察重点:** 从基线到变化，再落到结论；用动态数值与图表突出对比。
@@ -173,9 +167,8 @@ readme/media/M1128-clip.mp4
 
 **让一段音乐，长出自己的视觉。**
 
-[Lyria 3 visual sequence · @GoogleAI](https://x.com/GoogleAI/status/2024154215182926027) · [▶ 完整参考](readme/media/M1139-clip.mp4)
+[Lyria 3 visual sequence · @GoogleAI](https://x.com/GoogleAI/status/2024154215182926027) · ▶ 完整参考
 
-![音乐与艺术视觉](readme/examples/music-visual.jpg)
 
 - **输入:** 音轨、情绪方向与节拍或提示点
 - **观察重点:** 用色彩、层叠图形与动态排版，回应音乐中的关键时刻。
@@ -196,4 +189,4 @@ readme/media/M1139-clip.mp4
 
 预览和导出检查不自动证明观众理解、传播效果或人工视觉认可。确认内容准确、节奏符合简报、工程可继续编辑、输出文件可播放后，再记录本次实际验收结果。参考中的第三方品牌、人物和业务指标不属于 OpenMotion 的产品主张。
 
-[原始目录](../web/catalog/hyperframes.json)保留条目；[片段清单](readme/examples/manifest.json)记录准确来源、时间范围与文件校验信息。署名沿用目录；标为 Hyperframes catalog 的两条只表示收录来源，不推断原作者。
+原始目录保留条目；片段清单记录准确来源、时间范围与文件校验信息。署名沿用目录；标为 Hyperframes catalog 的两条只表示收录来源，不推断原作者。

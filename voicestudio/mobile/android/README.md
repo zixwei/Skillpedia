@@ -84,7 +84,7 @@ puts the privacy explanation behind its info action, and shows contributors in o
 scrollable row with a fixed All link; the six task cards fit above the dock at
 360 × 800 dp with the default text size.
 
-[Home screenshot](../../docs/media/mobile/android-home.png) · [Speech screenshot](../../docs/media/mobile/android-speak.png) Settings groups related rows;
+Home screenshot · Speech screenshot Settings groups related rows;
 Empty voice and dictation screens show a centered explanation and their primary action.
 
 Speech has a large editor with placeholder-only copy, grouped voice/model/language

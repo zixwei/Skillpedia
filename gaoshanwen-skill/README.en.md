@@ -519,7 +519,7 @@ See [SECURITY.md](SECURITY.md) for security policies.
 
 ## Citation
 
-If you use this SKILL in academic research, see [CITATION.cff](CITATION.cff).
+If you use this SKILL in academic research, see CITATION.cff.
 
 ---
 

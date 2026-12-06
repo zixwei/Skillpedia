@@ -2,7 +2,7 @@
 
 All findings below are source facts or operational interpretations at the
 immutable revisions in [repo provenance](repo-provenance.md). None is a device
-execution result. The [machine readset](source-manifest.json) records each
+execution result. The machine readset records each
 inspected file's Git blob OID/SHA-256, checkout SHA-256 and exact inspected spans.
 Enumeration alone is not semantic inspection. Repeated slices are consolidated;
 no full-file read is inferred from a fetched file or hash.

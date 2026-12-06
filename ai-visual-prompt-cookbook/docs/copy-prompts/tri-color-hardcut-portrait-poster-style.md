@@ -1,6 +1,5 @@
 # Tri Color Hardcut Portrait Poster Style
 
-![Tri Color Hardcut Portrait Poster Style preview](../../styles/tri-color-hardcut-portrait-poster-style/preview-16x9.jpg)
 
 A clean three-color hardcut portrait poster style using flat teal background fields, coral-red subject planes, and near-black silhouettes or shadows, with all detail reduced into large hard-edged vector-like cutouts.
 

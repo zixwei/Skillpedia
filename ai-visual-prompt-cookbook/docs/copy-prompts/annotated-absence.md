@@ -1,6 +1,5 @@
 # Annotated Absence
 
-![Annotated Absence preview](../../styles/annotated-absence/preview-16x9.jpg)
 
 A photographic subject yields to white paper, retained as hand-traced contour, intimate word labels and sparse gray image fragments.
 

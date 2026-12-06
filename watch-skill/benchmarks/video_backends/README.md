@@ -10,7 +10,7 @@ uv run --no-sync python benchmarks/video_backends/make_fixtures.py
 watch-skill bench video-backend adversal --write benchmarks/video_backends/adversal/RESULTS.md
 ```
 
-Results live per vendor: [adversal/](adversal/).
+Results live per vendor: adversal/.
 
 ## What makes this measurable
 

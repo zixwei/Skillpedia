@@ -83,9 +83,9 @@ decision operations to fill their missing associations.
 The following screenshots show the implemented panel using synthetic inputs
 and synthetic measurements; they are not real optimization results:
 
-- [Default layout, round 1 in Chinese](../../assets/dashboard-round-decisions-default-zh.png)
-- [Profile layout, round 1 in Chinese](../../assets/dashboard-round-decisions-profile-zh.png)
-- [Mobile profile layout in Chinese](../../assets/dashboard-round-decisions-mobile-zh.png)
+- Default layout, round 1 in Chinese
+- Profile layout, round 1 in Chinese
+- Mobile profile layout in Chinese
 
 ## Execution observations
 
@@ -288,10 +288,10 @@ PR and CI.
 
 | View | Default layout | Profile layout |
 | --- | --- | --- |
-| Capture selection and budget | [Capture](../../assets/dashboard-knowledge-default-capture.png) | [Capture](../../assets/dashboard-knowledge-profile-capture.png) |
-| Run details and return navigation | [Run review](../../assets/dashboard-knowledge-default-run-review.png) | [Run review](../../assets/dashboard-knowledge-profile-run-review.png) |
-| Shared v2 records | [Archive](../../assets/dashboard-knowledge-default-archive-v2.png) | [Archive](../../assets/dashboard-knowledge-profile-archive-v2.png) |
-| Chinese narrow viewport | [Mobile](../../assets/dashboard-knowledge-default-mobile-zh.png) | [Mobile](../../assets/dashboard-knowledge-profile-mobile-zh.png) |
+| Capture selection and budget | Capture | Capture |
+| Run details and return navigation | Run review | Run review |
+| Shared v2 records | Archive | Archive |
+| Chinese narrow viewport | Mobile | Mobile |
 
 The delivery includes existing-field projection, execution observations and
 shared-record navigation. It does not deliver a general token/cost ledger,

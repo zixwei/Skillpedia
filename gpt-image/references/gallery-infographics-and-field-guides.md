@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/infographics-field-guides/song-dynasty-feed.png`
 
-  <img src="../../../docs/infographics-field-guides/song-dynasty-feed.png" alt="song dynasty feed" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: @Panda20230902 · Source: [X](https://x.com/Panda20230902)
 
 ```text
@@ -19,7 +18,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/infographics-field-guides/museum-infographic.png`
 
-  <img src="../../../docs/infographics-field-guides/museum-infographic.png" alt="museum infographic" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: @MrLarus · Source: [X](https://x.com/MrLarus)
 
 ```text
@@ -45,7 +43,6 @@ Avoid: poster feel, studio portrait feel, e-commerce feel, anime feel, cosplay f
 
 - Image: `docs/infographics-field-guides/encyclopedia-panda.png`
 
-  <img src="../../../docs/infographics-field-guides/encyclopedia-panda.png" alt="encyclopedia panda" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: @MrLarus · Source: [X](https://x.com/MrLarus)
 
 ```text
@@ -72,7 +69,6 @@ Do not make it look like a commercial promo poster. Emphasize knowledge organiza
 
 - Image: `docs/infographics-field-guides/seoul-travel-guide.png`
 
-  <img src="../../../docs/infographics-field-guides/seoul-travel-guide.png" alt="seoul travel guide" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e8cd0d0000000023007215)
 
 ```text
@@ -83,7 +79,6 @@ Generate a polished one-page Chinese travel guide poster for a fast weekend trip
 
 - Image: `docs/infographics-field-guides/snow-leopard-encyclopedia-card.png`
 
-  <img src="../../../docs/infographics-field-guides/snow-leopard-encyclopedia-card.png" alt="snow leopard encyclopedia card" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e832170000000023012116)
 
 ```text
@@ -94,7 +89,6 @@ Generate a high-quality vertical science encyclopedia card about "雪豹 Snow Le
 
 - Image: `docs/infographics-field-guides/cooking-tutorial-card.png`
 
-  <img src="../../../docs/infographics-field-guides/cooking-tutorial-card.png" alt="cooking tutorial card" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e8eeed0000000021004a54)
 
 ```text
@@ -105,7 +99,6 @@ Create a Xiaohongshu-style viral cooking tutorial image in a 3:4 vertical layout
 
 - Image: `docs/infographics-field-guides/camera-styles-infographic.png`
 
-  <img src="../../../docs/infographics-field-guides/camera-styles-infographic.png" alt="camera styles infographic" width="420"/>
 - Metadata: Infographics & Field Guides · `landscape` · `1536x1024` · Author: @Vtrivedy10 · Source: [X](https://x.com/Vtrivedy10/status/2046771959157887014)
 
 ```text
@@ -116,7 +109,6 @@ Make me an image in 35 mm film style of a diagram showing the knowledge of camer
 
 - Image: `docs/infographics-field-guides/endangered-animal-chinese-infographic.png`
 
-  <img src="../../../docs/infographics-field-guides/endangered-animal-chinese-infographic.png" alt="endangered animal chinese infographic" width="420"/>
 - Metadata: Infographics & Field Guides · `portrait` · `1024x1536` · Author: @billtheinvestor · Source: [X](https://x.com/billtheinvestor/status/2047153211560399009)
 
 ```text
@@ -128,7 +120,6 @@ Create a visually rich infographic in Chinese about an endangered animal. Start 
 - Image: `docs/infographics-field-guides/overthinking-departments-26.png`
 - Display derivative: `docs/assets/previews/overthinking-departments-26.webp` (full-resolution lossless WebP; PNG retained).
 
-  <a href="../../../docs/infographics-field-guides/overthinking-departments-26.png"><img src="../../../docs/assets/previews/overthinking-departments-26.webp" alt="Inside the overthinking department" width="420"/></a>
 - Metadata: `gpt-image-2.6-flare` · `1024x1536` · `high` · generation · `2026-11-09` · Author: u/Ohsusannamarie · Source: [original post](https://www.reddit.com/r/ChatGPT/comments/1w0jh1w/i_started_asking_chatgpt_to_create_images_using/)
 - Adaptation: Inspired by the original Inside My Brain and brain-as-an-organisation prompts; all persona details here are fictional. The exact executed prompt below includes our scenario and layout choices.
 
@@ -146,7 +137,6 @@ An elaborate illustrated cutaway of a fictional overthinker’s brain shaped lik
 - Output: `docs/infographics-field-guides/brain-office-loop.gif`; 2.6 Flare reference edit, `512x768`, `medium`, 9 frames × 200 ms, 1.8 s, `2026-11-09`.
 - Input: `docs/infographics-field-guides/overthinking-departments-26.png`. Animation brief and webpage: Curated; original concept credit remains u/Ohsusannamarie above.
 
-  <a href="../../../docs/demos/brain-office.html"><img src="../../../docs/infographics-field-guides/brain-office-loop.gif" alt="Animated overthinking office" width="300"/></a>
 
 **Animation prompt**
 
@@ -158,14 +148,13 @@ Animate this exact illustrated brain-office cutaway as a short seamless looping 
 gpt-image --model gpt-image-2.6-flare -i docs/infographics-field-guides/overthinking-departments-26.png -p "<ANIMATION PROMPT ABOVE>" --format gif --frames 9 --frame-duration 200 --size 512x768 --quality medium -f brain-office.gif
 ```
 
-The motion is subtle and small lettering changes between frames. The [interactive website](../../../docs/demos/brain-office.html) adds readable HTML room descriptions, clickable hotspots and a clock-in/out motion toggle. Its layout and controls are code, not generated image content.
+The motion is subtle and small lettering changes between frames. The interactive website adds readable HTML room descriptions, clickable hotspots and a clock-in/out motion toggle. Its layout and controls are code, not generated image content.
 
 ### No. 169 · Flat-pack dragon assembly
 
 - Image: `docs/infographics-field-guides/flatpack-dragon-26.png`
 - Display derivative: `docs/assets/previews/flatpack-dragon-26.webp` (full-resolution lossless WebP; PNG retained).
 
-  <a href="../../../docs/infographics-field-guides/flatpack-dragon-26.png"><img src="../../../docs/assets/previews/flatpack-dragon-26.webp" alt="Flat-pack dragon assembly" width="420"/></a>
 - Metadata: `gpt-image-2.6-flare` · `1024x1536` · `high` · generation · `2026-11-09` · Author: u/Mary_ry · Source: [original post](https://www.reddit.com/r/ChatGPT/comments/1pd0qeu/from_nuclear_to_summoning_a_dragon_ais_cursed/)
 - Adaptation: The original asks for furniture-assembly instructions for something that should never have a furniture manual. This adaptation selects a fictional dragon. The exact executed prompt below includes our scenario and layout choices.
 

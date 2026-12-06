@@ -1,6 +1,5 @@
 # Split Scorched Editorial Poster
 
-![Split Scorched Editorial Poster preview](../../styles/split-scorched-editorial-poster/preview-16x9.jpg)
 
 A high-contrast editorial campaign-poster system built from three interacting depth planes: a shadowed atmosphere, a monumental cropped hero, and one oversized foreground object that breaks the dark-versus-paper seam. The visual tension comes from that object intruding into the otherwise quiet warm-paper information field.
 

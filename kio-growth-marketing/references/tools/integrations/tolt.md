@@ -8,7 +8,7 @@ Affiliate program management for SaaS, with Stripe and Paddle integration.
 |-------------|-----------|-------|
 | API | ✓ | REST API for partners, customers, commissions |
 | MCP | ✓ | Official server ([announcement](https://tolt.com/blog/tolt-mcp)), checked 2026-10-27 |
-| CLI | ✓ | [tolt.js](../../../scripts/clis/tolt.js) |
+| CLI | ✓ | tolt.js |
 | SDK | - | JavaScript snippet for tracking |
 
 ## Authentication

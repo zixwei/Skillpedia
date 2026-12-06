@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA：逆向一切 標誌" width="200">
 
 # REA：逆向一切
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="你的程式開發 AI 代理詢問 REA：/usr/bin/true 是做什麼的。REA 在 Hopper 中開啟它，找到位於 0x100000368 的進入點，並展示兩條指令：mov w0, #0x0 和 ret。程式回報成功並結束。" width="1000" />
 
 <sub>REA 為 AI 代理在 Hopper 中開啟一個真實程式。答案附上了背後的指令。</sub>
 
@@ -56,26 +54,22 @@ npx rea-agents setup
 
 ### 恐龍遊戲：改變它的執行速度
 
-<a href="https://rea.tools/zh-TW/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="重建的恐龍遊戲正在跳躍，旁邊有速度滑桿，以及 AI 代理的回答：速度從 6 開始，只要低於 13，每次更新增加 0.001。" width="800" /></a>
 
 找到讓遊戲加速的規則，然後帶著速度滑桿把它重建出來。
 [試玩重建的遊戲](https://rea.tools/zh-TW/examples/dino-lab/)
 
 ### Notion：追蹤一次複製，從頁面到剪貼簿
 
-<a href="https://rea.tools/zh-TW/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion 複製操作的路徑：從頁面經過 preload 和主程序到達 Electron 的剪貼簿，由 notion:clipboard:write 通道連接。" width="800" /></a>
 
 一步步追蹤 Notion 桌面應用如何複製文字和 HTML，並附上每一步的程式碼。[閱讀案例](https://rea.tools/zh-TW/showcase/notion/)
 
 ### Aegis：重建一個 Android 應用的登入驗證碼
 
-<a href="https://rea.tools/zh-TW/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="一個示範：把時鐘時間轉換為 30 秒的時間區段和六位數驗證碼，旁邊是 AI 代理的回答：應用把時間區段編號與帳戶金鑰混合計算。" width="800" /></a>
 
 找出 Aegis 驗證器如何產生六位數登入驗證碼，然後用一個可以撥動的時鐘重建這個計算。[閱讀案例](https://rea.tools/zh-TW/showcase/aegis/)
 
 ### DX-Ball：還原遊戲的聲音左右定位
 
-<a href="https://rea.tools/zh-TW/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball 的聲音定位計算：從位於 0x00406400 的函式到可維護的 C 程式碼，並用 3,205 個原始案例驗證。" width="800" /></a>
 
 還原磚塊的位置如何決定你聽到撞擊聲的方向，並用 3,205 個案例把重建的 C 程式碼與原版對照檢查。
 [閱讀案例](https://rea.tools/zh-TW/showcase/dx-ball/) ·
@@ -83,14 +77,12 @@ npx rea-agents setup
 
 ### CTF：破解一個 flag 檢查程式
 
-<a href="https://rea.tools/zh-TW/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="flag 檢查程式的其中一個遮罩只選中一個位置，旁邊是 AI 代理的回答：26 個遮罩給出 26 個方程式，解出它們就得到 flag。" width="800" /></a>
 
 找出 DownUnderCTF 中 masked squares 題目的檢查邏輯，把它們轉成方程式，並用原始程式確認 flag。
 [閱讀案例](https://rea.tools/zh-TW/showcase/ctf/)
 
 ### TH04：還原 DOS 遊戲的環形彈幕
 
-<a href="https://rea.tools/zh-TW/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="兩個各含 16 顆子彈的彈幕環，一個方向固定，一個瞄準玩家，子彈之間相隔 16 個角度單位。" width="800" /></a>
 
 找出這款 PC-98 遊戲如何排列一圈子彈，並讓它瞄準玩家。
 [閱讀案例](https://rea.tools/zh-TW/showcase/th04/) ·
@@ -153,7 +145,6 @@ REA 支援原生二進位檔案、JavaScript 和 Electron 應用、網站、.NET
 感謝每一位使用 REA、回報錯誤、測試建置和貢獻修正的朋友。
 
 <a href="https://rea.tools/zh-TW/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA 貢獻者" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -175,7 +166,7 @@ REA 用於合法的研究、教育、互通性、軟體保存，以及分析你�
 
 ## 授權條款
 
-[MIT](../../LICENSE)
+MIT
 
 REA 自行編寫的程式碼採用 MIT 授權；第三方內容保留各自的授權和著作權聲明。
 依賴清單、授權原文及外部工具條款見[第三方聲明](../../THIRD_PARTY_NOTICES.md)。

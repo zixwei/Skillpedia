@@ -76,7 +76,7 @@ The language-specific additions include Traditional Chinese, Japanese, Korean, A
 3. Import the returned local `importItems` with the existing `openmotion_import_assets` Tool. Font files and optional license text become one versioned project change; the Tool returns actual font metadata and project-relative @font-face CSS.
 4. Read the new revision/version, save the relevant CSS/text through `openmotion_edit_project`, then inspect the actual copy and reading window. For nested stylesheets, resolve CSS URLs relative to their location.
 
-The authoritative [metadata](../skills/openmotion-production/fonts/catalog.json) lives with the Skill so installed Skill-only hosts can filter it locally. MCP's index and family details are projections of the same file. [Typography guidance](../skills/openmotion-production/references/typography.md) and the [resource workflow](../skills/openmotion-production/references/fonts.md) describe selection and validation.
+The authoritative metadata lives with the Skill so installed Skill-only hosts can filter it locally. MCP's index and family details are projections of the same file. [Typography guidance](../skills/openmotion-production/references/typography.md) and the [resource workflow](../skills/openmotion-production/references/fonts.md) describe selection and validation.
 
 ## Storage and delivery
 

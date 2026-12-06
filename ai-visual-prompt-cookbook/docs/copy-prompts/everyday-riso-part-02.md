@@ -1,6 +1,5 @@
 # Everyday Riso — Part 2
 
-![Everyday Riso — Part 2 preview](../../styles/everyday-riso-part-02/preview-16x9.jpg)
 
 Part 2 of Everyday Riso: four new everyday cases — moving day, morning coffee, an ice-cream treat and a bakery bike ride — in the same three-ink orange, olive and near-black risograph system on cream paper, with one chunky rounded person, exactly one absurdly oversized object, visible misregistration and halftone grain, and one tiny black corner label.
 

@@ -1,6 +1,5 @@
 # Vermilion Photocopy Tension Editorial
 
-![Vermilion Photocopy Tension Editorial preview](../../styles/vermilion-photocopy-tension-editorial/preview-16x9.jpg)
 
 A confrontational editorial poster system built from one monumentally cropped black-and-white photograph, near-binary photocopy contrast, dense analog grain, an oversized vertical condensed headline, compact annotation blocks, and a single vermilion ink layer that cuts across the image as urgent shards and edge-born organic forms.
 

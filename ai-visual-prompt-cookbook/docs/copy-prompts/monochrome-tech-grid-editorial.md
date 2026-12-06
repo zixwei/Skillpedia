@@ -1,6 +1,5 @@
 # Monochrome Tech-Grid Editorial
 
-![Monochrome Tech-Grid Editorial preview](../../styles/monochrome-tech-grid-editorial/preview-16x9.jpg)
 
 A severe black-and-white editorial poster system that combines an oversized compressed headline, a dense modular field of technical micro-information, and one documentary photograph cropped with monumental scale. Off-white paper, distressed ink, thin rules, registration motifs, and a restrained safety-red accent make the layout feel like an experimental identity manual crossed with an archival industrial contact sheet.
 

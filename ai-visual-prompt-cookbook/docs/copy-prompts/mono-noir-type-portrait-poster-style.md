@@ -1,6 +1,5 @@
 # Mono Noir Type Portrait Poster Style
 
-![Mono Noir Type Portrait Poster Style preview](../../styles/mono-noir-type-portrait-poster-style/preview-16x9.jpg)
 
 A stark black-and-white editorial poster system pairing a close, high-contrast photographic portrait with oversized lowercase neo-grotesk typography. One headline word is reversed into a clean white rectangular label while the remaining words sit as heavy white type over a charcoal background.
 

@@ -1,6 +1,5 @@
 # Neon Scribble Editorial Poster
 
-![Neon Scribble Editorial Poster preview](../../styles/neon-scribble-editorial-poster/preview-16x9.jpg)
 
 A confrontational editorial poster system built from monumental ultra-condensed red typography, one centrally cropped black-and-white halftone portrait, offset rectangular photo fragments, and spontaneous electric-blue and acid-green marker annotations on warm cream paper.
 

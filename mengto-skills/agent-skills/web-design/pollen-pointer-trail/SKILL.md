@@ -13,4 +13,4 @@ Use a fixed pool with position, velocity, birth time, lifetime and size. Batch t
 
 Check rapid zigzags, a stationary pointer and leaving across a button. Disable decorative emission under reduced motion and allow touch to scroll the page normally.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

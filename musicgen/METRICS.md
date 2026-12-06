@@ -38,7 +38,7 @@ to enable ViSQOL computations in AudioCraft:
 dora run <...> evaluate.metrics.visqol=true metrics.visqol.bin=<path_to_visqol>
 ```
 
-See an example grid: [Compression with ViSQOL](../audiocraft/grids/compression/encodec_musicgen_32khz.py)
+See an example grid: Compression with ViSQOL
 
 To learn more about ViSQOL and how to build ViSQOL binary using bazel, please refer to the
 instructions available in the [open source repository](https://github.com/google/visqol).
@@ -52,7 +52,7 @@ Similarly to ViSQOL, we use a Python wrapper around the Frechet Audio Distance
 in TensorFlow.
 
 Note that we had to make several changes to the actual code in order to make it work.
-Please refer to the [FrechetAudioDistanceMetric](../audiocraft/metrics/fad.py) class documentation
+Please refer to the FrechetAudioDistanceMetric class documentation
 for more details. We do not plan to provide further support in obtaining a working setup for the
 Frechet Audio Distance at this stage.
 
@@ -62,7 +62,7 @@ Frechet Audio Distance at this stage.
 dora run <...> evaluate.metrics.fad=true metrics.fad.bin=<path_to_google_research_repository>
 ```
 
-See an example grid: [Evaluation with FAD](../audiocraft/grids/musicgen/musicgen_pretrained_32khz_eval.py)
+See an example grid: Evaluation with FAD
 
 #### Kullback-Leibler Divergence
 
@@ -123,9 +123,9 @@ fed in EnCodec instead of the generated sample using the flag `<metric>.use_gt=t
 ## Example usage
 
 You will find example of configuration for the different metrics introduced above in:
-* The [musicgen's default solver](../config/solver/musicgen/default.yaml) for all audio generation metrics
-* The [compression's default solver](../config/solver/compression/default.yaml) for all audio synthesis metrics
+* The musicgen's default solver for all audio generation metrics
+* The compression's default solver for all audio synthesis metrics
 
 Similarly, we provide different examples in our grids:
-* [Evaluation with ViSQOL](../audiocraft/grids/compression/encodec_musicgen_32khz.py)
-* [Evaluation with FAD and others](../audiocraft/grids/musicgen/musicgen_pretrained_32khz_eval.py)
+* Evaluation with ViSQOL
+* Evaluation with FAD and others

@@ -67,4 +67,4 @@ Read this before applying the graph to a checkout. Refresh the affected evidence
 }
 ```
 
-Source license is Apache-2.0; the complete upstream license is retained as [LICENSE](../LICENSE). Model weights, external kernel packages and storage backends have their own licenses and compatibility boundaries. Source dependency pins are declarations, not packages installed or validated in this extraction environment. Read [source evidence](source-map.md) and [native candidates](native-candidates.md).
+Source license is Apache-2.0; the complete upstream license is retained as LICENSE. Model weights, external kernel packages and storage backends have their own licenses and compatibility boundaries. Source dependency pins are declarations, not packages installed or validated in this extraction environment. Read [source evidence](source-map.md) and [native candidates](native-candidates.md).

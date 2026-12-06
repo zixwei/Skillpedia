@@ -25,7 +25,7 @@ G2/G3 use `local_authority.read_canonical_todos_if_promoted`,
 G4–G6 use the shared `quota_run_decision.json` fixture and the Python/TypeScript
 decision tests. G7 uses the Python terminal projection in
 `test_terminal_closure_precedes_automation_upgrade`; the terminal helper's full
-implementation is outside this readset. The [ledger](source-ledger.json) and
+implementation is outside this readset. The ledger and
 [decision ownership](mechanisms.md#decision-ownership-and-order) link these
 sources.
 

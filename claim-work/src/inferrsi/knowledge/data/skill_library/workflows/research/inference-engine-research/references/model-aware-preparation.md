@@ -25,11 +25,11 @@ inferrsi find "MiniMax-H3 component inventory on Apple Silicon"
 ```
 
 Open the h3.c residency audit with the read command on its hit. Its
-[model profile](../../../../systems/engines/h3-c/audit-h3-runtime-residency/references/minimax-h3-profile.json)
+model profile
 contains the model-card revision, aliases, tasks, modalities, component roles
 and proposed research topics. Use the hit's owner and revision to read
 `references/minimax-h3-profile.json`. The same owner has the
-[weight inventory](../../../../systems/engines/h3-c/audit-h3-runtime-residency/references/minimax-h3-weight-inventory.json)
+weight inventory
 and [Apple feasibility comparison](../../../../systems/engines/h3-c/audit-h3-runtime-residency/references/minimax-h3-apple.md).
 For a new model, get the corresponding facts from its card, configs and selected
 checkpoint before choosing the next questions.

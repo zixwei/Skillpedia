@@ -4,7 +4,7 @@ Use this reference when designing or auditing a streaming TTS benchmark whose
 chunks share model state or are scheduled against estimated playback time.
 It derives from [Faster CosyVoice][source] at
 `f1049c59196c2c1a890079abc56056b43f27cd1d`, inspected 2026-11-03. The
-[source record](faster-cosyvoice-source.json) preserves the exact bounded
+source record preserves the exact bounded
 readset, file identities and rights. This is source-derived **candidate**
 guidance: native/model/device/quality/service execution is **not_run** and
 efficacy is **not_evaluated**.
@@ -164,7 +164,7 @@ Selected NVIDIA and Alibaba files have Apache-2.0 headers; those do not license
 other files. The vendored HiFT generator names unpinned HiFi-GAN,
 ParallelWaveGAN and BigVGAN origins, and Nari-compatible comments do not resolve
 implementation lineage. Exact header scopes, unresolved inheritance and other
-unlicensed files remain in the [source record](faster-cosyvoice-source.json).
+unlicensed files remain in the source record.
 
 This reference contains original analysis and immutable links. It copies no
 upstream implementation, patch, audio, model, dataset, paper or figure. Source

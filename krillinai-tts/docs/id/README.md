@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   Ruang kerja AI sumber terbuka & Skills untuk kreator
@@ -27,7 +26,6 @@
 
 </div>
 
-![Ruang kerja Agent OpenCreator](../images/opencreator-home-en.png)
 
 ## Ikhtisar Proyek
 
@@ -72,7 +70,6 @@ Rilis saat ini mencakup enam alat kreasi. Model dan layanan yang tersedia bergan
 
 Buka Dashboard untuk menerjemahkan atau mengunduh video, membuat thumbnail atau gambar, menghasilkan sulih suara dengan Text to Speech, atau membuat video dengan Seedance.
 
-![Dashboard Kreasi OpenCreator](../images/product/opencreator-dashboard-en.png)
 
 > Alat kreasi baru terus ditambahkan.
 
@@ -118,7 +115,6 @@ Koleksi ini memadukan templat buatan OpenCreator dan kreator independen. Untuk t
 
 Buka templat untuk melihat contoh hasil, prompt, pengaturan, tag, pembuat, dan sumber aslinya. Pilih **Gunakan templat ini** untuk langsung memulai kreasi, lalu sesuaikan input sesuai kebutuhan.
 
-![Detail templat kreasi gambar dengan contoh hasil, pengaturan, dan prompt](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -172,16 +168,16 @@ Tabel berikut menampilkan preset penyedia dan model yang direkomendasikan; keter
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -191,10 +187,10 @@ Tabel berikut menampilkan preset penyedia dan model yang direkomendasikan; keter
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -202,9 +198,9 @@ Tabel berikut menampilkan preset penyedia dan model yang direkomendasikan; keter
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -212,8 +208,8 @@ Tabel berikut menampilkan preset penyedia dan model yang direkomendasikan; keter
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -231,7 +227,6 @@ Contoh publik di bawah ini dibuat saat OpenCreator masih bernama KrillinAI. Cont
 
 Proyek ini menghasilkan file subtitel di bawah dari video lokal berdurasi 46 menit dalam satu kali proses, tanpa penyesuaian subtitel secara manual. Hasil yang dipublikasikan mencakup seluruh bagian, tanpa baris yang tumpang tindih, dengan segmentasi alami dan terjemahan berkualitas tinggi.
 
-![Contoh penyelarasan subtitel OpenCreator](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -265,7 +260,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Editor subtitel bawaan menyediakan pengeditan teks asli dan terjemahan secara berdampingan, pratinjau video tersinkronisasi, bentuk gelombang dan linimasa yang terhubung dengan pemutaran, serta gaya subtitel yang dapat disesuaikan.
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### Pengunduh Video
 
@@ -275,38 +269,34 @@ Sumber video yang didukung:
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 Ketersediaan bergantung pada video dan wilayah; beberapa sumber mungkin memerlukan cookie platform. OpenCreator tidak mengimpor cookie peramban secara otomatis.
 
-![Pemilihan format Pengunduh Video OpenCreator](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### Pembuatan Video
 
 Buat video AI dari prompt teks atau gambar referensi dengan Seedance. Atur model, rasio aspek, resolusi, dan durasi, lalu pratinjau, buat ulang, atau unduh setiap versi dari ruang kerja proyek.
 
-![Pembuatan Video OpenCreator dengan Seedance](../images/examples/video-generation-seedance-en.png)
 
 ### Animasi Figur Stik
 
 OpenCreator mengembangkan koleksi karakter orisinal ini bersama seniman [Harbor Hsia](https://www.behance.net/xiaheyuan1), kreator [Stickman di Behance](https://www.behance.net/gallery/254715463/Stickman). Karakter bawaan menjaga identitas karakter tetap konsisten selama pembuatan animasi.
 
-![Karakter figur stik OpenCreator yang dikembangkan bersama seniman](../images/examples/stick-figure-characters.webp)
 
 Ubah teks atau konten YouTube menjadi animasi melalui peninjauan naskah, narasi, pengaturan waktu, storyboard, subtitle, rendering, dan unduhan video.
 
-![Contoh frame animasi figur stik OpenCreator](../images/examples/stick-figure-animation-frame.jpg)
 
 ## Mulai Cepat
 
@@ -316,7 +306,6 @@ Unduh penginstal macOS Apple Silicon, macOS Intel, atau Windows x64 dari [rilis 
 
 Saat pertama dibuka, Desktop memulai Runtime lokal, menyiapkan proyek default, dan memeriksa konfigurasi Codex di komputer Anda. Jika login atau API key serta pengaturan model yang dapat digunakan ditemukan, pilih **Gunakan Codex lokal dan lanjutkan** untuk memakainya kembali. Anda juga dapat mengatur penyedia model lain dalam panduan awal yang sama.
 
-![Pengaturan penyedia model saat pertama kali menjalankan OpenCreator Desktop](../images/product/opencreator-codex-setup.png)
 
 Setelah pengaturan selesai, masukkan permintaan untuk memulai tugas. Jika ada masalah, lihat [panduan pengguna](../opencreator-user-guide-and-troubleshooting.md).
 
@@ -481,7 +470,6 @@ OpenCreator/
 
 Buka **Pengaturan → Layanan AI** untuk mengonfigurasi penyedia model, transkripsi, audio, dan gambar yang digunakan ruang kerja saat ini. Kategori layanan tambahan mungkin muncul sebagai persiapan untuk alat kreasi mendatang. Setiap kategori hanya menampilkan kolom yang diperlukan oleh penyedia terpilih, termasuk Base URL, API Key, model, proxy, atau kredensial khusus penyedia.
 
-![Pengaturan Kunci API Layanan AI OpenCreator](../images/product/opencreator-ai-services-en.png)
 
 Kredensial disimpan melalui penyimpanan kredensial sistem milik Runtime lokal dan tidak boleh pernah dimasukkan ke repositori. Beberapa penyedia lokal atau berbasis sistem, seperti Edge TTS, tidak memerlukan API Key.
 
@@ -489,7 +477,6 @@ Kredensial disimpan melalui penyimpanan kredensial sistem milik Runtime lokal da
 
 Buka **Pengaturan → Komponen Pihak Ketiga** untuk melihat versi yt-dlp nightly yang sedang digunakan, versi bawaan OpenCreator, sumbernya, dan rilis terbaru yang tersedia. OpenCreator memeriksa pembaruan setiap tujuh hari, tetapi tidak pernah memasangnya secara otomatis. Pembaruan memerlukan tindakan pengguna secara eksplisit, dan versi yang sedang berfungsi tetap tersedia jika pengunduhan, verifikasi, atau pemasangan gagal.
 
-![Pengaturan Komponen Pihak Ketiga OpenCreator](../images/product/opencreator-third-party-components-en.png)
 ### Variabel Lingkungan Runtime
 
 Sebagian besar pengguna tidak memerlukan variabel lingkungan. Gunakan variabel berikut saat Anda memerlukan data terisolasi, executable Codex tertentu, atau direktori proyek terkelola khusus:
@@ -575,7 +562,6 @@ File `README.md` di root adalah dokumen bahasa Inggris kanonis. Terjemahan yang 
 
 <p>Pengguna GitHub dari <strong>setidaknya 109 negara dan wilayah</strong> telah memberi Star kepada OpenCreator.</p>
 
-<img src="../images/star-coverage-map.svg" alt="Peta dunia yang menandai negara dan wilayah pengguna GitHub yang memberi Star pada OpenCreator" width="760" />
 
 ### Tim Inti
 
@@ -583,10 +569,10 @@ Setiap anggota bertanggung jawab atas standar, peninjauan dan penggabungan kontr
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />Kode &amp; perbaikan bug</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Desain &amp; aset</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills &amp; dokumentasi</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Deployment perusahaan</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />Kode &amp; perbaikan bug</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Desain &amp; aset</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills &amp; dokumentasi</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Deployment perusahaan</td>
   </tr>
 </table>
 
@@ -595,29 +581,6 @@ Setiap anggota bertanggung jawab atas standar, peninjauan dan penggabungan kontr
 Terima kasih kepada semua orang yang telah berkontribusi melalui kode, dokumentasi, umpan balik, laporan masalah, Skills, desain, dan ide.
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### Berkontribusi
@@ -628,7 +591,7 @@ Anda dapat berkontribusi ke OpenCreator dengan berbagai cara, tidak hanya lewat 
 | --- | --- | --- | --- |
 | Kode | Perbaikan bug, alur kreasi, fitur bersama | Perubahan terfokus, demo atau langkah reproduksi, pengujian | [Issue][contribute-issue] → [PR][contribute-pr]; `apps/web/` atau `apps/daemon/` |
 | Skills | Alur kerja Agent yang dapat digunakan kembali | `SKILL.md`, prasyarat, dan contoh penggunaan | [Issue][contribute-issue] → [PR][contribute-pr] di `skills/` |
-| Templat kreasi | Templat gambar, video, atau sampul yang dapat digunakan kembali | `template.json`, sampul dan contoh, prompt, pengaturan, atribusi, dan hak penggunaan | [PR][contribute-pr] di [`template/`](../../template/); diskusikan format baru di [Issue][contribute-issue] |
+| Templat kreasi | Templat gambar, video, atau sampul yang dapat digunakan kembali | `template.json`, sampul dan contoh, prompt, pengaturan, atribusi, dan hak penggunaan | [PR][contribute-pr] di `template/`; diskusikan format baru di [Issue][contribute-issue] |
 | Ilustrasi dan desain | Ilustrasi, ikon, atau UI orisinal | Pratinjau, berkas sumber yang dapat diedit, dan lisensi | [Issue][contribute-issue] → [PR][contribute-pr] di lokasi aset yang disepakati |
 | Integrasi layanan pihak ketiga | Dukungan layanan AI atau media | Kegunaan, pengaturan, penanganan kesalahan, keamanan kredensial, pengujian | [Issue][contribute-issue] → [PR][contribute-pr] di modul Web / Daemon |
 

@@ -127,7 +127,7 @@ tensor parallelism or a performance gain. Required backend evidence remains
 | A repeated prompt misses, reuses wrong image/tool history or corrupts a continuation | [serving-state](sub-skills/serving-state/SKILL.md) | Token/image/state identity and invalidation ledger |
 | A draft is faster but changes results; a TP parser test passes; a backend falls back | [qualification](sub-skills/qualification/SKILL.md) | Matching correctness test, actual execution path and remaining native gap |
 
-Use the bundled [request builder](scripts/request_template.py) when preparing a
+Use the bundled request builder when preparing a
 minimal Chat Completions request. It prints JSON only: no engine, network,
 credential, model download or service is started. Its options are deliberately
 smaller than the upstream API.
@@ -180,7 +180,7 @@ explanation, proposed falsifier, actual check outcome and unresolved gap. Stop
 at unavailable hardware/weights, unsafe exposure or the authorized budget.
 Do not disable a memory guard to turn a refusal into a capacity claim.
 
-Read [source notices](LICENSE) when redistributing adapted material.
+Read source notices when redistributing adapted material.
 `NO_LICENSE` is the AREX resolver's unauthenticated-CLI warning fallback, not a
 claim that DwarfStar lacks a legal license; the pinned source license is MIT.
 Model weights and retained third-party code have independent obligations.

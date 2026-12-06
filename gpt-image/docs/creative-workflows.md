@@ -55,7 +55,7 @@ them on both JSON generation requests and multipart reference edits.
 
 ## Build a page around the artwork
 
-[The overthinking office](demos/brain-office.html) uses a generated cutaway as its
+The overthinking office uses a generated cutaway as its
 scene. HTML buttons identify the rooms, JavaScript changes the department notes,
 and the clock-in/out control switches between the GIF and the still. Text that
 visitors need to read lives in HTML rather than inside the image. The page uses

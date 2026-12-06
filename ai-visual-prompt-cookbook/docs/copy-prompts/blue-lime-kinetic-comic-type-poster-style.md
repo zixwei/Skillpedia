@@ -1,6 +1,5 @@
 # Blue Lime Kinetic Comic Type Poster Style
 
-![Blue Lime Kinetic Comic Type Poster Style preview](../../styles/blue-lime-kinetic-comic-type-poster-style/preview-16x9.jpg)
 
 A loud flat comic-poster system built from electric-blue grid paper, oversized neon-lime speech-panel geometry, heavy black block typography, sharp yellow back plates, radial action marks, and gritty print texture. The style feels like a kinetic street flyer where the headline is the main subject.
 

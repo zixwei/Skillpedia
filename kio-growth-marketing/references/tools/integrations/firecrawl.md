@@ -8,7 +8,7 @@ Web scraping API that turns single pages or full sites into clean LLM-ready mark
 |-------------|-----------|-------|
 | API | ✓ | REST API + Python/Node SDKs |
 | MCP | ✓ | Official hosted server: `https://mcp.firecrawl.dev/v2/mcp` with a Bearer API key (unattended), `/v2/mcp-oauth` for OAuth; a keyless tier covers scrape, search, and parse ([docs](https://docs.firecrawl.dev/mcp-server)) |
-| CLI | ✓ | [firecrawl.js](../../../scripts/clis/firecrawl.js) |
+| CLI | ✓ | firecrawl.js |
 | SDK | ✓ | Node, Python, Go, Rust |
 
 Full API reference: https://docs.firecrawl.dev
@@ -115,7 +115,7 @@ Web search useful for cross-source verification (find a business's official site
 
 ## CLI
 
-A zero-dependency Node CLI ships in [`scripts/clis/firecrawl.js`](../../../scripts/clis/firecrawl.js). Set `FIRECRAWL_API_KEY` and run any of `scrape`, `search`, `map`, `crawl`, or `crawl-status`. Output is JSON on stdout (pipe to `jq`); add `--dry-run` to preview a request without sending it.
+A zero-dependency Node CLI ships in `scripts/clis/firecrawl.js`. Set `FIRECRAWL_API_KEY` and run any of `scrape`, `search`, `map`, `crawl`, or `crawl-status`. Output is JSON on stdout (pipe to `jq`); add `--dry-run` to preview a request without sending it.
 
 ```bash
 # Scrape a single business site to markdown

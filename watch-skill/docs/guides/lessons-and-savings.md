@@ -94,7 +94,7 @@ tokens saved   : ~86,647 vs raw-frame injection
 
 (That savings figure is a real lifetime counter from this project's dev
 machine.) A runnable end-to-end version is
-[examples/07-lessons-and-stats](../../examples/07-lessons-and-stats).
+examples/07-lessons-and-stats.
 
 ## Notes and sharp edges
 

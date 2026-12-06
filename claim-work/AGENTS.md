@@ -22,10 +22,10 @@ Default automation is **draft → ready → merge → nightly**. Keep **draft** 
 
 | Lane | Workflow |
 | --- | --- |
-| Draft | [.github/workflows/ci-draft.yml](.github/workflows/ci-draft.yml) |
-| Ready | [.github/workflows/ci-ready.yml](.github/workflows/ci-ready.yml) |
-| Merge | [.github/workflows/ci-merge.yml](.github/workflows/ci-merge.yml) |
-| Nightly | [.github/workflows/ci-nightly.yml](.github/workflows/ci-nightly.yml) |
+| Draft | .github/workflows/ci-draft.yml |
+| Ready | .github/workflows/ci-ready.yml |
+| Merge | .github/workflows/ci-merge.yml |
+| Nightly | .github/workflows/ci-nightly.yml |
 
 Architecture and cost profile: [docs/architecture.md](docs/architecture.md).
 

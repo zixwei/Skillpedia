@@ -1,6 +1,6 @@
 # TorchAir configuration to ACL capture/replay: bounded source map
 
-The [readset](torchair-graph-readset.json) records official `Ascend/torchair`
+The readset records official `Ascend/torchair`
 commit `e1118e8b0fc1b95190ab53b732c0872989550e20`, tree
 `d035bf2bfa25f3824d5d7ae54daa04a7a9e4a487`, exact file blobs, SHA-256, byte/line
 counts and one-based inclusive inspected ranges. It was read directly from a

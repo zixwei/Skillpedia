@@ -89,7 +89,7 @@ before/after proof: ~/.watch-skill/loops/f2b6acda6cd1/artifacts/before_after.gif
 ```
 
 A complete runnable version of exactly this scenario is
-[examples/04-ui-loop](../../examples/04-ui-loop).
+examples/04-ui-loop.
 
 ## Notes and sharp edges
 

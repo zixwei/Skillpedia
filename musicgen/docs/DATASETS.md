@@ -13,9 +13,9 @@ the manifest files for each AudioCraft stage (or split) along with additional in
 ### Example
 
 See the provided example in the directory that provides a manifest to use the example dataset
-provided under the [dataset folder](../dataset/example).
+provided under the dataset folder.
 
-The manifest files are stored in the [egs folder](../egs/example).
+The manifest files are stored in the egs folder.
 
 ```shell
 egs/
@@ -23,7 +23,7 @@ egs/
 ```
 
 A datasource is defined in the configuration folder, in the dset group config for this dataset
-at [config/dset/audio/example](../config/dset/audio/example.yaml):
+at config/dset/audio/example:
 
 ```shell
 # @package __global__

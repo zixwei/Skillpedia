@@ -1,6 +1,5 @@
 # Manga Dossier Blueprint Poster
 
-![Manga Dossier Blueprint Poster preview](../../styles/manga-dossier-blueprint-poster/preview-16x9.jpg)
 
 A distressed manga character-dossier poster system with cream paper margins, oversized condensed typography, grayscale ink hero portraits, cobalt-blue technical panels, cyan kinetic effects, small inset frames, catalog labels, and editorial annotation rails.
 

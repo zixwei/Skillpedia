@@ -16,7 +16,7 @@ Schema: `disco.repo-provenance.v1` (native Rust/Metal adaptation).
 
 ## Evidence and refresh
 
-The [source inventory](source-identity.json) hashes the bounded input files;
+The source inventory hashes the bounded input files;
 focused references identify selected bodies and line readsets. The extraction
 uses Cargo/platform gates, model/config/weight/tensor contracts, selected model/
 kernel/state/serve/session code, source test boundaries and benchmark methods.

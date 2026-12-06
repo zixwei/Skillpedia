@@ -8,7 +8,7 @@ A/B testing and experimentation platform with a REST API for managing projects, 
 |-------------|-----------|-------|
 | API | ✓ | Projects, Experiments, Campaigns, Audiences, Results |
 | MCP | ✓ | Official server ([help article](https://support.optimizely.com/hc/en-us/articles/45320607594893)), checked 2026-10-27 |
-| CLI | ✓ | [optimizely.js](../../../scripts/clis/optimizely.js) |
+| CLI | ✓ | optimizely.js |
 | SDK | ✓ | JavaScript, Python, Ruby, Java, Go, C#, PHP, React, Swift, Android |
 
 ## Authentication

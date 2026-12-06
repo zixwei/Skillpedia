@@ -9,10 +9,8 @@ Load this file only when the request matches this category. For cross-cutting wr
 - Images:
   - `docs/photography/chess-midgame.png` — Chess mid-game original
 
-    <img src="../../../docs/photography/chess-midgame.png" alt="Chess mid-game original" width="420"/>
   - `docs/edit-endpoint-showcase/edit-chess-winter.png` — Chess mid-game restyled as winter scene
 
-    <img src="../../../docs/edit-endpoint-showcase/edit-chess-winter.png" alt="Chess mid-game restyled as winter scene" width="420"/>
 - Metadata: Edit Endpoint Showcase · `landscape` · `1536x1024` · Author: OpenAI · Source: [OpenAI Cookbook](https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image-gen-models-prompting-guide.ipynb)
 
 ```text
@@ -21,7 +19,6 @@ Make it a winter evening with heavy snowfall, snow dusted on the board and piece
 
 - Sunburst edit of the original chess image using the same prompt: `docs/edit-endpoint-showcase/chess-winter-sunburst.png`
 
-  <img src="../../../docs/edit-endpoint-showcase/chess-winter-sunburst.png" alt="Sunburst winter edit of the original chess-board image" width="420"/>
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `1536x1024` · `2026-09-09`
 - Prompt attribution: Author: OpenAI · Source: [OpenAI Cookbook](https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image-gen-models-prompting-guide.ipynb)
 - Visual QA: Winter effects are visible, and the visible board and piece arrangement appears preserved on visual inspection; this is not a pixel-exact preservation check.
@@ -31,10 +28,8 @@ Make it a winter evening with heavy snowfall, snow dusted on the board and piece
 
 - Image: `docs/edit-endpoint-showcase/tea-poster-metro-lightbox.png`
 
-  <img src="../../../docs/edit-endpoint-showcase/tea-poster-metro-lightbox.png" alt="tea poster metro lightbox" width="420"/>
 - Input image: `docs/typography-posters/tea-poster.png`
 
-  <img src="../../../docs/typography-posters/tea-poster.png" alt="tea poster" width="420"/>
 - Metadata: Edit Endpoint Showcase · `portrait` · `1024x1536` · Curated
 
 ```text

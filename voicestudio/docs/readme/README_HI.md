@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="ट्रेंडशिफ्ट बैज दिखाता है कि वॉयसस्टूडियो ट्रेंडिंग रिपॉजिटरी में कहां रैंक करता है" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>रणनीतिक प्रायोजक</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>रणनीतिक प्रायोजक</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>विशेष प्रायोजक</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="ऐप का दौरा: वॉयस क्लोनिंग, वॉयस डिजाइन, डबिंग और मॉडल प्रबंधन" width="100%" />
     </picture>
-  </a><br />
-  <sub>डेमो कार्यक्षेत्र · डिफ़ॉल्ट डार्क थीम · <a href="../../docs/media/electron/voicestudio.mp4">एचडी टूर देखें</a></sub>
+  <br />
+  <sub>डेमो कार्यक्षेत्र · डिफ़ॉल्ट डार्क थीम · एचडी टूर देखें</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="बंडल डेमो वॉयस के साथ वॉयस क्लोनिंग कार्यक्षेत्र" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">आवाज क्लोनिंग</a></strong><br />
 एक साफ़ संदर्भ रिकॉर्डिंग को परिचित आवाज़ में भाषण में बदलें।
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="वीडियो डबिंग कार्यक्षेत्र" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">वीडियो डबिंग</a></strong><br />
 मूल समय के अनुसार भाषण के साथ वीडियो का अनुवाद और डब करें।
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="वॉइस डिज़ाइन कार्यक्षेत्र में एक आवाज़ का वर्णन करें" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">आवाज डिजाइन</a></strong><br />
 किसी आवाज का शब्दों में वर्णन करें और उसे उत्पन्न करें।
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="स्थानीय भाषण मॉडल स्थापित करें और प्रबंधित करें" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">स्थानीय मॉडल</a></strong><br />
 अपने इंजन चुनें और केवल वही मॉडल डाउनलोड करें जिनकी आपको आवश्यकता है।
     </td>
@@ -95,8 +93,8 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="कार्यस्थल सिंहावलोकन" width="100%" /></a><br /><strong>कार्यस्थल सिंहावलोकन</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="मॉडल पैक" width="100%" /></a><br /><strong>मॉडल पैक</strong></td>
+    <td width="50%"><br /><strong>कार्यस्थल सिंहावलोकन</strong></td>
+    <td width="50%"><br /><strong>मॉडल पैक</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@
 
 **VoiceStudio** से प्रारंभ करें (डिफ़ॉल्ट, k2-fsa/OmniVoice द्वारा संचालित), या मॉडल मैनेजर में दर्जनों अन्य इंजनों में से चुनें। [सुविधाएँ और इंजन कैटलॉग](../../docs/feature-catalog.md) देखें।
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro और Cloud
 
@@ -117,7 +115,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       एक से ज़्यादा मशीनों पर सशुल्क क्लाइंट काम के लिए।
       <ul>
         <li>आपके क्लाइंट काम में VoiceStudio के कोड के लिए व्यावसायिक लाइसेंस, ईमेल से भेजा जाता है</li>
@@ -129,7 +127,7 @@
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Pro प्लान देखें →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       आवाज़ और डबिंग के लिए होस्टेड API, जल्द आ रहा है। GPU की ज़रूरत नहीं।
       <ul>
         <li>स्पीच, वॉइस डिज़ाइन और सहमति से वॉइस क्लोनिंग</li>
@@ -154,7 +152,7 @@
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · होमब्रू · डीएमजी · इंस्टॉलर</summary>
+<summary> <strong>macOS</strong> · होमब्रू · डीएमजी · इंस्टॉलर</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ curl -fsSL https://voicestudio.sh/install | sh
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 प्रयोगात्मक [Windows ROCm सेटअप](../../docs/install/windows-rocm.md) केवल `gfx1030`, `gfx1031` या `gfx1032` लक्ष्य वाले चुनिंदा RDNA 2 RX 6000 GPU का समर्थन करता है; RX 6500 XT (`gfx1034`) इसमें शामिल नहीं है। अलग से निश्चित संस्करण वाले CTranslate2 बिल्ड में RX 6700 XT पर ट्रांसक्रिप्शन के लिए मूल `gfx1031` कर्नेल शामिल हैं; सेटअप GPU पर उनका वास्तविक निष्पादन जाँचता है। RX 6700 XT के परीक्षणों में मूल Torch वाक् निर्माण और PyTorch Whisper भी शामिल हैं। ROCm 10 पर faster-whisper सुरक्षित CPU चयन और CPU पर वापसी के लिए अलग इन्फरेंस प्रक्रिया इस्तेमाल करता है। अन्य कार्ड और कार्यभार गाइड में दी गई सत्यापन सीमाओं के अधीन हैं। प्रदर्शन प्रीसेट बदले हुए इंजन चयन को सहेजने से पहले ऑफलाइन चाइल्ड प्रक्रिया में रनटाइम की तत्परता जाँचते हैं और स्थापित रनटाइम विफल होने पर वैकल्पिक विकल्प बनाए रखते हैं।
 
@@ -235,7 +233,7 @@ irm https://voicestudio.sh/install.ps1 | iex
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ http://localhost:3900 खोलें और नीचे मुद्रित 
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · एपीके · ओब्टेनियम · एफ-ड्रॉयड रिपॉजिटरी</summary>
+<summary> <strong>Android</strong> · एपीके · ओब्टेनियम · एफ-ड्रॉयड रिपॉजिटरी</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · आईपीए · साइडलोडिंग</summary>
+<summary> <strong>iPhone / iPad</strong> · आईपीए · साइडलोडिंग</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
 VoiceStudio मुफ़्त है और किसी भुगतान वाली क्लाउड सेवा पर निर्भर नहीं है। प्रायोजक रखरखाव करने वालों का समय, परीक्षण हार्डवेयर, कोड साइनिंग और रिलीज़ का ढाँचा उपलब्ध कराने में मदद करते हैं, ताकि विकास और नई रिलीज़ जारी रह सकें।
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 प्रायोजन संबंधी पूछताछ के लिए, [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh) से संपर्क करें।
@@ -576,4 +574,4 @@ VoiceStudio बनाने वाले लोगों की ओर से �
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

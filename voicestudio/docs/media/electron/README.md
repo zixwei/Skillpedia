@@ -5,7 +5,7 @@ with the normal Inter font, scale and appearance. The surrounding waveform
 backdrop, frame and scene labels are presentation artwork; the UI inside the
 frame is a browser screenshot. No app theme, layout or product defaults are
 changed. The source commit, capture date, dimensions and file sizes are recorded
-in [capture-manifest.json](capture-manifest.json). Development screenshots do not
+in capture-manifest.json. Development screenshots do not
 identify the contents of a tagged installer.
 
 The six PNGs are 2880 × 2000, captured at twice the display resolution. Lossless
@@ -14,7 +14,7 @@ The four-scene GIF is 1120 × 778 at 16 fps, with soft transitions and a seamles
 Its linked, silent MP4 is 1440 × 1000 at 30 fps and retains more detail and color.
 Readers who prefer reduced motion see the cloning still instead of the GIF.
 The extra overview and model-pack images sit in a collapsed README gallery.
-The same six images supply the canonical [store catalog](../../../store/assets.json).
+The same six images supply the canonical store catalog.
 
 ## Demo state and privacy
 

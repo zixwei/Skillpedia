@@ -25,7 +25,7 @@ compilation/runtime stacks need independent qualification.
 Int8 here is a runtime symmetric representation, not an MLX affine `U32`
 checkpoint reader. The raw loader validates names/shapes/ranks/dtypes and reads
 BF16/F32 payloads; it does not interpret MLX scales/biases/group layouts from the
-[retained export inventory](minimax-h3-weight-inventory.json). A compatible
+retained export inventory. A compatible
 model export is an engine-and-format pair, not a freely exchangeable file.
 
 **PROPOSED baseline discipline:** freeze all layers, whole/core reuse, token

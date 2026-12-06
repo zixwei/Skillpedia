@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA: Her Şeyin Tersine Mühendisliği logosu" width="200">
 
 # REA: Her Şeyin Tersine Mühendisliği
 
@@ -20,7 +19,6 @@ bir özelliğin nasıl çalıştığını açıklamasını, kanıtları gösterm
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Kodlama ajanınız REA'ya /usr/bin/true programının ne yaptığını sorar. REA programı Hopper'da açar, 0x100000368 adresindeki giriş noktasını bulur ve iki komutu gösterir: mov w0, #0x0 ve ret. Program başarılı olduğunu bildirir ve kapanır." width="1000" />
 
 <sub>REA, bir ajan için gerçek bir programı Hopper'da açıyor. Yanıt, arkasındaki komutlarla birlikte gelir.</sub>
 
@@ -77,21 +75,18 @@ kanıtları ve sonucun nasıl doğrulandığını görmek için örnek çalışm
 
 ### Dinozor oyunu: koşma hızını değiştirin
 
-<a href="https://rea.tools/tr/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Hız kaydırıcısı eklenmiş, yeniden yapılmış dinozor oyunu zıplarken; yanında ajanın yanıtı: hız 6'dan başlar, 13'ün altında olduğu sürece her güncellemede 0,001 artar." width="800" /></a>
 
 Oyunu hızlandıran kuralı bulun, ardından oyunu bir hız kaydırıcısıyla yeniden yapın.
 [Yeniden yapılan oyunu oynayın](https://rea.tools/tr/examples/dino-lab/)
 
 ### Notion: bir kopyalamayı sayfadan panoya kadar izleyin
 
-<a href="https://rea.tools/tr/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion'ın kopyalama işleminin yolu: sayfadan preload ve ana süreç üzerinden Electron panosuna, notion:clipboard:write kanalıyla bağlanır." width="800" /></a>
 
 Notion masaüstü uygulamasının metni ve HTML'yi nasıl kopyaladığını, her adımdaki
 kodla birlikte adım adım izleyin. [Örnek çalışmayı okuyun](https://rea.tools/tr/showcase/notion/)
 
 ### Aegis: bir Android uygulamasının giriş kodlarını yeniden oluşturun
 
-<a href="https://rea.tools/tr/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Bir saati 30 saniyelik bir bloğa ve altı haneli bir koda dönüştüren demo; yanında ajanın yanıtı: uygulama blok numarasını hesap anahtarıyla karıştırır." width="800" /></a>
 
 Aegis kimlik doğrulayıcısının altı haneli giriş kodlarını nasıl ürettiğini bulun,
 ardından hesaplamayı ileri geri oynatabileceğiniz bir saatle yeniden oluşturun.
@@ -99,7 +94,6 @@ ardından hesaplamayı ileri geri oynatabileceğiniz bir saatle yeniden oluştur
 
 ### DX-Ball: bir oyunun ses yönlendirmesini geri kazanın
 
-<a href="https://rea.tools/tr/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball ses yönlendirme hesabı: 0x00406400 adresindeki fonksiyondan, orijinal programın 3.205 durumuyla karşılaştırılan bakımlı C koduna." width="800" /></a>
 
 Bir tuğlanın konumunun, çarpma sesini hangi taraftan duyacağınızı nasıl
 belirlediğini ortaya çıkarın ve yeniden yazılan C kodunu orijinalle 3.205 durumda
@@ -109,7 +103,6 @@ karşılaştırın.
 
 ### CTF: bir bayrak denetleyicisini çözün
 
-<a href="https://rea.tools/tr/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Bayrak denetleyicisinin maskelerinden birinin tek bir konumu seçmesi; yanında ajanın yanıtı: 26 maske 26 denklem verir ve bunları çözmek bayrağı verir." width="800" /></a>
 
 DownUnderCTF'in masked squares görevindeki denetimleri bulun, bunları denklemlere
 dönüştürün ve bayrağı orijinal programla doğrulayın.
@@ -117,7 +110,6 @@ dönüştürün ve bayrağı orijinal programla doğrulayın.
 
 ### TH04: bir DOS oyununun mermi halkalarını geri kazanın
 
-<a href="https://rea.tools/tr/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="16 mermiden oluşan iki halka: biri sabit, diğeri oyuncuya nişan alıyor; aralarında 16 açı birimi var." width="800" /></a>
 
 PC-98 oyununun bir mermi halkasını nasıl aralıkladığını ve oyuncuya nasıl
 nişan aldığını bulun.
@@ -209,7 +201,6 @@ REA'yı kullanan, hata bildiren, sürümleri test eden ve düzeltmelere katkıda
 bulunan herkese teşekkürler.
 
 <a href="https://rea.tools/tr/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA katkıda bulunanları" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -232,7 +223,7 @@ REA; yasal araştırma, eğitim, birlikte çalışabilirlik, yazılımın korunm
 
 ## Lisans
 
-[MIT](../../LICENSE)
+MIT
 
 REA tarafından yazılan kod MIT lisansı altında lisanslanır. Üçüncü taraf
 materyaller kendi lisanslarını ve telif hakkı bildirimlerini korur; bağımlılık

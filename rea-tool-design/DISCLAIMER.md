@@ -89,14 +89,14 @@ sharing, and bypassing license restrictions are not authorized by REA.
 
 REA is provided **AS IS**, without express or implied warranties, including
 merchantability, fitness for a particular purpose, and noninfringement, as set
-out in the [MIT License](LICENSE). You assume the risks of using the software
+out in the MIT License. You assume the risks of using the software
 and deciding whether it is suitable for your task. No project description,
 example, analysis result, or third-party integration guarantees a particular
 outcome or establishes that your intended use is lawful or safe.
 
 ## Limitation of liability
 
-The warranty and liability provisions of the [MIT License](LICENSE) govern REA's
+The warranty and liability provisions of the MIT License govern REA's
 authors and copyright holders, subject to applicable law. That license disclaims
 liability for claims, damages, and other liability arising from or in connection
 with the software or its use, whether in contract, tort, or otherwise. This

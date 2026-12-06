@@ -40,10 +40,10 @@ Harness already has:
   profile layer on `dsh plugin add`, and its `cordis.patch.yml` is applied over
   the base and web-app layers.
 - **UI slots** — 44 of them at this baseline, listed in
-  [`inventory/slots.json`](../inventory/slots.json).
+  `inventory/slots.json`.
 
 The patch budget is zero, and
-[`scripts/verify-bundle.mjs`](../scripts/verify-bundle.mjs) enforces the part
+`scripts/verify-bundle.mjs` enforces the part
 of that promise nothing else would catch: a patch row whose id collides with an
 upstream row does not add anything, it *replaces* that row's config. See
 [ADR-001](adr/ADR-001-dsh-foundation.md).

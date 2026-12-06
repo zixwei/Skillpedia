@@ -1,6 +1,5 @@
 # Blue Halftone Ransom Zine Poster Style
 
-![Blue Halftone Ransom Zine Poster Style preview](../../styles/blue-halftone-ransom-zine-poster-style/preview-16x9.jpg)
 
 A rough cobalt-blue ransom-zine poster system built from torn white paper scraps, black photocopied halftone subject cutouts, marker-like handwritten words, crumpled paper texture, and sparse noisy micro captions.
 

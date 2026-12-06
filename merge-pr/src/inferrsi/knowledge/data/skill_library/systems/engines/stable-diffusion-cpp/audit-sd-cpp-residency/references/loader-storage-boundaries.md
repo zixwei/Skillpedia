@@ -6,7 +6,7 @@ host/mapped storage affects the existing residency audit. Select ordinary
 non-ZIP safetensors and its index-to-shard catalog path. The surrounding loader
 dispatch is observed; full GGUF/Torch/ZIP parsing, special quantization and
 conversion correctness are outside these rules. Native loading and performance
-remain unverified. The complete [MIT text](../LICENSE) is retained.
+remain unverified. The complete MIT text is retained.
 
 ## 1. Identify the catalog without treating it as a content hash
 
@@ -143,7 +143,7 @@ The 2026-10-23 extension checked the following exact Git blobs: eleven fixed-blo
 fetches, the reused engine seed and the already retained MIT text. Range links
 record the semantic readset, including declarations needed to resolve owners.
 Keyword inventories and complete file retrieval are not complete-file audits.
-The original [nineteen-blob archive receipt](source-identity.json) remains a
+The original nineteen-blob archive receipt remains a
 separate historical record at the same source revision.
 
 | Source path | Git blob | Read ranges at the fixed revision |

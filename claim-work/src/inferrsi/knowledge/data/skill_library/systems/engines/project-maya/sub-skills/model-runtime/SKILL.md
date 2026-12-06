@@ -69,7 +69,7 @@ from separately licensed models and optional components.
 
 ## Offline support
 
-Run the bundled [audit_runtime_plan.py](scripts/audit_runtime_plan.py) on a small,
+Run the bundled audit_runtime_plan.py on a small,
 redacted planning projection:
 
 ```sh

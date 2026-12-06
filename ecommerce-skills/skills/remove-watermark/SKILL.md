@@ -15,7 +15,6 @@ description: 去水印去文字。带水印 / 文字 / logo 的图 → 干净图
 
 | 输入：带水印文字的图 |
 | --- |
-| <img src="../../docs/remove-watermark/source-watermarked.jpg" width="280"> |
 | `source-watermarked.jpg` — 家纺促销主图：红金边框 + 标题 + 活动时间 + 价格气泡 + 满减券条 + 多色可选角标 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/remove-watermark/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024。红金边框、标题、活动时间、价格气泡、满减券条与角标全部清除，墙面、床头、地板与四件套接续自然，无字形残影；卧室、床品配色、台灯与墙上装饰画保留。
 

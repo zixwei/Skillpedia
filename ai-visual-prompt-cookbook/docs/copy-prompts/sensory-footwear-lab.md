@@ -1,6 +1,5 @@
 # Sensory Footwear Lab
 
-![Sensory Footwear Lab preview](../../styles/sensory-footwear-lab/preview-16x9.jpg)
 
 Minimal future-sport product concepts pair tactile podded outsoles with quiet athletic gestures, modular editorial panels, ice-cool architecture and signal-coral accents.
 

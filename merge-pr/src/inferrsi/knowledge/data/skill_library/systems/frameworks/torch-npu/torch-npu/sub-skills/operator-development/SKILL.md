@@ -56,7 +56,7 @@ gradient requirements, PyTorch/TorchNPU/op-plugin/CANN revisions, target hardwar
 and reference outputs. Output: a schema/registration/kernel-boundary plan,
 implementation checklist and correctness matrix with unverified entries.
 
-1. Validate the contract with [the bundled checker](../../scripts/operator_contract.py).
+1. Validate the contract with the bundled checker.
 2. Choose built-in operator adaptation versus a namespaced extension.
 3. Implement device, autograd and Meta behavior as separate responsibilities.
 4. Exercise scalar, broadcast, out/in-place, dtype and layout boundaries before

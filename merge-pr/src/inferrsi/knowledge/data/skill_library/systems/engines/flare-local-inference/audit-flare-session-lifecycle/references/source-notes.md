@@ -3,7 +3,7 @@
 Task identity: [NVIDIA/flare-local-inference](https://github.com/NVIDIA/flare-local-inference).
 On 2026-10-28 it redirected to [NVIDIA/local-inference](https://github.com/NVIDIA/local-inference).
 This delivery retains **bce032c014bae34502ba22d3304fa084d5b40afe** throughout;
-the redirect is not an upgrade. [Machine-readable ledger](source-ledger.json)
+the redirect is not an upgrade. Machine-readable ledger
 records the canonical pinned tree, selected file Git blobs, byte counts and
 SHA-256 identities. All selected raw bytes matched that tree. Only the named
 sections/symbols below were inspected; whole-file identity is not whole-file
@@ -42,7 +42,7 @@ model recipes and CUDA kernels were not audited.
 ## Attribution and exclusions
 
 The selected source is Apache-2.0; the exact upstream root
-[LICENSE](../LICENSE) is retained. No model weights/assets or vendored/dependency
+LICENSE is retained. No model weights/assets or vendored/dependency
 code were copied. Their separate licenses and model access rights are outside
 that repository-root notice and remain independently applicable.
 

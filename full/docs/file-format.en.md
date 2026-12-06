@@ -3,7 +3,7 @@
 English · [中文](file-format.md)
 
 The exam-preparation workspace built by this skill follows a fixed structure and question-bank schema. This file is the **normative specification** and is also the basis for validation by
-[`scripts/validate_workspace.py`](../scripts/validate_workspace.py).
+`scripts/validate_workspace.py`.
 
 ## 1. Workspace structure
 
@@ -187,7 +187,7 @@ Allowed `source` values:
 
 > `chapter` (or `phase`) is used to filter questions for chapter review and is strongly recommended on every item. Because `ingest.py` does not require it, omission produces a **warning** rather than making the workspace invalid.
 
-> These fields agree with the bundled [Chinese question-bank template](../locales/zh/templates/quiz_bank_template.json) and [English quiz-bank template](../locales/en/templates/quiz_bank_template.json). `VALID_QUIZ_TYPES` in `ingest.py` defines the six types above. This specification adds optional per-type fields and provenance validation for static checking by `validate_workspace.py`; it **does not change existing generation logic**.
+> These fields agree with the bundled Chinese question-bank template and English quiz-bank template. `VALID_QUIZ_TYPES` in `ingest.py` defines the six types above. This specification adds optional per-type fields and provenance validation for static checking by `validate_workspace.py`; it **does not change existing generation logic**.
 
 ## 4. Asset dependencies and original-page references
 
@@ -246,7 +246,7 @@ For any item with `requires_assets=true` or `maybe_requires_assets=true`:
 ### Markdown/local-path display guidance
 
 - Prefer the workspace-relative asset path stored in the schema:
-  `![题面图 / question-side asset: Venn diagram](references/assets/ch01_p012_quiz_1_1.png)`.
+  .
 - Do **not** emit slash-prefixed Windows drive-letter pseudo-paths in Markdown image links.
 - If a host requires an absolute path and you have verified that it renders, use that host's supported form. Otherwise show the normal local path as an instruction (for example `D:\course\ws\references\assets\a.png`) and treat the image as **not displayed** for the contract above.
 - The skill must not claim that an image was displayed when it only printed a path or a non-rendering Markdown link.

@@ -1,6 +1,5 @@
 # Luxury Perspective Checkerboard Editorial
 
-![Luxury Perspective Checkerboard Editorial preview](../../styles/luxury-perspective-checkerboard-editorial/preview-16x9.jpg)
 
 A high-fashion editorial poster style with low-angle luxury photography, sharp red-and-white checkerboard perspective planes, generous white space, oversized custom script typography, and restrained emerald or teal accents. It evokes international luxury maison advertising without copying any real brand mark, campaign, model, product, or exact layout.
 

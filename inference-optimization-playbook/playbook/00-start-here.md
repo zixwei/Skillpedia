@@ -26,14 +26,14 @@ Compare the tensor sizes with VRAM minus KV, buffers and the drafter.
 
 ### Which term of token time is larger: the constant part or the misses?
 
-Fit `time = a + b × misses` from 2-3 runs with different VRAM budgets for experts ([01](01-cost-model.md), [tools/fit_cost.py](../tools/fit_cost.py)).
+Fit `time = a + b × misses` from 2-3 runs with different VRAM budgets for experts ([01](01-cost-model.md), tools/fit_cost.py).
 
 - **Misses dominate.** The next 2 questions (skew, and who serves a miss) decide what to do, and the quant ([09](09-quants.md)) decides how many experts fit.
 - **The constant part dominates.** Stop moving experts around. On DeepSeek, once the CPU part was ~10% of a round, 10 GB more VRAM for experts gave about +1.8% (calc). Work on kernels, the exchange between cards ([05](05-multi-gpu.md)) and the drafter ([08](08-speculative-decoding.md)).
 
 ### Is routing skewed?
 
-Record a router trace and compare a static hot set with a random one at your budget ([tools/route_sim.py](../tools/route_sim.py)).
+Record a router trace and compare a static hot set with a random one at your budget (tools/route_sim.py).
 
 - **Strong skew** (`#strong-skew`). A profile and static placement work ([03](03-expert-profile-and-placement.md)), with a live cache on top ([04](04-live-expert-cache.md)). Closest cases: DeepSeek V4.1 Flash, Qwen3.8-Flash-Next.
 - **Weak skew** (`#weak-skew`, the gap to random is under 10 points). The live cache is the main mechanism ([04](04-live-expert-cache.md)), drafter windows should be short ([08](08-speculative-decoding.md)), and fewer bits put more experts in VRAM ([09](09-quants.md)). Closest cases: MiniMax-M3.1-Flash, GLM-5.3-Flash.

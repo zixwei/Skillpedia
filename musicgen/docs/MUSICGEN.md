@@ -39,8 +39,8 @@ We offer a number of way to interact with MusicGen:
 (huge thanks to all the HF team for their support).
 2. You can run the extended demo on a Colab:
 [colab notebook](https://ai.honu.io/red/musicgen-colab)
-3. You can use the gradio demo locally by running [`python -m demos.musicgen_app --share`](../demos/musicgen_app.py).
-4. You can play with MusicGen by running the jupyter notebook at [`demos/musicgen_demo.ipynb`](../demos/musicgen_demo.ipynb) locally (if you have a GPU).
+3. You can use the gradio demo locally by running `python -m demos.musicgen_app --share`.
+4. You can play with MusicGen by running the jupyter notebook at `demos/musicgen_demo.ipynb` locally (if you have a GPU).
 5. Finally, checkout [@camenduru Colab page](https://github.com/camenduru/MusicGen-colab)
 which is regularly updated with contributions from @camenduru and the community.
 
@@ -140,7 +140,7 @@ For more details on using the MusicGen model for inference using the 🤗 Transf
 
 ## Training
 
-The [MusicGenSolver](../audiocraft/solvers/musicgen.py) implements MusicGen's training pipeline.
+The MusicGenSolver implements MusicGen's training pipeline.
 It defines an autoregressive language modeling task over multiple streams of discrete tokens
 extracted from a pre-trained EnCodec model (see [EnCodec documentation](./ENCODEC.md)
 for more details on how to train such model).
@@ -157,17 +157,17 @@ file for more information. You might need to retrain some of your models.
 ### Example configurations and grids
 
 We provide configurations to reproduce the released models and our research.
-MusicGen solvers configuration are available in [config/solver/musicgen](../config/solver/musicgen),
+MusicGen solvers configuration are available in config/solver/musicgen,
 in particular:
 * MusicGen base model for text-to-music:
-[`solver=musicgen/musicgen_base_32khz`](../config/solver/musicgen/musicgen_base_32khz.yaml)
+`solver=musicgen/musicgen_base_32khz`
 * MusicGen model with chromagram-conditioning support:
-[`solver=musicgen/musicgen_melody_32khz`](../config/solver/musicgen/musicgen_melody_32khz.yaml)
+`solver=musicgen/musicgen_melody_32khz`
 
 We provide 3 different scales, e.g. `model/lm/model_scale=small` (300M), or `medium` (1.5B), and `large` (3.3B).
 
 Please find some example grids to train MusicGen at
-[audiocraft/grids/musicgen](../audiocraft/grids/musicgen/).
+audiocraft/grids/musicgen.
 
 ```shell
 # text-to-music
@@ -288,7 +288,7 @@ Now, you can use `$HOME/checkpoints/stereo_finetune_musicgen-melody.th` as a `co
 ### Caching of EnCodec tokens
 
 It is possible to precompute the EnCodec tokens and other metadata.
-An example of generating and using this cache provided in the [musicgen.musicgen_base_cached_32khz grid](../audiocraft/grids/musicgen/musicgen_base_cached_32khz.py).
+An example of generating and using this cache provided in the musicgen.musicgen_base_cached_32khz grid.
 
 ### Evaluation stage
 
@@ -299,7 +299,7 @@ for more details on the requirements for each metric.
 
 We provide an off-the-shelf configuration to enable running the objective metrics
 for audio generation in
-[config/solver/musicgen/evaluation/objective_eval](../config/solver/musicgen/evaluation/objective_eval.yaml).
+config/solver/musicgen/evaluation/objective_eval.
 
 One can then activate evaluation the following way:
 ```shell
@@ -309,7 +309,7 @@ dora run solver=musicgen/debug solver/musicgen/evaluation=objective_eval
 dora run solver=musicgen/debug evaluate.metrics.kld=true
 ```
 
-See [an example evaluation grid](../audiocraft/grids/musicgen/musicgen_pretrained_32khz_eval.py).
+See an example evaluation grid.
 
 ### Generation stage
 

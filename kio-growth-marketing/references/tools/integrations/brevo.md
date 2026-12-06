@@ -8,7 +8,7 @@ All-in-one marketing platform (formerly Sendinblue) for email, SMS, and WhatsApp
 |-------------|-----------|-------|
 | API | ✓ | REST API v3 for contacts, campaigns, transactional email/SMS |
 | MCP | ✓ | Official server ([docs](https://developers.brevo.com/docs/mcp-protocol)), checked 2026-10-27 |
-| CLI | ✓ | [brevo.js](../../../scripts/clis/brevo.js) |
+| CLI | ✓ | brevo.js |
 | SDK | ✓ | Node.js, Python, PHP, Ruby, Java, C#, Go |
 
 ## Authentication

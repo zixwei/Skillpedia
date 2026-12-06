@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | **Deutsch** | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-Ein Creation-Template ist ein Ordner unter [`template/<module>/<id>/<version>/`](../../../template/) mit einer `template.json` und lokalen Assets. Templates versorgen die visuellen Auswahldialoge für Bildgenerierung, Videogenerierung und Cover-Generierung — Nutzer starten mit deinem Preset statt mit einem leeren Prompt. Diese Anleitung zeigt, wie du eines hinzufügst.
+Ein Creation-Template ist ein Ordner unter `template/<module>/<id>/<version>/` mit einer `template.json` und lokalen Assets. Templates versorgen die visuellen Auswahldialoge für Bildgenerierung, Videogenerierung und Cover-Generierung — Nutzer starten mit deinem Preset statt mit einem leeren Prompt. Diese Anleitung zeigt, wie du eines hinzufügst.
 
 ---
 

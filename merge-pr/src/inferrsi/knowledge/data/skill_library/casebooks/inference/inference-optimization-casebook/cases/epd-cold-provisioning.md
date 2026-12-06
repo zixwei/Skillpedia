@@ -2,7 +2,7 @@
 
 External author-reported cold-serving observation. Formal campaign acceptance
 remains INCONCLUSIVE. Source identities, inspected artifact hashes and scope
-belong to the [source record](epd-cold-provisioning.json).
+belong to the source record.
 
 The original six-wave measurement and a nine-wave order follow-up completed.
 Formal acceptance is INCONCLUSIVE

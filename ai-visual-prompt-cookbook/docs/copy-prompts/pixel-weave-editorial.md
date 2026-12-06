@@ -1,6 +1,5 @@
 # Pixel Weave Editorial
 
-![Pixel Weave Editorial preview](../../styles/pixel-weave-editorial/preview-16x9.jpg)
 
 Analog editorial photography meets local square displacement, restless ivory cut lettering and a fine woven print grid. Four content-led reinterpretations explore circular rhythm, bodily motion, an organic spiral and architectural steps.
 

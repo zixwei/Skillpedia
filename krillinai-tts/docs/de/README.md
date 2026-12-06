@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   Der Open-Source-KI-Arbeitsbereich & Skills für Kreative
@@ -27,7 +26,6 @@
 
 </div>
 
-![OpenCreator Agent-Arbeitsbereich](../images/opencreator-home-en.png)
 
 ## Projektüberblick
 
@@ -72,7 +70,6 @@ Die aktuelle Version enthält sechs Kreativwerkzeuge. Verfügbare Modelle und Di
 
 Öffne das Dashboard, um Videos zu übersetzen oder herunterzuladen, Thumbnails oder Bilder zu generieren, Voiceover mit Text to Speech zu erstellen oder Videos mit Seedance zu generieren.
 
-![OpenCreator Kreativ-Dashboard](../images/product/opencreator-dashboard-en.png)
 
 > Weitere Kreativwerkzeuge werden fortlaufend ergänzt.
 
@@ -118,7 +115,6 @@ Die Sammlung vereint Vorlagen von OpenCreator und unabhängigen Kreativen. Bei V
 
 Öffne eine Vorlage, um ein Beispielergebnis sowie Prompt, Einstellungen, Tags, Autor und Originalquelle zu sehen. Wähle **Diese Vorlage verwenden**, um mit der Vorlage loszulegen, und passe die Eingaben nach Bedarf an.
 
-![Details einer Bildvorlage mit Beispielergebnis, Einstellungen und Prompt](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -172,16 +168,16 @@ Die Tabellen zeigen integrierte Anbieterprofile und empfohlene Modelle. Die tats
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -191,10 +187,10 @@ Die Tabellen zeigen integrierte Anbieterprofile und empfohlene Modelle. Die tats
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -202,9 +198,9 @@ Die Tabellen zeigen integrierte Anbieterprofile und empfohlene Modelle. Die tats
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -212,8 +208,8 @@ Die Tabellen zeigen integrierte Anbieterprofile und empfohlene Modelle. Die tats
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -231,7 +227,6 @@ Die folgenden öffentlichen Beispiele entstanden, als OpenCreator noch KrillinAI
 
 Das Projekt erzeugte die unten gezeigte Untertiteldatei in einem einzigen Durchlauf aus einem 46-minütigen lokalen Video, ohne manuelle Anpassung der Untertitel. Das veröffentlichte Ergebnis deckt das Video vollständig ab, enthält keine überlappenden Zeilen und bietet eine natürliche Segmentierung sowie eine hochwertige Übersetzung.
 
-![Beispiel für OpenCreator Untertitelausrichtung](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -265,7 +260,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Der integrierte Untertitel-Editor ermöglicht die nebeneinander angezeigte Bearbeitung von Original und Übersetzung, eine synchronisierte Videovorschau, eine mit der Wiedergabe verknüpfte Wellenform und Zeitleiste sowie anpassbare Untertitelstile.
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### Video-Download
 
@@ -275,38 +269,34 @@ Unterstützte Videoquellen:
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 Die Verfügbarkeit hängt vom Video und der Region ab; manche Quellen können Plattform-Cookies erfordern. OpenCreator importiert Browser-Cookies nicht automatisch.
 
-![Formatauswahl im OpenCreator Video-Downloader](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### Videogenerierung
 
 Erstelle mit Seedance ein KI-Video aus einem Text-Prompt oder Referenzbild. Konfiguriere Modell, Seitenverhältnis, Auflösung und Dauer. Anschließend kannst du jede Version im Projektarbeitsbereich ansehen, neu generieren oder herunterladen.
 
-![OpenCreator Videogenerierung mit Seedance](../images/examples/video-generation-seedance-en.png)
 
 ### Strichmännchen-Animation
 
 OpenCreator hat diese Sammlung eigener Figuren gemeinsam mit dem Künstler [Harbor Hsia](https://www.behance.net/xiaheyuan1), dem Schöpfer von [Stickman auf Behance](https://www.behance.net/gallery/254715463/Stickman), entwickelt. Die integrierten Figuren bleiben während der Animation konsistent.
 
-![Gemeinsam mit Künstlern entwickelte OpenCreator Strichmännchen](../images/examples/stick-figure-characters.webp)
 
 Erstelle aus Text oder YouTube-Inhalten eine Animation mit Skriptprüfung, Erzählung, Timing, Storyboard, Untertiteln, Rendering und herunterladbarem Video.
 
-![Beispielbild einer OpenCreator Strichmännchen-Animation](../images/examples/stick-figure-animation-frame.jpg)
 
 ## Schnellstart
 
@@ -316,7 +306,6 @@ Lade den Installer für macOS Apple Silicon, macOS Intel oder Windows x64 aus de
 
 Beim ersten Start startet Desktop die lokale Runtime, bereitet ein Standardprojekt vor und prüft die lokale Codex-Konfiguration. Falls eine nutzbare Anmeldung oder ein API-Schlüssel samt Modelleinstellungen gefunden wird, wähle **Lokales Codex verwenden und fortfahren**, um sie zu übernehmen. Im selben Einrichtungsdialog kannst du auch einen anderen Modellanbieter konfigurieren.
 
-![Einrichtung des Modellanbieters beim ersten Start von OpenCreator Desktop](../images/product/opencreator-codex-setup.png)
 
 Nach der Einrichtung kannst du im Eingabefeld eine Aufgabe starten. Bei Problemen hilft das [Benutzerhandbuch](../opencreator-user-guide-and-troubleshooting.md).
 
@@ -481,7 +470,6 @@ OpenCreator/
 
 Öffne **Einstellungen → KI-Dienste**, um die Modell-, Transkriptions-, Audio- und Bildanbieter der aktuellen Arbeitsbereiche zu konfigurieren. Zur Vorbereitung auf kommende Kreativwerkzeuge können zusätzliche Dienstkategorien erscheinen. Jede Kategorie zeigt nur die für den ausgewählten Anbieter erforderlichen Felder an, darunter Base URL, API Key, Modell, Proxy oder anbieterspezifische Zugangsdaten.
 
-![OpenCreator Einstellungen für API-Schlüssel von KI-Diensten](../images/product/opencreator-ai-services-en.png)
 
 Zugangsdaten werden über den System-Zugangsspeicher der lokalen Runtime gespeichert und dürfen niemals in das Repository committet werden. Einige lokale oder systemgestützte Anbieter wie Edge TTS benötigen keinen API Key.
 
@@ -489,7 +477,6 @@ Zugangsdaten werden über den System-Zugangsspeicher der lokalen Runtime gespeic
 
 Öffne **Einstellungen → Drittanbieter-Komponenten**, um die derzeit verwendete yt-dlp-nightly-Version, die mit OpenCreator gelieferte Version, ihre Quelle und die neueste verfügbare Version zu prüfen. OpenCreator sucht alle sieben Tage nach Updates, installiert sie jedoch nie automatisch. Updates erfordern eine ausdrückliche Benutzeraktion. Falls Download, Prüfung oder Installation fehlschlagen, bleibt die aktuell funktionierende Version verfügbar.
 
-![Einstellungen für OpenCreator-Drittanbieter-Komponenten](../images/product/opencreator-third-party-components-en.png)
 ### Runtime-Umgebungsvariablen
 
 Die meisten Benutzer benötigen keine Umgebungsvariablen. Verwende sie, wenn du isolierte Daten, eine bestimmte Codex-Programmdatei oder ein benutzerdefiniertes Verzeichnis für verwaltete Projekte benötigst:
@@ -575,7 +562,6 @@ Die Datei `README.md` im Stammverzeichnis ist das maßgebliche englische Dokumen
 
 <p>GitHub-Nutzer aus <strong>mindestens 109 Ländern und Regionen</strong> haben OpenCreator mit einem Star ausgezeichnet.</p>
 
-<img src="../images/star-coverage-map.svg" alt="Weltkarte mit Ländern und Regionen, aus denen GitHub-Nutzer OpenCreator einen Star gegeben haben" width="760" />
 
 ### Das Team
 
@@ -583,10 +569,10 @@ Jedes Mitglied verantwortet in seinem Bereich Standards, Prüfung und Zusammenf�
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />Code und Fehlerbehebungen</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Design und Assets</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills und Dokumentation</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Bereitstellung für Unternehmen</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />Code und Fehlerbehebungen</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Design und Assets</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills und Dokumentation</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Bereitstellung für Unternehmen</td>
   </tr>
 </table>
 
@@ -595,29 +581,6 @@ Jedes Mitglied verantwortet in seinem Bereich Standards, Prüfung und Zusammenf�
 Vielen Dank an alle, die mit Code, Dokumentation, Feedback, Fehlerberichten, Skills, Designs und Ideen beigetragen haben.
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### Mitwirken
@@ -628,7 +591,7 @@ Du kannst auf viele Arten zu OpenCreator beitragen, nicht nur mit Code:
 | --- | --- | --- | --- |
 | Code | Fehlerbehebung, Kreativabläufe, gemeinsame Funktionen | Gezielte Änderung, Demo oder Reproduktion, Tests | [Issue][contribute-issue] → [PR][contribute-pr]; `apps/web/` oder `apps/daemon/` |
 | Skills | Wiederverwendbare Agent-Workflows | `SKILL.md`, Voraussetzungen und Beispiele | [Issue][contribute-issue] → [PR][contribute-pr] in `skills/` |
-| Kreativvorlagen | Wiederverwendbare Bild-, Video- oder Covervorlagen | `template.json`, Cover- und Beispielmedien, Prompts, Einstellungen, Quellenangabe und Nutzungsrechte | [PR][contribute-pr] in [`template/`](../../template/); neue Formate im [Issue][contribute-issue] besprechen |
+| Kreativvorlagen | Wiederverwendbare Bild-, Video- oder Covervorlagen | `template.json`, Cover- und Beispielmedien, Prompts, Einstellungen, Quellenangabe und Nutzungsrechte | [PR][contribute-pr] in `template/`; neue Formate im [Issue][contribute-issue] besprechen |
 | Illustration und Design | Eigene Illustrationen, Icons oder UI | Vorschau, bearbeitbare Quelldateien und Lizenz | [Issue][contribute-issue] → [PR][contribute-pr] am vereinbarten Asset-Ort |
 | Drittanbieter-Integrationen | KI- oder Mediendienste | Anwendungsfall, Konfiguration, Fehler, Schutz der Zugangsdaten und Tests | [Issue][contribute-issue] → [PR][contribute-pr] in Web- / Daemon-Modulen |
 

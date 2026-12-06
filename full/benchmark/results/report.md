@@ -2,9 +2,7 @@
 
 > 完整可视化、中英双语、带引用的版本见 `report.html`（用浏览器打开）。
 
-![指标对比](chart_metrics_zh.svg)
 
-![提升幅度](chart_delta_zh.svg)
 
 ## 数字 / Numbers
 | 指标 Metric | 没装 skill | 装了 skill | 依据 Basis |

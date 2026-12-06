@@ -362,7 +362,7 @@ Definition of done:
 
 ### Phase 5: Learning Loop — ✅ partially complete (2026-05-24)
 
-> **Status:** `trader-memory-core` + `signal-postmortem` + the `trade-memory-loop` and `monthly-performance-review` workflows close the Plan → Trade → Record → Review → Improve loop. Public end-to-end sample operating examples now ship under [`examples/workflows/`](examples/workflows/): the two workflows currently covered (`market-regime-daily` and `trade-memory-loop`) each have both a `sample-run/` (required-only) and a `sample-run-full-path/` (with the optional step exercised, PR #141, merged 2026-05-24). The full-path samples are deterministically reproducible via the real `calculate_exposure.py` / `thesis_store._validate_thesis()` paths. Adding equivalent samples for the remaining workflows (`core-portfolio-weekly`, `swing-opportunity-daily`, `monthly-performance-review`) is follow-up work.
+> **Status:** `trader-memory-core` + `signal-postmortem` + the `trade-memory-loop` and `monthly-performance-review` workflows close the Plan → Trade → Record → Review → Improve loop. Public end-to-end sample operating examples now ship under `examples/workflows/`: the two workflows currently covered (`market-regime-daily` and `trade-memory-loop`) each have both a `sample-run/` (required-only) and a `sample-run-full-path/` (with the optional step exercised, PR #141, merged 2026-05-24). The full-path samples are deterministically reproducible via the real `calculate_exposure.py` / `thesis_store._validate_thesis()` paths. Adding equivalent samples for the remaining workflows (`core-portfolio-weekly`, `swing-opportunity-daily`, `monthly-performance-review`) is follow-up work.
 
 Strengthen the mechanisms for recording trade outcomes and feeding them back into improvement.
 
@@ -449,7 +449,7 @@ Near-term work should proceed in this order:
 - ✅ **Done**: `dividend-income` skillset and `earnings-weekly` workflow shipped (the remaining scope of [#216](https://github.com/tradermonty/claude-trading-skills/issues/216))
 - **Next**: Short-side roadmap — the `advanced-satellite` skillset and the `risk-off-short-daily` workflow — tracked in [#715](https://github.com/tradermonty/claude-trading-skills/issues/715)
 - ✅ **Done (2026-05-24)**: Create "Find Your Workflow" documentation ([EN](docs/en/find-your-workflow.md) / [JA](docs/ja/find-your-workflow.md), PR #142)
-- ✅ **Done (2026-05-24)**: Public end-to-end sample operating examples — both `sample-run/` (required-only) and `sample-run-full-path/` (with optional step) under [`examples/workflows/`](examples/workflows/) for `market-regime-daily` and `trade-memory-loop` (PR #141; required-only path shipped earlier in PR #118)
+- ✅ **Done (2026-05-24)**: Public end-to-end sample operating examples — both `sample-run/` (required-only) and `sample-run-full-path/` (with optional step) under `examples/workflows/` for `market-regime-daily` and `trade-memory-loop` (PR #141; required-only path shipped earlier in PR #118)
 - ✅ **Done (2026-05-24)**: Companion work package — [Hermes Trading Research Agent](https://github.com/tradermonty/hermes-trading-research-agent-work-package) link added to README (PR #140)
 - **Later**: Add bundle builder or recommender CLI if needed
 - **Later**: Explore a web app proof of concept

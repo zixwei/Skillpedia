@@ -1,6 +1,5 @@
 # Kinetic Slice
 
-![Kinetic Slice preview](../../styles/kinetic-slice/preview-16x9.jpg)
 
 Restrained photographic sports-equipment editorials: soft grey daylight, visible film grain, optical body ghosts, quiet fields and small condensed titles.
 

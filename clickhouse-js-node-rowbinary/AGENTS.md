@@ -18,7 +18,7 @@ The tests follow a few conventions worth preserving:
   in a per-file helper — embed the literal SQL inline, including any `SETTINGS` clause, so the full
   query is visible in the test. The only shared helpers are the generic `query()` (`tests/clickhouse.ts`,
   runs SQL → bytes) and `encode()` (`tests/encode.ts`, value → bytes). Repeating SQL across cases is
-  fine; reviewability beats DRY here. See [`tests/Integers.write.test.ts`](tests/Integers.write.test.ts)
+  fine; reviewability beats DRY here. See `tests/Integers.write.test.ts`
   as the canonical example.
 
 ## No defensive validation in readers/writers

@@ -1,8 +1,8 @@
 # Knowledge layout and retrieval
 
-The diagrams and counts record the layout migration in [#516](https://github.com/InferMatrixLab/InferRSI/pull/516). The library has one physical root, one source location per registered skill and one authored file per engineering finding. Search and the catalog are two views over those sources. The migration manifest maps historical checkout paths and revisions. The [skill coverage snapshot](../../skill-coverage.md#snapshot) reports the registry count for this checkout. [Migration manifest](../../skill-layout-migration.csv)
+The diagrams and counts record the layout migration in [#516](https://github.com/InferMatrixLab/InferRSI/pull/516). The library has one physical root, one source location per registered skill and one authored file per engineering finding. Search and the catalog are two views over those sources. The migration manifest maps historical checkout paths and revisions. The [skill coverage snapshot](../../skill-coverage.md#snapshot) reports the registry count for this checkout. Migration manifest
 
-To reproduce the #516 search comparison, use the baseline and candidate checkouts from that migration on the same machine. The [search comparison](../../../tools/compare_find_layouts.py) checks ordered results across both trees and times the end-to-end CLI. The [task queries and acceptance criteria](../../../tests/fixtures/find/layout-queries.json) define the workload.
+To reproduce the #516 search comparison, use the baseline and candidate checkouts from that migration on the same machine. The search comparison checks ordered results across both trees and times the end-to-end CLI. The task queries and acceptance criteria define the workload.
 
 ## Atomic library for domain authors and Apps
 
@@ -48,7 +48,7 @@ same source snapshot, and retains both names when the release exposed its JSON
 under two names. The public L1 route takes one finding and delivers its source
 span with the Case's original applicability, state, limits, credit and sources.
 L0 opens the Case's navigation, L2 its guide, and L3 both complete originals.
-The [Case migration tests](../../../tests/knowledge/test_atomic_casebooks.py)
+The Case migration tests
 replay the released Reader's decision cards through the installed public refs.
 
 A self-contained Record derives its released JSON bytes from a pinned file under
@@ -62,7 +62,7 @@ resource from that complete L3 node. L1 routes include the Record's original
 scope, limitations, verification, status, recommendations and validation plan
 alongside its claims and sources. L3 reopens the original file byte for byte.
 Records declaring linked skill documents need their full relative resource set.
-The [Record migration checks](../../../tests/knowledge/test_atomic_records.py)
+The Record migration checks
 compare the candidate with decision cards captured from the released wheel.
 
 - `metadata.atom` declares its L0–L3 layer, applicability (`when`), license,
@@ -89,7 +89,7 @@ compare the candidate with decision cards captured from the released wheel.
   name a content resource in the pinned composition. The builder verifies its
   name and description, requires exactly one header with no procedure text,
   and emits its original bytes, including invocation settings and attribution.
-  The [executable authoring example](../../../tests/knowledge/test_atomic_generation.py)
+  The executable authoring example
   builds all seven entries and a supporting skill.
 - For the task-domain migration, read the [v0.3.4 owner and byte
   map](../../../tests/fixtures/atomic-reader/task-domain-v0.3.4.json). Run
@@ -143,7 +143,6 @@ flowchart TB
     V --> N["Open question: run the smallest discriminating test or record the budget blocker"]
 ```
 
-![Task layers and evidence (Chinese)](../../assets/knowledge-layout/01-task-layers.png)
 
 ## 2. One physical knowledge root
 
@@ -162,7 +161,6 @@ flowchart LR
     O & REG -.->|fingerprint resources and compile host headers at the source commit| BUILD
 ```
 
-![One physical knowledge root (Chinese)](../../assets/knowledge-layout/02-physical-layout.png)
 
 ## 3. Search paths and evidence delivery
 
@@ -185,7 +183,7 @@ flowchart TB
     G -.->|budget remains| D
 ```
 
-[Search and delivery diagram from the #516 snapshot (Chinese)](../../assets/knowledge-layout/03-search-and-delivery.png)
+Search and delivery diagram from the #516 snapshot (Chinese)
 
 ## 4. Before and after
 
@@ -209,7 +207,6 @@ flowchart LR
     D --> P
 ```
 
-![Before and after (Chinese)](../../assets/knowledge-layout/04-before-after.png)
 
 ## Directory contract
 
@@ -223,7 +220,7 @@ Claude reads `disable-model-invocation` from the native YAML header. Across this
 
 Edit the owner's `SKILL.md` for a procedure, including its `metadata.inferrsi` fields. Keep supporting examples and scripts with that owner. Add a new owner's ID, path and backend to `skill-index.json` and regenerate the two `_compiled/` files from committed sources. Author a separate `records/<stable-id>.json` for an independent finding.
 
-The MiniMax-H3 component profile now lives beside the weight inventory and worked example under the [h3.c audit's references](../../../src/inferrsi/knowledge/data/skill_library/systems/engines/h3-c/audit-h3-runtime-residency/references/minimax-h3-profile.json). The before-and-after diagram above describes the earlier #516 migration.
+The MiniMax-H3 component profile now lives beside the weight inventory and worked example under the h3.c audit's references. The before-and-after diagram above describes the earlier #516 migration.
 
 This migration folds the fields from 107 paired files into their procedures, including 19 nested procedures. The 19 remain resources of their registered parents. The 48 JSON findings each represent independently addressable evidence. Query aliases, route cards, case records and test inputs retain their own file formats.
 

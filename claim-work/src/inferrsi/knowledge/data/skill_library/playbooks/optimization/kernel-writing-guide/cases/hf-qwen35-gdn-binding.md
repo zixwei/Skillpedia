@@ -2,7 +2,7 @@
 
 These representative source-reasoning cases use the
 [HF binding contract](../references/hf-qwen35-gdn-binding.md) and
-[source ledger](../references/hf-qwen35-gdn-source.json).
+source ledger.
 State: candidate. Native execution `not_run`; agent efficacy `not_evaluated`.
 They are not reproduced runtime failures or performance results.
 

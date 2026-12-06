@@ -6,16 +6,16 @@ connections retain their own initials and never inherit a logo from their name.
 
 Most SVGs are unmodified assets from [Lobe Icons](https://github.com/lobehub/lobe-icons),
 commit `55746b0b082258211121c70bd26e6878fd3bd292`, under the
-[MIT license](lobe-icons-LICENSE.txt).
+MIT license.
 
 The `cherry-*.svg` files are rendered SVG artwork from the independently
 MIT-licensed [Cherry Studio UI package](https://github.com/CherryHQ/cherry-studio/tree/d7e53eaf196dc86343c20779f86a0f90f6f8d498/packages/ui),
 commit `d7e53eaf196dc86343c20779f86a0f90f6f8d498`. Its complete
-[MIT license](cherry-ui-LICENSE.txt) accompanies these files. The React wrappers
+MIT license accompanies these files. The React wrappers
 were converted to static SVG; generated element IDs are scoped within each file.
 Their original paths, embedded images and colors are preserved.
 
-[sources.json](sources.json) records each upstream source path and revision.
+sources.json records each upstream source path and revision.
 `opendesign.svg` extracts the existing editor mark from `../opendesign-dark.svg`
 without altering its geometry; see the existing [logo provenance](../opendesign-logo-SOURCE.md).
 The TokenHub preset uses a generic cloud symbol because this asset collection

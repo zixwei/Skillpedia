@@ -2,7 +2,7 @@
 
 Use this procedure for vision-language-action (VLA) deployment comparisons,
 latency-per-action or control-frequency claims, and quantized runtime reports.
-The [source record](embodied-cpp-source.json) retains the pinned Embodied.cpp
+The source record retains the pinned Embodied.cpp
 repository, companion paper v3, selected readset, rights and evidence limits.
 
 ## Freeze the observation-to-action contract

@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="Logo REA: Kỹ thuật dịch ngược cho mọi thứ" width="200">
 
 # REA: Kỹ thuật dịch ngược cho mọi thứ
 
@@ -20,7 +19,6 @@ giải thích cách một tính năng hoạt động, đưa ra bằng chứng v�
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Tác nhân lập trình của bạn hỏi REA xem /usr/bin/true làm gì. REA mở chương trình trong Hopper, tìm điểm bắt đầu tại 0x100000368 và cho thấy hai lệnh: mov w0, #0x0 và ret. Chương trình báo thành công rồi thoát." width="1000" />
 
 <sub>REA mở một chương trình thật trong Hopper cho tác nhân. Câu trả lời đi kèm những lệnh làm cơ sở cho nó.</sub>
 
@@ -77,21 +75,18 @@ bằng chứng REA đưa ra và cách kết quả được kiểm chứng.
 
 ### Trò chơi khủng long: thay đổi tốc độ chạy
 
-<a href="https://rea.tools/vi/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Trò chơi khủng long được làm lại, đang giữa cú nhảy, có thanh trượt tốc độ, bên cạnh câu trả lời của tác nhân: tốc độ bắt đầu ở 6 và tăng thêm 0,001 sau mỗi lần cập nhật, miễn là vẫn dưới 13." width="800" /></a>
 
 Tìm quy tắc khiến trò chơi nhanh dần, rồi làm lại trò chơi với một thanh trượt
 tốc độ. [Chơi bản làm lại](https://rea.tools/vi/examples/dino-lab/)
 
 ### Notion: lần theo thao tác sao chép từ trang đến bộ nhớ tạm
 
-<a href="https://rea.tools/vi/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Đường đi của thao tác sao chép trong Notion, từ trang qua preload và tiến trình chính đến bộ nhớ tạm của Electron, nối với nhau qua kênh notion:clipboard:write." width="800" /></a>
 
 Lần theo từng bước cách ứng dụng Notion trên máy tính sao chép văn bản và HTML,
 kèm mã ở mỗi bước. [Đọc bài nghiên cứu](https://rea.tools/vi/showcase/notion/)
 
 ### Aegis: làm lại mã đăng nhập của một ứng dụng Android
 
-<a href="https://rea.tools/vi/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Bản demo đổi một thời điểm trên đồng hồ thành một khối 30 giây và một mã sáu chữ số, bên cạnh câu trả lời của tác nhân: ứng dụng kết hợp số thứ tự của khối với khóa tài khoản." width="800" /></a>
 
 Tìm cách ứng dụng xác thực Aegis tạo mã đăng nhập sáu chữ số, rồi làm lại phép
 tính đó với một chiếc đồng hồ bạn có thể chỉnh.
@@ -99,7 +94,6 @@ tính đó với một chiếc đồng hồ bạn có thể chỉnh.
 
 ### DX-Ball: khôi phục cách phân bổ âm thanh trái phải của trò chơi
 
-<a href="https://rea.tools/vi/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="Phép tính phân bổ âm thanh của DX-Ball, từ hàm tại 0x00406400 đến mã C được duy trì, đã kiểm tra với 3.205 trường hợp từ bản gốc." width="800" /></a>
 
 Khôi phục cách vị trí của viên gạch quyết định bạn nghe tiếng va chạm từ phía
 nào, và kiểm tra mã C làm lại so với bản gốc trong 3.205 trường hợp.
@@ -108,7 +102,6 @@ nào, và kiểm tra mã C làm lại so với bản gốc trong 3.205 trường
 
 ### CTF: giải một bài kiểm tra flag
 
-<a href="https://rea.tools/vi/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Một mặt nạ của chương trình kiểm tra flag chọn ra đúng một vị trí, bên cạnh câu trả lời của tác nhân: 26 mặt nạ cho 26 phương trình, và giải chúng sẽ ra flag." width="800" /></a>
 
 Tìm các phép kiểm tra trong thử thách masked squares của DownUnderCTF, biến
 chúng thành phương trình và xác nhận flag bằng chương trình gốc.
@@ -116,7 +109,6 @@ chúng thành phương trình và xác nhận flag bằng chương trình gốc.
 
 ### TH04: khôi phục các vòng đạn của một trò chơi DOS
 
-<a href="https://rea.tools/vi/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Hai vòng 16 viên đạn, một vòng cố định và một vòng nhắm vào người chơi, cách nhau 16 đơn vị góc." width="800" /></a>
 
 Tìm cách trò chơi PC-98 này rải một vòng đạn và nhắm nó vào người chơi.
 [Đọc bài nghiên cứu](https://rea.tools/vi/showcase/th04/) ·
@@ -207,7 +199,6 @@ Cảm ơn tất cả những ai đang dùng REA, báo lỗi, thử nghiệm bả
 bản sửa lỗi.
 
 <a href="https://rea.tools/vi/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Những người đóng góp cho REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -231,7 +222,7 @@ tích phần mềm bạn sở hữu hoặc được phép kiểm tra, trong khu�
 
 ## Giấy phép
 
-[MIT](../../LICENSE)
+MIT
 
 Mã do REA viết được cấp phép theo MIT. Tài liệu của bên thứ ba vẫn giữ giấy
 phép và thông báo bản quyền riêng; xem

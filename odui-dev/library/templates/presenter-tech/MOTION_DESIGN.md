@@ -35,6 +35,6 @@ The included public source edition supports landscape 1920×1080 at 60 fps. B1 e
 
 ## Review
 
-Listen for clear speech and natural cuts. Check readable holds, screen detail, face-safe overlays, caption alignment and the final encoded audio/video. Compare equivalent story beats when changing duration. [Verification](verification.json) records the checks actually performed on this packaged version; technical smoke coverage is separate from accepting a creator's finished film.
+Listen for clear speech and natural cuts. Check readable holds, screen detail, face-safe overlays, caption alignment and the final encoded audio/video. Compare equivalent story beats when changing duration. Verification records the checks actually performed on this packaged version; technical smoke coverage is separate from accepting a creator's finished film.
 
 [Use the template](README.md) · [Source and license acknowledgments](NOTICE.md)

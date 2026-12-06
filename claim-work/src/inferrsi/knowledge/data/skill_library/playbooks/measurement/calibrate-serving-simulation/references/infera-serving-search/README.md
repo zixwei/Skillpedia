@@ -3,7 +3,7 @@
 Status: source-derived candidate; empirical validation `not_run`.
 
 Use this reference when an Infera serving-tuner result supplies a configuration
-shortlist. The [source record](source-record.json) owns the fixed revision,
+shortlist. The source record owns the fixed revision,
 selected readset, source hashes, rights and evidence limits. This is an
 implementation example for the existing calibration and search procedures;
 it supplies no local ranking, model-quality or service result.

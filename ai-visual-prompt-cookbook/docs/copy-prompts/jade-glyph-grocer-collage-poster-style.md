@@ -1,6 +1,5 @@
 # Jade Glyph Grocer Collage Poster Style
 
-![Jade Glyph Grocer Collage Poster Style preview](../../styles/jade-glyph-grocer-collage-poster-style/preview-16x9.jpg)
 
 A sparse East Asian grocer-poster system built from warm cream paper, oversized jade-green hand-cut glyphs, pale vegetable silhouette clouds, tiny editorial headers, and one glossy produce-photo centerpiece layered over the typography.
 

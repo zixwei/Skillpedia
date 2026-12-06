@@ -1,6 +1,6 @@
 # A7 · Actual-output acceptance
 
-All gates below are required for a finished new A7 film. Use the [reference manifest](../assets/a7/reference-manifest.json) and [prompt contract](a7-prompt-contract.md). Treat `pass`, `fail`, `not_checked` and `not_applicable` separately. A `not_applicable` must have a brief-specific reason (e.g. no subtitles requested); it cannot excuse missing story action, broken anatomy or an unheard final audio track. Any failed or required unchecked gate prevents a claim of completed acceptance.
+All gates below are required for a finished new A7 film. Use the reference manifest and [prompt contract](a7-prompt-contract.md). Treat `pass`, `fail`, `not_checked` and `not_applicable` separately. A `not_applicable` must have a brief-specific reason (e.g. no subtitles requested); it cannot excuse missing story action, broken anatomy or an unheard final audio track. Any failed or required unchecked gate prevents a claim of completed acceptance.
 
 ## Production setup before generation
 
@@ -29,6 +29,6 @@ The README pair was explicitly selected by the user: A7.1 unchanged and A7.2 wit
 
 ## Accepted workflow tests versus finished-film acceptance
 
-The post-office and seaside-pier tests in [validated-workflow.json](../assets/a7/validated-workflow.json) were explicitly accepted by the user using the existing kitchen reference-material route at 720p/10s/16:9. The assistant's partial playback/snapshots and the user's acceptance are recorded as such. No downloaded file hash, complete assistant playback, final encoded listening or portrait pass is claimed. The unsubmitted laundry example and unapproved clock-shop still are not accepted baselines. Do not reopen an accepted test for further review after the user has stopped it.
+The post-office and seaside-pier tests in validated-workflow.json were explicitly accepted by the user using the existing kitchen reference-material route at 720p/10s/16:9. The assistant's partial playback/snapshots and the user's acceptance are recorded as such. No downloaded file hash, complete assistant playback, final encoded listening or portrait pass is claimed. The unsubmitted laundry example and unapproved clock-shop still are not accepted baselines. Do not reopen an accepted test for further review after the user has stopped it.
 
 These examples guide production; they do not waive the output gates for the next finished film, prove the bundled kitchen file is identical to the saved provider input, or guarantee every generation. Packaging validation certifies instructions/assets and preservation only. Public release, a global install and additional paid testing require their own current authorization.

@@ -1,6 +1,5 @@
 # Portrait as Terrain
 
-![Portrait as Terrain preview](../../styles/portrait-as-terrain/preview-16x9.jpg)
 
 Monochrome human fragments become monumental single-color landscapes inhabited by tiny figures.
 

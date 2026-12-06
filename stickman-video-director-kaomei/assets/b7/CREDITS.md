@@ -14,7 +14,7 @@ Licensed under Creative Commons: By Attribution 4.0: https://creativecommons.org
 Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787  
 Excerpt edited and mixed for this video.
 
-[Original retained Paths attribution](approved-v6-v11/paths-v6-MUSIC-CREDITS.txt).
+Original retained Paths attribution.
 
 ## Fast Forward V11
 
@@ -23,10 +23,10 @@ Licensed under Creative Commons: By Attribution 4.0: https://creativecommons.org
 Source: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100787  
 Excerpt edited and mixed for this video.
 
-[Original retained Fast Forward attribution and provenance](approved-v6-v11/fast-forward-v11-MUSIC-CREDITS.txt).
+Original retained Fast Forward attribution and provenance.
 
 The complete films preserve their accepted soundtracks, not reusable narration/music stems. These credits must stay discoverable beside a public reference-film showcase. A new story needs its own cleared sound selection and credits.
 
 ## Fast Forward portrait v3 (10-second layout reference)
 
-The accepted native portrait sample rearranges the V11 opening and retains its original mixed soundtrack excerpt with a preview fade. [Retained music attribution](approved-portrait/MUSIC-CREDITS.txt) applies; no reusable audio stems are supplied. User acceptance is limited to the ten-second layout and short captions.
+The accepted native portrait sample rearranges the V11 opening and retains its original mixed soundtrack excerpt with a preview fade. Retained music attribution applies; no reusable audio stems are supplied. User acceptance is limited to the ten-second layout and short captions.

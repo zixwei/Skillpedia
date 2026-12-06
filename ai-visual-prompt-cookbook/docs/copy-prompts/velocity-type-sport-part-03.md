@@ -1,6 +1,5 @@
 # Velocity Type Sport — Part 3
 
-![Velocity Type Sport — Part 3 preview](../../styles/velocity-type-sport-part-03/preview-16x9.jpg)
 
 Continues the near-to-far sports photography, giant white oblique type, near-black backgrounds and single-color haze, switching to tennis, still rings, speed skating and archery to show four force structures: net, ring, blade and bowstring.
 

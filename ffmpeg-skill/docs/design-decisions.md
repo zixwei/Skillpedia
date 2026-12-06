@@ -10,7 +10,7 @@ Three earlier review rounds (2026-09-12) re-reported several of these; that is w
 exists. When a decision changes, edit the entry in the same PR.
 
 The decisions after this file's last section are files in
-[design-decisions.d/](design-decisions.d/), one each; a new decision is added there, never here
+design-decisions.d/, one each; a new decision is added there, never here
 (its README says how). Read both: `grep -rn WORD docs/design-decisions.md docs/design-decisions.d/`.
 
 <!-- contents:start -->
@@ -154,7 +154,7 @@ The decisions after this file's last section are files in
 - [After 4.19.0 — the items of #696 closed here](#after-4190--the-items-of-696-closed-here)
 - [After 4.17.0 — when a word is said: scenes.py --find (#692)](#after-4170--when-a-word-is-said-scenespy---find-692)
 
-**After these:** one file per decision in [design-decisions.d/](design-decisions.d/), named by the date it was added.
+**After these:** one file per decision in design-decisions.d/, named by the date it was added.
 <!-- contents:end -->
 
 ## Time limits

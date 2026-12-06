@@ -2,9 +2,8 @@
 
 This change makes font choice actionable: **40 inspectable families, role and brand guidance, actual-copy comparisons, verified on-demand acquisition, and versioned font/license import**. It replaces an underspecified choice with a reviewable path from the brief to the rendered words. A fixed-scene EVA study demonstrates a useful local outcome: two independent blinded model reviewers found less repetitive technical typography and clearer text roles in the final treatment, while all original wording, artwork, animation and audio were preserved.
 
-![Original on the left; final treatment on the right, both at 12 seconds](../../examples/typography-eva/comparison-12s.png)
 
-[Watch the synchronized 24-second comparison](../../examples/typography-eva/synchronized-comparison.mp4) · [Case, source delta and evidence](../../examples/typography-eva/README.md) · [Catalog and usage](../fonts.md)
+Watch the synchronized 24-second comparison · [Case, source delta and evidence](../../examples/typography-eva/README.md) · [Catalog and usage](../fonts.md)
 
 ## The problem and the implemented response
 
@@ -52,7 +51,7 @@ Earlier whole-film trials used three contrasting briefs and then three holdouts.
 
 ## Integrity and current implementation validation
 
-The historical experiment used `gpt-6.1-sol` with high reasoning, Codex app-server 0.166.0 and the 20-family catalog on the source baseline recorded in the [evidence manifest](../../examples/typography-eva/evidence.json). All eight selected exports passed technical checks and retained matching decoded PCM audio. Source isolation, MP4 identities, editable ZIP CRCs and browser playback to the end were checked. Browser playback was muted; this does not claim listening or human acceptance.
+The historical experiment used `gpt-6.1-sol` with high reasoning, Codex app-server 0.166.0 and the 20-family catalog on the source baseline recorded in the evidence manifest. All eight selected exports passed technical checks and retained matching decoded PCM audio. Source isolation, MP4 identities, editable ZIP CRCs and browser playback to the end were checked. Browser playback was muted; this does not claim listening or human acceptance.
 
 The current PR expands availability to 40 families; the historical movies were not regenerated with all 40, and cannot prove an aesthetic effect from the additional 20. The added resources were independently downloaded through the preparer, verified against pinned bytes/licenses, parsed for actual metadata and representative script coverage, and viewed in six browser specimens including Arabic RTL and Hindi. Coverage samples and font loading do not establish every character, regional form or shaping behavior.
 

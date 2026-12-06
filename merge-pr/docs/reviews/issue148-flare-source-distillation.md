@@ -29,7 +29,7 @@ AREX native verification or a new construction framework.
 The anchor is source/task-agnostic; scoped capabilities are preparation
 compatibility, complete restoration and admission/lifetime diagnosis. Strategy
 is reuse-existing: the existing generic owner plus one Flare-specific owner.
-The [20-file ledger](../../src/inferrsi/knowledge/data/skill_library/systems/engines/flare-local-inference/audit-flare-session-lifecycle/references/source-ledger.json)
+The 20-file ledger
 identifies exact bytes and inspected symbols/sections. Kernels, model recipes,
 exporter implementation and unrelated repository areas are excluded. Upstream
 scripts are reference-only: preparation and qualification require model/package,

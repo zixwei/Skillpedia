@@ -151,7 +151,7 @@
 1. 阅读 [`references/03-style-and-voice.md`](../references/03-style-and-voice.md)
 2. 阅读 [`references/07-checklist.md`](../references/07-checklist.md)
 3. 对比 [`07-style-calibration.md`](07-style-calibration.md) 中合格 vs 不合格案例
-4. 跑 [`scripts/test-prompts.json`](../scripts/test-prompts.json) 中的 prompt 验证
+4. 跑 `scripts/test-prompts.json` 中的 prompt 验证
 
 ### 历史脉络路径
 按时间线：
@@ -174,7 +174,7 @@
 将你的 AI 模拟输出与示例对比，按 [`references/07-checklist.md`](../references/07-checklist.md) 打分。
 
 ### 4. 测试 prompt
-用 [`scripts/test-prompts.json`](../scripts/test-prompts.json) 中的 prompt 测试你的 AI Agent，看输出是否匹配示例风格。
+用 `scripts/test-prompts.json` 中的 prompt 测试你的 AI Agent，看输出是否匹配示例风格。
 
 ### 5. 贡献新 Example
 参考 [`CONTRIBUTING.md`](../CONTRIBUTING.md) 提 PR。
@@ -185,7 +185,7 @@
 
 - [`references/03-style-and-voice.md`](../references/03-style-and-voice.md) — 表达风格详解
 - [`references/07-checklist.md`](../references/07-checklist.md) — 风格校准 checklist
-- [`scripts/test-prompts.json`](../scripts/test-prompts.json) — 测试 prompt 集
+- `scripts/test-prompts.json` — 测试 prompt 集
 - [`CONTRIBUTING.md`](../CONTRIBUTING.md) — 贡献指南
 
 ---

@@ -15,7 +15,6 @@ description: 从任意图提取干净商品平铺图。真人图 / 街拍图 →
 
 | 输入：任意图 |
 | --- |
-| <img src="../../docs/clothing-extraction/source-photo.jpg" width="260"> |
 | `source-photo.jpg` — 真人街拍图：浅灰针织连衣裙 + 珍珠项链 + 托特包 + 银色高跟鞋，480×640 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/clothing-extraction/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024。模特、项链、托特包、高跟鞋与喷泉背景全部清除，只留连衣裙；摊平居中、左右对称，立领罗纹、袖窿形状、腰线接缝与裙长按原图还原，浅灰针织纹理保留。
 

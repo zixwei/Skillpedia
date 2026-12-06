@@ -1,6 +1,5 @@
 # VoiceStudio — Electron desktop app
 
-![VoiceStudio in dark mode, using the demo workspace.](../docs/media/electron/overview.png)
 
 Electron is the only maintained desktop app for voice cloning, stories, dubbing,
 transcription, voice design, and workflows. Tauri is archived at v0.5.3. For

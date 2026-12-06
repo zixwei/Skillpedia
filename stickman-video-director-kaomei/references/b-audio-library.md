@@ -2,7 +2,7 @@
 
 Use this library during the [B sound workflow](autopilot-sound-system.md), after spotting the story's actual sound needs. It contains **774 distinct sound effects/transitions, 31 full music tracks and 85 short musical stingers**, available offline with no account or paid call. The 774 comprise 730 SFX and 44 transitions: 14 recorded swish/erase sounds and 30 interface opening/closing/glitch transitions. The short stingers are counted separately, not as full background music or toward the SFX quota. The library contains original audio files, not just download links.
 
-Start at the [bilingual listening index](../assets/b-audio-library/INDEX.md), [machine-readable catalog](../assets/b-audio-library/catalog.json) and [credits](../assets/b-audio-library/CREDITS.md). From the installed skill directory:
+Start at the [bilingual listening index](../assets/b-audio-library/INDEX.md), machine-readable catalog and [credits](../assets/b-audio-library/CREDITS.md). From the installed skill directory:
 
 ```sh
 node scripts/audio-library.mjs recommend --style B6 --beat opening --limit 3

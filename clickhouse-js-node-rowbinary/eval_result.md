@@ -4,7 +4,7 @@
 **Model:** Claude Opus 4.8 (1M context) — `claude-opus-4-8[1m]` (executors and grader)
 **Harness:** Claude Code 2.1.183
 **Method:** skill-creator eval loop. For each of the 24 evals in
-[`evals/evals.json`](evals/evals.json), an isolated subagent generated a parser
+`evals/evals.json`, an isolated subagent generated a parser
 **with the skill** (told to read `SKILL.md` + the routed `src/` reader) and a
 **no-skill control** (own knowledge, no access to the skill). Each output was
 graded against that eval's assertions. 1 run per cell; graded by an LLM grader

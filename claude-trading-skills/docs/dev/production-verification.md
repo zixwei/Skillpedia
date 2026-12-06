@@ -54,7 +54,7 @@ scores.
 
 ## Baseline and evidence
 
-[`production-verification-baseline.yaml`](production-verification-baseline.yaml) records the audited
+`production-verification-baseline.yaml` records the audited
 Git commit/date, shared conservative profiles, and the complete production-skill mapping. Profiles
 may reuse `not_verified` and clearly justified `not_applicable` decisions. A `passed` value must be
 a skill-specific override with evidence such as:

@@ -21,8 +21,8 @@ flowchart LR
 
 ## Configuration and planning
 
-Start with [addition.json](../../../tests/fixtures/skill-comparison/addition.json) or
-[update.json](../../../tests/fixtures/skill-comparison/update.json). Replace the revision and
+Start with addition.json or
+update.json. Replace the revision and
 model placeholders. Run from the repository root with the development
 dependencies installed (`python -m pip install -e ".[dev]"`).
 
@@ -182,7 +182,7 @@ real-client run.
 ## Reports and offline controls
 
 See the generated [Markdown example excerpt](../../../tests/fixtures/skill-comparison/report-example.md)
-and [JSON example excerpt](../../../tests/fixtures/skill-comparison/report-example.json).
+and JSON example excerpt.
 
 `report` reads the frozen plan and retained results without invoking a client,
 grader or trial. It verifies the frozen comparison, pilot, composed-entry,

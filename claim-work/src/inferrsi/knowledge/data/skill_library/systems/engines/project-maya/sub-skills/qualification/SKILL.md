@@ -69,7 +69,7 @@ explicit settings from startup-selected settings. Do not assume the same name
 ## Offline supplied-record reduction
 
 The original, stdlib-only
-[summarize_decode_records.py](scripts/summarize_decode_records.py) reads a small
+summarize_decode_records.py reads a small
 normalized JSON supplied by the caller, checks its schema and expected source
 identifier, and prints descriptive decode statistics. It does not import Maya,
 launch processes, contact services, inspect weights or authenticate any bytes.

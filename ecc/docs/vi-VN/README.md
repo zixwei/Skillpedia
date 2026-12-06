@@ -2,7 +2,6 @@
 
 # ECC
 
-![ECC - hệ thống hiệu năng cho AI agent harness](../../assets/hero.png)
 
 [![Stars](https://img.shields.io/github/stars/affaan-m/ECC?style=flat)](https://github.com/affaan-m/ECC/stargazers)
 [![Forks](https://img.shields.io/github/forks/affaan-m/ECC?style=flat)](https://github.com/affaan-m/ECC/network/members)

@@ -1,6 +1,5 @@
 # Retro Future Chrome Portrait Dossier
 
-![Retro Future Chrome Portrait Dossier preview](../../styles/retro-future-chrome-portrait-dossier/preview-16x9.jpg)
 
 A retro-futurist editorial portrait system built from an asymmetric technical dossier sidebar, an edge-cropped posterized face, liquid-chrome interruptions, modular grid lines, optical diagrams, and coarse halftone print grain in midnight indigo, warm cream, hot magenta, cobalt, and coral.
 

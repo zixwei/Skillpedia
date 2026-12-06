@@ -117,7 +117,7 @@ Storage construction and validation live in `inferrsi.apps.storage.result`.
 The former `inferrsi.apps.archive`, `artifact_reader`, `result` and
 `evidence_layout` module paths were retired in 0.3.4. Import their implementations from
 `inferrsi.apps.storage` and point private-helper patches at the defining module.
-The [migration inventory](../apps-module-migrations.json) lists the exact exports.
+The migration inventory lists the exact exports.
 Persisted namespace values, artifact references and schema versions retain
 their existing spelling.
 

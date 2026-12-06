@@ -1,6 +1,5 @@
 # Jade Scarlet Panel Press
 
-![Jade Scarlet Panel Press preview](../../styles/jade-scarlet-panel-press/preview-16x9.jpg)
 
 A fused character-led neighborhood bulletin: scarlet comic panel energy and cream outlined lettering intersect jade-and-black street-print silhouettes, arranged as staggered editorial modules.
 

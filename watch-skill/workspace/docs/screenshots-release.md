@@ -12,7 +12,7 @@ taken from the `1.4.0` / `0.1.1` candidate on 2026-09-05, and shot `09` on
 the product doing what its caption says, and nothing in this release changed
 the surface any of them shows.
 
-The gallery next door — [`docs/screenshots/`](screenshots/), 57 shots across
+The gallery next door — `docs/screenshots/`, 57 shots across
 three viewports — is the one that moves every release, and it was retaken on
 2026-09-08 against **Watch Core 1.4.3** and **DeepWatch 0.1.4**, from a profile
 `deepwatch setup --artifacts` composed out of this candidate's own packed
@@ -43,7 +43,7 @@ rows reading `unchecked`. Keeping that shot was right while the defect was
 open. It is closed — the ledger opens the Bridge's envelope, and a verification
 the agent asked for is attested from its own result — so the shot has been
 retaken from a build where it works, by
-[`scripts/qa-compare-shot.mjs`](../scripts/qa-compare-shot.mjs), which refuses
+`scripts/qa-compare-shot.mjs`, which refuses
 to capture at all if the comparison still reads `unchecked`. Its sidecar
 `09-compare-two-records.json` records the two records photographed and the
 text the surface rendered, so the caption can be checked rather than trusted.
@@ -54,7 +54,7 @@ that a credential is *referenced*. No absolute host path appears either: the
 product renders workspace-relative paths (`owner-test/totals.json`), which is
 the redaction contract working rather than a crop.
 
-The files are in [`docs/screenshots/release/`](screenshots/release/), captured at
+The files are in `docs/screenshots/release/`, captured at
 1440×900 with a 2× device pixel ratio and resampled to 1920px wide.
 
 | Shot | What it shows | Alt text |

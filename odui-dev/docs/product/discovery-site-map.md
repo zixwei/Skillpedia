@@ -1,6 +1,6 @@
 # Discovery and creation site map
 
-Explore, modality menus and Studio shortcuts use one [catalogue](../../shared/studio-catalog.ts). A scene declares its inputs, output, owning Studio and preferred entry surface. A gallery work carries its own template ID. Model IDs include the provider, so two providers serving the same model remain separately addressable.
+Explore, modality menus and Studio shortcuts use one catalogue. A scene declares its inputs, output, owning Studio and preferred entry surface. A gallery work carries its own template ID. Model IDs include the provider, so two providers serving the same model remain separately addressable.
 
 | Start | Choose | Address and next action |
 | --- | --- | --- |

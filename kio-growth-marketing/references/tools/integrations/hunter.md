@@ -8,7 +8,7 @@ Email finding and verification: domain search (everyone with a public email at a
 |-------------|-----------|-------|
 | API | ✓ | REST API for domain search, email finder, verification |
 | MCP | ✓ | Official server at `https://mcp.hunter.io/mcp`: API key in `X-API-Key`, or OAuth where the client supports it; all plans ([hunter.io/mcp](https://hunter.io/mcp)) |
-| CLI | [✓](../../../scripts/clis/hunter.js) | Zero-dependency Node.js CLI |
+| CLI | ✓ | Zero-dependency Node.js CLI |
 | SDK | - | API-only |
 
 ## Authentication

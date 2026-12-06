@@ -1,11 +1,9 @@
 <div align="center">
 
 <p>
-  <a href="docs/assets/logo/InferRSI-recursive-v2.gif"><img src="docs/assets/logo/InferRSI-recursive-v2-lite.gif" width="16%" align="middle" alt="Animated InferRSI cat mascot with successively smaller copies and the caption “快优化啊！InferRSI”"></a>
-  <img src="docs/assets/inferrsi-banner.svg" width="82%" align="middle" alt="InferRSI — an agent app to onboard and optimize models. The outer loop improves the engine and the inner loop improves the optimizer.">
 </p>
 
-[🚀 Quickstart](#quickstart) · [🔁 How It Works](#how-it-works) · [📊 Selected Results](#selected-results) · [📚 Docs](#documentation) · [🤝 Contributing](#contributing) · [👀 DeepWiki](https://deepwiki.com/InferMatrixLab/InferRSI) · [WeChat](docs/assets/WeChat.jpg)
+[🚀 Quickstart](#quickstart) · [🔁 How It Works](#how-it-works) · [📊 Selected Results](#selected-results) · [📚 Docs](#documentation) · [🤝 Contributing](#contributing) · [👀 DeepWiki](https://deepwiki.com/InferMatrixLab/InferRSI) · WeChat
 
 </div>
 
@@ -78,12 +76,9 @@ trace each experiment back to its evidence. From the recorded run directory,
 run `inferrsi dashboard --input .` to generate `dashboard.html` in that
 directory. Then open the file in your browser.
 
-[Dashboard guide](docs/dashboard.md#generate-and-open) · [Download the interactive example](docs/examples/dashboard-profile-review.html)
+[Dashboard guide](docs/dashboard.md#generate-and-open) · Download the interactive example
 
 <p align="center">
-  <a href="docs/examples/dashboard-profile-review.webp">
-    <img src="docs/examples/dashboard-profile-review.webp" width="900" alt="InferRSI dashboard showing baseline and candidate profiling captures and links to experiment and knowledge traces">
-  </a>
   <br>
   <sub>Dashboard demo with synthetic data.</sub>
 </p>
@@ -188,7 +183,7 @@ Agents implement the agreed scope, run tests, and submit PRs with evidence.
 
 Start with a reproducible workload, a baseline, and evidence of the bottleneck.
 Sign off commits with `git commit -s`.
-[Open an issue](https://github.com/InferMatrixLab/InferRSI/issues/new/choose) · [Human–agent collaboration](docs/agent-collaboration.md) · [Contributor guide](docs/contributing.md) · [License](LICENSE)
+[Open an issue](https://github.com/InferMatrixLab/InferRSI/issues/new/choose) · [Human–agent collaboration](docs/agent-collaboration.md) · [Contributor guide](docs/contributing.md) · License
 
 Run the local development checks before submitting a change.
 

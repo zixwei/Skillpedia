@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   Open-source na AI workspace at Skills para sa mga creator
@@ -27,7 +26,6 @@
 
 </div>
 
-![Agent workspace ng OpenCreator](../images/opencreator-home-en.png)
 
 <a id="project-overview"></a>
 
@@ -78,7 +76,6 @@ May sampung tool para sa creator ang kasalukuyang release. Nakadepende ang mga m
 
 Buksan ang Dashboard para magsulat ng artikulo, Xiaohongshu post, o script ng maikling video; gumawa ng stick figure animation; magsalin o mag-download ng video; bumuo ng thumbnail, larawan, o video; at lumikha ng voiceover sa Text to Speech.
 
-![Creator Dashboard ng OpenCreator](../images/product/opencreator-dashboard-en.png)
 
 > Patuloy na nadaragdagan ang mga tool para sa creator.
 
@@ -126,7 +123,6 @@ Kasama sa koleksiyon ang mga template ng OpenCreator at ng mga independiyenteng 
 
 Buksan ang template upang makita ang halimbawang resulta, prompt, setting, tag, may-akda, at orihinal na sanggunian. Piliin ang **Use this template**, saka baguhin ang input para sa iyong gawain.
 
-![Detalye ng template ng larawan na may resulta, setting, at prompt](../images/product/creation-templates-detail-apex-summit-en.png)
 
 <a id="skills"></a>
 
@@ -158,7 +154,6 @@ Sinusuportahan ng OpenCreator ang lokal na Codex Skills na may `SKILL.md`, kaya 
 
 Ilarawan ang gawain nang natural, saka lumipat sa biswal na tool kapag kailangan ng eksaktong kontrol.
 
-![Magkaugnay na usapan at biswal na workspace ng OpenCreator](../images/examples/opencreator-auto-clips-en.png)
 
 <a id="fine-grained-workspace-controls"></a>
 
@@ -198,16 +193,16 @@ Mga halimbawa ang ipinakitang provider at modelo; nakadepende ang aktuwal na ava
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -219,10 +214,10 @@ Mga halimbawa ang ipinakitang provider at modelo; nakadepende ang aktuwal na ava
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -232,9 +227,9 @@ Mga halimbawa ang ipinakitang provider at modelo; nakadepende ang aktuwal na ava
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -244,8 +239,8 @@ Mga halimbawa ang ipinakitang provider at modelo; nakadepende ang aktuwal na ava
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -267,7 +262,6 @@ Ginawa ang mga pampublikong halimbawa noong KrillinAI pa ang pangalan ng OpenCre
 
 Nabuo ang subtitle sa ibaba mula sa 46-minutong lokal na video sa isang Run, nang walang manu-manong pag-aayos. Makikita ang buong saklaw, walang nagsasapawang linya, natural na paghahati, at mahusay na pagsasalin.
 
-![Halimbawa ng subtitle alignment ng OpenCreator](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -307,7 +301,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Pinapayagan ng built-in na editor ng subtitle na mag-edit nang magkatabi ang orihinal at isinaling teksto, may synchronized na video preview, waveform at timeline na nakaugnay sa playback, at mga customizable na subtitle style.
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 <a id="video-downloader"></a>
 
@@ -319,22 +312,21 @@ Mga sinusuportahang pinagmumulan:
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 Nag-iiba ang availability ayon sa video at rehiyon; maaaring kailanganin ang platform cookie.
 
-![Pagpili ng format sa Video Downloader](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 <a id="video-generation"></a>
 
@@ -342,7 +334,6 @@ Nag-iiba ang availability ayon sa video at rehiyon; maaaring kailanganin ang pla
 
 Gumawa ng AI video mula sa text prompt o reference image gamit ang Seedance. Itakda ang modelo, aspect ratio, resolution, at tagal; i-preview, buuing muli, o i-download ang bawat bersyon sa workspace ng proyekto.
 
-![Pagbuo ng video sa OpenCreator gamit ang Seedance](../images/examples/video-generation-seedance-en.png)
 
 <a id="stick-figure-animation"></a>
 
@@ -350,11 +341,9 @@ Gumawa ng AI video mula sa text prompt o reference image gamit ang Seedance. Ita
 
 Binuo ng OpenCreator ang orihinal na koleksiyon ng karakter kasama ang artist na si [Harbor Hsia](https://www.behance.net/xiaheyuan1), gumawa ng [Stickman sa Behance](https://www.behance.net/gallery/254715463/Stickman). Pinananatili ng mga kasamang karakter ang pare-parehong pagkakakilanlan sa buong paggawa ng animation.
 
-![Mga karakter na binuo ng OpenCreator kasama ang artist](../images/examples/stick-figure-characters.webp)
 
 Gawing buong animation ang teksto o YouTube content sa gabay na daloy ng pagsusuri ng script, salaysay, timing, storyboard, subtitle, rendering, at nada-download na video.
 
-![Halimbawang frame ng stick figure animation](../images/examples/stick-figure-animation-frame.jpg)
 
 <a id="quick-start"></a>
 
@@ -368,7 +357,6 @@ I-download ang installer mula sa [pinakabagong OpenCreator release](https://gith
 
 Sa unang pagbukas, pinapatakbo ng Desktop ang lokal na Runtime, naghahanda ng default na proyekto, at sinusuri ang Codex configuration. Kung may gumaganang sign-in o API key at model setting, piliin ang **Use local Codex and continue**. Maaari ring mag-configure ng ibang provider sa parehong proseso:
 
-![Pag-set up ng provider sa unang pagbukas ng Desktop](../images/product/opencreator-codex-setup.png)
 
 Pagkatapos ng setup, ilagay ang kahilingan sa composer upang magsimula. Tingnan ang [gabay at pag-aayos ng problema](../opencreator-user-guide-and-troubleshooting.md) kung may aberya.
 
@@ -558,7 +546,6 @@ OpenCreator/
 
 Buksan ang **Settings → AI Services** upang itakda ang provider ng modelo, transcription, boses, at larawan para sa workspace. Maaaring may karagdagang kategorya para sa paparating na tool. Mga kailangang field lamang ng napiling provider ang ipinapakita: Base URL, API Key, modelo, proxy, o natatanging credential.
 
-![Mga API key setting ng AI service](../images/product/opencreator-ai-services-en.png)
 
 Sa system credential storage ng lokal na Runtime naka-save ang credential; huwag itong i-commit sa repository. Hindi kailangan ng ilang lokal o system-backed provider gaya ng Edge TTS ang API Key.
 
@@ -584,7 +571,6 @@ Piliin ang plano sa OpenCreator. Binubuksan ng pagbili ang Stripe Checkout; sa S
 
 Buksan ang **Settings → Third-party Components** para makita ang ginagamit na yt-dlp nightly, kasamang bersyon, pinagmulan, at pinakabagong release. Bawat pitong araw nagsusuri ang OpenCreator ngunit hindi kusang nag-i-install. Kailangan ng tahasang utos ng user; nananatili ang gumaganang bersyon kung pumalya ang download, beripikasyon, o pag-install.
 
-![Setting ng third-party component](../images/product/opencreator-third-party-components-en.png)
 
 <a id="runtime-environment-variables"></a>
 
@@ -686,7 +672,6 @@ Ang root na `README.md` ang pamantayang dokumento sa English. Nasa `docs/<locale
 
 <p>May GitHub user mula sa <strong>hindi bababa sa 109 bansa at rehiyon</strong> na nag-star sa OpenCreator.</p>
 
-<img src="../images/star-coverage-map.svg" alt="Mapa ng mga bansa at rehiyon na may nag-star sa OpenCreator sa GitHub" width="760" />
 
 <a id="the-crew"></a>
 
@@ -696,10 +681,10 @@ Bawat kasapi ang responsable sa pamantayan, pagsusuri at pag-merge ng kontribusy
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />Code &amp; pag-aayos ng bug</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Disenyo &amp; asset</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills &amp; dokumentasyon</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Enterprise deployment</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />Code &amp; pag-aayos ng bug</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Disenyo &amp; asset</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills &amp; dokumentasyon</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Enterprise deployment</td>
   </tr>
 </table>
 
@@ -711,29 +696,6 @@ Salamat sa lahat ng nag-ambag ng code, dokumentasyon, puna, ulat ng problema, Sk
 Hiwalay na pinananatili ang listahang ito sa awtomatikong Contributors graph ng GitHub.
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 <a id="contributing"></a>
@@ -746,7 +708,7 @@ Malugod na tinatanggap ang ambag sa:
 | --- | --- | --- | --- |
 | Code | Pag-aayos ng bug, daloy ng creator, shared feature | `apps/web/`, `apps/daemon/` | Isang nakatuong PR na may test |
 | Skills | Muling magagamit na Agent workflow | [`skills/`](../../skills/) | Isang folder na may `SKILL.md` at opsyonal na sanggunian → [gabay](../contributing/skills-contributing.md) |
-| Mga template | Muling magagamit na preset ng larawan, video, o pabalat | [`template/`](../../template/) | Isang folder na may `template.json` at asset → [gabay](../contributing/templates-contributing.md) |
+| Mga template | Muling magagamit na preset ng larawan, video, o pabalat | `template/` | Isang folder na may `template.json` at asset → [gabay](../contributing/templates-contributing.md) |
 | Ilustrasyon at disenyo | Orihinal na ilustrasyon, icon, o UI design | Napagkasunduang lokasyon | Isang PR na may preview, source file, at lisensya |
 | Third-party integration | Suporta sa AI o media provider | Kaugnay na Web o Daemon module | Isang PR na may error handling, ligtas na credential, at test |
 | Dokumentasyon at pagsasalin | Pagpapahusay ng dokumento o bagong wika | `README.md`, `docs/`, `docs/<locale>/` | Isang PR |

@@ -60,7 +60,7 @@ runtime/dependency gates.
 2. Initialize HCCL with a finite timeout and identical collective sequence.
 3. Distinguish producer dependency, work handle, consumer-stream dependency and
    host completion.
-4. Use [the bundled case](../../scripts/runtime_smoke.py) under `torchrun`
+4. Use the bundled case under `torchrun`
    with `--case hccl --run`; it never launches additional workers itself.
 5. Escalate to the named higher-level integration only after collective
    correctness. Tie failures to the first differing rank/sequence.

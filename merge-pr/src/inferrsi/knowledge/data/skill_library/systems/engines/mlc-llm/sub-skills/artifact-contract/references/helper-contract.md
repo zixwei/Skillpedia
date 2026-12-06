@@ -2,7 +2,7 @@
 
 ## Entry and scope
 
-Run [audit_artifact_declarations.py](../scripts/audit_artifact_declarations.py)
+Run audit_artifact_declarations.py
 with Python 3.10 or later. It uses only the standard library and requires no
 source checkout, MLC/TVM installation, compiler, model or GPU. Its APIs are
 `audit(plan) -> dict` and `example() -> dict`; the latter returns fresh synthetic

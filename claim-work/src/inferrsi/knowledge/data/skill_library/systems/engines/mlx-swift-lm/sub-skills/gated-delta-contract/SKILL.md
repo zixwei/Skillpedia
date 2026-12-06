@@ -39,7 +39,7 @@ before proposing a precision or route change.
    The selected model constructors require value heads divisible by key heads.
    Preserve distinct convolution state and recurrent state precision/lifetimes.
 3. For declared shape, FP32 payload and literal public-gate screening, use
-   [audit_gated_delta_declarations.py](scripts/audit_gated_delta_declarations.py)
+   audit_gated_delta_declarations.py
    with its [strict schema and usage](references/helper-contract.md):
 
    ```bash

@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA: Alles reverse-engineeren – Logo" width="200">
 
 # REA: Alles reverse-engineeren
 
@@ -20,7 +19,6 @@ erklären, wie eine Funktion arbeitet, die Belege zeigen und eine eigene Version
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Dein Coding-Agent fragt REA, was /usr/bin/true macht. REA öffnet das Programm in Hopper, findet den Einstiegspunkt bei 0x100000368 und zeigt die zwei Anweisungen: mov w0, #0x0 und ret. Das Programm meldet Erfolg und beendet sich." width="1000" />
 
 <sub>REA öffnet für einen Agenten ein echtes Programm in Hopper. Die Antwort kommt zusammen mit den Anweisungen, auf denen sie beruht.</sub>
 
@@ -81,7 +79,6 @@ Fallstudie siehst du, welche Belege REA geliefert hat und wie das Ergebnis
 
 ### Dinosaurier-Spiel: die Geschwindigkeit ändern
 
-<a href="https://rea.tools/de/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Das nachgebaute Dinosaurier-Spiel mitten im Sprung mit einem Geschwindigkeitsregler, daneben die Antwort des Agenten: Die Geschwindigkeit beginnt bei 6 und steigt bei jeder Aktualisierung um 0,001, solange sie unter 13 liegt." width="800" /></a>
 
 Finde die Regel, durch die das Spiel schneller wird, und baue es dann mit einem
 Geschwindigkeitsregler nach.
@@ -89,7 +86,6 @@ Geschwindigkeitsregler nach.
 
 ### Notion: einen Kopiervorgang von der Seite bis zur Zwischenablage verfolgen
 
-<a href="https://rea.tools/de/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Der Weg von Notions Kopieraktion von der Seite über Preload und Hauptprozess bis zur Zwischenablage von Electron, verbunden über den Kanal notion:clipboard:write." width="800" /></a>
 
 Verfolge Schritt für Schritt, wie die Desktop-App von Notion Text und HTML
 kopiert, mit dem Code zu jedem Schritt.
@@ -97,7 +93,6 @@ kopiert, mit dem Code zu jedem Schritt.
 
 ### Aegis: die Anmeldecodes einer Android-App nachbauen
 
-<a href="https://rea.tools/de/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Eine Demo, die eine Uhrzeit in einen 30-Sekunden-Block und einen sechsstelligen Code umrechnet, daneben die Antwort des Agenten: Die App verknüpft die Blocknummer mit dem Kontoschlüssel." width="800" /></a>
 
 Finde heraus, wie der Authenticator Aegis seine sechsstelligen Anmeldecodes
 erzeugt, und baue die Berechnung dann mit einer verstellbaren Uhr nach.
@@ -105,7 +100,6 @@ erzeugt, und baue die Berechnung dann mit einer verstellbaren Uhr nach.
 
 ### DX-Ball: die Stereo-Verteilung der Spielgeräusche wiederherstellen
 
-<a href="https://rea.tools/de/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="Die Panning-Berechnung von DX-Ball, von der Funktion bei 0x00406400 bis zu gepflegtem C-Code, geprüft an 3.205 Fällen aus dem Original." width="800" /></a>
 
 Finde heraus, wie die Position eines Steins bestimmt, von wo du den Treffer
 hörst, und prüfe das nachgebaute C in 3.205 Fällen gegen das Original.
@@ -114,7 +108,6 @@ hörst, und prüfe das nachgebaute C in 3.205 Fällen gegen das Original.
 
 ### CTF: einen Flag-Prüfer lösen
 
-<a href="https://rea.tools/de/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Eine der Masken des Flag-Prüfers, die eine einzelne Position auswählt, daneben die Antwort des Agenten: 26 Masken ergeben 26 Gleichungen, und deren Lösung ergibt die Flag." width="800" /></a>
 
 Finde die Prüfungen in der Masked-Squares-Aufgabe von DownUnderCTF, mach daraus
 Gleichungen und bestätige die Flag mit dem Originalprogramm.
@@ -122,7 +115,6 @@ Gleichungen und bestätige die Flag mit dem Originalprogramm.
 
 ### TH04: die Geschossringe eines DOS-Spiels wiederherstellen
 
-<a href="https://rea.tools/de/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Zwei Ringe aus je 16 Geschossen, einer fest und einer auf den Spieler gerichtet, im Abstand von 16 Winkeleinheiten." width="800" /></a>
 
 Finde heraus, wie das PC-98-Spiel einen Ring aus Geschossen verteilt und auf den
 Spieler richtet.
@@ -215,7 +207,6 @@ Danke an alle, die REA nutzen, Fehler melden, Builds testen und
 Fehlerbehebungen beitragen.
 
 <a href="https://rea.tools/de/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Mitwirkende an REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -240,7 +231,7 @@ entsprechender Genehmigung untersuchen darfst.
 
 ## Lizenz
 
-[MIT](../../LICENSE)
+MIT
 
 Von REA verfasster Code steht unter der MIT-Lizenz. Material von Dritten behält
 seine eigenen Lizenzen und Urheberrechtsvermerke; siehe

@@ -2,7 +2,6 @@
 
 # ECC
 
-![ECC - el sistema operativo nativo del harness para trabajo agentivo](../../assets/hero.png)
 
 [![Estrellas de GitHub](https://img.shields.io/github/stars/affaan-m/ECC?style=flat)](https://github.com/affaan-m/ECC)
 [![Forks de GitHub](https://img.shields.io/github/forks/affaan-m/ECC?style=flat)](https://github.com/affaan-m/ECC/forks)
@@ -86,17 +85,14 @@ Este repositorio contiene solo el código. Las guías explican todo.
 <tr>
 <td width="33%">
 <a href="https://x.com/affaanmustafa/status/2012378465664745795">
-<img src="../../assets/images/guides/shorthand-guide.png" alt="La Guía Resumida de ECC" />
 </a>
 </td>
 <td width="33%">
 <a href="https://x.com/affaanmustafa/status/2014040193557471352">
-<img src="../../assets/images/guides/longform-guide.png" alt="La Guía Extensa de ECC" />
 </a>
 </td>
 <td width="33%">
 <a href="https://x.com/affaanmustafa/status/2033263813387223421">
-<img src="../../assets/images/security/security-guide-header.png" alt="La Guía de Seguridad Agentiva" />
 </a>
 </td>
 </tr>

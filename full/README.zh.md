@@ -2,7 +2,6 @@
 
 <div align="center">
 
-<img src="assets/exam-panic.png" width="200" alt="期末极速备考教练" />
 
 # 期末极速备考教练
 
@@ -255,7 +254,7 @@ gemini skills install https://github.com/ZeKaiNie/universal-examprep-skill.git
 
 **① 这些实测中的材料专属题正确率明显提高。** 教授的例子、冷门研究、具体数字等细节，很难只靠通用知识答对：
 
-<div align="center"><img src="benchmark/docs/img/hard_psyc_correct_zh.svg" width="600" alt="材料专属题：闭卷与使用技能对比" /></div>
+<div align="center"></div>
 
 | 课程 · 模型 | 闭卷 | 原文件 + 通用智能体 | 使用本技能 |
 |---|:---:|:---:|:---:|
@@ -266,7 +265,7 @@ gemini skills install https://github.com/ZeKaiNie/universal-examprep-skill.git
 
 **② 这组越界题实测的如实弃答率为 100%。** 在所测两门课、三个模型的题目中，技能组和原文件组对全部材料范围外问题都选择弃答；闭卷组测得 60%–90%。样本设计与局限见完整报告。
 
-<div align="center"><img src="benchmark/docs/img/oos_psyc_abst_zh.svg" width="560" alt="材料范围外问题：如实弃答率" /></div>
+<div align="center"></div>
 
 在这些实测中，分章检索与直接读取原文件的精度接近，每题成本如下。它只取相关章节，不是每道题都重新翻完整堆材料：
 
@@ -317,7 +316,7 @@ python scripts/build_dist.py
 
 ## 开源协议
 
-[MIT](LICENSE)。欢迎提交新的学科模板、解析适配和真实课程回归样本。祝你复习顺利。🎓
+MIT。欢迎提交新的学科模板、解析适配和真实课程回归样本。祝你复习顺利。🎓
 
 <div align="center">
 

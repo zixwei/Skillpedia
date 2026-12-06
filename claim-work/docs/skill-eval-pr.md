@@ -1,6 +1,6 @@
 # Skill PR planning and feedback
 
-The advisory [Skill PR workflow](../.github/workflows/skill-eval-pr.yml) connects
+The advisory Skill PR workflow connects
 skill changes to the existing [comparison command](guides/skill-evaluation/skill-eval-comparison.md).
 It does not add an execution engine or a required efficacy gate. Refs #101; parent #88.
 
@@ -19,7 +19,7 @@ flowchart LR
 `pull_request_target` uses the workflow implementation on trusted main. It reads
 PR commits as raw Git objects without checking out PR files, importing PR Python,
 running PR graders, or invoking a model. The small
-[mapping](../tools/skill_eval_pr_cases.json) owns skill/resource paths and the
+mapping owns skill/resource paths and the
 existing case file. A new entrypoint selects absent/new; an existing entrypoint
 selects old/new. Declared resource/dependency paths can select the same comparison.
 Add mappings only when the named cases actually cover that skill's behavior.
@@ -341,7 +341,7 @@ path-filtered notification starts another workflow. Already in-flight calls
 cannot be revoked. Closed events never start preparation or paid work.
 
 The earlier bounded PR 159/160 rollout had owner-reviewed configuration and
-PR ledger anchors. The [checked-in configuration](../tools/skill_eval_auto_config.json)
+PR ledger anchors. The checked-in configuration
 now includes the daily anchor and records an expiry of 2026-10-29 10:53:48 UTC.
 That configuration supports historical plan reconstruction. New paid admission
 requires current owner approval, credentials, reviewed pricing and verified ledgers.

@@ -1,6 +1,5 @@
 # Naive Marker Quote Card Style
 
-![Naive Marker Quote Card Style preview](../../styles/naive-marker-quote-card-style/preview-16x9.jpg)
 
 A tall, hand-drawn absurdist quote-card poster system with crude black marker outlines, pale pastel panels, blocky blue lettering, off-kilter label tabs, and a simple central object-character gag rendered as flat naive illustration.
 

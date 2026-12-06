@@ -1,6 +1,6 @@
 # Capture source notice
 
-The design-style and token extraction scripts and shared capture types are adapted from [Hyperframes](https://github.com/heygen-com/hyperframes), copyright HeyGen, under Apache-2.0 (see [LICENSE](LICENSE)).
+The design-style and token extraction scripts and shared capture types are adapted from [Hyperframes](https://github.com/heygen-com/hyperframes), copyright HeyGen, under Apache-2.0 (see LICENSE).
 
 Pinned source revision: `fb1a383bde6a0716fdc6041bf68b9bc1da9726b5`.
 

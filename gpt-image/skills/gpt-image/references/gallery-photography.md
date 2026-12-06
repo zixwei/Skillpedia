@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/photography/photoreal-subway.png`
 
-  <img src="../../../docs/photography/photoreal-subway.png" alt="photoreal subway" width="420"/>
 - Metadata: Photography · `landscape` · `1536x1024` · Author: @WolfRiccardo · Source: [X](https://x.com/WolfRiccardo)
 
 ```text
@@ -19,7 +18,6 @@ Create a completely RAW quality, unprocessed, unedited image with full iPhone ca
 
 - Image: `docs/photography/handwritten-notebook.png`
 
-  <img src="../../../docs/photography/handwritten-notebook.png" alt="handwritten notebook" width="420"/>
 - Metadata: Photography · `landscape` · `1536x1024` · Author: @patrickassale · Source: [X](https://x.com/patrickassale)
 
 ```text
@@ -30,7 +28,6 @@ Amateur photo of an open notebook lying flat, filled with handwritten notes in b
 
 - Image: `docs/photography/chess-midgame.png`
 
-  <img src="../../../docs/photography/chess-midgame.png" alt="chess midgame" width="420"/>
 - Metadata: Photography · `landscape` · `1536x1024` · Author: @EddGorenstein · Source: [X](https://x.com/EddGorenstein)
 
 ```text
@@ -43,7 +40,6 @@ Materials: polished wooden staunton-style pieces — dark side in rosewood, ligh
 
 - Image: `docs/photography/panorama-jungle.png`
 
-  <img src="../../../docs/photography/panorama-jungle.png" alt="panorama jungle" width="420"/>
 - Metadata: Photography · `wide` · `2048x1152` · Author: @AIimagined · Source: [X](https://x.com/AIimagined)
 
 ```text
@@ -58,7 +54,6 @@ Lighting: late-afternoon golden hour, warm directional backlight through the can
 
 - Image: `docs/photography/natural-sns-portrait.png`
 
-  <img src="../../../docs/photography/natural-sns-portrait.png" alt="Natural upper-body mirror selfie" width="420"/>
 - Metadata: Photography · `portrait` · `1087x1447` · Author: @LunarXuan · Source: [GitHub](https://github.com/LunarXuan/natural-sns-portrait)
 
 English realism guidelines from the source skill, paired with a contributor-selected mirror-selfie example. Use these guidelines alongside a scene, outfit, pose, and framing request; they are not the complete generation prompt for this image.
@@ -112,7 +107,6 @@ Avoid: CGI, 3D render, doll skin, porcelain skin, excessive skin smoothing, beau
 - Image: `docs/photography/failed-camera-roll-26.png`
 - Display derivative: `docs/assets/previews/failed-camera-roll-26.webp` (full-resolution lossless WebP; original PNG retained).
 
-  <a href="../../../docs/photography/failed-camera-roll-26.png"><img src="../../../docs/assets/previews/failed-camera-roll-26.webp" alt="A character’s failed camera roll" width="420"/></a>
 - Input: [No. 31 character reference sheet](gallery-character-design.md), `docs/character-design/character-sheet.png`; reference prompt credited to @MANISH1027512.
 - Metadata: `gpt-image-2.6-flare` · `864x1536` · `high` · reference edit · `2026-11-09` · Author: @8co28 · Source: [X](https://x.com/8co28/status/2099257877231972428)
 - Adaptation: The author’s short Japanese prompt is retained, with an explicit adult-reference sentence. The source demonstration used 2.5; this is our 2.6 rerun.

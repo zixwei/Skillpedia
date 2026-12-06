@@ -1,6 +1,5 @@
 # Metro Doodle Snapshot Diary
 
-![Metro Doodle Snapshot Diary preview](../../styles/metro-doodle-snapshot-diary-style/preview-16x9.jpg)
 
 A handheld urban transit photo-collage style combining realistic crowded metro, bus, tram, or station snapshots with expressive marker-like cartoon doodles, oversized foreground gestures, white handwritten diary notes, and saturated comic face overlays.
 

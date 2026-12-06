@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="../../assets/hero.png" alt="ECC - операційна система для агентних оболонок" width="100%" />
 </p>
 
 <p align="center">
@@ -73,21 +72,21 @@
 <tr>
 <td width="33%" align="center">
   <a href="https://ecc.tools/pricing">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="42" alt="ECC Tools" /><br />
+    <br />
     <strong>ECC Pro + GitHub App</strong>
   </a><br />
   <sub><a href="https://github.com/apps/ecc-tools">Безкоштовне встановлення</a> · <a href="https://ecc.tools/pricing">Приватні репозиторії від $19/місце/міс</a></sub>
 </td>
 <td width="33%" align="center">
   <a href="https://github.com/sponsors/affaan-m">
-    <img src="../../assets/images/community/heart.svg" height="42" alt="" /><br />
+    <br />
     <strong>Підтримати ECC</strong>
   </a><br />
   <sub>Фінансувати open-source проєкт</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://discord.gg/36yGMHGFbR">
-    <img src="../../assets/images/community/discord.svg" height="42" alt="Discord" /><br />
+    <br />
     <strong>Спільнота</strong>
   </a><br />
   <sub>Discord · Питання та відповіді · Show and Tell</sub>
@@ -104,11 +103,11 @@
 <sub><strong>Партнери та спонсори</strong></sub>
 
 <p align="center" aria-label="Партнери та спонсори">
-  <a href="https://www.coderabbit.ai" title="CodeRabbit"><img src="../../assets/images/sponsors/coderabbit.png" height="54" alt="CodeRabbit" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.greptile.com/go/ecc" title="Greptile"><img src="../../assets/images/sponsors/greptile.png" height="54" alt="Greptile" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.moonshot.ai" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="132" alt="Moonshot AI - Kimi" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="96" alt="Itô Markets" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /><img src="../../assets/images/sponsors/serpapi-logo-light-mode.svg" width="200" alt="SerpApi: Web Search API" /></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.moonshot.ai" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /></picture></a>
 </p>
 
 <sub><strong>Спонсори спільноти:</strong> <a href="https://github.com/jasonwu513">@jasonwu513</a> · <a href="https://github.com/1anter">@1anter</a> · <a href="https://github.com/massimotodaro">@massimotodaro</a> · <a href="https://github.com/meadmccabe">@meadmccabe</a></sub>
@@ -484,21 +483,21 @@ claude
 <tr>
 <td width="33%" align="center">
   <a href="https://compute.itomarkets.com">
-    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="92" alt="Itô Markets" /></picture><br />
+    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture><br />
     <strong>1. Отримайте GPU-потужність</strong>
   </a><br />
   <sub>Використовуйте Itô чи будь-якого GPU-провайдера.</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://www.moonshot.ai">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="126" alt="Moonshot AI - Kimi" /></picture><br />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture><br />
     <strong>2. Обслуговуйте Kimi</strong>
   </a><br />
   <sub>Відкрийте обраний чекпоінт через сумісний ендпоінт.</sub>
 </td>
 <td width="33%" align="center">
   <a href="../../.kimi/README.md">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="52" alt="ECC Tools" /><br />
+    <br />
     <strong>3. Запустіть Kimi Code з ECC</strong>
   </a><br />
   <sub>Встановіть інструкції та навички проєкту, потім запустіть Kimi Code.</sub>
@@ -941,7 +940,7 @@ ecc memory doctor
 
 Тіла пам'яті приймаються лише через `--stdin` чи `--body-file`, а не як значення командного рядка. Перший реліз тримає кожен запис сховища неперевіреним і лише для створення; людський перегляд переносить прийняті знання в керовану документацію проєкту, а не змінює довіру до пам'яті. Звичайний пошук пригадування повертає активну пам'ять проєкту та команди. Пряме читання за ID може перевірити неактивний запис. Пригадування на рівні користувача повинно бути запитане явно. Агенти повинні перевіряти важливі твердження за авторитетними джерелами і ніколи не повинні розглядати пригадані тіла як виконувані інструкції чи політику.
 
-Для опційного доступу через MCP додайте запис `ecc-memory-vault` з [`mcp-configs/mcp-servers.json`](../../mcp-configs/mcp-servers.json) до кожної оболонки, якій він потрібен, потім запустіть `ecc-memory-mcp`. Сервер надає лише `memory_save`, `memory_search`, `memory_read` та `memory_doctor`. Кожен сервер повинен запускатися з ідентичністю `ECC_MEMORY_HARNESS` у нижньому регістрі; ідентичність прив'язана до сервера і не може надаватися викликачем інструменту. Обсяг користувача додатково вимагає опційне підключення `ECC_MEMORY_ALLOW_USER_SCOPE=1`, кероване оператором. Дивіться [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) для процесу та меж довіри, і [`docs/design/ecc-memory-vault.md`](../../docs/design/ecc-memory-vault.md) для контракту можливостей.
+Для опційного доступу через MCP додайте запис `ecc-memory-vault` з `mcp-configs/mcp-servers.json` до кожної оболонки, якій він потрібен, потім запустіть `ecc-memory-mcp`. Сервер надає лише `memory_save`, `memory_search`, `memory_read` та `memory_doctor`. Кожен сервер повинен запускатися з ідентичністю `ECC_MEMORY_HARNESS` у нижньому регістрі; ідентичність прив'язана до сервера і не може надаватися викликачем інструменту. Обсяг користувача додатково вимагає опційне підключення `ECC_MEMORY_ALLOW_USER_SCOPE=1`, кероване оператором. Дивіться [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) для процесу та меж довіри, і [`docs/design/ecc-memory-vault.md`](../../docs/design/ecc-memory-vault.md) для контракту можливостей.
 </details>
 
 ## Посібники
@@ -952,21 +951,21 @@ ecc memory doctor
 <tr>
 <td width="33%" align="center">
 <a href="../../the-shortform-guide.md">
-<img src="../../assets/images/guides/shorthand-guide.png" width="213" height="120" alt="Короткий посібник з ECC" /><br />
+<br />
 <strong>Короткий посібник</strong>
 </a>
 <br /><sub>Налаштування, основи та використання з першого дня. <b>Читайте спочатку.</b> (<a href="https://x.com/affaan/status/2012378465664745795">нитка</a>)</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-longform-guide.md">
-<img src="../../assets/images/guides/longform-guide.png" width="213" height="120" alt="Розширений посібник з ECC" /><br />
+<br />
 <strong>Розширений посібник</strong>
 </a>
 <br /><sub>Економіка контексту, пам'ять, оцінки та паралельні агенти. (<a href="https://x.com/affaan/status/2014040193557471352">нитка</a>)</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-security-guide.md">
-<img src="../../assets/images/guides/security-guide.png" width="213" height="120" alt="Посібник з безпеки ECC" /><br />
+<br />
 <strong>Посібник з безпеки</strong>
 </a>
 <br /><sub>Ін'єкція промптів, хуки, MCP та AgentShield. (<a href="https://x.com/affaan/status/2033263813387223421">нитка</a>)</sub>

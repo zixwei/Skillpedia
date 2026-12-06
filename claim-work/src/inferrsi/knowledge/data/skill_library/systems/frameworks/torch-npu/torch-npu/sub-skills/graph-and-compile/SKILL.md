@@ -61,7 +61,7 @@ capture assumptions and unresolved compiler/device checks.
    explicitly; record optional compiler availability.
 3. Preserve stable storage and legal stream/capture operations.
 4. Compare updated-input replays, then benchmark after warmup and synchronization.
-5. Use [the bundled graph case](../../scripts/runtime_smoke.py) with
+5. Use the bundled graph case with
    `--case graph --run` for a tiny manual replay check, not compiler conformance.
 
 Use [memory](../memory-streams-and-events/SKILL.md) for pool/lifetime questions

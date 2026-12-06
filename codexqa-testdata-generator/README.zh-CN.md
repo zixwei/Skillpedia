@@ -133,4 +133,4 @@ node scripts/sync_slot.ts --dir ./slots/payments
 
 ## 许可证
 
-Apache License 2.0。见 [LICENSE](LICENSE)。
+Apache License 2.0。见 LICENSE。

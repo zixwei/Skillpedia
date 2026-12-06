@@ -10,7 +10,7 @@ No submodule or vendored engine fork is required. No signature database,
 LLM decompiler, blockchain node or RPC dependency is acquired.
 
 Upstream is MIT, copyright (c) 2023 Maxim Andreev. Its npm tarball includes the
-same [LICENSE](LICENSE) as the upstream release commit.
+same LICENSE as the upstream release commit.
 The engine is initialized through the upstream `no_tla`/`initSync` interface
 only inside an owned worker; importing REA services performs no WASM/file I/O.
 

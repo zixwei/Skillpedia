@@ -59,7 +59,7 @@ correctness/overflow/state comparison with a named validation scope.
 2. Introduce autocast and scaling deliberately; check finite gradients and
    skipped steps separately from loss values.
 3. Unscale before clipping, and update the scale only at the optimizer boundary.
-4. Run [the bundled AMP case](../../scripts/runtime_smoke.py) with
+4. Run the bundled AMP case with
    `--case amp --run` on an NPU; preserve disabled-scaler and overflow observations.
 5. Test optimizer/checkpoint changes separately, then add distributed or graph
    execution through their owning routes.

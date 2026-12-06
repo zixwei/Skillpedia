@@ -11,7 +11,7 @@ A Studio gesture and a remote MCP call with the same intent and base files must 
 
 ## What drives the timeline
 
-A project's composition HTML stores clip timing and track placement. For example, the [Paperwing composition](../../examples/wing-construction/index.html) places its audio clip with `data-start`, `data-duration` and `data-track-index`. Studio derives the visible timeline from this content. A browser or headless caller can run edit-core with the current source and a command to produce the next source.
+A project's composition HTML stores clip timing and track placement. For example, the Paperwing composition places its audio clip with `data-start`, `data-duration` and `data-track-index`. Studio derives the visible timeline from this content. A browser or headless caller can run edit-core with the current source and a command to produce the next source.
 
 When a user trims a ten-second clip to six seconds, Studio must keep showing six seconds while the save is in flight. The mounted player may still describe the ten-second version it loaded. Receiving that description is a read and must never write a project file, add an undo step, or replace the pending timing. A confirmed edit from another client, an explicit undo or redo, or a rejected save can legitimately change what Studio displays.
 
@@ -48,7 +48,7 @@ Composition insertion depends on the edited parent and the inserted child. Savin
 
 ## Extending and verifying an edit
 
-Start with an existing command when the intent and affected files match. Add a command for a distinct editing rule, such as split or trim. Keep transport-specific checks in the service and each transformation in one place. Start with the [command dispatcher](../../packages/edit-core/commands.ts), [wire schema](../../packages/edit-core/schema.ts) and [cloud executor](../../src/services/project-edit.ts).
+Start with an existing command when the intent and affected files match. Add a command for a distinct editing rule, such as split or trim. Keep transport-specific checks in the service and each transformation in one place. Start with the command dispatcher, wire schema and cloud executor.
 
 Exercise a migrated action through Studio and remote MCP on identical input. Compare saved contents and undo results. For batches, cover multiple targets, a failing target, a stale version and a retried request. For collaboration, verify that another open Studio receives the resulting change. Count edit writes separately from reads for previews and the SSE subscription.
 

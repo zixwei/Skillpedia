@@ -57,7 +57,7 @@ every model family. Use the root's model-runtime route for its bounded coverage.
 
 ## Offline request construction
 
-Run or read the bundled [Responses request template](scripts/request_template.py)
+Run or read the bundled Responses request template
 to construct a deliberately small text-only request without sending it:
 
 ```bash

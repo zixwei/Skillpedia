@@ -1,6 +1,5 @@
 # Yellow Graffiti Fisheye Manga Street Poster Style
 
-![Yellow Graffiti Fisheye Manga Street Poster Style preview](../../styles/yellow-graffiti-fisheye-manga-street-poster-style/preview-16x9.jpg)
 
 A hybrid street-poster system combining a cool fisheye urban photo base, a large manga ink cutout subject, oversized sprayed yellow graffiti type, compact white caption hits, pavement tag texture, and soft anxious character emotion.
 

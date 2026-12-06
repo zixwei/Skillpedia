@@ -3,7 +3,7 @@
 **Date:** 2026-06-22
 **Model:** Claude Haiku 4.5 — `claude-haiku-4-5` (executors). Grader: Claude Opus 4.8 — `claude-opus-4-8[1m]` (held constant as the measurement instrument, same as the [Opus](eval_result.md) and [Sonnet](eval_result_sonnet.md) runs).
 **Harness:** Claude Code Workflow (background `pipeline`) — a 52-cell generate→grade pipeline (26 evals × {with-skill, no-skill}); 104 subagents total, ~1.94M subagent tokens, ~296s wall.
-**Method:** same A/B as the Opus/Sonnet runs — for each eval in [`evals/evals.json`](evals/evals.json) an isolated **Haiku** subagent generated a parser **with the skill** and a **no-skill control** (instructed not to read repo files), scored by an **Opus** grader against the eval's assertions (1 = met, 0.5 = partial, 0 = miss/violation; overall = mean). 1 run per cell; no live-ClickHouse ground truth (use `skill-bench` for server truth). This run covers **26** evals — the original 24 plus the two columnar streaming cases (24, 25) added after the Opus/Sonnet runs; a 0–23 subset is reported below for apples-to-apples cross-model comparison.
+**Method:** same A/B as the Opus/Sonnet runs — for each eval in `evals/evals.json` an isolated **Haiku** subagent generated a parser **with the skill** and a **no-skill control** (instructed not to read repo files), scored by an **Opus** grader against the eval's assertions (1 = met, 0.5 = partial, 0 = miss/violation; overall = mean). 1 run per cell; no live-ClickHouse ground truth (use `skill-bench` for server truth). This run covers **26** evals — the original 24 plus the two columnar streaming cases (24, 25) added after the Opus/Sonnet runs; a 0–23 subset is reported below for apples-to-apples cross-model comparison.
 
 ## Headline
 

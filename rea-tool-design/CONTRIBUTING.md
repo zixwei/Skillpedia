@@ -19,19 +19,19 @@ To add a file format to artifact inspection, use the
 [artifact format guide](docs/development/artifact-formats.md).
 
 For provider wiring, start with
-[`src/composition/binary.ts`](src/composition/binary.ts) for deep candidates and
+`src/composition/binary.ts` for deep candidates and
 the other `src/composition/` factories for tool services, including
-[`gpu.ts`](src/composition/gpu.ts) and [`model.ts`](src/composition/model.ts).
+`gpu.ts` and `model.ts`.
 Live Frida, Cutter, GDB and Rizin construction also uses shared composition
-factories. Start with [capability declarations](src/composition/capabilityDeclarations.ts)
-for catalog metadata and [service bindings](src/composition/capabilityServices.ts)
+factories. Start with capability declarations
+for catalog metadata and service bindings
 for construction, availability and cleanup.
 Production factories construct fresh providers without starting engines or
 acquiring targets; optional adapter failures must preserve successful peers. Run
 `npm run verify:test-discovery` after adding or moving tests. Resolved import
 boundaries are checked by `npm run verify:module-boundaries`, included in lint.
 It also checks each top-level `src/` unit against its layer in
-[`scripts/lib/module-layers.mjs`](scripts/lib/module-layers.mjs) (a new
+`scripts/lib/module-layers.mjs` (a new
 directory must declare one) and against the counted outward, mutual,
 cross-provider and past-entry imports in
 `scripts/lib/module-layers.baseline.json`. Application, composition and the
@@ -118,7 +118,7 @@ reports success. Readiness requests maintainer review; it does not grant scope
 approval, permission to merge, or a review date.
 
 Pull request titles must match the Conventional Commits check in
-[`.github/workflows/pr-title.yml`](.github/workflows/pr-title.yml):
+`.github/workflows/pr-title.yml`:
 
 ```text
 /^(?:feat|fix|docs|refactor|perf|test|build|ci|chore|revert)(?:\([a-z0-9._/-]+\))?!?: .+/u
@@ -436,7 +436,7 @@ The product website in `website/public/` has a separate
 README editions and website editions have separate translation sources:
 
 - Find the language's `readme` path in the
-  [language inventory](website/locales/languages.json) and edit that file.
+  language inventory and edit that file.
   Locale codes and README suffixes can differ. Use the
   English README to check commands, requirements, and analysis claims.
 - Edit `msgstr` values in `website/locales/<language>/messages.po` for website

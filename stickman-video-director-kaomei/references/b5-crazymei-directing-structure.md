@@ -30,7 +30,7 @@ Then make action cards and the visual/preview plans. Use `kind: physical` for fo
 
 ## Timing from the actual source
 
-The original prompt's 42-second plan was retimed to the approved 49.197-second voice. The bundled [16:9 choreography](../assets/b5/local-baselines/crazymei/choreography-source/16x9/hook.html) supplies implementation evidence, not a new acceptance claim:
+The original prompt's 42-second plan was retimed to the approved 49.197-second voice. The bundled 16:9 choreography supplies implementation evidence, not a new acceptance claim:
 
 | Actual source interval/event | Transfer the mechanism |
 | --- | --- |
@@ -40,7 +40,7 @@ The original prompt's 42-second plan was retimed to the approved 49.197-second v
 | Trip `22.72s`, wrap `23.05s`, cut `25.62s`, FREE `25.9s`. | Offset related events; their starts and tails do not all share one pulse. |
 | Paper/X `30.1s`, battery `36.06s`, 1% `37.04s`, deflate `37.92s`, puddle `38.6s`, stamp `39.64s`. | Switch the visual mechanism as the meaning changes; a purposeful hold can precede a compact cascade. |
 
-The outer clock is linear, while each motion segment uses its own cubic-in/out, in-out or back curve. Do not smoothstep an entire scene or stretch every motion to fill its sentence. Use explicit piecewise endpoints, decisive travel and independently delayed tails. The [timing helper](../assets/b5/motion/tempo.cjs) interpolates values; it does not invent good staging.
+The outer clock is linear, while each motion segment uses its own cubic-in/out, in-out or back curve. Do not smoothstep an entire scene or stretch every motion to fill its sentence. Use explicit piecewise endpoints, decisive travel and independently delayed tails. The timing helper interpolates values; it does not invent good staging.
 
 ## Physical implementation is event-local
 

@@ -1,6 +1,5 @@
 # Sun-Faded Scenic Editorial Poster
 
-![Sun-Faded Scenic Editorial Poster preview](../../styles/sun-faded-scenic-editorial-poster/preview-16x9.jpg)
 
 A nostalgic scenic editorial poster system that combines enormous warm-ivory condensed headlines, one flowing tangerine script accent, tiny travel-magazine microcopy, and a low-angle analog photograph beneath a broad cyan sky with sun-faded film grain.
 

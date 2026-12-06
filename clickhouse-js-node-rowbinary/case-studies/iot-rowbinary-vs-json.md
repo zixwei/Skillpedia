@@ -8,8 +8,8 @@ guidance](../SKILL.md#first-is-rowbinary-even-the-right-format) points at
 RowBinary for — and the numbers below are _measured_, not assumed.
 
 Reproduce: `npx vitest bench --run tests/iot.bench.ts` (against a live
-ClickHouse server). Source: [`tests/iot.bench.ts`](../tests/iot.bench.ts),
-reader: [`src/examples/iot.ts`](../src/examples/iot.ts).
+ClickHouse server). Source: `tests/iot.bench.ts`,
+reader: `src/examples/iot.ts`.
 
 ## The data
 

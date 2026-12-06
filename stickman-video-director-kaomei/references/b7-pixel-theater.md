@@ -6,20 +6,20 @@ Style module inside `directing-stickman-videos`, using a verified project-local 
 
 Before drawing or animating, inspect these **original approved works**, not just this prose. The latest complete films carry the current acting, ending and sound benchmark; older silent excerpts remain useful for detailed identity/contact study:
 
-- [Paths V6 — complete approved picture and sound](../assets/b7/approved-v6-v11/paths-v6-full.mp4), accepted 2026-11-12.
-- [Fast Forward V11 — complete production/acceptance benchmark](../assets/b7/approved-v6-v11/fast-forward-v11-full.mp4), accepted 2026-11-11.
+- Paths V6 — complete approved picture and sound, accepted 2026-11-12.
+- Fast Forward V11 — complete production/acceptance benchmark, accepted 2026-11-11.
 - [Reference usage and acceptance index](../assets/b7/approved-v6-v11/README.md) and [music attribution](../assets/b7/CREDITS.md). These are finished reference films, never substitute outputs or reusable narration/music assets for a new story.
 
-For 9:16, also inspect the internal [Fast Forward portrait V3 — approved 10-second layout and short captions](../assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4) and read the [native portrait contract](b7-native-portrait.md). The user accepted this exact preview's portrait composition and short-caption treatment on 2026-11-13. It is not a complete portrait story or evidence that its whole-film acting, sound and ending have been reviewed.
+For 9:16, also inspect the internal Fast Forward portrait V3 — approved 10-second layout and short captions and read the [native portrait contract](b7-native-portrait.md). The user accepted this exact preview's portrait composition and short-caption treatment on 2026-11-13. It is not a complete portrait story or evidence that its whole-film acting, sound and ending have been reviewed.
 
 Historical detail references:
 
-- [Character/occupation board](../assets/b7/professions-approved.png): fixed white-C identity, proportions and small accessories.
-- [Accepted full-film board](../assets/b7/approved-film-board.png): composition, pixel vocabulary, object text and visual consequences.
-- [Choices and noodle-shop performance](../assets/b7/choices-and-noodles.mp4): watch at real speed for staging, prop action and reaction.
-- [Button and passing years](../assets/b7/button-and-years.mp4): contact, readable lettering and consequence.
-- [Blue path and ocean payoff](../assets/b7/ocean-payoff.mp4): connected geometry, wave rhythm and a resolved ending.
-- [Portable provenance manifest](../assets/b7/reference-manifest.json): fingerprints, approval versions, source ranges, attribution and explicit limitations. Historical excerpts are intentionally silent; complete V6/V11 references retain their accepted mixed sound. No separate voice/music assets or reusable soundtrack license is supplied.
+- Character/occupation board: fixed white-C identity, proportions and small accessories.
+- Accepted full-film board: composition, pixel vocabulary, object text and visual consequences.
+- Choices and noodle-shop performance: watch at real speed for staging, prop action and reaction.
+- Button and passing years: contact, readable lettering and consequence.
+- Blue path and ocean payoff: connected geometry, wave rhythm and a resolved ending.
+- Portable provenance manifest: fingerprints, approval versions, source ranges, attribution and explicit limitations. Historical excerpts are intentionally silent; complete V6/V11 references retain their accepted mixed sound. No separate voice/music assets or reusable soundtrack license is supplied.
 
 Authority: explicit user decisions → approved white-C character identity → approved original B7 motion. A supplied third-party pixel-video reference can inform timing, anticipation, reactions and layered staging; do not copy its mascot/IP, soundtrack or entire shot sequence. Do not redistribute it without rights. The choice story, Brian recording, duration, timestamps and example music are **not** universal templates.
 
@@ -35,7 +35,7 @@ The user accepted **Fast Forward V11** on 2026-11-11 as the newer production/acc
 
 ### Sample-derived implementation defaults
 
-Use the bundled [pixel drawing primitives](../scripts/b7_pixel_primitives.py), rather than recreating the actor or choosing an ordinary bold font by eye. These defaults make the approved grammar executable; they are not a complete story renderer:
+Use the bundled pixel drawing primitives, rather than recreating the actor or choosing an ordinary bold font by eye. These defaults make the approved grammar executable; they are not a complete story renderer:
 
 | Component | Approved baseline, measured in logical pixels |
 | --- | --- |
@@ -119,7 +119,7 @@ Before selection, record a short music brief: genre/tone, pace, emotional turns,
 4. Keep the final scene alive with a meaningful small gesture or look, anchored feet and fixed bones, plus setting-appropriate motion. A purposeful palm/head change can support reflection; no limb morphing, random bobbing or mandatory walking. A user-requested still ending overrides this default.
 5. Let cleared, fitting music support the gap after speech and the reflection, with an audible but restrained lift and a clean ending fade. Keep contextual ambience (ocean, rain, room tone, etc.) controlled below it. Music and ambience are selected per story: the sample's piano/rain are not mandatory assets.
 
-Use the bundled [ending timing/lettering/Foley helper](../scripts/b7_reflective_ending.py) and [behavior tests](../tests/b7_reflective_ending_test.py). `EndingPlan` owns glyph visibility and exact key PCM insertion samples; `key_samples` supplies deterministic softened mechanical ticks. Feed it project-specific lines, actual frame rate, speech-end start frame and layout. It supplies neither scenery nor music and does not replace the whole-film action ledger. Copy the primitives and helper into the project for a self-contained renderer; never import the author's original project.
+Use the bundled ending timing/lettering/Foley helper and behavior tests. `EndingPlan` owns glyph visibility and exact key PCM insertion samples; `key_samples` supplies deterministic softened mechanical ticks. Feed it project-specific lines, actual frame rate, speech-end start frame and layout. It supplies neither scenery nor music and does not replace the whole-film action ledger. Copy the primitives and helper into the project for a self-contained renderer; never import the author's original project.
 
 ## Production path
 
@@ -138,7 +138,7 @@ Use the [B7 evidence/review gate](b7-review.md) before claiming a new film is re
 - Check every caption boundary against speech/meaning, single-line fit and sidecars. For portrait, record actual font/shadow bounds, the 65% width cap and both 17.5% side margins; inspect the chosen subtitle band against platform overlays separately. Check important object text through press/occlusion frames. Review actual encoded audio for speech priority, SFX causality, fitting music and fatigue.
 - Inspect the **whole film** at real speed, including distant action beats and the reflective ending: camera variety must explain events, causal accents must be audible without masking Brian/selected voice, typing must have synchronized keys, completed text must hold/pulse without repeated ticks, and the final actor must not deform. Save per-story action/sound/ending evidence before claiming the benchmark is met.
 - Record source/output hashes, accepted version, renderer/dependencies, current stage, running jobs, QA limits and next action. After interruption inspect existing artifacts/jobs first; reuse valid results. For local corrections rerender/remix only affected material and recheck adjacent transitions.
-- The reference-pack tests check hashes, actual media decoding, historical silent excerpts, the latest complete mixed-sound references with attribution, and relocation. The [primitive behavior tests](../tests/b7_pixel_primitives_test.py) check the exact bitmap alphabet, pixel/shadow grid, integer scaling, caption overflow/missing glyphs, constant-length IK, world-space planted points and attached prop anchors. Ending behavior tests check actual glyph/PCM trigger alignment, fractional-rate timing, fixed text origins and pulse-without-ticks. They do **not** certify a walk cycle, a complete shared story/audio engine, aesthetics, semantic caption timing, voice performance, a fresh full-story render or human listening. Those remain project-specific approval gates.
+- The reference-pack tests check hashes, actual media decoding, historical silent excerpts, the latest complete mixed-sound references with attribution, and relocation. The primitive behavior tests check the exact bitmap alphabet, pixel/shadow grid, integer scaling, caption overflow/missing glyphs, constant-length IK, world-space planted points and attached prop anchors. Ending behavior tests check actual glyph/PCM trigger alignment, fractional-rate timing, fixed text origins and pulse-without-ticks. They do **not** certify a walk cycle, a complete shared story/audio engine, aesthetics, semantic caption timing, voice performance, a fresh full-story render or human listening. Those remain project-specific approval gates.
 - Deliver a verified absolute video **and containing folder link**. Keep queued work local; public README/gallery, repository release, installed-copy sync and external publication require their own authorization. Do not alter A or B1–B6 while maintaining this module.
 
 ## Default audiovisual completeness

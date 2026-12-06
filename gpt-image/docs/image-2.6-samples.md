@@ -10,11 +10,11 @@ or regeneration was used. HTTP status and token usage were not separately captur
 
 | Output | Source prompt | Mode | Size | Quality |
 |---|---|---|---|---|
-| [Failed camera roll](photography/failed-camera-roll-26.png) | [@8co28 original](https://x.com/8co28/status/2099164852560539975), [copyable prompt](https://x.com/8co28/status/2099257877231972428) | Reference edit | 864×1536 | high |
-| [Engineer share life](architecture-interior/engineer-share-life-26.png) | [@_a5_s_ original](https://x.com/_a5_s_/status/2118282184821784645), [prompt reply](https://x.com/_a5_s_/status/2118282185845174678) | Reference edit | 1152×1536 | high |
+| Failed camera roll | [@8co28 original](https://x.com/8co28/status/2099164852560539975), [copyable prompt](https://x.com/8co28/status/2099257877231972428) | Reference edit | 864×1536 | high |
+| Engineer share life | [@_a5_s_ original](https://x.com/_a5_s_/status/2118282184821784645), [prompt reply](https://x.com/_a5_s_/status/2118282185845174678) | Reference edit | 1152×1536 | high |
 
 The failed camera roll is featured in README; the shared room is reference-only.
-Both use the existing [Ling Yuan character sheet](character-design/character-sheet.png),
+Both use the existing Ling Yuan character sheet,
 whose reference prompt is credited to @MANISH1027512 in [No. 31](../skills/gpt-image/references/gallery-character-design.md).
 The image itself identifies Ling Yuan as a fictional adult, age 26.
 

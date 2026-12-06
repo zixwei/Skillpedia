@@ -1,7 +1,6 @@
 <!-- mcp-name: io.github.oxbshw/watch-skill -->
 <div align="center">
 
-<img src="docs/assets/watch-skill-hero.webp" alt="Watch Skill: a pixel-art scene of the Watch Skill mascot watching a screen. A filmstrip above shows the four stages — watch a source, remember it as OCR and transcript, resolve timestamped evidence, then run THE LOOP to critique and fix. The screen shows a video library, an evidence list with timestamps, and a capture-critique-fix-verify cycle ending in VERIFIED." width="760">
 
 # Watch Skill · DeepWatch
 
@@ -82,7 +81,7 @@ Any agent can use it: **MCP**, a **CLI**, or a **REST** API.
 </td>
 <td width="50%" valign="top">
 
-### <img src="workspace/packages/watch/brand/assets/watch-orca-32.png" alt="" width="22" align="absmiddle"> DeepWatch — the workspace
+###  DeepWatch — the workspace
 
 Built on the official
 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness), with Watch
@@ -145,16 +144,16 @@ npx skills add oxbshw/watch-skill -g
 
 <div align="center">
 
-[<img src="docs/assets/agents/claude-code.webp" width="76" alt="Claude Code">](docs/agents/claude-code.md)
-[<img src="docs/assets/agents/cursor.webp" width="76" alt="Cursor">](docs/agents/cursor.md)
-[<img src="docs/assets/agents/codex-cli.webp" width="76" alt="Codex CLI">](docs/agents/codex-cli.md)
-[<img src="docs/assets/agents/github-copilot-cli.webp" width="76" alt="GitHub Copilot CLI">](docs/agents/github-copilot-cli.md)
-[<img src="docs/assets/agents/gemini-cli.webp" width="76" alt="Gemini CLI">](docs/agents/gemini-cli.md)
-[<img src="docs/assets/agents/cline.webp" width="76" alt="Cline">](docs/agents/cline.md)
-[<img src="docs/assets/agents/zed.webp" width="76" alt="Zed">](docs/agents/zed.md)
-[<img src="docs/assets/agents/windsurf.webp" width="76" alt="Windsurf">](docs/agents/windsurf.md)
-[<img src="docs/assets/agents/opencode.webp" width="76" alt="OpenCode">](docs/agents/opencode.md)
-[<img src="docs/assets/agents/vscode.webp" width="76" alt="VS Code">](docs/agents/vscode.md)
+[Claude Code](docs/agents/claude-code.md)
+[Cursor](docs/agents/cursor.md)
+[Codex CLI](docs/agents/codex-cli.md)
+[GitHub Copilot CLI](docs/agents/github-copilot-cli.md)
+[Gemini CLI](docs/agents/gemini-cli.md)
+[Cline](docs/agents/cline.md)
+[Zed](docs/agents/zed.md)
+[Windsurf](docs/agents/windsurf.md)
+[OpenCode](docs/agents/opencode.md)
+[VS Code](docs/agents/vscode.md)
 
 **[Every supported client, and how far each is verified →](docs/agents/README.md)**
 
@@ -186,7 +185,6 @@ deepwatch web --workspace ./my-project
 first thing you see:
 
 <div align="center">
-<img src="workspace/docs/screenshots/wide-01-onboarding.png" width="88%" alt="The DeepWatch first-run notice: the heading 'See what happened. Prove what worked.', a line saying the local evidence workspace is ready and that local capabilities need no provider and no network, an installation status panel reading 'Ready now 2 — Watch Core and Agent Model passed their runtime gates' beside 'Needs setup 10 — saved is never presented as tested', a 'Private by default' note, and the actions View diagnostics, Explore offline and Finish setup.">
 </div>
 
 Two numbers rather than one fraction, because "installed" and "proved" are
@@ -234,7 +232,6 @@ Four steps in the workspace itself, in this order. The last one is the point.
 | **Ready** | Only now will the workspace send anything to it. |
 
 <div align="center">
-<img src="workspace/docs/screenshots/release/02-provider-ready.png" width="88%" alt="DeepWatch Settings on Role Bindings. Chat is marked Ready, bound to OpenRouter and deepseek/deepseek-v4-pro, with the actions Change model, Run provider test and Unassign Chat. Visual perception and Speech to text are each marked Not configured with nothing assigned and a Choose a model button.">
 </div>
 
 **Saved is not presented as tested.** A binding with no successful provider test
@@ -355,7 +352,6 @@ Perception is only half of it. THE LOOP is what an agent does with perception
 when it is trying to fix something.
 
 <div align="center">
-<img src="docs/assets/loop_before_after.gif" alt="THE LOOP: an agent finds TOTAL: $NaN on its own checkout page, receives a structured critique naming the timestamp the fault was visible at, the code is fixed, and a re-capture confirms the fault is gone." width="720">
 </div>
 
 ```bash
@@ -487,7 +483,6 @@ digest was taken before the agent started. Before the repair Core returned
 same unchanged contract, all three pass and the page renders `$22.00`.
 
 <div align="center">
-<img src="workspace/docs/screenshots/release/06-independent-verification.png" width="86%" alt="A VERIFIED result card from watch_verify: two of two checks passed, one confirming a file exists and one confirming its total field, shown with the contract's sha256 digest.">
 </div>
 
 *The card above is photographed from a different task — the `totals.json` one
@@ -529,7 +524,6 @@ and the two that Core had ruled on still carrying their own verdicts,
 `VERIFIED` for the repair and `INCONCLUSIVE` for a check that could not run.
 
 <div align="center">
-<img src="workspace/docs/screenshots/release/08-library-receipts.png" width="86%" alt="The Library screen showing matches with rows for read and write on workspace-relative paths and a pwsh call. A notice reads 'Index ready. Answered by this workspace's own host', and the page is marked Local-first.">
 </div>
 
 Compare puts the failing run and the passing run side by side and shows where
@@ -537,7 +531,6 @@ their verdicts diverged. A comparison describes a difference; it never issues a
 verdict of its own.
 
 <div align="center">
-<img src="workspace/docs/screenshots/release/09-compare-two-records.png" width="86%" alt="The Compare screen with two verification records selected: a FAILED watch_verify on the left and a VERIFIED one on the right from the run that repaired the file, with a difference table counting each as present on one side only.">
 </div>
 
 Every image here is a photograph of a running build, and they do not all come
@@ -565,7 +558,6 @@ record is listed with the permission it needs and whether that permission has
 been asked for — and nothing is asked for until you use it:
 
 <div align="center">
-<img src="workspace/docs/screenshots/release/10-perception-sources.png" width="88%" alt="DeepWatch Settings on Sources, listing Screen, Window, Camera, Microphone and Live session. Each is tagged Local and Not requested, with the permission shown as 'Requested at first use'; the live session inherits its sources, and the supervised browser needs no OS permission.">
 </div>
 
 Holding a provider key does not permit media to leave the machine, and a cloud
@@ -578,12 +570,12 @@ switches on purpose.
 
 | | |
 | --- | --- |
-| **Ask a video a question** | Index a recording once, then ask about it. Answers cite timestamps you can open. [`01-watch-and-ask`](examples/01-watch-and-ask) |
-| **Prove an agent's work** | A deterministic contract Core runs — file digests, JSON values, SQL, HTTP, DOM. [`14-browser-verification`](examples/14-browser-verification) |
-| **Fix a UI by looking at it** | Capture, critique, fix, re-verify. [`04-ui-loop`](examples/04-ui-loop) |
-| **Search across everything** | One index over every source you have watched. [`03-cross-video-search`](examples/03-cross-video-search) |
-| **Work offline** | Local whisper and OCR, no provider, nothing leaves the machine. [`15-private-offline-workflow`](examples/15-private-offline-workflow) |
-| **Watch something live** | A stream or a browser session, bounded and cursored. [`18-live-watch`](examples/18-live-watch) |
+| **Ask a video a question** | Index a recording once, then ask about it. Answers cite timestamps you can open. `01-watch-and-ask` |
+| **Prove an agent's work** | A deterministic contract Core runs — file digests, JSON values, SQL, HTTP, DOM. `14-browser-verification` |
+| **Fix a UI by looking at it** | Capture, critique, fix, re-verify. `04-ui-loop` |
+| **Search across everything** | One index over every source you have watched. `03-cross-video-search` |
+| **Work offline** | Local whisper and OCR, no provider, nothing leaves the machine. `15-private-offline-workflow` |
+| **Watch something live** | A stream or a browser session, bounded and cursored. `18-live-watch` |
 
 Each is a directory you can run, with its prerequisites and expected output
 written next to it.
@@ -595,11 +587,11 @@ written next to it.
 
 | | |
 | --- | --- |
-| Learn the core | [01 Watch and ask](examples/01-watch-and-ask) · [02 Focused moment](examples/02-focused-moment) · [03 Cross-video search](examples/03-cross-video-search) |
-| Build with agents | [06 MCP and REST](examples/06-agent-integration) · [09 Framework adapters](examples/09-framework-adapters) · [15 Private offline workflow](examples/15-private-offline-workflow) |
-| Understand and organise | [05 Multilingual Arabic](examples/05-multilingual-arabic) · [10 Structured extraction](examples/10-structured-extraction) · [11 Batch mode](examples/11-batch-mode) · [12 Library memory](examples/12-library-memory) · [16 Shareable viewer](examples/16-shareable-viewer) |
-| Verify and improve | [04 UI loop](examples/04-ui-loop) · [07 Lessons and stats](examples/07-lessons-and-stats) · [08 Loop types](examples/08-loop-types) · [13 Self-improvement](examples/13-self-improvement) · [14 Browser verification](examples/14-browser-verification) · [17 Freshness and offline](examples/17-freshness-and-offline) · [20 Observer loop](examples/20-observer-loop) |
-| Watch live | [18 Live watch](examples/18-live-watch) · [19 Live browser](examples/19-live-browser) |
+| Learn the core | 01 Watch and ask · 02 Focused moment · 03 Cross-video search |
+| Build with agents | 06 MCP and REST · 09 Framework adapters · 15 Private offline workflow |
+| Understand and organise | 05 Multilingual Arabic · 10 Structured extraction · 11 Batch mode · 12 Library memory · 16 Shareable viewer |
+| Verify and improve | 04 UI loop · 07 Lessons and stats · 08 Loop types · 13 Self-improvement · 14 Browser verification · 17 Freshness and offline · 20 Observer loop |
+| Watch live | 18 Live watch · 19 Live browser |
 
 That is all 20 examples; the index is **[examples/](examples/README.md)**.
 
@@ -771,7 +763,6 @@ decisions and their reasons: **[DECISIONS.md](docs/DECISIONS.md)** and
 
 <div align="center">
 <br>
-<img src="workspace/packages/watch/brand/assets/watch-orca-64.png" alt="" width="44">
 
 Built on DeepSeek Harness · Powered by Watch Skill
 

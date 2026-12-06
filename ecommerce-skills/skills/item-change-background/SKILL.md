@@ -15,7 +15,6 @@ description: 商品换背景。白底商品图 → 逼真场景图，光影与�
 
 | 输入：商品图 |
 | --- |
-| <img src="../../docs/item-change-background/product-shoes.jpg" width="280"> |
 | `product-shoes.jpg` — 黑色鳄鱼纹亮面皮革布洛克德比鞋，白底，800×800 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/item-change-background/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024。鞋的鳄鱼纹压花、雕花孔、白色沿条明线与厚齿底保持不变；背景换成窗边旧木板 + 枫叶，午后侧光在鞋头形成高光，每只鞋下都有接地投影，木纹的暖色被亮面皮革轻微反射。
 

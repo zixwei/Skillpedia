@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="Huy hiệu Trendshift cho biết thứ hạng của VoiceStudio trong các dự án đang thịnh hành." width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>Nhà tài trợ chiến lược</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>Nhà tài trợ chiến lược</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>Nhà tài trợ đặc biệt</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="Tham quan ứng dụng: nhân bản giọng nói, thiết kế giọng nói, lồng tiếng và quản lý mô hình" width="100%" />
     </picture>
-  </a><br />
-  <sub>Không gian làm việc demo · Chủ đề tối mặc định · <a href="../../docs/media/electron/voicestudio.mp4">Xem bản giới thiệu HD</a></sub>
+  <br />
+  <sub>Không gian làm việc demo · Chủ đề tối mặc định · Xem bản giới thiệu HD</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="Không gian làm việc nhân bản giọng nói với giọng nói demo đi kèm" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">Nhân bản giọng nói</a></strong><br />
 Biến bản ghi tham chiếu rõ ràng thành giọng nói bằng giọng quen thuộc.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="Không gian làm việc lồng tiếng video" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">Lồng tiếng video</a></strong><br />
 Dịch và lồng tiếng video, đồng bộ lời thoại với thời gian của bản gốc.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="Mô tả một giọng nói trong không gian làm việc thiết kế giọng nói" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">Thiết kế giọng nói</a></strong><br />
 Mô tả giọng nói bằng từ ngữ và tạo ra nó.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="Cài đặt và quản lý mô hình giọng nói chạy cục bộ" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">Mô hình chạy cục bộ</a></strong><br />
 Chọn công cụ của bạn và chỉ tải xuống những mô hình bạn cần.
     </td>
@@ -95,8 +93,8 @@ Chọn công cụ của bạn và chỉ tải xuống những mô hình bạn c�
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="Tổng quan không gian làm việc" width="100%" /></a><br /><strong>Tổng quan không gian làm việc</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="Gói mô hình" width="100%" /></a><br /><strong>Gói mô hình</strong></td>
+    <td width="50%"><br /><strong>Tổng quan không gian làm việc</strong></td>
+    <td width="50%"><br /><strong>Gói mô hình</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@ Chọn công cụ của bạn và chỉ tải xuống những mô hình bạn c�
 
 Bắt đầu với **VoiceStudio** (mặc định, được cung cấp bởi k2-fsa/ OmniVoice) hoặc chọn từ hàng chục công cụ khác trong Trình quản lý mô hình. Xem [danh mục tính năng và động cơ](../../docs/feature-catalog.md).
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro và Cloud
 
@@ -117,7 +115,7 @@ Mọi thứ ở trên đều miễn phí, chạy trên phần cứng của bạn
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       Dành cho công việc khách hàng có trả phí trên nhiều máy.
       <ul>
         <li>Giấy phép thương mại cho mã nguồn VoiceStudio trong công việc khách hàng, gửi qua email</li>
@@ -129,7 +127,7 @@ Mọi thứ ở trên đều miễn phí, chạy trên phần cứng của bạn
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Xem các gói Pro →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       API giọng nói và lồng tiếng được lưu trữ sẵn, sắp ra mắt. Không cần GPU.
       <ul>
         <li>Giọng nói, thiết kế giọng và nhân bản giọng khi có sự đồng ý</li>
@@ -154,7 +152,7 @@ Các bộ máy GGUF gốc cũng hỗ trợ tăng tốc Vulkan riêng cho từng 
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · trình cài đặt</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · trình cài đặt</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ Giao diện ứng dụng chạy được trên máy Mac Intel; hãy kết nối 
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 [Thiết lập Windows ROCm](../../docs/install/windows-rocm.md) thử nghiệm hỗ trợ một số GPU RDNA 2 RX 6000 có đích `gfx1030`, `gfx1031` hoặc `gfx1032`; không bao gồm RX 6500 XT (`gfx1034`). Bản dựng CTranslate2 được ghim phiên bản riêng bao gồm nhân `gfx1031` gốc để chép lời trên RX 6700 XT; quá trình thiết lập kiểm tra việc thực thi nhân GPU thực tế. Các thử nghiệm RX 6700 XT cũng bao gồm tạo giọng nói Torch gốc và PyTorch Whisper. Trên ROCm 10, faster-whisper dùng tiến trình suy luận riêng để chọn CPU và chuyển về CPU an toàn. Các thẻ và khối lượng công việc khác vẫn tuân theo giới hạn kiểm chứng trong hướng dẫn. Cấu hình hiệu năng đặt sẵn xác minh trạng thái sẵn sàng của các bộ máy được thay đổi trong tiến trình con ngoại tuyến trước khi lưu, đồng thời giữ phương án dự phòng nếu môi trường thực thi đã cài đặt bị lỗi.
 
@@ -235,7 +233,7 @@ Giao diện ứng dụng chạy gốc; backend Python x64 được giả lập t
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ Mở http://localhost:3900 và sử dụng khóa API được in bên dưới.
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · kho phần mềm F-Droid</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · kho phần mềm F-Droid</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · cài đặt ngoài App Store</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA · cài đặt ngoài App Store</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ Kỹ năng cho trợ lý lập trình: `npx skills add debpalash/VoiceStudio` (*
 VoiceStudio miễn phí và không phụ thuộc vào dịch vụ đám mây trả phí. Các nhà tài trợ giúp duy trì việc phát triển và phát hành bằng cách hỗ trợ thời gian của người bảo trì, phần cứng kiểm thử, ký mã và hạ tầng phát hành.
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 Nếu có thắc mắc về tài trợ, hãy liên hệ [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh).
@@ -576,4 +574,4 @@ Cảm ơn tất cả những người đã gửi mã, báo cáo, bản dịch v�
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

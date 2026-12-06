@@ -1,6 +1,6 @@
 # Payments & Idempotent Webhooks (Stripe, PayPal, VNPay, MoMo, PayOS/VietQR, SePay)
 
-Kio reference for taking money safely. Read together with `api-and-payments.md` (rules) — this file is the implementation. Runnable, tested references: [`../scripts/payment_signatures.py`](../scripts/payment_signatures.py) (signatures) and [`../scripts/payment_apply.py`](../scripts/payment_apply.py) (apply exactly once, same SQL on PostgreSQL and SQLite). Run `python3 -m pytest scripts/tests`; set `KIO_TEST_PG_DSN` to also run the suite against a real PostgreSQL. Port them, then run your port against the same cases.
+Kio reference for taking money safely. Read together with `api-and-payments.md` (rules) — this file is the implementation. Runnable, tested references: `../scripts/payment_signatures.py` (signatures) and `../scripts/payment_apply.py` (apply exactly once, same SQL on PostgreSQL and SQLite). Run `python3 -m pytest scripts/tests`; set `KIO_TEST_PG_DSN` to also run the suite against a real PostgreSQL. Port them, then run your port against the same cases.
 
 ## 1. The payment state machine
 

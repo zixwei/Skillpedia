@@ -1,6 +1,5 @@
 # Plush City Festival Mobile Poster
 
-![Plush City Festival Mobile Poster preview](../../styles/plush-city-festival-mobile-poster-style/preview-16x9.jpg)
 
 A bright mobile event poster style combining real city landmarks, soft fuzzy mascot characters, rounded app-card UI framing, bold white festival typography, date/location text, and friendly tourism-campaign energy.
 

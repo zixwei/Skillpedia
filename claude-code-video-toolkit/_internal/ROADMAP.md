@@ -2,7 +2,7 @@
 
 What we're building next for agent-video-toolkit, and what shipped recently. Unscheduled ideas live in
 [`BACKLOG.md`](BACKLOG.md), every change in [`CHANGELOG.md`](CHANGELOG.md), and the full inventory (skills, tools,
-templates, components, their status) in [`toolkit-registry.json`](toolkit-registry.json).
+templates, components, their status) in `toolkit-registry.json`.
 
 **Repository:** https://github.com/digitalsamba/agent-video-toolkit
 

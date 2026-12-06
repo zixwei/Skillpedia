@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/anime-manga/anime-jjk-action.png`
 
-  <img src="../../../docs/anime-manga/anime-jjk-action.png" alt="anime jjk action" width="420"/>
 - Metadata: Anime & Manga · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -25,7 +24,6 @@ Art direction: MAPPA-style digital 2D animation — heavy cel shading, crisp lin
 
 - Image: `docs/anime-manga/anime-naruto-clash.png`
 
-  <img src="../../../docs/anime-manga/anime-naruto-clash.png" alt="anime naruto clash" width="420"/>
 - Metadata: Anime & Manga · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -44,7 +42,6 @@ Art direction: Studio Pierrot Naruto-Shippuden aesthetic — dynamic perspective
 
 - Image: `docs/anime-manga/manga-spread.png`
 
-  <img src="../../../docs/anime-manga/manga-spread.png" alt="manga spread" width="420"/>
 - Metadata: Anime & Manga · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -68,7 +65,6 @@ Dialogue balloons intentionally blank; only the two sound effects are visible.
 
 - Image: `docs/anime-manga/manga-relationship.png`
 
-  <img src="../../../docs/anime-manga/manga-relationship.png" alt="manga relationship" width="420"/>
 - Metadata: Anime & Manga · `portrait` · `1024x1536` · Author: @cht0001 · Source: [X](https://x.com/cht0001)
 
 ```text
@@ -90,7 +86,6 @@ Title "A TALE OF TWO CITIES" in elegant serif at top. Decorative border echoes 1
 
 - Image: `docs/anime-manga/anime-expression-grid.png`
 
-  <img src="../../../docs/anime-manga/anime-expression-grid.png" alt="anime expression grid" width="420"/>
 - Metadata: Anime & Manga · `square` · `1024x1024` · Author: Unknown · Source: [source article](https://mp.weixin.qq.com/s/ASxig6mFVYxrIE8-8Fthew)
 
 ```text
@@ -101,7 +96,6 @@ Create a 16-panel expression grid of a silver-haired, blue-eyed anime girl. Her 
 
 - Image: `docs/anime-manga/anime-cafe-stockings-fashion.png`
 
-  <img src="../../../docs/anime-manga/anime-cafe-stockings-fashion.png" alt="anime cafe stockings fashion" width="420"/>
 - Metadata: Anime & Manga · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -112,7 +106,6 @@ Create a tasteful portrait-oriented anime fashion illustration of an adult woman
 
 - Image: `docs/anime-manga/anime-arcade-stockings-fashion.png`
 
-  <img src="../../../docs/anime-manga/anime-arcade-stockings-fashion.png" alt="anime arcade stockings fashion" width="420"/>
 - Metadata: Anime & Manga · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -123,7 +116,6 @@ Create a portrait-oriented anime fashion illustration of an adult woman, age 25,
 
 - Image: `docs/anime-manga/anime-girls-sweet-group.png`
 
-  <img src="../../../docs/anime-manga/anime-girls-sweet-group.png" alt="anime girls sweet group" width="420"/>
 - Metadata: Anime & Manga · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -134,7 +126,6 @@ Create a landscape anime ensemble key visual featuring six distinct adult young 
 
 - Image: `docs/anime-manga/anime-ten-panel-character-grid.png`
 
-  <img src="../../../docs/anime-manga/anime-ten-panel-character-grid.png" alt="anime ten panel character grid" width="420"/>
 - Metadata: Anime & Manga · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -145,7 +136,6 @@ Create a single landscape image containing a clean 2×5 ten-panel anime characte
 
 - Image: `docs/anime-manga/tide-brothers-19-page-manga.png`
 
-  <img src="../../../docs/anime-manga/tide-brothers-19-page-manga.png" alt="tide brothers 19 page manga" width="420"/>
 - Metadata: Anime & Manga · `tall` · `2160x3840` · Curated
 
 ```text
@@ -156,7 +146,6 @@ Create one tall manga chapter proof sheet containing 19 numbered miniature pages
 
 - Image: `docs/anime-manga/anime-roadside-mirror-fashion.png`
 
-  <img src="../../../docs/anime-manga/anime-roadside-mirror-fashion.png" alt="anime roadside mirror fashion" width="420"/>
 - Metadata: Anime & Manga · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -167,7 +156,6 @@ Create a portrait-oriented anime fashion illustration of an adult woman, age 24,
 
 - Image: `docs/anime-manga/anime-rainy-bus-stop-mirror.png`
 
-  <img src="../../../docs/anime-manga/anime-rainy-bus-stop-mirror.png" alt="anime rainy bus stop mirror" width="420"/>
 - Metadata: Anime & Manga · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -179,7 +167,6 @@ Create a portrait anime key visual of an adult woman, age 25, posing cutely in a
 - Image: `docs/anime-manga/five-minute-fix-26.png`
 - Display derivative: `docs/assets/previews/five-minute-fix-26.webp` (full-resolution lossless WebP; PNG retained).
 
-  <a href="../../../docs/anime-manga/five-minute-fix-26.png"><img src="../../../docs/assets/previews/five-minute-fix-26.webp" alt="The five-minute fix" width="420"/></a>
 - Metadata: `gpt-image-2.6-flare` · `1024x1536` · `high` · generation · `2026-11-09` · Author: u/Ohsusannamarie · Source: [original post](https://www.reddit.com/r/ChatGPT/comments/1w0jh1w/i_started_asking_chatgpt_to_create_images_using/)
 - Adaptation: Adaptation of the original five-minute-task escalation prompt, using a fictional developer and a concrete button-colour task. The exact executed prompt below includes our scenario and layout choices.
 

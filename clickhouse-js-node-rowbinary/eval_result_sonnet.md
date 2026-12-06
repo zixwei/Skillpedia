@@ -4,7 +4,7 @@
 **Model:** Claude Sonnet 4.6 — `claude-sonnet-4-6` (executors). Grader: Claude Opus 4.8 — `claude-opus-4-8[1m]` (held constant as the measurement instrument, same as the [Opus run](eval_result.md))
 **Harness:** Claude Code 2.1.183
 **Method:** identical to the [Opus run](eval_result.md) — for each of the 24 evals in
-[`evals/evals.json`](evals/evals.json), an isolated Sonnet subagent generated a parser
+`evals/evals.json`, an isolated Sonnet subagent generated a parser
 **with the skill** and a **no-skill control**, scored by an Opus grader against the
 eval's assertions. 1 run per cell; no live-ClickHouse ground truth (use
 `skill-bench` for server truth).

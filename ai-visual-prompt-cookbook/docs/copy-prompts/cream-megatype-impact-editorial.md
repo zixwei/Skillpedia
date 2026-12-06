@@ -1,6 +1,5 @@
 # Cream Megatype Impact Editorial
 
-![Cream Megatype Impact Editorial preview](../../styles/cream-megatype-impact-editorial/preview-16x9.jpg)
 
 Close wide-angle action photographs interlocked with enormous warm-cream condensed background type, cobalt environmental depth, tactile ground or water, and a compact rule-divided editorial information rail.
 

@@ -36,9 +36,9 @@ The same example is also inlined at the top of each `skills/<name>/skill.md`.
 #### [flat-lay](skills/flat-lay/SKILL.md) — Garment flat-lay → on-model catalog shot
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/flat-lay/garment-flatlay.jpg" alt="input · garment flat-lay, 800×800" height="168"><br><sub>input · garment flat-lay, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/flat-lay/pose-reference.jpg" alt="input · pose reference, 768×1024" height="168"><br><sub>input · pose reference, 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/flat-lay/example-output.jpg" alt="output · 1024×1536 · 60 credits" height="168"><br><sub>output · 1024×1536 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · garment flat-lay, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>input · pose reference, 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1536 · 60 credits</sub></td>
 </tr></table>
 
 Cable stitch, diamond jacquard, drop-shoulder cut, ribbed cuffs and the woven cuff label all survive. Pose, crop, lighting and the light-grey wall are copied from the reference.
@@ -59,9 +59,9 @@ dlazy gpt-image-2 \
 #### [wear-everything](skills/wear-everything/SKILL.md) — Shoes / bags / accessories worn by a real model
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/wear-everything/product-sunglasses.jpg" alt="input · tortoise rectangular sunglasses, 768×1024" height="168"><br><sub>input · tortoise rectangular sunglasses, 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/wear-everything/model-reference.jpg" alt="input · night-street model reference, 768×1024" height="168"><br><sub>input · night-street model reference, 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/wear-everything/example-output.jpg" alt="output · 1024×1536" height="168"><br><sub>output · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>input · tortoise rectangular sunglasses, 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · night-street model reference, 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1536</sub></td>
 </tr></table>
 
 The glasses sit correctly on the nose bridge and ears; frame grain and lens tint are preserved. Face, houndstooth scarf, night street and colour grade stay untouched.
@@ -82,10 +82,10 @@ dlazy gpt-image-2 \
 #### [image-fusion](skills/image-fusion/SKILL.md) — Up to 8 separate items → one complete styled look
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-sweater.jpg" alt="input 1 · cable-knit sweater" height="168"><br><sub>input 1 · cable-knit sweater</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-hat.jpg" alt="input 2 · woven bucket hat" height="168"><br><sub>input 2 · woven bucket hat</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-necklace.jpg" alt="input 3 · pearl necklace" height="168"><br><sub>input 3 · pearl necklace</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/example-output.jpg" alt="output · 3:4 / 2K · 5 credits" height="168"><br><sub>output · 3:4 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input 1 · cable-knit sweater</sub></td>
+<td align="center" valign="bottom"><br><sub>input 2 · woven bucket hat</sub></td>
+<td align="center" valign="bottom"><br><sub>input 3 · pearl necklace</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 3:4 / 2K · 5 credits</sub></td>
 </tr></table>
 
 All three items land at once with their texture, colourway and bead size intact; the trousers and shoes nobody supplied are filled in exactly as the prompt specifies.
@@ -108,8 +108,8 @@ dlazy seedream-5.0 \
 #### [one-shot](skills/one-shot/SKILL.md) — Swap model / background, keep the garment
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/one-shot/source-model.jpg" alt="input · source on-model shot, 768×1024" height="168"><br><sub>input · source on-model shot, 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/one-shot/example-output.jpg" alt="output · 1024×1536" height="168"><br><sub>output · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>input · source on-model shot, 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1536</sub></td>
 </tr></table>
 
 The grey drop-shoulder tee keeps its colour, cut, chest logo and hem curve. The person becomes a different model and the studio wall becomes a dappled city street, at the same pose and crop.
@@ -130,10 +130,10 @@ dlazy gpt-image-2 \
 #### [fission-pattern](skills/fission-pattern/SKILL.md) — One product image → a full variant set
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/product-watch.jpg" alt="input · product shot" height="168"><br><sub>input · product shot</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-1.jpg" alt="output 1 · hero shot" height="168"><br><sub>output 1 · hero shot</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-2.jpg" alt="output 2 · in-use lifestyle" height="168"><br><sub>output 2 · in-use lifestyle</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-3.jpg" alt="output 3 · macro detail" height="168"><br><sub>output 3 · macro detail</sub></td>
+<td align="center" valign="bottom"><br><sub>input · product shot</sub></td>
+<td align="center" valign="bottom"><br><sub>output 1 · hero shot</sub></td>
+<td align="center" valign="bottom"><br><sub>output 2 · in-use lifestyle</sub></td>
+<td align="center" valign="bottom"><br><sub>output 3 · macro detail</sub></td>
 </tr></table>
 
 The product-fidelity paragraph is word-for-word identical across all three; only the camera paragraph changes — blueprint with cool side light / cafe table with warm window light / hard-lit dial macro. The command below is set image 2.
@@ -154,8 +154,8 @@ dlazy gpt-image-2 \
 #### [item-detail](skills/item-detail/SKILL.md) — Detail-page modules with typeset Chinese copy
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-detail/product-flatlay.jpg" alt="input · product flat-lay, 800×800" height="168"><br><sub>input · product flat-lay, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-detail/example-output.jpg" alt="output · 3:4 / 2K · 5 credits" height="168"><br><sub>output · 3:4 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · product flat-lay, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 3:4 / 2K · 5 credits</sub></td>
 </tr></table>
 
 On-model shot on the left with the olive colour and stitch pattern intact; headline and sub-headline on the upper right render as correct, properly-hierarchied Chinese glyphs; three line icons with feature copy along the bottom, all aligned on a warm greige ground.
@@ -177,7 +177,7 @@ dlazy seedream-5.0-pro \
 #### [creative-scene](skills/creative-scene/SKILL.md) — Text → image, plus pose / styling retargeting
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/creative-scene/example-output.jpg" alt="output · 3:4 / 2K · 18 credits" height="168"><br><sub>output · 3:4 / 2K · 18 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 3:4 / 2K · 18 credits</sub></td>
 </tr></table>
 
 No input asset — one sentence. Subject, outfit, French-cafe setting, three-quarter waist-up framing and the warm-white grade all land as described; the skill's five slots (subject / outfit / scene / framing / mood) each own one clause. The result can be fed straight back in as the input for a targeted edit.
@@ -199,10 +199,10 @@ dlazy banana-pro \
 #### [batch-image](skills/batch-image/SKILL.md) — CSV-driven batch pipeline
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/batch-image/sku-a-sweater.jpg" alt="input · SKU001 sweater" height="168"><br><sub>input · SKU001 sweater</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/sku-b-shoes.jpg" alt="input · SKU002 derby shoes" height="168"><br><sub>input · SKU002 derby shoes</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/example-output-a-sweater.jpg" alt="output · 1:1 / 2K · 5 credits" height="168"><br><sub>output · 1:1 / 2K · 5 credits</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/example-output-b-shoes.jpg" alt="output · 1:1 / 2K · 5 credits" height="168"><br><sub>output · 1:1 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · SKU001 sweater</sub></td>
+<td align="center" valign="bottom"><br><sub>input · SKU002 derby shoes</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1:1 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1:1 / 2K · 5 credits</sub></td>
 </tr></table>
 
 Background, light position, angle and shadow direction match across both, because the spec paragraph is word-for-word identical; each product stays faithful to its own source. 100 SKUs is this loop 100 times, roughly 500 credits.
@@ -228,7 +228,7 @@ done
 #### [detect-task](skills/detect-task/SKILL.md) — Pre-launch AI-image QC
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/detect-task/candidate.jpg" alt="input · candidate (the flat-lay output)" height="168"><br><sub>input · candidate (the flat-lay output)</sub></td>
+<td align="center" valign="bottom"><br><sub>input · candidate (the flat-lay output)</sub></td>
 </tr></table>
 
 The output is a report, not an image. 3 credits, [full report here](docs/detect-task/example-report.md). Summary:
@@ -267,8 +267,8 @@ dlazy claude-sonnet-5 \
 #### [to-3d](skills/to-3d/SKILL.md) — Flat-lay → ghost-mannequin 3D shot
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/to-3d/garment-flatlay.jpg" alt="input · flat-lay, 800×800" height="168"><br><sub>input · flat-lay, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/to-3d/example-output.jpg" alt="output · 1024×1024" height="168"><br><sub>output · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · flat-lay, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024</sub></td>
 </tr></table>
 
 Shoulders and chest fill out, sleeves bend naturally, the collar opens to show the inner ribbing and back lining, and the hem casts its own shadow — with no mannequin or body anywhere in frame.
@@ -289,8 +289,8 @@ dlazy gpt-image-2 \
 #### [clothing-extraction](skills/clothing-extraction/SKILL.md) — Any photo → clean product flat-lay
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-extraction/source-photo.jpg" alt="input · street-style photo, 480×640" height="168"><br><sub>input · street-style photo, 480×640</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-extraction/example-output.jpg" alt="output · 1024×1024" height="168"><br><sub>output · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · street-style photo, 480×640</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024</sub></td>
 </tr></table>
 
 Model, necklace, tote, heels and the fountain background are all gone, leaving only the dress — laid flat, centred, symmetric, with the mock neckline, armholes, waist seam and hem length reconstructed from the original.
@@ -311,9 +311,9 @@ dlazy gpt-image-2 \
 #### [fabric-on-body](skills/fabric-on-body/SKILL.md) — Swap the fabric, keep the pattern
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/style-sheet.jpg" alt="input · style sheet, 800×800" height="168"><br><sub>input · style sheet, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/fabric-swatch.jpg" alt="input · ivory silk satin swatch" height="168"><br><sub>input · ivory silk satin swatch</sub></td>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/example-output.jpg" alt="output · 1024×1024" height="168"><br><sub>output · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · style sheet, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>input · ivory silk satin swatch</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024</sub></td>
 </tr></table>
 
 Drop-shoulder cut, body and sleeve length, collar/cuff/hem construction and the flat-lay angle all match the style sheet; only the material changes — chunky knit becomes ivory silk satin, with specular highlights on the folds and a softer drape.
@@ -334,8 +334,8 @@ dlazy gpt-image-2 \
 #### [clothing-detail](skills/clothing-detail/SKILL.md) — Macro detail shot for a detail page
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-detail/garment-flatlay.jpg" alt="input · garment flat-lay, 800×800" height="168"><br><sub>input · garment flat-lay, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-detail/example-output.jpg" alt="output · 1024×1024 · 60 credits" height="168"><br><sub>output · 1024×1024 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · garment flat-lay, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024 · 60 credits</sub></td>
 </tr></table>
 
 The join between the ribbed collar and the cable panel, the twist of individual yarn plies and the loft of the wool fibres all resolve; raking light makes the diamond jacquard read in relief, with the far edge falling into soft bokeh.
@@ -356,9 +356,9 @@ dlazy gpt-image-2 \
 #### [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) — Same outfit, new model / scene / pose
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/source-outfit.jpg" alt="input · source outfit" height="168"><br><sub>input · source outfit</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/scene-reference.jpg" alt="input · scene & model reference" height="168"><br><sub>input · scene & model reference</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/example-output.jpg" alt="output · 1024×1536" height="168"><br><sub>output · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>input · source outfit</sub></td>
+<td align="center" valign="bottom"><br><sub>input · scene & model reference</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1536</sub></td>
 </tr></table>
 
 The dress's grey knit texture, mock neckline, waist and hem, the pearl choker's bead size and the tote's cream/tan colour blocking all carry over; model, hand-in-hair pose, cafe street, dappled warm light and shallow depth of field come from the reference.
@@ -379,8 +379,8 @@ dlazy gpt-image-2 \
 #### [item-selling-point](skills/item-selling-point/SKILL.md) — Product shot → converting main image with copy
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-selling-point/product-shoes.jpg" alt="input · product shot, 800×800" height="168"><br><sub>input · product shot, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-selling-point/example-output.jpg" alt="output · 1:1 / 2048×2048 · 5 credits" height="168"><br><sub>output · 1:1 / 2048×2048 · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · product shot, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1:1 / 2048×2048 · 5 credits</sub></td>
 </tr></table>
 
 Croc embossing, brogue perforations, laces and the lug sole stay identical; the product is cut out and set left of centre with a soft shadow, a correctly-typeset Chinese headline and two feature lines run down the right, and a red promo badge sits top-left.
@@ -400,8 +400,8 @@ dlazy seedream-5.0-pro \
 #### [item-change-background](skills/item-change-background/SKILL.md) — Product → photorealistic lifestyle scene
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-change-background/product-shoes.jpg" alt="input · white-background product shot, 800×800" height="168"><br><sub>input · white-background product shot, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-change-background/example-output.jpg" alt="output · 1024×1024" height="168"><br><sub>output · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · white-background product shot, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024</sub></td>
 </tr></table>
 
 Croc embossing, brogue perforations, the white welt stitching and the lug sole are unchanged; the background becomes weathered wood by a window with maple leaves, late-afternoon side light glinting off each toe, correct contact shadows, and the wood's warmth faintly reflected in the patent leather.
@@ -422,8 +422,8 @@ dlazy gpt-image-2 \
 #### [remove-watermark](skills/remove-watermark/SKILL.md) — Remove watermarks and promotional text
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/remove-watermark/source-watermarked.jpg" alt="input · promo image with frame, copy and badges" height="168"><br><sub>input · promo image with frame, copy and badges</sub></td>
-<td align="center" valign="bottom"><img src="docs/remove-watermark/example-output.jpg" alt="output · 1024×1024" height="168"><br><sub>output · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>input · promo image with frame, copy and badges</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024</sub></td>
 </tr></table>
 
 Frame, headline, date line, price bubble, coupon banner and corner badge are all gone; wall, headboard, floor and bedding continue seamlessly with no ghosted letterforms. Room, bedding palette, lamp and wall art are kept.
@@ -446,9 +446,9 @@ dlazy gpt-image-2 \
 #### [material-enhancement](skills/material-enhancement/SKILL.md) — Texture enhancement from a hi-res reference
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/source-image.jpg" alt="input · on-model shot to improve, 1024×1536" height="168"><br><sub>input · on-model shot to improve, 1024×1536</sub></td>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/hires-product.jpg" alt="input · hi-res product reference, 800×800" height="168"><br><sub>input · hi-res product reference, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/example-output.jpg" alt="output · 1024×1536 · 60 credits" height="168"><br><sub>output · 1024×1536 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · on-model shot to improve, 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>input · hi-res product reference, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1536 · 60 credits</sub></td>
 </tr></table>
 
 Cable relief, jacquard depth, wool loft and the shadow gradation inside the folds are rebuilt; face, hair, hands, pose, trousers, wall and overall grade stay identical, and neither the silhouette nor the olive colour shifts.
@@ -469,8 +469,8 @@ dlazy gpt-image-2 \
 #### [item-repair](skills/item-repair/SKILL.md) — Snapshot → listing-ready retouch
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-repair/source-flatlay.jpg" alt="input · wrinkled flat-lay, 800×800" height="168"><br><sub>input · wrinkled flat-lay, 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-repair/example-output.jpg" alt="output · 1024×1024 · 60 credits" height="168"><br><sub>output · 1024×1024 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>input · wrinkled flat-lay, 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>output · 1024×1024 · 60 credits</sub></td>
 </tr></table>
 
 Random creases pressed out, shoulders squared, both sleeves aligned in length and angle, hem ribbing flattened, lighting evened with no hot spot; stitch pattern, colour, ribbing and cuff label survive and come out sharper, on a pure white ground with a soft contact shadow.

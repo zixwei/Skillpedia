@@ -8,7 +8,7 @@ Push notification, email, SMS, and in-app messaging platform for customer engage
 |-------------|-----------|-------|
 | API | ✓ | Notifications, Users, Segments, Templates, Apps |
 | MCP | - | Not available |
-| CLI | ✓ | [onesignal.js](../../../scripts/clis/onesignal.js) |
+| CLI | ✓ | onesignal.js |
 | SDK | ✓ | JavaScript, Node.js, Python, Java, PHP, Ruby, Go, .NET |
 
 ## Authentication

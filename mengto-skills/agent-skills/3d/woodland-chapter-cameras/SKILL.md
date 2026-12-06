@@ -13,4 +13,4 @@ Let depth and elevation control the light in the valley. Keep the near branch sh
 
 Measure frame intervals through chapter boundaries, with an entrance directly at the footer as well as from the top. Share geometry and decoded textures. Stop hidden views and support a deliberately composed still pose for reduced motion.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

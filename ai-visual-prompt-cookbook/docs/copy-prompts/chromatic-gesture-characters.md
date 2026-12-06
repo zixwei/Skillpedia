@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters
 
-![Chromatic Gesture Characters preview](../../styles/chromatic-gesture-characters/preview-16x9.jpg)
 
 Exaggerated geometric character illustration: sculptural color blocks, minimal black cut-paper faces, hot-pink clashes, selectively airbrushed shadows and fine print grain compress emotion and action into a bold poster silhouette.
 

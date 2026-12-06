@@ -91,7 +91,7 @@ prove that the entire pinned main source runs on that release. Reinspect changed
 build metadata, dependency floors and backend prerequisites after revision drift.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`README.md`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/README.md)
 - [`pyproject.toml`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/pyproject.toml)

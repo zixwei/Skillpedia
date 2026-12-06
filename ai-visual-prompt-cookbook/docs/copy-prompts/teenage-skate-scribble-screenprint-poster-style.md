@@ -1,6 +1,5 @@
 # Teenage Skate Scribble Screenprint Poster Style
 
-![Teenage Skate Scribble Screenprint Poster Style preview](../../styles/teenage-skate-scribble-screenprint-poster-style/preview-16x9.jpg)
 
 A retro skate zine poster style with a distorted central skateboarder cutout, cream paper field, loose red hand-lettered border typography, rough duotone screen-print texture, and a limited navy-gray-green-ochre palette.
 

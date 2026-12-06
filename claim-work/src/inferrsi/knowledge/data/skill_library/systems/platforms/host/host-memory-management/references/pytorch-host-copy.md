@@ -1,7 +1,7 @@
 # PyTorch pinned host buffers and CUDA copy ownership
 
 Status: **candidate**; empirical validation: **not_run**. The
-[nine-file readset](pytorch-host-copy-readset.json) pins the official PyTorch
+nine-file readset pins the official PyTorch
 v2.8.0 repository, exact inspected line ranges, Git blobs and raw-byte SHA-256
 digests. Complete file hashing is identity verification, not whole-file or
 whole-repository inspection. PyTorch's [license notice](pytorch-LICENSE.md) is

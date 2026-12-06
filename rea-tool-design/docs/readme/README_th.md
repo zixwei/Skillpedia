@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="โลโก้ REA: Reverse Engineer Anything" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="เอเจนต์เขียนโค้ดของคุณถาม REA ว่า /usr/bin/true ทำอะไร REA เปิดโปรแกรมใน Hopper พบจุดเริ่มต้นที่ 0x100000368 และแสดงคำสั่งสองคำสั่ง คือ mov w0, #0x0 และ ret โปรแกรมรายงานว่าสำเร็จแล้วจบการทำงาน" width="1000" />
 
 <sub>REA เปิดโปรแกรมจริงใน Hopper ให้เอเจนต์ คำตอบที่ได้มาพร้อมคำสั่งที่เป็นที่มาของคำตอบนั้น</sub>
 
@@ -74,28 +72,24 @@ npx rea-agents setup
 
 ### เกมไดโนเสาร์: เปลี่ยนความเร็วของเกม
 
-<a href="https://rea.tools/th/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="เกมไดโนเสาร์ที่สร้างใหม่ขณะกำลังกระโดด พร้อมแถบเลื่อนปรับความเร็ว ข้างคำตอบของเอเจนต์: ความเร็วเริ่มที่ 6 และเพิ่มขึ้น 0.001 ทุกครั้งที่อัปเดต ตราบใดที่ยังต่ำกว่า 13" width="800" /></a>
 
 หากฎที่ทำให้เกมเร็วขึ้นเรื่อย ๆ แล้วสร้างเกมใหม่พร้อมแถบเลื่อนปรับความเร็ว
 [เล่นเกมที่สร้างใหม่](https://rea.tools/th/examples/dino-lab/)
 
 ### Notion: ติดตามการคัดลอกจากหน้าเพจไปจนถึงคลิปบอร์ด
 
-<a href="https://rea.tools/th/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="เส้นทางของการคัดลอกใน Notion จากหน้าเพจผ่าน preload และโปรเซสหลักไปยังคลิปบอร์ดของ Electron เชื่อมกันด้วยช่องทาง notion:clipboard:write" width="800" /></a>
 
 ติดตามทีละขั้นว่าแอป Notion บนเดสก์ท็อปคัดลอกข้อความและ HTML อย่างไร พร้อมโค้ด
 ในแต่ละขั้น [อ่านกรณีศึกษา](https://rea.tools/th/showcase/notion/)
 
 ### Aegis: สร้างรหัสเข้าสู่ระบบของแอป Android ขึ้นใหม่
 
-<a href="https://rea.tools/th/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="เดโมที่แปลงเวลาบนนาฬิกาเป็นช่วง 30 วินาทีและรหัสหกหลัก ข้างคำตอบของเอเจนต์: แอปนำหมายเลขช่วงเวลามารวมกับคีย์ของบัญชี" width="800" /></a>
 
 หาว่าแอปยืนยันตัวตน Aegis สร้างรหัสเข้าสู่ระบบหกหลักอย่างไร แล้วสร้างการคำนวณนั้น
 ขึ้นใหม่พร้อมนาฬิกาที่คุณเลื่อนเวลาได้ [อ่านกรณีศึกษา](https://rea.tools/th/showcase/aegis/)
 
 ### DX-Ball: กู้คืนการแพนเสียงของเกม
 
-<a href="https://rea.tools/th/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="การคำนวณแพนเสียงของ DX-Ball ตั้งแต่ฟังก์ชันที่ 0x00406400 ไปจนถึงโค้ด C ที่ดูแลต่อได้ ตรวจเทียบกับกรณีจากต้นฉบับ 3,205 กรณี" width="800" /></a>
 
 กู้คืนว่าตำแหน่งของก้อนอิฐกำหนดทิศทางที่คุณได้ยินเสียงกระทบอย่างไร และตรวจโค้ด C
 ที่สร้างใหม่เทียบกับต้นฉบับใน 3,205 กรณี
@@ -104,14 +98,12 @@ npx rea-agents setup
 
 ### CTF: แก้โจทย์ตัวตรวจ flag
 
-<a href="https://rea.tools/th/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="มาสก์หนึ่งของตัวตรวจ flag ที่เลือกตำแหน่งเดียว ข้างคำตอบของเอเจนต์: มาสก์ 26 ตัวให้สมการ 26 สมการ และเมื่อแก้สมการจะได้ flag" width="800" /></a>
 
 หาการตรวจสอบในโจทย์ masked squares ของ DownUnderCTF เปลี่ยนให้เป็นสมการ แล้วยืนยัน
 flag กับโปรแกรมต้นฉบับ [อ่านกรณีศึกษา](https://rea.tools/th/showcase/ctf/)
 
 ### TH04: กู้คืนวงแหวนกระสุนของเกม DOS
 
-<a href="https://rea.tools/th/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="วงแหวนกระสุนสองวง วงละ 16 นัด วงหนึ่งอยู่กับที่และอีกวงเล็งไปที่ผู้เล่น ห่างกัน 16 หน่วยมุม" width="800" /></a>
 
 หาว่าเกม PC-98 จัดระยะวงแหวนกระสุนและเล็งไปที่ผู้เล่นอย่างไร
 [อ่านกรณีศึกษา](https://rea.tools/th/showcase/th04/) ·
@@ -196,7 +188,6 @@ REA รองรับไบนารีเนทีฟ แอป JavaScript แ
 ขอบคุณทุกคนที่ใช้ REA รายงานบั๊ก ทดสอบบิลด์ และร่วมส่งการแก้ไข
 
 <a href="https://rea.tools/th/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="ผู้ร่วมพัฒนา REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -220,7 +211,7 @@ REA มีไว้สำหรับการวิจัย การศึก
 
 ## สัญญาอนุญาต
 
-[MIT](../../LICENSE)
+MIT
 
 โค้ดที่ REA เขียนขึ้นใช้สัญญาอนุญาต MIT เนื้อหาของบุคคลที่สามยังคงใช้สัญญาอนุญาต
 และประกาศลิขสิทธิ์ของตนเอง ดู[ประกาศเกี่ยวกับบุคคลที่สาม](../../THIRD_PARTY_NOTICES.md)

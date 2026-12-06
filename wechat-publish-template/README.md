@@ -2,7 +2,7 @@
 
 **中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt-BR.md)
 
-[![一个 Skill 减少 30 分钟排版 — 创建真正可用的 Skill 完整教程](assets/post-cover.jpg)](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
+[一个 Skill 减少 30 分钟排版 — 创建真正可用的 Skill 完整教程](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
 
 **配套教程**：[创建真正可用的 Skill 完整教程 — 拆解公众号排版](https://x.com/MinLiBuilds/status/2055980925452968351?s=20) · [@MinLiBuilds](https://x.com/MinLiBuilds)
 
@@ -63,7 +63,7 @@ git clone https://github.com/limin112/minli-skill.git .claude/skills/minli-skill
 | 含"结论 / 重点"关键词的段落 | `callout-key`（重点卡片） |
 | ` ``` ` 代码块 | `code`（行号 + 深色） |
 | 1-3 步骤的数字列表 | `steps`（三列卡片） |
-| `![alt](url)` | `figure`（占位，需手动重传） |
+|  | `figure`（占位，需手动重传） |
 | `- [x]` 任务列表 | `checklist`（双列勾选） |
 | 文末"## 总结" | `summary` |
 | 文末关注引导 | `cta-follow`（黑底 CTA） |

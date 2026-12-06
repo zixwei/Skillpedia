@@ -1,6 +1,6 @@
 # Inspect Issue and PR labels
 
-The nightly `safety-net` job publishes an `issue-label-audit` JSON artifact for Issues and PRs updated in the preceding 48 hours. Consecutive windows overlap. Count distinct object and event IDs when combining runs. [Collaboration rules](../agent-collaboration.md#labels) · [Workflow](../../.github/workflows/ci-nightly.yml)
+The nightly `safety-net` job publishes an `issue-label-audit` JSON artifact for Issues and PRs updated in the preceding 48 hours. Consecutive windows overlap. Count distinct object and event IDs when combining runs. [Collaboration rules](../agent-collaboration.md#labels) · Workflow
 
 ## Read a report
 

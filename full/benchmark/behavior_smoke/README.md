@@ -25,8 +25,8 @@ RUN_SKILL_BEHAVIOR_LLM=1 python benchmark/behavior_smoke/run_behavior_smoke.py -
 
 ## 覆盖了什么
 
-自撰的小型工作区 [`fixtures/mini_course/`](fixtures/mini_course)（**非版权内容**，通用 CS 常识）覆盖全部 6 种题型，
-通过 `scripts/validate_workspace.py`。每个场景（[`scenarios.json`](scenarios.json)）对应一个**确定性探测器**：
+自撰的小型工作区 `fixtures/mini_course/`（**非版权内容**，通用 CS 常识）覆盖全部 6 种题型，
+通过 `scripts/validate_workspace.py`。每个场景（`scenarios.json`）对应一个**确定性探测器**：
 
 | 场景 | 行为主张 | 默认（确定性）判定方式 |
 | :-- | :-- | :-- |

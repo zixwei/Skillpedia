@@ -48,7 +48,6 @@ A lesson goes on the page for its kind of work. A new kind of work gets a new pa
 
 Three things that are easy to run together, and most of the work is in the middle one.
 
-![A generated model, the rig's joints fitted to it, and a rendered frame of the same character in a kitchen](images/blender-model-rig-render.jpg)
 
 1. **A model** is a shape and its colours: a mesh. It cannot move. The clay cast is built from a JSON description;
    a fitted character starts as a model from an image-to-3D service (this one is Mara, the invented character in

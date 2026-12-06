@@ -9,7 +9,7 @@
 请求也不能绕过 full-processing gate。轻量页批次的宿主原生 PDF 视觉读取不是“生成
 Study Guide”，其证据必须留在 `.lightweight/assets/` 并遵守轻量会话契约。
 
-机器可读路由表见 [`pdf-capability-adapters.json`](pdf-capability-adapters.json)。表中的 GitHub
+机器可读路由表见 `pdf-capability-adapters.json`。表中的 GitHub
 引用固定到 `review_commit`；安装命令仍会获取上游当前版本，因此只能在用户明确同意后执行，
 并应重新检查许可证、实际加载的 skill 和行为差异。
 

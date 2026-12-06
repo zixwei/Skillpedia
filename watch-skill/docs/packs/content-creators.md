@@ -43,5 +43,5 @@ watch-skill batch "D:\cuts"
 watch-skill library ask "which cut shows the product earlier?"
 ```
 
-Live example: [`examples/10-structured-extraction/`](../../examples/10-structured-extraction/)
+Live example: `examples/10-structured-extraction/`
 (hook analysis with the four axes on a real run).

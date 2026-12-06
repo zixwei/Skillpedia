@@ -1,6 +1,5 @@
 # Monumental Editorial — Set 02
 
-![Monumental Editorial — Set 02 preview](../../styles/monumental-editorial-set-02/preview-16x9.jpg)
 
 A cross-domain extension of monumental sports editorial typography: clean giant condensed white lettering collides with tactile botanical, musical, food, and chrome-product photography, each in a distinct palette and spatial arrangement.
 

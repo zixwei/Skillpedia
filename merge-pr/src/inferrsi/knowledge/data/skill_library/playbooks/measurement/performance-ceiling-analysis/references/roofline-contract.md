@@ -1,6 +1,6 @@
 # Pure Roofline helper contract
 
-The bundled [helper](../scripts/roofline.py) implements the existing L1 formulas
+The bundled helper implements the existing L1 formulas
 and [bound discipline](papers-20261015/knowledge/bounds-predictions-and-decisions.md).
 It is InferRSI-authored software, not copied upstream code. The procedure remains
 candidate / empirical_validation=not_run; CPU arithmetic checks do not establish
@@ -82,7 +82,7 @@ never substitutes for unknown. Nothing executes or grants authorization.
 
 ## Worked caller-controlled attachment
 
-[roofline-example.json](roofline-example.json) contains entirely synthetic facts,
+roofline-example.json contains entirely synthetic facts,
 not device specifications. Calling `analyze(example["workload"], example["hardware"])`
 gives AI 6 FLOP/byte, roof 60 FLOP/s, ridge 10 FLOP/byte, conditional floor 10 s,
 `memory` and `evidence_basis=synthetic`. These are dimensional test numbers.
@@ -156,7 +156,7 @@ operator runtime against the conditional floor returned by `analyze(workload, ha
   residency or algorithmic equivalence. No numeric gate or validator rejection
   is emitted.
 
-[sm90-sm100-operator-sol.json](sm90-sm100-operator-sol.json) provides four
+sm90-sm100-operator-sol.json provides four
 analytical SM90 (H200-SXM) and SM100 (B200-SXM) fused-operator examples with
 published datasheet references and synthetic observation fixtures (FP8 GEMM,
 fused RMSNorm+FP8 quant, and NVFP4 `float4_e2m1fn` decode GEMV). These figures

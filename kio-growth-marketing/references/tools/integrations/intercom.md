@@ -8,7 +8,7 @@ Customer messaging and support platform API for managing contacts, conversations
 |-------------|-----------|-------|
 | API | ✓ | REST API v2.11+ - contacts, conversations, messages, companies, articles, tags |
 | MCP | - | Not available |
-| CLI | ✓ | [intercom.js](../../../scripts/clis/intercom.js) |
+| CLI | ✓ | intercom.js |
 | SDK | ✓ | Node.js, Ruby, Python, PHP, Go |
 
 ## Authentication

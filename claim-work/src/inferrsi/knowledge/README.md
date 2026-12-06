@@ -22,9 +22,9 @@ The installed snapshot provides L0 navigation, optional L1 decision cards,
 L2 bodies and L3 resources. Installed Task `SKILL.md` files live under
 `_atomic/skills/`.
 
-[`atomic/`](atomic/) owns the Python implementation. CLI and Apps open the same
-[catalog session](atomic/catalog.py). [Reader](atomic/reader.py) resolves fixed revisions,
-[delivery](atomic/delivery.py) assembles context and trace, and [build](atomic/build.py)
+`atomic/` owns the Python implementation. CLI and Apps open the same
+catalog session. Reader resolves fixed revisions,
+delivery assembles context and trace, and build
 seals the snapshot. Older Python imports resolve to the same implementations.
 
 See the [directory and Task mapping](../../../docs/guides/knowledge/knowledge-layout.md),

@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/architecture-interior/japanese-minimalist-living-room-render.png`
 
-  <img src="../../../docs/architecture-interior/japanese-minimalist-living-room-render.png" alt="japanese minimalist living room render" width="420"/>
 - Metadata: Architecture & Interior · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -19,7 +18,6 @@ Render a serene Japanese minimalist living room interior in photorealistic archi
 
 - Image: `docs/architecture-interior/brutalist-concrete-museum-atrium.png`
 
-  <img src="../../../docs/architecture-interior/brutalist-concrete-museum-atrium.png" alt="brutalist concrete museum atrium" width="420"/>
 - Metadata: Architecture & Interior · `wide` · `2048x1152` · Curated
 
 ```text
@@ -30,7 +28,6 @@ Create a photorealistic interior render of a monumental brutalist museum atrium 
 
 - Image: `docs/architecture-interior/mid-century-modern-office-studio.png`
 
-  <img src="../../../docs/architecture-interior/mid-century-modern-office-studio.png" alt="mid century modern office studio" width="420"/>
 - Metadata: Architecture & Interior · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -41,7 +38,6 @@ Render a sophisticated mid-century modern creative office in photorealistic inte
 
 - Image: `docs/architecture-interior/biophilic-biotech-lab-render.png`
 
-  <img src="../../../docs/architecture-interior/biophilic-biotech-lab-render.png" alt="biophilic biotech lab render" width="420"/>
 - Metadata: Architecture & Interior · `wide` · `2048x1152` · Curated
 
 ```text
@@ -52,7 +48,6 @@ Generate a high-end photorealistic render of a future-facing biotech laboratory 
 
 - Image: `docs/architecture-interior/gothic-cathedral-interior-render.png`
 
-  <img src="../../../docs/architecture-interior/gothic-cathedral-interior-render.png" alt="gothic cathedral interior render" width="420"/>
 - Metadata: Architecture & Interior · `tall` · `2160x3840` · Curated
 
 ```text
@@ -64,7 +59,6 @@ Render a majestic Gothic cathedral interior in photorealistic architectural styl
 - Image: `docs/architecture-interior/engineer-share-life-26.png`
 - Display derivative: `docs/assets/previews/engineer-share-life-26.webp` (full-resolution lossless WebP; original PNG retained).
 
-  <a href="../../../docs/architecture-interior/engineer-share-life-26.png"><img src="../../../docs/assets/previews/engineer-share-life-26.webp" alt="The home your character would actually live in" width="420"/></a>
 - Input: [No. 31 character reference sheet](gallery-character-design.md), `docs/character-design/character-sheet.png`; reference prompt credited to @MANISH1027512.
 - Metadata: `gpt-image-2.6-flare` · `1152x1536` · `high` · reference edit · `2026-11-09` · Author: @_a5_s_ · Source: [X](https://x.com/_a5_s_/status/2118282185845174678)
 - Adaptation: An English adaptation of the author’s character-driven shared-home concept, using the existing Ling Yuan reference. This is not a verbatim translation.

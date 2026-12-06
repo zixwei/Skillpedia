@@ -26,7 +26,7 @@ Verified stack: Three.js r170, WebGL2, GLSL `ShaderMaterial`s, HalfFloat render 
 
 ## Reuse the working effect
 
-Copy [assets/storm-energy.mjs](assets/storm-energy.mjs). You pass in your own `THREE`, and the module does not import a second copy. [The demo](demo/index.html) runs this same module, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
+Copy [assets/storm-energy.mjs](assets/storm-energy.mjs). You pass in your own `THREE`, and the module does not import a second copy. The demo runs this same module, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
 
 ```js
 import { createStormEnergy, ENERGY_LIGHTS_GLSL, GROUND_HEAT_GLSL } from './storm-energy.mjs';

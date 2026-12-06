@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="ป้าย Trendshift แสดงว่า VoiceStudio อยู่ในอันดับที่ได้รับความนิยม" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>ผู้สนับสนุนเชิงกลยุทธ์</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>ผู้สนับสนุนเชิงกลยุทธ์</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>สปอนเซอร์พิเศษ</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="บทแนะนำแอป: การโคลนเสียง การออกแบบเสียง การพากย์ และการจัดการโมเดล" width="100%" />
     </picture>
-  </a><br />
-  <sub>พื้นที่ทำงานสาธิต · ธีมสีเข้มเริ่มต้น · <a href="../../docs/media/electron/voicestudio.mp4">ชมทัวร์แบบ HD</a></sub>
+  <br />
+  <sub>พื้นที่ทำงานสาธิต · ธีมสีเข้มเริ่มต้น · ชมทัวร์แบบ HD</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="พื้นที่ทำงานการโคลนเสียงพร้อมเสียงสาธิตที่แถมมา" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">การโคลนเสียง</a></strong><br />
 เปลี่ยนการบันทึกอ้างอิงที่ชัดเจนให้เป็นคำพูดด้วยเสียงที่คุ้นเคย
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="พื้นที่ทำงานการพากย์วิดีโอ" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">การทำสำเนาวิดีโอ</a></strong><br />
 แปลและพากย์วิดีโอโดยกำหนดเวลาคำพูดตามต้นฉบับ
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="อธิบายเสียงในพื้นที่ทำงานการออกแบบเสียง" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">การออกแบบเสียง</a></strong><br />
 อธิบายเสียงเป็นคำพูดและสร้างมันขึ้นมา
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="ติดตั้งและจัดการโมเดลคำพูดในท้องถิ่น" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">โมเดลท้องถิ่น</a></strong><br />
 เลือกเครื่องยนต์ของคุณและดาวน์โหลดเฉพาะรุ่นที่คุณต้องการ
     </td>
@@ -95,8 +93,8 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="ภาพรวมพื้นที่ทำงาน" width="100%" /></a><br /><strong>ภาพรวมพื้นที่ทำงาน</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="แพ็คโมเดล" width="100%" /></a><br /><strong>แพ็คโมเดล</strong></td>
+    <td width="50%"><br /><strong>ภาพรวมพื้นที่ทำงาน</strong></td>
+    <td width="50%"><br /><strong>แพ็คโมเดล</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@
 
 เริ่มต้นด้วย **VoiceStudio** (ค่าเริ่มต้น ขับเคลื่อนโดย k2-fsa/OmniVoice) หรือเลือกจากเอ็นจิ้นอื่นๆ มากมายใน Model Manager ดู [คุณลักษณะและแค็ตตาล็อกเครื่องยนต์](../../docs/feature-catalog.md)
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro และ Cloud
 
@@ -117,7 +115,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       สำหรับงานลูกค้าที่มีค่าจ้างบนเครื่องมากกว่าหนึ่งเครื่อง
       <ul>
         <li>ใบอนุญาตเชิงพาณิชย์สำหรับโค้ดของ VoiceStudio ในงานลูกค้า ส่งให้ทางอีเมล</li>
@@ -129,7 +127,7 @@
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">ดูแผน Pro →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       API เสียงและการพากย์แบบโฮสต์ เร็วๆ นี้ ไม่ต้องใช้ GPU
       <ul>
         <li>เสียงพูด การออกแบบเสียง และการโคลนเสียงโดยได้รับความยินยอม</li>
@@ -154,7 +152,7 @@
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · ตัวติดตั้ง</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · ตัวติดตั้ง</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ UI ของแอปทำงานบน Intel เชื่อมต่อก�
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 [การตั้งค่า Windows ROCm แบบทดลอง](../../docs/install/windows-rocm.md) รองรับ GPU RDNA 2 RX 6000 บางรุ่นที่มีเป้าหมายเป็น `gfx1030`, `gfx1031` หรือ `gfx1032` โดยไม่รวม RX 6500 XT (`gfx1034`) บิลด์ CTranslate2 ที่ตรึงเวอร์ชันแยกต่างหากมีเคอร์เนล `gfx1031` แบบเนทีฟสำหรับการถอดเสียงบน RX 6700 XT โดยขั้นตอนตั้งค่าจะตรวจสอบการทำงานจริงของเคอร์เนลบน GPU การทดสอบ RX 6700 XT ยังครอบคลุมการสร้างเสียงพูดด้วย Torch แบบเนทีฟและ PyTorch Whisper ด้วย faster-whisper บน ROCm 10 ใช้กระบวนการอนุมานแยกต่างหากเพื่อให้เลือก CPU และสลับกลับไปใช้ CPU ได้อย่างปลอดภัย การ์ดและงานประเภทอื่นยังอยู่ภายใต้ข้อจำกัดการตรวจสอบในคู่มือ ค่าประสิทธิภาพที่ตั้งไว้ล่วงหน้าจะตรวจสอบความพร้อมของรันไทม์สำหรับเอนจินที่เปลี่ยนในกระบวนการลูกแบบออฟไลน์ก่อนบันทึก และคงทางเลือกสำรองไว้หากรันไทม์ที่ติดตั้งล้มเหลว
 
@@ -235,7 +233,7 @@ UI ของแอปเนทีฟ; แบ็กเอนด์ x64 Python ท
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · พื้นที่เก็บข้อมูล F-Droid</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · พื้นที่เก็บข้อมูล F-Droid</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA ·ไซด์โหลด</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA ·ไซด์โหลด</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
 VoiceStudio ใช้งานได้ฟรีและไม่ต้องพึ่งบริการคลาวด์แบบเสียเงิน ผู้สนับสนุนช่วยให้การพัฒนาและออกรุ่นใหม่ดำเนินต่อไปได้ โดยสนับสนุนเวลาของผู้ดูแล ฮาร์ดแวร์ทดสอบ การลงนามโค้ด และโครงสร้างพื้นฐานสำหรับการออกรุ่น
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 หากมีข้อสงสัยเกี่ยวกับการสนับสนุน โปรดติดต่อ [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh)
@@ -576,4 +574,4 @@ VoiceStudio ใช้งานได้ฟรีและไม่ต้อง�
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

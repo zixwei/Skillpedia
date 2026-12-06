@@ -1,6 +1,5 @@
 # Sculptural Type Helix — Refined
 
-![Sculptural Type Helix — Refined preview](../../styles/tangerine-type-helix-fisheye/preview-16x9.jpg)
 
 Refinement of the existing four helix portraits: retain subjects, props, palette and material families; improve close camera impact, letter hierarchy and scene integration without introducing new concepts.
 

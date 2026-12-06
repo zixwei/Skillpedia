@@ -8,7 +8,7 @@ Product analytics and in-app guidance platform for tracking user behavior, measu
 |-------------|-----------|-------|
 | API | ✓ | Features, Pages, Guides, Visitors, Accounts, Reports, Metadata |
 | MCP | - | Not available |
-| CLI | ✓ | [pendo.js](../../../scripts/clis/pendo.js) |
+| CLI | ✓ | pendo.js |
 | SDK | - | REST API only |
 
 ## Authentication

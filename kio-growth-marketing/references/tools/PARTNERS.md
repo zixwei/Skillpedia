@@ -64,7 +64,7 @@ A Verified Partner integration guide opens with this header:
 > not because it's a partner. See [Verified Partners](../REGISTRY.md#verified-partners).
 ```
 
-Plus a ◆ marker in [REGISTRY.md](REGISTRY.md) and an entry in [`../partners.json`](../../assets/partners.json). A **House tool** additionally states in its guide that the repo author owns the tool.
+Plus a ◆ marker in [REGISTRY.md](REGISTRY.md) and an entry in `../partners.json`. A **House tool** additionally states in its guide that the repo author owns the tool.
 
 ## Editorial control & the integrity rubric
 
@@ -85,7 +85,7 @@ Plus a ◆ marker in [REGISTRY.md](REGISTRY.md) and an entry in [`../partners.js
 3. **Pay** — Stripe; acceptance (version + timestamp) recorded with the subscription. Nothing publishes until the first payment clears.
 4. **Onboard** — the partner submits logo, blurb, docs, and setup specifics via the onboarding form.
 5. **Author** — the integration guide is drafted collaboratively; **the maintainer holds the pen** and final editorial control.
-6. **Publish** — add the partner to [`../partners.json`](../../assets/partners.json), run `sync-partners.mjs` (upstream maintainer script, not shipped) to regenerate the README + registry blocks, commit. The site reads `assets/partners.json` directly.
+6. **Publish** — add the partner to `../partners.json`, run `sync-partners.mjs` (upstream maintainer script, not shipped) to regenerate the README + registry blocks, commit. The site reads `assets/partners.json` directly.
 7. **Renewal / lapse** — renewal is an explicit conversation, never an automatic charge. On lapse there's a **30-day notice period** where the integration is flagged as unmaintained before removal — installs are never silently broken. Deactivate with `"active": false` (keeps history, removes it from every surface).
 
 ## `references/tools/integrations/` spec (any tool, partner or not)
@@ -105,4 +105,4 @@ Plus a ◆ marker in [REGISTRY.md](REGISTRY.md) and an entry in [`../partners.js
 
 ## Single source of truth
 
-The partner data lives once in [`../partners.json`](../../assets/partners.json). `sync-partners.mjs` generates the README Partners section and the Verified Partners table from it; the site fetches the same file. Edit one place, run the script, commit — every surface updates together. Run `node scripts/sync-partners.mjs --check` to verify nothing has drifted.
+The partner data lives once in `../partners.json`. `sync-partners.mjs` generates the README Partners section and the Verified Partners table from it; the site fetches the same file. Edit one place, run the script, commit — every surface updates together. Run `node scripts/sync-partners.mjs --check` to verify nothing has drifted.

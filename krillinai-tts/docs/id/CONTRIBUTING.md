@@ -12,7 +12,7 @@ Terima kasih telah mempertimbangkan untuk berkontribusi. OpenCreator adalah work
 |---|---|---|---|
 | Memperbaiki bug atau meningkatkan alur kerja | kode | `apps/web/`, `apps/daemon/` | satu PR terfokus dengan pengujian |
 | Menambahkan alur kerja Agen yang dapat digunakan kembali | sebuah **Skill** | [`skills/<skill-anda>/`](../../skills/) | satu folder berisi `SKILL.md` dan referensi opsional → [panduan](./contributing/skills-contributing.md) |
-| Menambahkan preset gambar, video, atau sampul yang dapat digunakan kembali | sebuah **templat kreasi** | [`template/<modul>/<id>/<versi>/`](../../template/) | satu folder berisi `template.json` beserta asetnya → [panduan](./contributing/templates-contributing.md) |
+| Menambahkan preset gambar, video, atau sampul yang dapat digunakan kembali | sebuah **templat kreasi** | `template/<modul>/<id>/<versi>/` | satu folder berisi `template.json` beserta asetnya → [panduan](./contributing/templates-contributing.md) |
 | Menyumbangkan ilustrasi, ikon, atau desain UI | aset desain | lokasi aset yang disepakati | satu PR dengan pratinjau, file sumber, dan lisensi |
 | Menghubungkan layanan AI atau media | sebuah **integrasi layanan** | modul Web atau Daemon terkait | satu PR dengan penanganan error, keamanan kredensial, dan pengujian |
 | Meningkatkan dokumentasi atau terjemahan | dokumen | `README.md`, `docs/`, `docs/<locale>/README.md` | satu PR |

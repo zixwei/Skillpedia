@@ -42,100 +42,100 @@ Anyone — including tool makers and partners — may contribute content that na
 | ◆ converly | Conversion Tracking | ✓ | ✓ | ✓ | ✓ | [converly.md](integrations/converly.md) |
 | ◆ ploy | Website | ✓ | - | ✓ | - | [ploy.md](integrations/ploy.md) |
 | ◆ aisa | SEO / Data APIs | ✓ | ✓ | ✓ | - | [aisa.md](integrations/aisa.md) |
-| ga4 | Analytics | ✓ | ✓ | [✓](../../scripts/clis/ga4.js) | ✓ | [ga4.md](integrations/ga4.md) |
-| mixpanel | Analytics | ✓ | ✓ | [✓](../../scripts/clis/mixpanel.js) | ✓ | [mixpanel.md](integrations/mixpanel.md) |
-| amplitude | Analytics | ✓ | ✓ | [✓](../../scripts/clis/amplitude.js) | ✓ | [amplitude.md](integrations/amplitude.md) |
+| ga4 | Analytics | ✓ | ✓ | ✓ | ✓ | [ga4.md](integrations/ga4.md) |
+| mixpanel | Analytics | ✓ | ✓ | ✓ | ✓ | [mixpanel.md](integrations/mixpanel.md) |
+| amplitude | Analytics | ✓ | ✓ | ✓ | ✓ | [amplitude.md](integrations/amplitude.md) |
 | posthog | Analytics | ✓ | ✓ | ✓ | ✓ | [posthog.md](integrations/posthog.md) |
-| segment | Analytics | ✓ | - | [✓](../../scripts/clis/segment.js) | ✓ | [segment.md](integrations/segment.md) |
-| adobe-analytics | Analytics | ✓ | - | [✓](../../scripts/clis/adobe-analytics.js) | ✓ | [adobe-analytics.md](integrations/adobe-analytics.md) |
-| plausible | Analytics | ✓ | - | [✓](../../scripts/clis/plausible.js) | - | [plausible.md](integrations/plausible.md) |
-| google-search-console | SEO | ✓ | - | [✓](../../scripts/clis/google-search-console.js) | ✓ | [google-search-console.md](integrations/google-search-console.md) |
-| semrush | SEO | ✓ | ✓ | [✓](../../scripts/clis/semrush.js) | - | [semrush.md](integrations/semrush.md) |
-| ahrefs | SEO | ✓ | ✓ | [✓](../../scripts/clis/ahrefs.js) | - | [ahrefs.md](integrations/ahrefs.md) |
-| dataforseo | SEO | ✓ | - | [✓](../../scripts/clis/dataforseo.js) | ✓ | [dataforseo.md](integrations/dataforseo.md) |
-| keywords-everywhere | SEO | ✓ | - | [✓](../../scripts/clis/keywords-everywhere.js) | - | [keywords-everywhere.md](integrations/keywords-everywhere.md) |
-| rankparse | SEO | ✓ | ✓ | [✓](../../scripts/clis/rankparse.js) | - | [rankparse.md](integrations/rankparse.md) |
+| segment | Analytics | ✓ | - | ✓ | ✓ | [segment.md](integrations/segment.md) |
+| adobe-analytics | Analytics | ✓ | - | ✓ | ✓ | [adobe-analytics.md](integrations/adobe-analytics.md) |
+| plausible | Analytics | ✓ | - | ✓ | - | [plausible.md](integrations/plausible.md) |
+| google-search-console | SEO | ✓ | - | ✓ | ✓ | [google-search-console.md](integrations/google-search-console.md) |
+| semrush | SEO | ✓ | ✓ | ✓ | - | [semrush.md](integrations/semrush.md) |
+| ahrefs | SEO | ✓ | ✓ | ✓ | - | [ahrefs.md](integrations/ahrefs.md) |
+| dataforseo | SEO | ✓ | - | ✓ | ✓ | [dataforseo.md](integrations/dataforseo.md) |
+| keywords-everywhere | SEO | ✓ | - | ✓ | - | [keywords-everywhere.md](integrations/keywords-everywhere.md) |
+| rankparse | SEO | ✓ | ✓ | ✓ | - | [rankparse.md](integrations/rankparse.md) |
 | omnia | AEO | ✓ | ✓ | - | - | [omnia.md](integrations/omnia.md) |
-| clearbit | Data Enrichment (legacy) | ✓ | - | [✓](../../scripts/clis/clearbit.js) | ✓ | [clearbit.md](integrations/clearbit.md) |
-| apollo | Data Enrichment | ✓ | ✓ | [✓](../../scripts/clis/apollo.js) | - | [apollo.md](integrations/apollo.md) |
-| zoominfo | Data Enrichment | ✓ | ✓ | [✓](../../scripts/clis/zoominfo.js) | - | [zoominfo.md](integrations/zoominfo.md) |
-| clay | Data Enrichment | ✓ | ✓ | [✓](../../scripts/clis/clay.js) | - | [clay.md](integrations/clay.md) |
+| clearbit | Data Enrichment (legacy) | ✓ | - | ✓ | ✓ | [clearbit.md](integrations/clearbit.md) |
+| apollo | Data Enrichment | ✓ | ✓ | ✓ | - | [apollo.md](integrations/apollo.md) |
+| zoominfo | Data Enrichment | ✓ | ✓ | ✓ | - | [zoominfo.md](integrations/zoominfo.md) |
+| clay | Data Enrichment | ✓ | ✓ | ✓ | - | [clay.md](integrations/clay.md) |
 | fullenrich | Data Enrichment | ✓ | ✓ | - | - | [fullenrich.md](integrations/fullenrich.md) |
 | leadmagic | Data Enrichment | ✓ | ✓ | ✓ | - | [leadmagic.md](integrations/leadmagic.md) |
 | rowbound | Data Enrichment | - | ✓ | ✓ | - | [rowbound.md](integrations/rowbound.md) |
-| supermetrics | Data Aggregation | ✓ | ✓ | [✓](../../scripts/clis/supermetrics.js) | - | [supermetrics.md](integrations/supermetrics.md) |
-| coupler | Data Aggregation | ✓ | ✓ | [✓](../../scripts/clis/coupler.js) | - | [coupler.md](integrations/coupler.md) |
+| supermetrics | Data Aggregation | ✓ | ✓ | ✓ | - | [supermetrics.md](integrations/supermetrics.md) |
+| coupler | Data Aggregation | ✓ | ✓ | ✓ | - | [coupler.md](integrations/coupler.md) |
 | hubspot | CRM | ✓ | ✓ | ✓ | ✓ | [hubspot.md](integrations/hubspot.md) |
 | salesforce | CRM | ✓ | ✓ | ✓ | ✓ | [salesforce.md](integrations/salesforce.md) |
-| close | CRM | ✓ | ✓ | [✓](../../scripts/clis/close.js) | - | [close.md](integrations/close.md) |
+| close | CRM | ✓ | ✓ | ✓ | - | [close.md](integrations/close.md) |
 | attio | CRM | ✓ | ✓ | - | ✓ | [attio.md](integrations/attio.md) |
 | stripe | Payments | ✓ | ✓ | ✓ | ✓ | [stripe.md](integrations/stripe.md) |
-| paddle | Payments | ✓ | - | [✓](../../scripts/clis/paddle.js) | ✓ | [paddle.md](integrations/paddle.md) |
-| rewardful | Referral | ✓ | - | [✓](../../scripts/clis/rewardful.js) | - | [rewardful.md](integrations/rewardful.md) |
-| tolt | Referral | ✓ | ✓ | [✓](../../scripts/clis/tolt.js) | - | [tolt.md](integrations/tolt.md) |
-| dub-co | Links | ✓ | - | [✓](../../scripts/clis/dub.js) | ✓ | [dub-co.md](integrations/dub-co.md) |
-| mention-me | Referral | ✓ | - | [✓](../../scripts/clis/mention-me.js) | - | [mention-me.md](integrations/mention-me.md) |
-| partnerstack | Affiliate | ✓ | ✓ | [✓](../../scripts/clis/partnerstack.js) | - | [partnerstack.md](integrations/partnerstack.md) |
-| mailchimp | Email | ✓ | ✓ | [✓](../../scripts/clis/mailchimp.js) | ✓ | [mailchimp.md](integrations/mailchimp.md) |
-| customer-io | Email | ✓ | ✓ | [✓](../../scripts/clis/customer-io.js) | ✓ | [customer-io.md](integrations/customer-io.md) |
-| sendgrid | Email | ✓ | - | [✓](../../scripts/clis/sendgrid.js) | ✓ | [sendgrid.md](integrations/sendgrid.md) |
-| resend | Email | ✓ | ✓ | [✓](../../scripts/clis/resend.js) | ✓ | [resend.md](integrations/resend.md) |
+| paddle | Payments | ✓ | - | ✓ | ✓ | [paddle.md](integrations/paddle.md) |
+| rewardful | Referral | ✓ | - | ✓ | - | [rewardful.md](integrations/rewardful.md) |
+| tolt | Referral | ✓ | ✓ | ✓ | - | [tolt.md](integrations/tolt.md) |
+| dub-co | Links | ✓ | - | ✓ | ✓ | [dub-co.md](integrations/dub-co.md) |
+| mention-me | Referral | ✓ | - | ✓ | - | [mention-me.md](integrations/mention-me.md) |
+| partnerstack | Affiliate | ✓ | ✓ | ✓ | - | [partnerstack.md](integrations/partnerstack.md) |
+| mailchimp | Email | ✓ | ✓ | ✓ | ✓ | [mailchimp.md](integrations/mailchimp.md) |
+| customer-io | Email | ✓ | ✓ | ✓ | ✓ | [customer-io.md](integrations/customer-io.md) |
+| sendgrid | Email | ✓ | - | ✓ | ✓ | [sendgrid.md](integrations/sendgrid.md) |
+| resend | Email | ✓ | ✓ | ✓ | ✓ | [resend.md](integrations/resend.md) |
 | sequenzy | Email | ✓ | ✓ | ✓ | - | [sequenzy.md](integrations/sequenzy.md) |
 | nitrosend | Email | ✓ | ✓ | - | - | [nitrosend.md](integrations/nitrosend.md) |
-| kit | Email | ✓ | ✓ | [✓](../../scripts/clis/kit.js) | ✓ | [kit.md](integrations/kit.md) |
-| beehiiv | Newsletter | ✓ | ✓ | [✓](../../scripts/clis/beehiiv.js) | - | [beehiiv.md](integrations/beehiiv.md) |
-| klaviyo | Email/SMS | ✓ | ✓ | [✓](../../scripts/clis/klaviyo.js) | ✓ | [klaviyo.md](integrations/klaviyo.md) |
-| postmark | Email | ✓ | - | [✓](../../scripts/clis/postmark.js) | ✓ | [postmark.md](integrations/postmark.md) |
-| brevo | Email/SMS | ✓ | ✓ | [✓](../../scripts/clis/brevo.js) | ✓ | [brevo.md](integrations/brevo.md) |
-| activecampaign | Email/CRM | ✓ | ✓ | [✓](../../scripts/clis/activecampaign.js) | ✓ | [activecampaign.md](integrations/activecampaign.md) |
+| kit | Email | ✓ | ✓ | ✓ | ✓ | [kit.md](integrations/kit.md) |
+| beehiiv | Newsletter | ✓ | ✓ | ✓ | - | [beehiiv.md](integrations/beehiiv.md) |
+| klaviyo | Email/SMS | ✓ | ✓ | ✓ | ✓ | [klaviyo.md](integrations/klaviyo.md) |
+| postmark | Email | ✓ | - | ✓ | ✓ | [postmark.md](integrations/postmark.md) |
+| brevo | Email/SMS | ✓ | ✓ | ✓ | ✓ | [brevo.md](integrations/brevo.md) |
+| activecampaign | Email/CRM | ✓ | ✓ | ✓ | ✓ | [activecampaign.md](integrations/activecampaign.md) |
 | twilio | SMS/Voice | ✓ | ✓ | ✓ | ✓ | [twilio.md](integrations/twilio.md) |
 | plivo | SMS/Voice | ✓ | - | - | ✓ | [plivo.md](integrations/plivo.md) |
 | postscript | SMS | ✓ | - | - | - | [postscript.md](integrations/postscript.md) |
 | attentive | SMS | ✓ | ✓ | - | - | [attentive.md](integrations/attentive.md) |
 | audiencetap | SMS/Email | ✓ | - | - | - | [audiencetap.md](integrations/audiencetap.md) |
-| hunter | Email Outreach | ✓ | ✓ | [✓](../../scripts/clis/hunter.js) | - | [hunter.md](integrations/hunter.md) |
-| snov | Email Outreach | ✓ | - | [✓](../../scripts/clis/snov.js) | - | [snov.md](integrations/snov.md) |
-| truelist | Email Verification | ✓ | ✓ | [✓](../../scripts/clis/truelist.js) | ✓ | [truelist.md](integrations/truelist.md) |
-| github | Developer Intent | ✓ | - | [✓](../../scripts/clis/github-prospects.js) | ✓ | [github.md](integrations/github.md) |
-| firecrawl | Site Scraping & AI Search | ✓ | ✓ | [✓](../../scripts/clis/firecrawl.js) | ✓ | [firecrawl.md](integrations/firecrawl.md) |
+| hunter | Email Outreach | ✓ | ✓ | ✓ | - | [hunter.md](integrations/hunter.md) |
+| snov | Email Outreach | ✓ | - | ✓ | - | [snov.md](integrations/snov.md) |
+| truelist | Email Verification | ✓ | ✓ | ✓ | ✓ | [truelist.md](integrations/truelist.md) |
+| github | Developer Intent | ✓ | - | ✓ | ✓ | [github.md](integrations/github.md) |
+| firecrawl | Site Scraping & AI Search | ✓ | ✓ | ✓ | ✓ | [firecrawl.md](integrations/firecrawl.md) |
 | browserbase | Site Scraping | ✓ | ✓ | - | ✓ | [browserbase.md](integrations/browserbase.md) |
 | apify | Site Scraping | ✓ | ✓ | ✓ | ✓ | [apify.md](integrations/apify.md) |
-| lemlist | Email Outreach | ✓ | ✓ | [✓](../../scripts/clis/lemlist.js) | - | [lemlist.md](integrations/lemlist.md) |
-| instantly | Email Outreach | ✓ | ✓ | [✓](../../scripts/clis/instantly.js) | - | [instantly.md](integrations/instantly.md) |
-| google-ads | Ads | ✓ | ✓ | [✓](../../scripts/clis/google-ads.js) | ✓ | [google-ads.md](integrations/google-ads.md) |
-| meta-ads | Ads | ✓ | ✓ | [✓](../../scripts/clis/meta-ads.js) | ✓ | [meta-ads.md](integrations/meta-ads.md) |
-| linkedin-ads | Ads | ✓ | - | [✓](../../scripts/clis/linkedin-ads.js) | - | [linkedin-ads.md](integrations/linkedin-ads.md) |
-| tiktok-ads | Ads | ✓ | - | [✓](../../scripts/clis/tiktok-ads.js) | ✓ | [tiktok-ads.md](integrations/tiktok-ads.md) |
-| zapier | Automation | ✓ | ✓ | [✓](../../scripts/clis/zapier.js) | ✓ | [zapier.md](integrations/zapier.md) |
-| hotjar | CRO | ✓ | - | [✓](../../scripts/clis/hotjar.js) | - | [hotjar.md](integrations/hotjar.md) |
-| optimizely | A/B Testing | ✓ | ✓ | [✓](../../scripts/clis/optimizely.js) | ✓ | [optimizely.md](integrations/optimizely.md) |
-| calendly | Scheduling | ✓ | ✓ | [✓](../../scripts/clis/calendly.js) | - | [calendly.md](integrations/calendly.md) |
-| savvycal | Scheduling | ✓ | ✓ | [✓](../../scripts/clis/savvycal.js) | - | [savvycal.md](integrations/savvycal.md) |
-| typeform | Forms | ✓ | ✓ | [✓](../../scripts/clis/typeform.js) | ✓ | [typeform.md](integrations/typeform.md) |
-| intercom | Messaging | ✓ | - | [✓](../../scripts/clis/intercom.js) | ✓ | [intercom.md](integrations/intercom.md) |
-| outreach | Sales Engagement | ✓ | ✓ | [✓](../../scripts/clis/outreach.js) | - | [outreach.md](integrations/outreach.md) |
+| lemlist | Email Outreach | ✓ | ✓ | ✓ | - | [lemlist.md](integrations/lemlist.md) |
+| instantly | Email Outreach | ✓ | ✓ | ✓ | - | [instantly.md](integrations/instantly.md) |
+| google-ads | Ads | ✓ | ✓ | ✓ | ✓ | [google-ads.md](integrations/google-ads.md) |
+| meta-ads | Ads | ✓ | ✓ | ✓ | ✓ | [meta-ads.md](integrations/meta-ads.md) |
+| linkedin-ads | Ads | ✓ | - | ✓ | - | [linkedin-ads.md](integrations/linkedin-ads.md) |
+| tiktok-ads | Ads | ✓ | - | ✓ | ✓ | [tiktok-ads.md](integrations/tiktok-ads.md) |
+| zapier | Automation | ✓ | ✓ | ✓ | ✓ | [zapier.md](integrations/zapier.md) |
+| hotjar | CRO | ✓ | - | ✓ | - | [hotjar.md](integrations/hotjar.md) |
+| optimizely | A/B Testing | ✓ | ✓ | ✓ | ✓ | [optimizely.md](integrations/optimizely.md) |
+| calendly | Scheduling | ✓ | ✓ | ✓ | - | [calendly.md](integrations/calendly.md) |
+| savvycal | Scheduling | ✓ | ✓ | ✓ | - | [savvycal.md](integrations/savvycal.md) |
+| typeform | Forms | ✓ | ✓ | ✓ | ✓ | [typeform.md](integrations/typeform.md) |
+| intercom | Messaging | ✓ | - | ✓ | ✓ | [intercom.md](integrations/intercom.md) |
+| outreach | Sales Engagement | ✓ | ✓ | ✓ | - | [outreach.md](integrations/outreach.md) |
 | heyreach | LinkedIn Outreach | ✓ | ✓ | ✓ | - | [heyreach.md](integrations/heyreach.md) |
-| crossbeam | Partner Ecosystem | ✓ | ✓ | [✓](../../scripts/clis/crossbeam.js) | - | [crossbeam.md](integrations/crossbeam.md) |
+| crossbeam | Partner Ecosystem | ✓ | ✓ | ✓ | - | [crossbeam.md](integrations/crossbeam.md) |
 | introw | Partner Ecosystem | - | ✓ | - | - | [introw.md](integrations/introw.md) |
-| pendo | Product Analytics | ✓ | - | [✓](../../scripts/clis/pendo.js) | - | [pendo.md](integrations/pendo.md) |
-| similarweb | Competitive Intelligence | ✓ | ✓ | [✓](../../scripts/clis/similarweb.js) | - | [similarweb.md](integrations/similarweb.md) |
+| pendo | Product Analytics | ✓ | - | ✓ | - | [pendo.md](integrations/pendo.md) |
+| similarweb | Competitive Intelligence | ✓ | ✓ | ✓ | - | [similarweb.md](integrations/similarweb.md) |
 | scrapecreators | Competitive Intelligence | ✓ | ✓ | ✓ | - | [scrapecreators.md](integrations/scrapecreators.md) |
-| exa | AI Search | ✓ | ✓ | [✓](../../scripts/clis/exa.js) | ✓ | [exa.md](integrations/exa.md) |
+| exa | AI Search | ✓ | ✓ | ✓ | ✓ | [exa.md](integrations/exa.md) |
 | firehose | Competitive Intelligence | ✓ | - | - | - | [firehose.md](integrations/firehose.md) |
 | sparktoro | Audience Research | - | - | - | - | [sparktoro.md](integrations/sparktoro.md) |
 | rb2b | Visitor Identification | ✓ | - | - | - | [rb2b.md](integrations/rb2b.md) |
 | theirstack | Hiring & Tech Signals | ✓ | ✓ | - | - | [theirstack.md](integrations/theirstack.md) |
 | gong | Revenue Intelligence | ✓ | - | - | - | [gong.md](integrations/gong.md) |
-| airops | AI Content | ✓ | - | [✓](../../scripts/clis/airops.js) | - | [airops.md](integrations/airops.md) |
-| buffer | Social | ✓ | ✓ | [✓](../../scripts/clis/buffer.js) | - | [buffer.md](integrations/buffer.md) |
-| wistia | Video | ✓ | - | [✓](../../scripts/clis/wistia.js) | - | [wistia.md](integrations/wistia.md) |
+| airops | AI Content | ✓ | - | ✓ | - | [airops.md](integrations/airops.md) |
+| buffer | Social | ✓ | ✓ | ✓ | - | [buffer.md](integrations/buffer.md) |
+| wistia | Video | ✓ | - | ✓ | - | [wistia.md](integrations/wistia.md) |
 | heygen | Video | ✓ | ✓ | - | ✓ | [heygen.md](integrations/heygen.md) |
 | hyperframes | Video | - | - | ✓ | ✓ | [hyperframes.md](integrations/hyperframes.md) |
-| trustpilot | Reviews | ✓ | - | [✓](../../scripts/clis/trustpilot.js) | - | [trustpilot.md](integrations/trustpilot.md) |
-| g2 | Reviews | ✓ | - | [✓](../../scripts/clis/g2.js) | - | [g2.md](integrations/g2.md) |
-| onesignal | Push | ✓ | - | [✓](../../scripts/clis/onesignal.js) | ✓ | [onesignal.md](integrations/onesignal.md) |
-| demio | Webinar | ✓ | - | [✓](../../scripts/clis/demio.js) | - | [demio.md](integrations/demio.md) |
-| livestorm | Webinar | ✓ | ✓ | [✓](../../scripts/clis/livestorm.js) | - | [livestorm.md](integrations/livestorm.md) |
+| trustpilot | Reviews | ✓ | - | ✓ | - | [trustpilot.md](integrations/trustpilot.md) |
+| g2 | Reviews | ✓ | - | ✓ | - | [g2.md](integrations/g2.md) |
+| onesignal | Push | ✓ | - | ✓ | ✓ | [onesignal.md](integrations/onesignal.md) |
+| demio | Webinar | ✓ | - | ✓ | - | [demio.md](integrations/demio.md) |
+| livestorm | Webinar | ✓ | ✓ | ✓ | - | [livestorm.md](integrations/livestorm.md) |
 | shopify | Commerce | ✓ | - | ✓ | ✓ | [shopify.md](integrations/shopify.md) |
 | wordpress | CMS | ✓ | - | ✓ | ✓ | [wordpress.md](integrations/wordpress.md) |
 | webflow | CMS | ✓ | ✓ | ✓ | ✓ | [webflow.md](integrations/webflow.md) |
@@ -189,7 +189,7 @@ Customer relationship management and sales tools.
 |------|----------|:-------------:|
 | **hubspot** | SMB, marketing + sales alignment | ✓ |
 | **salesforce** | Enterprise, complex sales processes | ✓ |
-| **close** | SMB, high-velocity sales | [✓](../../scripts/clis/close.js) |
+| **close** | SMB, high-velocity sales | ✓ |
 | **attio** | Startups and agencies, flexible objects and lists | API + hosted MCP |
 
 **Agent recommendation**: HubSpot for startups/SMBs. Attio for startups and agencies that want a flexible CRM an agent can read and write. Close for high-velocity inside sales. Salesforce for enterprise.

@@ -76,16 +76,16 @@ conclusion from retrospective data.
 
 | Script | Role |
 |---|---|
-| [`scripts/post_performance_analyzer.py`](scripts/post_performance_analyzer.py) | Median/MAD, percentile bands, IQR outlier fence, per-post BREAKOUT→DUD classification; refuses conclusions below 10 posts. |
-| [`scripts/pattern_miner.py`](scripts/pattern_miner.py) | Four-gate permutation test with multiple-comparisons accounting; reports why every rejected candidate failed. |
-| [`scripts/experiment_planner.py`](scripts/experiment_planner.py) | Sizes a two-arm posting experiment, names the confounds to hold constant, and writes the falsification condition before the first post. |
+| `scripts/post_performance_analyzer.py` | Median/MAD, percentile bands, IQR outlier fence, per-post BREAKOUT→DUD classification; refuses conclusions below 10 posts. |
+| `scripts/pattern_miner.py` | Four-gate permutation test with multiple-comparisons accounting; reports why every rejected candidate failed. |
+| `scripts/experiment_planner.py` | Sizes a two-arm posting experiment, names the confounds to hold constant, and writes the falsification condition before the first post. |
 
 ## References and assets
 
 - [`references/linkedin_metrics_canon.md`](references/linkedin_metrics_canon.md) — what each number is, what it is not, and which three tiers to track (7 sources)
 - [`references/evidence_thresholds.md`](references/evidence_thresholds.md) — the four gates, forking paths, and the uncomfortable arithmetic of LinkedIn A/B tests (7 sources)
 
-- [`assets/example_post_export.csv`](assets/example_post_export.csv) — a 12-post export in the expected shape
+- `assets/example_post_export.csv` — a 12-post export in the expected shape
 - [`assets/measurement_log_template.md`](assets/measurement_log_template.md) — the Tier 1 outcome log you keep by hand
 
 ## Distinct from

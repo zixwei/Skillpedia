@@ -24,7 +24,7 @@ Use this retained snapshot to judge freshness, not an unversioned latest URL.
 }
 ```
 
-[Structured identity/readset](source-identity.json) owns whole-file hashes and
+Structured identity/readset owns whole-file hashes and
 explicit substantive analysis spans. Hashing a full file does not assert every
 kernel/branch was deeply inspected; test definitions are not executions.
 

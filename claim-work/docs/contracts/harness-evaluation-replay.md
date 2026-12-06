@@ -55,9 +55,9 @@ caller cancellation with a descendant, fixed cleanup facts, commit failure after
 a real start, cross-process replay and registration races. Execution facts do
 not provide a complete Benchmark F/C/M proof or a service-gain claim.
 
-The [local process supervisor](../../src/inferrsi/harness/executor/local_process.py)
+The local process supervisor
 rechecks cancellation and the attempt deadline or step timeout after opening
 logs and before starting the worker. The
-[launch-boundary test](../../tests/harness/test_harness_execute.py) covers this
+launch-boundary test covers this
 check. Whole CPU acceptance of this slice still requires the combined evidence
 tracked in the governing Harness and Apps issues.

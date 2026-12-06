@@ -1,6 +1,5 @@
 # Naive Marker PSA Poster Style
 
-![Naive Marker PSA Poster Style preview](../../styles/naive-marker-psa-poster-style/preview-16x9.jpg)
 
 A friendly hand-drawn public-service poster style built from chunky irregular marker outlines, oversized blue-bordered speech-panel typography, simplified cartoon people, flattened civic props, pastel paper backgrounds, warning-sign motifs, and intentionally naive perspective.
 

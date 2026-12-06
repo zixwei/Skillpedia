@@ -1,6 +1,5 @@
 # Halftone Assemblage Metaphor PSA Poster Style
 
-![Halftone Assemblage Metaphor PSA Poster Style preview](../../styles/halftone-assemblage-metaphor-psa-poster-style/preview-16x9.jpg)
 
 A sparse retro PSA poster system where one visible class of material is arranged into a different recognizable symbolic silhouette, printed as a muted blue-green halftone object on aged cream paper with compact red-and-navy campaign typography.
 

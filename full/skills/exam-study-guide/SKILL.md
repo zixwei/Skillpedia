@@ -100,7 +100,7 @@ python scripts/study_guide_content.py --workspace <ws> validate --chapter <N> --
 ```
 
 The machine report identifies `ingestion_pipeline_version=ingestion-v1`, `legacy_compatibility=read_only`, and `claim_verification.status=not_applicable` with `required=false`. Do not pass another `--input`, import, relocalize, or render this manifest into a new visual Guide. Existing historical JSON/HTML/PDF files remain readable as historical artifacts, but they satisfy no new completion or QA claim. To revise content, language, crops, explanations, HTML, or PDF, migrate/re-ingest the workspace as ingestion-v2 and run the complete authoring chain. If a workspace says v2, missing claims or a failed author command is a blocker rather than permission to use this branch.
-8. For `visual`, read [`docs/pdf-capability-adapters.md`](../../docs/pdf-capability-adapters.md), probe [`docs/pdf-capability-adapters.json`](../../docs/pdf-capability-adapters.json), and select exactly one backend:
+8. For `visual`, read [`docs/pdf-capability-adapters.md`](../../docs/pdf-capability-adapters.md), probe `docs/pdf-capability-adapters.json`, and select exactly one backend:
    - `native`: an already installed host PDF capability can print/convert the exact validated `study_guide/chNN.html` to `study_guide/chNN.pdf` and can render the result for QA;
    - `browser`: use the repository fallback with a detected local Edge/Chrome;
    - `html`: HTML-only request, so no PDF backend is required.

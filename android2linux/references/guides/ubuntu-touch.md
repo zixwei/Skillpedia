@@ -62,7 +62,7 @@ The update keeps data and takes about ten minutes. After it, the top bar grows t
 
 ## Screenshots from the PC
 
-To take a screenshot from the PC, inject the Volume Up + Volume Down combination into the phone's input devices and copy the newest file out of `~/Pictures/Screenshots/`: [`screenshot --ubuntu-touch <host>`](../../scripts/screenshot) does both, finding the right input devices by their key capabilities (their numbers differ between phones). The phone must be unlocked. On postmarketOS, `screenshot <host>` uses `grim` instead.
+To take a screenshot from the PC, inject the Volume Up + Volume Down combination into the phone's input devices and copy the newest file out of `~/Pictures/Screenshots/`: `screenshot --ubuntu-touch <host>` does both, finding the right input devices by their key capabilities (their numbers differ between phones). The phone must be unlocked. On postmarketOS, `screenshot <host>` uses `grim` instead.
 
 ## Hosts-file ad blocking
 

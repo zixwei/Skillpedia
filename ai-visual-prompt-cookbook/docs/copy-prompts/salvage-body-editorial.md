@@ -1,6 +1,5 @@
 # Salvage Body Editorial
 
-![Salvage Body Editorial preview](../../styles/salvage-body-editorial/preview-16x9.jpg)
 
 Speculative industrial fashion editorials: altered human silhouettes, oversized worn mechanical body interfaces, painterly abrasion, black clothing and signal-orange hardware isolated on white.
 

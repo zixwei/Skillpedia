@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | **한국어** | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-생성 템플릿은 [`template/<module>/<id>/<version>/`](../../../template/) 아래의 폴터로, `template.json`과 로컬 에셋을 포함합니다. 템플릿은 이미지 생성, 비디오 생성, 커버 생성의 비주얼 선택기를 구동하며, 사용자는 빈 프롬프트 대신 당신의 프리셋에서 시작합니다. 이 가이드는 템플릿을 추가하는 방법을 안내합니다.
+생성 템플릿은 `template/<module>/<id>/<version>/` 아래의 폴터로, `template.json`과 로컬 에셋을 포함합니다. 템플릿은 이미지 생성, 비디오 생성, 커버 생성의 비주얼 선택기를 구동하며, 사용자는 빈 프롬프트 대신 당신의 프리셋에서 시작합니다. 이 가이드는 템플릿을 추가하는 방법을 안내합니다.
 
 ---
 

@@ -239,7 +239,7 @@ For a serving-tuner shortlist, follow the calibration owner's [Infera provenance
 
 For observed prefill interference with ongoing decodes, consult the
 [Sarathi-Serve chunk-budget case](cases/sarathi-chunk-budget.md) and its
-[source record](cases/sarathi-chunk-budget.json) before proposing a budget sweep.
+source record before proposing a budget sweep.
 Account for decode tokens before partial and new prefills; preserve TTFT,
 token-gap latency, queueing and prefill-efficiency tradeoffs. This source-derived
 candidate supplies neither a universal budget nor current-engine validation.

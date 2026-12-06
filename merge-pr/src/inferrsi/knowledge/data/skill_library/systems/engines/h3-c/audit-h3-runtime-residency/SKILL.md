@@ -146,7 +146,7 @@ text/image/video/audio conditioning, memory-fit diagnosis, kernel changes or a
 dedicated-engine design derived from this C/Metal runtime. Start with the
 [source readset and architecture](references/source-notes.md). For the model's
 aliases, component roles and input/output modalities, open the
-[MiniMax-H3 profile](references/minimax-h3-profile.json) and its pinned model card. Native execution,
+MiniMax-H3 profile and its pinned model card. Native execution,
 media quality, performance and behavioral skill efficacy are **not_run**.
 
 ## Inputs and decision
@@ -170,7 +170,7 @@ bytes alone do not decide whether a workload fits unified memory.
    video input encoder and the Qwen vision/language path. Audio conditioning and
    audio output decoding are different calls. Count the selected input and
    output components without adding alternative checkpoints or repeated shared
-   files. Use the [retained weight inventory](references/minimax-h3-weight-inventory.json)
+   files. Use the retained weight inventory
    for its exact checkpoint selections, not as a universal model-size constant.
 2. **Check representation before capacity.** The raw loader validates exact
    names, rank, shape and BF16/F32 dtype. Runtime symmetric int8 conversion is

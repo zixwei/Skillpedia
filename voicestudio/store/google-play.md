@@ -4,7 +4,7 @@ Status: listing prepared; no Play Console app exists yet.
 
 Package name: `sh.voicestudio.mobile`
 
-Everything the Play Console asks for is in [`google-play/listing.json`](google-play/listing.json),
+Everything the Play Console asks for is in `google-play/listing.json`,
 so the answers stay reviewable in Git. Graphics are rendered from the app's own
 brand sources by `uv run python scripts/create_google_play_assets.py`.
 `tests/test_google_play_listing.py` checks Play's length and size limits and that

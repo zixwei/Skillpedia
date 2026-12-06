@@ -1,6 +1,5 @@
 # Chromatic Fisheye Orbit Pop Poster Style
 
-![Chromatic Fisheye Orbit Pop Poster Style preview](../../styles/chromatic-fisheye-orbit-pop-poster-style/preview-16x9.jpg)
 
 A high-key pop poster system built from extreme fisheye photography, a convex glass-dome center, oversized orbiting typography, hot red-magenta-orange letter fills, aqua chromatic light arcs, and light analog print texture.
 

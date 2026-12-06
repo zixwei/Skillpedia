@@ -299,4 +299,4 @@ A new detector without a fixture in `assets/fixtures/` and an expected verdict i
   per-class log signatures, and worked examples.
 - [references/verification-recipes.md](references/verification-recipes.md) for the round-trip
   verification commands and the minimum evidence pack for a fix report.
-- [assets/fixtures/](assets/fixtures/) for the fixture matrix used by `scripts/run_fixtures.py`.
+- assets/fixtures/ for the fixture matrix used by `scripts/run_fixtures.py`.

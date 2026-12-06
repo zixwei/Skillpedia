@@ -11,7 +11,7 @@ Give each inked pixel an arrival time that follows the drawing. Vary the advanci
 
 Use a same-origin RGBA illustration with the paper removed and the original line density in alpha. Put it inside a positioned `.ink-drawing` wrapper. Keep the image in normal flow to establish its aspect ratio. Overlay a temporary canvas with the same bounds. Apply transforms, opacity and blend mode to the wrapper so the final handoff cannot jump. Keep foreground text and links separate.
 
-See [painted-drawings.js](demo/assets/painted-drawings.js) for two brush paths. For independent watercolor and contour layers, schedule each layer separately. This example works with a single flattened ink plate.
+See painted-drawings.js for two brush paths. For independent watercolor and contour layers, schedule each layer separately. This example works with a single flattened ink plate.
 
 ## Choreograph the mark
 
@@ -28,6 +28,6 @@ Check slow entry, a fast jump past the drawing, reverse scrolling and a mid-anim
 
 ## Run the example
 
-From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](demo/preview.jpg) and [recreation prompts](demo/PROMPT.md).
+From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the preview and [recreation prompts](demo/PROMPT.md).
 
 Adapted from the Stillhertz landing page. Keep the host project's typography, subject and layout. Bring over only the relevant technique. The sample is a single page. For a routed application, cancel animation frames, remove listeners, disconnect observers and dispose GPU resources on unmount.

@@ -1,6 +1,5 @@
 # Vermilion Folk Screenprint Character Poster
 
-![Vermilion Folk Screenprint Character Poster preview](../../styles/vermilion-folk-screenprint-character-poster/preview-16x9.jpg)
 
 A hand-pulled theatrical poster system built around one monumental front-facing character, a warm uncoated paper field, a tightly limited vermilion-to-rose ink family, carved folk-pattern fills, and hand-lettered display type that behaves as part of the illustration.
 

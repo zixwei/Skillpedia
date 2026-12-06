@@ -1,6 +1,5 @@
 # Y2K Mirror UI Scribble Collage Style
 
-![Y2K Mirror UI Scribble Collage Style preview](../../styles/y2k-mirror-ui-scribble-collage-style/preview-16x9.jpg)
 
 A gritty Y2K photomontage style that combines wide-angle flash photography, floating desktop-like interface fragments, thick electric-blue marker outlines, hand-drawn graffiti lettering, and dense analog noise into a chaotic personal-screen collage.
 

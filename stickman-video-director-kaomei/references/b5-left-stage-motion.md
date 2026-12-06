@@ -4,7 +4,7 @@ Read before directing any B5 story. This governs the anonymous left stage. Keep 
 
 ## What to learn from the reference
 
-Study both bundled complete films: [CrazyMei](../assets/b5/local-baselines/crazymei/approved-sample.mp4) and [Spider](../assets/b5/approved-sample.mp4). They set the same quality target in 16:9 and 9:16. The [verified original prompt](b5-mei-original-prompt.md) organizes scenes as Voiceover / On-Screen Text / multiple Animation Actions / SFX. Its top-level mechanism is a succession of major visual gags, metaphors and transformations; physical state changes make individual gags convincing.
+Study both bundled complete films: CrazyMei and Spider. They set the same quality target in 16:9 and 9:16. The [verified original prompt](b5-mei-original-prompt.md) organizes scenes as Voiceover / On-Screen Text / multiple Animation Actions / SFX. Its top-level mechanism is a succession of major visual gags, metaphors and transformations; physical state changes make individual gags convincing.
 
 | Reference event relay | Transferable direction | Insufficient substitute |
 | --- | --- | --- |

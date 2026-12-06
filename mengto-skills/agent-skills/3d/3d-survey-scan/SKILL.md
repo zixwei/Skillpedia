@@ -5,7 +5,7 @@ description: Add a replayable world-space survey pulse to an existing Three.js s
 
 # 3D survey scan
 
-A survey exposes the topology of objects that are already there. In Shinonome Harbour, the wave travels from a point on the pier, traces each structure in cyan and leaves the original waterfront behind. Open the [working survey](demo/index.html) and scrub the front past the end of the building.
+A survey exposes the topology of objects that are already there. In Shinonome Harbour, the wave travels from a point on the pier, traces each structure in cyan and leaves the original waterfront behind. Open the working survey and scrub the front past the end of the building.
 
 ## Anchor the pulse in the scene
 

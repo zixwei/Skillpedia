@@ -1,6 +1,5 @@
 # Velocity Type Sport — Part 2
 
-![Velocity Type Sport — Part 2 preview](../../styles/velocity-type-sport-part-02/preview-16x9.jpg)
 
 Continues Velocity Type Sport's near-to-far athletic photography, giant white oblique lettering, dark fields with a single-color light haze and selective motion blur, now with basketball, snowboarding, kayaking and boxing.
 

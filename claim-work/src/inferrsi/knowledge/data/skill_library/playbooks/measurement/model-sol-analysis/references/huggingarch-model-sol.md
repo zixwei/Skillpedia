@@ -3,7 +3,7 @@
 Status: candidate; `empirical_validation: not_run`. This document records what one
 external project does to turn a model, a layout and a card into per-phase
 speed-of-light times, read at one pinned commit and recorded in
-[`huggingarch-source-identity.json`](huggingarch-source-identity.json). The
+`huggingarch-source-identity.json`. The
 procedure in [`SKILL.md`](../SKILL.md) is derived from it. Claims carry one of
 two markers:
 

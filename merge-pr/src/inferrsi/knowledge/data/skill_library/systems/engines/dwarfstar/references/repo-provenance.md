@@ -22,7 +22,7 @@ The extraction covers README and selected model/runtime/SSD/server/speculation/
 distributed/testing guides; the public C header; SSD budget and disk-KV code;
 selected engine/session, prefill-workspace, sampling/rollback and server/replay
 bodies; and selected model-free test/build definitions. The
-[source identity inventory](source-identity.json) gives exact file hashes and
+source identity inventory gives exact file hashes and
 the readset's bounded paths; a listed file does not mean every body was mined.
 
 Full conversion/imatrix tooling, model payloads, all kernel bodies, release

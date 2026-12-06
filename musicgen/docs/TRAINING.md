@@ -17,7 +17,7 @@ In order to support multiple teams and clusters, AudioCraft uses an environment 
 The team configuration allows to specify cluster-specific configurations (e.g. SLURM configuration),
 or convenient mapping of paths between the supported environments.
 
-Each team can have a yaml file under the [configuration folder](../config). To select a team set the
+Each team can have a yaml file under the configuration folder. To select a team set the
 `AUDIOCRAFT_TEAM` environment variable to a valid team name (e.g. `labs` or `default`):
 ```shell
 conda env config vars set AUDIOCRAFT_TEAM=default

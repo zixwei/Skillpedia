@@ -12,7 +12,7 @@ OpenCreator에 기여해 주셔서 감사합니다. OpenCreator는 Codex 에이�
 |---|---|---|---|
 | 버그 수정 또는 워크플로 개선 | 코드 | `apps/web/`, `apps/daemon/` | 테스트를 포함한 집중된 PR 1개 |
 | 재사용 가능한 에이전트 워크플로 추가 | **Skill** | [`skills/<your-skill>/`](../../skills/) | `SKILL.md`와 선택적 references가 포함된 폴터 1개 → [가이드](./contributing/skills-contributing.md) |
-| 재사용 가능한 이미지/비디오/커버 프리셋 추가 | **생성 템플릿** | [`template/<module>/<id>/<version>/`](../../template/) | `template.json`과 에셋이 포함된 폴터 1개 → [가이드](./contributing/templates-contributing.md) |
+| 재사용 가능한 이미지/비디오/커버 프리셋 추가 | **생성 템플릿** | `template/<module>/<id>/<version>/` | `template.json`과 에셋이 포함된 폴터 1개 → [가이드](./contributing/templates-contributing.md) |
 | 일러스트, 아이콘, UI 디자인 기여 | 디자인 에셋 | 합의된 에셋 위치 | 미리보기, 소스 파일, 라이선스가 포함된 PR 1개 |
 | AI 또는 미디어 서비스 연동 | **서비스 통합** | 관련 Web 또는 Daemon 모듈 | 오류 처리, 자격 증명 보안, 테스트가 포함된 PR 1개 |
 | 문서 또는 번역 개선 | 문서 | `README.md`, `docs/`, `docs/<locale>/README.md` | PR 1개 |

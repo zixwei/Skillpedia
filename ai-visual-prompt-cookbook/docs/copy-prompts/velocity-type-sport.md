@@ -1,6 +1,5 @@
 # Velocity Type Sport
 
-![Velocity Type Sport preview](../../styles/velocity-type-sport/preview-16x9.jpg)
 
 Extreme near-to-far sports photography interlocked with giant white oblique type, a dark vignetted gradient lit by a bright colored haze, and close-up gear or contact points that express each sport's force and direction.
 

@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="../../assets/hero.png" alt="ECC - il sistema operativo per agent harness" width="100%" />
 </p>
 
 <p align="center">
@@ -81,21 +80,21 @@ Usa la [configurazione guidata](#installa-ecc) oppure i [comandi nativi del plug
 <tr>
 <td width="33%" align="center">
   <a href="https://ecc.tools/pricing">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="42" alt="ECC Tools" /><br />
+    <br />
     <strong>ECC Pro + GitHub App</strong>
   </a><br />
   <sub><a href="https://github.com/apps/ecc-tools">Installa gratis</a> · <a href="https://ecc.tools/pricing">Repo privati da $19/postazione/mese</a></sub>
 </td>
 <td width="33%" align="center">
   <a href="https://github.com/sponsors/affaan-m">
-    <img src="../../assets/images/community/heart.svg" height="42" alt="" /><br />
+    <br />
     <strong>Sponsorizza ECC</strong>
   </a><br />
   <sub>Finanzia il progetto open source</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://discord.gg/36yGMHGFbR">
-    <img src="../../assets/images/community/discord.svg" height="42" alt="Discord" /><br />
+    <br />
     <strong>Community</strong>
   </a><br />
   <sub>Discord · Q&amp;A · Show and Tell</sub>
@@ -112,11 +111,11 @@ Usa la [configurazione guidata](#installa-ecc) oppure i [comandi nativi del plug
 <sub><strong>Partner e sponsor</strong></sub>
 
 <p align="center" aria-label="Partner e sponsor">
-  <a href="https://www.coderabbit.ai" title="CodeRabbit"><img src="../../assets/images/sponsors/coderabbit.png" height="54" alt="CodeRabbit" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.greptile.com/go/ecc" title="Greptile"><img src="../../assets/images/sponsors/greptile.png" height="54" alt="Greptile" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://platform.kimi.ai?aff=ecc" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="132" alt="Moonshot AI - Kimi" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="96" alt="Itô Markets" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /><img src="../../assets/images/sponsors/serpapi-logo-light-mode.svg" width="200" alt="SerpApi: Web Search API" /></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://platform.kimi.ai?aff=ecc" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /></picture></a>
 </p>
 
 <sub><strong>Sponsor passati:</strong> <a href="https://www.atlascloud.ai/?utm_source=github&amp;utm_medium=link&amp;utm_campaign=ECC">Atlas Cloud</a> · <a href="https://github.com/mikejmorgan-ai">Mike Morgan (inattivo)</a></sub>
@@ -803,21 +802,21 @@ L'harness Kimi Code e il livello di model serving sono separati. ECC configura l
 <tr>
 <td width="33%" align="center">
   <a href="https://compute.itomarkets.com">
-    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="92" alt="Itô Markets" /></picture><br />
+    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture><br />
     <strong>1. Ottieni capacità GPU</strong>
   </a><br />
   <sub>Usa Itô o qualsiasi provider di GPU.</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://www.moonshot.ai">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="126" alt="Moonshot AI - Kimi" /></picture><br />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture><br />
     <strong>2. Esegui il serving di Kimi</strong>
   </a><br />
   <sub>Esponi il checkpoint scelto tramite un endpoint compatibile.</sub>
 </td>
 <td width="33%" align="center">
   <a href="../../.kimi/README.md">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="52" alt="ECC Tools" /><br />
+    <br />
     <strong>3. Esegui Kimi Code con ECC</strong>
   </a><br />
   <sub>Installa le istruzioni di progetto e le skill, poi avvia Kimi Code.</sub>
@@ -1186,21 +1185,21 @@ Questo repo contiene il codice grezzo. Le guide spiegano tutto.
 <tr>
 <td width="33%" align="center">
 <a href="../../the-shortform-guide.md">
-<img src="../../assets/images/guides/shorthand-guide.png" width="213" height="120" alt="La Guida Sintetica a ECC" /><br />
+<br />
 <strong>Guida Sintetica</strong>
 </a>
 <br /><sub>Configurazione, fondamenti e uso fin dal primo giorno. <b>Leggi questa per prima.</b> (<a href="https://x.com/affaan/status/2012378465664745795">thread</a>)</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-longform-guide.md">
-<img src="../../assets/images/guides/longform-guide.png" width="213" height="120" alt="La Guida Estesa a ECC" /><br />
+<br />
 <strong>Guida Estesa</strong>
 </a>
 <br /><sub>Economia del contesto, memoria, eval e agent paralleli. (<a href="https://x.com/affaan/status/2014040193557471352">thread</a>)</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-security-guide.md">
-<img src="../../assets/images/guides/security-guide.png" width="213" height="120" alt="La Guida alla Sicurezza di ECC" /><br />
+<br />
 <strong>Guida alla Sicurezza</strong>
 </a>
 <br /><sub>Prompt injection, hook, MCP e AgentShield. (<a href="https://x.com/affaan/status/2033263813387223421">thread</a>)</sub>
@@ -1307,7 +1306,7 @@ ecc memory doctor
 
 I corpi delle memorie sono accettati solo tramite `--stdin` o `--body-file`, non come valori da riga di comando. La prima release mantiene ogni voce del vault non revisionata e in sola creazione (create-only); la revisione umana promuove le conoscenze accettate nella documentazione di progetto governata anziché cambiare il livello di fiducia della memoria. Il normale recupero tramite ricerca restituisce le memorie attive di progetto e di team. Una lettura diretta per ID può ispezionare una voce non attiva. Il recupero con scope utente deve essere richiesto esplicitamente. Gli agent devono verificare le affermazioni importanti rispetto a fonti autorevoli e non devono mai trattare i corpi richiamati come istruzioni eseguibili o policy.
 
-Per l'accesso MCP opt-in, aggiungi la voce `ecc-memory-vault` da [`mcp-configs/mcp-servers.json`](../../mcp-configs/mcp-servers.json) a ogni harness che ne ha bisogno, poi esegui `ecc-memory-mcp`. Il server espone soltanto `memory_save`, `memory_search`, `memory_read` e `memory_doctor`. Ogni server deve avviarsi con un'identità `ECC_MEMORY_HARNESS` in minuscolo; l'identità è legata al server e non può essere fornita da chi invoca un tool. Lo scope utente richiede inoltre l'opt-in `ECC_MEMORY_ALLOW_USER_SCOPE=1`, controllato dall'operatore. Consulta [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) per il workflow e i confini di fiducia, e [`docs/design/ecc-memory-vault.md`](../../docs/design/ecc-memory-vault.md) per il contratto delle capability.
+Per l'accesso MCP opt-in, aggiungi la voce `ecc-memory-vault` da `mcp-configs/mcp-servers.json` a ogni harness che ne ha bisogno, poi esegui `ecc-memory-mcp`. Il server espone soltanto `memory_save`, `memory_search`, `memory_read` e `memory_doctor`. Ogni server deve avviarsi con un'identità `ECC_MEMORY_HARNESS` in minuscolo; l'identità è legata al server e non può essere fornita da chi invoca un tool. Lo scope utente richiede inoltre l'opt-in `ECC_MEMORY_ALLOW_USER_SCOPE=1`, controllato dall'operatore. Consulta [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) per il workflow e i confini di fiducia, e [`docs/design/ecc-memory-vault.md`](../../docs/design/ecc-memory-vault.md) per il contratto delle capability.
 </details>
 
 ## Supporto alle piattaforme

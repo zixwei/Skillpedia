@@ -231,7 +231,7 @@ npm first (the release workflow does) and only then the registry. Clients run
 ## Reporting issues
 
 Read [docs/design-decisions.md](docs/design-decisions.md) and the files in
-[docs/design-decisions.d/](docs/design-decisions.d/) first: they list behaviours that look like
+docs/design-decisions.d/ first: they list behaviours that look like
 bugs but are decisions, with the reason and the test that pins each one. If your report is about
 one of them, say which sentence there no longer holds.
 

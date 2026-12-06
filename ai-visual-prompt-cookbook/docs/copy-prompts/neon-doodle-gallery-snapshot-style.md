@@ -1,6 +1,5 @@
 # Neon Doodle Gallery Snapshot
 
-![Neon Doodle Gallery Snapshot preview](../../styles/neon-doodle-gallery-snapshot-style/preview-16x9.jpg)
 
 A candid phone-photo style layered with chaotic neon digital marker doodles: hot-pink and cyan subject outlines, yellow monster spikes, rough handwritten captions, stars, paw prints, spiderweb corners, scribble bars, halos, plants, and student diary energy.
 

@@ -8,7 +8,7 @@ E-commerce email and SMS marketing platform with profiles, flows, campaigns, seg
 |-------------|-----------|-------|
 | API | ✓ | REST API with JSON:API spec, revision-versioned |
 | MCP | ✓ | Official remote server at `mcp.klaviyo.com` ([docs](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server)), checked 2026-10-27 |
-| CLI | ✓ | [klaviyo.js](../../../scripts/clis/klaviyo.js) |
+| CLI | ✓ | klaviyo.js |
 | SDK | ✓ | Python, Node.js, Ruby, PHP, Java, C# |
 
 ## Authentication

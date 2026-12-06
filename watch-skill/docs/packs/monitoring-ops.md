@@ -55,6 +55,6 @@ side by recomputing the HMAC over the raw body with the shared secret
 
 ## Live example
 
-[`examples/08-loop-types/`](../../examples/08-loop-types/) runs a folder
+`examples/08-loop-types/` runs a folder
 monitor that stays silent on a healthy clip and fires a critical event
 on an error clip — the same run this pack's numbers come from.

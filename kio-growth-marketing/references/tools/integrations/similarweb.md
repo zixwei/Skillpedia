@@ -8,7 +8,7 @@ Competitive traffic intelligence platform providing website analytics, traffic s
 |-------------|-----------|-------|
 | API | ✓ | Traffic, Search, Referrals, Competitors, Geography |
 | MCP | ✓ | Official server ([docs](https://www.similarweb.com/corp/ai/mcp/)), checked 2026-10-27 |
-| CLI | ✓ | [similarweb.js](../../../scripts/clis/similarweb.js) |
+| CLI | ✓ | similarweb.js |
 | SDK | - | REST API only |
 
 ## Authentication

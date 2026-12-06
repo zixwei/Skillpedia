@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="Logo REA: Rekayasa Balik Apa Pun" width="200">
 
 # REA: Rekayasa Balik Apa Pun
 
@@ -20,7 +19,6 @@ menjelaskan cara kerja sebuah fitur, menunjukkan buktinya, dan membuat versinya 
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Agen coding Anda bertanya kepada REA apa yang dilakukan /usr/bin/true. REA membukanya di Hopper, menemukan titik masuk di 0x100000368, dan menunjukkan dua instruksinya: mov w0, #0x0 dan ret. Program melaporkan berhasil lalu keluar." width="1000" />
 
 <sub>REA membuka program sungguhan di Hopper untuk sebuah agen. Jawabannya disertai instruksi yang mendasarinya.</sub>
 
@@ -80,7 +78,6 @@ untuk melihat bukti yang dikembalikan REA dan bagaimana hasilnya diperiksa.
 
 ### Gim dinosaurus: ubah kecepatannya
 
-<a href="https://rea.tools/id/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Gim dinosaurus yang dibuat ulang sedang melompat, dengan penggeser kecepatan, di samping jawaban agen: kecepatan dimulai dari 6 dan bertambah 0,001 setiap pembaruan, selama masih di bawah 13." width="800" /></a>
 
 Temukan aturan yang membuat gim makin cepat, lalu buat ulang gimnya dengan
 penggeser kecepatan.
@@ -88,7 +85,6 @@ penggeser kecepatan.
 
 ### Notion: ikuti proses salin dari halaman ke clipboard
 
-<a href="https://rea.tools/id/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Jalur aksi salin di Notion, dari halaman melalui preload dan proses utama hingga ke clipboard Electron, yang dihubungkan oleh kanal notion:clipboard:write." width="800" /></a>
 
 Telusuri bagaimana aplikasi desktop Notion menyalin teks dan HTML, langkah demi
 langkah, beserta kode di setiap langkah.
@@ -96,7 +92,6 @@ langkah, beserta kode di setiap langkah.
 
 ### Aegis: buat ulang kode masuk aplikasi Android
 
-<a href="https://rea.tools/id/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Demo yang mengubah waktu jam menjadi blok 30 detik dan kode enam digit, di samping jawaban agen: aplikasi mencampur nomor blok dengan kunci akun." width="800" /></a>
 
 Temukan cara autentikator Aegis membuat kode masuk enam digitnya, lalu buat ulang
 perhitungannya dengan jam yang bisa Anda geser.
@@ -104,7 +99,6 @@ perhitungannya dengan jam yang bisa Anda geser.
 
 ### DX-Ball: pulihkan arah suara dalam gim
 
-<a href="https://rea.tools/id/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="Perhitungan arah suara DX-Ball, dari fungsi di 0x00406400 hingga kode C terpelihara yang diperiksa terhadap 3.205 kasus asli." width="800" /></a>
 
 Pulihkan bagaimana posisi sebuah bata menentukan dari arah mana Anda mendengar
 benturannya, lalu periksa kode C hasil rekonstruksi terhadap aslinya dalam
@@ -114,7 +108,6 @@ benturannya, lalu periksa kode C hasil rekonstruksi terhadap aslinya dalam
 
 ### CTF: pecahkan pemeriksa flag
 
-<a href="https://rea.tools/id/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Salah satu mask pemeriksa flag yang memilih satu posisi, di samping jawaban agen: 26 mask menghasilkan 26 persamaan, dan menyelesaikannya menghasilkan flag." width="800" /></a>
 
 Temukan pemeriksaan dalam tantangan masked squares DownUnderCTF, ubah menjadi
 persamaan, lalu pastikan flag-nya dengan program aslinya.
@@ -122,7 +115,6 @@ persamaan, lalu pastikan flag-nya dengan program aslinya.
 
 ### TH04: pulihkan cincin peluru gim DOS
 
-<a href="https://rea.tools/id/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Dua cincin berisi 16 peluru, satu tetap dan satu diarahkan ke pemain, berjarak 16 satuan sudut." width="800" /></a>
 
 Temukan cara gim PC-98 ini mengatur jarak peluru dalam sebuah cincin dan
 mengarahkannya ke pemain.
@@ -212,7 +204,6 @@ Terima kasih kepada semua orang yang menggunakan REA, melaporkan bug, menguji
 build, dan menyumbangkan perbaikan.
 
 <a href="https://rea.tools/id/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Kontributor REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -237,7 +228,7 @@ untuk Anda periksa, sesuai hukum.
 
 ## Lisensi
 
-[MIT](../../LICENSE)
+MIT
 
 Kode yang ditulis oleh REA dilisensikan di bawah MIT. Materi pihak ketiga tetap
 memakai lisensi dan pemberitahuan hak ciptanya sendiri; lihat

@@ -25,7 +25,6 @@ Live page: <PAGE_URL>
 
 Immediately after the evidence block, attach exactly one image by inserting this as non-fenced Markdown with its placeholders replaced:
 
-`![Full-page reference — <REFERENCE_TITLE>](<ABSOLUTE_FULL_PAGE_IMAGE_PATH>)`
 
 The absolute path must appear only as the Markdown image target so the Codex task renders it as an image attachment; do not list it as plain text. Do not attach a representative still, MP4, motion frame, section crop, or any second image. If the task-creation surface cannot render the local image, stop and report the blocker instead of falling back to a path-only handoff.
 

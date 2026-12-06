@@ -9,7 +9,7 @@ Steer one directional light across the entire illustration. A pointer over empty
 
 This technique works on a flat painted layer with an existing light baked into its colour. For a modeled object with geometry and a material under scene lighting, use the 3D Metal Material skill. For texel density, UVs and filtering of an existing PBR texture set, see 3D High-Resolution Textures.
 
-Extracted from the articulated steel hand in Folvra’s *Commission* hero, with the pointer-controlled studio light from [Meng To’s Dark Souls Holo Card](https://threeui.com/hero/dark-souls-holo-card). The local [demo](demo/index.html) runs Three.js r187, WebGL 2 and a custom GLSL shader. Select **Depth**, **Normals** or **Roughness** to inspect the inputs under the hand.
+Extracted from the articulated steel hand in Folvra’s *Commission* hero, with the pointer-controlled studio light from [Meng To’s Dark Souls Holo Card](https://threeui.com/hero/dark-souls-holo-card). The local demo runs Three.js r187, WebGL 2 and a custom GLSL shader. Select **Depth**, **Normals** or **Roughness** to inspect the inputs under the hand.
 
 ## Prepare the surface
 

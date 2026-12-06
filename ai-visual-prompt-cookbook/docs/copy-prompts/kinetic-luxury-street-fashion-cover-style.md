@@ -1,6 +1,5 @@
 # Kinetic Luxury Street Fashion Cover Style
 
-![Kinetic Luxury Street Fashion Cover Style preview](../../styles/kinetic-luxury-street-fashion-cover-style/preview-16x9.jpg)
 
 A premium street-fashion magazine cover style built from side-profile walking photography, horizontal motion-blurred architecture, one dominant luxury garment, wind-shaped hair, restrained urban neutrals, and oversized wide-spaced serif cover typography. It preserves the kinetic editorial grammar of the reference while changing the model identity, wardrobe, prop, headline, and story details.
 

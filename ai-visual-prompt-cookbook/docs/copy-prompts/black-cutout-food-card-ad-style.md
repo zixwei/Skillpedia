@@ -1,6 +1,5 @@
 # Black Cutout Food Card Ad
 
-![Black Cutout Food Card Ad preview](../../styles/black-cutout-food-card-ad-style/preview-16x9.jpg)
 
 A black-background food promotion style built around one irregular cream paper card, oversized hand-brushed Chinese lettering, clipped food photography, small price medallions, warm red/yellow accents, and a handmade street-snack print texture.
 

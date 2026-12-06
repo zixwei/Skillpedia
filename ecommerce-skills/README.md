@@ -33,9 +33,9 @@
 #### [flat-lay](skills/flat-lay/SKILL.md) — 服装图一键上身试穿
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/flat-lay/garment-flatlay.jpg" alt="输入 · 服装平铺图 800×800" height="168"><br><sub>输入 · 服装平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/flat-lay/pose-reference.jpg" alt="输入 · 姿势参考图 768×1024" height="168"><br><sub>输入 · 姿势参考图 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/flat-lay/example-output.jpg" alt="输出 · 1024×1536 · 60 credits" height="168"><br><sub>输出 · 1024×1536 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 服装平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 姿势参考图 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1536 · 60 credits</sub></td>
 </tr></table>
 
 麻花织法、菱形提花、落肩版型、袖口罗纹与右袖织标均被保留；姿势、景别、光线与浅灰背景照抄参考图。
@@ -56,9 +56,9 @@ dlazy gpt-image-2 \
 #### [wear-everything](skills/wear-everything/SKILL.md) — 鞋包配饰真人穿戴
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/wear-everything/product-sunglasses.jpg" alt="输入 · 玳瑁色方框墨镜 768×1024" height="168"><br><sub>输入 · 玳瑁色方框墨镜 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/wear-everything/model-reference.jpg" alt="输入 · 夜景街拍参考图 768×1024" height="168"><br><sub>输入 · 夜景街拍参考图 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/wear-everything/example-output.jpg" alt="输出 · 1024×1536" height="168"><br><sub>输出 · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 玳瑁色方框墨镜 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 夜景街拍参考图 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1536</sub></td>
 </tr></table>
 
 墨镜按正确的鼻梁/耳挂关系落位，镜框玳瑁纹理与镜片色保留；模特五官、围巾千鸟格、夜景街道与色调保持原样。
@@ -79,10 +79,10 @@ dlazy gpt-image-2 \
 #### [image-fusion](skills/image-fusion/SKILL.md) — 多单品自由搭配融图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-sweater.jpg" alt="输入 1 · 麻花针织毛衣" height="168"><br><sub>输入 1 · 麻花针织毛衣</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-hat.jpg" alt="输入 2 · 编织渔夫帽" height="168"><br><sub>输入 2 · 编织渔夫帽</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/item-necklace.jpg" alt="输入 3 · 珍珠项链" height="168"><br><sub>输入 3 · 珍珠项链</sub></td>
-<td align="center" valign="bottom"><img src="docs/image-fusion/example-output.jpg" alt="输出 · 3:4 / 2K · 5 credits" height="168"><br><sub>输出 · 3:4 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 1 · 麻花针织毛衣</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 2 · 编织渔夫帽</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 3 · 珍珠项链</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 3:4 / 2K · 5 credits</sub></td>
 </tr></table>
 
 三件单品同时到位，毛衣的麻花织法、渔夫帽的编织配色与项链的珠径都被保留；未提供的下装与鞋按 prompt 指定补齐。
@@ -105,8 +105,8 @@ dlazy seedream-5.0 \
 #### [one-shot](skills/one-shot/SKILL.md) — 换模特 / 换背景
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/one-shot/source-model.jpg" alt="输入 · 原模特图 768×1024" height="168"><br><sub>输入 · 原模特图 768×1024</sub></td>
-<td align="center" valign="bottom"><img src="docs/one-shot/example-output.jpg" alt="输出 · 1024×1536" height="168"><br><sub>输出 · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 原模特图 768×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1536</sub></td>
 </tr></table>
 
 灰色落肩短袖的颜色、版型、胸前 logo 与下摆弧线保持不变；模特换成另一位男青年，棚拍灰墙换成树影斑驳的街景，姿势与景别沿用原图。
@@ -127,10 +127,10 @@ dlazy gpt-image-2 \
 #### [fission-pattern](skills/fission-pattern/SKILL.md) — 一张图裂变完整套图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/product-watch.jpg" alt="输入 · 商品图" height="168"><br><sub>输入 · 商品图</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-1.jpg" alt="输出 1 · 正面主图" height="168"><br><sub>输出 1 · 正面主图</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-2.jpg" alt="输出 2 · 场景使用图" height="168"><br><sub>输出 2 · 场景使用图</sub></td>
-<td align="center" valign="bottom"><img src="docs/fission-pattern/example-output-3.jpg" alt="输出 3 · 细节微距图" height="168"><br><sub>输出 3 · 细节微距图</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 商品图</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 1 · 正面主图</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 2 · 场景使用图</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 3 · 细节微距图</sub></td>
 </tr></table>
 
 三张的商品保真段逐字相同，只有镜位段在变——蓝图纸冷调侧光 / 咖啡桌暖色窗光 / 表盘微距硬光勾边。下面是套图第 2 张的命令。
@@ -151,8 +151,8 @@ dlazy gpt-image-2 \
 #### [item-detail](skills/item-detail/SKILL.md) — 一键生成全套详情图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-detail/product-flatlay.jpg" alt="输入 · 商品平铺图 800×800" height="168"><br><sub>输入 · 商品平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-detail/example-output.jpg" alt="输出 · 3:4 / 2K · 5 credits" height="168"><br><sub>输出 · 3:4 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 商品平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 3:4 / 2K · 5 credits</sub></td>
 </tr></table>
 
 模特上身图占左侧，毛衣的军绿色、麻花与菱形提花保留；右上标题「粗棒麻花 复古落肩」与副标题字形正确、层级分明；底部三个线描图标配「亲肤不扎」「不易变形」「机洗不缩」，米灰底暖调，排版对齐。
@@ -174,7 +174,7 @@ dlazy seedream-5.0-pro \
 #### [creative-scene](skills/creative-scene/SKILL.md) — 创意生图 + 改模特/姿势/搭配模板
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/creative-scene/example-output.jpg" alt="输出 · 3:4 / 2K · 18 credits" height="168"><br><sub>输出 · 3:4 / 2K · 18 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 3:4 / 2K · 18 credits</sub></td>
 </tr></table>
 
 不需要输入素材，只有一句描述。人物、穿着、法式咖啡馆场景、三分之三正面半身景别与暖白影调全部按描述落位——五个槽位（人物 / 穿着 / 场景 / 视角景别 / 氛围影调）各管一段。这张图可以直接作为后续定向修改的输入。
@@ -196,10 +196,10 @@ dlazy banana-pro \
 #### [batch-image](skills/batch-image/SKILL.md) — 多商品批量生图流水线
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/batch-image/sku-a-sweater.jpg" alt="输入 · SKU001 毛衣" height="168"><br><sub>输入 · SKU001 毛衣</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/sku-b-shoes.jpg" alt="输入 · SKU002 德比鞋" height="168"><br><sub>输入 · SKU002 德比鞋</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/example-output-a-sweater.jpg" alt="输出 · 1:1 / 2K · 5 credits" height="168"><br><sub>输出 · 1:1 / 2K · 5 credits</sub></td>
-<td align="center" valign="bottom"><img src="docs/batch-image/example-output-b-shoes.jpg" alt="输出 · 1:1 / 2K · 5 credits" height="168"><br><sub>输出 · 1:1 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · SKU001 毛衣</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · SKU002 德比鞋</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1:1 / 2K · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1:1 / 2K · 5 credits</sub></td>
 </tr></table>
 
 两张的背景色、光位、视角与投影方向一致——因为规范段逐字相同；商品各自保真。100 个 SKU 就是这个循环跑 100 次，总价约 500 credits。
@@ -225,7 +225,7 @@ done
 #### [detect-task](skills/detect-task/SKILL.md) — 投前检测（AI 图质检）
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/detect-task/candidate.jpg" alt="输入 · 待检图（flat-lay 的输出）" height="168"><br><sub>输入 · 待检图（flat-lay 的输出）</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 待检图（flat-lay 的输出）</sub></td>
 </tr></table>
 
 输出是报告不是图，3 credits，[完整报告在这里](docs/detect-task/example-report.md)。摘要：
@@ -264,8 +264,8 @@ dlazy claude-sonnet-5 \
 #### [to-3d](skills/to-3d/SKILL.md) — 平铺图转 3D 立体图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/to-3d/garment-flatlay.jpg" alt="输入 · 平铺图 800×800" height="168"><br><sub>输入 · 平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/to-3d/example-output.jpg" alt="输出 · 1024×1024" height="168"><br><sub>输出 · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024</sub></td>
 </tr></table>
 
 肩胸被撑起、袖子自然弯曲、领口露出内里罗纹与背面内衬、下摆有自重投影；织法、军绿色、罗纹结构与右袖织标保持不变，画面里没有出现人台或人体。
@@ -286,8 +286,8 @@ dlazy gpt-image-2 \
 #### [clothing-extraction](skills/clothing-extraction/SKILL.md) — 从任意图提取商品平铺图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-extraction/source-photo.jpg" alt="输入 · 真人街拍图 480×640" height="168"><br><sub>输入 · 真人街拍图 480×640</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-extraction/example-output.jpg" alt="输出 · 1024×1024" height="168"><br><sub>输出 · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 真人街拍图 480×640</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024</sub></td>
 </tr></table>
 
 模特、项链、托特包、高跟鞋与喷泉背景全部清除，只留连衣裙；摊平居中、左右对称，立领罗纹、袖窿形状、腰线接缝与裙长按原图还原，浅灰针织纹理保留。
@@ -308,9 +308,9 @@ dlazy gpt-image-2 \
 #### [fabric-on-body](skills/fabric-on-body/SKILL.md) — 一键替换服装面料
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/style-sheet.jpg" alt="输入 · 服装版式图 800×800" height="168"><br><sub>输入 · 服装版式图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/fabric-swatch.jpg" alt="输入 · 象牙白真丝缎面小样" height="168"><br><sub>输入 · 象牙白真丝缎面小样</sub></td>
-<td align="center" valign="bottom"><img src="docs/fabric-on-body/example-output.jpg" alt="输出 · 1024×1024" height="168"><br><sub>输出 · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 服装版式图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 象牙白真丝缎面小样</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024</sub></td>
 </tr></table>
 
 落肩剪裁、身长袖长、罗纹领口袖口下摆的结构与平铺角度都与版式图一致；材质从粗针织变成象牙白真丝缎面，褶皱上出现高光、垂坠变得柔顺。
@@ -331,8 +331,8 @@ dlazy gpt-image-2 \
 #### [clothing-detail](skills/clothing-detail/SKILL.md) — 服装细节放大图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-detail/garment-flatlay.jpg" alt="输入 · 服装平铺图 800×800" height="168"><br><sub>输入 · 服装平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-detail/example-output.jpg" alt="输出 · 1024×1024 · 60 credits" height="168"><br><sub>输出 · 1024×1024 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 服装平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024 · 60 credits</sub></td>
 </tr></table>
 
 领口罗纹与麻花 panel 的交接、每根纱线的捻向、羊毛纤维的绒毛感都被解析出来，侧光让菱形提花的凹凸立体可见，远端落入柔和虚化。
@@ -353,9 +353,9 @@ dlazy gpt-image-2 \
 #### [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) — 相同穿搭改模特场景姿势
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/source-outfit.jpg" alt="输入 · 原穿搭图" height="168"><br><sub>输入 · 原穿搭图</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/scene-reference.jpg" alt="输入 · 场景/模特参考图" height="168"><br><sub>输入 · 场景/模特参考图</sub></td>
-<td align="center" valign="bottom"><img src="docs/clothing-grass-planting/example-output.jpg" alt="输出 · 1024×1536" height="168"><br><sub>输出 · 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 原穿搭图</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 场景/模特参考图</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1536</sub></td>
 </tr></table>
 
 连衣裙的浅灰针织纹理、立领、腰线与裙长，珍珠项链的珠径，托特包的米白/棕拼色全部保留；模特、抚发姿势、咖啡馆街景、树影暖光与浅景深照抄参考图。
@@ -376,8 +376,8 @@ dlazy gpt-image-2 \
 #### [item-selling-point](skills/item-selling-point/SKILL.md) — 商品图生成电商主图
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-selling-point/product-shoes.jpg" alt="输入 · 商品图 800×800" height="168"><br><sub>输入 · 商品图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-selling-point/example-output.jpg" alt="输出 · 1:1 / 2048×2048 · 5 credits" height="168"><br><sub>输出 · 1:1 / 2048×2048 · 5 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 商品图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1:1 / 2048×2048 · 5 credits</sub></td>
 </tr></table>
 
 鞋的鳄鱼纹压花、雕花孔、鞋带与厚齿底保持一致，去底后居中偏左带柔和投影；右侧主标题「真皮软底 通勤久站不累」与两行小字卖点字形正确、层级分明；左上红色圆形角标「满300减30」。
@@ -397,8 +397,8 @@ dlazy seedream-5.0-pro \
 #### [item-change-background](skills/item-change-background/SKILL.md) — 商品换背景
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-change-background/product-shoes.jpg" alt="输入 · 白底商品图 800×800" height="168"><br><sub>输入 · 白底商品图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-change-background/example-output.jpg" alt="输出 · 1024×1024" height="168"><br><sub>输出 · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 白底商品图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024</sub></td>
 </tr></table>
 
 鞋的鳄鱼纹压花、雕花孔、白色沿条明线与厚齿底保持不变；背景换成窗边旧木板 + 枫叶，午后侧光在鞋头形成高光，每只鞋下都有接地投影，木纹的暖色被亮面皮革轻微反射。
@@ -419,8 +419,8 @@ dlazy gpt-image-2 \
 #### [remove-watermark](skills/remove-watermark/SKILL.md) — 去水印去文字
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/remove-watermark/source-watermarked.jpg" alt="输入 · 带边框/文案/角标的促销图" height="168"><br><sub>输入 · 带边框/文案/角标的促销图</sub></td>
-<td align="center" valign="bottom"><img src="docs/remove-watermark/example-output.jpg" alt="输出 · 1024×1024" height="168"><br><sub>输出 · 1024×1024</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 带边框/文案/角标的促销图</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024</sub></td>
 </tr></table>
 
 红金边框、标题、活动时间、价格气泡、满减券条与角标全部清除，墙面、床头、地板与四件套接续自然，无字形残影；卧室、床品配色、台灯与墙上装饰画保留。
@@ -443,9 +443,9 @@ dlazy gpt-image-2 \
 #### [material-enhancement](skills/material-enhancement/SKILL.md) — 材质质感增强
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/source-image.jpg" alt="输入 · 待增强上身图 1024×1536" height="168"><br><sub>输入 · 待增强上身图 1024×1536</sub></td>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/hires-product.jpg" alt="输入 · 高清平铺图 800×800" height="168"><br><sub>输入 · 高清平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/material-enhancement/example-output.jpg" alt="输出 · 1024×1536 · 60 credits" height="168"><br><sub>输出 · 1024×1536 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 待增强上身图 1024×1536</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 高清平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1536 · 60 credits</sub></td>
 </tr></table>
 
 麻花辫的立体起伏、菱形提花的凹凸、羊毛的绒毛感与褶皱处的暗部层次被重建；模特五官、发型、手部、姿势、棕色长裤、灰墙背景与整体色调保持不变，毛衣轮廓与军绿色未偏移。
@@ -466,8 +466,8 @@ dlazy gpt-image-2 \
 #### [item-repair](skills/item-repair/SKILL.md) — 商品精修 / 去褶皱
 
 <table><tr>
-<td align="center" valign="bottom"><img src="docs/item-repair/source-flatlay.jpg" alt="输入 · 带褶皱的平铺图 800×800" height="168"><br><sub>输入 · 带褶皱的平铺图 800×800</sub></td>
-<td align="center" valign="bottom"><img src="docs/item-repair/example-output.jpg" alt="输出 · 1024×1024 · 60 credits" height="168"><br><sub>输出 · 1024×1024 · 60 credits</sub></td>
+<td align="center" valign="bottom"><br><sub>输入 · 带褶皱的平铺图 800×800</sub></td>
+<td align="center" valign="bottom"><br><sub>输出 · 1024×1024 · 60 credits</sub></td>
 </tr></table>
 
 随机褶皱被压平、肩线方正、两只袖子长度与角度对齐、下摆罗纹平整、光照均匀无高光斑；织法、军绿色、罗纹结构与右袖织标保留且比原图更清晰，背景提纯为白底带柔和接地投影。

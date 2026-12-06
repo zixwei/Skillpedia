@@ -27,7 +27,7 @@ existing resource directory.
 
 ## Read registered skills
 
-[`skill-index.json`](skill-index.json) maps 90 stable skill IDs to their canonical
+`skill-index.json` maps 90 stable skill IDs to their canonical
 paths and backend scopes. Install the optional `skills` extra for these commands:
 
 ```bash
@@ -105,7 +105,7 @@ completion contracts; their shared repository name does not make a tested stack.
 
 | Need | Existing entry | Retained evidence | Completion / applicability boundary |
 | --- | --- | --- | --- |
-| Inductor guards, capture shapes, replay addresses or live outputs | [Compiler dependency card](records/pytorch.cuda.compiler.cudagraph_shapes_and_lifetimes.json) | Technical documents at `f15b476814ebc5eade36fb40512e379ebf79dd60`, accessed 2026-10-15; upstream-reported, imported/unverified | Compile/recompile guards, graph recording/replay and output lifetime are independent constraints; this is CUDA/compiler guidance |
+| Inductor guards, capture shapes, replay addresses or live outputs | Compiler dependency card | Technical documents at `f15b476814ebc5eade36fb40512e379ebf79dd60`, accessed 2026-10-15; upstream-reported, imported/unverified | Compile/recompile guards, graph recording/replay and output lifetime are independent constraints; this is CUDA/compiler guidance |
 | Training-visible save pauses, snapshot buffers and cleanup | [DCP async-save procedure](systems/frameworks/pytorch/dcp-async-save-performance/SKILL.md) and [source ledger](systems/frameworks/pytorch/dcp-async-save-performance/references/sources.md) | Implementation at `7d239835e773c91689eb298692097f4a3340491f`, inspected 2026-10-15; candidate / empirical validation `not_run` | Preserve caller capture, staging, upload, cached-buffer reuse and caller-owned cleanup boundaries; writer completion is separate from backend durability and distributed recovery |
 | Tutorial examples and API/version differences | [DCP documentation/implementation reconciliation](systems/frameworks/pytorch/dcp-async-save-performance/references/sources.md#documentation-matched-against-implementation) | Live async recipe retrieved 2026-10-15, with its own retained HTML hash and page metadata | The recipe's 2.4+ / 2.9+ labels do not identify the inspected main commit or establish a matching wheel; source notices and recipe attribution remain in the ledger |
 
@@ -130,7 +130,7 @@ retains the longer **prefix** `f33e0e5fd55b`. An original inspection date for
 that methodology extraction is not individually recorded. These are partial
 source identities, not a verified common runtime version.
 
-The separate [PD/KV-transfer peer card](records/tensorrt_llm.cuda.llm.prefill_decode_disaggregation.json)
+The separate PD/KV-transfer peer card
 records `c9b18eefa731dc59b0091bdfff6d890aa9d1e98e`, accessed 2026-10-15.
 Its upstream-reported technique remains imported/unverified. The methods below
 remain candidate / empirical validation `not_run`, with their other sources
@@ -143,7 +143,7 @@ guidance; it establishes no cross-pin implementation compatibility.
 | Accelerator | [Kernel verification](playbooks/optimization/kernel-writing-guide/SKILL.md#workflow-verify-before-benchmark) | A kernel change still needs reference parity over target shapes/dtypes and critical-path profiling | Kernel correctness does not establish reduced prefill/decode interference or end-to-end PD benefit |
 | RAM / Host | [Serving-trace prerequisites](systems/platforms/cuda/host-overhead-profiling/SKILL.md#prerequisites) and [confirmed host bottleneck](systems/platforms/host/host-overhead-optimization/SKILL.md#confirming-the-bottleneck) | Establish exposed host work from serving traces before attributing a PD regression to CPU preparation | A line profiler locates CPU time; it does not establish that CPU is limiting or measure the KV interconnect |
 | SSD / Storage | [Startup accounting](playbooks/optimization/weight-loading-optimization/SKILL.md#2-account-startup-fixed-overhead-separately) | Loading/warmup is once per process; request KV delivery needs its own per-request bytes and timing | Do not combine those denominators; disk-loading mechanics retain their separately attributed sources |
-| Communication / Network | [Disaggregation peer card](records/tensorrt_llm.cuda.llm.prefill_decode_disaggregation.json) | Consider PD with measured prefill/decode interference, compatible KV layouts and qualified NVIDIA GPU transport; include transfer, layout-conversion and queue costs, and verify backpressure, cancellation and failed-worker recovery | Host/device loading overlap and local H2D do not establish this interconnect path; diffusion-stage splitting does not inherit the autoregressive PD cost model |
+| Communication / Network | Disaggregation peer card | Consider PD with measured prefill/decode interference, compatible KV layouts and qualified NVIDIA GPU transport; include transfer, layout-conversion and queue costs, and verify backpressure, cancellation and failed-worker recovery | Host/device loading overlap and local H2D do not establish this interconnect path; diffusion-stage splitting does not inherit the autoregressive PD cost model |
 | OS / System | [Placement discipline](systems/platforms/host/os-process-placement/SKILL.md#1-cpu-affinity-check-then-pin-then-keep-constant) | Record and control affinity, environment and device contention across matched pool comparisons | Placement methodology controls an experiment; it does not implement PD routing or OS-priority scheduling |
 
 ## vLLM version and responsibility routing
@@ -221,7 +221,7 @@ and regenerate abstracts with `tools/build_skill_index.py`.
 
 For engine knowledge, update the procedure and catalog abstract together and
 retain source revisions and licenses in the
-[source manifest](workflows/research/inference-engine-research/references/source-manifest.json).
+source manifest.
 Source snapshots are research provenance, not campaign defaults. Check local
 links, dependencies, catalog reads and noneditable installed-package access;
 retain `locally_verified=false` until a separate qualified campaign exists.
@@ -269,7 +269,7 @@ not establish cross-pin/backend compatibility or new Network coverage.
 The CUDA-owned [reason-hopper-kernels](systems/platforms/cuda/reason-hopper-kernels/SKILL.md)
 candidate distills the pinned KDA → KernelWiki lineage into TMA/mbarrier/WGMMA
 lifetime reasoning, register/pipeline/layout/software-scheduling tradeoffs and
-selected FP8 GEMM contracts. Its [coverage inventory](systems/platforms/cuda/reason-hopper-kernels/references/source-inventory.json)
+selected FP8 GEMM contracts. Its coverage inventory
 separates mined mechanisms, unmined source headers and Blackwell-only recipes;
 [source/license qualifications](systems/platforms/cuda/reason-hopper-kernels/references/sources.md)
 retain contradictions and distribution discrepancies. GPU execution and efficacy

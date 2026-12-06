@@ -2,7 +2,7 @@
 
 Status: source-derived candidate. Use this reference when changing aligned reads,
 cache-slot placement or overlapped routed-expert loading. The
-[source record](deepseek-expert-cache-source.json) fixes the repository revision,
+source record fixes the repository revision,
 inspected regions, file hashes, rights and exclusions. It describes checks to
 perform on an authorized target; it supplies no loader implementation or measured
 gain.

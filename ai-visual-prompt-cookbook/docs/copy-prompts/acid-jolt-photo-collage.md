@@ -1,6 +1,5 @@
 # Acid Jolt Portrait Collage
 
-![Acid Jolt Portrait Collage preview](../../styles/acid-jolt-photo-collage/preview-16x9.jpg)
 
 A punchy portrait-poster system mixing warm, low-fi close-up photography, blunt photo-fragment inserts, massive lemon-yellow rounded lettering, and loose marker signals against dark, quiet fields.
 

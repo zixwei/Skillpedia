@@ -1,6 +1,5 @@
 # Playful Marker Grounding Poster Style
 
-![Playful Marker Grounding Poster Style preview](../../styles/playful-marker-grounding-poster-style/preview-16x9.jpg)
 
 A naive hand-drawn poster style built from cream paper margins, loose marker-scribble color blocks, thick uneven keylines, oversized casual lettering, and simple mascot-like figures arranged with clear public-service poster hierarchy.
 

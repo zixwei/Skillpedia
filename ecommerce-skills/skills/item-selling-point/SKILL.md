@@ -15,7 +15,6 @@ description: 商品图生成带文案排版的转化主图。商品图 + 卖点 
 
 | 输入：商品图 |
 | --- |
-| <img src="../../docs/item-selling-point/product-shoes.jpg" width="280"> |
 | `product-shoes.jpg` — 黑色鳄鱼纹亮面皮革布洛克德比鞋，白底，800×800 |
 
 实际执行的命令：
@@ -29,7 +28,6 @@ dlazy seedream-5.0-pro \
 
 **输出**
 
-<img src="../../docs/item-selling-point/example-output.jpg" width="320">
 
 `example-output.jpg` — 1:1 / 2048×2048，5 credits。鞋的鳄鱼纹压花、雕花孔、鞋带与厚齿底保持一致，去底后居中偏左带柔和投影；右侧主标题「真皮软底 通勤久站不累」与两行小字卖点字形正确、层级分明；左上红色圆形角标「满300减30」；深灰渐变背景。
 

@@ -1,6 +1,5 @@
 # Kinetic Editorial Photo Collage
 
-![Kinetic Editorial Photo Collage preview](../../styles/kinetic-editorial-photo-collage-style/preview-16x9.jpg)
 
 A high-energy action-poster system built from staggered photographic tiles on white space, a cutout motion subject, bold black condensed type, loose ink speed marks, and sparse line-art urban scaffolding.
 

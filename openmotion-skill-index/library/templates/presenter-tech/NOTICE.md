@@ -8,4 +8,4 @@ The template code and grain texture are MIT-licensed; the full copyright and lic
 
 OpenMotion adds the local catalog entry, Motion Design description, adaptation instructions and verification record. This packaging does not assert original authorship of the upstream template or an endorsement by its authors.
 
-The README animation is an excerpt of the published template demonstration, with source details in the [media manifest](../../../docs/readme/people/manifest.json). It is not the new local smoke-test video. Demo people, voices, private galleries, music and paid-service credentials are not included in the template archive. Users supply their own material for a new film.
+The README animation is an excerpt of the published template demonstration, with source details in the media manifest. It is not the new local smoke-test video. Demo people, voices, private galleries, music and paid-service credentials are not included in the template archive. Users supply their own material for a new film.

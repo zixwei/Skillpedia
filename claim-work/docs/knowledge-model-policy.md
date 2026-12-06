@@ -1,7 +1,7 @@
 # Knowledge contribution admission
 
 This implements [issue #50](https://github.com/InferMatrixLab/InferRSI/issues/50).
-Executable rules live in [the policy configuration](../.github/knowledge-model-policy.json).
+Executable rules live in the policy configuration.
 The stable commit-status context is **`knowledge-model-policy`**.
 
 ## Rollout and scope

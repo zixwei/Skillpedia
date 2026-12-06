@@ -1,6 +1,5 @@
 # Ink Body Manifesto
 
-![Ink Body Manifesto preview](../../styles/ink-body-manifesto/preview-16x9.jpg)
 
 Realistic figures on pale gray-white ground, their torsos constructed from irregular black handwriting, with a compact heavy black headline and sparse red handwritten marks.
 

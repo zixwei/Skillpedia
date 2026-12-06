@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   Рабочее пространство ИИ с открытым исходным кодом и Skills для авторов
@@ -27,7 +26,6 @@
 
 </div>
 
-![Рабочее пространство Agent в OpenCreator](../images/opencreator-home-en.png)
 
 ## Обзор проекта
 
@@ -72,7 +70,6 @@ Web — единственная реализация фронтенда. Deskto
 
 Откройте Dashboard, чтобы переводить или загружать видео, генерировать обложки или изображения, создавать озвучивание с помощью Умного озвучивания или генерировать видео с Seedance.
 
-![Панель творческих инструментов OpenCreator](../images/product/opencreator-dashboard-en.png)
 
 > Новые творческие инструменты добавляются постоянно.
 
@@ -118,7 +115,6 @@ Web — единственная реализация фронтенда. Deskto
 
 Откройте шаблон, чтобы увидеть пример результата, промпт, настройки, теги, автора и первоисточник. Выберите **Использовать шаблон**, чтобы сразу начать работу, а затем измените входные данные под свою задачу.
 
-![Страница шаблона для изображений с примером результата, настройками и промптом](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -172,16 +168,16 @@ OpenCreator поддерживает локальные Skills Codex, опред
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -191,10 +187,10 @@ OpenCreator поддерживает локальные Skills Codex, опред
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -202,9 +198,9 @@ OpenCreator поддерживает локальные Skills Codex, опред
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -212,8 +208,8 @@ OpenCreator поддерживает локальные Skills Codex, опред
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -231,7 +227,6 @@ OpenCreator поддерживает локальные Skills Codex, опред
 
 Проект создал приведенный ниже файл субтитров из локального видео продолжительностью 46 минут за один запуск, без ручной корректировки. Опубликованный результат полностью покрывает видео, не содержит пересекающихся строк и отличается естественной сегментацией и высоким качеством перевода.
 
-![Пример выравнивания субтитров в OpenCreator](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -265,7 +260,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Встроенный редактор субтитров позволяет редактировать исходный и переведенный текст рядом, синхронно просматривать видео, работать с формой волны и временной шкалой, связанными с воспроизведением, а также настраивать стили субтитров.
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### Скачивание видео
 
@@ -275,38 +269,34 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 Доступность зависит от видео и региона; некоторым источникам могут потребоваться cookie платформы. OpenCreator не импортирует cookie браузера автоматически.
 
-![Выбор формата в загрузчике видео OpenCreator](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### Генерация видео
 
 Создавайте видео с помощью ИИ по текстовому запросу или референсному изображению с Seedance. Настройте модель, соотношение сторон, разрешение и длительность, а затем просматривайте, повторно генерируйте или скачивайте каждую версию из рабочего пространства проекта.
 
-![Генерация видео в OpenCreator с Seedance](../images/examples/video-generation-seedance-en.png)
 
 ### Анимация стикменов
 
 OpenCreator разработал эту коллекцию оригинальных персонажей совместно с художником [Harbor Hsia](https://www.behance.net/xiaheyuan1), автором проекта [Stickman на Behance](https://www.behance.net/gallery/254715463/Stickman). Встроенные персонажи сохраняют свои образы на протяжении создания анимации.
 
-![Персонажи-стикмены OpenCreator, разработанные совместно с художниками](../images/examples/stick-figure-characters.webp)
 
 Превратите текст или контент YouTube в анимацию с проверкой сценария, озвучиванием, настройкой времени, раскадровкой, субтитрами, рендерингом и скачиваемым видео.
 
-![Пример кадра анимации стикменов в OpenCreator](../images/examples/stick-figure-animation-frame.jpg)
 
 ## Быстрый старт
 
@@ -316,7 +306,6 @@ OpenCreator разработал эту коллекцию оригинальн�
 
 При первом запуске Desktop запускает локальный Runtime, подготавливает проект по умолчанию и проверяет локальную конфигурацию Codex. Если найдены пригодные для работы данные входа или API-ключ и настройки модели, выберите **Использовать локальный Codex и продолжить**. В том же мастере запуска можно настроить другого поставщика моделей.
 
-![Настройка поставщика моделей при первом запуске OpenCreator Desktop](../images/product/opencreator-codex-setup.png)
 
 После настройки введите запрос, чтобы начать задачу. При возникновении проблем см. [руководство пользователя](../opencreator-user-guide-and-troubleshooting.md).
 
@@ -481,7 +470,6 @@ OpenCreator/
 
 Откройте **Настройки → Сервисы ИИ**, чтобы настроить поставщиков моделей, распознавания речи, аудио и изображений, используемых текущими рабочими пространствами. При подготовке будущих творческих инструментов могут появляться дополнительные категории сервисов. В каждой категории отображаются только поля, необходимые выбранному поставщику: Base URL, API Key, модель, прокси или специальные учетные данные.
 
-![Настройка API-ключей сервисов ИИ в OpenCreator](../images/product/opencreator-ai-services-en.png)
 
 Учетные данные сохраняются через системное хранилище учетных данных локального Runtime и никогда не должны попадать в репозиторий. Некоторым локальным или системным поставщикам, например Edge TTS, API Key не требуется.
 
@@ -489,7 +477,6 @@ OpenCreator/
 
 Откройте **Настройки → Сторонние компоненты**, чтобы просмотреть используемую версию yt-dlp nightly, встроенную в OpenCreator версию, ее источник и последний доступный выпуск. OpenCreator проверяет обновления каждые семь дней, но никогда не устанавливает их автоматически. Обновление запускается только явным действием пользователя, а текущая рабочая версия остается доступной, если загрузка, проверка или установка завершится с ошибкой.
 
-![Настройки сторонних компонентов OpenCreator](../images/product/opencreator-third-party-components-en.png)
 ### Переменные окружения Runtime
 
 Большинству пользователей переменные окружения не нужны. Используйте их, если требуется изолировать данные, указать определенный исполняемый файл Codex или задать собственный каталог управляемых проектов:
@@ -575,7 +562,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <p>Пользователи GitHub как минимум из <strong>109 стран и регионов</strong> поставили OpenCreator звезду.</p>
 
-<img src="../images/star-coverage-map.svg" alt="Карта мира с отмеченными странами и регионами пользователей GitHub, поставивших звезду OpenCreator" width="760" />
 
 ### Команда
 
@@ -583,10 +569,10 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />Код и исправление ошибок</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Дизайн и материалы</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills и документация</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Корпоративное развертывание</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />Код и исправление ошибок</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />Дизайн и материалы</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills и документация</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />Корпоративное развертывание</td>
   </tr>
 </table>
 
@@ -595,29 +581,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 Спасибо всем, кто участвовал в проекте кодом, документацией, отзывами, сообщениями о проблемах, Skills, дизайном и идеями.
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### Участие в разработке
@@ -628,7 +591,7 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 | --- | --- | --- | --- |
 | Код | Исправления, творческие сценарии, общие функции | Ограниченное изменение, демонстрация или воспроизведение, тесты | [Issue][contribute-issue] → [PR][contribute-pr]; `apps/web/` или `apps/daemon/` |
 | Skills | Повторно используемые процессы Agent | `SKILL.md`, требования и примеры | [Issue][contribute-issue] → [PR][contribute-pr] в `skills/` |
-| Шаблоны для творчества | Шаблоны для изображений, видео или обложек | `template.json`, обложка и примеры, промпт, настройки, авторство и права использования | [PR][contribute-pr] в [`template/`](../../template/); новые форматы обсудите в [Issue][contribute-issue] |
+| Шаблоны для творчества | Шаблоны для изображений, видео или обложек | `template.json`, обложка и примеры, промпт, настройки, авторство и права использования | [PR][contribute-pr] в `template/`; новые форматы обсудите в [Issue][contribute-issue] |
 | Иллюстрации и дизайн | Оригинальные иллюстрации, значки или интерфейсы | Предпросмотр, редактируемые исходники и лицензия | [Issue][contribute-issue] → [PR][contribute-pr] в согласованный каталог |
 | Интеграции сторонних сервисов | Поддержка ИИ- или медиасервисов | Сценарий, настройка, обработка ошибок, защита данных доступа и тесты | [Issue][contribute-issue] → [PR][contribute-pr] в модули Web / Daemon |
 

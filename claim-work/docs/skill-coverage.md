@@ -20,7 +20,7 @@ matrix: every field is copied from an owner that already maintains it.
 
 | Field | Owner of the fact |
 |---|---|
-| Skill id, canonical path, backend | [`skill-index.json`](../src/inferrsi/knowledge/data/skill_library/skill-index.json) |
+| Skill id, canonical path, backend | `skill-index.json` |
 | Declared task, status, validation state, provenance readsets | the skill's `SKILL.md` frontmatter |
 | Declared applicability conditions, workflow input/output/failure/refusal | `applicability` in the same frontmatter; descriptive, not evidential |
 | Resource layer, lifecycle stage | [SearchSpace Matrix](searchspace-matrix.md) |

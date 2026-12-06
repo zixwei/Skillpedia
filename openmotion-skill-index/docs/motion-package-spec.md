@@ -89,7 +89,7 @@ Frame-based timing MUST declare frame rate; seconds MUST be labeled. Preserve so
 
 ## 5. Manifest
 
-The machine-readable contract is [schema.json](../packages/motion-package/schema.json), using JSON Schema 2020-12. `specVersion` versions this package contract; `version` versions the author's content. They are independent of DESIGN.md's version, dependency versions and the OpenMotion application version.
+The machine-readable contract is schema.json, using JSON Schema 2020-12. `specVersion` versions this package contract; `version` versions the author's content. They are independent of DESIGN.md's version, dependency versions and the OpenMotion application version.
 
 | Field | Requirement and meaning |
 | --- | --- |
@@ -109,7 +109,7 @@ The machine-readable contract is [schema.json](../packages/motion-package/schema
 | `extensions` | Optional metadata with namespaced keys such as `org.example`. Unknown namespaces are preserved, not executed. |
 | `$schema` | Optional editor hint. The checker never fetches it. |
 
-See the [complete sample manifest](../packages/motion-package/examples/product-story/motion-package.json). The inventory roles distinguish source, assets, materials, scripts, presets, reference, preview, evidence and license files. A third-party file MUST carry its applicable license and bundled terms/notice; a provenance URL does not grant redistribution rights. Attribution and hashes MUST survive packing.
+See the complete sample manifest. The inventory roles distinguish source, assets, materials, scripts, presets, reference, preview, evidence and license files. A third-party file MUST carry its applicable license and bundled terms/notice; a provenance URL does not grant redistribution rights. Attribution and hashes MUST survive packing.
 
 Paths are relative POSIX file paths without traversal, empty segments, URL/query/fragment syntax, whitespace, Windows reserved names or platform-invalid characters. File and directory names MUST be unique after Unicode NFC normalization and lowercase comparison. Symlinks and non-regular files are excluded. A path MUST NOT identify the manifest itself. The explicit inventory is the portable payload: unlisted workspace files, credentials, outputs and caches are not copied. Hashes identify file bytes, not authenticity or an author's permission to use them.
 

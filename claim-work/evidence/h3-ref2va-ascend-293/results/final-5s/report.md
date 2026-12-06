@@ -10,7 +10,6 @@ Means are equally weighted trial means. SD is sample standard deviation, not a c
 | Warm request E2E / 5s request / C1 / 50 steps (s) | lower | 407.269 ± 15.5136 (n=2) | 108.12 ± 2.06525 (n=2) | +73.45% | repeated trials |
 | Sampled peak HBM / Whole server / per device (GiB) | lower | 25.085 ± 0 (n=2) | 25.8628 ± 0.229948 (n=2) | -3.10% | repeated trials |
 
-![Before and after](comparison.png)
 
 ## Input and provenance
 

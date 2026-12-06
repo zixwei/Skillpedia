@@ -8,7 +8,7 @@ Forms and surveys platform API for creating typeforms, retrieving responses, man
 |-------------|-----------|-------|
 | API | ✓ | Create, Responses, Webhooks APIs |
 | MCP | ✓ | Official server ([docs](https://www.typeform.com/developers/mcp/)), checked 2026-10-27 |
-| CLI | ✓ | [typeform.js](../../../scripts/clis/typeform.js) |
+| CLI | ✓ | typeform.js |
 | SDK | ✓ | JavaScript (@typeform/js-api-client), Embed SDK |
 
 ## Authentication

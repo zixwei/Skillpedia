@@ -12,7 +12,7 @@ Danke, dass du zu OpenCreator beitragen möchtest. OpenCreator ist ein Local-Fir
 |---|---|---|---|
 | einen Bug beheben oder einen Workflow verbessern möchtest | Code | `apps/web/`, `apps/daemon/` | ein fokussierter PR mit Tests |
 | einen wiederverwendbaren Agent-Workflow hinzufügen möchtest | einen **Skill** | [`skills/<dein-skill>/`](../../skills/) | ein Ordner mit `SKILL.md` und optionalen Referenzen → [Anleitung](./contributing/skills-contributing.md) |
-| ein wiederverwendbares Bild-, Video- oder Cover-Preset hinzufügen möchtest | ein **Creation-Template** | [`template/<module>/<id>/<version>/`](../../template/) | ein Ordner mit `template.json` und Assets → [Anleitung](./contributing/templates-contributing.md) |
+| ein wiederverwendbares Bild-, Video- oder Cover-Preset hinzufügen möchtest | ein **Creation-Template** | `template/<module>/<id>/<version>/` | ein Ordner mit `template.json` und Assets → [Anleitung](./contributing/templates-contributing.md) |
 | Illustrationen, Icons oder UI-Designs beisteuern möchtest | Design-Assets | vereinbarter Asset-Ort | ein PR mit Vorschauen, Quelldateien und Lizenz |
 | einen KI- oder Mediendienst anbinden möchtest | eine **Service-Integration** | relevantes Web- oder Daemon-Modul | ein PR mit Fehlerbehandlung, Credential-Sicherheit und Tests |
 | Dokumentation oder Übersetzungen verbessern möchtest | Docs | `README.md`, `docs/`, `docs/<locale>/README.md` | ein PR |

@@ -68,14 +68,14 @@ Take them through the normal entry point (the API), on free generation and on re
 | TTFT at the client | | |
 | Load time | | |
 | Hit rate in decode (share of picks served from VRAM) | | |
-| Share of token time spent on misses | | from a fit: [tools/fit_cost.py](../tools/fit_cost.py) |
+| Share of token time spent on misses | | from a fit: tools/fit_cost.py |
 
 ## Derived answers
 
 | Question | Answer | How |
 |---|---|---|
 | Does the model fit in VRAM at a quant you accept? | | sizes of the model vs VRAM minus KV, buffers and drafter |
-| Is routing skewed? | | [tools/route_sim.py](../tools/route_sim.py) on a router trace: static vs random at your budget |
+| Is routing skewed? | | tools/route_sim.py on a router trace: static vs random at your budget |
 | Which term of token time is larger: constant or misses? | | the fit from the current numbers |
 | What costs less per miss: a CPU expert, a PCIe copy? | | time 1 expert each way and 1 full layer |
 | What is the ceiling of the metric you are asked to raise? | | [01 Cost model](../playbook/01-cost-model.md), section on ceilings |

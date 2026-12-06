@@ -12,7 +12,7 @@ Merci de vouloir contribuer à OpenCreator. OpenCreator est un espace de travail
 |---|---|---|---|
 | Corriger un bug ou améliorer un flux de travail | du code | `apps/web/`, `apps/daemon/` | une PR ciblée avec des tests |
 | Ajouter un flux de travail réutilisable pour l'agent | un **Skill** | [`skills/<votre-skill>/`](../../skills/) | un dossier avec `SKILL.md` et des références optionnelles → [guide](./contributing/skills-contributing.md) |
-| Ajouter un préréglage réutilisable d'image, vidéo ou couverture | un **modèle de création** | [`template/<module>/<id>/<version>/`](../../template/) | un dossier avec `template.json` et ses ressources → [guide](./contributing/templates-contributing.md) |
+| Ajouter un préréglage réutilisable d'image, vidéo ou couverture | un **modèle de création** | `template/<module>/<id>/<version>/` | un dossier avec `template.json` et ses ressources → [guide](./contributing/templates-contributing.md) |
 | Contribuer des illustrations, icônes ou designs d'UI | des ressources de design | emplacement convenu | une PR avec aperçus, fichiers sources et licence |
 | Intégrer un service d'IA ou de médias | une **intégration de service** | module Web ou Daemon concerné | une PR avec gestion d'erreurs, sécurité des identifiants et tests |
 | Améliorer la documentation ou les traductions | des docs | `README.md`, `docs/`, `docs/<locale>/README.md` | une PR |

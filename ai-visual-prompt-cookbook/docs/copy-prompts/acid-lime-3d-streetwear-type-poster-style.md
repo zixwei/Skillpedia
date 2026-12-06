@@ -1,6 +1,5 @@
 # Acid Lime 3D Streetwear Type Poster Style
 
-![Acid Lime 3D Streetwear Type Poster Style preview](../../styles/acid-lime-3d-streetwear-type-poster-style/preview-16x9.jpg)
 
 A glossy C4D streetwear campaign poster system built from pale studio space, oversized black block typography, acid-lime marker strokes, sticker badges, fashion-tool props, low wide-angle character staging, and clean synthetic product lighting.
 

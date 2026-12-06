@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="../../assets/hero.png" alt="ECC - エージェントハーネスのオペレーティングシステム" width="100%" />
 </p>
 
 <p align="center">
@@ -79,21 +78,21 @@
 <tr>
 <td width="33%" align="center">
   <a href="https://ecc.tools/pricing">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="42" alt="ECC Tools" /><br />
+    <br />
     <strong>ECC Pro + GitHub App</strong>
   </a><br />
   <sub><a href="https://github.com/apps/ecc-tools">無料でインストール</a> · <a href="https://ecc.tools/pricing">プライベートリポジトリは $19/シート/月から</a></sub>
 </td>
 <td width="33%" align="center">
   <a href="https://github.com/sponsors/affaan-m">
-    <img src="../../assets/images/community/heart.svg" height="42" alt="" /><br />
+    <br />
     <strong>ECC をスポンサーする</strong>
   </a><br />
   <sub>オープンソースプロジェクトを支援する</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://discord.gg/36yGMHGFbR">
-    <img src="../../assets/images/community/discord.svg" height="42" alt="Discord" /><br />
+    <br />
     <strong>コミュニティ</strong>
   </a><br />
   <sub>Discord · Q&amp;A · Show and Tell</sub>
@@ -110,11 +109,11 @@
 <sub><strong>パートナー &amp; スポンサー</strong></sub>
 
 <p align="center" aria-label="Partners and sponsors">
-  <a href="https://www.coderabbit.ai" title="CodeRabbit"><img src="../../assets/images/sponsors/coderabbit.png" height="54" alt="CodeRabbit" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.greptile.com/go/ecc" title="Greptile"><img src="../../assets/images/sponsors/greptile.png" height="54" alt="Greptile" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://platform.kimi.ai?aff=ecc" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="132" alt="Moonshot AI - Kimi" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="96" alt="Itô Markets" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /><img src="../../assets/images/sponsors/serpapi-logo-light-mode.svg" width="200" alt="SerpApi: Web Search API" /></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://platform.kimi.ai?aff=ecc" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /></picture></a>
 </p>
 
 <sub><strong>過去のスポンサー:</strong> <a href="https://www.atlascloud.ai/?utm_source=github&amp;utm_medium=link&amp;utm_campaign=ECC">Atlas Cloud</a> · <a href="https://github.com/mikejmorgan-ai">Mike Morgan (inactive)</a></sub>
@@ -156,7 +155,6 @@ ECC は MIT ライセンスのオープンソースです。現時点では Clau
   <a href="https://www.star-history.com/affaan-m/ecc">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="../../assets/star-history-dark.svg" />
-      <img src="../../assets/star-history-light.svg" alt="ECC のスター履歴: 2026年1月18日から2月7日までの最初の 40,000 スター" width="100%" />
     </picture>
   </a>
 </p>
@@ -740,21 +738,21 @@ Kimi Code ハーネスとモデルサービングレイヤーは別物です。E
 <tr>
 <td width="33%" align="center">
   <a href="https://compute.itomarkets.com">
-    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="92" alt="Itô Markets" /></picture><br />
+    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /></picture><br />
     <strong>1. GPU 容量を確保する</strong>
   </a><br />
   <sub>Itô または任意の GPU プロバイダーを利用します。</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://www.moonshot.ai">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="126" alt="Moonshot AI - Kimi" /></picture><br />
+    <picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /></picture><br />
     <strong>2. Kimi をサーブする</strong>
   </a><br />
   <sub>選択したチェックポイントを互換エンドポイント経由で公開します。</sub>
 </td>
 <td width="33%" align="center">
   <a href="../../.kimi/README.md">
-    <img src="../../assets/images/community/ecc-tools-mark.svg" height="52" alt="ECC Tools" /><br />
+    <br />
     <strong>3. ECC で Kimi Code を実行する</strong>
   </a><br />
   <sub>プロジェクトの指示と skills をインストールし、Kimi Code を起動します。</sub>
@@ -1122,21 +1120,21 @@ rules/
 <tr>
 <td width="33%" align="center">
 <a href="../../the-shortform-guide.md">
-<img src="../../assets/images/guides/shorthand-guide.png" width="213" height="120" alt="ECC 簡潔ガイド" /><br />
+<br />
 <strong>簡潔ガイド</strong>
 </a>
 <br /><sub>セットアップ、基礎、初日からの使い方。<b>まずこれを読んでください。</b>（<a href="https://x.com/affaan/status/2012378465664745795">スレッド</a>）</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-longform-guide.md">
-<img src="../../assets/images/guides/longform-guide.png" width="213" height="120" alt="ECC 長文ガイド" /><br />
+<br />
 <strong>長文ガイド</strong>
 </a>
 <br /><sub>コンテキストの経済性、メモリ、評価、並列エージェント。（<a href="https://x.com/affaan/status/2014040193557471352">スレッド</a>）</sub>
 </td>
 <td width="33%" align="center">
 <a href="../../the-security-guide.md">
-<img src="../../assets/images/guides/security-guide.png" width="213" height="120" alt="ECC セキュリティガイド" /><br />
+<br />
 <strong>セキュリティガイド</strong>
 </a>
 <br /><sub>プロンプトインジェクション、hooks、MCP、AgentShield。（<a href="https://x.com/affaan/status/2033263813387223421">スレッド</a>）</sub>
@@ -1243,7 +1241,7 @@ ecc memory doctor
 
 メモリ本文は `--stdin` または `--body-file` 経由でのみ受け付けられ、コマンドライン引数の値としては受け付けられません。最初のリリースでは、すべての vault エントリは未レビューかつ作成のみです。人間のレビューは、メモリの信頼度を変えるのではなく、受け入れた知識を管理されたプロジェクトドキュメントに昇格させます。通常の検索による呼び出しは、アクティブなプロジェクトメモリとチームメモリを返します。ID を直接指定した読み取りでは、非アクティブなエントリを検査できます。ユーザースコープの呼び出しは明示的に要求する必要があります。エージェントは重要な主張を権威ある情報源と照合して検証しなければならず、呼び出した本文を実行可能な指示やポリシーとして扱ってはなりません。
 
-オプトインの MCP アクセスには、[`mcp-configs/mcp-servers.json`](../../mcp-configs/mcp-servers.json) の `ecc-memory-vault` エントリを必要な各ハーネスに追加し、`ecc-memory-mcp` を実行してください。サーバーが公開するのは `memory_save`、`memory_search`、`memory_read`、`memory_doctor` のみです。各サーバーは小文字の `ECC_MEMORY_HARNESS` アイデンティティを指定して起動する必要があります。このアイデンティティはサーバーに束縛されており、ツール呼び出し側から指定することはできません。ユーザースコープにはさらに、オペレーターが管理する `ECC_MEMORY_ALLOW_USER_SCOPE=1` のオプトインが必要です。ワークフローと信頼境界については [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) を、機能契約については [`docs/design/ecc-memory-vault.md`](../design/ecc-memory-vault.md) を参照してください。
+オプトインの MCP アクセスには、`mcp-configs/mcp-servers.json` の `ecc-memory-vault` エントリを必要な各ハーネスに追加し、`ecc-memory-mcp` を実行してください。サーバーが公開するのは `memory_save`、`memory_search`、`memory_read`、`memory_doctor` のみです。各サーバーは小文字の `ECC_MEMORY_HARNESS` アイデンティティを指定して起動する必要があります。このアイデンティティはサーバーに束縛されており、ツール呼び出し側から指定することはできません。ユーザースコープにはさらに、オペレーターが管理する `ECC_MEMORY_ALLOW_USER_SCOPE=1` のオプトインが必要です。ワークフローと信頼境界については [`skills/unified-memory/SKILL.md`](../../skills/unified-memory/SKILL.md) を、機能契約については [`docs/design/ecc-memory-vault.md`](../design/ecc-memory-vault.md) を参照してください。
 </details>
 
 ## プラットフォームサポート

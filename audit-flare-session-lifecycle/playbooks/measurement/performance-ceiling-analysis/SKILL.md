@@ -260,7 +260,7 @@ Both gates are in item 4 of *Evidence to inspect first*; a gate that cannot be
 judged leaves the dependent figure `INSUFFICIENT_EVIDENCE`.
 
 For supplied single-resource work/traffic counts, the bundled
-[pure helper](scripts/roofline.py) implements the arithmetic under an explicit
+pure helper implements the arithmetic under an explicit
 [input/output contract and synthetic attachment example](references/roofline-contract.md).
 It preserves sources and unknowns; it does not collect hardware facts, estimate
 model work or establish attainable speedup, goal acceptance or E2E performance.
@@ -599,7 +599,7 @@ L1 inputs under the contract above.
 [Checkpoint anchoring](references/huggingarch-checkpoint-anchor.md) distills the
 checkpoint gates and the two-threshold rule from HuggingArch's validator and
 measured calibration, read at one full commit. The
-[source identity record](references/huggingarch-source-identity.json) gives each
+source identity record gives each
 file's digests and the part that was read. Claims carry `[code]`, `[doc]`,
 `[tree]` or `[blog]` markers with locators. HuggingArch was not run, and no
 predicted figure was compared with a measurement.

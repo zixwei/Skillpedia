@@ -1,6 +1,5 @@
 # Red Black Manga Tabloid Poster Style
 
-![Red Black Manga Tabloid Poster Style preview](../../styles/red-black-manga-tabloid-poster-style/preview-16x9.jpg)
 
 A dense black, white, and scarlet manga tabloid poster system with oversized condensed type, cropped ink characters, editorial metadata blocks, halftone shading, red spot-color shock graphics, and folded photocopy paper texture.
 

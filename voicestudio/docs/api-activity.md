@@ -63,6 +63,5 @@ part of the OpenAI- or ElevenLabs-compatible APIs. See the
 The production web build below uses illustrative requests from the browser test
 fixture, rather than real request content.
 
-![API Activity desktop layout](media/api-activity/desktop.png)
 
-[Narrow-screen layout](media/api-activity/mobile.png)
+Narrow-screen layout

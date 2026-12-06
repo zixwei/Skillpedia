@@ -91,7 +91,7 @@ All support `--output json` and `--sample` (no input file needed).
 - [`references/memory_control_and_governance.md`](references/memory_control_and_governance.md) — memory as files, scope/audit/rollback, poisoning, reading vendor numbers (7 sources)
 - [`references/forgetting_policy_design.md`](references/forgetting_policy_design.md) — forgetting mechanisms, contradiction discipline, KV cache, ship order (7 sources)
 - [`assets/memory_engineer_worksheet.md`](assets/memory_engineer_worksheet.md) — seven forcing questions with recommended answers + citations; walk one at a time
-- [`assets/memory_design_spec.example.json`](assets/memory_design_spec.example.json) — one file covering every script's input
+- `assets/memory_design_spec.example.json` — one file covering every script's input
 - [`assets/forgetting_policy_template.md`](assets/forgetting_policy_template.md) — fillable policy covering F1–F8
 
 ## Provenance

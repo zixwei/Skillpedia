@@ -15,7 +15,6 @@ description: 多单品融合成一整套 Look。最多 8 张单品图 → 同一
 
 | 输入单品 1 | 输入单品 2 | 输入单品 3 |
 | --- | --- | --- |
-| <img src="../../docs/image-fusion/item-sweater.jpg" width="200"> | <img src="../../docs/image-fusion/item-hat.jpg" width="200"> | <img src="../../docs/image-fusion/item-necklace.jpg" width="200"> |
 | `item-sweater.jpg` — 军绿麻花针织毛衣 | `item-hat.jpg` — 彩色编织渔夫帽 | `item-necklace.jpg` — 珍珠项链 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy seedream-5.0 \
 
 **输出**
 
-<img src="../../docs/image-fusion/example-output.jpg" width="320">
 
 `example-output.jpg` — 3:4 / 2K，5 credits。三件单品同时到位，毛衣的麻花织法、渔夫帽的编织配色与项链的珠径都被保留；未提供的下装与鞋按 prompt 指定补齐。
 

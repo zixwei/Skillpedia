@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA：逆向一切 标志" width="200">
 
 # REA：逆向一切
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="你的编程智能体询问 REA：/usr/bin/true 是做什么的。REA 在 Hopper 中打开它，找到位于 0x100000368 的入口点，并展示两条指令：mov w0, #0x0 和 ret。程序报告成功并退出。" width="1000" />
 
 <sub>REA 为智能体在 Hopper 中打开一个真实程序。答案附带了背后的指令。</sub>
 
@@ -56,26 +54,22 @@ npx rea-agents setup
 
 ### 恐龙游戏：改变它的运行速度
 
-<a href="https://rea.tools/zh-CN/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="重建的恐龙游戏正在跳跃，旁边有速度滑块，以及智能体的回答：速度从 6 开始，只要低于 13，每次更新增加 0.001。" width="800" /></a>
 
 找到让游戏加速的规则，然后带着速度滑块把它重建出来。
 [试玩重建的游戏](https://rea.tools/zh-CN/examples/dino-lab/)
 
 ### Notion：追踪一次复制，从页面到剪贴板
 
-<a href="https://rea.tools/zh-CN/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion 复制操作的路径：从页面经过 preload 和主进程到达 Electron 的剪贴板，由 notion:clipboard:write 通道连接。" width="800" /></a>
 
 一步步追踪 Notion 桌面应用如何复制文本和 HTML，并给出每一步的代码。[阅读案例](https://rea.tools/zh-CN/showcase/notion/)
 
 ### Aegis：重建一个 Android 应用的登录验证码
 
-<a href="https://rea.tools/zh-CN/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="一个演示：把时钟时间转换为 30 秒的时间段和六位验证码，旁边是智能体的回答：应用把时间段编号与账户密钥混合计算。" width="800" /></a>
 
 找出 Aegis 身份验证器如何生成六位登录验证码，然后用一个可以拨动的时钟重建这个计算。[阅读案例](https://rea.tools/zh-CN/showcase/aegis/)
 
 ### DX-Ball：还原游戏的声音左右定位
 
-<a href="https://rea.tools/zh-CN/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball 的声音定位计算：从位于 0x00406400 的函数到可维护的 C 代码，并用 3,205 个原始用例验证。" width="800" /></a>
 
 还原砖块的位置如何决定你听到撞击声的方向，并用 3,205 个用例把重建的 C 代码与原版对照检查。
 [阅读案例](https://rea.tools/zh-CN/showcase/dx-ball/) ·
@@ -83,14 +77,12 @@ npx rea-agents setup
 
 ### CTF：破解一个 flag 校验程序
 
-<a href="https://rea.tools/zh-CN/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="flag 校验程序的其中一个掩码只选中一个位置，旁边是智能体的回答：26 个掩码给出 26 个方程，解出它们就得到 flag。" width="800" /></a>
 
 找出 DownUnderCTF 中 masked squares 题目的校验逻辑，把它们转化为方程，并用原始程序确认 flag。
 [阅读案例](https://rea.tools/zh-CN/showcase/ctf/)
 
 ### TH04：还原 DOS 游戏的环形弹幕
 
-<a href="https://rea.tools/zh-CN/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="两个各含 16 颗子弹的弹幕环，一个方向固定，一个瞄准玩家，子弹之间相隔 16 个角度单位。" width="800" /></a>
 
 找出这款 PC-98 游戏如何排布一圈子弹，并让它瞄准玩家。
 [阅读案例](https://rea.tools/zh-CN/showcase/th04/) ·
@@ -153,7 +145,6 @@ REA 支持原生二进制文件、JavaScript 和 Electron 应用、网站、.NET
 感谢每一位使用 REA、报告错误、测试构建和贡献修复的朋友。
 
 <a href="https://rea.tools/zh-CN/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA 贡献者" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -175,7 +166,7 @@ REA 用于合法的研究、教育、互操作性、软件保存，以及分析�
 
 ## 许可证
 
-[MIT](../../LICENSE)
+MIT
 
 REA 自行编写的代码采用 MIT 许可；第三方内容保留各自的许可和著作权声明。
 依赖清单、许可原文及外部工具条款见[第三方声明](../../THIRD_PARTY_NOTICES.md)。

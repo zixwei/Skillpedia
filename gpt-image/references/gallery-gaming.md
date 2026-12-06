@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/gaming/hitman-openai.png`
 
-  <img src="../../../docs/gaming/hitman-openai.png" alt="hitman openai" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: @flowersslop · Source: [X](https://x.com/flowersslop)
 
 ```text
@@ -19,7 +18,6 @@ A Hitman level where you are in the OpenAI HQ and your mission is to steal GPT-6
 
 - Image: `docs/gaming/gta6-beach.png`
 
-  <img src="../../../docs/gaming/gta6-beach.png" alt="gta6 beach" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: @WolfRiccardo · Source: [X](https://x.com/WolfRiccardo)
 
 ```text
@@ -30,7 +28,6 @@ GTA 6 in-game footage, very detailed, very realistic. Close-up shot taken from a
 
 - Image: `docs/gaming/dark-fantasy-hunt.png`
 
-  <img src="../../../docs/gaming/dark-fantasy-hunt.png" alt="dark fantasy hunt" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -41,7 +38,6 @@ Create an original AAA dark-fantasy action RPG screenshot. A silver-haired monst
 
 - Image: `docs/gaming/epic-fellowship-bridge.png`
 
-  <img src="../../../docs/gaming/epic-fellowship-bridge.png" alt="epic fellowship bridge" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -52,7 +48,6 @@ Create an original epic fantasy RPG key-art screenshot. A small fellowship of tr
 
 - Image: `docs/gaming/retro-japan-rpg.png`
 
-  <img src="../../../docs/gaming/retro-japan-rpg.png" alt="retro japan rpg" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/midjourney/comments/1kozn4u/retro_video_games_in_japan_prompts_included/)
 
 ```text
@@ -63,7 +58,6 @@ Create an isometric pixel-art RPG screenshot of a traditional Japanese village d
 
 - Image: `docs/gaming/cyberpunk-europe-action.png`
 
-  <img src="../../../docs/gaming/cyberpunk-europe-action.png" alt="cyberpunk europe action" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/midjourney/comments/1kzzy77/cyberpunk_video_games_in_european_cities_prompts/)
 
 ```text
@@ -74,7 +68,6 @@ Create a third-person cyberpunk action game screenshot set in a neon-soaked Euro
 
 - Image: `docs/gaming/anime-open-world.png`
 
-  <img src="../../../docs/gaming/anime-open-world.png" alt="anime open world" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/midjourney/comments/1lh2l98/anime_style_video_games_prompts_included/)
 
 ```text
@@ -85,7 +78,6 @@ Create a third-person over-the-shoulder screenshot from a nostalgic anime-style 
 
 - Image: `docs/gaming/mobile-moba-arena-hud.png`
 
-  <img src="../../../docs/gaming/mobile-moba-arena-hud.png" alt="mobile moba arena hud" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -96,7 +88,6 @@ Create an original landscape mobile MOBA / action-RPG gameplay screenshot, inspi
 
 - Image: `docs/gaming/lowpoly-samurai-strategy.png`
 
-  <img src="../../../docs/gaming/lowpoly-samurai-strategy.png" alt="lowpoly samurai strategy" width="420"/>
 - Metadata: Gaming · `landscape` · `1536x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/midjourney/comments/1l2d5dr/lowpoly_strategy_video_games_in_japan_prompts/)
 
 ```text
@@ -107,7 +98,6 @@ Create an isometric low-poly strategy game screenshot of a mountainous Japanese 
 
 - Image: `docs/gaming/worldbuilding-nine-panel-set.png`
 
-  <img src="../../../docs/gaming/worldbuilding-nine-panel-set.png" alt="worldbuilding nine panel set" width="420"/>
 - Metadata: Gaming · `square` · `1024x1024` · Author: @aleenaamiir · Source: [X](https://x.com/aleenaamiir/status/2046866168208916503)
 
 ```text
@@ -119,7 +109,6 @@ Create a square 3x3 worldbuilding set for an original dark-fantasy universe call
 - Image: `docs/gaming/engineer-inventory-26.png`
 - Display derivative: `docs/assets/previews/engineer-inventory-26.webp` (full-resolution lossless WebP; PNG retained).
 
-  <a href="../../../docs/gaming/engineer-inventory-26.png"><img src="../../../docs/assets/previews/engineer-inventory-26.webp" alt="What is in a cyber engineer’s bag?" width="420"/></a>
 - Input: [No. 31 character sheet](gallery-character-design.md), `docs/character-design/character-sheet.png`; reference prompt credited to @MANISH1027512.
 - Metadata: `gpt-image-2.6-flare` · `1024x1536` · `high` · reference edit · `2026-11-09` · Author: @chachaai_jp · Source: [original post](https://x.com/chachaai_jp/status/2049066868502405257)
 - Adaptation: Character belongings shown as a mobile-game inventory; original author labels it GPT Image 2. The exact executed prompt below includes our scenario and layout choices.
@@ -137,7 +126,6 @@ Use the fictional adult 26-year-old character in the reference sheet. このキ�
 
 - Images: `docs/gaming/sword-cursor-sheet.png` (generated sheet), `docs/gaming/sword-cursor.gif` (local assembly).
 
-  <a href="../../../docs/gaming/sword-cursor-sheet.png"><img src="../../../docs/gaming/sword-cursor.gif" alt="Animated fire sword from an eight-frame sheet" width="320"/></a>
 - Metadata: `gpt-image-2.6-flare` · `2048x1024` sheet · `high` · `2026-11-09` · Author: @hAru_mAki_ch · Source: [X cursor workflow](https://x.com/hAru_mAki_ch/status/2119072107196035314) and [author tutorial](https://note.com/sunwood_ai_labs/n/na0dbbfa3811f).
 - Adaptation: our fire-and-ice sword brief follows the author's image-to-cursor workflow. It is not the author's exact prompt.
 - Local output: eight `512x512` frames, `160 ms` each, `1.28 s`, infinite GIF loop. The HTML player also plays the original PNG cells without GIF palette reduction.
@@ -154,4 +142,4 @@ gpt-image animate --sheet sheet.png --columns 4 --rows 2 --duration 160 -f curso
 ```
 
 - Visual QA: actual alpha is present; eight distinct cells show changing flames and highlights. The sword tip shifts slightly between frames. This is an animation asset study, not a pixel-registered OS cursor or an installed `.cur`/`.ani` package.
-- [Interactive frame player](../../../docs/demos/sword-player.html) · [Workflow and checks](../docs/creative-workflows.md).
+- Interactive frame player · [Workflow and checks](../docs/creative-workflows.md).

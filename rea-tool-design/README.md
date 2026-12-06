@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="docs/assets/rea-logo.png" alt="REA: Reverse Engineer Anything logo" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@ explain how a feature works, show the evidence, and build a version for your pro
 
 <br />
 
-<img src="docs/assets/readme/hero.jpg" alt="Your coding agent asks REA what /usr/bin/true does. REA opens it in Hopper, finds the entry point at 0x100000368, and shows the two instructions: mov w0, #0x0 and ret. The program reports success and exits." width="1000" />
 
 <sub>REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it.</sub>
 
@@ -77,28 +75,24 @@ the evidence REA returned and how the result was checked.
 
 ### Dinosaur game: change how fast it runs
 
-<a href="https://rea.tools/examples/dino-lab/"><img src="docs/assets/readme/dino.jpg" alt="The rebuilt dinosaur game mid-jump with a speed slider, next to the agent's answer: the speed starts at 6 and grows by 0.001 each update while it is below 13." width="800" /></a>
 
 Find the rule that makes the game speed up, then rebuild it with a speed slider.
 [Play the rebuilt game](https://rea.tools/examples/dino-lab/)
 
 ### Notion: follow a copy from the page to the clipboard
 
-<a href="https://rea.tools/showcase/notion/"><img src="docs/assets/readme/notion.jpg" alt="The path of Notion's copy action, from the page through the preload and main process to Electron's clipboard, joined by the notion:clipboard:write channel." width="800" /></a>
 
 Trace how Notion's desktop app copies text and HTML, step by step, with the
 code at each step. [Read the case study](https://rea.tools/showcase/notion/)
 
 ### Aegis: rebuild an Android app's login codes
 
-<a href="https://rea.tools/showcase/aegis/"><img src="docs/assets/readme/aegis.jpg" alt="A demo that turns a clock time into a 30-second block and a six-digit code, next to the agent's answer: the app mixes the block number with the account key." width="800" /></a>
 
 Find how the Aegis authenticator makes its six-digit login codes, then rebuild
 the calculation with a clock you can move. [Read the case study](https://rea.tools/showcase/aegis/)
 
 ### DX-Ball: recover a game's sound panning
 
-<a href="https://rea.tools/showcase/dx-ball/"><img src="docs/assets/readme/dx-ball.jpg" alt="The DX-Ball sound-pan calculation, from the function at 0x00406400 to maintained C code checked against 3,205 original cases." width="800" /></a>
 
 Recover how a brick's position sets where you hear the hit, and check the
 rebuilt C against the original in 3,205 cases.
@@ -107,7 +101,6 @@ rebuilt C against the original in 3,205 cases.
 
 ### CTF: solve a flag checker
 
-<a href="https://rea.tools/showcase/ctf/"><img src="docs/assets/readme/ctf.jpg" alt="One of the flag checker's masks selecting a single position, next to the agent's answer: 26 masks give 26 equations, and solving them gives the flag." width="800" /></a>
 
 Find the checks in DownUnderCTF's masked squares challenge, turn them into
 equations, and confirm the flag with the original program.
@@ -115,7 +108,6 @@ equations, and confirm the flag with the original program.
 
 ### TH04: recover a DOS game's bullet rings
 
-<a href="https://rea.tools/showcase/th04/"><img src="docs/assets/readme/th04.jpg" alt="Two 16-bullet rings, one fixed and one aimed at the player, spaced 16 angle units apart." width="800" /></a>
 
 Find how the PC-98 game spaces a ring of bullets and aims it at the player.
 [Read the case study](https://rea.tools/showcase/th04/) ·
@@ -200,7 +192,6 @@ for verification lanes.
 Thanks to everyone using REA, reporting bugs, testing builds, and contributing fixes.
 
 <a href="https://rea.tools/contributors/">
-  <img src="website/public/contributors/avatars.png" alt="REA contributors" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -223,7 +214,7 @@ and analysis of software you own or are authorized to examine.
 
 ## License
 
-[MIT](LICENSE)
+MIT
 
 REA-authored code is licensed under MIT. Third-party material retains its own
 licenses and copyright notices; see

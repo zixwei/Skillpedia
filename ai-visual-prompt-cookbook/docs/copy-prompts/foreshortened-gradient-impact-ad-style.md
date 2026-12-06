@@ -1,6 +1,5 @@
 # Foreshortened Gradient Impact Ad Style
 
-![Foreshortened Gradient Impact Ad Style preview](../../styles/foreshortened-gradient-impact-ad-style/preview-16x9.jpg)
 
 A premium kinetic advertising system built around a worm's-eye ultra-wide photograph, one monumental foreground product or prop, a dynamic human figure receding behind it, giant edge-cropped diagonal neo-grotesk typography, restrained technical microcopy, and a near-black-to-luminous-color gradient field. The finish is sparse but forceful: commercial photocompositing, selective blur, soft bloom, rim light, and layered type create speed and depth without visual clutter.
 

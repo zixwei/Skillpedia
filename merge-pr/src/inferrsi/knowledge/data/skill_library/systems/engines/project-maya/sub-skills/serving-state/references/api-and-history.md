@@ -33,7 +33,7 @@ These are source observations, not a live-server compatibility test.
   calls by normalization before template conversion; unmatched/duplicate results
   fail. Do not fabricate results or rerun a side-effecting tool to repair history.
 
-The offline [request helper](../scripts/request_template.py) constructs only a
+The offline request helper constructs only a
 small string-input subset. For complex image/tool histories, follow these
 contracts rather than treating the helper as a comprehensive API validator.
 

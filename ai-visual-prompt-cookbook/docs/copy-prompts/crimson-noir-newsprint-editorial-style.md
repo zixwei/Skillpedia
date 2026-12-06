@@ -1,6 +1,5 @@
 # Crimson Noir Newsprint Editorial
 
-![Crimson Noir Newsprint Editorial preview](../../styles/crimson-noir-newsprint-editorial-style/preview-16x9.jpg)
 
 A prestige culture-magazine cover system built from one monumental grayscale portrait, narrow Didone display type, condensed editorial callouts, selective deep-crimson documentary fragments, and a visibly fibrous newsprint finish.
 

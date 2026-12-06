@@ -13,4 +13,4 @@ Repeat a single type family, faint outer guides and a consistent primary action.
 
 Walk the full page by pointer, touch and keyboard. Test direct section links, reversing direction during an entrance, and returning from the footer. The six sections should make sense with all animation paused.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

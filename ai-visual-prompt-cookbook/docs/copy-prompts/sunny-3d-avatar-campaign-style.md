@@ -1,6 +1,5 @@
 # Sunny 3D Avatar Campaign Style
 
-![Sunny 3D Avatar Campaign Style preview](../../styles/sunny-3d-avatar-campaign-style/preview-16x9.jpg)
 
 A bright social campaign poster style built from glossy toy-like 3D avatars, saturated blue-sky outdoor lighting, exaggerated wide-angle perspective, oversized slanted headline typography, and neon hand-drawn motion marks.
 

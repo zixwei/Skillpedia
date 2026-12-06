@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Português](README.pt-BR.md)
 
-[![Skill 1 つでレイアウト作業を 30 分減らす — 本当に使える Skill の作り方 完全チュートリアル](assets/post-cover.jpg)](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
+[Skill 1 つでレイアウト作業を 30 分減らす — 本当に使える Skill の作り方 完全チュートリアル](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
 
 **関連チュートリアル**：[本当に使える Skill の作り方 完全チュートリアル — WeChat 公式アカウントの記事レイアウトを分解する](https://x.com/MinLiBuilds/status/2055980925452968351?s=20) · [@MinLiBuilds](https://x.com/MinLiBuilds)
 
@@ -65,7 +65,7 @@ Claude Code でこう言います：
 | 「结论 / 重点」（結論 / 要点）というキーワードを含む段落 | `callout-key`（要点カード） |
 | ` ``` ` コードブロック | `code`（行番号 + ダーク） |
 | 1-3 ステップの番号付きリスト | `steps`（3 列のカード） |
-| `![alt](url)` | `figure`（プレースホルダー。手動で再アップロード） |
+|  | `figure`（プレースホルダー。手動で再アップロード） |
 | `- [x]` タスクリスト | `checklist`（2 列のチェック） |
 | 文末の「## 总结」（まとめ） | `summary` |
 | 文末のフォロー案内 | `cta-follow`（黒地の CTA） |

@@ -15,7 +15,6 @@ description: 平铺图转隐形模特立体图。平铺图 → 有体积感与�
 
 | 输入：平铺图 |
 | --- |
-| <img src="../../docs/to-3d/garment-flatlay.jpg" width="280"> |
 | `garment-flatlay.jpg` — 军绿麻花针织圆领毛衣平铺图，800×800 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/to-3d/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024。肩胸被撑起、袖子自然弯曲、领口露出内里罗纹与背面内衬、下摆有自重投影；麻花与菱形织法、军绿色、罗纹结构与右袖织标保持不变，画面里没有出现人台或人体。
 

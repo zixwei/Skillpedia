@@ -230,7 +230,7 @@ a new installation.
 Common fields include schema/product/app version, environment, entrypoint/runtime,
 platform/architecture, OS/version, runtime locale, device IANA timezone and UTC offset
 (east of UTC is positive). After OpenDesign's existing GeoIP transformation, the
-[OM-only transformation](./posthog-geoip.hog) matches `product=openmotion`, derives
+OM-only transformation matches `product=openmotion`, derives
 country/first-level region/geographic timezone and removes raw IP, precise GeoIP
 and person-location updates before storage. The transformation has both an event
 filter and a source-code guard; non-OM events pass through unchanged. Existing
@@ -490,11 +490,11 @@ backend/data directory. Deterministic coverage lives in
   project id is a UUID. The built-in local project (id `project`) reports
   `project_scope=default` and no id; names and titles are never sent.
 - All 78 retained Studio event names are registered in
-  [studio-events.ts](studio-events.ts) and included in the same derived browser
+  studio-events.ts and included in the same derived browser
   admission registry: startup/preview/render/performance, editor interaction,
   feedback/desktop, save/error/transaction, SDK, WebMCP status and audio FX.
   Existing `trackEvent` and `trackStudioEvent` callers use the OpenMotion transport.
-  Their [adapter](studio-properties.ts) removes private fields before queueing;
+  Their adapter removes private fields before queueing;
   upstream tokens, transports and automatic experiment enrollment remain disabled.
   Feature visibility and SDK gates do not change: hidden feedback, desktop and
   audio-FX features emit only when their existing producer actually runs.

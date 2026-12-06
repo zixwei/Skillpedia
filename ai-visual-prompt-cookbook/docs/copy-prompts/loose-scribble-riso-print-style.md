@@ -1,6 +1,5 @@
 # Loose Scribble Riso Print Style
 
-![Loose Scribble Riso Print Style preview](../../styles/loose-scribble-riso-print-style/preview-16x9.jpg)
 
 A sparse handmade riso or screenprint poster style with one large simplified subject, wavering black contour drawing, rough off-white paper, flat blue and coral-red overprint accents, handwritten margin text, and visible print grain.
 

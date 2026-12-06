@@ -1,6 +1,5 @@
 # InferRSI-\<model>
 
-![InferMatrix organization wordmark](docs/assets/infermatrix-logo.png)
 
 An [InferMatrixLab](https://github.com/InferMatrixLab) project.
 
@@ -59,7 +58,6 @@ Known limitations: <specific-scope-or-blockers>
 
 ## Architecture
 
-![Engine architecture template: request flow, execution and worker boundaries](docs/figures/architecture.svg)
 
 **Template diagram — replace with this engine's implemented architecture.** Keep
 an architecture figure embedded in every delivered engine README, following the
@@ -140,7 +138,6 @@ comparison tables and remaining performance gaps in the linked evidence.
 
 ### End-to-end optimization progress
 
-![Illustrative end-to-end throughput optimization: phases and cumulative gains; synthetic data only](docs/figures/end-to-end-optimization.svg)
 
 **Illustrative template only — synthetic values, not benchmark results.** The
 chart shows the intended presentation: development time, phase bands, named

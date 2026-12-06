@@ -8,7 +8,7 @@ external project belongs to the organization.
 
 ## Confirmed assets and ownership
 
-The current InferRSI [banner](../assets/inferrsi-banner.svg) identifies **InferRSI**.
+The current InferRSI banner identifies **InferRSI**.
 It may illustrate InferRSI in an explanation of the workflow; do not relabel or
 copy it as another engine's product banner. The architecture diagrams in that
 directory are documentation illustrations, not organization logos.

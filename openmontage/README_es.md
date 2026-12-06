@@ -5,7 +5,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/monty-dark.svg">
-    <img src="assets/monty-light.svg" alt="Monty the Clapper — la mascota oficial de OpenMontage" width="200">
   </picture>
 </p>
 
@@ -38,7 +37,6 @@
   <a href="https://github.com/trending">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/repo-of-the-day-dark.svg">
-      <img alt="🏆 Repositorio del Día n.º 1 en GitHub Trending" src=".github/assets/repo-of-the-day-light.svg" height="60">
     </picture>
   </a>
 </p>
@@ -149,19 +147,19 @@ El chat te cuenta lo que el agente *dijo*. **Backlot te muestra lo que la produc
 
 Cuando arranca una producción, el agente lo abre por ti automáticamente. Sin configuración ni informes: el tablero lo deriva todo de los archivos de proyecto que la pipeline ya escribe.
 
-<p align="center"><img src="docs/images/backlot/board-live.png" alt="Tablero en directo de Backlot — generando assets" width="920"></p>
+<p align="center"></p>
 
 **El storyboard es ahora una barrera de aprobación real.** La generación de assets se detiene en una hoja de contactos escena por escena —tomas, prompts, coste por asset, puntuaciones de calidad— para que apruebes las imágenes *antes* del render, no cuando ya es tarde:
 
-<p align="center"><img src="docs/images/backlot/storyboard.png" alt="Storyboard de Backlot — tira de película con tomas y renders" width="920"></p>
+<p align="center"></p>
 
 Las barreras creativas esperan hasta que respondas. El tablero muestra qué está pendiente y por qué; tú contestas en el chat:
 
-<p align="center"><img src="docs/images/backlot/script-gate.png" alt="Barrera de guion de Backlot — a la espera de aprobación" width="920"></p>
+<p align="center"></p>
 
 Todas las producciones de tu máquina, con lo que está en directo primero, en la biblioteca:
 
-<p align="center"><img src="docs/images/backlot/library.png" alt="Biblioteca de Backlot" width="920"></p>
+<p align="center"></p>
 
 ```bash
 python -m backlot open                  # la biblioteca — todos los proyectos en disco

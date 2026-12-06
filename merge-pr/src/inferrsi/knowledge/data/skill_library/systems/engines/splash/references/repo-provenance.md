@@ -17,7 +17,7 @@ Schema: `disco.repo-provenance.v1` (native Metal/C++ and source-Python adaptatio
 
 README, selected DEVELOPMENT and performance-method sections, selected memory/
 scheduler/cache/verification/format/protocol bodies and pure-Python tests inform
-this graph. The [source identity inventory](source-identity.json) records file
+this graph. The source identity inventory records file
 hashes; the focused references state bounded line readsets. File inclusion is
 not a claim that every body, platform, model or exceptional path was mined.
 

@@ -24,9 +24,9 @@ Treat the portrait as one photograph with a shallow relief. Move the illuminatio
 
 ## Light and animate
 
-Use [main.js](demo/assets/main.js) for texture setup and [relight.js](demo/assets/relight.js) for the shader. Map pointer coordinates to the displayed image, flip Y once, and damp toward the target with `1 − exp(−10 dt)`. Subtract the resting diffuse response from the new response. Scale the difference by about 0.4 before applying it to the original RGB. Let roughness soften specular highlights. Keep the strongest strip on glass and graze hair along the tangent.
+Use main.js for texture setup and relight.js for the shader. Map pointer coordinates to the displayed image, flip Y once, and damp toward the target with `1 − exp(−10 dt)`. Subtract the resting diffuse response from the new response. Scale the difference by about 0.4 before applying it to the original RGB. Let roughness soften specular highlights. Keep the strongest strip on glass and graze hair along the tangent.
 
-Replace the demo’s left-edge hair window with a feathered mask around free ends. Keep UV displacement near 2% at the tips and zero at the scalp. In [flyaways.js](demo/assets/flyaways.js), each row gives a strand count followed by four cubic Bézier points in thousandths of the image from the top left. Trace each guide from inside a lock. Vary bend, width and phase once per strand. Multiply motion by squared distance along it. Use the same gust function on both layers. Taper alpha at both ends.
+Replace the demo’s left-edge hair window with a feathered mask around free ends. Keep UV displacement near 2% at the tips and zero at the scalp. In flyaways.js, each row gives a strand count followed by four cubic Bézier points in thousandths of the image from the top left. Trace each guide from inside a lock. Vary bend, width and phase once per strand. Multiply motion by squared distance along it. Use the same gust function on both layers. Taper alpha at both ends.
 
 ## Check the result
 
@@ -34,6 +34,6 @@ Compare opposite light directions and a paused frame. The pupils, mouth and hair
 
 ## Run the example
 
-From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the [preview](demo/preview.jpg) and [recreation prompts](demo/PROMPT.md).
+From this skill folder, run `python3 -m http.server 4173 --bind 127.0.0.1 -d demo` and open [the local demo](http://127.0.0.1:4173/). The demo runs without a build or remote assets. See the preview and [recreation prompts](demo/PROMPT.md).
 
 Adapted from the Stillhertz landing page. Keep the host project's typography, subject and layout. Bring over only the relevant technique. The sample is a single page. For a routed application, cancel animation frames, remove listeners, disconnect observers and dispose GPU resources on unmount.

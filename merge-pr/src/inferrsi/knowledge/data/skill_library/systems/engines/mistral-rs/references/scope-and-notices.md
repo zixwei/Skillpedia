@@ -18,11 +18,11 @@ or comparative skill-efficacy experiment has run.
 
 ## Licenses remain source-specific
 
-The source root [MIT LICENSE](../LICENSE) is retained unchanged. The component
+The source root MIT LICENSE is retained unchanged. The component
 [Apache-2.0 license](apache-component-license.md) and
 [paged-attention notice](paged-component-notice.md) are also retained unchanged
 under descriptive Markdown basenames so they ship as package resources. Their
-original names and hashes are in the [source identity](source-identity.json).
+original names and hashes are in the source identity.
 Root MIT does not erase the notice's identified Apple/Candle/MLX-derived
 attention portions. No vendor kernel or model assets are copied into this graph.
 

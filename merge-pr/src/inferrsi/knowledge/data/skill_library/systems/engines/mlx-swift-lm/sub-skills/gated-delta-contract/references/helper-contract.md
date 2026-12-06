@@ -1,6 +1,6 @@
 # GDN declaration screener
 
-[audit_gated_delta_declarations.py](../scripts/audit_gated_delta_declarations.py)
+audit_gated_delta_declarations.py
 is an MIT-attributed, standard-library adaptation of selected
 [public gate/state facts](https://github.com/ml-explore/mlx-swift-lm/blob/3d066d3a0ffdc7e70c476a3d31488ea62dfdd0ac/Libraries/MLXLMCommon/GatedDelta.swift#L340-L383)
 and [caller geometry](https://github.com/ml-explore/mlx-swift-lm/blob/3d066d3a0ffdc7e70c476a3d31488ea62dfdd0ac/Libraries/MLXLLM/Models/Qwen35.swift#L209-L223).

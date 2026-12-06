@@ -1,6 +1,5 @@
 # Y2K Grunge Hip-Hop Cutout Poster Style
 
-![Y2K Grunge Hip-Hop Cutout Poster Style preview](../../styles/y2k-grunge-hiphop-cutout-poster-style/preview-16x9.jpg)
 
 A Y2K grunge hip-hop magazine collage poster style built from oversized photo cutouts, acid yellow retro typography, rough black-and-white wall textures, dense editorial footer panels, and photocopied print noise.
 

@@ -1,6 +1,5 @@
 # Monochrome Grid Sneaker Tech Spec
 
-![Monochrome Grid Sneaker Tech Spec preview](../../styles/monochrome-grid-sneaker-tech-spec/preview-16x9.jpg)
 
 A black-and-white footwear product analysis poster system with an oversized sneaker hero, pale engineering grid, top-strip evidence panels, macro material callouts, thin technical connector lines, pixelated uppercase typography, and coarse halftone print texture.
 

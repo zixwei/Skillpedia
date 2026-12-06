@@ -1,4 +1,4 @@
-<p align="center"><img src="readme/openmotion-logo.svg" width="420" alt="OpenMotion"></p>
+<p align="center"></p>
 
 <p align="center"><strong>Claude Motion と CapCut に代わるオープンソースの動画スタジオ</strong></p>
 
@@ -11,20 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nexu-io/openmotion"><img src="readme/badges/stars.ja.svg" alt="GitHub スター · 9.5k（2026-11-09）"></a>
-  <a href="../package.json"><img src="readme/badges/node.svg" alt="Node.js 22.18+"></a>
-  <a href="../LICENSE"><img src="readme/badges/license.ja.svg" alt="Apache 2.0 ライセンス"></a>
-  <a href="https://github.com/nexu-io/open-design"><img src="readme/badges/built-by-opendesign.ja.svg" alt="開発元 OpenDesign"></a>
 </p>
 
 <p align="center">
-  <a href="https://open-design.ai/ja/motion/"><img src="readme/badges/website.ja.svg" alt="OpenMotion 公式サイト" /></a>
-  <a href="https://go.open-design.ai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=openmotion&amp;utm_content=readme_ja"><img src="readme/badges/opendesign-go.svg" alt="OpenDesign Go のモデル利用プラン" /></a>
-  <a href="https://discord.com/invite/M7NnHS9gNa"><img src="readme/badges/discord.svg" alt="OpenMotion の Discord コミュニティに参加" /></a>
-  <a href="https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=b6cs46dc-acb2-48ed-941d-c45642ead841"><img src="readme/badges/feishu.svg" alt="OpenMotion の Feishu グループに参加" /></a>
-  <a href="https://x.com/OpenDesignHQ"><img src="readme/badges/x-opendesignhq.svg" alt="OpenDesign の公式 X アカウント @OpenDesignHQ" /></a>
-  <a href="https://x.com/OpenDesignDevs"><img src="readme/badges/x-opendesigndevs.svg" alt="OpenDesign 開発チームの X アカウント @OpenDesignDevs" /></a>
-  <a href="https://www.youtube.com/channel/UChtshixMhvtgBWzoD9R_Qfg"><img src="readme/badges/youtube.svg" alt="OpenDesign の YouTube チャンネル" /></a>
 </p>
 
 <p align="center"><a href="#desktop-app">デスクトップアプリ</a> · <a href="#quick-start">インストール</a> · <a href="#agent-wall">対応エージェント</a> · <a href="#showcase">用途と再現例</a> · <a href="#features">OpenMotion の特長</a> · <a href="#technical-guide">セットアップと技術資料</a> · <a href="#community">コミュニティ・貢献</a></p>
@@ -57,7 +46,7 @@ OpenMotion は、**AI エージェントが動画制作の全工程を担うフ�
 
 **[GitHub Releases からダウンロード（`desktop-v*`）→](https://github.com/nexu-io/openmotion/releases)**
 
-デスクトップ安定版は npm の `v*` リリースとは独立した `desktop-v<version>` タグで、`SHA256SUMS.txt` とともに公開されます。ソースから起動またはパッケージ化する場合は [desktop/](../desktop/) を参照してください。
+デスクトップ安定版は npm の `v*` リリースとは独立した `desktop-v<version>` タグで、`SHA256SUMS.txt` とともに公開されます。ソースから起動またはパッケージ化する場合は desktop/ を参照してください。
 
 <a id="快速开始"></a> <a id="quick-start"></a>
 
@@ -114,7 +103,7 @@ npm start
 
 **22 種類のローカルエージェントに対応** · [エージェントを選ぶ](#choose-agent)
 
-<p align="center"><a href="#choose-agent"><picture><source media="(max-width: 600px)" srcset="readme/agents/local-agents.mobile.png"><img src="readme/agents/local-agents.png" width="100%" alt="WorkBuddy, Codex CLI, Claude Code, OpenCode, Hermes, Antigravity, Gemini CLI, Grok Build, Kimi CLI, Cursor Agent, Qwen Code, Qoder CLI, GitHub Copilot, Pi, Kiro CLI, Kilo, Mistral Vibe, DeepSeek TUI, Reasonix, Aider, Devin, Trae CLI"></picture></a></p>
+<p align="center"><a href="#choose-agent"><picture><source media="(max-width: 600px)" srcset="readme/agents/local-agents.mobile.png"></picture></a></p>
 
 <a id="showcase"></a> <a id="brand-before-after"></a> <a id="用-openmotion-可以做什么"></a>
 <a id="使用场景与复刻效果示例"></a>
@@ -322,13 +311,11 @@ npm start
 
 **HTML で動画を書く。** シーン、書体、レイアウト、トランジションとそのタイミングを HTML、CSS、JavaScript で記述します。実写、生成したクリップ、画像、音楽、ナレーションを組み合わせ、同じプロジェクトを Studio で開いて MP4 に書き出せます。
 
-![ローカルエージェント、任意のメディアモデル、制作リソースで、参考分析、シーン記述、不足素材生成、編集、MP4 出力とソース保存を行います。](readme/diagrams/creation-stack.ja.svg)
 
-**書いて、観て、直して、書き出す。** 製品を差し替える、冒頭を詰める、出演者を加える、字幕や結末を変える。エージェントがソースを編集し、結果をエディターで確認できます。ローカルの MCP クライアントはプロジェクト用ツールを使用します。シェルを使えるエージェントでは Skills と指定バージョンの CLI も利用できます。[接続設定](#agent-setup) · [ネイティブ合成ガイド](../skills/openmotion-production/references/native.md) · [HTML の作例](../template-library/product-promo/index.html)
+**書いて、観て、直して、書き出す。** 製品を差し替える、冒頭を詰める、出演者を加える、字幕や結末を変える。エージェントがソースを編集し、結果をエディターで確認できます。ローカルの MCP クライアントはプロジェクト用ツールを使用します。シェルを使えるエージェントでは Skills と指定バージョンの CLI も利用できます。[接続設定](#agent-setup) · [ネイティブ合成ガイド](../skills/openmotion-production/references/native.md) · HTML の作例
 
 <a id="studio-in-use"></a>
 
-<img src="readme/live-product/editor.ja.jpg" width="100%" alt="Studio のサンプルプロジェクト。左にコンポジションの一覧、中央にプレビュー、下にシーンのタイムラインと音声波形が表示されています。">
 
 同じ Studio ワークスペースで動画を確認し、クリップを配置して書き出せます。
 
@@ -365,28 +352,6 @@ npm start
 **エージェントを選んでください。** WorkBuddy、Codex、Claude Code、DeepSeek Harness には個別のセットアップ手順があります。それ以外のボタンからは MCP と CLI の共通接続手順を開けます。
 
 <p>
-  <a href="#workbuddy-setup"><img src="readme/agents/workbuddy-badge.svg" width="144" height="34" alt="WorkBuddy" /></a>
-  <a href="#agent-setup"><img src="readme/agents/codex-badge.svg" width="144" height="34" alt="Codex CLI" /></a>
-  <a href="#claude-setup"><img src="readme/agents/claude-code-badge.svg" width="144" height="34" alt="Claude Code" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/opencode-badge.svg" width="144" height="34" alt="OpenCode" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/hermes-badge.svg" width="144" height="34" alt="Hermes" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/antigravity-badge.svg" width="144" height="34" alt="Antigravity" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/gemini-badge.svg" width="144" height="34" alt="Gemini CLI" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/grok-build-badge.svg" width="144" height="34" alt="Grok Build" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/kimi-badge.svg" width="144" height="34" alt="Kimi CLI" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/cursor-badge.svg" width="144" height="34" alt="Cursor Agent" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/qwen-badge.svg" width="144" height="34" alt="Qwen Code" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/qoder-badge.svg" width="144" height="34" alt="Qoder CLI" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/copilot-badge.svg" width="144" height="34" alt="GitHub Copilot" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/pi-badge.svg" width="144" height="34" alt="Pi" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/kiro-badge.svg" width="144" height="34" alt="Kiro CLI" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/kilo-badge.svg" width="144" height="34" alt="Kilo" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/vibe-badge.svg" width="144" height="34" alt="Mistral Vibe" /></a>
-  <a href="#deepseek-setup"><img src="readme/agents/deepseek-badge.svg" width="144" height="34" alt="DeepSeek TUI / Harness" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/reasonix-badge.svg" width="144" height="34" alt="Reasonix" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/aider-badge.svg" width="144" height="34" alt="Aider" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/devin-badge.svg" width="144" height="34" alt="Devin" /></a>
-  <a href="#local-agent-connection"><img src="readme/agents/trae-badge.svg" width="144" height="34" alt="Trae CLI" /></a>
 </p>
 
 | 持ち込むもの | 動画への活かし方 |
@@ -410,7 +375,6 @@ Brand Kit セクションには、ブランド情報、語り口、確認済み�
 
 業界やブランドの制作体系を共有するには、[Motion Package v0.2 草案](motion-package-spec.md)と[作成ツール](../packages/motion-package/README.md)を使えます。デザインとモーションの文書、素材、依存関係、任意の `SKILL.md` をまとめます。同梱レシピは二つの入力例を示します。パッケージ検証は、Studio への自動取り込みや映像の再現性の検証とは別です。
 
-![Motion.md and brand context](readme/diagrams/creative-context.svg)
 
 <a id="resources-to-start-from"></a> <a id="motion-gallery"></a>
 
@@ -420,7 +384,6 @@ Brand Kit セクションには、ブランド情報、語り口、確認済み�
 
 参考動画のみの項目は再現ワークフローで制作します。編集可能なソースが付属する項目は、そのプロジェクトを直接アレンジできます。
 
-![テンプレートを選び、自分の内容に置き換える](readme/live-product/library.ja.jpg)
 
 [オンラインテンプレート一覧](https://open-design.ai/templates/)
 
@@ -434,13 +397,8 @@ Brand Kit セクションには、ブランド情報、語り口、確認済み�
 
 **モデル設定**で fal.ai に接続してカタログを更新すると、GPT Image 2.6、Nano Banana 2.1、FLUX.3、Seedance 2.5、Kling 4.0、Wan 3.0、Eleven v4 を検索できます。以下のプリセットは更新前にも表示されます。
 
-<p><img src="readme/models/codex.svg" width="133" alt="Codex Image">
-<img src="readme/models/nano-banana.svg" width="133" alt="Nano Banana 2">
-<img src="readme/models/flux.svg" width="133" alt="FLUX Schnell">
-<img src="readme/models/seedance.svg" width="133" alt="Seedance 2.0">
-<img src="readme/models/wan.svg" width="133" alt="Wan 2.2">
-<img src="readme/models/suno.svg" width="133" alt="Suno v4">
-<img src="readme/models/kokoro.svg" width="133" alt="Kokoro"></p>
+<p>
+</p>
 
 | 必要な素材 | 内蔵モデルカタログの例 | 動画への用途 |
 | --- | --- | --- |
@@ -451,7 +409,7 @@ Brand Kit セクションには、ブランド情報、語り口、確認済み�
 
 > 「Motion.md の Brand Kit と確定済みの台本を使って、冒頭のビジュアル、挿入カット、BGM、ナレーションを生成してください。選んだ素材をプロジェクトに入れ、音と映像を合わせてから全編を見せてください。」
 
-[内蔵モデル一覧](../src/services/model-gateway.ts) · [プロバイダー設定とエンドポイントの登録](model-gateway.md)
+内蔵モデル一覧 · [プロバイダー設定とエンドポイントの登録](model-gateway.md)
 
 <a id="technical-guide"></a>
 <a id="安装与技术文档"></a>
@@ -594,7 +552,6 @@ OpenMotion で添付の参考動画を自社ブランド向けに再構築して
 2. 「指示を表示」で内容を確認し、「テンプレートを再現」でコピーします。ブランド素材と制作要件を添えて、指示をエージェントに貼り付けます。
 3. エージェントが作成したプロジェクトを Studio で開き、編集して書き出します。
 
-![テンプレートのプレビュー、展開した指示、「テンプレートを再現」ボタン、コピー完了の通知が同じ画面に表示されています。](readme/live-product/remix.ja.jpg)
 
 <a id="open-projects-reusable-knowledge"></a> <a id="developer-architecture"></a>
 
@@ -604,7 +561,6 @@ Studio でタイムラインを調整するときも、エージェントがカ�
 
 #### モジュール間の連携
 
-![ローカルエージェントは 9 個の MCP プロジェクトツールで、Studio はローカル HTTP で接続。アプリケーションがバージョン、素材、書き出しを管理し、Model Gateway が素材を供給します。レンダラーが選んだバージョンを書き出して検証します。](readme/diagrams/runtime-architecture.ja.svg)
 
 エージェントは書き込み前にバージョンを確認するので、古いリクエストが直前の変更を上書きすることを防げます。生成した素材は選んだものだけがプロジェクトに入ります。書き出しには開始時点のバージョンを使い、その後の編集は次の版に反映されます。ファイル仕様は書き出し時に検証され、映像と音、間合いは再生して確認できます。
 
@@ -660,27 +616,27 @@ BYOA は既存の Agent クライアントを使い、素材ワークスペー�
 
 | 層 | 技術 | ソースの入口 |
 | --- | --- | --- |
-| **Studio と編集 UI** | React 19、TypeScript 5.9、Vite 6、Tailwind CSS 4、Zustand、CodeMirror、Dockview | [Studio ソース](../studio/src) · [Motion アプリ](../studio/src/motion/MotionApp.tsx) · [エディター開発](editor-fork.md) |
-| **アプリ実行環境** | CI で Node.js 26.11.1、ネイティブ HTTP、TypeScript 実行、ローカルファイル/JSON | [server.ts](../server.ts) · [ワークスペース](../src/services/workspace-service.ts) · [セッション設計](session-architecture.md) |
-| **エージェント接続** | ローカル stdio MCP、5 つの基本 Skills、生成したホストアダプター | [MCP HTTP](../src/mcp/http-transport.ts) · [ツールディスパッチャ](../src/mcp/tool-dispatcher.ts) · [アダプター生成](../scripts/export-adapters.ts) |
-| **マルチモーダル生成** | Codex メディアアダプター、Atlas Cloud predictions、fal.ai キュー連携、永続化した生成ジョブ | [Gateway サービス](../src/services/model-gateway.ts) · [提供元アダプター](../src/services/opendesign-adapter.ts) · [モデルカタログ](../src/services/model-gateway.ts) |
-| **合成と動き** | HTML/CSS/JS、GSAP、固定版の合成エンジン、ネイティブのタイムライン/履歴 | [エンジン連携](../hyperframes.ts) · [テンプレートソース](../template-library) · [版管理履歴](../src/services/version-history-service.ts) |
-| **レンダリングとメディア** | Chromium、Puppeteer Core、FFmpeg、FFprobe | [レンダリングサービス](../server.ts) · [出力検証器](../scripts/verify-export.ts) · [ネイティブ実行環境のロック](../scripts/runtime-lock.json) |
+| **Studio と編集 UI** | React 19、TypeScript 5.9、Vite 6、Tailwind CSS 4、Zustand、CodeMirror、Dockview | Studio ソース · Motion アプリ · [エディター開発](editor-fork.md) |
+| **アプリ実行環境** | CI で Node.js 26.11.1、ネイティブ HTTP、TypeScript 実行、ローカルファイル/JSON | server.ts · ワークスペース · [セッション設計](session-architecture.md) |
+| **エージェント接続** | ローカル stdio MCP、5 つの基本 Skills、生成したホストアダプター | MCP HTTP · ツールディスパッチャ · アダプター生成 |
+| **マルチモーダル生成** | Codex メディアアダプター、Atlas Cloud predictions、fal.ai キュー連携、永続化した生成ジョブ | Gateway サービス · 提供元アダプター · モデルカタログ |
+| **合成と動き** | HTML/CSS/JS、GSAP、固定版の合成エンジン、ネイティブのタイムライン/履歴 | エンジン連携 · [テンプレートソース](../template-library) · 版管理履歴 |
+| **レンダリングとメディア** | Chromium、Puppeteer Core、FFmpeg、FFprobe | レンダリングサービス · 出力検証器 · ネイティブ実行環境のロック |
 | **制作の知識** | Markdown、ソースパッケージ、プリセット、比較記録 | [Motion.md](motion-md.md) · [基本 Skills](../skills) · [コミュニティ Library](../library/README.md) |
-| **検証とパッケージ** | Node テスト、Vitest、Studio 検査、npm ロックファイル、明示的な配布一覧 | [テスト](../tests) · [Studio テスト](../studio/tests) · [CI](../.github/workflows/ci.yml) · [コンテナ構築](../deploy/Dockerfile) |
+| **検証とパッケージ** | Node テスト、Vitest、Studio 検査、npm ロックファイル、明示的な配布一覧 | テスト · Studio テスト · CI · コンテナ構築 |
 | **公開と学習 — 計画中** | プラットフォームアダプター、予約、版に関連するフィードバックと検索。実装設計は今後 | [Studio の構想](product/studio-vision.md) |
 
-依存関係の固定は [package.json](../package.json)、[package-lock.json](../package-lock.json) と[実行環境のロック](../scripts/runtime-lock.json)にあります。モデルと第三者ライブラリは各自の条件を保ち、アプリは Apache-2.0 です。
+依存関係の固定は package.json、package-lock.json と実行環境のロックにあります。モデルと第三者ライブラリは各自の条件を保ち、アプリは Apache-2.0 です。
 
 #### 開発に参加する
 
 | 得意分野 | 役立つ貢献 | 入口 |
 | --- | --- | --- |
-| **フロントエンドと操作** | タイムライン、素材生成 UI、アクセシビリティ、プレビューの改善 | [Studio](../studio/src) · [メディア生成 UI](../studio/src/motion/MediaGenerator.tsx) |
-| **AI とモデル基盤** | 共通のジョブ・素材フローで提供元アダプターやモデルプリセットを追加 | [Gateway 設計](product/media-generation-design.md) · [提供元アダプター](../src/services/opendesign-adapter.ts) |
+| **フロントエンドと操作** | タイムライン、素材生成 UI、アクセシビリティ、プレビューの改善 | Studio · メディア生成 UI |
+| **AI とモデル基盤** | 共通のジョブ・素材フローで提供元アダプターやモデルプリセットを追加 | [Gateway 設計](product/media-generation-design.md) · 提供元アダプター |
 | **エージェントと開発ツール** | ホストアダプター、Skill、リソースガイド、プロジェクト操作の改善 | [エージェントアダプター](agent-adapters.md) · [MCP 契約](mcp-phase1-tools.md) |
 | **動きとクリエイティブコード** | 実際の改編を添えた部品、ネイティブテンプレート、Motion.md パッケージ | [部品](../library/components/README.md) · [登録チェックリスト](../library/ENTRY_TEMPLATE.md) |
-| **動画とレンダリング** | 出力の信頼性、メディア処理、再現可能な検証の改善 | [エンジンの説明](hyperframes.md) · [出力検証器](../scripts/verify-export.ts) |
+| **動画とレンダリング** | 出力の信頼性、メディア処理、再現可能な検証の改善 | [エンジンの説明](hyperframes.md) · 出力検証器 |
 | **SNS 公開** | 計画中の接続層を設計：アカウント利用、公開確認、予約、版の対応付け | [公開の方向性](product/studio-vision.md) · [提案を議論する](https://github.com/nexu-io/openmotion/issues) |
 
 [ローカル設定](#quick-start)から始め、担当する層を選び、[CONTRIBUTING.md](../CONTRIBUTING.md) と [AGENTS.md](../AGENTS.md)に従ってください。プロジェクトと認証情報はチェックアウト外に置き、固定バージョンと上流ライセンスを維持します。
@@ -750,7 +706,7 @@ BYOA は既存の Agent クライアントを使い、素材ワークスペー�
 
 ブランド動画の制作者と該当箇所のタイムコードは各比較映像に添えています。[エージェントとモデルのロゴ](readme/models/README.md)
 
-OpenMotion のライセンスは [Apache-2.0](../LICENSE)です。第三者のコード、テンプレート、素材、フォントは元のライセンスとクレジットを保ちます。
+OpenMotion のライセンスは Apache-2.0です。第三者のコード、テンプレート、素材、フォントは元のライセンスとクレジットを保ちます。
 
 | 出典 | 関係 |
 | --- | --- |
@@ -763,9 +719,9 @@ OpenMotion のライセンスは [Apache-2.0](../LICENSE)です。第三者の�
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) / [Super-agent プロトタイプ](https://github.com/deepseek-ai/dsh-superagent-prototype) | エージェント拡張性と継続タスクの着想。プロトタイプは現行 OpenMotion ランタイムとは別 |
 | Claude Motion / CapCut / [ChatCut](https://chatcut.io/docs/what-is-chatcut) / [OpenChatCut](https://github.com/0xsline/OpenChatCut) | エージェント制作、使いやすい AI 編集、継続的な修正の製品参考 |
 | [OpusClip](https://www.opus.pro/calendar) | 配信と[外部の予約公開](https://www.opus.pro/tools/instagram-reels-scheduler)の製品参考。内蔵コネクターなし |
-| [GSAP](https://github.com/greensock/GSAP) / [FFmpeg](https://ffmpeg.org/) | 動画とメディアの依存ライブラリ。バージョンは [package.json](../package.json) と[実行環境のロック](../scripts/runtime-lock.json) |
+| [GSAP](https://github.com/greensock/GSAP) / [FFmpeg](https://ffmpeg.org/) | 動画とメディアの依存ライブラリ。バージョンは package.json と実行環境のロック |
 
-[素材の出典](readme/ASSETS.md) · [その他の展示素材の出典](readme/brand-showcase/README.md) · [フォントのライセンス](../web/design-system/fonts/NOTICES.txt) · [Studio のライセンス](../studio/LICENSE)
+[素材の出典](readme/ASSETS.md) · [その他の展示素材の出典](readme/brand-showcase/README.md) · フォントのライセンス · Studio のライセンス
 
 旧 HTML Anything アプリは [`legacy` ブランチ](https://github.com/nexu-io/openmotion/tree/legacy)に保存されています。現在のブランチと配布範囲は[リポジトリ移行ガイド](repository-migration.md) を参照してください。
 
@@ -774,8 +730,7 @@ OpenMotion のライセンスは [Apache-2.0](../LICENSE)です。第三者の�
 <a href="https://www.star-history.com/?repos=nexu-io%2Fopenmotion&amp;type=date">
   <picture>
     <source media="screen" srcset="https://raw.githubusercontent.com/nexu-io/openmotion/readme-charts/star-history.svg">
-    <img alt="毎日更新される OpenMotion の GitHub スター数の推移" src="readme/star-history.svg">
   </picture>
 </a>
 
-[オフライン用のスナップショット](readme/star-history.svg)
+オフライン用のスナップショット

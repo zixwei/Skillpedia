@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="public/openchatcut-icon.png" width="96" alt="OpenChatCut" />
 </p>
 
 <h1 align="center">OpenChatCut</h1>
@@ -55,7 +54,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/readme-pic/01-editor-overview.png" alt="OpenChatCut 编辑器总览：Agent 工作台、素材池、预览窗口与多轨时间线" />
 </p>
 
 <p align="center">
@@ -66,7 +64,6 @@
 ## 赞助商
 
 <p align="center">
-  <a href="https://ofox.ai/?utm_source=github&utm_medium=sponsorship&utm_content=openchatcut"><img src="assets/readme-pic/ofox-logo.svg" width="300" alt="OfoxAI" /></a>
 </p>
 
 **OfoxAI：一个平台，连接文本、图像与视频 AI**
@@ -78,7 +75,6 @@ OfoxAI 是统一的 AI API 平台，汇集文本、图像和视频模型，支�
 <br />
 
 <p align="center">
-  <a href="https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=0xsline&utm_content=openchatcut_logo"><img src="assets/readme-pic/apixo-seedream-zh.svg" width="170" alt="APIXO AI" /></a>
 </p>
 
 **[APIXO AI](https://apixo.ai/zh?utm_source=github&utm_medium=sponsorship&utm_campaign=0xsline&utm_content=openchatcut_text_brand)：一站式 AI 图片与视频创作平台**
@@ -136,7 +132,6 @@ OpenChatCut 是 **开源 ChatCut 替代方案**：把 **对话式 Agent** 和 **
 
 <p align="center">
   <br />
-  <img src="assets/readme-pic/wechat-community.jpg" width="220" alt="OpenChatCut 微信社区二维码" />
 </p>
 
 ---
@@ -148,31 +143,31 @@ OpenChatCut 是 **开源 ChatCut 替代方案**：把 **对话式 Agent** 和 **
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/02-project-dashboard.png" alt="OpenChatCut 本地工程管理界面" /><br />
+      <br />
       <sub><b>本地工程管理</b> — 创建、导入、复制、导出并继续编辑多个真实工程。</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/03-agent-transitions.png" alt="Agent 生成音乐并编辑海风日记工程的转场和多轨时间线" /><br />
+      <br />
       <sub><b>Agent 驱动的完整剪辑</b> — 生成音乐、调用工具并把转场、字幕与多轨素材写入时间线。</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/04-motion-graphics.png" alt="Agent 工具执行记录与 Motion Graphics 资源库" /><br />
+      <br />
       <sub><b>Motion Graphics 与 Agent</b> — 浏览动态图形模板，也可以让 Agent 生成并组合可继续编辑的 MG 片段。</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/05-effects.png" alt="OpenChatCut WebGL 视觉特效资源库" /><br />
+      <br />
       <sub><b>WebGL 视觉特效</b> — 像素化、双色调、鱼眼、万花筒、柔化与漏光等效果可直接应用到片段。</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/06-zoom.png" alt="OpenChatCut 镜头运动与缩放效果资源库" /><br />
+      <br />
       <sub><b>镜头运动与缩放</b> — 推拉、慢推、快速缩放和缓动镜头效果与时间线协同工作。</sub>
     </td>
     <td width="50%" valign="top" align="center">
-      <img src="assets/readme-pic/07-lut.png" alt="OpenChatCut 使用东京塔风景预览不同 LUT 色彩风格" /><br />
+      <br />
       <sub><b>LUT 与色彩风格</b> — 使用统一参考画面实时比较相机转换与胶片风格。</sub>
     </td>
   </tr>
@@ -227,7 +222,6 @@ OpenChatCut 是 **开源 ChatCut 替代方案**：把 **对话式 Agent** 和 **
 
 <p align="center">
   <a href="https://openchatcut.com/zh/resources">
-    <img src="assets/readme-pic/08-community-resources.png" alt="OpenChatCut 社区资源库" />
   </a>
 </p>
 
@@ -318,7 +312,7 @@ http://localhost:5199
 需要限制目录范围时，可在 `.env.local` 中填写英文逗号分隔的绝对路径，例如 `AGENT_IMPORT_ROOTS=/Volumes/Media,D:\Projects`；留空表示桌面端默认放行；浏览器端必须设置该白名单，留空时会拒绝这些工具。手动设置的范围同时适用于浏览和导入。源码运行会读取仓库根目录的文件；桌面安装包会从 Electron 用户数据目录读取：macOS 为 `~/Library/Application Support/OpenChatCut/`，Windows 为 `%APPDATA%\OpenChatCut\`，Linux 为 `$XDG_CONFIG_HOME/OpenChatCut/`（通常是 `~/.config/OpenChatCut/`）。修改后请重启应用。
 
 
-本地 H.264 导出会在 macOS 上优先使用 VideoToolbox，在兼容的 Windows 设备上优先使用 NVENC，失败时自动回退软件编码。可用 `OPENCHATCUT_RENDER_CONCURRENCY` 和 `OPENCHATCUT_MAX_ACTIVE_EXPORTS` 调整渲染并发及重型导出上限，用 `OPENCHATCUT_DISABLE_HARDWARE_ENCODING` 关闭硬件编码，或用 `OPENCHATCUT_H264_ENCODER` 覆盖 FFmpeg 侧的编码器选择；详见 [`.env.example`](.env.example)。
+本地 H.264 导出会在 macOS 上优先使用 VideoToolbox，在兼容的 Windows 设备上优先使用 NVENC，失败时自动回退软件编码。可用 `OPENCHATCUT_RENDER_CONCURRENCY` 和 `OPENCHATCUT_MAX_ACTIVE_EXPORTS` 调整渲染并发及重型导出上限，用 `OPENCHATCUT_DISABLE_HARDWARE_ENCODING` 关闭硬件编码，或用 `OPENCHATCUT_H264_ENCODER` 覆盖 FFmpeg 侧的编码器选择；详见 `.env.example`。
 
 ### 桌面端开发
 
@@ -463,7 +457,6 @@ OPENCHATCUT_EDITOR_URL=https://your-editor.example.com
 ## 架构
 
 <p align="center">
-  <img src="assets/readme-pic/openchatcut-runtime.svg" alt="OpenChatCut 运行时架构：Agent、MCP、EditorCore、本地存储、预览与渲染导出" />
 </p>
 
 <p align="center">

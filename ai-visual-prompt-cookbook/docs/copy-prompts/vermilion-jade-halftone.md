@@ -1,6 +1,5 @@
 # Vermilion Jade Halftone
 
-![Vermilion Jade Halftone preview](../../styles/vermilion-jade-halftone/preview-16x9.jpg)
 
 High-density sci-fi film poster language built from teal-green paper, giant vermilion title glyphs, cream highlights and ink-black halftone; it keeps occlusion, misregistration and wear while reorganizing the layout around new stories at different scales.
 

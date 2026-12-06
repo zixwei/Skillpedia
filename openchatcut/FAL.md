@@ -24,13 +24,11 @@ is billed to your Fal account, independently of the conversational assistant.
 
 ## Settings
 
-![Fal image model selection](assets/readme-pic/fal-image-settings.png)
 
-![Fal video model selection](assets/readme-pic/fal-video-settings.png)
 
 ## Supported catalog
 
-The catalog in [`shared/fal-models.ts`](shared/fal-models.ts) is the source of truth
+The catalog in `shared/fal-models.ts` is the source of truth
 for settings, assistant model choices, limits, and allowed endpoint paths.
 Each entry links to its official schema. Only listed modes and common inputs
 are supported; this is not arbitrary access to every endpoint in Fal's catalog.

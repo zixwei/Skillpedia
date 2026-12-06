@@ -13,7 +13,6 @@ Instructions, design tokens, 26 runnable skills and 2,144 design systems (2,087 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/brand/xias-cover-dark.png">
   <source media="(prefers-color-scheme: light)" srcset=".github/brand/xias-cover-light.png">
-  <img src=".github/images/hero.png" alt="XIAS: design-system doctrine for coding agents. 52 objective gates, 34 of which open a real browser: WCAG contrast in every state, axe roles and landmarks, keyboard, target size, reduced motion, no horizontal overflow at 280, token by intent, screen economy. 2,144 design systems, 52 component specs, 26 runnable skills, 14 DTCG token files, 16 framework adapters. Claude Code, Codex, Cursor, Copilot, Gemini CLI, Antigravity, Aider, MCP." width="900">
 </picture>
 
 <br>
@@ -63,11 +62,8 @@ product launch to a Thai public service page, every component harness, both
 reference screens and an iPhone Duo simulator), with a theme toggle. No install,
 no clone.
 
-<img src=".github/images/dashboard-light.png" alt="Atlas revenue console in light theme: sidebar navigation, a hero net-recurring-revenue figure at 2.48 million with a weekly bar chart, retention and churn cards, a donut of revenue by plan, an account ranking, regional sparklines, a sortable renewals table and an activity feed" />
 
-<img src=".github/images/dashboard-dark.png" alt="The same Atlas console in dark theme, rendered from the same token theme with no per-page palette" />
 
-<img src=".github/images/terminal-dark.png" alt="Meridian Terminal: a trading desk screen with a market ticker, candlestick chart with volume and moving average, order book with depth bars, cumulative depth curve, time and sales tape, watchlist sparklines, stacked area allocation, waterfall attribution, bubble chart and a correlation matrix" />
 
 **Meridian Terminal** is the density test: **ten chart types on one screen**:
 candlestick, volume, moving average, depth, order book, tape, sparklines,
@@ -84,12 +80,12 @@ cards, the range tabs move the numbers, and the table headers really sort.
 
 <table>
 <tr>
-<td width="50%"><img src=".github/images/reference-app-light.png" alt="Reference app in light theme: an Analytics screen led by one hero revenue metric, three smaller stats beneath it, a settings form, and a red Delete account action" /></td>
-<td width="50%"><img src=".github/images/reference-app-dark.png" alt="The same Analytics screen in dark theme, rendered from the same token theme with no per-page palette" /></td>
+<td width="50%"></td>
+<td width="50%"></td>
 </tr>
 <tr>
-<td><img src=".github/images/button-states-light.png" alt="Button harness in light theme showing primary, disabled, loading, secondary, danger and toggle states side by side" /></td>
-<td><img src=".github/images/button-states-dark.png" alt="The same button states in dark theme, with the destructive action still wearing the danger variant" /></td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -110,8 +106,8 @@ Delete Account. Right: the reference app in this repo.
 
 <table>
 <tr>
-<td width="50%"><img src=".github/images/before-slop.png" alt="A generated-looking analytics dashboard: purple gradient header with emoji, four identical stat cards, grey low-contrast labels, tiny icon buttons, and a blue Delete Account button" /><br><b>Statistical defaults</b></td>
-<td width="50%"><img src=".github/images/reference-app-light.png" alt="The same dashboard built to the kit's rules: one hero revenue metric leading, three smaller stats, a settings panel, and a red Delete account action" /><br><b>Built to the rules</b></td>
+<td width="50%"><br><b>Statistical defaults</b></td>
+<td width="50%"><br><b>Built to the rules</b></td>
 </tr>
 </table>
 
@@ -537,10 +533,10 @@ caught two real defects the 34-check gate had missed. See `evals/README.md`.
 | [docs/BRANCHING.md](docs/BRANCHING.md) | One concern per branch, one commit per merge, and the settings that enforce it |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Why PRs are not merged, what to report instead, and how a gate that can still say no is built |
 | [SECURITY.md](SECURITY.md) | What `init` writes, what each hook does and when, the one network request, no telemetry, and how to report a vulnerability |
-| [scripts/](scripts/) | Every gate, as plain Node and Python you can read. [hooks/](hooks/) holds the three plugin hooks, [mcp/](mcp/) the MCP server, [bin/cli.js](bin/cli.js) the installer |
-| [stats.json](stats.json) | Every count this README states, computed from the files by `scripts/stats.mjs`. `npm test` fails if the prose and the files disagree |
+| scripts/ | Every gate, as plain Node and Python you can read. hooks/ holds the three plugin hooks, mcp/ the MCP server, bin/cli.js the installer |
+| stats.json | Every count this README states, computed from the files by `scripts/stats.mjs`. `npm test` fails if the prose and the files disagree |
 | [CLAUDE.md](CLAUDE.md) | The always-on brief the agent actually reads |
-| [.claude/rules/](.claude/rules/) | The depth behind it: tokens and colour, type and spacing, components, accessibility, frameworks, review, brand and operations |
+| .claude/rules/ | The depth behind it: tokens and colour, type and spacing, components, accessibility, frameworks, review, brand and operations |
 | [taste/](taste/) | The anti-slop doctrine and motion choreography. The 2,144 design systems live in [design-systems/](design-systems/) |
 
 ---

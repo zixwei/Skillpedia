@@ -1,7 +1,7 @@
 # Code Review Report
 
 > After filling this Markdown (or instead for the shareable artifact), write
-> `review-conclusion.json` (see [review-conclusion.json](review-conclusion.json))
+> `review-conclusion.json` (see review-conclusion.json)
 > into the evidence pack and run:
 >
 > ```bash

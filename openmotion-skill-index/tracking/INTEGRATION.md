@@ -198,7 +198,7 @@ An OM-only receiver transformation preserves coarse GeoIP and removes raw IP and
 precise location after the existing GeoIP transformation; non-OM events are unchanged.
 Do not add client IP lookups or collect IP in callers.
 Device timezone is separate from GeoIP timezone; VPN/proxy egress may differ.
-See [configuration, privacy and limits](README.md) and [coarse GeoIP](posthog-geoip.hog).
+See [configuration, privacy and limits](README.md) and coarse GeoIP.
 
 Tracking is on by default in every application environment and version, including
 stable, test/prerelease and local builds. Studio **Privacy settings → Share usage

@@ -123,9 +123,9 @@ or transfers between host and accelerator. These procedures propose checks; they
 do not establish a throughput gain or safe memory percentage.
 
 The [source case](references/pytorch-host-copy.md) and
-[readset](references/pytorch-host-copy-readset.json) inspect selected PyTorch
+readset inspect selected PyTorch
 v2.8.0 implementation and official documentation directly. The separate
-[CPython document readset](references/cpython-free-threading-readset.json) only
+CPython document readset only
 corrects build/runtime GIL detection and compatibility guidance. Neither is a
 device test. Status remains **candidate**, empirical validation **not_run**.
 Historical links that were not revalidated are retained as
@@ -277,7 +277,7 @@ as separate measurements. More worker processes or threads need a correctness,
 serialization and resource-cost comparison; no fixed task duration or startup
 time determines the winner.
 
-The [CPython v3.13.0 document slice](references/cpython-free-threading-readset.json)
+The CPython v3.13.0 document slice
 describes an optional experimental free-threaded build. Build capability and the
 running process's GIL state are different. Inspect them after importing the
 application's actual dependencies:

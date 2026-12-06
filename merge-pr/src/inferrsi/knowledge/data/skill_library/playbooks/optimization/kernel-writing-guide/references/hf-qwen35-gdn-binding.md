@@ -3,7 +3,7 @@
 Use this reference to qualify a concrete HF Qwen3.5 caller before adapting
 convolution or Gated DeltaNet (GDN). State: candidate; native/model/device/
 numerical/performance execution `not_run`; agent efficacy `not_evaluated`.
-The [source ledger](hf-qwen35-gdn-source.json) owns both release identities,
+The source ledger owns both release identities,
 inspected spans, Git blob IDs and SHA-256 digests. These are research-source
 revisions, not experiment results or installation instructions. Read the
 [five source cases](../cases/hf-qwen35-gdn-binding.md) after resolving the layer.

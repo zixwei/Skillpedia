@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | **日本語** | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-作成テンプレートとは、[`template/<module>/<id>/<version>/`](../../../template/) 配下のフォルダで、`template.json` とローカルアセットを含むものです。テンプレートは画像生成・動画生成・カバー生成のビジュアルピッカーを支え、ユーザーは空白のプロンプトではなくあなたのプリセットから作成を始められます。このガイドでは追加方法を説明します。
+作成テンプレートとは、`template/<module>/<id>/<version>/` 配下のフォルダで、`template.json` とローカルアセットを含むものです。テンプレートは画像生成・動画生成・カバー生成のビジュアルピッカーを支え、ユーザーは空白のプロンプトではなくあなたのプリセットから作成を始められます。このガイドでは追加方法を説明します。
 
 ---
 

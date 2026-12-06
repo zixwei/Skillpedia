@@ -87,7 +87,7 @@ Recommended flow: **scaffold → interview per phase → write concepts → `okf
 
 - [`assets/frontmatter_template.md`](assets/frontmatter_template.md) — concept frontmatter template
 - [`assets/index_template.md`](assets/index_template.md) / [`assets/log_template.md`](assets/log_template.md) — models for the reserved files
-- [`assets/exemplo-bundle/`](assets/exemplo-bundle/) — mini example bundle (`00-fundacao` + `index.md` + `log.md`)
+- `assets/exemplo-bundle/` — mini example bundle (`00-fundacao` + `index.md` + `log.md`)
 
 ---
 

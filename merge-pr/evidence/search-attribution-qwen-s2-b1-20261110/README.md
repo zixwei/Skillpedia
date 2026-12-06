@@ -6,7 +6,7 @@ Ascend. It recommended checking initialization memory before attempting the
 combination. The round produced a recommendation and had no candidate or new
 device measurement.
 
-Open the [generated round record](search/round-1.json) to trace that decision.
+Open the generated round record to trace that decision.
 
 1. In `events`, `file-39` records the initial read of the Qwen case. The later
    search `file-73` records the query, scope and tool response. Under
@@ -20,7 +20,7 @@ Open the [generated round record](search/round-1.json) to trace that decision.
    explain the partial coverage. `counts` is null. The individual verified
    passages and decisions remain available in the same file.
 
-The [round outcome](results/summary.json) summarizes the decision and its limits.
+The round outcome summarizes the decision and its limits.
 The corpus was frozen at [InferMatrixLab/InferRSI revision f6d2007](https://github.com/InferMatrixLab/InferRSI/tree/f6d200775d554d08fb73673833611dd6ac02d14b/src/inferrsi/data/skill_library).
 The reviewed passages come from three public sources.
 

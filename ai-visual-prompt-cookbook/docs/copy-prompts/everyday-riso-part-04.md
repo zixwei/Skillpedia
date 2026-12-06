@@ -1,6 +1,5 @@
 # Everyday Riso — Part 4
 
-![Everyday Riso — Part 4 preview](../../styles/everyday-riso-part-04/preview-16x9.jpg)
 
 Part 4 of Everyday Riso: the cheerful bearded grandfather's afternoons — a giant harvest pumpkin, a winning xiangqi piece, an endless nap blanket and a huge fresh catch — in the same three-ink orange, olive and near-black risograph system on cream paper, with exactly one absurdly oversized object, visible misregistration and halftone grain, and one tiny black corner label.
 

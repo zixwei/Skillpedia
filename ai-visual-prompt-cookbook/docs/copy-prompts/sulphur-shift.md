@@ -1,6 +1,5 @@
 # Sulphur Shift
 
-![Sulphur Shift preview](../../styles/sulphur-shift/preview-16x9.jpg)
 
 A shift-worker character zine on sulphur paper: workers, oversized tools and perforated recorder strips spat from machines compress each moment of operation into a rough-printed character poster.
 

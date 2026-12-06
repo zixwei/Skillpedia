@@ -56,10 +56,12 @@ Each of these loaded on every plain-language test prompt. [See all verified skil
 | [i18n-localization](engineering/i18n-localization/) | Finds missing keys, broken placeholders and wrong plural forms before a language ships | `i18n-localization` |
 | [month-end-close](finance/month-end-close/) | Runs the close calendar, proves reconciliations and refuses boilerplate variance explanations | `month-end-close` |
 | [cmmc-readiness](ra-qm-team/cmmc-readiness/) | Scores CMMC 2.0 Level 2 readiness, SPRS and POA&M close-out | `cmmc-readiness` |
-| [cra-readiness](ra-qm-team/cra-readiness/) | EU Cyber Resilience Act: Article 14 reporting clock, product classes, Annex I and SBOM gates | `cra-readiness` |
+| cra-readiness | EU Cyber Resilience Act: Article 14 reporting clock, product classes, Annex I and SBOM gates | `cra-readiness` |
 
-[^hermes]: Hermes Agent is **BYO-sync tier**: the repo ships a pre-generated `.hermes/skills/claude-skills/` tree, but you run `python scripts/sync-hermes-skills.py` once locally to install into `~/.hermes/skills/`. Uses the same agentskills.io SKILL.md standard — no format conversion.
-[^vibe]: Mistral Vibe is also **BYO-sync tier**: the repo ships a pre-generated `.vibe/skills/claude-skills/` tree, run `./scripts/vibe-install.sh` once locally to install into `~/.vibe/skills/`. Same agentskills.io SKILL.md standard — no format conversion. Docs: <https://docs.mistral.ai/mistral-vibe/agents-skills>.
+[^hermes]:
+    Hermes Agent is **BYO-sync tier**: the repo ships a pre-generated `.hermes/skills/claude-skills/` tree, but you run `python scripts/sync-hermes-skills.py` once locally to install into `~/.hermes/skills/`. Uses the same agentskills.io SKILL.md standard — no format conversion.
+[^vibe]:
+    Mistral Vibe is also **BYO-sync tier**: the repo ships a pre-generated `.vibe/skills/claude-skills/` tree, run `./scripts/vibe-install.sh` once locally to install into `~/.vibe/skills/`. Same agentskills.io SKILL.md standard — no format conversion. Docs: <https://docs.mistral.ai/mistral-vibe/agents-skills>.
 
 ---
 
@@ -114,7 +116,7 @@ All three work together. See [Orchestration](#orchestration) for how to combine 
 /plugin install grill-me@claude-code-skills                     # Plan interrogator
 ```
 
-Only names listed in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) can be installed. Most skills (for example `skill-security-auditor` or `content-creator`) ship inside a domain bundle, so install the bundle that contains them. Run `/plugin` and open the marketplace to browse every installable name.
+Only names listed in `.claude-plugin/marketplace.json` can be installed. Most skills (for example `skill-security-auditor` or `content-creator`) ship inside a domain bundle, so install the bundle that contains them. Run `/plugin` and open the marketplace to browse every installable name.
 
 ### Claude Code (Recommended)
 
@@ -140,7 +142,7 @@ Only names listed in [`.claude-plugin/marketplace.json`](.claude-plugin/marketpl
 /plugin install grill-me@claude-code-skills                     # Plan interrogator
 ```
 
-Only names listed in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) can be installed. Most skills (for example `skill-security-auditor` or `content-creator`) ship inside a domain bundle, so install the bundle that contains them. Run `/plugin` and open the marketplace to browse every installable name.
+Only names listed in `.claude-plugin/marketplace.json` can be installed. Most skills (for example `skill-security-auditor` or `content-creator`) ship inside a domain bundle, so install the bundle that contains them. Run `/plugin` and open the marketplace to browse every installable name.
 
 ### Gemini CLI
 
@@ -163,7 +165,7 @@ npx agent-skills-cli add alirezarezvani/claude-skills --agent codex
 # Or: git clone + ./scripts/codex-install.sh --category <name>  (no arguments lists categories)
 ```
 
-Codex can also install whole plugins: `codex plugin marketplace add alirezarezvani/claude-skills`, then `codex plugin add <plugin>@claude-code-skills`. The catalog at [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) lists every plugin whose skills Codex loads, and CI installs each one with the real Codex CLI.
+Codex can also install whole plugins: `codex plugin marketplace add alirezarezvani/claude-skills`, then `codex plugin add <plugin>@claude-code-skills`. The catalog at `.agents/plugins/marketplace.json` lists every plugin whose skills Codex loads, and CI installs each one with the real Codex CLI.
 
 ### OpenClaw
 
@@ -248,7 +250,7 @@ Run `./scripts/convert.sh --tool all` to generate tool-specific outputs locally.
 | **💰 Finance** | 8 | Financial analyst (DCF, budgeting, forecasting), SaaS metrics coach, business investment advisor, stock-analysis (sector-relative fundamentals, 26 sector playbooks, forensic + IPO modes), passive-deal-screener (LP-side private deal screening, not investment advice), **month-end-close** (close calendar on its critical path, reconciliation proof with aging, flux gate that refuses boilerplate explanations) | [finance/](finance/) |
 | **🧬 Agent Launcher** ✨new | 6 | Build/launch/grade/schedule **Claude Managed Agents** in your own account — orchestrator (`context: fork` goal router) + `interview` + `stage-launch` + `grade-iterate` (bounded outcome loop) + `run-without-you` (cron deployment loop) + `wrap-up`. Every session starts with a goal; deterministic BYOK scaffolders (no API calls). Re-implements Anthropic's launch-your-agent (Apache-2.0) | [agent-launcher/](agent-launcher/) |
 | **🎬 Video Studio** ✨new | 4 | Brief to finished MP4 through a free code animatic: `video-director` (brief gate, upgrade protocol) + `video-beat-board` (times beats, refuses scripts that don't fit) + `video-animatic` (scene.v1 → seekable HTML → frame-exact render, readability/flash/contrast linter) + `video-conform` (loudness, captions, post-encode QC). AI shots only through your own MCP connector, quoted per shot, after a yes | [video/](video/) |
-| **🔄 Loop Library** | 1 | `loop-library` — discover, find, audit/repair, adapt, and design bounded AI-agent loops; reads the live catalog from signals.forwardfuture.ai at runtime (vendored verbatim from [Forward-Future/loop-library](https://github.com/Forward-Future/loop-library)) | [loop-library/](loop-library/) |
+| **🔄 Loop Library** | 1 | `loop-library` — discover, find, audit/repair, adapt, and design bounded AI-agent loops; reads the live catalog from signals.forwardfuture.ai at runtime (vendored verbatim from [Forward-Future/loop-library](https://github.com/Forward-Future/loop-library)) | loop-library/ |
 | **📄 Markdown → HTML** | 5 | `markdown-html-orchestrator` (doctype router) + `design-system` (WCAG-AA brand tokens) + `md-document` (long-form) + `md-review` (2-col code review) + `md-slides` (single-file deck) — markdown-to-interactive-HTML converter | [markdown-html/](markdown-html/) |
 
 ---
@@ -454,7 +456,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT — see LICENSE for details.
 
 ---
 

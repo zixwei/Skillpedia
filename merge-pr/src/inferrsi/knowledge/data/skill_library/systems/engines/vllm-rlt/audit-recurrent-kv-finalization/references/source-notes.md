@@ -1,6 +1,6 @@
 # Pinned vLLM-RLT source observations
 
-Source: InferMatrixLab/vllm-rlt at `4a350344027960a48384626aa646f1765fda6d4f`, tree `4c2cab1f497513ea0590060eb53ee0b179a5bf70`. Repository ID 1363830789 preserves the former ThinkFlowLab owner lineage. Identity/license acquisition on 2026-10-23 is retained from the descriptor intake; the added caller/consumer files were read at the same immutable tree. The [file ledger](source-identity.json) records exact blobs, byte hashes, roles and bounded ranges. Only this readset is claimed.
+Source: InferMatrixLab/vllm-rlt at `4a350344027960a48384626aa646f1765fda6d4f`, tree `4c2cab1f497513ea0590060eb53ee0b179a5bf70`. Repository ID 1363830789 preserves the former ThinkFlowLab owner lineage. Identity/license acquisition on 2026-10-23 is retained from the descriptor intake; the added caller/consumer files were read at the same immutable tree. The file ledger records exact blobs, byte hashes, roles and bounded ranges. Only this readset is claimed.
 
 ## Applicability and inference boundary
 
@@ -43,6 +43,6 @@ The original test tuple is CPU/float32/Torch attention with 2 layers, 1 KV head,
 
 ## License and retained attribution
 
-The upstream root [LICENSE](../LICENSE) is retained byte-for-byte. [NOTICE](NOTICE.md) retains ByteDance/Ouro-1.4B architecture/configuration revision `574fa66cb8bf5abdc979642d01cf2b79b16bfab1` and Qwen/Alibaba/HuggingFace attribution. The newly inspected Ouro source repeats this Apache-2.0 lineage at 1–5. Procedure prose paraphrases the bounded implementation; no implementation code is copied. Model weights and their complete licensing were not audited.
+The upstream root LICENSE is retained byte-for-byte. [NOTICE](NOTICE.md) retains ByteDance/Ouro-1.4B architecture/configuration revision `574fa66cb8bf5abdc979642d01cf2b79b16bfab1` and Qwen/Alibaba/HuggingFace attribution. The newly inspected Ouro source repeats this Apache-2.0 lineage at 1–5. Procedure prose paraphrases the bounded implementation; no implementation code is copied. Model weights and their complete licensing were not audited.
 
 The fixed README at 70–75 recommends the synchronous path and records unresolved asynchronous-preemption output and asynchronous-self-speculation cleanup warnings. Those warnings are preserved as exclusions, not treated as repaired. The capacity planner, native Triton/FlashAttention implementations and asynchronous routing kernel are not mechanisms distilled here.

@@ -160,7 +160,7 @@ InferRSI defaults. `--ignore-foreign-load` records rather than gates foreign
 load and must remain visible as a changed policy. Process survey output, model
 paths, host names and command lines require privacy review before publication.
 
-The bundled [record auditor](../scripts/audit_benchmark_record.py) adapts only
+The bundled record auditor adapts only
 the safe supplied-record validation idea: source/mode/count fields, positive
 finite times/rates, token IDs and FNV digest. It reads one JSON file and uses
 only Python's standard library. It neither imports the upstream runner/MLX nor

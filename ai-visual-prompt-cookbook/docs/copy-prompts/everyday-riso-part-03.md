@@ -1,6 +1,5 @@
 # Everyday Riso — Part 3
 
-![Everyday Riso — Part 3 preview](../../styles/everyday-riso-part-03/preview-16x9.jpg)
 
 Part 3 of Everyday Riso: a recurring cheerful grandfather with a round paper-white beard, small round glasses and an olive cardigan — morning exercise, the paper, slow tea and a walk with an old friend — in the same three-ink orange, olive and near-black risograph system on cream paper, with exactly one absurdly oversized object, visible misregistration and halftone grain, and one tiny black corner label.
 

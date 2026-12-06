@@ -27,7 +27,7 @@ Use the existing [editing contract](edit-core.md), project queue and isolated pr
 
 ## Implementation
 
-1. [The scheduler](../../studio/src/player/committedPreview.ts) checks ownership before and after an asynchronous paint or scene recovery. A late receipt can confirm persistence while a newer revision owns presentation. The committed-edit path distinguishes applied, superseded, scene rebuild required and unconfirmed communication. A lost paint acknowledgment triggers a mounted-version probe.
+1. The scheduler checks ownership before and after an asynchronous paint or scene recovery. A late receipt can confirm persistence while a newer revision owns presentation. The committed-edit path distinguishes applied, superseded, scene rebuild required and unconfirmed communication. A lost paint acknowledgment triggers a mounted-version probe.
 2. The compiler identifies unique, independently mounted leaf scenes in eligible previews. Studio can present a verified sibling update while a gesture or save owns another leaf. Shared dependencies, root changes and unknown targets retain document-wide coordination. File views, conflict handling and durable writes still settle through their existing owners.
 3. For a parked scene the player can verify a change against its compiled markup and remember accepted geometry or caption edits for remount. Captions support bounded literal text and plain line breaks. For more complex changes, the bridge can recover matching scene fragments from one compilation or request document replacement when shared code or runtime behavior requires it.
 

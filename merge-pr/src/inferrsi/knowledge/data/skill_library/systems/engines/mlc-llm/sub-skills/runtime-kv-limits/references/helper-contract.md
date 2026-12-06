@@ -1,6 +1,6 @@
 # Declared-limit helper contract
 
-[audit_kv_limit_declarations.py](../scripts/audit_kv_limit_declarations.py)
+audit_kv_limit_declarations.py
 provides `audit(plan)` and `example()`. It reproduces only selected clamp/minimum
 rules on supplied declarations. It does not import the source, parse native
 JSON, validate all engine overrides, inspect metadata/weights/devices or compute

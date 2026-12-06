@@ -1,6 +1,5 @@
 # Neon Plush Gadget Pop 3D Style
 
-![Neon Plush Gadget Pop 3D Style preview](../../styles/neon-plush-gadget-pop-3d-style/preview-16x9.jpg)
 
 A glossy toy-advertising 3D style built from acid lime studio backdrops, oversized fuzzy plush mascots, chunky tech props, soft textile surfaces, translucent plastic accessories, checkerboard cards, sticker-like icons, hot-pink burst graphics, and bright commercial lighting.
 

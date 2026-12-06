@@ -36,7 +36,6 @@ dlazy banana-pro \
 
 **输出**
 
-<img src="../../docs/creative-scene/example-output.jpg" width="320">
 
 `example-output.jpg` — 3:4 / 2K，18 credits。人物、穿着、法式咖啡馆场景、三分之三正面半身景别与暖白影调全部按描述落位。
 

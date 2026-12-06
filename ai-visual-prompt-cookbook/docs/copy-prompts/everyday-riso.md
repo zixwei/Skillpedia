@@ -1,6 +1,5 @@
 # Everyday Riso
 
-![Everyday Riso preview](../../styles/everyday-riso/preview-16x9.jpg)
 
 Warm, cute everyday-life risograph posters: one chunky rounded person does an ordinary daily action while exactly one object is absurdly oversized. Printed in three inks only (warm orange, olive green, near-black details) on cream paper, with visible misregistration, ink grain, coarse halftone shading and brown orange-over-olive overprint, plus one tiny black corner label.
 

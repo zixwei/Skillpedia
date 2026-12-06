@@ -6,7 +6,7 @@ counterexamples for the existing RSI evidence workflow; it does not implement a
 controller or change InferRSI's RunSpec, authorization or verdict rules.
 
 The source is [LoopX at `f094b2cfb2acde7a4a0d4d875bba52f64ac31ba9`](https://github.com/loopx-project/loopx/tree/f094b2cfb2acde7a4a0d4d875bba52f64ac31ba9),
-inspected on 2026-10-26. [The ledger](source-ledger.json) records actual file
+inspected on 2026-10-26. The ledger records actual file
 bytes, Git blob identities, inspected sections and exclusions. Code, document
 intent, test assertions and deductions have separate meanings. Upstream tests
 were read, not run; empirical validation is `not_run` and agent efficacy is not
@@ -69,7 +69,7 @@ material does not establish LoopX runtime behavior or incremental skill benefit.
 
 ## License and attribution
 
-The pinned source uses Apache-2.0. Preserve its original [LICENSE](LICENSE)
+The pinned source uses Apache-2.0. Preserve its original LICENSE
 and [NOTICE](NOTICE.md). The notice credits LoopX contributors and its creator
 huangruiteng, and records MIT distribution through v0.4.7; the retained
 [historical MIT text](LICENSE-MIT.md) does not relicense current code.

@@ -53,7 +53,7 @@ From an MCP host, `start_live_watch(target=..., kind="browser")`.
 
 All four report the same session id, the same state, the same event count and
 the same navigation epoch, because all four are views over one event log —
-[a test asserts it](../../tests/live/test_browser_live.py).
+a test asserts it.
 
 ## Where a browser session may go
 

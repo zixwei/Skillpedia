@@ -40,5 +40,5 @@ ticket.
 transcript, OCR, and every answered question with evidence — that any
 reviewer opens in a browser with nothing installed.
 
-Live example: [`examples/10-structured-extraction/`](../../examples/10-structured-extraction/)
+Live example: `examples/10-structured-extraction/`
 (the ERROR 502 clip: bug report found=true with frame + timestamp).

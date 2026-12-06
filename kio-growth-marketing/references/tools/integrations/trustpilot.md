@@ -8,7 +8,7 @@ Business review management platform for collecting, managing, and showcasing cus
 |-------------|-----------|-------|
 | API | ✓ | Business Units, Reviews, Invitations, Tags |
 | MCP | - | Not available |
-| CLI | ✓ | [trustpilot.js](../../../scripts/clis/trustpilot.js) |
+| CLI | ✓ | trustpilot.js |
 | SDK | ✓ | Node.js (official), community wrappers |
 
 ## Authentication
