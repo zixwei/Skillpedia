@@ -90,8 +90,8 @@ To save effort, you can also point the AI at this repository's `harness/render.m
 | Google Chrome | Capturing frames headlessly | Found in its default macOS location; elsewhere set `MG_CHROME=<path>` |
 | ffmpeg | Joining picture and sound | `brew install ffmpeg` or `sudo apt install ffmpeg` |
 | Python 3.11 or later | The soundtracks (`audio.py`) and the asset scripts | `pip install -r requirements.txt` |
-| Blender | Only the 3D film | demos/04-3d-render/README.md |
-| The fonts | Lettering that matches the films | Not in the repository; assets/fonts/README.md lists them |
+| Blender | Only the 3D film | [demos/04-3d-render/README.md](demos/04-3d-render/README.md) |
+| The fonts | Lettering that matches the films | Not in the repository; [assets/fonts/README.md](assets/fonts/README.md) lists them |
 
 ```bash
 # from the repository root
@@ -103,7 +103,7 @@ python3 -m http.server 8000                    # preview: http://localhost:8000/
 ```
 
 - Serve from the repository root: the paths inside the films (`/assets/...`, `/node_modules/...`) are relative to it.
-- The 3D film's picture is a Blender-rendered frame sequence; the steps are in demos/04-3d-render/README.md.
+- The 3D film's picture is a Blender-rendered frame sequence; the steps are in [demos/04-3d-render/README.md](demos/04-3d-render/README.md).
 
 ## What is in the repository
 
@@ -130,7 +130,7 @@ The site is about 575 MB, 420 MB of it video. GitHub Pages allows 1 GB per site 
 
 ## Good to know
 
-- The font files are not in the repository: their licences differ, and the Chinese fonts are large. assets/fonts/README.md lists which ones are needed and where they go. Without them the browser falls back to system fonts, and the lettering will differ from the films.
+- The font files are not in the repository: their licences differ, and the Chinese fonts are large. [assets/fonts/README.md](assets/fonts/README.md) lists which ones are needed and where they go. Without them the browser falls back to system fonts, and the lettering will differ from the films.
 - The same prompt makes a different film every time. Each original film went through several rounds of iteration; a single run usually does not reach the same finish.
 - The soundtrack scripts are deterministic: rerun in the same environment, they give the same result every time. Rerun with the versions in `requirements.txt`, 4 of them match the films' audio (within the least significant bit) and the other 11 differ in places, probably because of changes in the numerical libraries.
 - When you make your own films, use only assets licensed for commercial use (CC0, OFL and the like). The prompts already ask for this.
@@ -139,7 +139,7 @@ The site is about 575 MB, 420 MB of it video. GitHub Pages allows 1 GB per site 
 
 - The code, prompts, docs and films made for this project are released under the [MIT License](LICENSE).
 - Third-party files keep their own licences. The instrument samples (VCSL), the HDRI, the paper texture, the photos and the HUD film's map data (Natural Earth) are CC0 or public domain. `site/vendor/highlight.min.js` is BSD-3-Clause (its licence). The glyph outlines in `demos/04-3d-render/assets/mesh/` and `demos/08-morph/glyphs.json` come from fonts under the SIL Open Font License and stay under it.
-- The font files are not in the repository and keep their own licences; assets/fonts/README.md lists them.
+- The font files are not in the repository and keep their own licences; [assets/fonts/README.md](assets/fonts/README.md) lists them.
 
 <a id="support"></a>
 

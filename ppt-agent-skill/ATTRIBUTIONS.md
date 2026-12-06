@@ -43,7 +43,7 @@
 |------|------|
 | 风格库 | 26 种预置风格，分 5 个板块，各有 1280×720 标杆 mock 与截图 |
 | 图表库 | 18 种纯 HTML/CSS/SVG 图表，分基础 / 进阶 / 复杂三层 |
-| 排版 | `typography.md` 14 条 |
+| 排版 | [`typography.md`](references/typography.md) 14 条 |
 | 导出管线 | 选择性栅格化、完整仿射变换、卡片成组、字体映射与按宽度缩字号（`html2svg.py` / `svg2pptx.py`） |
 | 动效 | 页间切换与卡片入场动画（`pptx_motion.py`） |
 | 合同与校验 | `contracts.py` 单一真源、`validate.py` 严格模式、`smoke_test.py` |

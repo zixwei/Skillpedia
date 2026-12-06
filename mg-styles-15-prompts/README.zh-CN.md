@@ -90,8 +90,8 @@ Every film comes with its style notes, its full prompt and its complete source.
 | Google Chrome | 无头逐帧截图 | macOS 默认位置会自动找到；其他系统用 `MG_CHROME=<路径>` 指定 |
 | ffmpeg | 合成画面和音轨 | `brew install ffmpeg` 或 `sudo apt install ffmpeg` |
 | Python 3.11 或更新 | 配乐脚本（`audio.py`）和生成素材的脚本 | `pip install -r requirements.txt` |
-| Blender | 只有 3D 那支要用 | demos/04-3d-render/README.md |
-| 字体 | 让字形和成片一致 | 不在仓库里，清单见 assets/fonts/README.md |
+| Blender | 只有 3D 那支要用 | [demos/04-3d-render/README.md](demos/04-3d-render/README.md) |
+| 字体 | 让字形和成片一致 | 不在仓库里，清单见 [assets/fonts/README.md](assets/fonts/README.md) |
 
 ```bash
 # 在仓库根目录
@@ -103,7 +103,7 @@ python3 -m http.server 8000                    # 预览：http://localhost:8000/
 ```
 
 - 页面要从仓库根目录起服务，片子里的路径（`/assets/...`、`/node_modules/...`）都相对根目录。
-- 3D 那支的画面是 Blender 渲染的序列帧，步骤见 demos/04-3d-render/README.md。
+- 3D 那支的画面是 Blender 渲染的序列帧，步骤见 [demos/04-3d-render/README.md](demos/04-3d-render/README.md)。
 
 ## 仓库里有什么
 
@@ -130,7 +130,7 @@ python3 -m http.server 8000                    # 预览：http://localhost:8000/
 
 ## 需要知道的
 
-- 字体文件没有放进仓库（授权各不相同，中文字体也很大）。需要哪些、放在哪里，见 assets/fonts/README.md。缺字体时浏览器会用系统字体代替，画面里的字形会和成片不一样。
+- 字体文件没有放进仓库（授权各不相同，中文字体也很大）。需要哪些、放在哪里，见 [assets/fonts/README.md](assets/fonts/README.md)。缺字体时浏览器会用系统字体代替，画面里的字形会和成片不一样。
 - 同一份提示词每次做出来的片子都不一样。原片每支都经过多轮迭代，一次运行通常达不到原片的完成度。
 - 配乐脚本是确定性的：同一环境下重跑，结果每次相同。用 `requirements.txt` 里的版本重跑，有 4 支和成片音轨一致（误差在最低有效位以内），其余 11 支有局部差异，原因可能是数值库版本的变化。
 - 做自己的片子时，字体、图片等素材请只用允许商用的授权（CC0、OFL 等），提示词里已经这样要求。
@@ -139,7 +139,7 @@ python3 -m http.server 8000                    # 预览：http://localhost:8000/
 
 - 这个项目自己做的代码、提示词、文档和成片按 [MIT 许可](LICENSE) 发布。
 - 第三方文件保留各自的许可：乐器采样（VCSL）、HDRI、纸张纹理、片中的照片，以及 HUD 那支的地图数据（Natural Earth），都是 CC0 或公有领域；`site/vendor/highlight.min.js` 是 BSD-3-Clause（许可文本）；`demos/04-3d-render/assets/mesh/` 和 `demos/08-morph/glyphs.json` 里的字形轮廓取自 SIL OFL 许可的字体，仍按 OFL。
-- 字体文件不在仓库里，各有各的许可，清单见 assets/fonts/README.md。
+- 字体文件不在仓库里，各有各的许可，清单见 [assets/fonts/README.md](assets/fonts/README.md)。
 
 <a id="support"></a>
 

@@ -34,7 +34,7 @@ Ensure the official I2RT YAM Python SDK (`i2rt`) and host CAN transport are read
 
 
 3. **YAM Speed Limits & Hardware Teardown** (follows
-   `physical_robot_safety.md`):
+   [`physical_robot_safety.md`](rules/physical_robot_safety.md)):
    - **Speeds**: **`0.75 rad/s` default / `1.50 rad/s` ceiling** (smooth ramps;
      see `wave.py`).
    - **YAM-specific failure modes**: `robot.close()` immediately zeroes all

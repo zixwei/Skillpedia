@@ -13,7 +13,7 @@ metadata:
 # Pick and Place (`grasp_helpers.py`)
 
 Compose `grasp_helpers.py` (`numpy`) with
-`physical_robot_safety.md`,
+[`physical_robot_safety.md`](rules/physical_robot_safety.md),
 [`workspace-calibration`](../workspace-calibration/SKILL.md),
 [`rgb-object-localization`](../rgb-object-localization/SKILL.md),
 [`visual-servoing`](../visual-servoing/SKILL.md), and

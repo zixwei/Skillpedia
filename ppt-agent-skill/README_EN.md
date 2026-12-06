@@ -5,7 +5,7 @@
   <p><strong>World-class AI presentation generator</strong> · One sentence in, design-agency-quality deck out</p>
 
   <p>
-    中文文档 ·
+    <a href="README.md">中文文档</a> ·
     <a href="#-quick-start">Quick Start</a> ·
     <a href="https://akxan.github.io/ppt-agent-skill/">Live Gallery</a> ·
     <a href="#-style-gallery-26-styles">Gallery</a> ·
@@ -200,9 +200,9 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 
 | Tier | Count | Charts | File |
 |------|-------|--------|------|
-| **Basic** | 8 | Progress bar · Compare bar · Ring chart · Sparkline · Waffle · KPI card · Metric row · Rating | `charts/basic.md` |
-| **Advanced** | 6 | Radar · Timeline · Funnel · Gauge · Grouped bar · Simple map | `charts/advanced.md` |
-| **ECharts-grade** | 4 | World choropleth · Network graph · Sankey · Heatmap calendar | `charts/complex.md` |
+| **Basic** | 8 | Progress bar · Compare bar · Ring chart · Sparkline · Waffle · KPI card · Metric row · Rating | [`charts/basic.md`](references/charts/basic.md) |
+| **Advanced** | 6 | Radar · Timeline · Funnel · Gauge · Grouped bar · Simple map | [`charts/advanced.md`](references/charts/advanced.md) |
+| **ECharts-grade** | 4 | World choropleth · Network graph · Sankey · Heatmap calendar | [`charts/complex.md`](references/charts/complex.md) |
 
 All implemented in pure HTML/CSS/SVG, **no JS runtime**, so shapes and numbers stay editable in the PPTX. All charts auto-adapt to the 26 styles via the standard CSS variables.
 
@@ -290,7 +290,7 @@ python3 scripts/smoke_test.py
 python3 scripts/smoke_test.py --export
 ```
 
-Export fidelity was verified for all 26 styles by rendering the PPTX in real PowerPoint and comparing against browser screenshots. When generating a deck you can also enable strict mode, which runs `scripts/validate.py` after each step.
+Export fidelity was verified for all 26 styles by rendering the PPTX in real PowerPoint and comparing against browser screenshots. When generating a deck you can also enable [strict mode](references/strict-mode.md), which runs `scripts/validate.py` after each step.
 
 ## 🌟 World-Class Benchmarks
 

@@ -16,7 +16,7 @@
   <a href="#使用方法">用法</a> ·
   <a href="#安装">安装</a> ·
   <a href="#常见问题">FAQ</a> ·
-  示例
+  <a href="examples/prompts.md">示例</a>
 </p>
 
 ---
@@ -64,7 +64,7 @@
 
 对 Agent 说「用 bigpeng-hot-gzh」，再贴一段想法或草稿。它按不同公式出一组标题，并标一条首选。
 
-其他叫法见 examples/prompts.md。
+其他叫法见 [examples/prompts.md](examples/prompts.md)。
 
 ### 例子
 
