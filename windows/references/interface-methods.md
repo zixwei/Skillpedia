@@ -481,7 +481,7 @@ grep "override" src/AuthServiceEventListener.h        # Should match SDK count
 ## Related Documentation
 
 - [Build Errors Guide](../troubleshooting/build-errors.md) - Header dependency issues
-- [Authentication Pattern](../examples/authentication-pattern.md) - Using IAuthServiceEvent
+- [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md) - Using IAuthServiceEvent
 - [Windows Reference](windows-reference.md) - General SDK setup
 
 ---

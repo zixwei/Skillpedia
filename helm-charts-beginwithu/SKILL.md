@@ -440,6 +440,6 @@ helm upgrade --install myapp ./mychart
 
 ## Related Skills
 
-- [kubernetes-ops](../kubernetes-ops/) - K8s fundamentals
-- [argocd-gitops](../argocd-gitops/) - GitOps with Helm
-- [kustomize](../kustomize/) - Alternative templating
+- [kubernetes-ops](../kubernetes-ops-beginwithu/SKILL.md) - K8s fundamentals
+- [argocd-gitops](../argocd-gitops-beginwithu/SKILL.md) - GitOps with Helm
+- [kustomize](../kustomize-beginwithu/SKILL.md) - Alternative templating

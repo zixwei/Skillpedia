@@ -16,10 +16,10 @@ description: MAGI-2 视频提示词调优、LibTV MCP（含 Antigravity 适配�
 
 | 你现在要做的事 | 先读 / 先跑什么 |
 |---|---|
-| 安装或修复 Antigravity / Claude Code / Codex 上的 LibTV MCP | 跑 `python3 scripts/setup_libtv_antigravity.py`，详见 [`references/libtv-mcp-antigravity.md`](references/libtv-mcp-antigravity.md) |
-| 写或改 MAGI-2 视频提示词（防润色压缩、防滑步、防眼球发光、锁死动态中文字） | 读 [`references/magi2-prompt-guide.md`](references/magi2-prompt-guide.md) |
-| **Video to Code**：用视频 + 透明底贴纸做一镜到底滚动官网、Canvas 流体、变速电子乐 | 读 [`references/workflows.md`](references/workflows.md) 第一部分，贴纸跑 `scripts/make_diecut_stickers.py` |
-| **Code to Video**：用代码灰盒 + 关键帧接力图控制水墨/动画/游戏大片 | 读 [`references/workflows.md`](references/workflows.md) 第二部分，灰盒预处理跑 `scripts/prep_code_previs.py` |
+| 安装或修复 Antigravity / Claude Code / Codex 上的 LibTV MCP | 跑 `python3 scripts/setup_libtv_antigravity.py`，详见 `references/libtv-mcp-antigravity.md` |
+| 写或改 MAGI-2 视频提示词（防润色压缩、防滑步、防眼球发光、锁死动态中文字） | 读 `references/magi2-prompt-guide.md` |
+| **Video to Code**：用视频 + 透明底贴纸做一镜到底滚动官网、Canvas 流体、变速电子乐 | 读 `references/workflows.md` 第一部分，贴纸跑 `scripts/make_diecut_stickers.py` |
+| **Code to Video**：用代码灰盒 + 关键帧接力图控制水墨/动画/游戏大片 | 读 `references/workflows.md` 第二部分，灰盒预处理跑 `scripts/prep_code_previs.py` |
 
 ---
 
@@ -35,7 +35,7 @@ description: MAGI-2 视频提示词调优、LibTV MCP（含 Antigravity 适配�
 
 ## 一、MAGI-2 提示词七条硬规则（每次提交前自检）
 
-MAGI-2 是典型的**字面级物理渲染器**——写了就有，没写就省，而且上游默认带一层提示词润色压缩。完整原理解析与四套实战模板见 [`references/magi2-prompt-guide.md`](references/magi2-prompt-guide.md)。
+MAGI-2 是典型的**字面级物理渲染器**——写了就有，没写就省，而且上游默认带一层提示词润色压缩。完整原理解析与四套实战模板见 `references/magi2-prompt-guide.md`。
 
 1. **高密度短句（10 秒控制在 350~550 字）**：删掉“极具张力、史诗感、无缝衔接”等废话；客户端有润色开关时优先关掉。
 2. **零否定词 + 眼部光源绝对隔离**：把“不要/禁止/无”全部改写成正向物理状态。**严禁把“眼睛/瞳孔/目光”和任何光源词（月光/冷光/微光/反光/映出）写在同一句**，否则必出灯泡发光眼；只写颜色和神态（如`深褐眼眸、纯黑瞳仁冷峻锁死镜头`）。
@@ -49,7 +49,7 @@ MAGI-2 是典型的**字面级物理渲染器**——写了就有，没写就省
 
 ## 二、LibTV MCP 四条防翻车铁律
 
-连接配置与报错排查详见 [`references/libtv-mcp-antigravity.md`](references/libtv-mcp-antigravity.md)。
+连接配置与报错排查详见 `references/libtv-mcp-antigravity.md`。
 
 1. **`magi-2` 统一走 `intent: "reference"`（全能参考）**：当前 LibTV MCP 上 `magi-2` 未开放 `frames2video`（首尾帧模式会报 `VIDEO_PREFLIGHT_FAILED`）。哪怕只有单张垫图做图生视频，也一律传 `intent: "reference"` + `referenceImageNodes` + 提示词 `{{Node <id>}}`。
 2. **多模态节点必须在开头写清排他分工**：同时连入视频和图片节点时，第一段明确声明谁管动作、谁管美术（如：`{{Node video_1}} 仅控制角色运动轨迹、顿帧与镜头推拉，完全去除原视频几何色块；{{Node img_1}} 锁定场景光影；{{Node img_2}} 锁定主角正侧比例`）。
@@ -60,7 +60,7 @@ MAGI-2 是典型的**字面级物理渲染器**——写了就有，没写就省
 
 ## 三、双向工作流验收清单
 
-架构拆解与核心代码模式详见 [`references/workflows.md`](references/workflows.md)。
+架构拆解与核心代码模式详见 `references/workflows.md`。
 
 ### 玩法一：Video to Code（视频转一镜到底交互网页）
 | 阶段 | 关键做法 | 验收标准 |

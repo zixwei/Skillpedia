@@ -18,7 +18,6 @@ hyperframes add data-chart
 <div id="stage" data-composition-id="main" data-width="1920" data-height="1080" data-duration="30">
   <video
     id="speaker"
-    src="speaker.mp4"
     data-start="0"
     data-duration="30"
     data-track-index="0"
@@ -28,7 +27,6 @@ hyperframes add data-chart
   <!-- Data chart appears at 5s in the right 40% of the screen -->
   <div
     data-composition-id="data-chart"
-    data-composition-src="compositions/data-chart.html"
     data-start="5"
     data-duration="15"
     data-track-index="1"

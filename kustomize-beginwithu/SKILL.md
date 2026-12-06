@@ -449,6 +449,6 @@ configurations:
 
 ## Related Skills
 
-- [kubernetes-ops](../kubernetes-ops/) - K8s fundamentals
-- [helm-charts](../helm-charts/) - Helm alternative
-- [argocd-gitops](../argocd-gitops/) - GitOps deployment
+- [kubernetes-ops](../kubernetes-ops-beginwithu/SKILL.md) - K8s fundamentals
+- [helm-charts](../helm-charts-beginwithu/SKILL.md) - Helm alternative
+- [argocd-gitops](../argocd-gitops-beginwithu/SKILL.md) - GitOps deployment

@@ -844,7 +844,7 @@ account system, live AI chat inside the HTML, or an external database.
 
 ### Test 03 visual baseline for standalone Explorers
 
-Embed [assets/explorer-test03.css](assets/explorer-test03.css) verbatim as the
+Embed assets/explorer-test03.css verbatim as the
 Explorer's stylesheet. Use its class and section hooks when assembling the
 HTML, including `.wrap`, `.intro`, `.map`, `.map-column`, `.card`,
 `.benefit`, `.tabs`, `.panel`, `.box`, `#explanation`, and `#functionality`.

@@ -106,7 +106,6 @@ pptx.layout = 'LAYOUT_WIDE';  // 13.333 × 7.5 inch, 无需自定义
 <div style="background-image: url('trend.png'); width: 300pt; height: 200pt;"></div>
 
 <!-- ✅ 正确 -->
-<img src="trend.png" style="position: absolute; left: 60pt; top: 80pt; width: 300pt; height: 200pt;" />
 ```
 
 **为什么**：脚本只从 `<img>` 元素读取（浏览器解析后的）绝对 `src` 来生成图片对象；它完全不解析 div 的 `background-image` 属性里那个 `url(...)`。命中这条时脚本不会连累这个 div 的子孙——`div` 自己不产出任何东西，但内部如果还包了 `<p>`/`<img>` 等，仍会各自继续被单独处理，只是这层背景图没了。想要图片和文字叠在一起，就把 `<img>` 和文字层分别摆成两个独立元素，靠定位对齐。
@@ -199,7 +198,6 @@ pptx.layout = 'LAYOUT_WIDE';  // 13.333 × 7.5 inch, 无需自定义
   </div>
 
   <!-- 插图：用 <img> 标签，不用 background-image -->
-  <img src="illustration.png" style="position: absolute; right: 60pt; top: 110pt; width: 320pt; height: 240pt;" />
 
 </body>
 </html>

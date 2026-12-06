@@ -56,7 +56,7 @@ $SV/make-film.sh filme.mp4 4.8 0.8 graphite 'drone.mp4!r' 'armazem.mp4@6-16' doc
 Cada trecho vira um capítulo de `seg` segundos, com a mesma correção de cor (`graphite`, `warm`, `cool`, `none`).
 Ele imprime o progresso 0–1 de cada capítulo: use nos `data-from`/`data-to`. Depois passe o filme
 pelo `make-video.sh`. Imagem aérea cheia de detalhe pesa: se passar de ~25 MB, use crf 26
-(visualmente igual). Referência: [`demos/ludi`](../../demos/ludi) (5 capítulos, CTA dentro do filme).
+(visualmente igual). Referência: `demos/ludi` (5 capítulos, CTA dentro do filme).
 
 ## 4. Montar a página
 
@@ -87,7 +87,7 @@ Copie `scroll-video.js` e `scroll-video.css` para a pasta da página. Estrutura:
 - Para o visual da página, siga as skills de design disponíveis (taste-skill, aura-farming,
   impeccable); este efeito só resolve o vídeo.
 
-Referência pronta (duas landings completas): [`demos/casa-mirante`](../../demos/casa-mirante) e `rosso`.
+Referência pronta (duas landings completas): `demos/casa-mirante` e `rosso`.
 
 ### Vídeo como elemento do layout (o quadro muda de tamanho, posição e recorte)
 
@@ -105,7 +105,7 @@ Para ir além de "vídeo de fundo + texto trocando" (motor v3):
 - Falha do vídeo: o section ganha `.is-failed` e o evento `sv:error` → troque por fotos dos capítulos.
 - O motor já cuida de: abrir/recarregar no meio (vai direto ao quadro certo), redimensionar a janela
   no meio (mantém o mesmo ponto do filme) e a barra do celular (não mexe no scroll).
-Referência completa com testes: [`demos/origin`](../../demos/origin) (keyframes DESK/MOB no fim do HTML).
+Referência completa com testes: `demos/origin` (keyframes DESK/MOB no fim do HTML).
 
 ## 5. Testar antes de entregar
 
@@ -146,4 +146,4 @@ Depois converta a capa/sprites para WebP (`cwebp -q 84 -alpha_q 92`): ~10× meno
 - **Confira o recorte em tamanho real** (composição sobre fundo claro E escuro) antes de montar a
   página: borda serrilhada só aparece grande. Se o chroma não separa (esmalte parecido com o fundo),
   troque a borda por geometria (`--disk`) em vez de insistir no key.
-Referência: [`demos/torra`](../../demos/torra).
+Referência: `demos/torra`.

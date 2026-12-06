@@ -47,7 +47,7 @@
 
 ## The parts
 
-- **The header line:** where the report replaces an earlier one, add `Replaces [NN](NN-<topic>.md).` after "It decides nothing.". The script writes the quote count after "Quotes:".
+- **The header line:** where the report replaces an earlier one, add `Replaces NN.` after "It decides nothing.". The script writes the quote count after "Quotes:".
 - **Findings:** numbered F1, F2… across the report, under one heading per sub-question, and every bullet there is a finding: what the sources didn't settle goes in Gaps. Each finding ends with its sources' numbers and its confidence:
   - **high:** two independent sources, one of them primary;
   - **medium:** one primary source, or secondary sources that agree;

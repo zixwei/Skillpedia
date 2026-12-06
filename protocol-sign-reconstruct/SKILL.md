@@ -22,7 +22,7 @@ Run the bundled HTTP packet differ on 2–3 captured raw HTTP requests to automa
 ```bash
 python skills/protocol-sign-reconstruct/scripts/http_packet_differ.py req1.http req2.http req3.http
 ```
-- **Bundled Helper**: [http_packet_differ.py](./scripts/http_packet_differ.py)
+- **Bundled Helper**: http_packet_differ.py
 
 Capture at least **3 controlled requests** to the same endpoint before opening a decompiler:
 1. **Request A & Request B (Identical action, 5 seconds apart)**:

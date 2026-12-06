@@ -122,7 +122,7 @@ A vendor whose buckets sum to zero or less is owed nothing this run. Say so and 
 
 ## Step 8 — Vendor emails, when needed
 
-Disputes, missing invoices, and short-pay explanations get drafted, not sent. Write them in the owner's voice per [the shared voice profile](../../shared/voice-profile.md), state the invoice number and the specific discrepancy, and hold for approval like anything else that leaves the building.
+Disputes, missing invoices, and short-pay explanations get drafted, not sent. Write them in the owner's voice per the shared voice profile, state the invoice number and the specific discrepancy, and hold for approval like anything else that leaves the building.
 
 ## What not to do
 

@@ -78,7 +78,7 @@ already writes and charges.
 
 If no template exists, use the structure in `reference/proposal_structure.md` and offer to save it as their template going forward.
 
-What every proposal needs, in the owner's own voice per [the shared voice profile](../../shared/voice-profile.md):
+What every proposal needs, in the owner's own voice per the shared voice profile:
 
 - What the customer asked for, restated so they know they were heard
 - Scope, in specifics — and an explicit "not included" section

@@ -14,8 +14,8 @@ claim that Python and Swift engine paths are interchangeable. Source-only
 counter-signals are retained as gaps requiring discriminating native evidence,
 not claimed runtime bugs, successful fixes or measured regressions.
 
-The root [MIT LICENSE](../LICENSE), copyright ml-explore, is retained unchanged;
-its original hash appears in the [source identity](source-identity.json). Newly
+The root [MIT LICENSE](../LICENSE.upstream), copyright ml-explore, is retained unchanged;
+its original hash appears in the source identity. Newly
 authored helpers retain MIT/source attribution. Vendored xgrammar is separately
 Apache-2.0 licensed and is outside this extraction; no grammar implementation,
 model/weight, binary metallib, dependency tree or native artifact is copied.

@@ -55,7 +55,7 @@ evidence, not automatically a trustworthy benchmark or service-level result.
    windows. If postprocessing times out or trace is partial, preserve that
    limitation rather than treating missing events as complete evidence.
 
-The bundled [CPU trace fixture](../scripts/profile_step.py) runs a tiny
+The bundled CPU trace fixture runs a tiny
 in-memory operation with a finite schedule; `--trace-file` explicitly selects
 a trace output path. It does not trace another script or rerun arbitrary user
 code. Its CPU trace does not qualify device profiling support or a model gain.

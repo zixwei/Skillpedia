@@ -29,7 +29,7 @@ const session = await agent.newSession({ workspace: absoluteDirectory, scratch: 
 ```
 
 `readConfinedFile` is application code. The complete executable
-[file tools](../assets/local-script/file-tools.mjs) show directory listing, bounded
+file tools show directory listing, bounded
 file reads, create/delete-empty-directory and non-overwriting moves. They restrict
 paths to one canonical root, reject absolute/traversal paths and symlinks, verify
 the session workspace, and expose no shell command. Use the

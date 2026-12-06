@@ -1,6 +1,5 @@
 # charles-store-screenshots
 
-![Duolingo: what AI gives you on top, the skill's set below](examples/duolingo.jpg)
 
 Designs App Store and Play Store screenshot sets that look like the best ones on the store.
 
@@ -26,14 +25,11 @@ image, the top row is what AI gives you and the bottom row is the skill's set. T
 Duolingo, at the top: headlines spelled in their word buttons, Duo bursting across the first gap, the real 4.7 stars
 from 5.6M ratings under the logo, and the mascots in new poses.
 
-![Strava: what AI gives you, then the skill's set](examples/strava.jpg)
 Strava: one dusk coastline and one orange route through every frame, their own saying split across the hook, and Apple's
 award on top.
 
-![Spotify: what AI gives you, then the skill's set](examples/spotify.jpg)
 Spotify: their lyric colours, headlines set like their lyrics screen, a record under the hook, and covers across the gaps.
 
-![Headspace: what AI gives you, then the skill's set](examples/headspace.jpg)
 Headspace: one sky from sunrise to night, a giant sun face across the hook, and each payoff lifted out of its phone.
 
 ## Try it

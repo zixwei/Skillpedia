@@ -36,7 +36,7 @@ Two patterns, both plain HTTP. No consumer agent is publicly confirmed to
 send `Accept: text/markdown`, so present this as optional.
 
 1. **Alternate URL**: `/pricing.md` next to `/pricing`, advertised with
-   `<link rel="alternate" type="text/markdown" href="/pricing.md">` or the
+   `` or the
    header `Link: </pricing.md>; rel="alternate"; type="text/markdown"`.
    OpenAI's developer docs use the `.md` suffix pattern.
 2. **Content negotiation**: the same URL returns Markdown when the request

@@ -22,7 +22,7 @@ candidate, not an executed Rust/Candle/Metal result or general server guide.
 2. Separate general decode support from the specialized domain. A valid
    full-attention shape can use generic attention; rejecting a specialized
    predicate does not mean the whole engine is unsupported.
-3. Use [audit_decode_metadata.py](scripts/audit_decode_metadata.py) only for
+3. Use audit_decode_metadata.py only for
    explicit caller-declared block-32 metadata and selected feature/scale guards.
    It imports no engine, reads no model, allocates no cache and simulates no GPU.
    Read [the helper contract](references/helper-contract.md) before invoking it.

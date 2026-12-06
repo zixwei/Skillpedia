@@ -1,6 +1,5 @@
 # charles-arcade-assets
 
-![A pixel battle against SLOP from the kit's demo: Kill Gradient, then Delete Emoji, each landing on its word](examples/battle.jpg)
 
 Makes retro pixel-art motion graphics timed to a voiceover.
 

@@ -15,7 +15,7 @@ Agent Skills repo: Markdown an agent reads before it writes, restructures or tes
 - The mechanism is the lesson; the repo and the skill it was found in are details. Name them by kind ("one audit skill", "a Go service repo").
 - Prompt and skill-text lessons go to `references/prompts.md`, checker, gate and loop lessons to `references/agentic.md`. What one harness does goes to its page under `references/agents/`, with its runner in `scripts/<agent>/` and its defaults in `assets/<agent>/`.
 - `SKILL.md` stays harness-neutral: the "Agents" table is the only place an agent is named. A lesson that fires on most skills earns one line under "The rules that fire on almost every skill", and a rule for reading results goes under "Reading the numbers".
-- `SKILL.md` links a reference as `[Section](references/file.md#anchor)` with the moment to read it on the same line. A trigger names a failure the reader can see; "read when writing X" fires on every item and never gets read.
+- `SKILL.md` links a reference as `Section` with the moment to read it on the same line. A trigger names a failure the reader can see; "read when writing X" fires on every item and never gets read.
 - A reference that touches another file's topic points at it, in the form `references/file.md`, "Section" (read when ...). The receipt keeps its one home; the pointer is how a reader inside one file reaches it. The lint resolves that form and no other.
 - What the Agent Skills format and its guides say goes to `references/skill-format.md`, with this lab's measurement next to the recommendation it sharpens or contradicts.
 - A script takes `--help`, exits 2 with a one-line error on bad input, and never prompts. A new shared script or asset gets a row in the `SKILL.md` "Scripts" table.

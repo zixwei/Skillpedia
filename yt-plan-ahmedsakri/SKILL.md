@@ -26,7 +26,7 @@ made. Use known context; ask only for missing constraints that change the plan.
 ## Size the plan to the creator
 
 For a mixed-format channel, an anchor video, a lower-effort follow-up, and selected Shorts from
-existing footage can be a useful starting mix. Use [$yt-shorts](../yt-shorts/SKILL.md) for clip
+existing footage can be a useful starting mix. Use $yt-shorts for clip
 plans. For a Shorts-only channel, plan standalone Shorts without requiring a long-form anchor.
 Honor a requested daily or other cadence when capacity supports it; if it does not, name the
 tradeoff instead of silently changing the user's schedule.

@@ -454,7 +454,7 @@ Understanding reviewer behavior helps prioritize your effort:
 - Appendices unlimited but reviewers not required to read
 - LaTeX required for all venues
 
-**LaTeX Templates:** See [templates/](templates/) directory for all conference templates.
+**LaTeX Templates:** See templates/ directory for all conference templates.
 
 ---
 
@@ -920,7 +920,7 @@ Templates in `templates/` directory: **ICML 2026**, **ICLR 2026**, **NeurIPS 202
 - **Command line**: `latexmk -pdf main.tex` or `pdflatex` + `bibtex` workflow
 - **Online**: Upload to [Overleaf](https://overleaf.com)
 
-See [templates/README.md](templates/README.md) for detailed setup instructions.
+See templates/README.md for detailed setup instructions.
 
 ### Key External Sources
 

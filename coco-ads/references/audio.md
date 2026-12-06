@@ -240,7 +240,6 @@ For `deadpan` tone: prefer vol-12 at very low volume (0.12-0.18). Skip music onl
 After copying files (see Asset paths above), reference them with relative paths from `composition/`:
 
 ```html
-<audio id="bg-music" data-start="0" data-duration="[total]" data-track-index="10" data-volume="0.35" src="assets/music/happy-beats-business-moves-vol-1-by-ende-dot-app.mp3"></audio>
 ```
 
 Volume: 0.3-0.4 for normal music beds. Use 0.12-0.22 for deadpan or very restrained parody. Never above 0.5. SFX at 0.55-0.85, with softer values for polished/deadpan.
@@ -308,7 +307,6 @@ Music cue guidance: unavailable; continue without beat/cue sync.
 Put the music bed on a low track and give each overlapping SFX its own ascending track-index (e.g. music at 10, SFX from 11 up). Never share a track-index between overlapping audio.
 
 ```html
-<audio id="sfx-1" data-start="0.2" data-duration="1" data-track-index="11" data-volume="0.80" src="assets/sfx/interface/drop_001.ogg"></audio>
 ```
 
 Wire each `<audio>` clip per the current hyperframes Data Attributes + Video/Audio contract (`data-track-index`, `data-volume`, `data-start`, `data-duration`). `/coco-ads` owns only the volume policy above and the track-allocation convention; Hyperframes owns the clip schema.

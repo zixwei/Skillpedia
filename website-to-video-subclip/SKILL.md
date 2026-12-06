@@ -88,12 +88,12 @@ Beat count comes from the storyboard, not from the video type. Formats: landscap
 
 ## Reference output
 
-[examples/subclip-site-tour.mp4](examples/subclip-site-tour.mp4) is a 16.7 second site tour made with this skill from https://www.subclip.app, no narration, music bed plus a whoosh on each cut. It shows the bar to aim for:
+examples/subclip-site-tour.mp4 is a 16.7 second site tour made with this skill from https://www.subclip.app, no narration, music bed plus a whoosh on each cut. It shows the bar to aim for:
 
 | Beat | What it shows | Skill step |
 | --- | --- | --- |
 | Capture the site | The real page capture from `inspect_public_website` in a browser frame, a scan line, then a push in to the h1 | Step 0 |
-| Brand cheat sheet | The four page colors, the font and the real logo (still: [examples/subclip-brand-sheet.jpg](examples/subclip-brand-sheet.jpg)) | Step 1 |
+| Brand cheat sheet | The four page colors, the font and the real logo (still: examples/subclip-brand-sheet.jpg) | Step 1 |
 | Headline beat | The site's own h1 as kinetic type on the brand gradient | Steps 2 and 3 |
 | Templates | The site's own template posters with a 0 to 200+ counter and a slow drift | Step 5 |
 | Call to action | Real logo, closing line from the page and the URL | Step 5 |

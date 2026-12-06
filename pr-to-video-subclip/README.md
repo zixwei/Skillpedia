@@ -29,7 +29,7 @@ Code layers, local voice and CC0 music cost 0 credits. No API keys and no script
 
 ## Reference
 
-The [fix explainer for heygen-com/hyperframes PR 8965](examples/pr-8965-reference.mp4) and its [one-frame-per-second sheet](examples/pr-8965-contact.jpg) were made by following the skill in Subclip for 0 credits. The [silent preview](preview.mp4) is the hero.
+The fix explainer for heygen-com/hyperframes PR 8965 and its one-frame-per-second sheet were made by following the skill in Subclip for 0 credits. The silent preview is the hero.
 
 ## Changes
 
@@ -41,9 +41,9 @@ Backup fork of the source: [subclip-app/hyperframes](https://github.com/subclip-
 
 ## Examples
 
-<p align="center"><a href="examples/pr-8965-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pr-to-video/pr-8965-reference.gif" alt="1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP. <a href="examples/pr-8965-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/pr-to-video/pr-8965-reference.gif" alt="1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP." width="480"><br><sub>1. Fix explainer for hyperframes PR 8965: symptom, cause, diff, proof. Edited by Claude Opus 5.5 over MCP. Play with sound</sub></p>
 
-<p align="center"><img src="examples/pr-8965-contact.jpg" alt="2. One frame per second of the PR 8965 explainer. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS." width="720"><br><sub>2. One frame per second of the PR 8965 explainer. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the PR 8965 explainer. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP. Five HyperFrames layers, voice: Subclip local Pocket TTS (Alba), captions: local Whisper. Music: Chill Lofi Melody Loop by holizna (CC0).</sub></p>
 

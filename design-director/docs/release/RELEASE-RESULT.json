@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "design-director-v2.1.0-candidate",
+  "version": "2.1.0",
+  "checkpoint": "CANDIDATE",
+  "status": "NOT_RUN",
+  "statusScope": "CP12 release approval remains NOT_RUN; inspected main-head push CI run #2 succeeded for commit 85f0bbac151b266543fdc6b4d51a1346670d6af0; earlier PR run #14 failed historically; live runtime evidence remains NOT_RUN",
+  "counts": {
+    "semanticCapabilities": 16,
+    "providerCards": 15,
+    "providerStates": 12,
+    "sources": 20,
+    "runtimeDomains": 10,
+    "evaluationDomains": 11,
+    "schemas": 69,
+    "staticEvaluations": 62,
+    "behavioralScenarios": 28,
+    "benchmarkCases": 18,
+    "stressCases": 12,
+    "guidanceModules": 121,
+    "architectureSections": 62
+  },
+  "runtimeEvidence": {
+    "liveProviderExecution": "NOT_RUN",
+    "liveVisualQuality": "NOT_RUN",
+    "blindPairwiseReview": "NOT_RUN",
+    "resourceMeasurements": "NOT_RUN",
+    "providerStressExecution": "NOT_RUN",
+    "longSessionRuntime": "NOT_RUN",
+    "rtlRenderedReview": "NOT_RUN"
+  },
+  "decisions": {
+    "frontendImplementationAuthority": "OUTSIDE_DESIGN_DIRECTOR",
+    "imageGenerationDependency": "OPTIONAL",
+    "canvasDependency": "OPTIONAL",
+    "providerLockIn": false,
+    "staticFixturesAsLiveEvidence": false
+  },
+  "validationNotes": "Historical maintainer-reported local checks from an earlier candidate snapshot are retained as historical evidence and do not validate every subsequent tree. The inspected main commit 85f0bbac151b266543fdc6b4d51a1346670d6af0 completed push-triggered GitHub Actions CI run #2 (run ID 46958939385) successfully on 2026-12-02. The earlier candidate record for PR #1 described a failed renderer-security attempt as run #14 after npm ci; preserve that failure as prior-candidate history, not as the result for the inspected main-head commit. The successful push run verifies only the configured CI workflow for its exact commit. CP12 release acceptance therefore remains NOT_RUN. Live provider execution, model-quality comparisons, blind pairwise review, resource measurements, provider stress, long-session runtime, RTL rendered review, and production Site Review remain NOT_RUN until observed in the target runtime."
+}

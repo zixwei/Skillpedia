@@ -104,13 +104,13 @@ Supported code ingest covers `.js`, `.mjs`, `.cjs`, `.jsx`, `.ts`, `.mts`, `.cts
 ## What The Skill Package Includes
 
 - `SKILL.md` - operational instructions for the model
-- [`examples/quickstart.md`](examples/quickstart.md) - first-run setup flow
-- [`examples/repo-workflow.md`](examples/repo-workflow.md) - repo ingest, compile, review, and graph workflow
-- [`examples/research-workflow.md`](examples/research-workflow.md) - research capture and query workflow
+- `examples/quickstart.md` - first-run setup flow
+- `examples/repo-workflow.md` - repo ingest, compile, review, and graph workflow
+- `examples/research-workflow.md` - research capture and query workflow
 - [`references/commands.md`](references/commands.md) - high-signal command cheat sheet
 - [`references/artifacts.md`](references/artifacts.md) - what shows up under `raw/`, `wiki/`, and `state/`
-- [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md) - common setup and runtime fixes
-- [`validation/smoke-prompts.md`](validation/smoke-prompts.md) - release-validation prompts and expected outcomes
+- `TROUBLESHOOTING.md` - common setup and runtime fixes
+- `validation/smoke-prompts.md` - release-validation prompts and expected outcomes
 
 The published ClawHub package is intentionally text-only in this release.
 

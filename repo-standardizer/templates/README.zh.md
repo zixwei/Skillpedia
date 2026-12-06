@@ -59,4 +59,4 @@ cd REPO
 
 ## 📄 许可证
 
-[MIT](LICENSE) © 2026 OWNER
+MIT © 2026 OWNER

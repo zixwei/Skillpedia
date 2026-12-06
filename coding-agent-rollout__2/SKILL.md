@@ -32,7 +32,7 @@ python scripts/adoption_tracker.py --member alice --output json > alice.json
 python scripts/adoption_tracker.py --merge *.json --seats 12 --weeks-since-launch 6
 ```
 
-Start from [`assets/managed-settings.example.json`](assets/managed-settings.example.json):
+Start from `assets/managed-settings.example.json`:
 bypass mode disabled, secrets denied, risky commands on `ask`, managed hooks
 only, an MCP and marketplace allowlist. Ship it through MDM before the first
 seat; policy added after habits form becomes a negotiation.
@@ -76,6 +76,6 @@ All support `--sample` and `--output json`.
 - [`references/settings_and_permissions.md`](references/settings_and_permissions.md) — scopes, precedence, rule syntax, managed-only keys (7 sources)
 - [`references/mcp_and_plugin_governance.md`](references/mcp_and_plugin_governance.md) — MCP scopes, allowlists, marketplaces, pinning (6 sources)
 - [`references/memory_and_adoption.md`](references/memory_and_adoption.md) — CLAUDE.md layering, transcripts, OpenTelemetry, adoption stages (6 sources)
-- [`assets/managed-settings.example.json`](assets/managed-settings.example.json) — baseline team policy
-- [`assets/approved-components.example.json`](assets/approved-components.example.json) — allowlist format for step 2
+- `assets/managed-settings.example.json` — baseline team policy
+- `assets/approved-components.example.json` — allowlist format for step 2
 - [`assets/rollout_plan.md`](assets/rollout_plan.md) — four-phase plan with exit criteria per phase

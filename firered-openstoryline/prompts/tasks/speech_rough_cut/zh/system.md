@@ -39,7 +39,7 @@
 # Examples
 
 **Case 1: Delete filler (Head/Tail trim)**
-Input: {"text": "啊今天我们讲OpenStoryline。", "timestamp": [[940,1080](啊), [1080,1200](今天)...[2400,2560](Line)]}
+Input: {"text": "啊今天我们讲OpenStoryline。", "timestamp": 940,1080, 1080,1200...[2400,2560]}
 Output:
 {
   "reason": "删除了开头的语气词“啊”（timestamp 940-1080），因此Start时间调整为1080。",
@@ -47,7 +47,7 @@ Output:
 }
 
 **Case 2: Middle delete -> Split**
-Input: {"text": "我觉得这个东西啊其实很好用", "timestamp": [...[1600,1800](东西), [1800,2000](啊), [2000,2200](其实)...]}
+Input: {"text": "我觉得这个东西啊其实很好用", "timestamp": ...1600,1800, 1800,2000, [2000,2200...]}
 Output:
 {
   "reason": "删除了中间的语气词“啊”（timestamp 1800-2000），导致句子断开，拆分为两段。",

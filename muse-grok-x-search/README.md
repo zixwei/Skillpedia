@@ -83,4 +83,4 @@ We also tested whether a self-hosted metasearch engine could strengthen Muse's s
 
 ## License
 
-MIT License ([LICENSE](LICENSE))
+MIT License ([LICENSE](LICENSE.upstream))

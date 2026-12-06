@@ -37,7 +37,7 @@ Both daemons bind to localhost by default on a fresh package install — keep it
 that way unless you have deliberately firewalled and authenticated the service.
 Use the `svc_name` / `pkg_install` helpers from `common.sh` in `sk-*` scripts so
 one script runs on both families; see
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 > [GROUNDING-GAP: Redis/Memcached — these stores are NOT in the corpus; grounded
 > on official redis.io and memcached.org / GitHub wiki documentation; deepen with

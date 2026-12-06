@@ -1,6 +1,6 @@
 # CS Thesis Skill (`cs-thesis-skill`)
 
-> 📄 中文版说明: [README.md](README.md)
+> 📄 中文版说明: README.md
 
 A modular, multi-platform Agent Skill repository designed specifically for **Computer Science Master's and PhD theses** (计算机相关专业硕士/博士毕业论文).
 
@@ -37,19 +37,14 @@ python3 ~/.agents/repos/cs-thesis-skill/scripts/check_skill_integrity.py
 
 ## Generated Overview Diagram Examples (100% Native Editable `.pptx` / `.drawio`)
 
-![PhD 4-work overview example](img/example-phd-overview.png)
 
-![Master 3-work overview example](img/example-master-overview.png)
 
 ## Generated Per-Chapter Key-Problem Figure Examples (v0.2.0)
 
-![Chapter key-problem 2x3 matrix example](img/example-chapter-problem-2x3.png)
 
-![Chapter key-problem 3-column flow example](img/example-chapter-problem-3col.png)
 
 ## Generated Per-Chapter Method Architecture Figure Example (v0.3.0)
 
-![Chapter method architecture example](img/example-chapter-method.png)
 
 ## Roadmap
 
@@ -61,4 +56,4 @@ Architecture and multi-platform skill conventions are inspired by [Norman-bury/r
 
 ## License
 
-[MIT](LICENSE)
+MIT

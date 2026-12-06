@@ -32,7 +32,7 @@ Create memes using the free memegen.link API and textual meme formats.
 **Additional Resources:**
 - [Markdown Memes Guide](references/markdown-memes-guide.md) - 15+ textual meme formats
 - [Examples](references/examples.md) - Practical usage examples
-- [meme_generator.py](scripts/meme_generator.py) - Python helper script
+- meme_generator.py - Python helper script
 
 ---
 
@@ -316,7 +316,7 @@ print(url)
 
 | Script | Purpose |
 |--------|---------|
-| [meme_generator.py](scripts/meme_generator.py) | Python helper for meme generation |
+| meme_generator.py | Python helper for meme generation |
 
 ---
 

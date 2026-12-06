@@ -71,7 +71,7 @@ Code layers and local speech cost 0 credits. If a missing surface truly needs a 
 
 ## Reference
 
-The [reference with sound](examples/figma-to-motion-reference.mp4) and its [one-frame-per-second sheet](examples/figma-to-motion-contact.jpg) were made by following this skill for a storyboard designed for the test (no Figma account needed): three frames of a habit card on a dot grid, a cyan "Ana" multiplayer cursor reads them, the camera pushes into frame one, two clicks move the live card through the next two states, and the pull-back shows it matching frame three. The [silent preview](preview.mp4) is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, no AI generation model, 0 credits.
+The reference with sound and its one-frame-per-second sheet were made by following this skill for a storyboard designed for the test (no Figma account needed): three frames of a habit card on a dot grid, a cyan "Ana" multiplayer cursor reads them, the camera pushes into frame one, two clicks move the live card through the next two states, and the pull-back shows it matching frame three. The silent preview is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, no AI generation model, 0 credits.
 
 ## Files
 

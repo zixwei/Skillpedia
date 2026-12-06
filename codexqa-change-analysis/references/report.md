@@ -1,7 +1,7 @@
 # HTML report (default: English)
 
 Read this file before writing the report. Entry resolution is [analysis.md](analysis.md). Test recall is [test-recall.md](test-recall.md). Routing is [SKILL.md](../SKILL.md).
-The template is [../assets/report-template.html](../assets/report-template.html), shipped with the skill.
+The template is ../assets/report-template.html, shipped with the skill.
 
 This file covers only the **report half** of the deliverable: one self-contained HTML file at the root of the analyzed repo. (The other half is the **new case files** in the repo; see [generate-cases.md](generate-cases.md).) Markdown in the chat only points at those files. It is not the report.
 
@@ -45,7 +45,7 @@ Recipe (local mermaid → static SVG → inline):
    cat > /tmp/render.html <<'EOF'
    <!doctype html><meta charset="utf-8">
    <pre class="mermaid">…paste the diagram source as-is…</pre>
-   <script src="file:///abs/path/to/mermaid/dist/mermaid.min.js"></script>
+   
    <script>mermaid.initialize({startOnLoad:true, theme:'base'});</script>
    EOF
    # Background: once --dump-dom finishes it writes /tmp/out.html, then Chrome stays up because of the open connection

@@ -97,7 +97,6 @@ const HeroAnchor = () => {
 
 // ── Step 4: 主组件 —— hero 在 NarrationStage 子级，scene 内辅助元素另外管 ──
 const App = () => (
-  <NarrationStage timeline={TIMELINE} audioSrc="_narration/voiceover.mp3" width={1920} height={1080}>
     <HeroAnchor />  {/* ← 跨 scene 持续存在，整片视觉骨架 */}
     {/* scene 内辅助元素用 useSceneFade 控制软淡入淡出，不要硬切 */}
     <MdSideAux />
@@ -323,7 +322,7 @@ const { NarrationStage, Scene, Cue, useNarration } = NarrationStageLib;
 
 <NarrationStage
   timeline={TIMELINE}                  // timeline.json 内容
-  audioSrc="_narration/voiceover.mp3"  // 相对当前 HTML 的路径
+  // 相对当前 HTML 的路径
   width={1920} height={1080}
   background="#f5f1e8"
   controls={true}                      // 实播时显示底部播放条

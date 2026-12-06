@@ -96,7 +96,7 @@ still change mutation, aliasing, hooks or parameter semantics.
    artifact loading and execution on that target; saving an ExportedProgram
    alone does not qualify AOTI deployment.
 
-Run the bundled [export diagnostic](../scripts/export_contract.py) with
+Run the bundled export diagnostic with
 `--batch 3` and optionally `--compile-backend eager`. It creates only a tiny
 module and temporary archive, checks a second valid batch and shape rejection,
 and removes the temporary artifact. `--compile-backend inductor` explicitly

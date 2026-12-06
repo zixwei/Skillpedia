@@ -139,13 +139,13 @@ Differences from Ubuntu cloud-config:
 
 - **Admin group** is `wheel`, not `sudo`.
 - **Package names** differ (e.g. `chrony` vs `systemd-timesyncd`; `httpd` vs
-  `apache2`) — see [`../../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md`](../../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md).
+  `apache2`) — see [`../../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md`](../../linux-package-management/SKILL.md).
 - **Network rendering**: cloud-init renders `network:` config to
   NetworkManager on RHEL and to Netplan on Ubuntu — write distro-neutral
   network-config v2 and let cloud-init render it.
 - SELinux is enforcing — `runcmd` that writes into service paths may need
   `restorecon` (see
-  [`../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)).
+  [`../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../linux-server-hardening/references/selinux-reference.md)).
 
 ---
 

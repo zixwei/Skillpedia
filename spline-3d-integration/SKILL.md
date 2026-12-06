@@ -31,8 +31,8 @@ Master guide for embedding interactive 3D scenes from [Spline.design](https://sp
 | File                                                                   | What it shows                                            |
 | ---------------------------------------------------------------------- | -------------------------------------------------------- |
 | [examples/vanilla-embed.html](examples/vanilla-embed.html)             | Minimal vanilla JS embed with background + fallback      |
-| [examples/react-spline-wrapper.tsx](examples/react-spline-wrapper.tsx) | Illustrative lazy-loaded React wrapper with fallback |
-| [examples/interactive-scene.tsx](examples/interactive-scene.tsx)       | Full interactive example: events, object control, camera |
+| examples/react-spline-wrapper.tsx | Illustrative lazy-loaded React wrapper with fallback |
+| examples/interactive-scene.tsx       | Full interactive example: events, object control, camera |
 
 ---
 

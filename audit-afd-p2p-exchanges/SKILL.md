@@ -94,10 +94,10 @@ the two rules. **F1–F4** below are bounded source observations; the procedure 
 ## Select the actual owner
 
 This owner concerns Attention/FFN hidden-state exchanges, not KV-block release.
-Use [vLLM KV lifetimes](../../vllm/audit-vllm-kv-lifetimes/SKILL.md) for
+Use [vLLM KV lifetimes](../vllm/audit-vllm-kv-lifetimes/SKILL.md) for
 scheduler/connector KV retention at its separate pin. Use
-[benchmark design](../../../../playbooks/measurement/inference-benchmark-design/SKILL.md) and
-[evidence classification](../../../../playbooks/measurement/dense-performance-evidence/SKILL.md)
+[benchmark design](../inference-benchmark-design/SKILL.md) and
+[evidence classification](../dense-performance-evidence/SKILL.md)
 for a separately authorized comparison; a source call graph is not a measurement.
 
 The existing repository identity is `afd_plugin`. Its runtime descriptor stays

@@ -76,7 +76,6 @@ gets one readable row per scene and the lint has no nested structure to flag.
   id="scene-1"
   class="clip"
   data-composition-id="scene-1"
-  data-composition-src="compositions/scene-1.html"
   data-start="0"
   data-duration="3"
   data-track-index="0"
@@ -123,7 +122,6 @@ window; the scene's children go in its sub-composition file:
 ```html
 <div
   data-composition-id="image-scene"
-  data-composition-src="compositions/image-scene.html"
   data-start="3"
   data-duration="2"
   data-track-index="0"
@@ -152,21 +150,18 @@ with `data-start` accumulating (each host mounts its scene file):
 ```html
 <div
   data-composition-id="a"
-  data-composition-src="compositions/a.html"
   data-start="0"
   data-duration="2"
   data-track-index="0"
 ></div>
 <div
   data-composition-id="b"
-  data-composition-src="compositions/b.html"
   data-start="2"
   data-duration="4"
   data-track-index="0"
 ></div>
 <div
   data-composition-id="c"
-  data-composition-src="compositions/c.html"
   data-start="6"
   data-duration="3"
   data-track-index="0"

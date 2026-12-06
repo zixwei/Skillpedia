@@ -15,9 +15,9 @@ npm install --save-exact @openworkerai/harness-sdk@0.1.0-beta.6
 
 Copy both bundled files into your app, next to each other:
 
-- [organizer.mjs](../assets/local-script/organizer.mjs): agent creation, streaming,
+- organizer.mjs: agent creation, streaming,
   approval prompts and session continuation.
-- [file-tools.mjs](../assets/local-script/file-tools.mjs): scoped filesystem callbacks.
+- file-tools.mjs: scoped filesystem callbacks.
 
 Then run it in a terminal with Node 20 or later. Choose an exact model ID your
 account supports:

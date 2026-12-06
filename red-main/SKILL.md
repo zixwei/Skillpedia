@@ -6,7 +6,7 @@ description: Restore a red InferRSI main by finding the merge that broke it, rev
 # Restore a red main
 
 Follow the revert-first rule at the end of
-[PR review and merge](../../../docs/agent-collaboration.md#pr-review-and-merge):
+PR review and merge:
 revert the merge that broke `main` before fixing forward.
 
 ## Find the breaking merge

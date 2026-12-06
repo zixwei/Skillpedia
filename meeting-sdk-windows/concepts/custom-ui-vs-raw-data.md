@@ -2,7 +2,7 @@
 
 > **Skill**: Zoom Meeting SDK (Windows)  
 > **Category**: Concepts  
-> **Prerequisite**: [Custom UI Architecture](custom-ui-architecture.md), [Raw Video Capture](../examples/raw-video-capture.md)
+> **Prerequisite**: [Custom UI Architecture](custom-ui-architecture.md), [Raw Video Capture](../../meeting-sdk/windows/examples/raw-video-capture.md)
 
 ## Overview
 
@@ -176,5 +176,5 @@ Custom UI mode enabled
 
 **See also:**
 - [Custom UI Architecture](custom-ui-architecture.md) — How SDK rendering works internally
-- [Custom UI Video Rendering Example](../examples/custom-ui-video-rendering.md) — SDK-rendered approach
-- [Raw Video Capture](../examples/raw-video-capture.md) — Self-rendered approach
+- [Custom UI Video Rendering Example](../../meeting-sdk/windows/examples/custom-ui-video-rendering.md) — SDK-rendered approach
+- [Raw Video Capture](../../meeting-sdk/windows/examples/raw-video-capture.md) — Self-rendered approach

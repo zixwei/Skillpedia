@@ -29,7 +29,7 @@ Confirm who granted permission, that they are authorized to grant it, which lega
 
 ### 2. Build an explicit allowlist
 
-Create a private JSON file based on the schema in [the example engagement scope](../../examples/engagement.example.json). Populate:
+Create a private JSON file based on the schema in the example engagement scope. Populate:
 
 - `allowed_domains`: exact domains and their subdomains that are covered.
 - `allowed_ips`: individually authorized IP addresses.
@@ -84,6 +84,4 @@ A scope-approved engagement record and an explicit list of target identifiers th
 
 ## References
 
-- [Pentestizer Security Policy](../../SECURITY.md)
-- [Rules of Engagement template](../../templates/rules-of-engagement.md)
 - [Agent Skills specification](https://agentskills.io/specification)

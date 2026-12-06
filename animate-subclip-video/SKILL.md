@@ -7,7 +7,7 @@ description: Build one animation for a Subclip project, deciding in the order th
 
 Turn a request for motion into keyframes or a motion layer that would survive a strict review. Decide in order. Steps 1 and 2 can end the job with no animation, and that is a good result. Never present motion options as a menu: make the call, give the reason in one line, build it.
 
-Shared values (curves, durations, springs, native keyframe mapping): [../references/video-motion-values.md](../references/video-motion-values.md).
+Shared values (curves, durations, springs, native keyframe mapping): [../references/video-motion-values.md](../motion-polish/references/video-motion-values.md).
 
 ## Before you start
 

@@ -27,7 +27,7 @@ required to create the account, no web signup flow, script, or emulator
 can create a usable account. The only legitimate feed for this pattern is
 capturing your own app's session. Anything else is fabrication.
 
-Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first.
+Run [rea-bridge-triage](../rea-bridge-triage/SKILL.md) first.
 This skill starts only after triage selected the app-session pattern.
 
 ## When to use
@@ -98,7 +98,7 @@ This skill starts only after triage selected the app-session pattern.
      after its original attestation material ages out. Success implies
      enrolment-only; rejection implies per-request.
 6. **Build the bridge** from
-   [bridge.py](../../templates/bridge-skeleton/bridge.py): config holds
+   bridge.py: config holds
    base URL, session headers, and the refresh token as one record; the
    bridge refreshes on schedule/expiry, never per-request by default.
 7. **Pass the verification gate** (below) before calling the bridge done.
@@ -113,7 +113,7 @@ This skill starts only after triage selected the app-session pattern.
   copy and leaves you with zero working sessions.
 - Two refreshers (bridge plus the app left running, or two bridge
   instances) racing one rotating refresh token: the chain forks and one
-  side is invalidated. See [dead-ends.jsonl](../../data/dead-ends.jsonl).
+  side is invalidated. See dead-ends.jsonl.
 - Scraping session tokens from a rooted/jailbroken device image of an
   account that is not yours, or from shared capture files: out of scope
   and out of bounds, not a technique.
@@ -124,8 +124,8 @@ This skill starts only after triage selected the app-session pattern.
 
 Mandatory, no exceptions:
 
-1. Complete [bridge-verification](../../skills/bridge-verification/SKILL.md).
-2. Run [verify_bridge.py](../../tools/verify_bridge.py) against the running
+1. Complete [bridge-verification](../bridge-verification/SKILL.md).
+2. Run verify_bridge.py against the running
    bridge with unique prompts per model.
 3. PASS requires: exit status PASS, served `model` equals requested model
    on every probe, streaming (SSE) checked, and the error path checked.

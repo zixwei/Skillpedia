@@ -42,8 +42,6 @@ Start here:
 1. [probe-sdk.md](probe-sdk.md)
 2. [concepts/architecture-and-lifecycle.md](concepts/architecture-and-lifecycle.md)
 3. [scenarios/high-level-scenarios.md](scenarios/high-level-scenarios.md)
-4. [examples/diagnostic-page-pattern.md](examples/diagnostic-page-pattern.md)
-5. [examples/comprehensive-network-pattern.md](examples/comprehensive-network-pattern.md)
 6. [references/probe-reference-map.md](references/probe-reference-map.md)
 7. [references/environment-variables.md](references/environment-variables.md)
 8. [references/versioning-and-compatibility.md](references/versioning-and-compatibility.md)

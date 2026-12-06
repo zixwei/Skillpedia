@@ -104,6 +104,6 @@ Render time is about 4 minutes for 30 s of 2D on 2 cores. 3D takes longer. If a 
 ## Licence and credits
 Based on [stickman-skill](https://github.com/michxlai/stickman-skill) by michxlai. The free voiceover (`skills/stickman/scripts/tts.py`, `references/free-voice.md`) was added on top; nothing else in the original skill was changed.
 
-Code and docs are under the [MIT licence](LICENSE). Sound effects in `skills/stickman/sfx/` are by [Kenney](https://www.kenney.nl) under [CC0](http://creativecommons.org/publicdomain/zero/1.0/). The voice is [Kokoro-82M](https://github.com/hexgrad/kokoro) (Apache-2.0), run through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT), so voiceovers can be used in monetised videos. pip also installs the espeak-ng phonemizer (GPL-3.0), used unchanged.
+Code and docs are under the [MIT licence](LICENSE.upstream). Sound effects in `skills/stickman/sfx/` are by [Kenney](https://www.kenney.nl) under [CC0](http://creativecommons.org/publicdomain/zero/1.0/). The voice is [Kokoro-82M](https://github.com/hexgrad/kokoro) (Apache-2.0), run through [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx) (MIT), so voiceovers can be used in monetised videos. pip also installs the espeak-ng phonemizer (GPL-3.0), used unchanged.
 
 `stickman.zip` is the `skills/stickman` folder, zipped. `tools/make_zip.py` rebuilds it.

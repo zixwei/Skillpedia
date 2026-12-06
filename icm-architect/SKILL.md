@@ -15,9 +15,9 @@ Method: Interpretable Context Methodology (Van Clief & McDermott, arXiv:2603.160
 Every ICM starts from these ten. They are defaults: when you know what works and need a nuanced change, break one on purpose and write why in the nearest `CONTEXT.md` or `AGENTS.md`.
 
 1. **One folder, one job** (Unix, Parnas). Each folder does a single step or holds a single kind of thing, and states its own purpose in a file inside itself. The structure is the documentation.
-2. **A small, stable entry file.** `AGENTS.md` at the root answers "where am I, where does everything live, where do I go for task X" and nothing else. Under ~60 lines; it routes and never holds content. A tool that looks for another file name gets a one-line pointer to it, never a second copy (see [references/core.md](references/core.md), Naming).
+2. **A small, stable entry file.** `AGENTS.md` at the root answers "where am I, where does everything live, where do I go for task X" and nothing else. Under ~60 lines; it routes and never holds content. A tool that looks for another file name gets a one-line pointer to it, never a second copy (see references/core.md, Naming).
 3. **Numbering encodes order.** `01_`, `02_`, ... where sequence matters.
-4. **Every working folder has a contract.** A `CONTEXT.md`: what it reads (inputs), what it does (process), what it writes (outputs), how it is checked. See [assets/templates/stage-CONTEXT.md](assets/templates/stage-CONTEXT.md).
+4. **Every working folder has a contract.** A `CONTEXT.md`: what it reads (inputs), what it does (process), what it writes (outputs), how it is checked. See assets/templates/stage-CONTEXT.md.
 5. **Factory vs. product** (continuous delivery). Reference material (rules, voice, schemas, templates: stable across runs) lives apart from working artifacts (outputs, drafts: new every run), because they ask different things of the model: references constrain, inputs are worked on. Configure the factory once; the product is what each run emits.
 6. **Every step ends at a check** (Horvitz, Shneiderman). Each output is a plain file a person can open, edit and save. Nothing moves on until it passes the check its stage names under `## Check`: a person, a script, or a small model. A check that isn't a person writes `check.md` beside the output, first line `pass` or `fail: <why>`; a fail stops the run there. The stop is the point: a wrong turn caught here is not amplified downstream.
 7. **Load only what the step needs.** A step reads its contract, its references and its inputs, never the whole workspace: under about 8,000 tokens. Prevent, don't compress.
@@ -54,7 +54,7 @@ The forms below are recipes over these. Nest them freely; each level keeps its o
 
 Their pauses become stage boundaries. Their "I always check X before Y" become checks. Their "it always has to sound like / follow Z" becomes factory reference material.
 
-**2. Pick the form.** Read [references/forms.md](references/forms.md) and choose:
+**2. Pick the form.** Read references/forms.md and choose:
 
 | Form | Built from | Reach for it when |
 |---|---|---|
@@ -64,9 +64,9 @@ Their pauses become stage boundaries. Their "I always check X before Y" become c
 | **Context map** | shelves of teams, processes and data, linked by `consumes:` / `produces:` | the subject is an organization |
 | **System map** | shelves of nouns and verbs plus an impact index, filled by a gated sequence | a tree later agents will edit |
 
-**3. Scaffold the smallest structure that carries the work.** Copy starters from [assets/templates/](assets/templates/) and the scripts you need from [scripts/](scripts/) into `_tools/`. Do not create folders for stages that don't exist yet, empty "misc" buckets, or speculative depth. Three real stages beat seven imagined ones. If the whole job fits in one saved prompt, say so and don't build a workspace at all.
+**3. Scaffold the smallest structure that carries the work.** Copy starters from assets/templates/ and the scripts you need from scripts/ into `_tools/`. Do not create folders for stages that don't exist yet, empty "misc" buckets, or speculative depth. Three real stages beat seven imagined ones. If the whole job fits in one saved prompt, say so and don't build a workspace at all.
 
-**4. Write the contracts.** Root `AGENTS.md` (identity + routing table, from `assets/templates/entry.md`), plus the one-line pointer for each agent the owner uses that reads another name, always including the one you are running in ([references/core.md](references/core.md), Naming); root `CONTEXT.md` (the pipeline or schema), one `CONTEXT.md` per working folder, `setup/questionnaire.md` if the factory needs configuring per user. Inputs are exact backticked paths, split into working (this run) and reference (every run).
+**4. Write the contracts.** Root `AGENTS.md` (identity + routing table, from `assets/templates/entry.md`), plus the one-line pointer for each agent the owner uses that reads another name, always including the one you are running in (references/core.md, Naming); root `CONTEXT.md` (the pipeline or schema), one `CONTEXT.md` per working folder, `setup/questionnaire.md` if the factory needs configuring per user. Inputs are exact backticked paths, split into working (this run) and reference (every run).
 
 **5. Validate with the walk test** (below).
 
@@ -114,9 +114,9 @@ Then run the form's own checks, in its reference. If a step fails, fix the struc
 
 ## References
 
-- [references/core.md](references/core.md): the five-layer context hierarchy, the contract format, naming, library rules. Read when writing contracts or when a structural call is contested.
-- [references/forms.md](references/forms.md): the five forms in depth: skeletons, moves, failure modes. Read at step 2 of Build or Restructure.
-- [references/system-map.md](references/system-map.md): the audit pipeline for a System map. Read when that form is chosen.
-- [references/bundle-from-sources.md](references/bundle-from-sources.md): building a Knowledge bundle from transcripts, interviews or research, with every quote checked. Read when that variant is chosen.
-- [assets/templates/](assets/templates/): copyable starters. Any form: `entry.md` (copied to the root as `AGENTS.md`), `CONTEXT.md`, `stage-CONTEXT.md`, `questionnaire.md`. Context map: `context-map-node.md`, `context-map-schema.md`. System map: `object.md`, `process.md`. Bundle from sources: `concept.md`, `source.md`, `plan.md`, `claim.md`, `bundle-schema.md`, `keep-out.txt`.
-- [scripts/](scripts/): optional standard-library Python, copied into a workspace's `_tools/`. `links.py` checks that links and input paths resolve (`--graph` also writes the graph); `viz.py` draws one or more graphs as `viz.html`; `index.py` writes `_index.md` from the notes; `quotes.py` checks quotes against their sources and keeps keep-out phrases out.
+- references/core.md: the five-layer context hierarchy, the contract format, naming, library rules. Read when writing contracts or when a structural call is contested.
+- references/forms.md: the five forms in depth: skeletons, moves, failure modes. Read at step 2 of Build or Restructure.
+- references/system-map.md: the audit pipeline for a System map. Read when that form is chosen.
+- references/bundle-from-sources.md: building a Knowledge bundle from transcripts, interviews or research, with every quote checked. Read when that variant is chosen.
+- assets/templates/: copyable starters. Any form: `entry.md` (copied to the root as `AGENTS.md`), `CONTEXT.md`, `stage-CONTEXT.md`, `questionnaire.md`. Context map: `context-map-node.md`, `context-map-schema.md`. System map: `object.md`, `process.md`. Bundle from sources: `concept.md`, `source.md`, `plan.md`, `claim.md`, `bundle-schema.md`, `keep-out.txt`.
+- scripts/: optional standard-library Python, copied into a workspace's `_tools/`. `links.py` checks that links and input paths resolve (`--graph` also writes the graph); `viz.py` draws one or more graphs as `viz.html`; `index.py` writes `_index.md` from the notes; `quotes.py` checks quotes against their sources and keeps keep-out phrases out.

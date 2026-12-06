@@ -48,7 +48,6 @@ the treatment. The low-level persisted result is still normal HTML:
 ```html
 <video
   class="clip"
-  src="./media/scene.mp4"
   data-color-grading='{"preset":"warm-daylight","intensity":1}'
 ></video>
 ```

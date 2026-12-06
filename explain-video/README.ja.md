@@ -21,7 +21,7 @@ TTS 音声 → 字幕 → BGM → Playwright で画面収録 → ffmpeg で合�
 
 ## 使い方
 
-インストール後（[リポジトリのルート README](../../README.ja.md#インストール) を参照）、Claude Code にそのまま言います：
+インストール後（リポジトリのルート README を参照）、Claude Code にそのまま言います：
 
 > XXX をテーマに解説動画を 1 本作って
 

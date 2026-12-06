@@ -23,7 +23,7 @@ workspace. It is not a complete engine admission validator or a capacity model.
    GetModelConfigLimits clamps a model's runtime sentinel/excess to a finite
    compiled context/prefill limit, then takes minima across models. Unbounded
    context and finite positive prefill/batch have different rules.
-3. Use the [declaration helper](scripts/audit_kv_limit_declarations.py) and its
+3. Use the declaration helper and its
    [schema](references/helper-contract.md) for selected clamp/minimum checks:
 
    ```bash

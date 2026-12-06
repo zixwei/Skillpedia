@@ -13,7 +13,7 @@ requests that deliverable and supplies their own authorized destination.
 
 This is an assistant skill with supporting Python scripts, not a standalone AI
 summarization service. The assistant reads and reasons over the evidence; the
-scripts prepare and check it. See [runtime](references/runtime.md) for setup.
+scripts prepare and check it. See runtime for setup.
 
 ## Workflow
 
@@ -22,50 +22,50 @@ scripts prepare and check it. See [runtime](references/runtime.md) for setup.
    `runtime/scripts/prepare_video.py` prepares a BV/link without cookies; it does
    not produce a summary. Keep outputs in the task's run directory, never in the
    installed skill. For generic sources, use the bounded procedure in
-   [sources and limits](references/sources-and-limits.md).
+   sources and limits.
 2. Inspect metadata, media validation, and the selected transcript. The local
    faster-whisper script checks the final timestamp against audio duration and
    retries without VAD when needed. Coverage is not recognition accuracy: verify
    names, numbers, and specialist terms. If the video is silent or consists of
-   slides, use [screen-text extraction](references/slide-text-extraction.md).
+   slides, use screen-text extraction.
 3. Choose one primary video type, relevant secondary types, confidence, and
-   evidence using [type strategies](references/video-type-summary-strategies.md).
+   evidence using type strategies.
    Save this decision in `doc/video_type_decision.json`; it is internal evidence,
    not a reader-facing analysis section.
 4. Read selected frames from `frames/frame_evidence.json` before describing what
    is visible. The helper's equal-time windows are only initial sampling. Choose
    semantic chapters after reading the transcript, then rerun
    `runtime/scripts/select_frame_evidence.py` with `--chapters` when chapter-level
-   evidence is needed. See [frame evidence](references/deterministic-frame-evidence.md).
+   evidence is needed. See frame evidence.
 5. Write the actual summary, timestamped navigation, and type-specific sections.
    Ground claims in the transcript, visible frames, or attributed metadata.
    Separate the creator's claims from external verification and your inference.
-   Follow [writing guidance](references/summary-and-chapter-writing.md). For
+   Follow writing guidance. For
    short chat answers, omit unhelpful sections without skipping source checks.
 6. Reopen the delivered local file, or reread the chat draft against the source,
    checking coverage, links, timestamps, and uncertain terms. Save local
    `doc/summary_readback.json` with checks actually performed. The evidence
    validator alone does not validate the truth or existence of the summary.
 
-For joke/riddle collections, [Q&A mode](references/joke-qa-list.md) overrides the
+For joke/riddle collections, Q&A mode overrides the
 ordinary summary layout: complete numbered pairs, separate question and answer
 paragraphs, one searchable document per requested series, no extra analysis.
 
 For a document containing multiple video links, use the
-[serial queue workflow](references/serial-queue-supervision.md). Preserve each
+serial queue workflow. Preserve each
 link's `p=` target and verify each result before advancing; a worker never edits
 the source queue.
 
 ## Feishu delivery
 
-Read [Feishu delivery](references/feishu-delivery.md) only for that mode.
+Read Feishu delivery only for that mode.
 Use the user's configuration copied from `config.example.json`; it has no
 personal destination in the distribution. Resolve it from `--config`, then
 `VIDEO_SUMMARY_CONFIG`, then the user's config directory as described in
-[private configuration](references/private-configuration.md). This lookup applies
+private configuration. This lookup applies
 only to requested Feishu delivery; chat/offline runs do not load it.
 Discover categories below the configured parent using
-[category routing](references/wiki-category-routing.md).
+category routing.
 Never create a category or send a message merely because a general reference
 describes it. Respect the current requested destination and write authorization.
 Render XML locally, write, fill native diagrams/images, then fetch and verify.

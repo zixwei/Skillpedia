@@ -33,7 +33,7 @@ the RHEL family (Fedora, RHEL, CentOS Stream, Rocky, Alma, Oracle) enforces
 **Golden rule on RHEL:** never `setenforce 0` to "fix" a problem — diagnose the
 denial and set the right context/boolean/port. See
 [`references/selinux-reference.md`](references/selinux-reference.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md). In `sk-*` scripts
+`docs/multi-distro/plan.md`. In `sk-*` scripts
 use the `common.sh` primitives (`pkg_install`, `firewall_allow`, `svc_name`).
 
 <!-- dual-compat-start -->
@@ -128,10 +128,10 @@ identity, staff, incident, and recovery risk, load
 ## References
 
 - [`references/hardening-checklist.md`](references/hardening-checklist.md)
-- [`../../docs/security/current-vulnerability-triage.md`](../../docs/security/current-vulnerability-triage.md) — verify applicability, vendor fix status, deployment, recovery and closure for security updates before changing a host.
+- `../../docs/security/current-vulnerability-triage.md` — verify applicability, vendor fix status, deployment, recovery and closure for security updates before changing a host.
 - [`references/sysctl-reference.md`](references/sysctl-reference.md)
 - [`references/selinux-reference.md`](references/selinux-reference.md)
-- [`../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md`](../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md) — package hygiene, Flatpak/snap, and workstation AppImage runtime support.
+- [`../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md`](../linux-package-management/SKILL.md) — package hygiene, Flatpak/snap, and workstation AppImage runtime support.
 
 **This skill is self-contained.** Every hardening step below uses standard
 tools on both Debian/Ubuntu and the RHEL family (Fedora, RHEL, CentOS Stream,

@@ -83,4 +83,4 @@ Muse に、このリポジトリの URL を伝えて「スキルを入れて」�
 
 ## ライセンス
 
-MIT License（[LICENSE](LICENSE)）
+MIT License（[LICENSE](LICENSE.upstream)）

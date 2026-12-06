@@ -8,12 +8,10 @@ After `hyperframes add data-chart`, wire it into your `index.html`:
 
 ```html
 <div id="stage" data-composition-id="main" data-width="1920" data-height="1080" data-duration="20">
-  <video id="a-roll" src="video.mp4" data-start="0" data-duration="20" data-track-index="0"></video>
 
   <!-- Block: appears at 2s, plays for 15s, on the lane after the video -->
   <div
     data-composition-id="data-chart"
-    data-composition-src="compositions/data-chart.html"
     data-start="2"
     data-duration="15"
     data-track-index="1"
@@ -46,7 +44,6 @@ To position a block in a specific area of the screen, add CSS:
 ```html
 <div
   data-composition-id="data-chart"
-  data-composition-src="compositions/data-chart.html"
   data-start="2"
   data-duration="15"
   data-track-index="1"

@@ -54,7 +54,7 @@ Implement OAuth2 with refresh tokens.
 **After:**
 ```markdown
 ## Context
-See full PRD: [docs/prd/auth-refactor.md](docs/prd/auth-refactor.md)
+See full PRD: docs/prd/auth-refactor.md
 ```
 
 ### Category 2: ADR content
@@ -73,7 +73,7 @@ Consequences: $200/month cost; faster integration.
 **After:**
 ```markdown
 ## Decisions locked in
-See [ADR-0042](docs/adr/0042-auth-provider.md)
+See ADR-0042
 ```
 
 ### Category 3: Issue content

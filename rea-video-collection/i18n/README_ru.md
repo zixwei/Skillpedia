@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 Разбираем любое видео по косточкам.
 
 Для каждого кадра: снят он на камеру, сгенерирован ИИ или собран кодом — и как сделать такой же.
@@ -25,8 +20,6 @@
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *Поставьте звезду — так о rea-video узнает больше людей.*
-
-<img src="../docs/cases/demo.gif" width="440" alt="Слева: оригинал из TikTok, снятый на телефон; справа: чей-то ИИ-ремейк с другим товаром">
 
 Слева — реклама из TikTok, снятая на телефон. Справа — ИИ-ремейк с другим товаром. Вердикт rea-video: левое видео целиком снято вживую, одна локация, две точки съёмки; правое целиком ИИ — 8 кадров за 3 генерации.
 
@@ -78,38 +71,33 @@ rea-video рассчитан на работу через ИИ-агента. В 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>Смешанный ролик</b> · 19 с · 10 кадров<br>
 Диалог ИИ-персонажей + интерфейс на коде + 8 с настоящей записи экрана. 5 диалоговых кадров перемежаются вставками интерфейса, но локация у них одна, так что хватает одной генерации.<br>
-<a href="../docs/cases/videos/dual_role.mp4">Видео</a> · <a href="../docs/cases/dual_role/report_en.md">Отчёт</a>
+<a href="../docs/cases/dual_role/report_en.md">Отчёт</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D-научпоп</b> · 67 с · 21 кадр<br>
 Целиком 3D, озвучка ИИ. Можно собрать из 10 видеогенераций или попросить LLM написать код на Blender / Three.js.<br>
-<a href="../docs/cases/videos/salted_egg.mp4">Видео</a> · <a href="../docs/cases/salted_egg/report_en.md">Отчёт</a>
+<a href="../docs/cases/salted_egg/report_en.md">Отчёт</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>Промо продукта</b> · 70 с · 12 кадров<br>
 83% — моушн-графика на коде, 12% — запись экрана. Видеомодель не нужна, всё делается одним проектом Remotion.<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">Видео</a> · <a href="../docs/cases/v10/report_en.md">Отчёт</a>
+<a href="../docs/cases/v10/report_en.md">Отчёт</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>ИИ-клип</b> · 165 с · 86 кадров<br>
 Песня правильно определена как ИИ (её сделали в Suno). Визуальная модель записала часть кадров в «игровое кино», но агент заметил на свитке несуществующие иероглифы и отнёс эти кадры к ИИ.<br>
-<a href="../docs/cases/videos/qing_mv.mp4">Видео</a> · <a href="../docs/cases/qing_mv/report_en.md">Отчёт</a>
+<a href="../docs/cases/qing_mv/report_en.md">Отчёт</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>Распаковка, живая съёмка</b> · 72 с · 29 кадров<br>
 Всё снято вживую: телефон на штативе сверху, один коврик, одна точка съёмки, без закадрового голоса — только звук комнаты и библиотечная фоновая музыка. Из-за перекодирования на платформе офлайн-инструмент принял 35% видео за ИИ; после проверки агентом доля живой съёмки — 97%.<br>
-<a href="../docs/cases/videos/unboxing.mp4">Видео</a> · <a href="../docs/cases/unboxing/report_en.md">Отчёт</a>
+<a href="../docs/cases/unboxing/report_en.md">Отчёт</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ rea-video рассчитан на работу через ИИ-агента. В 
 <tr><td>
 <b>Переодевание, вид сверху</b> · 12 с<br>
 Та же замена: женщина → мужчина, три наряда → подходящая мужская одежда. Замена элементов: девушка в трёх исторических ханьфу в китайском кабинете, пульт превращается в круглый веер.<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">Видео для сравнения в HD (со звуком)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">кадры в один и тот же момент</a>
 </td></tr>
 <tr><td>
 <b>Анимация в стиле бумажной аппликации / акварели</b> · 30 с<br>
 Та же замена: главная героиня — новая пластилиновая девочка. Замена элементов: лиса; лес → коралловый риф, облака → звёздное небо, закат → северное сияние.<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">Видео для сравнения в HD (со звуком)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">кадры в один и тот же момент</a>
 </td></tr>
 <tr><td>
 <b>Видео с товаром в руках</b> · 21 с · 11 кадров<br>
 Та же замена: новый оригинальный товар, английский стикер → китайская подпись. Замена элементов: розовый товар, кухня → походный столик, другие ингредиенты.<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">Видео для сравнения в HD (со звуком)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">кадры в один и тот же момент</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ rea-video рассчитан на работу через ИИ-агента. В 
 rea-video бесплатный и открытый. Спонсоры помогают его поддерживать.
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> — ИИ-видеоредактор для Claude Code и Codex: генерирует кадры, собирает их на таймлайне и экспортирует готовое видео.<br>
 <a href="https://chatcut.io/r/github-e4rd">Попробовать ChatCut бесплатно</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ rea-video бесплатный и открытый. Спонсоры помог�
 Реальные материалы находятся с точностью 97–99%; на девяти вручную размеченных роликах границы кадров определяются с полнотой 95% и точностью 94%. Цифры и как их воспроизвести — в [eval/RESULTS.md](../eval/RESULTS.md).
 
 ## Как это устроено
-
-![Конвейер rea-video](../docs/flow/rea-flow_ru.svg)
 
 1. Нарезка: видео делится на кадры, звук — на голос, музыку и эффекты.
 2. Сбор доказательств: замеры по кадрам (частота смены кадров, шум сенсора, двигается ли вся картинка как одна плоскость, метки AIGC в метаданных); анализ изображения (руки, текст, физика); анализ звука (BPM, тональность, пение или речь).

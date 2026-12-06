@@ -156,10 +156,7 @@ kit's `@font-face`).
   </style>
   <div id="root" data-composition-id="b05" data-width="1080" data-height="1920">
     <div id="b05-cam" data-layout-allow-overflow>
-      <img class="bg-art pixel" src="assets/art/office.png" data-layout-ignore />
       <div class="sprite" id="b05-hero" style="left:120px; top:1050px; width:430px; height:358px">
-        <img class="pose on" data-pose="idle" src="assets/cast/claude/poses/idle.png" />
-        <img class="pose" data-pose="cheer" src="assets/cast/claude/poses/cheer.png" />
       </div>
     </div>
     <div class="flash" id="b05-flash" data-layout-ignore></div>

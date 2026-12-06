@@ -47,7 +47,7 @@
 
 **Key Finding:** Multi-agent RARV matches single-agent performance on both benchmarks after timeout optimization. The 4-agent pipeline (Architect->Engineer->QA->Reviewer) achieves the same 99.67% patch generation as direct Claude.
 
-See [benchmarks/results/](benchmarks/results/) for full methodology and solutions.
+See benchmarks/results/ for full methodology and solutions.
 
 ---
 
@@ -94,7 +94,6 @@ Monitor your autonomous startup being built in real-time through the Loki Mode d
 
 ### **Agent Monitoring**
 
-<img width="1200" alt="Loki Mode Dashboard - Active Agents" src="docs/screenshots/dashboard-agents.png" />
 
 **Track all active agents in real-time:**
 - **Agent ID** and **Type** (frontend, backend, QA, DevOps, etc.)
@@ -105,7 +104,6 @@ Monitor your autonomous startup being built in real-time through the Loki Mode d
 
 ### **Task Queue Visualization**
 
-<img width="1200" alt="Loki Mode Dashboard - Task Queue" src="docs/screenshots/dashboard-tasks.png" />
 
 **Four-column kanban view:**
 - **Pending**: Queued tasks waiting for agents
@@ -232,7 +230,7 @@ There is **NEVER** a "finished" state. After completing the PRD, Loki Mode:
 git clone https://github.com/asklokesh/loki-mode.git ~/.claude/skills/loki-mode
 ```
 
-See [INSTALLATION.md](INSTALLATION.md) for other installation methods (Web, API Console, minimal curl install).
+See INSTALLATION.md for other installation methods (Web, API Console, minimal curl install).
 
 ### **2. Create a PRD**
 
@@ -464,7 +462,7 @@ npx vibe-kanban
 - Code review with visual diffs
 - Multi-project dashboard
 
-See [integrations/vibe-kanban.md](integrations/vibe-kanban.md) for full setup guide.
+See integrations/vibe-kanban.md for full setup guide.
 
 ---
 
@@ -498,7 +496,7 @@ Contributions welcome! Please:
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) for details.
+MIT License - see [LICENSE](LICENSE.upstream) for details.
 
 ---
 

@@ -138,5 +138,5 @@ If any blocker pattern is present, recommend the runtime interop pattern from
 [PR #214](https://github.com/heygen-com/hyperframes/pull/214) instead of
 attempting translation. See [escape-hatch.md](escape-hatch.md).
 
-The blockers are documented in [`scripts/lint_source.py`](../scripts/lint_source.py)
+The blockers are documented in `scripts/lint_source.py`
 and tested by [tier-4-escape-hatch](../assets/test-corpus/tier-4-escape-hatch/).

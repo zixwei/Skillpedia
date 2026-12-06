@@ -282,7 +282,7 @@ If required audio production fails, report the blocker instead of delivering
 silence as complete.
 
 Declare every track with the renderer's supported timing, for example:
-`<audio src="assets/music.wav" data-start="0" data-duration="15" data-volume="0.3" preload="auto"></audio>`.
+`<audio  data-start="0" data-duration="15" data-volume="0.3" preload="auto"></audio>`.
 Effects use the same contract with their own start and duration. Keep sources
 local and relative, pre-trim tracks, and avoid loop, playback-rate and media-start
 attributes. Keep music below speech and align accents to the actual beat map.
@@ -387,7 +387,7 @@ existing film; re-render only when the requested change affects the video.
    `window.__timelines.main`. Use actual GSAP animations, not a placeholder
    timeline. Keep assets/fonts local and relative to this source directory.
    Include `<meta name="od-motion-output" content="video">` and
-   `<link rel="alternate" type="video/mp4" href="../../film.mp4">` in the head.
+   `` in the head.
    The href must identify the actual planned MP4 inside the project. The
    interactive equivalent declares `content="interactive"` and needs no MP4.
    For video, choose a stable, representative moment in your actual timeline

@@ -1,4 +1,3 @@
-![video-translator header](assets/readme/header-simple.svg)
 
 # video-translator
 
@@ -21,7 +20,6 @@ https://github.com/user-attachments/assets/8f8e6307-7c09-40f1-981e-fdd118f400ef
 
 ## Workflow
 
-![video-translator workflow](assets/readme/pipeline.svg)
 
 1. Accept a local video file or `video_url`.
 2. Run preprocessing, background separation, speaker diarization, ASR, translation, voice cloning, dubbing, subtitle rendering, and final mix/composition.

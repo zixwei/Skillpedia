@@ -137,7 +137,6 @@ Auto-injected into `graphics/*.html`: `stage.css`, `gsap@3.14.2`, `explainer-dat
         <div id="press1" class="st-clipping" style="left:-640px;top:-280px;width:580px">
           <div class="st-clipping-mast">Investigative Desk</div>
           <h3 class="st-clipping-head">Route Flagged in <span id="hl-memo" class="st-highlight">Board Memo</span></h3>
-          <img id="press-img" src="../assets/media/founder.jpg" alt="" style="height:240px;margin-top:12px">
         </div>
         <div id="stamp1" class="st-stamp" style="left:-140px;top:-330px">PROBE</div>
         <div id="hero-stat" class="st-kinetic crimson" style="left:820px;top:-140px">-$500B</div>
@@ -210,7 +209,7 @@ Auto-injected when `Mode: 3d` or `Studio3D` / `THREE.` appears in `graphics/*.ht
   - Camera & lifecycle: `studio.setCameraPath([{ t, pos: [x,y,z], target: [x,y,z], fov, roll }, ...])`, `studio.onTick((t, studio) => ...)`, `studio.finalize()`.
   - Multi-act registry: `Studio3D.registerAct("act1", [t0, t1], (studio) => ({ group, update(t), getCameraPose(t) }))` blends poses seamlessly across `handoffWindow` (`1.1s` default).
   - Readable 3D callouts: `studio.makePlaque("3 MS SAVE", { width, bg, fg, border })` + `studio.faceCamera(mesh)` + `studio.clampAboveCaptions(mesh)` keeps HUD plaques nearly perpendicular to the lens and above the caption zone.
-  - Synchronous meshes: `studio.loadAsset("heroMesh")` or `Studio3D.buildGeo(spec)` decodes base64 `Float32Array` / `Uint16Array` / `Uint32Array` specs from `window.STUDIO_ASSETS` (`<script src="../assets/media/studio_assets.js"></script>`).
+  - Synchronous meshes: `studio.loadAsset("heroMesh")` or `Studio3D.buildGeo(spec)` decodes base64 `Float32Array` / `Uint16Array` / `Uint32Array` specs from `window.STUDIO_ASSETS` (`</script>`).
 - **Optional headless Blender exporter (`$S/blender_export.py`):**
   - When `blender` is installed and beveled hardware or Voronoi fracture shards help, write a short generator importing `blender_export` (`clear_scene`, `new_mesh_obj`, `add_rounded_rect_prism`, `apply_bevel`, `fracture_solid`, `pack_object`, `write_studio_assets`) and run `blender -b -P gen_meshes.py` to output `$P/media/studio_assets.js`. Fall back to procedural `THREE` geometries when `blender` is absent.
 

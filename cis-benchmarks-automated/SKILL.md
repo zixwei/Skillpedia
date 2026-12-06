@@ -122,5 +122,5 @@ workflow:
 
 ## Related Skills
 
-- [linux-hardening](../linux-hardening/) - Linux security
-- [vulnerability-scanning](../../scanning/vulnerability-scanning/) - Security scanning
+- linux-hardening - Linux security
+- vulnerability-scanning - Security scanning

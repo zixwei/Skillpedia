@@ -5,7 +5,7 @@
 ````markdown
 # NN · Compares <the ideas> for <the choice>
 
-*Compared YYYY-MM-DD from [NN](NN-<topic>.md) and [NN](NN-<topic>.md), for <the choice it feeds>. It decides nothing, and it adds no source.*
+*Compared YYYY-MM-DD from NN and NN, for <the choice it feeds>. It decides nothing, and it adds no source.*
 
 ## Summary
 

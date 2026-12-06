@@ -18,7 +18,7 @@ SKILL.md 只写主路径：环境检查 → 逐项检查 → 输出 → 修改�
 
 **全空时仍要说一声**：profiles / miniprograms / miniprogram_cards / related_articles 全为空或未配置时，审稿输出中须**显式标注**「文末 embed：无配置，已跳过」。**不得静默跳过**——静默跳过之后没人能分辨是「配置为空」还是「这一步漏了」。
 
-字段含义与示例见 [config.example.yaml](../../aws-wechat-article-main/references/config.example.yaml) 的 `embeds` 注释，以及 [topics SKILL](../../aws-wechat-article-topics/SKILL.md) 文末「推荐链接」说明。
+字段含义与示例见 config.example.yaml 的 `embeds` 注释，以及 [topics SKILL](../../aws-wechat-article-topics/SKILL.md) 文末「推荐链接」说明。
 
 ---
 

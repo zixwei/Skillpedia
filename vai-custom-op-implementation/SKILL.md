@@ -581,7 +581,7 @@ As the onnx/ddr layout information can only be applied to the original onnx inpu
 
 Model B (the custom op ONNX model) was already created in Phase 1c. Now create the remaining files in `<working_dir>/`:
 
-Model B was generated in Phase 1. If you need to customize it further (e.g., add extra attributes), you can edit the .onnxtxt version. See [README.md](../../README.md) for the `.onnxtxt` format and how to convert between `.onnx` and `.onnxtxt`.
+Model B was generated in Phase 1. If you need to customize it further (e.g., add extra attributes), you can edit the .onnxtxt version. See [README.md](README.md) for the `.onnxtxt` format and how to convert between `.onnx` and `.onnxtxt`.
 
 The model must have `shape` and `data_type` attributes on the custom op node (required by VAIML shape inference):
 
@@ -624,7 +624,7 @@ the conversion into the DMA (prefer this over pre-arranging data offline):
       ddr_tensor_layout: "H C/8 W N 8"   # HCWN_C8 (C vectorized by 8)
 ```
 See `tutorial/conv2d/README.md` -> "Input layout: HCWN_C8, and who converts to
-it" and the main [README.md](../../README.md) "Data layout specification".
+it" and the main [README.md](README.md) "Data layout specification".
 
 You can figure out which data layout is used by the producer and consumer of your custom op by looking at the compilation log. It is emitted as a INFO. For instance:
 
@@ -889,7 +889,7 @@ def getTiling(
 
 For binary ops: add a second operand, typically named `wts`, to the `opInterface` unpack; create a corresponding `wts_mem` L2 variable at `Location(3, 0, 0)` (typically row-broadcast via `wts_mem.TileTo(index=0, numTiles=OVERLAY_ROWS)`), and add `set_l3_to_l2_transfer` / `set_l2_to_l1_transfer` calls. Use `spu.get_l2_to_l1_channels(broadcast=tensor_expr.broadcast_on.ROWS)` as channels to pass that input from L2 to L1. See `mul/2_distributed` for the canonical binary 4x4 pattern.
 
-For details on 4x4-core distribution and additional patterns, see [README.md](../../README.md) for L2 shape `[COLS, ROWS, tileSize]` patterns.
+For details on 4x4-core distribution and additional patterns, see [README.md](README.md) for L2 shape `[COLS, ROWS, tileSize]` patterns.
 
 ### 2f. Vitis AI Config (`vitisai_config.json`)
 
@@ -1067,7 +1067,7 @@ Read this file and verify:
 - Number of kernel invocations matches your tiling strategy
 - L2 and L1 buffer dimensions are consistent
 
-See [README.md](../../README.md) "Debugging Tiling" section for details.
+See [README.md](README.md) "Debugging Tiling" section for details.
 
 #### 2. Printf debugging
 
@@ -1083,7 +1083,7 @@ See [README.md](../../README.md) "Debugging Tiling" section for details.
 5. Fix the kernel or tiling, re-compile, re-run x86sim, compare again
 6. When done, remove debug printf before finalizing
 
-**What to print to diagnose mismatches** (see [README.md](../../README.md) for full details):
+**What to print to diagnose mismatches** (see [README.md](README.md) for full details):
 
 ```cpp
 #ifdef __X86SIM__
@@ -1454,7 +1454,7 @@ Run x86sim on the integrated model and compare against the original model's CPU 
 
 ## Key Architecture Facts
 
-See [README.md](../../README.md) for the complete architecture reference.
+See [README.md](README.md) for the complete architecture reference.
 
 **Quick reminders:**
 - VAIML converts float32 -> bfloat16 automatically; kernels receive bfloat16

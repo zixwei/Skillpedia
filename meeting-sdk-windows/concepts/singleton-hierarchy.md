@@ -392,12 +392,12 @@ batch->CreateBoTransactionCommit();
 
 - [SDK Architecture Pattern](sdk-architecture-pattern.md) - The universal 3-step pattern
 - [Custom UI Architecture](custom-ui-architecture.md) - Custom UI specific hierarchy
-- [Breakout Rooms Example](../examples/breakout-rooms.md) - Level 3 helpers in action
-- [Chat Example](../examples/chat.md) - IMeetingChatController usage
-- [Captions/Transcription Example](../examples/captions-transcription.md) - IClosedCaptionController usage
-- [Local Recording Example](../examples/local-recording.md) - IMeetingRecordingController usage
-- [Video Advanced Example](../examples/video-advanced.md) - Camera control, video order (Level 3 helpers)
-- [AI Companion Example](../examples/ai-companion.md) - Smart Summary, AI Query (Level 3 helpers)
+- [Breakout Rooms Example](../../meeting-sdk/windows/examples/breakout-rooms.md) - Level 3 helpers in action
+- [Chat Example](../../meeting-sdk/windows/examples/chat.md) - IMeetingChatController usage
+- [Captions/Transcription Example](../../meeting-sdk/windows/examples/captions-transcription.md) - IClosedCaptionController usage
+- [Local Recording Example](../../meeting-sdk/windows/examples/local-recording.md) - IMeetingRecordingController usage
+- [Video Advanced Example](../../meeting-sdk/windows/examples/video-advanced.md) - Camera control, video order (Level 3 helpers)
+- [AI Companion Example](../../meeting-sdk/windows/examples/ai-companion.md) - Smart Summary, AI Query (Level 3 helpers)
 
 ---
 

@@ -235,7 +235,7 @@ the bundled one.
 ## Chaining
 
 This skill is one hop in `platform → app → boot-image → target`. Full contract:
-[`chaining.md`](chaining.md). This skill's edges:
+[`chaining.md`](app/chaining.md). This skill's edges:
 
 - **Upstream:** `vitis-embedded` → consumes a **BUILT `.xpfm`**. If the platform is
   missing OR only created-but-unbuilt, **REQUIRED SUB-SKILL:** load and follow

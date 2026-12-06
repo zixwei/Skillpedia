@@ -394,6 +394,6 @@ tests:
 
 ## Related Skills
 
-- [sast-scanning](../sast-scanning/) - Static analysis
-- [penetration-testing](../../operations/penetration-testing/) - Manual testing
-- [waf-setup](../../network/waf-setup/) - WAF configuration
+- [sast-scanning](../sast-scanning-beginwithu/SKILL.md) - Static analysis
+- penetration-testing - Manual testing
+- waf-setup - WAF configuration

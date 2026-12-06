@@ -7,7 +7,7 @@ description: "Edit Samin’s original footage into a music-backed reel with movi
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [operator runbook](../../references/operator-runbook.md), [shot recipes](../../references/shot-recipes.md), and `<project>/production/editor/README.md`. Use the existing renderer; do not rebuild it or substitute an avatar. The Council v2 pilot is a measured example, not a timeline to copy into a different script.
+Read operator runbook, shot recipes, and `<project>/production/editor/README.md`. Use the existing renderer; do not rebuild it or substitute an avatar. The Council v2 pilot is a measured example, not a timeline to copy into a different script.
 
 Execute the runbook's **Repeatable order for a filmed reel**: preserve inputs → finish speech/EDL and retime → acquire opening/music → export and inspect the opening with sound → complete/render → review/repair. Each step names the artifact that proves it happened. Use the quality procedure's concrete pass/fail examples when a choice is unclear; do not infer success from a filename, plan or successful encode.
 
@@ -25,7 +25,7 @@ Make the **whole graphic hook clear simultaneously in one paused first frame**: 
 
 The opening must also move visibly at scrolling speed: prefer **≤0.5 seconds unchanged**, with **1 second maximum** per unchanged intro image unless Samin says otherwise. A tiny slow zoom or changing captions over an inert graphic is insufficient. Consider the complete graphic above Samin for roughly 0.5 seconds, then active full-screen B-roll; choose relevant source actions/details, not arbitrary cuts. Keep text readable. Record first action, shot/unchanged durations, split decision and actual 1× checks in `opening.motion_cadence`.
 
-The [worked README beat](../../examples/council-readme-beat.json) shows one real decision. It is an excerpt, not a complete map; build the current map against the project's schema and actual word timings.
+The worked README beat shows one real decision. It is an excerpt, not a complete map; build the current map against the project's schema and actual word timings.
 
 Build the timeline with actual asset paths and measured source offsets/crops. Set `audio_policy.music_required: true`, add the actual `music` track/envelope using the editor README contract, and build through `reel.py run build -- --spec TIMELINE --project COMPOSITION`; the plugin rejects missing music unless an explicit user opt-out is recorded in `audio_policy.user_opt_out`. Group captions by spoken meaning, preserve complete names/negations, and use the reference's short white/lilac phrases and softer connectors. Align selected reveals and SFX to meaningful musical accents without breaking their spoken anchors. A full same-script calibration soundtrack already contains its music/SFX; verify those layers before adding anything and do not duplicate them.
 

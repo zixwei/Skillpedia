@@ -67,7 +67,7 @@ When the skill detects a blocker, output something like:
 >    ```
 >
 > 3. Reference the bundle from your HF `index.html` and render normally:
->    `<script src="dist/bundle.js"></script>`
+>    ``
 
 ## The lint output already includes recommendations
 

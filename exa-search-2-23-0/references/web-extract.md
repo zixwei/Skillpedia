@@ -54,7 +54,7 @@ cause. Publication date is not crawl/retrieval time.
 
 Return content as:
 
-**[Page Title](URL)**
+**Page Title**
 
 For academic papers, include structured metadata when available:
 - **Authors:** list of authors (from the `author` field)

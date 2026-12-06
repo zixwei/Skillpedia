@@ -481,6 +481,6 @@ groups:
 
 ## Related Skills
 
-- [hashicorp-vault](../../secrets/hashicorp-vault/) - PKI management
-- [waf-setup](../waf-setup/) - Web protection
+- hashicorp-vault - PKI management
+- waf-setup - Web protection
 - [zero-trust](../zero-trust/) - mTLS and identity-based access

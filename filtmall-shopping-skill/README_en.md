@@ -2,7 +2,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.png">
-    <img alt="Filtmall Logo" src="assets/logo-light.png" width="200">
   </picture>
 </p>
 
@@ -11,7 +10,7 @@
 <p align="center">Tell your AI assistant your budget and requirements — research products clearly and buy high-value goods directly through Filtmall.</p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> ｜ <a href="README_en.md">English</a>
+  简体中文 ｜ <a href="README_en.md">English</a>
 </p>
 
 <p align="center">
@@ -119,9 +118,9 @@ python3 -m unittest discover -s tests
 ### Protocol & Reference Docs
 
 - [SKILL.md](SKILL.md): Host invocation and interaction rules
-- [references/protocol.md](references/protocol.md): Public API protocol
-- [references/presentation.md](references/presentation.md): Display and host adaptation
-- [references/authorization.md](references/authorization.md): Authorization, confirmation, and payment boundaries
+- references/protocol.md: Public API protocol
+- references/presentation.md: Display and host adaptation
+- references/authorization.md: Authorization, confirmation, and payment boundaries
 
 </details>
 

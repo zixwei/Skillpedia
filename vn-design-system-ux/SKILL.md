@@ -53,7 +53,7 @@ Before applying any typography styles, ensure your web font contains all 134 pre
 
 ### Step 2: Establish Design Tokens & Vertical Leading Floors
 Vietnamese stacked diacritics (`Ẫ`, `Ễ`, `Ộ`, `Ữ`, `Ậ`, `Ệ`) collide or clip under standard English tight leading:
-- Load the standardized W3C Design Tokens from [assets/design-tokens.vi.json](assets/design-tokens.vi.json).
+- Load the standardized W3C Design Tokens from assets/design-tokens.vi.json.
 - Review leading specifications in [design-tokens-vi.md](references/design-tokens-vi.md) and [typography-and-layout.md](references/typography-and-layout.md).
 - Enforce mandatory line-height floors (`UX006`):
   - **Headings (`h1`–`h6`, `.title`):** `line-height >= 1.18` (recommended `1.20`–`1.30`).
@@ -82,7 +82,7 @@ Check all interface strings against standardized dictionaries and legal constrai
 
 ### Step 5: Audit i18n Localization Parity
 Maintain bidirectional parity between English source catalogs and Vietnamese target catalogs:
-- Reference canonical localization models in [assets/en.sample.json](assets/en.sample.json) and [assets/vi.sample.json](assets/vi.sample.json).
+- Reference canonical localization models in assets/en.sample.json and assets/vi.sample.json.
 - Run the strict i18n parity linter:
   ```bash
   python3 skills/vn-design-system-ux/scripts/check_i18n_parity.py en.json vi.json --strict
@@ -165,4 +165,4 @@ Complete the comprehensive release gate defined in [qa-checklist.md](references/
 - **Microcopy & States:** [microcopy-states.md](references/microcopy-states.md) · [glossary.md](references/glossary.md) · [banned-phrases.md](references/banned-phrases.md)
 - **Linguistic Rules:** [register-matrix.md](references/register-matrix.md) · [unicode-and-tone.md](references/unicode-and-tone.md) · [locale-formatting.md](references/locale-formatting.md) · [compliance.md](references/compliance.md)
 - **Diagnostics & QA:** [examples.md](references/examples.md) · [qa-checklist.md](references/qa-checklist.md)
-- **Token & Asset Catalogs:** [design-tokens.vi.json](assets/design-tokens.vi.json) · [en.sample.json](assets/en.sample.json) · [vi.sample.json](assets/vi.sample.json)
+- **Token & Asset Catalogs:** design-tokens.vi.json · en.sample.json · vi.sample.json

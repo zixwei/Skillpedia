@@ -94,5 +94,5 @@ Build with no `LD_PRELOAD`.
 ## What this does NOT cover
 
 This is the **execution model** only (how to run the recipe headless). For **which** skill does
-what and how they connect, see [`chaining.md`](../chaining.md). This skill's own `SKILL.md` holds the
+what and how they connect, see [`chaining.md`](chaining.md). This skill's own `SKILL.md` holds the
 recipe; this file only changes how it is invoked.

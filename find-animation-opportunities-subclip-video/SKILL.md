@@ -9,7 +9,7 @@ A search skill that does one thing: look through a project and propose a short l
 
 The premise: sometimes the best animation is none. An opportunity finder that suggests motion everywhere makes a busy, tiring edit. Expect to reject most candidates. A short list of high-conviction ideas beats a wishlist.
 
-Shared values: [../references/video-motion-values.md](../references/video-motion-values.md).
+Shared values: [../references/video-motion-values.md](../motion-polish/references/video-motion-values.md).
 
 ## Hard rules
 

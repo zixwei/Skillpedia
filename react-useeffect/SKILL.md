@@ -49,5 +49,5 @@ Need to respond to something?
 
 ## Detailed Guidance
 
-- [Anti-Patterns](./anti-patterns.md) - Common mistakes with fixes
-- [Better Alternatives](./alternatives.md) - useMemo, key prop, lifting state, useSyncExternalStore
+- Anti-Patterns - Common mistakes with fixes
+- Better Alternatives - useMemo, key prop, lifting state, useSyncExternalStore

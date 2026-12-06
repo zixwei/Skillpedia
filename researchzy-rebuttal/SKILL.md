@@ -17,7 +17,7 @@ For a new task, load the core and matching resources below. Reuse already loaded
 
 ### 1. Load the manifest and the core layer
 
-Read [manifest.yaml](manifest.yaml). Then read every file listed under `always_load`:
+Read manifest.yaml. Then read every file listed under `always_load`:
 
 - `static/core/stance.md` — the editor-facing purpose, the default stance, the red lines, and the source hierarchy that apply to every response job.
 - `static/core/workflow.md` — accepted inputs, the revision correspondence workflow, and the output package format.

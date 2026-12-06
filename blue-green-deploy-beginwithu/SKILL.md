@@ -496,6 +496,6 @@ done
 
 ## Related Skills
 
-- [kubernetes-ops](../../orchestration/kubernetes-ops/) - K8s deployment basics
-- [argocd-gitops](../../orchestration/argocd-gitops/) - GitOps deployments
-- [feature-flags](../feature-flags/) - Progressive rollout
+- kubernetes-ops - K8s deployment basics
+- argocd-gitops - GitOps deployments
+- [feature-flags](../feature-flags-beginwithu/SKILL.md) - Progressive rollout

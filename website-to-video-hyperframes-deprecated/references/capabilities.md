@@ -615,7 +615,7 @@ npx hyperframes render --strict-variables  # error if unused / mismatched
 
 Two loading mechanisms:
 
-- **External file:** `data-composition-src="compositions/act-1.html"` — fetched at runtime
+- **External file:** `data-composition-src=""` — fetched at runtime
 - **Inline template:** `<template id="<id>-template">` — extracted by `loadInlineTemplateCompositions`
 
 Each sub-comp:

@@ -83,8 +83,8 @@ import brand from "../brand.json";
 For web embeds or quick HTML proofs. The same windup → impact → settle, driven by a GSAP timeline that an audio `play` event starts so picture and sound stay locked.
 
 ```html
-<div class="sting"><img id="logo" src="logo.png"><div class="flash"></div></div>
-<audio id="sfx" src="sting.mp3"></audio>
+<div class="sting"><div class="flash"></div></div>
+<audio id="sfx" ></audio>
 ```
 ```css
 .sting { position: fixed; inset: 0; display: grid; place-items: center; background: #0B0B14; }

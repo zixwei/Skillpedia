@@ -8,9 +8,7 @@
 
 20 秒 · 原片 14 镜 / 复刻版 21 秒 8 镜
 
-![榨汁杯原片与 AI 复刻版的逐镜拆解](cases/juicer_pair.jpg)
-
-▶ [TikTok 原片](cases/videos/v11_tiktok_original.mp4) · [AI 复刻版](cases/videos/v12_oiioii_juicer_remake.mp4) · 完整报告：[原片](cases/v11/report.md) · [复刻版](cases/v12/report.md)
+完整报告：[原片](cases/v11/report.md) · [复刻版](cases/v12/report.md)
 
 | | 原片 | AI 复刻版 |
 |---|---|---|
@@ -26,9 +24,7 @@
 
 19 秒 · 10 镜
 
-![混合片拆解拼帧](cases/dual_role/storyboard.jpg)
-
-▶ [原视频](cases/videos/dual_role.mp4) · [完整报告](cases/dual_role/report.md)
+[完整报告](cases/dual_role/report.md)
 
 怎么做的：代码 / 模板渲染 59% + AI 生成视频 41%。两个 AI 角色一问一答（5 镜，两个夜晚的房间），中间穿插 5 段深灰模板画面，里面是诊断报告、笔记配图和 GitHub 页面的截图，每段都在推近。没有配乐，也没有后期音效。
 
@@ -38,9 +34,7 @@
 
 66 秒 · 29 镜
 
-![3D 科普片拆解拼帧](cases/salted_egg/storyboard.jpg)
-
-▶ [原视频](cases/videos/salted_egg.mp4) · [完整报告](cases/salted_egg/report.md)
+[完整报告](cases/salted_egg/report.md)
 
 怎么做的：29 个镜头全是 3D 渲染。毛绒小猴负责留人，鸭蛋剖面模型分 4 步讲原理：每个看不见的过程都做成一个看得见的比喻动画。同一个剖面模型在 8 个镜头里重复出现，毛发和材质跨帧稳定。旁白配曲库配乐，有 6 处后期音效，卡在盐粒弹出、油滴落下这些动画节点上。
 
@@ -53,9 +47,7 @@
 
 70 秒 · 9 镜
 
-![代码 UI 动效拆解拼帧](cases/v10/storyboard.jpg)
-
-▶ [原视频](cases/videos/v10_oiioii_gen_coding_first.mp4) · [完整报告](cases/v10/report.md)
+[完整报告](cases/v10/report.md)
 
 怎么做的：OiiOii「视频复刻」功能的宣传片，全部是代码做的界面动画，没有旁白，用「上传爆款 → 一句话改写 → 批量出片」把流程演示一遍。画面里的 AI 人物和商品是嵌在界面卡片里的静态图，不是整屏 AI 视频。结尾粒子散开时有一处后期音效。
 
@@ -65,9 +57,7 @@
 
 164 秒 · 118 镜
 
-![AI 音乐 MV 拆解拼帧（前 24 镜）](cases/qing_mv/preview.jpg)
-
-（图为旧版切分的前 24 镜）▶ [原视频](cases/videos/qing_mv.mp4) · [完整报告（118 镜）](cases/qing_mv/report.md)
+（图为旧版切分的前 24 镜）[完整报告（118 镜）](cases/qing_mv/report.md)
 
 怎么做的：AI 生成视频 53% + 数字人对口型 32% + 静图推拉 13% + 代码渲染的片名 3%。曾国藩戴着耳机在录音棚里唱自己的一生，每句歌词都配上对应的历史画面。片头字幕写明作词 Claude、作曲 Suno。有 5 镜是同一段成片在片中用了两次，复刻时只生成一次。
 
@@ -84,9 +74,7 @@
 
 71 秒 · 69 镜
 
-![开箱实拍拆解拼帧](cases/unboxing/storyboard.jpg)
-
-▶ [原视频](cases/videos/unboxing.mp4)（抖音 阿咪🍓，720p 转码） · [完整报告](cases/unboxing/report.md)
+（抖音 阿咪🍓，720p 转码） · [完整报告](cases/unboxing/report.md)
 
 怎么做的：实拍 99%。手机固定在头顶的俯拍支架上，一双手在地毯上逐件拆 7 样奶油色居家好物；没有口播，靠拆包装的同期声和一句一句的小字幕撑住节奏，平均 1 秒一镜。拆包装的声音都是同期录的，不算后期音效。
 

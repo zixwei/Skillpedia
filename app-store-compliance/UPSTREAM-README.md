@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/apple.png" alt="Apple" height="64" />&nbsp;&nbsp;&nbsp;<img src="assets/android.png" alt="Android" height="64" />
+&nbsp;&nbsp;&nbsp;
 
 # App Store Compliance Playbook
 
@@ -32,8 +32,8 @@ Pick one row. The time shown is for that first step.
 | You are | Do this first | Time |
 |---|---|---|
 | About to submit, and you can open a terminal | Run the two commands below | 2 minutes |
-| Already rejected | Open [the appeal playbook](docs/MISTAKE-PATTERNS.md#the-appeal-playbook) | 10 minutes |
-| Not a developer | Open [the checklist](docs/PRE-SUBMISSION-CHECKLIST.md) and do its first two checks | 5 minutes |
+| Already rejected | Open the appeal playbook | 10 minutes |
+| Not a developer | Open the checklist and do its first two checks | 5 minutes |
 | Using an AI coding tool (Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor, Grok, Qwen, Kimi and more), and want this on every submit | Go to [the install](#install-it-into-your-ai-coding-tool) | 1 minute |
 
 The two commands. Needs git and bash. The first downloads this playbook. The second scans your app. Nothing is installed and nothing in your app is changed.
@@ -48,7 +48,7 @@ Replace only `/path/to/your/app`, with the folder that holds your Xcode project 
 | Last line starts with | It means | Do next |
 |---|---|---|
 | `BLOCKED.` | A critical rejection risk was found | Fix each `[CRITICAL]` line using the `fix.` line under it, then run the same command again |
-| `CLEAR.` | No critical risk in your code | Do the account and listing checks in [the checklist](docs/PRE-SUBMISSION-CHECKLIST.md) |
+| `CLEAR.` | No critical risk in your code | Do the account and listing checks in the checklist |
 | `NOT CHECKED.` | No iOS or Android project was found in that folder, or the guard could not write its scan files. Run by hand this exits 1. As a hook it lets the command through | Point it at the right folder, and check the temp folder is writable. A managed Expo app with no native folders still gets its `app.json` or `app.config` read for purpose strings, the privacy manifest and Android permissions. Run `npx expo prebuild` to cover the native code too |
 
 ## What you get
@@ -184,7 +184,6 @@ A developer on Reddit ran only the one time check above, with no install, before
 
 <div align="center">
 
-<img src="assets/first-try-approval.png" alt="Reddit thread in which a developer reports that after running the one time check and fixing what it found, their app was approved on the first attempt" width="640" />
 
 </div>
 
@@ -198,7 +197,6 @@ A second developer shared their App Store Connect approval mail in a community c
 
 <div align="center">
 
-<img src="assets/app-store-approval-thanks.png" alt="Chat message showing an App Store Connect mail that says the app Aura Text to Speech Reader has been approved for distribution, followed by a German message thanking Mirza Iqbal for the compliance repo" width="420" />
 
 </div>
 
@@ -236,10 +234,10 @@ This works whether you write code or not.
 
 You are about to submit an app, maybe one an agency or an AI tool built for you, and you do not want it rejected.
 
-1. Open [the checklist](docs/PRE-SUBMISSION-CHECKLIST.md). Start with its first section, two checks, about five minutes.
+1. Open the checklist. Start with its first section, two checks, about five minutes.
 2. Treat every unchecked box as a reason you will be rejected. Answer each one honestly.
 3. The two that catch most people. A working demo account with a live backend, and a privacy form that matches what the app really does.
-4. Already rejected? Go to [the appeal playbook](docs/MISTAKE-PATTERNS.md#the-appeal-playbook) before you resubmit.
+4. Already rejected? Go to the appeal playbook before you resubmit.
 
 ### If you use Claude Code or another AI coding tool
 
@@ -443,7 +441,7 @@ Treat the store reviewer as an adversarial integration test that runs once, on a
 
 ## Contributing
 
-Contributions are welcome and wanted. App store rules change constantly, and this playbook stays accurate only when many practitioners keep it current. Open an issue or a pull request, and look for issues labelled good first issue. See [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md). The roadmap, every open deadline milestone, and what is in progress live on the [project board](https://github.com/users/mjmirza/projects/3). The one standard. every factual claim traces to a live Apple or Google source, and no guideline number or statistic is ever invented.
+Contributions are welcome and wanted. App store rules change constantly, and this playbook stays accurate only when many practitioners keep it current. Open an issue or a pull request, and look for issues labelled good first issue. See .github/CONTRIBUTING.md. The roadmap, every open deadline milestone, and what is in progress live on the [project board](https://github.com/users/mjmirza/projects/3). The one standard. every factual claim traces to a live Apple or Google source, and no guideline number or statistic is ever invented.
 
 ## Logo attribution
 
@@ -451,7 +449,7 @@ Apple and Android logos in this README are by [Flaticon](https://www.flaticon.co
 
 ## Credits
 
-This playbook learned from the open source community and credits every source in [docs/CREDITS.md](docs/CREDITS.md). If you reuse a pattern here that came from another project, keep that project's credit too.
+This playbook learned from the open source community and credits every source in docs/CREDITS.md. If you reuse a pattern here that came from another project, keep that project's credit too.
 
 ## License
 

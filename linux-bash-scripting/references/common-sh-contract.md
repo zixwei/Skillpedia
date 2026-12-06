@@ -113,7 +113,7 @@ The engine supports two package families: **debian** (Debian/Ubuntu and
 derivatives) and **rhel** (Fedora, RHEL, CentOS Stream, Rocky, Alma, Oracle,
 Amazon). Scripts call these primitives instead of hardcoding
 `apt`/`dnf`/`ufw`/`apache2`, so the same script runs on both. See
-[`docs/multi-distro/plan.md`](../../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 ### `detect_distro`
 

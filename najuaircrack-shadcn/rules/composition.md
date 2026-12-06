@@ -206,7 +206,7 @@ Always include `AvatarFallback` for when the image fails to load:
 
 ```tsx
 <Avatar>
-  <AvatarImage src="/avatar.png" alt="User" />
+  <AvatarImage  alt="User" />
   <AvatarFallback>JD</AvatarFallback>
 </Avatar>
 ```

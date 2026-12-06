@@ -127,7 +127,6 @@ Use sparingly and avoid excessive decoration.
 
 ```markdown
 # Text on left, image on right
-![bg right:40%](image.png)
 
 - Point 1
 - Point 2

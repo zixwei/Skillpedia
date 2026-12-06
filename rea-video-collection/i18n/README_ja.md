@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 どんな動画でも、どう作られたかを逆算します。
 
 ショット単位で「実写か、AI 生成か、コードで作ったか」を見分けて、作り直し方まで出します。
@@ -25,8 +20,6 @@
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *役に立ったら Star してもらえると、rea-video がもっと多くの人に届きます*
-
-<img src="../docs/cases/demo.gif" width="440" alt="左：スマートフォンで撮影された TikTok のオリジナル、右：別の商品に差し替えた誰かの AI リメイク">
 
 左はスマホで撮った TikTok 広告、右は商品を差し替えた AI リメイク。rea-video の判定は、左が全部実写（1 セット、カメラ位置 2 つ）、右が全部 AI（8 ショットを 3 回の生成で作成）。
 
@@ -78,38 +71,33 @@ CLI のインストールから使い方の把握、実行まで、エージェ�
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>混合メディアのクリップ</b> · 19 秒 · 10 ショット<br>
 AI キャラの会話 + コードで作った UI + 8 秒の実際の画面録画。会話の 5 ショットは UI パートで途切れていますが、セットが同じなので 1 回の生成で済みます。<br>
-<a href="../docs/cases/videos/dual_role.mp4">動画</a> · <a href="../docs/cases/dual_role/report_ja.md">レポート</a>
+<a href="../docs/cases/dual_role/report_ja.md">レポート</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D の解説動画</b> · 67 秒 · 21 ショット<br>
 全編 3D、ナレーションは AI。動画生成 10 回で作れますし、LLM に Blender / Three.js のコードを書かせる手もあります。<br>
-<a href="../docs/cases/videos/salted_egg.mp4">動画</a> · <a href="../docs/cases/salted_egg/report_ja.md">レポート</a>
+<a href="../docs/cases/salted_egg/report_ja.md">レポート</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>製品プロモーション動画</b> · 70 秒 · 12 ショット<br>
 83% がコードで動かすモーショングラフィックス、12% が画面録画。動画モデルは要らず、Remotion プロジェクト 1 つで作れます。<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">動画</a> · <a href="../docs/cases/v10/report_ja.md">レポート</a>
+<a href="../docs/cases/v10/report_ja.md">レポート</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>AI ミュージックビデオ</b> · 165 秒 · 86 ショット<br>
 曲が AI 生成（実際 Suno 製）だと正しく判定。ビジョンモデルは一部のショットを「実写ドラマ」としましたが、巻物に書かれたデタラメな漢字にエージェントが気づき、AI と判定しました。<br>
-<a href="../docs/cases/videos/qing_mv.mp4">動画</a> · <a href="../docs/cases/qing_mv/report_ja.md">レポート</a>
+<a href="../docs/cases/qing_mv/report_ja.md">レポート</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>実写の開封動画</b> · 72 秒 · 29 ショット<br>
 全編実写。スマホを俯瞰スタンドに固定し、ラグ 1 枚・カメラ位置 1 つ、ナレーションなし、環境音 + ライブラリ BGM。プラットフォームの再エンコードのせいでツール単体では 35% を AI と誤判定しましたが、エージェントの目視確認で実写 97% まで戻りました。<br>
-<a href="../docs/cases/videos/unboxing.mp4">動画</a> · <a href="../docs/cases/unboxing/report_ja.md">レポート</a>
+<a href="../docs/cases/unboxing/report_ja.md">レポート</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ rea-video で分解したあとは、[capsule-cinema](https://github.com/JuneYao
 <tr><td>
 <b>俯瞰での着替え</b> · 12 秒<br>
 同じ差し替え：女性 → 男性、服 3 着 → それに対応する紳士服。要素差し替え：中国風の書斎で、歴史的な漢服 3 着を着る女の子。リモコンは丸い団扇に。<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">HD 比較動画（音声あり）</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">同じ瞬間の静止画</a>
 </td></tr>
 <tr><td>
 <b>ペーパークラフト / 水彩アニメ</b> · 30 秒<br>
 同じ差し替え：主人公を新しい粘土の女の子に。要素差し替え：キツネに。森 → サンゴ礁、雲 → 星空、夕焼け → オーロラ。<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">HD 比較動画（音声あり）</a> · <a href="../docs/cases/remake/paper_sheet.jpg">同じ瞬間の静止画</a>
 </td></tr>
 <tr><td>
 <b>手持ちの商品紹介動画</b> · 21 秒 · 11 ショット<br>
 同じ差し替え：オリジナルの新商品に、英語のステッカー → 中国語の字幕。要素差し替え：ピンクの商品、キッチン → キャンプのテーブル、食材も変更。<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">HD 比較動画（音声あり）</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">同じ瞬間の静止画</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ HD 比較動画の音声は元動画のものです。元動画と OiiOii 版は
 rea-video は無料のオープンソースです。スポンサーの支援でメンテナンスを続けています。
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> は Claude Code と Codex で使える AI 動画編集ツールです。ショットを生成してタイムラインに並べ、完成した動画を書き出します。<br>
 <a href="https://chatcut.io/r/github-e4rd">ChatCut を無料で試す</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ rea-video は無料のオープンソースです。スポンサーの支援で�
 実素材の検出精度は 97〜99%、手作業でラベル付けした 9 本ではショットの区切りの再現率 95%・適合率 94% です。数字の詳細と再現手順は [eval/RESULTS.md](../eval/RESULTS.md) にあります。
 
 ## 仕組み
-
-![rea-video のパイプライン](../docs/flow/rea-flow_ja.svg)
 
 1. 分割：動画をショットに切り分け、音声を声・音楽・効果音に分けます。
 2. 手がかり集め：フレームを測り（フレーム間隔、センサーノイズ、画面全体が 1 枚の平面としてパンしているか、メタデータの AIGC タグ）、画像を見て（手、文字、物理的なおかしさ）、音を聴きます（BPM、キー、歌か話し声か）。

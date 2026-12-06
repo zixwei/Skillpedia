@@ -12,7 +12,7 @@ description: >-
 
 Before going deep, consider loading:
 
-- [linux-privilege-escalation](../linux-privilege-escalation/SKILL.md) when you first need root inside the container before attempting escape
+- linux-privilege-escalation when you first need root inside the container before attempting escape
 - [kubernetes-pentesting](../kubernetes-pentesting/SKILL.md) for K8s-specific attack paths beyond pod escape
 - [linux-security-bypass](../linux-security-bypass/SKILL.md) when seccomp/AppArmor blocks your escape technique
 

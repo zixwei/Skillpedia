@@ -1,8 +1,8 @@
 # Lieflat Less AI Tone
 
-中文 | [English](README.en.md)
+中文 | English
 
-[![去AI味.skill：用语言学方法量化「什么是 AI 味」，再把它去掉](assets/less-ai-tone-hero-zh.png)](https://moxt.ai/zh-CN/hub?type=skill&id=lieflat-less-ai-tone)
+![去AI味.skill：用语言学方法量化「什么是 AI 味」，再把它去掉](https://moxt.ai/zh-CN/hub?type=skill&id=lieflat-less-ai-tone)
 
 **一个基于 283 万字语料统计的去 AI 味 skill**
 
@@ -277,6 +277,6 @@ python3 scripts/check-translationese.py <目录...>
 
 ---
 
-**数据与代码** [scripts/](./scripts/) · **完整结果表** [RESEARCH.md](./RESEARCH.md) · **规则集** [SKILL.md](./SKILL.md) · **MoxtHub** [去AI味.skill](https://moxt.ai/zh-CN/hub?type=skill&id=lieflat-less-ai-tone) · **English** [README.en.md](./README.en.md)
+**数据与代码** scripts/ · **完整结果表** [RESEARCH.md](./RESEARCH.md) · **规则集** [SKILL.md](./SKILL.md) · **MoxtHub** [去AI味.skill](https://moxt.ai/zh-CN/hub?type=skill&id=lieflat-less-ai-tone) · **English** README.en.md
 
-**许可** [MIT](./LICENSE)
+**许可** [MIT](LICENSE.upstream)

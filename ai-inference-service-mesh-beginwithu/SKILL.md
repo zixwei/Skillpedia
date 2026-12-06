@@ -424,6 +424,6 @@ istioctl proxy-config cluster deploy/model-server -n ai-inference
 
 ## Related Skills
 
-- [service-mesh](../service-mesh/) - Foundational mesh concepts
-- [llm-gateway](../llm-gateway/) - North-south API gateway controls
-- [opentelemetry](../../../devops/observability/opentelemetry/) - End-to-end tracing and metrics
+- service-mesh - Foundational mesh concepts
+- [llm-gateway](../llm-gateway-beginwithu/SKILL.md) - North-south API gateway controls
+- opentelemetry - End-to-end tracing and metrics

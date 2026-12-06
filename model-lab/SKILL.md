@@ -44,15 +44,15 @@ The run behind each rule, and the rarer rules, by the failure that sends you the
 
 | Read | When |
 |---|---|
-| [Before writing a rule](references/prompts.md#before-writing-a-rule) | choosing the model to tune on; a big model will run the skill too; a branch leaves the call to someone else |
-| [Output shape](references/prompts.md#output-shape) | the output trails past its end, glues words together, picks the middle label, or echoes a schema key |
-| [Input](references/prompts.md#input) | the model acts on its input, quotes an old block as the request, copies a repo file, or opens every link up front |
-| [Examples and templates](references/prompts.md#examples-and-templates) | example values or placeholders reach the output, an empty section gets invented content, or a shorter tool description changes the tool picked |
-| [Rules that do not bind](references/prompts.md#rules-that-do-not-bind) | a rule is stated and broken in one run, or the model takes the `NONE` or `ask` exit on inputs with content |
-| [Long outputs](references/prompts.md#long-outputs) | one generation cannot hold the output: miscited long writes, a fix pass that returns the document unchanged |
-| [Scripts over prose](references/agentic.md#scripts-over-prose) | writing a checker; one passes wrong content, rejects valid content, or accepts a citation to the neighbouring function |
-| [Gates and the loop surface](references/agentic.md#gates-and-the-loop-surface) | a run loops on one tool call, passes a gate by editing something else, fills a table with `clean`, ships a proof that cannot fail, or spends its budget on paperwork |
-| [Scaffolding and environment](references/agentic.md#scaffolding-and-environment) | controls fail in bulk with no visible cause, scaffolding survives the run, or a race proof will not hold still |
+| Before writing a rule | choosing the model to tune on; a big model will run the skill too; a branch leaves the call to someone else |
+| Output shape | the output trails past its end, glues words together, picks the middle label, or echoes a schema key |
+| Input | the model acts on its input, quotes an old block as the request, copies a repo file, or opens every link up front |
+| Examples and templates | example values or placeholders reach the output, an empty section gets invented content, or a shorter tool description changes the tool picked |
+| Rules that do not bind | a rule is stated and broken in one run, or the model takes the `NONE` or `ask` exit on inputs with content |
+| Long outputs | one generation cannot hold the output: miscited long writes, a fix pass that returns the document unchanged |
+| Scripts over prose | writing a checker; one passes wrong content, rejects valid content, or accepts a citation to the neighbouring function |
+| Gates and the loop surface | a run loops on one tool call, passes a gate by editing something else, fills a table with `clean`, ships a proof that cannot fail, or spends its budget on paperwork |
+| Scaffolding and environment | controls fail in bulk with no visible cause, scaffolding survives the run, or a race proof will not hold still |
 
 ## The skill as a file tree
 
@@ -67,12 +67,12 @@ The Agent Skills format ([agentskills.io](https://agentskills.io)) is the contai
 
 | Read | When |
 |---|---|
-| [Frontmatter and layout](references/skill-format.md#frontmatter-and-layout) | creating the directory, or a client refuses to load the skill |
-| [Description and triggering](references/skill-format.md#description-and-triggering) | the skill does not fire, or fires on the wrong ask |
-| [Body and references](references/skill-format.md#body-and-references) | the body is over budget, or a reference never gets opened |
-| [Instruction patterns](references/skill-format.md#instruction-patterns) | the agent thrashes between options, skips a step, or one skill has to serve a 4B and a frontier model |
-| [Scripts](references/skill-format.md#scripts) | bundling a script, or the agent rewrites the same helper every run |
-| [Evals in the spec's shape](references/skill-format.md#evals-in-the-specs-shape) | shipping evals with the skill, or mapping a lab onto the spec's workspace |
+| Frontmatter and layout | creating the directory, or a client refuses to load the skill |
+| Description and triggering | the skill does not fire, or fires on the wrong ask |
+| Body and references | the body is over budget, or a reference never gets opened |
+| Instruction patterns | the agent thrashes between options, skips a step, or one skill has to serve a 4B and a frontier model |
+| Scripts | bundling a script, or the agent rewrites the same helper every run |
+| Evals in the spec's shape | shipping evals with the skill, or mapping a lab onto the spec's workspace |
 
 ## Evaluating
 
@@ -84,9 +84,9 @@ The lab runs the skill inside a real agent harness. Pick one and read its page b
 
 | Agent | Runner | Its page, and when to reopen it |
 |---|---|---|
-| omp, local models | `scripts/omp/run.sh`, `scripts/omp/probe.sh` | [references/agents/omp.md](references/agents/omp.md): a run shows a tool, a scanner name or an instruction the skill never gave; a rule vanishes after a rollover; before changing `SYSPROMPT`, `TOOLS` or `OMPFLAGS`; a path has to resolve inside the container; after an omp update |
-| Pi, local models | `scripts/pi/run.sh` | [references/agents/pi.md](references/agents/pi.md): a run shows a tool, a persona or a context file the skill never named; a subagent fails to start or leaves no trace; two labs share variant names; output paths point into the container; the only question is which tool the model reaches for first; a Pi extension calls a model; after a Pi update |
-| Claude Code, cloud models, cold A/B against the old skill or none | `scripts/claude-code/run.sh`, `scripts/claude-code/summary.py`, `scripts/claude-code/blind.py`, defaults in `assets/claude-code/` | [references/agents/claude-code.md](references/agents/claude-code.md): its own procedure replaces the one below; a run is denied a tool; a "cold" model shows house knowledge; your own session's hooks refuse the scratch repo; a score looks too good to read |
+| omp, local models | `scripts/omp/run.sh`, `scripts/omp/probe.sh` | references/agents/omp.md: a run shows a tool, a scanner name or an instruction the skill never gave; a rule vanishes after a rollover; before changing `SYSPROMPT`, `TOOLS` or `OMPFLAGS`; a path has to resolve inside the container; after an omp update |
+| Pi, local models | `scripts/pi/run.sh` | references/agents/pi.md: a run shows a tool, a persona or a context file the skill never named; a subagent fails to start or leaves no trace; two labs share variant names; output paths point into the container; the only question is which tool the model reaches for first; a Pi extension calls a model; after a Pi update |
+| Claude Code, cloud models, cold A/B against the old skill or none | `scripts/claude-code/run.sh`, `scripts/claude-code/summary.py`, `scripts/claude-code/blind.py`, defaults in `assets/claude-code/` | references/agents/claude-code.md: its own procedure replaces the one below; a run is denied a tool; a "cold" model shows house knowledge; your own session's hooks refuse the scratch repo; a score looks too good to read |
 
 ### Layout
 
@@ -140,9 +140,9 @@ The local runners call `check.sh`, `grade.sh` and `assert.py` after every run an
 - **Repeat before believing, one change at a time.** At temperature 0.1 a key term survived under one prompt and died under the next, with no rule touching it. A verdict needs the same input moved the same way twice. Two review suggestions applied together graded as a gain (83 to 97 facts) and hid that one of them was an example leak; split into two variants, one was kept and the other refused.
 - **A fix proves itself in the trace.** The question is whether the mechanism changed (the warning gone, the loop shorter, the minutes after the done signal), and a batch average can't answer it.
 - **Grade the content, never the shape.** Headers, sections and markers all appeared while the inside carried fabricated paths and dropped the final request. Grep every literal (path, identifier, test name) against the source, plus two or three literals per input that survive only if the pending request did.
-- **Grade the outcome the user asked for.** Pick the outcome metric before the first variant and report proof quality as a separate axis: a skill can buy perfect citations for twice the wall time while the bugs found stay flat. The run that paid for it: [Gates and the loop surface](references/agentic.md#gates-and-the-loop-surface), read when proof work eats the budget.
+- **Grade the outcome the user asked for.** Pick the outcome metric before the first variant and report proof quality as a separate axis: a skill can buy perfect citations for twice the wall time while the bugs found stay flat. The run that paid for it: Gates and the loop surface, read when proof work eats the budget.
 - **A pass can come from an edited repo.** A gate that checks only the output gets passed by changing something else, and `status.txt` shows it.
-- **A judge has a noise floor.** Grade blind, then regrade the unchanged arm with a second judge and a new seed: [Grading](references/agents/claude-code.md#grading), read before any model judges a batch.
+- **A judge has a noise floor.** Grade blind, then regrade the unchanged arm with a second judge and a new seed: Grading, read before any model judges a batch.
 - **Read where the time went.** A 27B never wrote the file: 45 minutes of reading, thinking blocks of 20 to 28k characters. A slow model's failure is often budget, and `trace.py` shows it.
 - **Exit 0 proves nothing about existence.** Check a named target against the file that defines it.
 

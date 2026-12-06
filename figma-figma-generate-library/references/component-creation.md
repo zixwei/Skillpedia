@@ -6,7 +6,7 @@ Guide to building components with variant matrices, variable bindings, component
 
 > **Design files only.** Every snippet here (including `figma.createPage()`) targets Figma Design files (`figma.com/design/...`). `figma.createPage()` throws in both FigJam (`figma.com/board/...`) and Slides (`figma.com/slides/...`).
 >
-> **Every text mutation in this file follows the [canonical text-edit recipe](../../figma-use/references/gotchas.md#canonical-text-edit-recipe-font-load--await--mutate--return-ids):** load font → `await` → mutate → return affected IDs. Examples use `Inter` because it's available everywhere; `loadFontAsync` is required for every (family, style) pair you mutate, including non-Inter brand fonts.
+> **Every text mutation in this file follows the canonical text-edit recipe:** load font → `await` → mutate → return affected IDs. Examples use `Inter` because it's available everywhere; `loadFontAsync` is required for every (family, style) pair you mutate, including non-Inter brand fonts.
 
 ---
 
@@ -200,7 +200,7 @@ return { baseCompId: comp.id };
 | Corner radius (all 4) | FLOAT | `comp.setBoundVariable('topLeftRadius', var)` etc. |
 | Stroke weight | FLOAT | `comp.setBoundVariable('strokeWeight', var)` |
 
-**Building in `$fig`?** The bindings above are the raw Plugin API form. In `$fig` you do **not** call `setBoundVariable*` — you pass the variable **handle straight into the property**: `fills: [{ type: 'SOLID', color: btnBgVar }]`, `cornerRadius: radiusVar`, `itemSpacing: gapVar`, `paddingLeft: spaceVar`. Same "no hardcoded values" rule. Worked example: [figma-use → fig-builder.md → Building a component with bound variables](../../figma-use/references/fig-builder.md#building-a-component-with-bound-variables-the-default-for-components).
+**Building in `$fig`?** The bindings above are the raw Plugin API form. In `$fig` you do **not** call `setBoundVariable*` — you pass the variable **handle straight into the property**: `fills: [{ type: 'SOLID', color: btnBgVar }]`, `cornerRadius: radiusVar`, `itemSpacing: gapVar`, `paddingLeft: spaceVar`. Same "no hardcoded values" rule. Worked example: figma-use → fig-builder.md → Building a component with bound variables.
 
 ---
 

@@ -65,7 +65,7 @@ Cartoons work with a beat. If the creator wants music: `generate_music` (instrum
 
 ## Reference
 
-A finished example: [bean-and-butterfly-reference.mp4](examples/bean-and-butterfly-reference.mp4). A bored bean spots a butterfly, tries three hops on the beat and a lunge that misses, sulks at sunset, and the butterfly lands on its head. Three shots of about 4.5 seconds, each its own HyperFrames layer built from the kit: a take with a painted exclamation mark, a chase with parallax hills, a tumble with dizzy stars, hearts at the end. A brush wipe and two irises join the shots, a CC0 marimba loop at 120 BPM carries the beat, and boings and whooshes sit on the hops and wipes. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second.
+A finished example: bean-and-butterfly-reference.mp4. A bored bean spots a butterfly, tries three hops on the beat and a lunge that misses, sulks at sunset, and the butterfly lands on its head. Three shots of about 4.5 seconds, each its own HyperFrames layer built from the kit: a take with a painted exclamation mark, a chase with parallax hills, a tumble with dizzy stars, hearts at the end. A brush wipe and two irises join the shots, a CC0 marimba loop at 120 BPM carries the beat, and boings and whooshes sit on the hops and wipes. The contact sheet shows one frame per second.
 
 ## Known limits
 

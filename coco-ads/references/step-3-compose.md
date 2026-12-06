@@ -123,7 +123,6 @@ Run `npx hyperframes tts --list` to see other voices.
 Wire it into the composition on its own track. Music ducks to 0.12–0.15 for the duration of the voiceover, then returns to its normal level:
 
 ```html
-<audio id="vo" data-start="0" data-duration="auto" data-track-index="3" data-volume="1" src="assets/voiceover.wav"></audio>
 ```
 
 Scene durations must flex to match the generated audio — check the WAV duration after generation and adjust `data-duration` values accordingly. Do not hardcode scene lengths when voiceover is present; let the voice set the pace.

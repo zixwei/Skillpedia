@@ -21,7 +21,7 @@ O preço é que, na primeira vez, você mesmo escreve o CSS, o que é mais lento
 
 ## Uso
 
-Depois de instalar (veja o [README da raiz do repositório](../../README.pt-BR.md#instalação)), é só dizer ao Claude Code:
+Depois de instalar (veja o README da raiz do repositório), é só dizer ao Claude Code:
 
 > Faça um vídeo explicativo sobre XXX
 

@@ -456,7 +456,7 @@ aws secretsmanager put-resource-policy \
 
 ## Related Skills
 
-- [hashicorp-vault](../hashicorp-vault/) - Multi-cloud secrets
-- [aws-iam](../../../infrastructure/cloud-aws/aws-iam/) - IAM policies
-- [azure-keyvault](../azure-keyvault/) - Azure secret management
-- [gcp-secret-manager](../gcp-secret-manager/) - GCP secret management
+- hashicorp-vault - Multi-cloud secrets
+- aws-iam - IAM policies
+- [azure-keyvault](../azure-keyvault-beginwithu/SKILL.md) - Azure secret management
+- [gcp-secret-manager](../gcp-secret-manager-beginwithu/SKILL.md) - GCP secret management

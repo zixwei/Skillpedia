@@ -256,7 +256,7 @@ If `blog-image` is available, call `/blog image generate` via the Task tool to p
 After each post is written:
 
 1. Scan all previously written posts in the cluster directory for `[INTERNAL-LINK: keyword -> filename.md]` markers that reference the just-written post.
-2. Replace each match with a real markdown link: `[keyword](filename.md)`.
+2. Replace each match with a real markdown link: `keyword`.
 3. Add a cluster metadata block to the post's frontmatter on first pass (`cluster:`, `cluster_role:`, `cluster_group:`).
 
 ### Step 6. Failure handling

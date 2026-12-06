@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 어떤 영상이든 어떻게 만들었는지 리버스 엔지니어링합니다.
 
 샷 하나하나가 직접 찍은 건지, AI로 만든 건지, 코드로 짠 건지 가려내고 다시 만드는 방법까지 알려 줍니다.
@@ -25,8 +20,6 @@
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *더 많은 사람이 rea-video를 찾을 수 있게 Star 한 번 눌러 주세요!*
-
-<img src="../docs/cases/demo.gif" width="440" alt="왼쪽: 휴대폰으로 촬영한 TikTok 원본, 오른쪽: 다른 제품으로 바꾼 누군가의 AI 리메이크">
 
 왼쪽은 휴대폰으로 찍은 TikTok 광고, 오른쪽은 제품만 바꾼 AI 리메이크입니다. rea-video 판정: 왼쪽은 전부 실사로 세트 하나에 카메라 위치 두 곳, 오른쪽은 전부 AI로 8개 샷을 3번에 나눠 생성.
 
@@ -78,38 +71,33 @@ CLI 설치부터 워크플로 파악, 전체 실행까지 에이전트가 알아
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>혼합 미디어 클립</b> · 19초 · 10샷<br>
 AI 캐릭터 대화 + 코드로 만든 UI + 실제 화면 녹화 8초. 대화 샷 5개가 UI 구간 사이사이에 흩어져 있지만 세트가 같아서 한 번에 생성할 수 있습니다.<br>
-<a href="../docs/cases/videos/dual_role.mp4">영상</a> · <a href="../docs/cases/dual_role/report_en.md">리포트</a>
+<a href="../docs/cases/dual_role/report_en.md">리포트</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D 설명 영상</b> · 67초 · 21샷<br>
 전부 3D에 AI 내레이션. 영상 생성 10번이면 되고, LLM에게 Blender / Three.js 코드를 짜게 해도 됩니다.<br>
-<a href="../docs/cases/videos/salted_egg.mp4">영상</a> · <a href="../docs/cases/salted_egg/report_en.md">리포트</a>
+<a href="../docs/cases/salted_egg/report_en.md">리포트</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>제품 홍보 영상</b> · 70초 · 12샷<br>
 83%는 코드로 만든 모션 그래픽, 12%는 화면 녹화. 영상 모델 없이 Remotion 프로젝트 하나면 됩니다.<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">영상</a> · <a href="../docs/cases/v10/report_en.md">리포트</a>
+<a href="../docs/cases/v10/report_en.md">리포트</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>AI 뮤직비디오</b> · 165초 · 86샷<br>
 노래가 AI로 만든 곡이라는 걸 맞혔습니다(실제로 Suno로 만든 곡). 비전 모델은 일부 샷을 "실사 드라마"로 봤지만, 에이전트가 두루마리에 적힌 가짜 한자를 찾아내 AI로 판정했습니다.<br>
-<a href="../docs/cases/videos/qing_mv.mp4">영상</a> · <a href="../docs/cases/qing_mv/report_en.md">리포트</a>
+<a href="../docs/cases/qing_mv/report_en.md">리포트</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>실사 언박싱</b> · 72초 · 29샷<br>
 전부 실제 촬영입니다. 부감 휴대폰 거치대, 러그 한 장, 카메라 위치 한 곳, 보이스오버 없이 현장음과 라이브러리 BGM. 플랫폼 트랜스코딩을 거친 탓에 오프라인 도구는 35%를 AI로 판정했는데, 에이전트가 검토한 뒤 97% 실사로 바로잡았습니다.<br>
-<a href="../docs/cases/videos/unboxing.mp4">영상</a> · <a href="../docs/cases/unboxing/report_en.md">리포트</a>
+<a href="../docs/cases/unboxing/report_en.md">리포트</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ GIF마다 원본, OiiOii 리메이크, 우리 리메이크, 요소 교체 버전
 <tr><td>
 <b>부감 의상 체인지</b> · 12초<br>
 같은 교체: 여성 → 남성, 의상 세 벌 → 거기 맞춘 남성복. 요소 교체: 중국식 서재에서 역사 한푸 세 벌을 갈아입는 소녀, 리모컨은 둥근 부채로.<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">HD 비교 영상(오디오 포함)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">같은 순간 스틸컷</a>
 </td></tr>
 <tr><td>
 <b>페이퍼 크래프트 / 수채화 애니메이션</b> · 30초<br>
 같은 교체: 새 점토 소녀를 주인공으로. 요소 교체: 여우, 숲 → 산호초, 구름 → 별이 빛나는 하늘, 노을 → 오로라.<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">HD 비교 영상(오디오 포함)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">같은 순간 스틸컷</a>
 </td></tr>
 <tr><td>
 <b>핸드헬드 제품 영상</b> · 21초 · 11샷<br>
 같은 교체: 오리지널 신제품, 영어 스티커 → 중국어 자막. 요소 교체: 분홍색 제품, 주방 → 캠핑 테이블, 새로운 재료.<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">HD 비교 영상(오디오 포함)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">같은 순간 스틸컷</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ HD 비교 영상에는 원본 오디오를 썼습니다. 원본과 OiiOii 버전
 rea-video는 무료 오픈소스입니다. 스폰서의 지원으로 꾸준히 유지보수하고 있습니다.
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b>는 Claude Code와 Codex에서 쓰는 AI 영상 편집 도구로, 샷을 생성하고 타임라인에서 편집해 완성된 영상을 내보냅니다.<br>
 <a href="https://chatcut.io/r/github-e4rd">ChatCut 무료로 써 보기</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ rea-video는 무료 오픈소스입니다. 스폰서의 지원으로 꾸준히 �
 실제 소재 탐지율은 97–99%이고, 직접 라벨링한 9개 영상에서 샷 경계는 재현율 95%, 정밀도 94%입니다. 자세한 수치와 재현 방법은 [eval/RESULTS.md](../eval/RESULTS.md)에 있습니다.
 
 ## 작동 방식
-
-![rea-video 파이프라인](../docs/flow/rea-flow_ko.svg)
 
 1. 분할: 영상을 샷 단위로 자르고, 오디오는 음성·음악·효과음으로 나눕니다.
 2. 근거 수집: 프레임을 측정하고(프레임 케이던스, 센서 노이즈, 화면 전체가 하나의 평면처럼 패닝하는지, 메타데이터의 AIGC 태그), 이미지를 보고(손, 글자, 물리 법칙), 소리를 듣습니다(BPM, 키, 노래인지 말인지).

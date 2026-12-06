@@ -9,8 +9,6 @@
 
 <!--mix-->
 
-![storyboard](storyboard_en.jpg)
-
 ## What makes it work
 
 - **The hook**: 0–7 s: the black title card "和血吞" and the credit "lyrics Claude, music Suno" sit over an old man's silhouette that slowly lights up; 7–16 s: his first line in the studio is "Reached the top rank, achi
@@ -79,124 +77,124 @@ Picture, Camera and Overlays are what is visible on screen; Made with and Materi
 
 | # | Frames | Time | Length | What it says | Picture | Camera | Overlays | Made with (inferred) | Material (inferred) | Remake |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ![#1](shots/shot_001_first.jpg) | 0:00.0 | 2.1s | grab attention: The black title card shows the s… | Title card on pure black: small text 「大清… | static | — | code / template render 93% | rendered by the creator | code render · Part 1 |
-| 2 | ![#2](shots/shot_002_first.jpg) | 0:02.1 | 1.0s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 88% | rendered by the creator | code render · Part 1 |
-| 3 | ![#3](shots/shot_003_first.jpg) | 0:03.2 | 1.0s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 77% | rendered by the creator | code render · Part 1 |
-| 4 | ![#4](shots/shot_004_first.jpg) | 0:04.2 | 0.7s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 68% | rendered by the creator | code render · Part 1 |
-| 5 | ![#5](shots/shot_005_first.jpg) | 0:04.9 | 0.7s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 74% | AI-generated | AI generation · G1 |
-| 6 | ![#6](shots/shot_006_first.jpg) | 0:05.5 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 73% | AI-generated | AI generation · G1 |
-| 7 | ![#7](shots/shot_007_first.jpg) | 0:05.9 | 0.7s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 75% | AI-generated | AI generation · G1 |
-| 8 | ![#8](shots/shot_008_first.jpg) | 0:06.6 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | graphic | AI-generated video 74% | AI-generated | AI generation · G1 |
-| 9 | ![#9](shots/shot_009_first.jpg) | 0:06.9 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 74% | AI-generated | AI generation · G1 |
-| 10 | ![#10](shots/shot_010_first.jpg) | 0:07.2 | 1.4s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | still image + pan/zoom 69% | AI-generated | local ffmpeg move |
-| 11 | ![#11](shots/shot_011_first.jpg) | 0:08.6 | 1.3s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text | AI-generated video 79% | AI-generated | AI generation · G2 |
-| 12 | ![#12](shots/shot_012_first.jpg) | 0:10.0 | 1.7s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | AI-generated video 79% | AI-generated | AI generation · G2 |
-| 13 | ![#13](shots/shot_013_first.jpg) | 0:11.7 | 1.4s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | graphic | AI-generated video 79% | AI-generated | AI generation · G2 |
-| 14 | ![#14](shots/shot_014_first.jpg) | 0:13.0 | 1.0s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G2 |
-| 15 | ![#15](shots/shot_015_first.jpg) | 0:14.0 | 0.7s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text | AI-generated video 79% | AI-generated | AI generation · G2 |
-| 16 | ![#16](shots/shot_016_first.jpg) | 0:14.7 | 1.0s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | AI-generated video 77% | AI-generated | AI generation · G2 |
-| 17 | ![#17](shots/shot_017_first.jpg) | 0:15.8 | 2.3s | show evidence: The verdict he just spoke is show… | A deckle-edged sheet of rice paper on a … | whole-frame zoom / pan | text | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
-| 18 | ![#18](shots/shot_018_first.jpg) | 0:18.1 | 0.7s | turn: Cuts from speech to a silent extreme close… | Studio extreme close-up: the old man loo… | handheld shake | — | AI-generated video 86% | AI-generated | AI generation · G2 |
-| 19 | ![#19](shots/shot_019_first.jpg) | 0:18.8 | 0.7s | turn: One line, "cue the beat", turns the speech… | Studio close-up: the old man goes from l… | smooth move | — | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 20 | ![#20](shots/shot_020_first.jpg) | 0:19.5 | 0.7s | turn: One line, "cue the beat", turns the speech… | Studio close-up: the old man goes from l… | smooth move | text, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 21 | ![#21](shots/shot_021_first.jpg) | 0:20.1 | 0.7s | set the mood: Before the verse, a string of symb… | A half-open old wooden door stands in an… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
-| 22 | ![#22](shots/shot_022_first.jpg) | 0:20.8 | 0.7s | set the mood: Before the verse, a string of symb… | A blank weathered wooden sign hangs by a… | whole-frame zoom / pan | — | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
-| 23 | ![#23](shots/shot_023_first.jpg) | 0:21.5 | 0.7s | set the mood: Before the verse, a string of symb… | A crumpled ink-stained sheet of rice pap… | smooth move | — | AI-generated video 82% | AI-generated | AI generation · G3 |
-| 24 | ![#24](shots/shot_024_first.jpg) | 0:22.2 | 0.7s | set the mood: Before the verse, a string of symb… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 77% | AI-generated | AI generation · G33 (cut from #117) |
-| 25 | ![#25](shots/shot_025_first.jpg) | 0:22.9 | 0.7s | set the mood: Before the verse, a string of symb… | The curved gunwale of an old black woode… | whole-frame zoom / pan | — | still image + pan/zoom 76% | AI-generated | local ffmpeg move |
-| 26 | ![#26](shots/shot_026_first.jpg) | 0:23.5 | 0.7s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 83% | AI-generated | local ffmpeg move |
-| 27 | ![#27](shots/shot_027_first.jpg) | 0:24.2 | 0.7s | set the mood: Before the verse, a string of symb… | A string of black prayer beads coiled in… | whole-frame zoom / pan | — | still image + pan/zoom 76% | AI-generated | local ffmpeg move |
-| 28 | ![#28](shots/shot_028_first.jpg) | 0:24.9 | 0.7s | set the mood: Before the verse, a string of symb… | An empty misty grey void; on the distant… | — | — | AI-generated video 70% | AI-generated | AI generation · G33 (cut from #115) |
-| 29 | ![#29](shots/shot_029_first.jpg) | 0:25.6 | 0.7s | set the mood: Before the verse, a string of symb… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 78% | AI-generated | AI generation · G33 (cut from #117) |
-| 30 | ![#30](shots/shot_030_first.jpg) | 0:26.2 | 0.7s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 85% | AI-generated | local ffmpeg move |
-| 31 | ![#31](shots/shot_031_first.jpg) | 0:26.9 | 0.7s | set the mood: Before the verse, a string of symb… | The curved gunwale of an old black woode… | smooth move | graphic | AI-generated video 76% | AI-generated | AI generation · G19 (cut from #75) |
-| 32 | ![#32](shots/shot_032_first.jpg) | 0:27.6 | 0.3s | set the mood: Before the verse, a string of symb… | A crumpled ink-stained sheet of rice pap… | whole-frame zoom / pan | — | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
-| 33 | ![#33](shots/shot_033_first.jpg) | 0:28.0 | 0.3s | set the mood: Before the verse, a string of symb… | A blank weathered wooden sign hangs by a… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
-| 34 | ![#34](shots/shot_034_first.jpg) | 0:28.3 | 0.3s | set the mood: Before the verse, a string of symb… | A string of dark prayer beads snakes in … | smooth move | — | AI-generated video 78% | AI-generated | AI generation · G3 |
-| 35 | ![#35](shots/shot_035_first.jpg) | 0:28.6 | 0.4s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 84% | AI-generated | local ffmpeg move |
-| 36 | ![#36](shots/shot_036_first.jpg) | 0:29.0 | 0.2s | set the mood: Before the verse, a string of symb… | A half-open old wooden door stands in an… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
-| 37 | ![#37](shots/shot_037_first.jpg) | 0:29.2 | 2.4s | add information: A boy enters the exam hall: the… | At night a boy with a long queue and a g… | smooth move | subtitle | AI-generated video 82% | AI-generated | AI generation · G4 |
-| 38 | ![#38](shots/shot_038_first.jpg) | 0:31.6 | 0.1s | set the mood: A flash of the wider studio framin… | Studio medium shot: the old man stands a… | smooth move | text | AI-generated video 84% | AI-generated | AI generation · G5 |
-| 39 | ![#39](shots/shot_039_first.jpg) | 0:31.8 | 0.4s | add information: Raps the count of his failed ex… | Studio close-up: wearing headphones, the… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
-| 40 | ![#40](shots/shot_040_first.jpg) | 0:32.2 | 2.5s | add information: Exam after exam failed: a boy s… | In a dim exam cell a boy with a shaved f… | smooth move | text | AI-generated video 88% | AI-generated | AI generation · G6 |
-| 41 | ![#41](shots/shot_041_first.jpg) | 0:34.6 | 2.0s | add information: Father and son sat the same exa… | Studio extreme close-up: the old man's f… | smooth move | subtitle | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 42 | ![#42](shots/shot_042_first.jpg) | 0:36.7 | 2.9s | show evidence: His name is posted for all to see… | At night one hand holds an oil lamp whil… | smooth move | subtitle | AI-generated video 81% | AI-generated | AI generation · G7 |
-| 43 | ![#43](shots/shot_043_first.jpg) | 0:39.5 | 0.7s | set the mood: Holding the headphones while singi… | Studio close-up: the old man holds one h… | smooth move | — | AI-generated video 83% | AI-generated | AI generation · G8 |
-| 44 | ![#44](shots/shot_044_first.jpg) | 0:40.2 | 2.6s | show evidence: Puts the four characters 「文理太浅」 r… | Under a dim oil lamp an aged finger pres… | smooth move | subtitle | AI-generated video 74% | AI-generated | AI generation · G9 |
-| 45 | ![#45](shots/shot_045_first.jpg) | 0:42.9 | 0.7s | add information: Sings that the whole city saw h… | Studio close-up: the old man sings 「全城都看… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 46 | ![#46](shots/shot_046_first.jpg) | 0:43.6 | 1.2s | show evidence: Pushes in once more so the four c… | A tighter close-up of the same old page,… | smooth move | text | AI-generated video 76% | AI-generated | AI generation · G10 |
-| 47 | ![#47](shots/shot_047_first.jpg) | 0:44.8 | 0.6s | add information: Rap close-ups bring the emotion… | Studio extreme close-up: the old man's f… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 48 | ![#48](shots/shot_048_first.jpg) | 0:45.4 | 0.2s | add information: Rap close-ups bring the emotion… | Studio extreme close-up: the old man's f… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 49 | ![#49](shots/shot_049_first.jpg) | 0:45.7 | 1.3s | add information: Pushing through the crowd to re… | Under the examination compound wall on a… | smooth move | text | AI-generated video 78% | AI-generated | AI generation · G11 |
-| 50 | ![#50](shots/shot_050_first.jpg) | 0:47.0 | 0.6s | add information: Three more tries at the jinshi … | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 51 | ![#51](shots/shot_051_first.jpg) | 0:47.6 | 0.6s | add information: Pushing through the crowd to re… | Under the examination compound wall on a… | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G12 |
-| 52 | ![#52](shots/shot_052_first.jpg) | 0:48.2 | 0.6s | add information: Ranked at the very bottom: the … | Studio close-up: the old man sings 「三甲垫底… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
-| 53 | ![#53](shots/shot_053_first.jpg) | 0:48.8 | 1.6s | add information: Ranked at the very bottom: the … | Studio close-up: the old man sings 「三甲垫底… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 54 | ![#54](shots/shot_054_first.jpg) | 0:50.4 | 3.1s | add information: Only learned to lead troops aft… | Outside a city wall under heavy clouds, … | smooth move | subtitle, text | AI-generated video 78% | AI-generated | AI generation · G13 |
-| 55 | ![#55](shots/shot_055_first.jpg) | 0:53.5 | 0.8s | add information: Defeated in his first battle as… | Studio close-up: the old man's profile t… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 56 | ![#56](shots/shot_056_first.jpg) | 0:54.2 | 2.0s | add information: Fished out of the river by his … | A wooden boat on a night river: a drench… | smooth move | text | AI-generated video 86% | AI-generated | AI generation · G14 |
-| 57 | ![#57](shots/shot_057_first.jpg) | 0:56.2 | 0.7s | add information: A rap close-up leads into the n… | Studio extreme close-up: the old man's p… | smooth move | text | AI avatar (talking head) 82% | AI-generated | TTS + avatar |
-| 58 | ![#58](shots/shot_058_first.jpg) | 0:56.9 | 1.5s | add information: Beaten again at Hukou, his flag… | A night naval battle: silhouetted soldie… | smooth move | subtitle | AI-generated video 84% | AI-generated | AI generation · G15 |
-| 59 | ![#59](shots/shot_059_first.jpg) | 0:58.4 | 0.5s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 82% | AI-generated | TTS + avatar |
-| 60 | ![#60](shots/shot_060_first.jpg) | 0:58.9 | 0.6s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text, graphic | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
-| 61 | ![#61](shots/shot_061_first.jpg) | 0:59.5 | 0.1s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 62 | ![#62](shots/shot_062_first.jpg) | 0:59.6 | 2.9s | add information: Besieged at Qimen, he writes hi… | In a dim army tent the white-bearded old… | smooth move | subtitle | AI-generated video 89% | AI-generated | AI generation · G16 |
-| 63 | ![#63](shots/shot_063_first.jpg) | 1:02.5 | 2.1s | add information: "Build solid forts, fight dull … | Under a churning stormy sky, silhouetted… | smooth move | subtitle | AI-generated video 77% | AI-generated | AI generation · G16 |
-| 64 | ![#64](shots/shot_064_first.jpg) | 1:04.7 | 0.7s | set the mood: A head-bowed pause between verses | Studio medium shot: the old man stands s… | smooth move | graphic | AI-generated video 84% | AI-generated | AI generation · G17 |
-| 65 | ![#65](shots/shot_065_first.jpg) | 1:05.4 | 1.8s | add information: "Build solid forts, fight dull … | Under a churning stormy sky, silhouetted… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G18 |
-| 66 | ![#66](shots/shot_066_first.jpg) | 1:07.2 | 2.8s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 67 | ![#67](shots/shot_067_first.jpg) | 1:10.0 | 0.5s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 68 | ![#68](shots/shot_068_first.jpg) | 1:10.5 | 1.2s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 69 | ![#69](shots/shot_069_first.jpg) | 1:11.8 | 2.8s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | static (subject moves) | subtitle, graphic | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
-| 70 | ![#70](shots/shot_070_first.jpg) | 1:14.6 | 1.4s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 71 | ![#71](shots/shot_071_first.jpg) | 1:16.0 | 1.3s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 72 | ![#72](shots/shot_072_first.jpg) | 1:17.3 | 2.9s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle, text, graphic | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 73 | ![#73](shots/shot_073_first.jpg) | 1:20.2 | 1.0s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | — | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 74 | ![#74](shots/shot_074_first.jpg) | 1:21.2 | 4.2s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 75 | ![#75](shots/shot_075_first.jpg) | 1:25.5 | 1.7s | set the mood: After the chorus the same still-li… | The curved gunwale of an old black woode… | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G19 |
-| 76 | ![#76](shots/shot_076_first.jpg) | 1:27.1 | 1.2s | set the mood: After the chorus the same still-li… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 80% | AI-generated | AI generation · G33 (cut from #117) |
-| 77 | ![#77](shots/shot_077_first.jpg) | 1:28.3 | 0.2s | set the mood: A flash of the wider studio framin… | Studio medium shot: the old man stands a… | static | — | AI-generated video 71% | AI-generated | AI generation · G20 |
-| 78 | ![#78](shots/shot_078_first.jpg) | 1:28.6 | 2.2s | add information: Losing the sight of his right e… | In a dim room the white-bearded old man … | smooth move | text | AI-generated video 80% | AI-generated | AI generation · G21 |
-| 79 | ![#79](shots/shot_079_first.jpg) | 1:30.8 | 0.7s | add information: Moving into his late years | Studio close-up: the old man faces the l… | smooth move | — | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 80 | ![#80](shots/shot_080_first.jpg) | 1:31.4 | 1.9s | add information: Constant dizziness, worn down b… | The white-bearded old man presses and ru… | smooth move | text | AI-generated video 80% | AI-generated | AI generation · G22 |
-| 81 | ![#81](shots/shot_081_first.jpg) | 1:33.3 | 0.7s | set the mood: A pause staring into the lens hold… | Extreme close-up of the old man's face, … | smooth move | — | AI-generated video 84% | AI-generated | AI generation · G23 |
-| 82 | ![#82](shots/shot_082_first.jpg) | 1:34.0 | 5.2s | turn: Sent to Tianjin while ill to settle the ca… | At a long Qing negotiation table, a whit… | smooth move | subtitle | AI-generated video 88% | AI-generated | AI generation · G24 |
-| 83 | ![#83](shots/shot_083_first.jpg) | 1:39.2 | 1.1s | turn: A rap close-up leads into the section abou… | Studio close-up: the old man faces the l… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 84 | ![#84](shots/shot_084_first.jpg) | 1:40.3 | 1.0s | turn: Singing with a hand on the headphones lead… | Studio medium shot: the old man holds on… | smooth move | text, graphic | AI-generated video 84% | AI-generated | AI generation · G25 |
-| 85 | ![#85](shots/shot_085_first.jpg) | 1:41.3 | 1.8s | turn: Singing with a hand on the headphones lead… | Studio medium shot: the old man holds on… | smooth move | text, graphic | AI-generated video 84% | AI-generated | AI generation · G25 |
-| 86 | ![#86](shots/shot_086_first.jpg) | 1:43.1 | 3.0s | turn: His home-town people smash his plaque: the… | At night outside a guild hall, villagers… | smooth move | subtitle | AI-generated video 82% | AI-generated | AI generation · G26 |
-| 87 | ![#87](shots/shot_087_first.jpg) | 1:46.1 | 1.3s | set the mood: A pained extreme close-up closes t… | Studio extreme close-up: the old man squ… | smooth move | text | AI-generated video 86% | AI-generated | AI generation · G27 |
-| 88 | ![#88](shots/shot_088_first.jpg) | 1:47.4 | 0.5s | set the mood: A pained extreme close-up closes t… | Studio extreme close-up: the old man squ… | smooth move | graphic | AI-generated video 81% | AI-generated | AI generation · G27 |
-| 89 | ![#89](shots/shot_089_first.jpg) | 1:47.9 | 1.1s | set the mood: Back to the studio medium shot for… | Studio medium shot: the old man stands a… | smooth move | — | AI-generated video 76% | AI-generated | AI generation · G27 |
-| 90 | ![#90](shots/shot_090_first.jpg) | 1:49.0 | 2.6s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | static | subtitle, graphic | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
-| 91 | ![#91](shots/shot_091_first.jpg) | 1:51.7 | 1.3s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 92 | ![#92](shots/shot_092_first.jpg) | 1:53.0 | 2.8s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | smooth move | text | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
-| 93 | ![#93](shots/shot_093_first.jpg) | 1:55.7 | 3.5s | set the mood: After the chorus the same still-li… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 85% | AI-generated | local ffmpeg move |
-| 94 | ![#94](shots/shot_094_first.jpg) | 1:59.2 | 2.4s | set the mood: After the chorus the same still-li… | The curved gunwale of an old black woode… | whole-frame zoom / pan | — | still image + pan/zoom 73% | AI-generated | local ffmpeg move |
-| 95 | ![#95](shots/shot_095_first.jpg) | 2:01.6 | 0.7s | set the mood: Back in the studio after the inser… | Studio side medium shot: the old man sta… | whole-frame zoom / pan | — | still image + pan/zoom 82% | AI-generated | local ffmpeg move |
-| 96 | ![#96](shots/shot_096_first.jpg) | 2:02.3 | 1.9s | add information: Reform achievement: watching a … | On a misty riverbank the white-bearded o… | whole-frame zoom / pan | text | still image + pan/zoom 75% | AI-generated | local ffmpeg move |
-| 97 | ![#97](shots/shot_097_first.jpg) | 2:04.2 | 0.6s | add information: Sings about what the reforms ac… | Studio profile close-up: the old man fac… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
-| 98 | ![#98](shots/shot_098_first.jpg) | 2:04.8 | 0.6s | add information: Reform achievement: watching a … | On a misty riverbank the white-bearded o… | smooth move | text | AI-generated video 76% | AI-generated | AI generation · G28 |
-| 99 | ![#99](shots/shot_099_first.jpg) | 2:05.5 | 1.6s | add information: Sings about what the reforms ac… | Studio profile close-up: the old man fac… | smooth move | — | AI avatar (talking head) 78% | AI-generated | TTS + avatar |
-| 100 | ![#100](shots/shot_100_first.jpg) | 2:07.1 | 2.1s | add information: Signing the memorial that sent … | An open memorial document full of small … | smooth move | text | AI-generated video 79% | AI-generated | AI generation · G29 |
-| 101 | ![#101](shots/shot_101_first.jpg) | 2:09.2 | 0.9s | set the mood: A silent pause between verses | Studio close shot: the old man stands th… | smooth move | graphic | AI-generated video 71% | AI-generated | AI generation · G30 |
-| 102 | ![#102](shots/shot_102_first.jpg) | 2:10.1 | 0.8s | set the mood: A silent pause between verses | Studio close shot: the old man stands th… | smooth move | — | AI-generated video 84% | AI-generated | AI generation · G30 |
-| 103 | ![#103](shots/shot_103_first.jpg) | 2:11.0 | 0.7s | turn: An open-hand gesture sings out the regret | Studio medium shot: the old man stands a… | smooth move | graphic | AI-generated video 84% | AI-generated | AI generation · G30 |
-| 104 | ![#104](shots/shot_104_first.jpg) | 2:11.6 | 1.0s | turn: An open-hand gesture sings out the regret | Studio medium shot: the old man stands a… | smooth move | text, graphic | AI-generated video 76% | AI-generated | AI generation · G30 |
-| 105 | ![#105](shots/shot_105_first.jpg) | 2:12.6 | 1.4s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 106 | ![#106](shots/shot_106_first.jpg) | 2:14.0 | 3.2s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
-| 107 | ![#107](shots/shot_107_first.jpg) | 2:17.2 | 1.6s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
-| 108 | ![#108](shots/shot_108_first.jpg) | 2:18.9 | 3.5s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 109 | ![#109](shots/shot_109_first.jpg) | 2:22.3 | 0.7s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text, graphic | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
-| 110 | ![#110](shots/shot_110_first.jpg) | 2:23.0 | 1.0s | set the mood: A pause before the ending | Studio close shot: the old man three-qua… | whole-frame zoom / pan | graphic | AI-generated video 70% | AI-generated | AI generation · G31 |
-| 111 | ![#111](shots/shot_111_first.jpg) | 2:24.0 | 1.8s | deliver the conclusion: A full-length shot carri… | Studio full shot: the old man in a colou… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G31 |
-| 112 | ![#112](shots/shot_112_first.jpg) | 2:25.8 | 2.2s | deliver the conclusion: He says "that take's goo… | Studio close shot: head bowed, the old m… | smooth move | subtitle, text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
-| 113 | ![#113](shots/shot_113_first.jpg) | 2:28.0 | 1.1s | deliver the conclusion: A last silent stare into… | Studio extreme close-up: the old man loo… | smooth move | text | AI-generated video 84% | AI-generated | AI generation · G32 |
-| 114 | ![#114](shots/shot_114_first.jpg) | 2:29.2 | 2.8s | deliver the conclusion: A last silent stare into… | Studio extreme close-up: the old man loo… | smooth move | — | AI-generated video 86% | AI-generated | AI generation · G32 |
-| 115 | ![#115](shots/shot_115_first.jpg) | 2:32.0 | 3.0s | set the mood: The ending returns to the opening … | An empty misty grey void; on the distant… | — | — | AI-generated video 76% | AI-generated | AI generation · G33 |
-| 116 | ![#116](shots/shot_116_first.jpg) | 2:35.0 | 3.1s | set the mood: The ending returns to the opening … | An empty misty grey void; on the distant… | whole-frame zoom / pan | — | still image + pan/zoom 84% | AI-generated | local ffmpeg move |
-| 117 | ![#117](shots/shot_117_first.jpg) | 2:38.1 | 2.2s | set the mood: The ending returns to the opening … | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 79% | AI-generated | AI generation · G33 |
-| 118 | ![#118](shots/shot_118_first.jpg) | 2:40.4 | 4.6s | set the mood: The prayer beads close the film on… | A string of dark prayer beads snakes in … | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G33 |
+| 1 | | 0:00.0 | 2.1s | grab attention: The black title card shows the s… | Title card on pure black: small text 「大清… | static | — | code / template render 93% | rendered by the creator | code render · Part 1 |
+| 2 | | 0:02.1 | 1.0s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 88% | rendered by the creator | code render · Part 1 |
+| 3 | | 0:03.2 | 1.0s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 77% | rendered by the creator | code render · Part 1 |
+| 4 | | 0:04.2 | 0.7s | grab attention: The title sits over a silhouette… | Side backlight on black: the profile of … | smooth move | — | code / template render 68% | rendered by the creator | code render · Part 1 |
+| 5 | | 0:04.9 | 0.7s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 74% | AI-generated | AI generation · G1 |
+| 6 | | 0:05.5 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 73% | AI-generated | AI generation · G1 |
+| 7 | | 0:05.9 | 0.7s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 75% | AI-generated | AI generation · G1 |
+| 8 | | 0:06.6 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | graphic | AI-generated video 74% | AI-generated | AI generation · G1 |
+| 9 | | 0:06.9 | 0.3s | set the mood: A few very short silhouette close-… | Close-up of the old man's backlit profil… | smooth move | — | AI-generated video 74% | AI-generated | AI generation · G1 |
+| 10 | | 0:07.2 | 1.4s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | still image + pan/zoom 69% | AI-generated | local ffmpeg move |
+| 11 | | 0:08.6 | 1.3s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text | AI-generated video 79% | AI-generated | AI generation · G2 |
+| 12 | | 0:10.0 | 1.7s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | AI-generated video 79% | AI-generated | AI generation · G2 |
+| 13 | | 0:11.7 | 1.4s | grab attention: The lead opens by dismissing his… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | graphic | AI-generated video 79% | AI-generated | AI generation · G2 |
+| 14 | | 0:13.0 | 1.0s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G2 |
+| 15 | | 0:14.0 | 0.7s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text | AI-generated video 79% | AI-generated | AI generation · G2 |
+| 16 | | 0:14.7 | 1.0s | set the scene: Adds "I wrote that myself": the v… | Studio medium shot: an old Qing man (Zen… | whole-frame zoom / pan | text, graphic | AI-generated video 77% | AI-generated | AI generation · G2 |
+| 17 | | 0:15.8 | 2.3s | show evidence: The verdict he just spoke is show… | A deckle-edged sheet of rice paper on a … | whole-frame zoom / pan | text | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
+| 18 | | 0:18.1 | 0.7s | turn: Cuts from speech to a silent extreme close… | Studio extreme close-up: the old man loo… | handheld shake | — | AI-generated video 86% | AI-generated | AI generation · G2 |
+| 19 | | 0:18.8 | 0.7s | turn: One line, "cue the beat", turns the speech… | Studio close-up: the old man goes from l… | smooth move | — | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 20 | | 0:19.5 | 0.7s | turn: One line, "cue the beat", turns the speech… | Studio close-up: the old man goes from l… | smooth move | text, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 21 | | 0:20.1 | 0.7s | set the mood: Before the verse, a string of symb… | A half-open old wooden door stands in an… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
+| 22 | | 0:20.8 | 0.7s | set the mood: Before the verse, a string of symb… | A blank weathered wooden sign hangs by a… | whole-frame zoom / pan | — | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
+| 23 | | 0:21.5 | 0.7s | set the mood: Before the verse, a string of symb… | A crumpled ink-stained sheet of rice pap… | smooth move | — | AI-generated video 82% | AI-generated | AI generation · G3 |
+| 24 | | 0:22.2 | 0.7s | set the mood: Before the verse, a string of symb… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 77% | AI-generated | AI generation · G33 (cut from #117) |
+| 25 | | 0:22.9 | 0.7s | set the mood: Before the verse, a string of symb… | The curved gunwale of an old black woode… | whole-frame zoom / pan | — | still image + pan/zoom 76% | AI-generated | local ffmpeg move |
+| 26 | | 0:23.5 | 0.7s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 83% | AI-generated | local ffmpeg move |
+| 27 | | 0:24.2 | 0.7s | set the mood: Before the verse, a string of symb… | A string of black prayer beads coiled in… | whole-frame zoom / pan | — | still image + pan/zoom 76% | AI-generated | local ffmpeg move |
+| 28 | | 0:24.9 | 0.7s | set the mood: Before the verse, a string of symb… | An empty misty grey void; on the distant… | — | — | AI-generated video 70% | AI-generated | AI generation · G33 (cut from #115) |
+| 29 | | 0:25.6 | 0.7s | set the mood: Before the verse, a string of symb… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 78% | AI-generated | AI generation · G33 (cut from #117) |
+| 30 | | 0:26.2 | 0.7s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 85% | AI-generated | local ffmpeg move |
+| 31 | | 0:26.9 | 0.7s | set the mood: Before the verse, a string of symb… | The curved gunwale of an old black woode… | smooth move | graphic | AI-generated video 76% | AI-generated | AI generation · G19 (cut from #75) |
+| 32 | | 0:27.6 | 0.3s | set the mood: Before the verse, a string of symb… | A crumpled ink-stained sheet of rice pap… | whole-frame zoom / pan | — | still image + pan/zoom 77% | AI-generated | local ffmpeg move |
+| 33 | | 0:28.0 | 0.3s | set the mood: Before the verse, a string of symb… | A blank weathered wooden sign hangs by a… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
+| 34 | | 0:28.3 | 0.3s | set the mood: Before the verse, a string of symb… | A string of dark prayer beads snakes in … | smooth move | — | AI-generated video 78% | AI-generated | AI generation · G3 |
+| 35 | | 0:28.6 | 0.4s | set the mood: Before the verse, a string of symb… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 84% | AI-generated | local ffmpeg move |
+| 36 | | 0:29.0 | 0.2s | set the mood: Before the verse, a string of symb… | A half-open old wooden door stands in an… | whole-frame zoom / pan | — | still image + pan/zoom 78% | AI-generated | local ffmpeg move |
+| 37 | | 0:29.2 | 2.4s | add information: A boy enters the exam hall: the… | At night a boy with a long queue and a g… | smooth move | subtitle | AI-generated video 82% | AI-generated | AI generation · G4 |
+| 38 | | 0:31.6 | 0.1s | set the mood: A flash of the wider studio framin… | Studio medium shot: the old man stands a… | smooth move | text | AI-generated video 84% | AI-generated | AI generation · G5 |
+| 39 | | 0:31.8 | 0.4s | add information: Raps the count of his failed ex… | Studio close-up: wearing headphones, the… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
+| 40 | | 0:32.2 | 2.5s | add information: Exam after exam failed: a boy s… | In a dim exam cell a boy with a shaved f… | smooth move | text | AI-generated video 88% | AI-generated | AI generation · G6 |
+| 41 | | 0:34.6 | 2.0s | add information: Father and son sat the same exa… | Studio extreme close-up: the old man's f… | smooth move | subtitle | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 42 | | 0:36.7 | 2.9s | show evidence: His name is posted for all to see… | At night one hand holds an oil lamp whil… | smooth move | subtitle | AI-generated video 81% | AI-generated | AI generation · G7 |
+| 43 | | 0:39.5 | 0.7s | set the mood: Holding the headphones while singi… | Studio close-up: the old man holds one h… | smooth move | — | AI-generated video 83% | AI-generated | AI generation · G8 |
+| 44 | | 0:40.2 | 2.6s | show evidence: Puts the four characters 「文理太浅」 r… | Under a dim oil lamp an aged finger pres… | smooth move | subtitle | AI-generated video 74% | AI-generated | AI generation · G9 |
+| 45 | | 0:42.9 | 0.7s | add information: Sings that the whole city saw h… | Studio close-up: the old man sings 「全城都看… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 46 | | 0:43.6 | 1.2s | show evidence: Pushes in once more so the four c… | A tighter close-up of the same old page,… | smooth move | text | AI-generated video 76% | AI-generated | AI generation · G10 |
+| 47 | | 0:44.8 | 0.6s | add information: Rap close-ups bring the emotion… | Studio extreme close-up: the old man's f… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 48 | | 0:45.4 | 0.2s | add information: Rap close-ups bring the emotion… | Studio extreme close-up: the old man's f… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 49 | | 0:45.7 | 1.3s | add information: Pushing through the crowd to re… | Under the examination compound wall on a… | smooth move | text | AI-generated video 78% | AI-generated | AI generation · G11 |
+| 50 | | 0:47.0 | 0.6s | add information: Three more tries at the jinshi … | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 51 | | 0:47.6 | 0.6s | add information: Pushing through the crowd to re… | Under the examination compound wall on a… | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G12 |
+| 52 | | 0:48.2 | 0.6s | add information: Ranked at the very bottom: the … | Studio close-up: the old man sings 「三甲垫底… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
+| 53 | | 0:48.8 | 1.6s | add information: Ranked at the very bottom: the … | Studio close-up: the old man sings 「三甲垫底… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 54 | | 0:50.4 | 3.1s | add information: Only learned to lead troops aft… | Outside a city wall under heavy clouds, … | smooth move | subtitle, text | AI-generated video 78% | AI-generated | AI generation · G13 |
+| 55 | | 0:53.5 | 0.8s | add information: Defeated in his first battle as… | Studio close-up: the old man's profile t… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 56 | | 0:54.2 | 2.0s | add information: Fished out of the river by his … | A wooden boat on a night river: a drench… | smooth move | text | AI-generated video 86% | AI-generated | AI generation · G14 |
+| 57 | | 0:56.2 | 0.7s | add information: A rap close-up leads into the n… | Studio extreme close-up: the old man's p… | smooth move | text | AI avatar (talking head) 82% | AI-generated | TTS + avatar |
+| 58 | | 0:56.9 | 1.5s | add information: Beaten again at Hukou, his flag… | A night naval battle: silhouetted soldie… | smooth move | subtitle | AI-generated video 84% | AI-generated | AI generation · G15 |
+| 59 | | 0:58.4 | 0.5s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 82% | AI-generated | TTS + avatar |
+| 60 | | 0:58.9 | 0.6s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text, graphic | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
+| 61 | | 0:59.5 | 0.1s | add information: Escapes death once more | Studio extreme close-up: the old man sin… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 62 | | 0:59.6 | 2.9s | add information: Besieged at Qimen, he writes hi… | In a dim army tent the white-bearded old… | smooth move | subtitle | AI-generated video 89% | AI-generated | AI generation · G16 |
+| 63 | | 1:02.5 | 2.1s | add information: "Build solid forts, fight dull … | Under a churning stormy sky, silhouetted… | smooth move | subtitle | AI-generated video 77% | AI-generated | AI generation · G16 |
+| 64 | | 1:04.7 | 0.7s | set the mood: A head-bowed pause between verses | Studio medium shot: the old man stands s… | smooth move | graphic | AI-generated video 84% | AI-generated | AI generation · G17 |
+| 65 | | 1:05.4 | 1.8s | add information: "Build solid forts, fight dull … | Under a churning stormy sky, silhouetted… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G18 |
+| 66 | | 1:07.2 | 2.8s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 67 | | 1:10.0 | 0.5s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 68 | | 1:10.5 | 1.2s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 69 | | 1:11.8 | 2.8s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | static (subject moves) | subtitle, graphic | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
+| 70 | | 1:14.6 | 1.4s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle, graphic | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 71 | | 1:16.0 | 1.3s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | text | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 72 | | 1:17.3 | 2.9s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle, text, graphic | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 73 | | 1:20.2 | 1.0s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | — | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 74 | | 1:21.2 | 4.2s | deliver the conclusion: The chorus states the th… | Studio close-up: in headphones the old m… | smooth move | subtitle | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 75 | | 1:25.5 | 1.7s | set the mood: After the chorus the same still-li… | The curved gunwale of an old black woode… | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G19 |
+| 76 | | 1:27.1 | 1.2s | set the mood: After the chorus the same still-li… | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 80% | AI-generated | AI generation · G33 (cut from #117) |
+| 77 | | 1:28.3 | 0.2s | set the mood: A flash of the wider studio framin… | Studio medium shot: the old man stands a… | static | — | AI-generated video 71% | AI-generated | AI generation · G20 |
+| 78 | | 1:28.6 | 2.2s | add information: Losing the sight of his right e… | In a dim room the white-bearded old man … | smooth move | text | AI-generated video 80% | AI-generated | AI generation · G21 |
+| 79 | | 1:30.8 | 0.7s | add information: Moving into his late years | Studio close-up: the old man faces the l… | smooth move | — | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 80 | | 1:31.4 | 1.9s | add information: Constant dizziness, worn down b… | The white-bearded old man presses and ru… | smooth move | text | AI-generated video 80% | AI-generated | AI generation · G22 |
+| 81 | | 1:33.3 | 0.7s | set the mood: A pause staring into the lens hold… | Extreme close-up of the old man's face, … | smooth move | — | AI-generated video 84% | AI-generated | AI generation · G23 |
+| 82 | | 1:34.0 | 5.2s | turn: Sent to Tianjin while ill to settle the ca… | At a long Qing negotiation table, a whit… | smooth move | subtitle | AI-generated video 88% | AI-generated | AI generation · G24 |
+| 83 | | 1:39.2 | 1.1s | turn: A rap close-up leads into the section abou… | Studio close-up: the old man faces the l… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 84 | | 1:40.3 | 1.0s | turn: Singing with a hand on the headphones lead… | Studio medium shot: the old man holds on… | smooth move | text, graphic | AI-generated video 84% | AI-generated | AI generation · G25 |
+| 85 | | 1:41.3 | 1.8s | turn: Singing with a hand on the headphones lead… | Studio medium shot: the old man holds on… | smooth move | text, graphic | AI-generated video 84% | AI-generated | AI generation · G25 |
+| 86 | | 1:43.1 | 3.0s | turn: His home-town people smash his plaque: the… | At night outside a guild hall, villagers… | smooth move | subtitle | AI-generated video 82% | AI-generated | AI generation · G26 |
+| 87 | | 1:46.1 | 1.3s | set the mood: A pained extreme close-up closes t… | Studio extreme close-up: the old man squ… | smooth move | text | AI-generated video 86% | AI-generated | AI generation · G27 |
+| 88 | | 1:47.4 | 0.5s | set the mood: A pained extreme close-up closes t… | Studio extreme close-up: the old man squ… | smooth move | graphic | AI-generated video 81% | AI-generated | AI generation · G27 |
+| 89 | | 1:47.9 | 1.1s | set the mood: Back to the studio medium shot for… | Studio medium shot: the old man stands a… | smooth move | — | AI-generated video 76% | AI-generated | AI generation · G27 |
+| 90 | | 1:49.0 | 2.6s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | static | subtitle, graphic | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
+| 91 | | 1:51.7 | 1.3s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 92 | | 1:53.0 | 2.8s | deliver the conclusion: The chorus again: he swa… | Studio medium shot: crane badge on his c… | smooth move | text | AI avatar (talking head) 87% | AI-generated | TTS + avatar |
+| 93 | | 1:55.7 | 3.5s | set the mood: After the chorus the same still-li… | A few charred, carbonised pieces of wood… | whole-frame zoom / pan | — | still image + pan/zoom 85% | AI-generated | local ffmpeg move |
+| 94 | | 1:59.2 | 2.4s | set the mood: After the chorus the same still-li… | The curved gunwale of an old black woode… | whole-frame zoom / pan | — | still image + pan/zoom 73% | AI-generated | local ffmpeg move |
+| 95 | | 2:01.6 | 0.7s | set the mood: Back in the studio after the inser… | Studio side medium shot: the old man sta… | whole-frame zoom / pan | — | still image + pan/zoom 82% | AI-generated | local ffmpeg move |
+| 96 | | 2:02.3 | 1.9s | add information: Reform achievement: watching a … | On a misty riverbank the white-bearded o… | whole-frame zoom / pan | text | still image + pan/zoom 75% | AI-generated | local ffmpeg move |
+| 97 | | 2:04.2 | 0.6s | add information: Sings about what the reforms ac… | Studio profile close-up: the old man fac… | smooth move | text | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
+| 98 | | 2:04.8 | 0.6s | add information: Reform achievement: watching a … | On a misty riverbank the white-bearded o… | smooth move | text | AI-generated video 76% | AI-generated | AI generation · G28 |
+| 99 | | 2:05.5 | 1.6s | add information: Sings about what the reforms ac… | Studio profile close-up: the old man fac… | smooth move | — | AI avatar (talking head) 78% | AI-generated | TTS + avatar |
+| 100 | | 2:07.1 | 2.1s | add information: Signing the memorial that sent … | An open memorial document full of small … | smooth move | text | AI-generated video 79% | AI-generated | AI generation · G29 |
+| 101 | | 2:09.2 | 0.9s | set the mood: A silent pause between verses | Studio close shot: the old man stands th… | smooth move | graphic | AI-generated video 71% | AI-generated | AI generation · G30 |
+| 102 | | 2:10.1 | 0.8s | set the mood: A silent pause between verses | Studio close shot: the old man stands th… | smooth move | — | AI-generated video 84% | AI-generated | AI generation · G30 |
+| 103 | | 2:11.0 | 0.7s | turn: An open-hand gesture sings out the regret | Studio medium shot: the old man stands a… | smooth move | graphic | AI-generated video 84% | AI-generated | AI generation · G30 |
+| 104 | | 2:11.6 | 1.0s | turn: An open-hand gesture sings out the regret | Studio medium shot: the old man stands a… | smooth move | text, graphic | AI-generated video 76% | AI-generated | AI generation · G30 |
+| 105 | | 2:12.6 | 1.4s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | — | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 106 | | 2:14.0 | 3.2s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text | AI avatar (talking head) 85% | AI-generated | TTS + avatar |
+| 107 | | 2:17.2 | 1.6s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text, graphic | AI avatar (talking head) 84% | AI-generated | TTS + avatar |
+| 108 | | 2:18.9 | 3.5s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 109 | | 2:22.3 | 0.7s | deliver the conclusion: His deathbed verdict: th… | Studio close shot: three-quarter on to t… | smooth move | text, graphic | AI avatar (talking head) 83% | AI-generated | TTS + avatar |
+| 110 | | 2:23.0 | 1.0s | set the mood: A pause before the ending | Studio close shot: the old man three-qua… | whole-frame zoom / pan | graphic | AI-generated video 70% | AI-generated | AI generation · G31 |
+| 111 | | 2:24.0 | 1.8s | deliver the conclusion: A full-length shot carri… | Studio full shot: the old man in a colou… | smooth move | text | AI-generated video 77% | AI-generated | AI generation · G31 |
+| 112 | | 2:25.8 | 2.2s | deliver the conclusion: He says "that take's goo… | Studio close shot: head bowed, the old m… | smooth move | subtitle, text | AI avatar (talking head) 86% | AI-generated | TTS + avatar |
+| 113 | | 2:28.0 | 1.1s | deliver the conclusion: A last silent stare into… | Studio extreme close-up: the old man loo… | smooth move | text | AI-generated video 84% | AI-generated | AI generation · G32 |
+| 114 | | 2:29.2 | 2.8s | deliver the conclusion: A last silent stare into… | Studio extreme close-up: the old man loo… | smooth move | — | AI-generated video 86% | AI-generated | AI generation · G32 |
+| 115 | | 2:32.0 | 3.0s | set the mood: The ending returns to the opening … | An empty misty grey void; on the distant… | — | — | AI-generated video 76% | AI-generated | AI generation · G33 |
+| 116 | | 2:35.0 | 3.1s | set the mood: The ending returns to the opening … | An empty misty grey void; on the distant… | whole-frame zoom / pan | — | still image + pan/zoom 84% | AI-generated | local ffmpeg move |
+| 117 | | 2:38.1 | 2.2s | set the mood: The ending returns to the opening … | Close-up of dark water in black and whit… | smooth move | graphic | AI-generated video 79% | AI-generated | AI generation · G33 |
+| 118 | | 2:40.4 | 4.6s | set the mood: The prayer beads close the film on… | A string of dark prayer beads snakes in … | smooth move | — | AI-generated video 77% | AI-generated | AI generation · G33 |
 
 ## Remake it yourself: do it in this order
 
@@ -1203,78 +1201,62 @@ Per-shot motion timeline (measured: positions in % of frame width / height, colo
 
 <details class="ref"><summary>Motion #1 0.0–2.1s · 1 events</summary>
 
-![#1 0.0–2.1s](shots/shot_001_strip.jpg)
-
 - Ground #000100; other main colours —
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#1 0.0–2.1s](shots/shot_001_elements.jpg)
-
 - Continuous layer: 3% of the frame moves through the whole shot (x 22%–78%, y 31%–54%), e.g. drifting gradients, particle flow, breathing glow
-1. 0.40–0.80s · middle (x 29%–56%, y 39%–44%) · appears, ease-in-out · #777b77 · text “和血吞” · [crop](shots/shot_001_el_01.jpg)
+1. 0.40–0.80s · middle (x 29%–56%, y 39%–44%) · appears, ease-in-out · #777b77 · text “和血吞”
 
 </details>
 
 <details class="ref"><summary>Motion #2 2.1–3.2s · 0 events</summary>
 
-![#2 2.1–3.2s](shots/shot_002_strip.jpg)
-
 - Ground #000100; other main colours #030d0b #0f1815 #17201d #303734
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#2 2.1–3.2s](shots/shot_002_elements.jpg)
-
-- S1. never moves: shape / text block · x 0%–51%, y 16%–49% · #18211e · text “大清有说唱 / 和血吞” · [crop](shots/shot_002_st_01.jpg)
-- S2. never moves: shape / text block · x 60%–63%, y 31%–33% · #565956 · [crop](shots/shot_002_st_02.jpg)
-- S3. never moves: shape / text block · x 57%–70%, y 37%–44% · #e0e3e0 · [crop](shots/shot_002_st_03.jpg)
-- S4. never moves: shape / text block · x 44%–55%, y 38%–43% · #f2f5f2 · text “和血吞” · [crop](shots/shot_002_st_04.jpg)
-- S5. never moves: shape / text block · x 21%–33%, y 52%–54% · #48504b · [crop](shots/shot_002_st_05.jpg)
-- S6. never moves: shape / text block · x 49%–58%, y 52%–54% · #3f433f · text “作词Claude作曲Suno演唱曾国fan / 作词ClauAe作曲Suno演唱曾国fan” · [crop](shots/shot_002_st_06.jpg)
-- S7. never moves: shape / text block · x 60%–66%, y 52%–54% · #4c504c · [crop](shots/shot_002_st_07.jpg)
-- S8. never moves: shape / text block · x 67%–79%, y 52%–54% · #4b4f4b · [crop](shots/shot_002_st_08.jpg)
+- S1. never moves: shape / text block · x 0%–51%, y 16%–49% · #18211e · text “大清有说唱 / 和血吞”
+- S2. never moves: shape / text block · x 60%–63%, y 31%–33% · #565956
+- S3. never moves: shape / text block · x 57%–70%, y 37%–44% · #e0e3e0
+- S4. never moves: shape / text block · x 44%–55%, y 38%–43% · #f2f5f2 · text “和血吞”
+- S5. never moves: shape / text block · x 21%–33%, y 52%–54% · #48504b
+- S6. never moves: shape / text block · x 49%–58%, y 52%–54% · #3f433f · text “作词Claude作曲Suno演唱曾国fan / 作词ClauAe作曲Suno演唱曾国fan”
+- S7. never moves: shape / text block · x 60%–66%, y 52%–54% · #4c504c
+- S8. never moves: shape / text block · x 67%–79%, y 52%–54% · #4b4f4b
 - Continuous layer: 2% of the frame moves through the whole shot (x 22%–58%, y 10%–79%), e.g. drifting gradients, particle flow, breathing glow
 
 </details>
 
 <details class="ref"><summary>Motion #3 3.2–4.2s · 2 events</summary>
 
-![#3 3.2–4.2s](shots/shot_003_strip.jpg)
-
 - Ground #000100; other main colours #111a17 #030d0b #2f3431 #4e5451
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#3 3.2–4.2s](shots/shot_003_elements.jpg)
-
-- S1. never moves: shape / text block · x 0%–29%, y 27%–67% · #111b18 · [crop](shots/shot_003_st_01.jpg)
-- S2. never moves: shape / text block · x 47%–52%, y 30%–33% · #626763 · text “大清有说唱 / 情有说唱” · [crop](shots/shot_003_st_02.jpg)
-- S3. never moves: shape / text block · x 53%–58%, y 31%–33% · #50534e · text “情有说唱” · [crop](shots/shot_003_st_03.jpg)
-- S4. never moves: shape / text block · x 58%–63%, y 31%–33% · #505350 · [crop](shots/shot_003_st_04.jpg)
-- S5. never moves: shape / text block · x 33%–38%, y 42%–49% · #131a18 · [crop](shots/shot_003_st_05.jpg)
-- S6. never moves: shape / text block · x 21%–29%, y 50%–55% · #3c4440 · [crop](shots/shot_003_st_06.jpg)
-- S7. never moves: shape / text block · x 60%–66%, y 52%–54% · #464a46 · [crop](shots/shot_003_st_07.jpg)
-- S8. never moves: shape / text block · x 67%–79%, y 52%–54% · #4c504c · [crop](shots/shot_003_st_08.jpg)
-- [crop L1](shots/shot_003_ly_01.jpg) [crop L2](shots/shot_003_ly_02.jpg) · Continuous layer: 7% of the frame moves through the whole shot (x 2%–58%, y 12%–100%), e.g. drifting gradients, particle flow, breathing glow
-1. 3.23–4.17s · middle (x 20%–62%, y 45%–81%) · appears, slides rightward, ease-in · #333734 · text “作词Cude作曲Suno演唱曾国fan / 作词Claude由Suno演唱曾国fan” · [crop](shots/shot_003_el_01.jpg)
-2. 3.83–4.17s · middle (x 29%–69%, y 36%–44%) · changes, moves rightward, ease-in · #999c97 · text “和血吞” · [crop](shots/shot_003_el_02.jpg)
+- S1. never moves: shape / text block · x 0%–29%, y 27%–67% · #111b18
+- S2. never moves: shape / text block · x 47%–52%, y 30%–33% · #626763 · text “大清有说唱 / 情有说唱”
+- S3. never moves: shape / text block · x 53%–58%, y 31%–33% · #50534e · text “情有说唱”
+- S4. never moves: shape / text block · x 58%–63%, y 31%–33% · #505350
+- S5. never moves: shape / text block · x 33%–38%, y 42%–49% · #131a18
+- S6. never moves: shape / text block · x 21%–29%, y 50%–55% · #3c4440
+- S7. never moves: shape / text block · x 60%–66%, y 52%–54% · #464a46
+- S8. never moves: shape / text block · x 67%–79%, y 52%–54% · #4c504c
+- Continuous layer: 7% of the frame moves through the whole shot (x 2%–58%, y 12%–100%), e.g. drifting gradients, particle flow, breathing glow
+1. 3.23–4.17s · middle (x 20%–62%, y 45%–81%) · appears, slides rightward, ease-in · #333734 · text “作词Cude作曲Suno演唱曾国fan / 作词Claude由Suno演唱曾国fan”
+2. 3.83–4.17s · middle (x 29%–69%, y 36%–44%) · changes, moves rightward, ease-in · #999c97 · text “和血吞”
 
 </details>
 
 <details class="ref"><summary>Motion #4 4.2–4.9s · 3 events</summary>
 
-![#4 4.2–4.9s](shots/shot_004_strip.jpg)
-
 - Ground #000100; other main colours #030d0b #0d1814 #17201d #525855
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#4 4.2–4.9s](shots/shot_004_elements.jpg)
-
-- S1. never moves: shape / text block · x 0%–41%, y 18%–50% · #161f1c · [crop](shots/shot_004_st_01.jpg)
-- S2. never moves: shape / text block · x 38%–42%, y 29%–31% · #0f1916 · [crop](shots/shot_004_st_02.jpg)
-- S3. never moves: shape / text block · x 32%–38%, y 47%–51% · #101a17 · [crop](shots/shot_004_st_03.jpg)
-- [crop L1](shots/shot_004_ly_01.jpg) [crop L2](shots/shot_004_ly_02.jpg) · Continuous layer: 9% of the frame moves through the whole shot (x 11%–71%, y 11%–100%), e.g. drifting gradients, particle flow, breathing glow
-1. 4.27–4.81s · bottom (x 31%–49%, y 90%–100%) · appears, slides leftward, ease-in · #2c3533 · [crop](shots/shot_004_el_01.jpg)
-2. 4.27–4.81s · bottom (x 44%–49%, y 94%–100%) · appears, slides downward, ease-in-out · #0b120e · [crop](shots/shot_004_el_02.jpg)
-3. 4.34–4.54s · top (x 36%–51%, y 30%–34%) · disappears, ease-in-out · #2e3835 · text “大清有唱” · [crop](shots/shot_004_el_03.jpg)
+- S1. never moves: shape / text block · x 0%–41%, y 18%–50% · #161f1c
+- S2. never moves: shape / text block · x 38%–42%, y 29%–31% · #0f1916
+- S3. never moves: shape / text block · x 32%–38%, y 47%–51% · #101a17
+- Continuous layer: 9% of the frame moves through the whole shot (x 11%–71%, y 11%–100%), e.g. drifting gradients, particle flow, breathing glow
+1. 4.27–4.81s · bottom (x 31%–49%, y 90%–100%) · appears, slides leftward, ease-in · #2c3533
+2. 4.27–4.81s · bottom (x 44%–49%, y 94%–100%) · appears, slides downward, ease-in-out · #0b120e
+3. 4.34–4.54s · top (x 36%–51%, y 30%–34%) · disappears, ease-in-out · #2e3835 · text “大清有唱”
 
 </details>
 
@@ -1416,8 +1398,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 ## Sound
 
-![audio](audio_en.png)
-
 - loudness -17.4 dBFS, peak -0.1 dBFS; sound runs across cuts, laid in post as one bed (background changes 6.2dB at cuts vs 5.7dB within shots)
 - Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; music: stock library music (leaning, to confirm)
 
@@ -1461,8 +1441,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#1 00:00.000–00:02.125 · code / template render</summary>
 
-![shot_001](shots/shot_001.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Title card on pure black: small text 「大清有说唱」 on top, large 「和血吞」 in the middle, a small credit line 「作词 Claude 作曲 Suno 演唱 曾国fan」 below; the three white lines fade in.
 - Text track (text in the picture/middle): 大清有说唱
@@ -1486,8 +1464,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#2 00:02.125–00:03.167 · code / template render</summary>
 
-![shot_002](shots/shot_002.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Side backlight on black: the profile of an old man with a long beard slowly emerges from the dark, only his forehead, beard and shoulders traced by cool white rim light; the title text sits in the middle, then fades out.
 - Text track (text in the picture/middle): 大清有说唱
@@ -1510,8 +1486,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#3 00:03.167–00:04.208 · code / template render</summary>
 
-![shot_003](shots/shot_003.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Side backlight on black: the profile of an old man with a long beard slowly emerges from the dark, only his forehead, beard and shoulders traced by cool white rim light; the title text sits in the middle, then fades out.
 - Text track (text in the picture/middle): 大清有说唱 / 情有说唱
@@ -1532,8 +1506,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#4 00:04.208–00:04.875 · code / template render</summary>
-
-![shot_004](shots/shot_004.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Side backlight on black: the profile of an old man with a long beard slowly emerges from the dark, only his forehead, beard and shoulders traced by cool white rim light; the title text sits in the middle, then fades out.
@@ -1556,8 +1528,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#5 00:04.875–00:05.542 · AI-generated video</summary>
 
-![shot_005](shots/shot_005.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up of the old man's backlit profile on black: white beard and forehead caught by the rim light, he parts his lips and tilts his head; several short cuts in different sizes.
 - Camera / lighting: close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right (side light); lighting ratio about 3.2:1 (1.7 stops); hard light (sharp shadow edge)
@@ -1578,8 +1548,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#6 00:05.542–00:05.875 · AI-generated video</summary>
-
-![shot_006](shots/shot_006.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close-up of the old man's backlit profile on black: white beard and forehead caught by the rim light, he parts his lips and tilts his head; several short cuts in different sizes.
@@ -1602,8 +1570,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#7 00:05.875–00:06.583 · AI-generated video</summary>
 
-![shot_007](shots/shot_007.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up of the old man's backlit profile on black: white beard and forehead caught by the rim light, he parts his lips and tilts his head; several short cuts in different sizes.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right (side light); lighting ratio about 5.5:1 (2.5 stops); hard light (sharp shadow edge)
@@ -1623,8 +1589,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#8 00:06.583–00:06.917 · AI-generated video + code / editor overlays (static graphics)</summary>
-
-![shot_008](shots/shot_008.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close-up of the old man's backlit profile on black: white beard and forehead caught by the rim light, he parts his lips and tilts his head; several short cuts in different sizes.
@@ -1647,8 +1611,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#9 00:06.917–00:07.250 · AI-generated video</summary>
 
-![shot_009](shots/shot_009.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up of the old man's backlit profile on black: white beard and forehead caught by the rim light, he parts his lips and tilts his head; several short cuts in different sizes.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left (side light); lighting ratio about 2.6:1 (1.4 stops); hard light (sharp shadow edge)
@@ -1668,8 +1630,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#10 00:07.250–00:08.625 · still image + pan/zoom (AI-generated image) + code / editor overlays (text labels, static graphics)</summary>
-
-![shot_010](shots/shot_010.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
@@ -1691,8 +1651,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#11 00:08.625–00:09.958 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_011](shots/shot_011.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
@@ -1717,8 +1675,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#12 00:09.958–00:11.667 · AI-generated video + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_012](shots/shot_012.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
 - Camera / lighting: medium close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.4:1 (1.2 stops); soft light (wide lit-to-shadow ramp)
@@ -1742,8 +1698,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#13 00:11.667–00:13.042 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_013](shots/shot_013.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.0:1 (1.0 stops); soft light (wide lit-to-shadow ramp)
@@ -1766,8 +1720,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#14 00:13.042–00:14.042 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_014](shots/shot_014.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
 - Camera / lighting: medium close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.2:1 (1.1 stops); soft light (wide lit-to-shadow ramp)
@@ -1789,8 +1741,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#15 00:14.042–00:14.708 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_015](shots/shot_015.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
@@ -1815,8 +1765,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#16 00:14.708–00:15.750 · AI-generated video + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_016](shots/shot_016.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: an old Qing man (Zeng Guofan): shaved forehead, long queue, grey-white beard down to the chest, moustache, black stand-collar robe, black over-ear monitor headphones, first-rank crane badge on the chest, court beads, pop filter and mic on the right; he looks down, then raises his eyes and calmly says 「官至极品，一无所成。这话，我自己写的。」
 - Camera / lighting: medium close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.3:1 (1.2 stops); soft light (wide lit-to-shadow ramp)
@@ -1840,8 +1788,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#17 00:15.750–00:18.083 · still image + pan/zoom (AI-generated image) + code / editor overlays (text labels)</summary>
 
-![shot_017](shots/shot_017.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A deckle-edged sheet of rice paper on a grey table, brushed with large characters 「官至极品 一无所成」, slow push-in; the caption 「这话，我自己写的。」 at the bottom
 - Text track (text/bottom): 这话，我自己写的。
@@ -1860,8 +1806,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#18 00:18.083–00:18.792 · AI-generated video</summary>
-
-![shot_018](shots/shot_018.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man looks down with lowered eyes, wearing monitor headphones; wrinkles and age spots are clear, cool grey background.
@@ -1884,8 +1828,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#19 00:18.792–00:19.458 · AI avatar (talking head)</summary>
 
-![shot_019](shots/shot_019.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man goes from looking down to looking straight into the lens and says 「上Beat。」
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.8:1 (0.9 stops); soft light (wide lit-to-shadow ramp)
@@ -1906,8 +1848,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#20 00:19.458–00:20.125 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
-
-![shot_020](shots/shot_020.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man goes from looking down to looking straight into the lens and says 「上Beat。」
@@ -1931,8 +1871,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#21 00:20.125–00:20.833 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_021](shots/shot_021.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A half-open old wooden door stands in an empty grey space, a shaft of cool light slanting in from the upper left, slow push-in.
 - [AI assistant review] Door, frame and floor shadow scale together; nothing moves inside the picture
@@ -1950,8 +1888,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#22 00:20.833–00:21.500 · still image + pan/zoom (AI-generated image)</summary>
-
-![shot_022](shots/shot_022.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A blank weathered wooden sign hangs by a rope on a grey wall, slanted light from the upper left, slow push-in.
@@ -1971,8 +1907,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#23 00:21.500–00:22.167 · AI-generated video</summary>
 
-![shot_023](shots/shot_023.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A crumpled ink-stained sheet of rice paper on a grey table with a black inkstone and a brush beside it, a window-grid shadow on the wall behind, slow pan.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -1990,8 +1924,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#24 00:22.167–00:22.875 · AI-generated video + code / editor overlays (static graphics)</summary>
-
-![shot_024](shots/shot_024.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close-up of dark water in black and white tones, fine ripples rolling continuously, a curved horizon in the distance, a gloomy sky casting slanted light.
@@ -2011,8 +1943,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#25 00:22.875–00:23.542 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_025](shots/shot_025.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: The curved gunwale of an old black wooden boat cuts diagonally across the frame, two oars and a coil of rope inside, grey mist and slanted light stripes behind, slow move.
 - [AI assistant review] Gunwale, oars and background light shift and scale together; nothing moves inside the picture
@@ -2031,8 +1961,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#26 00:23.542–00:24.208 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_026](shots/shot_026.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A few charred, carbonised pieces of wooden board on a grey table, wisps of white smoke rising, grey haze behind.
 - [AI assistant review] The white smoke above the charred wood keeps drifting and changing shape, moving relative to the wood: not a still image being moved
@@ -2049,8 +1977,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#27 00:24.208–00:24.917 · still image + pan/zoom (AI-generated image)</summary>
-
-![shot_027](shots/shot_027.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A string of black prayer beads coiled into a loop on a grey table, with a pale guru bead and a tassel, slow push-in.
@@ -2069,8 +1995,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#28 00:24.917–00:25.583 · AI-generated video</summary>
-
-![shot_028](shots/shot_028.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: An empty misty grey void; on the distant horizon a tiny dark wooden boat (or plank) with a long shadow drifts slowly from left to right, lots of empty space.
@@ -2091,8 +2015,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#29 00:25.583–00:26.250 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_029](shots/shot_029.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up of dark water in black and white tones, fine ripples rolling continuously, a curved horizon in the distance, a gloomy sky casting slanted light.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); medium-soft
@@ -2111,8 +2033,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#30 00:26.250–00:26.917 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_030](shots/shot_030.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A few charred, carbonised pieces of wooden board on a grey table, wisps of white smoke rising, grey haze behind.
 - [AI assistant review] The white smoke above the charred wood keeps drifting and changing shape, moving relative to the wood: not a still image being moved
@@ -2129,8 +2049,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#31 00:26.917–00:27.625 · AI-generated video + code / editor overlays (static graphics)</summary>
-
-![shot_031](shots/shot_031.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: The curved gunwale of an old black wooden boat cuts diagonally across the frame, two oars and a coil of rope inside, grey mist and slanted light stripes behind, slow move.
@@ -2152,8 +2070,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#32 00:27.625–00:27.958 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_032](shots/shot_032.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A crumpled ink-stained sheet of rice paper on a grey table with a black inkstone and a brush beside it, a window-grid shadow on the wall behind, slow pan.
 - [AI assistant review] Paper, inkstone and window shadow move as one; no ink spreading or other local motion
@@ -2171,8 +2087,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#33 00:27.958–00:28.292 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_033](shots/shot_033.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A blank weathered wooden sign hangs by a rope on a grey wall, slanted light from the upper left, slow push-in.
 - [AI assistant review] Sign, rope and wall shift together as one rigid image; the sign itself does not swing
@@ -2189,8 +2103,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#34 00:28.292–00:28.625 · AI-generated video</summary>
-
-![shot_034](shots/shot_034.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A string of dark prayer beads snakes in an S across a grey table; the camera glides along it past a bead with gold cracks and a pale green bead.
@@ -2212,8 +2124,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#35 00:28.625–00:29.000 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_035](shots/shot_035.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A few charred, carbonised pieces of wooden board on a grey table, wisps of white smoke rising, grey haze behind.
 - [AI assistant review] The white smoke above the charred wood keeps drifting and changing shape, moving relative to the wood: not a still image being moved
@@ -2231,8 +2141,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#36 00:29.000–00:29.250 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_036](shots/shot_036.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A half-open old wooden door stands in an empty grey space, a shaft of cool light slanting in from the upper left, slow push-in.
 - [AI assistant review] Door, frame and floor shadow scale together; nothing moves inside the picture
@@ -2249,8 +2157,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#37 00:29.250–00:31.625 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_037](shots/shot_037.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: At night a boy with a long queue and a grey robe, seen from behind, walks through a wooden gate into a long exam-cell alley lined with lanterns; the camera slowly follows.
@@ -2272,8 +2178,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#38 00:31.625–00:31.750 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_038](shots/shot_038.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands at the mic, crane badge on his chest, held on screen for a moment.
@@ -2297,8 +2201,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#39 00:31.750–00:32.167 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_039](shots/shot_039.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: wearing headphones, the old man raps 「考了七回才中个秀才」 into the mic.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.8:1 (0.8 stops); soft light (wide lit-to-shadow ramp)
@@ -2320,8 +2222,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#40 00:32.167–00:34.625 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_040](shots/shot_040.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: In a dim exam cell a boy with a shaved forehead writes with a brush at a desk, rows of wooden cells and oil lamps behind, slow push-in.
@@ -2346,8 +2246,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#41 00:34.625–00:36.667 · AI avatar (talking head) + code / editor overlays (subtitles)</summary>
 
-![shot_041](shots/shot_041.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man's face fills the frame, lip-syncing 「同一场我爹上了榜」.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.7:1 (0.8 stops); soft light (wide lit-to-shadow ramp)
@@ -2369,8 +2267,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#42 00:36.667–00:39.542 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_042](shots/shot_042.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: At night one hand holds an oil lamp while a finger of the other points at a list posted on the wall, one name circled in red; close shot with a slow move.
@@ -2394,8 +2290,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#43 00:39.542–00:40.250 · AI-generated video</summary>
 
-![shot_043](shots/shot_043.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man holds one headphone cup and starts singing as he listens.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.9:1 (0.9 stops); medium-soft
@@ -2416,8 +2310,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#44 00:40.250–00:42.875 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_044](shots/shot_044.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Under a dim oil lamp an aged finger presses on an open old book page bearing four large characters 「文理太浅」 surrounded by small vertical text, slow push-in.
@@ -2443,8 +2335,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#45 00:42.875–00:43.583 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_045](shots/shot_045.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man sings 「全城都看明白」 with a bitter look.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)
@@ -2467,8 +2357,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#46 00:43.583–00:44.792 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_046](shots/shot_046.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A tighter close-up of the same old page, the four large characters 「文理太浅」 dominating the frame, the finger moving below.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -2488,8 +2376,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#47 00:44.792–00:45.417 · AI avatar (talking head)</summary>
-
-![shot_047](shots/shot_047.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man's face fills the frame, frowning as he sings.
@@ -2513,8 +2399,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#48 00:45.417–00:45.667 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_048](shots/shot_048.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man's face fills the frame, frowning as he sings.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); hard light (sharp shadow edge)
@@ -2537,8 +2421,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#49 00:45.667–00:46.958 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_049](shots/shot_049.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Under the examination compound wall on an overcast day, scholars in long robes crowd to read the list; in the foreground a man in a skullcap with a queue stands with his back to the camera, slow push-in.
 - Camera / lighting: full shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 2.4:1 (1.3 stops); soft light (wide lit-to-shadow ramp)
@@ -2557,8 +2439,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#50 00:46.958–00:47.583 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_050](shots/shot_050.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man sings 「进士又考三回」.
@@ -2582,8 +2462,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#51 00:47.583–00:48.208 · AI-generated video</summary>
 
-![shot_051](shots/shot_051.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Under the examination compound wall on an overcast day, scholars in long robes crowd to read the list; in the foreground a man in a skullcap with a queue stands with his back to the camera, slow push-in.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -2603,8 +2481,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#52 00:48.208–00:48.792 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_052](shots/shot_052.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man sings 「三甲垫底那一排」 into a foreground mic.
@@ -2627,8 +2503,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#53 00:48.792–00:50.375 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_053](shots/shot_053.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man sings 「三甲垫底那一排」 into a foreground mic.
@@ -2653,8 +2527,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#54 00:50.375–00:53.458 · AI-generated video + code / editor overlays (subtitles, text labels)</summary>
 
-![shot_054](shots/shot_054.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Outside a city wall under heavy clouds, a bearded commander holding a scroll stands sideways in the left foreground while ranks of spear-carrying Qing troops march behind, slow push-in.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.8:1 (0.9 stops); soft light (wide lit-to-shadow ramp)
@@ -2678,8 +2550,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#55 00:53.458–00:54.208 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_055](shots/shot_055.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man's profile to the mic as he sings 「靖港头一仗就败」.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)
@@ -2701,8 +2571,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#56 00:54.208–00:56.208 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_056](shots/shot_056.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A wooden boat on a night river: a drenched white-bearded old man braced on the deck with both hands as his men haul him out of the water, an oil lamp at the bow, waves churning behind.
@@ -2727,8 +2595,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#57 00:56.208–00:56.917 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_057](shots/shot_057.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man's profile, head lowered as he sings, heavy expression.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)
@@ -2750,8 +2616,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#58 00:56.917–00:58.417 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_058](shots/shot_058.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A night naval battle: silhouetted soldiers fighting with blades on a burning warship, fire and thick smoke behind, flags fluttering.
@@ -2775,8 +2639,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#59 00:58.417–00:58.917 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_059](shots/shot_059.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man sings 「我又被拉回来」 with his mouth wide open, agitated.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.2 stops); soft light (almost no lit / shadow edge)
@@ -2798,8 +2660,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#60 00:58.917–00:59.500 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
-
-![shot_060](shots/shot_060.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man sings 「我又被拉回来」 with his mouth wide open, agitated.
@@ -2823,8 +2683,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#61 00:59.500–00:59.625 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_061](shots/shot_061.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man sings 「我又被拉回来」 with his mouth wide open, agitated.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -2846,8 +2704,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#62 00:59.625–01:02.542 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_062](shots/shot_062.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: In a dim army tent the white-bearded old man writes with a brush, head bowed, campfires in the night outside the tent flap, slow push-in.
@@ -2872,8 +2728,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#63 01:02.542–01:04.667 · AI-generated video + code / editor overlays (subtitles)</summary>
 
-![shot_063](shots/shot_063.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Under a churning stormy sky, silhouetted soldiers swing shovels and hammers digging trenches and building a fort, wooden watchtowers behind, low angle.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (wide lit-to-shadow ramp)
@@ -2896,8 +2750,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#64 01:04.667–01:05.375 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_064](shots/shot_064.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands silent behind the mic, head bowed, not singing.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)
@@ -2918,8 +2770,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#65 01:05.375–01:07.167 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_065](shots/shot_065.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Under a churning stormy sky, silhouetted soldiers swing shovels and hammers digging trenches and building a fort, wooden watchtowers behind, low angle.
@@ -2942,8 +2792,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#66 01:07.167–01:10.000 · AI avatar (talking head) + code / editor overlays (subtitles)</summary>
-
-![shot_066](shots/shot_066.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
@@ -2968,8 +2816,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#67 01:10.000–01:10.542 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_067](shots/shot_067.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.8:1 (0.8 stops); hard light (sharp shadow edge)
@@ -2992,8 +2838,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#68 01:10.542–01:11.792 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_068](shots/shot_068.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)
@@ -3015,8 +2859,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#69 01:11.792–01:14.583 · AI avatar (talking head) + code / editor overlays (subtitles, static graphics)</summary>
-
-![shot_069](shots/shot_069.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
@@ -3043,8 +2885,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#70 01:14.583–01:16.000 · AI avatar (talking head) + code / editor overlays (subtitles, static graphics)</summary>
 
-![shot_070](shots/shot_070.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (wide lit-to-shadow ramp)
@@ -3068,8 +2908,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#71 01:16.000–01:17.292 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_071](shots/shot_071.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (almost no lit / shadow edge)
@@ -3091,8 +2929,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#72 01:17.292–01:20.208 · AI avatar (talking head) + code / editor overlays (subtitles, text labels, static graphics)</summary>
-
-![shot_072](shots/shot_072.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
@@ -3118,8 +2954,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#73 01:20.208–01:21.208 · AI avatar (talking head)</summary>
 
-![shot_073](shots/shot_073.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (almost no lit / shadow edge)
@@ -3141,8 +2975,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#74 01:21.208–01:25.458 · AI avatar (talking head) + code / editor overlays (subtitles)</summary>
-
-![shot_074](shots/shot_074.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: in headphones the old man sings the chorus into the mic: 「打脱牙和血吞」「京城骂完长沙骂」「长沙骂完江西骂」「岳州败靖港败湖口败」「一口一口和血吞」, with shot size and angle rotating across the cuts.
@@ -3167,8 +2999,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#75 01:25.458–01:27.125 · AI-generated video</summary>
 
-![shot_075](shots/shot_075.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: The curved gunwale of an old black wooden boat cuts diagonally across the frame, two oars and a coil of rope inside, grey mist and slanted light stripes behind, slow move.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left (side light); lighting ratio about 5.1:1 (2.4 stops); soft light (wide lit-to-shadow ramp)
@@ -3190,8 +3020,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#76 01:27.125–01:28.333 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_076](shots/shot_076.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up of dark water in black and white tones, fine ripples rolling continuously, a curved horizon in the distance, a gloomy sky casting slanted light.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame left, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); soft light (wide lit-to-shadow ramp)
@@ -3211,8 +3039,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#77 01:28.333–01:28.583 · AI-generated video</summary>
-
-![shot_077](shots/shot_077.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands at the mic, crane badge on his chest, held on screen for a moment.
@@ -3237,8 +3063,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#78 01:28.583–01:30.750 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_078](shots/shot_078.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: In a dim room the white-bearded old man in official robes covers his right eye with his right hand, tired and aged, slow push-in.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); medium-soft
@@ -3259,8 +3083,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#79 01:30.750–01:31.417 · AI avatar (talking head)</summary>
-
-![shot_079](shots/shot_079.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man faces the lens and sings, heavy expression.
@@ -3283,8 +3105,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#80 01:31.417–01:33.333 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_080](shots/shot_080.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: The white-bearded old man presses and rubs his temple and eyes with eyes closed, dizzy and in pain, slow push-in.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 1.7:1 (0.8 stops); medium-soft
@@ -3306,8 +3126,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#81 01:33.333–01:34.000 · AI-generated video</summary>
 
-![shot_081](shots/shot_081.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Extreme close-up of the old man's face, a realistic portrait without headphones, staring heavily into the lens, slow push-in.
 - Camera / lighting: extreme close-up; moving camera (gimbal / handheld pan); three-quarter key + fill (standard set-up); key light frame right, three-quarter front; lighting ratio about 1.7:1 (0.7 stops); soft light (wide lit-to-shadow ramp)
@@ -3328,8 +3146,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#82 01:34.000–01:39.208 · AI-generated video + code / editor overlays (subtitles)</summary>
-
-![shot_082](shots/shot_082.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: At a long Qing negotiation table, a white-bearded official in a court hat and first-rank robe stares ahead heavily, several Westerners seen from behind in the foreground, documents on the table, cool side light, slow push-in.
@@ -3354,8 +3170,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#83 01:39.208–01:40.333 · AI avatar (talking head)</summary>
 
-![shot_083](shots/shot_083.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close-up: the old man faces the lens lip-syncing, brows knitted.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); soft light (wide lit-to-shadow ramp)
@@ -3376,8 +3190,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#84 01:40.333–01:41.333 · AI-generated video + code / editor overlays (text labels, static graphics)</summary>
-
-![shot_084](shots/shot_084.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man holds one headphone cup, head tilted as he listens, singing 「湖广会馆挂我的匾」.
@@ -3401,8 +3213,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#85 01:41.333–01:43.125 · AI-generated video + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_085](shots/shot_085.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man holds one headphone cup, head tilted as he listens, singing 「湖广会馆挂我的匾」.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.4 stops); soft light (wide lit-to-shadow ramp)
@@ -3425,8 +3235,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#86 01:43.125–01:46.125 · AI-generated video + code / editor overlays (subtitles)</summary>
 
-![shot_086](shots/shot_086.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: At night outside a guild hall, villagers with torches smash a plaque with gold characters to the ground and it bursts into flames.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.6:1 (0.7 stops); medium-soft
@@ -3448,8 +3256,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#87 01:46.125–01:47.417 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_087](shots/shot_087.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man squints and frowns in pain, one hand on the headphones, singing 「外惭清议」.
@@ -3474,8 +3280,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#88 01:47.417–01:47.917 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_088](shots/shot_088.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man squints and frowns in pain, one hand on the headphones, singing 「外惭清议」.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); soft light (wide lit-to-shadow ramp)
@@ -3497,8 +3301,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#89 01:47.917–01:49.042 · AI-generated video</summary>
 
-![shot_089](shots/shot_089.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands at the mic, crane badge on his chest, held on screen for a moment.
 - Camera / lighting: medium close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.4:1 (1.3 stops); soft light (wide lit-to-shadow ramp)
@@ -3518,8 +3320,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#90 01:49.042–01:51.667 · AI avatar (talking head) + code / editor overlays (subtitles, static graphics)</summary>
-
-![shot_090](shots/shot_090.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: crane badge on his chest, the old man sings 「内疚神明」「打脱牙和血吞」 into the mic, then lowers his head.
@@ -3545,8 +3345,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#91 01:51.667–01:52.958 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
 
-![shot_091](shots/shot_091.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: crane badge on his chest, the old man sings 「内疚神明」「打脱牙和血吞」 into the mic, then lowers his head.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 2.2:1 (1.1 stops); soft light (wide lit-to-shadow ramp)
@@ -3569,8 +3367,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#92 01:52.958–01:55.708 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_092](shots/shot_092.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: crane badge on his chest, the old man sings 「内疚神明」「打脱牙和血吞」 into the mic, then lowers his head.
@@ -3596,8 +3392,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#93 01:55.708–01:59.208 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_093](shots/shot_093.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: A few charred, carbonised pieces of wooden board on a grey table, wisps of white smoke rising, grey haze behind.
 - [AI assistant review] The white smoke above the charred wood keeps drifting and changing shape, moving relative to the wood: not a still image being moved
@@ -3614,8 +3408,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#94 01:59.208–02:01.583 · still image + pan/zoom (AI-generated image)</summary>
-
-![shot_094](shots/shot_094.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: The curved gunwale of an old black wooden boat cuts diagonally across the frame, two oars and a coil of rope inside, grey mist and slanted light stripes behind, slow move.
@@ -3634,8 +3426,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#95 02:01.583–02:02.292 · still image + pan/zoom (AI-generated image)</summary>
-
-![shot_095](shots/shot_095.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio side medium shot: the old man stands at a mic stand, one hand on his headphones, head down, listening.
@@ -3656,8 +3446,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#96 02:02.292–02:04.208 · still image + pan/zoom (AI-generated image) + code / editor overlays (text labels)</summary>
 
-![shot_096](shots/shot_096.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: On a misty riverbank the white-bearded old man stands in the left foreground gazing out, a paddle steamer belching black smoke on the river far away, cool blue-grey tone.
 - Text track (text/bottom): 黄号下了水
@@ -3677,8 +3465,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#97 02:04.208–02:04.833 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_097](shots/shot_097.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio profile close-up: the old man faces frame right singing 「黄鹄号下了水」.
@@ -3702,8 +3488,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#98 02:04.833–02:05.458 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_098](shots/shot_098.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: On a misty riverbank the white-bearded old man stands in the left foreground gazing out, a paddle steamer belching black smoke on the river far away, cool blue-grey tone.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan)
@@ -3724,8 +3508,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#99 02:05.458–02:07.083 · AI avatar (talking head)</summary>
-
-![shot_099](shots/shot_099.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio profile close-up: the old man faces frame right singing 「黄鹄号下了水」.
@@ -3748,8 +3530,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#100 02:07.083–02:09.208 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_100](shots/shot_100.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: An open memorial document full of small characters on a dark desk, an aged hand resting on it, a lion-knob seal and red ink paste beside it, slow push-in.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); night / low-light ambient, no dedicated fill; key light frame left (side light); lighting ratio about 4.0:1 (2.0 stops); soft light (wide lit-to-shadow ramp)
@@ -3770,8 +3550,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#101 02:09.208–02:10.125 · AI-generated video + code / editor overlays (static graphics)</summary>
-
-![shot_101](shots/shot_101.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: the old man stands three-quarter on before the pop filter, silently looking off to the right.
@@ -3794,8 +3572,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#102 02:10.125–02:10.958 · AI-generated video</summary>
 
-![shot_102](shots/shot_102.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: the old man stands three-quarter on before the pop filter, silently looking off to the right.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -3817,8 +3593,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#103 02:10.958–02:11.625 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_103](shots/shot_103.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands at the mic, opening one hand in a gesture as he sings 「船开那天我没等到」.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)
@@ -3839,8 +3613,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#104 02:11.625–02:12.583 · AI-generated video + code / editor overlays (text labels, static graphics)</summary>
-
-![shot_104](shots/shot_104.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio medium shot: the old man stands at the mic, opening one hand in a gesture as he sings 「船开那天我没等到」.
@@ -3864,8 +3636,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#105 02:12.583–02:14.000 · AI avatar (talking head)</summary>
 
-![shot_105](shots/shot_105.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: three-quarter on to the mic, the old man sings 「通籍三十年官至极品」「学业一无所成」 in a calm voice.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.4:1 (0.4 stops); hard light (sharp shadow edge)
@@ -3887,8 +3657,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#106 02:14.000–02:17.250 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_106](shots/shot_106.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: three-quarter on to the mic, the old man sings 「通籍三十年官至极品」「学业一无所成」 in a calm voice.
@@ -3914,8 +3682,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#107 02:17.250–02:18.875 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_107](shots/shot_107.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: three-quarter on to the mic, the old man sings 「通籍三十年官至极品」「学业一无所成」 in a calm voice.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.6 stops); medium-soft
@@ -3938,8 +3704,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#108 02:18.875–02:22.333 · AI avatar (talking head) + code / editor overlays (text labels)</summary>
-
-![shot_108](shots/shot_108.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: three-quarter on to the mic, the old man sings 「通籍三十年官至极品」「学业一无所成」 in a calm voice.
@@ -3964,8 +3728,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#109 02:22.333–02:23.042 · AI avatar (talking head) + code / editor overlays (text labels, static graphics)</summary>
 
-![shot_109](shots/shot_109.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: three-quarter on to the mic, the old man sings 「通籍三十年官至极品」「学业一无所成」 in a calm voice.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.3:1 (0.3 stops); soft light (almost no lit / shadow edge)
@@ -3988,8 +3750,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#110 02:23.042–02:24.000 · AI-generated video + code / editor overlays (static graphics)</summary>
 
-![shot_110](shots/shot_110.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: the old man three-quarter on, head bowed, not singing.
 - Camera / lighting: close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frame right, three-quarter front; lighting ratio about 1.5:1 (0.5 stops); medium-soft
@@ -4010,8 +3770,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#111 02:24.000–02:25.833 · AI-generated video + code / editor overlays (text labels)</summary>
-
-![shot_111](shots/shot_111.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio full shot: the old man in a colourful crane-badge robe stands head bowed before a vintage mic, singing 「德行一无可许」.
@@ -4034,8 +3792,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#112 02:25.833–02:28.042 · AI avatar (talking head) + code / editor overlays (subtitles, text labels)</summary>
-
-![shot_112](shots/shot_112.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio close shot: head bowed, the old man says 「德行一无可许」, then softly 「这条，过了。」
@@ -4061,8 +3817,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#113 02:28.042–02:29.167 · AI-generated video + code / editor overlays (text labels)</summary>
 
-![shot_113](shots/shot_113.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man looks down, then raises his eyes to the lens and says nothing more.
 - Camera / lighting: extreme close-up; eye level; tripod / mount; night / low-light ambient, no dedicated fill; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -4085,8 +3839,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#114 02:29.167–02:32.000 · AI-generated video</summary>
-
-![shot_114](shots/shot_114.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Studio extreme close-up: the old man looks down, then raises his eyes to the lens and says nothing more.
@@ -4111,8 +3863,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#115 02:32.000–02:35.000 · AI-generated video</summary>
 
-![shot_115](shots/shot_115.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: An empty misty grey void; on the distant horizon a tiny dark wooden boat (or plank) with a long shadow drifts slowly from left to right, lots of empty space.
 - Camera / lighting: medium close-up; soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); medium-soft
@@ -4133,8 +3883,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#116 02:35.000–02:38.125 · still image + pan/zoom (AI-generated image)</summary>
 
-![shot_116](shots/shot_116.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: An empty misty grey void; on the distant horizon a tiny dark wooden boat (or plank) with a long shadow drifts slowly from left to right, lots of empty space.
 - [AI assistant review] The small object far away and its shadow move from left to right between frames while the background stays still: motion inside the picture
@@ -4152,8 +3900,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#117 02:38.125–02:40.375 · AI-generated video + code / editor overlays (static graphics)</summary>
-
-![shot_117](shots/shot_117.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close-up of dark water in black and white tones, fine ripples rolling continuously, a curved horizon in the distance, a gloomy sky casting slanted light.
@@ -4175,8 +3921,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#118 02:40.375–02:44.958 · AI-generated video</summary>
-
-![shot_118](shots/shot_118.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: A string of dark prayer beads snakes in an S across a grey table; the camera glides along it past a bead with gold cracks and a pale green bead.

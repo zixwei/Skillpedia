@@ -16,7 +16,7 @@ Your AI research + engineering brain trust **and decision-making partner**. 59 n
 > - **Phase 2:** 10 priority additions from the [EXPANSION.md](EXPANSION.md) gap analysis (roster grew to 59).
 > - **Phase 3:** 22 slash commands installed at `~/.claude/commands/superintelligenceTeam*.md` — orchestrator-first action surface plus explicit-override identity surface. See [Slash Commands](#slash-commands) section below.
 
-This file is the user-facing entry point for the team. The machine source of truth is [`registry.json`](registry.json), regenerated from persona frontmatter by `python3 superintelligenceTeam/scripts/build_registry.py`.
+This file is the user-facing entry point for the team. The machine source of truth is `registry.json`, regenerated from persona frontmatter by `python3 superintelligenceTeam/scripts/build_registry.py`.
 
 ## What this team is for
 

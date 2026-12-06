@@ -163,7 +163,7 @@ distributed backend qualification must use the actual target stack.
 Start by identifying source commit or distribution version, wheel backend tag,
 Python/OS, device and driver/runtime, workload shapes/dtypes/layouts, grad mode,
 state/seed and the smallest failing example. Run the bundled
-[environment inspector](scripts/inspect_environment.py) in the chosen environment:
+environment inspector in the chosen environment:
 
 ```bash
 python <SKILL_DIR>/scripts/inspect_environment.py
@@ -189,7 +189,7 @@ spans from tree inventory. [Script disposition](references/source-script-map.md)
 explains bundled helpers and excluded source tooling.
 
 Existing owners remain authoritative for their focused procedures:
-[host memory management](../../../platforms/host/host-memory-management/SKILL.md)
+host memory management
 and [DCP async save performance](../dcp-async-save-performance/SKILL.md).
 Their source revisions and evidence stay independent; following a link does not
 update their pins or qualify the current PyTorch snapshot.

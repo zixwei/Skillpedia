@@ -14,7 +14,7 @@ metadata:
 <!-- disableFinding(LINE_OVER_80) -->
 <!-- disableFinding(HEADING_FUNCTION) -->
 
-# Collision-Aware Motion Planning ([`motion_planner.py`](scripts/motion_planner.py))
+# Collision-Aware Motion Planning (`motion_planner.py`)
 
 Import `import motion_planner as mp` (prepending `<skill_dir>/scripts` to `sys.path` if needed).
 > **CRITICAL — Never `cat`, `head`, or `tail` `motion_planner.py` or raw robot XMLs!** Check `README.md`/runtime specs for transport, action layout, `control_dt_s`, and camera intrinsics, write workspace `.py` scripts or `python3 - << 'EOF'` (avoid `/tmp` scripts or inline `python3 -c` quoting errors), and call `mjcf_path = mp.resolve_mjcf_path()`, `print(mp.describe_robot(mjcf_path)["summary_text"])`, and `planner.gripper_frame_info(gripper_cmd)` upfront for joints/limits, TCP axes (`approach_axis_ee`, `closing_axis_ee`, `slim_axis_ee`), jaw widths, and `asymmetric_protrusions`.

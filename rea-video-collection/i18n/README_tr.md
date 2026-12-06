@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 Her videoyu tersine mühendislikle çöz.
 
 Çekim çekim: gerçekten mi çekildi, yapay zekâyla mı üretildi, yoksa kodla mı yapıldı; ve nasıl yeniden yapılır.
@@ -25,8 +20,6 @@ Her çözümleme, ajanların katman katman okuduğu açık bir format olan **[VI
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *rea-video'yu daha çok kişinin bulmasına yardım et: bu repoya bir yıldız ver!*
-
-<img src="../docs/cases/demo.gif" width="440" alt="Solda: telefonla çekilmiş orijinal TikTok videosu; sağda: başka bir ürünle yapılmış yapay zekâ versiyonu">
 
 Solda telefonla çekilmiş bir TikTok reklamı var. Sağda başka bir ürünle yapılmış yapay zekâ versiyonu. rea-video'nun kararı: soldaki tamamen gerçek çekim, tek mekân ve iki kamera konumu; sağdaki tamamen yapay zekâ, 3 üretimde 8 çekim.
 
@@ -78,38 +71,33 @@ Görüntülerin nasıl yapıldığının yanı sıra her çözümleme şunları 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>Karma klip</b> · 19 sn · 10 çekim<br>
 Konuşan yapay zekâ karakterler + kodla yapılmış arayüz + 8 sn gerçek ekran kaydı. 5 diyalog çekimi arayüz bölümleriyle bölünüyor ama aynı mekânı paylaşıyor, bu yüzden tek bir üretim hepsini kapsıyor.<br>
-<a href="../docs/cases/videos/dual_role.mp4">Video</a> · <a href="../docs/cases/dual_role/report_en.md">Rapor</a>
+<a href="../docs/cases/dual_role/report_en.md">Rapor</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D anlatım videosu</b> · 67 sn · 21 çekim<br>
 Tamamı 3D, yapay zekâ seslendirmesi. 10 video üretimiyle yapabilir ya da bir LLM'e Blender / Three.js kodu yazdırabilirsin.<br>
-<a href="../docs/cases/videos/salted_egg.mp4">Video</a> · <a href="../docs/cases/salted_egg/report_en.md">Rapor</a>
+<a href="../docs/cases/salted_egg/report_en.md">Rapor</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>Ürün tanıtımı</b> · 70 sn · 12 çekim<br>
 %83 kodla yapılmış hareketli grafik, %12 ekran kaydı. Video modeline gerek yok; tek bir Remotion projesi yeter.<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">Video</a> · <a href="../docs/cases/v10/report_en.md">Rapor</a>
+<a href="../docs/cases/v10/report_en.md">Rapor</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>Yapay zekâ müzik videosu</b> · 165 sn · 86 çekim<br>
 Şarkının yapay zekâyla üretildiğini doğru tespit ediyor (Suno ile yapılmış). Görme modeli bazı çekimlere "gerçek çekim dram" dedi; ajan bir parşömendeki sahte Çince karakterleri fark etti ve onları yapay zekâ olarak işaretledi.<br>
-<a href="../docs/cases/videos/qing_mv.mp4">Video</a> · <a href="../docs/cases/qing_mv/report_en.md">Rapor</a>
+<a href="../docs/cases/qing_mv/report_en.md">Rapor</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>Gerçek çekim kutu açılışı</b> · 72 sn · 29 çekim<br>
 Tamamı gerçek çekim: tepeden bakan bir telefon düzeneği, tek bir halı, tek kamera konumu, dış ses yok, ortam sesi artı kütüphane fon müziği. Platformun yeniden kodlamasından sonra çevrimdışı araçlar videonun %35'ine yapay zekâ dedi; ajanın incelemesinden sonra %97 gerçek çekim çıktı.<br>
-<a href="../docs/cases/videos/unboxing.mp4">Video</a> · <a href="../docs/cases/unboxing/report_en.md">Rapor</a>
+<a href="../docs/cases/unboxing/report_en.md">Rapor</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ Her GIF dört versiyonu senkronize oynatır: orijinal, OiiOii'nin yeniden yapım
 <tr><td>
 <b>Tepeden kıyafet değişimi</b> · 12 sn<br>
 Aynı değişiklik: kadın → erkek, üç kıyafet → uyumlu erkek kıyafetleri. Öğe değişikliği: Çin tarzı bir çalışma odasında üç tarihî Hanfu kıyafeti giyen bir kız; kumanda yuvarlak bir yelpazeye dönüşüyor.<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">HD karşılaştırma videosu (sesli)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">aynı andaki kareler</a>
 </td></tr>
 <tr><td>
 <b>Kâğıt işi / suluboya animasyon</b> · 30 sn<br>
 Aynı değişiklik: başrolde yeni bir kil kız. Öğe değişikliği: bir tilki; orman → mercan resifi, bulutlar → yıldızlı gökyüzü, gün batımı → kutup ışıkları.<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">HD karşılaştırma videosu (sesli)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">aynı andaki kareler</a>
 </td></tr>
 <tr><td>
 <b>Elde ürün videosu</b> · 21 sn · 11 çekim<br>
 Aynı değişiklik: özgün yeni bir ürün, İngilizce çıkartma → Çince altyazı. Öğe değişikliği: pembe ürün, mutfak → kamp masası, yeni malzemeler.<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">HD karşılaştırma videosu (sesli)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">aynı andaki kareler</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ Yeniden yapımı barındırılan bir yapay zekâ video editörü olan [ChatCut](
 rea-video ücretsiz ve açık kaynaktır. Sponsorlar bakımının sürmesine yardım ediyor.
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b>, Claude Code ve Codex için çekimleri üreten, onları bir zaman çizelgesinde kurgulayan ve bitmiş videoyu dışa aktaran bir yapay zekâ video editörüdür.<br>
 <a href="https://chatcut.io/r/github-e4rd">ChatCut'ı ücretsiz dene</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ Orijinal dosyalarda genellikle araçlar tek başına yeter. Platformlardan indir
 Gerçek materyal tespiti %97–99; elle etiketlenmiş dokuz klipte çekim sınırları %95 duyarlılık (recall) ve %94 kesinliğe (precision) ulaşıyor. Sayılar ve nasıl tekrarlanacakları: [eval/RESULTS.md](../eval/RESULTS.md).
 
 ## Nasıl çalışır
-
-![rea-video iş akışı](../docs/flow/rea-flow_tr.svg)
 
 1. Ayır: videoyu çekimlere böl ve sesi konuşma, müzik ve efektler olarak ayır.
 2. Kanıt topla: ölç (kare temposu, sensör gürültüsü, görüntünün tamamının tek bir düz düzlem gibi hareket edip etmediği, meta verideki AIGC etiketleri), bak (eller, yazılar, fizik) ve dinle (BPM, ton, şarkı mı konuşma mı).

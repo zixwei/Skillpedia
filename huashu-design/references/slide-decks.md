@@ -254,7 +254,6 @@ moxt philosophy 页第一版用 2×2 = 4 段 + 底部 3 信条 = 7 块内容，�
 <meta charset="UTF-8">
 <title>P05 · Chapter Title</title>
 <link href="https://fonts.googleapis.com/css2?family=..." rel="stylesheet">
-<link rel="stylesheet" href="../shared/tokens.css">
 <style>
   /* 这一页独有的样式。用任何 class 名都不会污染别的页。*/
   body { padding: 120px; }
@@ -342,7 +341,7 @@ Playwright 截图也是直接 `goto(file://.../slides/05-personas.html)`，不�
 
 ### 基本用法
 
-1. 从 `assets/deck_stage.js` 读取内容，嵌入 HTML 的 `<script>`（或 `<script src="deck_stage.js">`）
+1. 从 `assets/deck_stage.js` 读取内容，嵌入 HTML 的 `<script>`（或 `<script>`）
 2. 在 body 里用 `<deck-stage>` 包 slide
 3. 🛑 **script 标签必须放在 `</deck-stage>` 之后**（见下方硬约束）
 
@@ -359,27 +358,23 @@ Playwright 截图也是直接 `goto(file://.../slides/05-personas.html)`，不�
   </deck-stage>
 
   <!-- ✅ 正确：script 在 deck-stage 之后 -->
-  <script src="deck_stage.js"></script>
 
 </body>
 ```
 
 ### 🛑 Script 位置硬约束（2026-04-20 真实踩坑）
 
-**不能把 `<script src="deck_stage.js">` 放在 `<head>` 里。** 即使它在 `<head>` 里能定义 `customElements`，parser 在解析到 `<deck-stage>` 开始标签时就会触发 `connectedCallback`——此时子 `<section>` 还没被 parse，`_collectSlides()` 拿到空数组，counter 显示 `1 / 0`，所有页同时叠加渲染。
+**不能把 `<script>` 放在 `<head>` 里。** 即使它在 `<head>` 里能定义 `customElements`，parser 在解析到 `<deck-stage>` 开始标签时就会触发 `connectedCallback`——此时子 `<section>` 还没被 parse，`_collectSlides()` 拿到空数组，counter 显示 `1 / 0`，所有页同时叠加渲染。
 
 **三条合规写法**（任选其一）：
 
 ```html
 <!-- ✅ 最推荐：script 在 </deck-stage> 之后 -->
 </deck-stage>
-<script src="deck_stage.js"></script>
 
 <!-- ✅ 也可：script 在 head 但加 defer -->
-<head><script src="deck_stage.js" defer></script></head>
 
 <!-- ✅ 也可：module 脚本天然 defer -->
-<head><script src="deck_stage.js" type="module"></script></head>
 ```
 
 `deck_stage.js` 本身已内置 `DOMContentLoaded` 延迟收集防御，即使 script 放 head 也不会彻底炸掉——但 `defer` 或放 body 底部仍然是更干净的做法，避免依赖防御分支。

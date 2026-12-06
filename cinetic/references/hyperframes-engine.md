@@ -95,7 +95,7 @@ A single-file film works (the starter is one), but lint then warns `nested_struc
 
 ```html
 <!-- index.html: a thin host. motion.js, timeline.js and GSAP load once in its <head>. -->
-<div id="act2" data-composition-id="act2" data-composition-src="compositions/act2.html"
+<div id="act2" data-composition-id="act2" data-composition-
      data-start="4" data-duration="6" data-track-index="1" data-width="1920" data-height="1080"></div>
 <script>window.__timelines["main"] = gsap.timeline({ paused: true });</script>
 ```
@@ -130,7 +130,7 @@ A single-file film works (the starter is one), but lint then warns `nested_struc
 - **The host's `data-duration` is the visible window.** A shorter inner timeline holds its last frame; a slot that ends before the film blanks (`subcomposition_blanks_before_host`).
 - **Never add an act's timeline to the host timeline.** The runtime nests them; doing it yourself double-seeks.
 - **An act cannot reach host elements.** Anything that crosses acts (the story device, the camera) lives on the host timeline at global time, which is how a device survives every cut without blinking.
-- **Paths resolve from the project root**, so `url("fonts/…")` and `src="assets/…"` work unchanged inside acts.
+- **Paths resolve from the project root**, so `url("fonts/…")` and `` work unchanged inside acts.
 
 ## 6. Fonts
 

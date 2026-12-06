@@ -59,7 +59,7 @@ commands and separate import/device observations.
 1. Separate the released package matrix from the source branch's build lines.
 2. Establish driver, CANN and environment setup before package import.
 3. Install matching PyTorch and TorchNPU package lines in a private environment.
-4. Run [the bundled probe](../../scripts/inspect_environment.py) without device
+4. Run the bundled probe without device
    execution, then use `--device` only on an authorized NPU host.
 5. Record actual versions and all blocked checks; route missing backend
    registration to [dispatch](../privateuse1-and-dispatch/SKILL.md).

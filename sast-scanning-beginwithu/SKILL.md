@@ -414,6 +414,6 @@ exit 0
 
 ## Related Skills
 
-- [dast-scanning](../dast-scanning/) - Dynamic testing
-- [dependency-scanning](../dependency-scanning/) - Dependency vulnerabilities
-- [github-actions](../../../devops/ci-cd/github-actions/) - CI integration
+- dast-scanning - Dynamic testing
+- dependency-scanning - Dependency vulnerabilities
+- github-actions - CI integration

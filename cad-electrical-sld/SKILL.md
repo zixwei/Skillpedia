@@ -12,7 +12,7 @@ single-line diagrams from voltage levels, busbar schemes, and bay schedules from
 ## Workflow (CWD-Independent Global CLI & MCP)
 
 1. **Prepare or Edit Bay Schedule JSON**:
-   - Start from [electrical_sld_spec.json](../../examples/electrical_sld_spec.json) (supports `single` 单母线, `sectionalized` 单母分段, `double` 双母线, `inner_bridge` 内桥接线, `outer_bridge` 外桥接线, and `one_and_half` 3/2断路器接线; omitting `--spec` uses the built-in 110kV/35kV dual-transformer template).
+   - Start from electrical_sld_spec.json (supports `single` 单母线, `sectionalized` 单母分段, `double` 双母线, `inner_bridge` 内桥接线, `outer_bridge` 外桥接线, and `one_and_half` 3/2断路器接线; omitting `--spec` uses the built-in 110kV/35kV dual-transformer template).
 2. **Generate Multi-Format SLD (`DXF` + `SVG` + `PDF` + `PNG` + Process Journal)**:
    - CLI: `cad-skill generate-sld --spec <electrical_sld_spec.json> --out output/sld --stem main_sld`
    - MCP: `cad_generate_electrical_sld`
@@ -30,4 +30,4 @@ single-line diagrams from voltage levels, busbar schemes, and bay schedules from
 
 > Flat install (`.agents/skills/` or `~/.agents/skills/`): run `python scripts/sync_agent_skills.py --dest .agents/skills` (or `--global`) so `../../references/` & `../../examples/` rewrite to `../cad-operations/...`, or read packaged copies under `cad_skill_core/web_assets/docs_bundle/`.
 
-- [Electrical Main SLD Guide](../../references/electrical-main-sld.md)
+- Electrical Main SLD Guide

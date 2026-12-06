@@ -68,7 +68,7 @@ some event queries are illegal while capturing.
    until the transfer completes. Avoid returning device tensors from loader
    workers. Use the host-memory owner for residency/NUMA pressure decisions.
 
-The bundled [CUDA lifetime diagnostic](../scripts/cuda_lifetimes.py) has
+The bundled CUDA lifetime diagnostic has
 `--mode streams` and `--mode graph`. It exits with a backend-block status when
 CUDA is absent; it never silently changes to CPU. Execute only in a selected
 CUDA environment. It allocates tiny tensors, not a model or benchmark dataset.

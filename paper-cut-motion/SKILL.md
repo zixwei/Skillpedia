@@ -70,7 +70,7 @@ Renders differ each time. Offer 2 variants if budget allows; a set of variants i
 
 ## Reference
 
-A finished example: [lighthouse-assembly-reference.mp4](examples/lighthouse-assembly-reference.mp4). A ten second paper scene builds back to front: sky and torn clouds, the sun, distant hills, layered sea, waves, the cliff, birds, and the lighthouse last, each piece sliding in with a hard paper shadow, under real paper foley. It was drawn in code as one editable HyperFrames layer, so it costs no credits. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second.
+A finished example: lighthouse-assembly-reference.mp4. A ten second paper scene builds back to front: sky and torn clouds, the sun, distant hills, layered sea, waves, the cliff, birds, and the lighthouse last, each piece sliding in with a hard paper shadow, under real paper foley. It was drawn in code as one editable HyperFrames layer, so it costs no credits. The contact sheet shows one frame per second.
 
 ---
 

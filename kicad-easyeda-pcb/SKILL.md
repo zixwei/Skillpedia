@@ -24,12 +24,12 @@ metadata:
 
 | 阶段 | 参考与可复制模板 | 进入下一阶段前的结果 |
 | --- | --- | --- |
-| 需求与规则 | [规则和来源](references/rules-and-sources.md)、[设计约定](templates/design-contract.md)、[规则表](templates/rule-profile.md) | 功能、机械、负载、工艺、审图节点和停止标准明确；未知项有状态 |
-| 原理图与布局 | [设计与布局](references/design-and-layout.md) | 原理图可读且逐脚/供电/封装核对；布局展示接口朝向、高度、关键通道和回流 |
-| 逐网布线与铜 | [布线与铜](references/routing-and-copper.md)、[逐网检查](templates/route-review.md) | 代表性路线先检查，随后按网完成；实际铜、跨层影响、转角和间距符合约定 |
-| 迁移与原生修复 | [迁移与原生编辑](references/migration-and-native.md)、[迁移检查](templates/migration-check.md) | 源/目标规则与实际图元对照，原生保存和制造输出验证，差异逐项有解释 |
-| 制造与装配 | [制造与装配](references/manufacturing-and-assembly.md)、[交付检查](templates/release-check.md) | 当前版本的ERC/DRC、连通、封装针脚、装配、制造文件与平台预览分别留证 |
-| 协作、交接、复盘 | [协作与证据](references/collaboration-and-evidence.md)、[工具排障](references/tool-troubleshooting.md)、[交接](templates/handoff.md) | 当前版、已采用、失败撤销、仅计划、待验证及停止边界清楚 |
+| 需求与规则 | 规则和来源、设计约定、规则表 | 功能、机械、负载、工艺、审图节点和停止标准明确；未知项有状态 |
+| 原理图与布局 | 设计与布局 | 原理图可读且逐脚/供电/封装核对；布局展示接口朝向、高度、关键通道和回流 |
+| 逐网布线与铜 | 布线与铜、逐网检查 | 代表性路线先检查，随后按网完成；实际铜、跨层影响、转角和间距符合约定 |
+| 迁移与原生修复 | 迁移与原生编辑、迁移检查 | 源/目标规则与实际图元对照，原生保存和制造输出验证，差异逐项有解释 |
+| 制造与装配 | 制造与装配、交付检查 | 当前版本的ERC/DRC、连通、封装针脚、装配、制造文件与平台预览分别留证 |
+| 协作、交接、复盘 | 协作与证据、工具排障、交接 | 当前版、已采用、失败撤销、仅计划、待验证及停止边界清楚 |
 
 ## 不能只靠“检查通过”的事项
 
@@ -53,7 +53,7 @@ metadata:
 
 ## 可用助手
 
-[inspect_epro2.py](scripts/inspect_epro2.py)用Python标准库只读盘点嘉立创专业版 `.epro2` 导出，可比较图元内容摘要。它不判断网络正确、铜已连通或贴装朝向，不修改源文件，不连接账户。
+inspect_epro2.py用Python标准库只读盘点嘉立创专业版 `.epro2` 导出，可比较图元内容摘要。它不判断网络正确、铜已连通或贴装朝向，不修改源文件，不连接账户。
 
 ```sh
 python scripts/inspect_epro2.py board.epro2 --output work/native-before.json

@@ -611,4 +611,4 @@ chmod +x /Users/openclaw/rotate-logs.sh
 
 - [ollama-stack](../ollama-stack/) - Local model serving patterns
 - [mac-mini-llm-lab](../mac-mini-llm-lab/) - Mac mini reliability and security baseline
-- [startup-it-troubleshooting](../../it/startup-it-troubleshooting/) - Small-team operational triage
+- startup-it-troubleshooting - Small-team operational triage

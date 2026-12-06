@@ -152,7 +152,7 @@ Inherits all from `adversarial-reviewer`. Plus:
 ## Cross-References
 
 - **Extends:** [`engineering-team/adversarial-reviewer`](../adversarial-reviewer/SKILL.md) — abstract-role adversarial review (simpler, faster, no grounding needed)
-- **Related:** [`engineering-team/code-reviewer`](../alirezarezvani-code-reviewer/SKILL.md), [`engineering-team/senior-security`](../senior-security/SKILL.md)
+- **Related:** [`engineering-team/code-reviewer`](../alirezarezvani-code-reviewer/SKILL.md), `engineering-team/senior-security`
 - **Sibling discipline:** the `andreessen` plugin — the confidence-level / never-fabricate-a-citation pattern this skill adopts
 - **Sources & confidence per persona:** [`references/persona_principles.md`](references/persona_principles.md)
 - **Theory:** Edward de Bono, *Six Thinking Hats* (1985); Daniel Kahneman, *Thinking, Fast and Slow* (2011) — System-2 forcing via role switching

@@ -21,7 +21,7 @@ The price is that the first time you have to write the CSS yourself, which is sl
 
 ## Usage
 
-Once installed (see the [root README](../../README.en.md#installation)), just tell Claude Code:
+Once installed (see the root README), just tell Claude Code:
 
 > Make me an explainer video about XXX
 

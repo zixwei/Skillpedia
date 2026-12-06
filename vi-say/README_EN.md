@@ -16,8 +16,7 @@ For complete videos, search for the creator account **ABCD伐木雷** on social 
 
 | Pet-system walkthrough | Handy tool introduction |
 |:---:|:---:|
-| <img src="docs/examples/pet-system/poster-3x4.png" alt="Pet-system walkthrough poster: Claude Code connects to GPT, an impeccable case study" width="320"> | <img src="docs/examples/handy/poster-3x4.png" alt="Handy introduction poster: write by speaking" width="320"> |
-| [3:4 original](docs/examples/pet-system/poster-3x4.png) · [4:3 original](docs/examples/pet-system/poster-4x3.png) · [Wide original](docs/examples/pet-system/poster-wide.png) | [3:4 original](docs/examples/handy/poster-3x4.png) · [4:3 original](docs/examples/handy/poster-4x3.png) · [Wide original](docs/examples/handy/poster-wide.png) |
+| 3:4 original · 4:3 original · Wide original | 3:4 original · 4:3 original · Wide original |
 
 ## Install and use
 

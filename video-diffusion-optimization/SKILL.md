@@ -51,7 +51,7 @@ Own the performance objective through implementation and final verification. Do 
 
 This skeleton is backend-agnostic. Operator names, memory layouts, and profiler references are backend-specific. The `ascend-video-diffusion-optimization` skill under `systems/platforms/ascend/` specializes this skeleton with Ascend annotations (`TransData`, `FRACTAL_NZ`, `CANN`) and first-hand field notes; re-derive those per backend before following the candidate-selection sections below.
 
-Verify every stage against the packaged [benchmark design](../../measurement/inference-benchmark-design/SKILL.md) and [evidence discipline](../../../workflows/governance/rsi-evidence/SKILL.md). A microbenchmark or operator parity check is not end-to-end evidence.
+Verify every stage against the packaged [benchmark design](../inference-benchmark-design/SKILL.md) and [evidence discipline](../rsi-evidence/SKILL.md). A microbenchmark or operator parity check is not end-to-end evidence.
 
 ## 1. Freeze The Goal Contract
 

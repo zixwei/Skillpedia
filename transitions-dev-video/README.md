@@ -34,15 +34,15 @@ Code layers cost 0 credits. No API keys and no upstream scripts.
 
 ## License
 
-The transitions.dev transitions and skills are free to use in your own projects and videos, but the library may not be redistributed as a competing transitions library, motion pack or kit. This folder therefore does not contain the transitions collection: it names transitions and links to them, and its code is our own. The original [LICENSE](LICENSE) is kept unchanged. The tooling of the original repository is MIT.
+The transitions.dev transitions and skills are free to use in your own projects and videos, but the library may not be redistributed as a competing transitions library, motion pack or kit. This folder therefore does not contain the transitions collection: it names transitions and links to them, and its code is our own. The original [LICENSE](LICENSE.upstream) is kept unchanged. The tooling of the original repository is MIT.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/transitions-dev-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/transitions-dev/transitions-dev-reference.gif" alt="Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model." width="480"></a><br><sub>Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model. <a href="examples/transitions-dev-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/transitions-dev/transitions-dev-reference.gif" alt="Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model." width="480"><br><sub>Tasknook, a made-up task app: six labelled transitions from tabs to page slide, built as HyperFrames layers. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/transitions-dev-contact-sheet.jpg" alt="The reference walkthrough at one frame per second. No AI model." width="720"><br><sub>The reference walkthrough at one frame per second. No AI model.</sub></p>
+<p align="center"><br><sub>The reference walkthrough at one frame per second. No AI model.</sub></p>
 
 <p align="center"><sub>Our own test renders of a fictional product, made in code with no AI model. Music: joyful bells by solarpsychedelic, CC0. No transitions.dev media or code is reused.</sub></p>
 

@@ -71,7 +71,7 @@
 
 ## 五、与本仓库 writing-spec 的关系（重要）
 
-AI 味自检是 [`.aws-article/writing-spec.md`](../../../.aws-article/writing-spec.md) 的**补充诊断层**，两者分工、不重复扣分：
+AI 味自检是 `.aws-article/writing-spec.md` 的**补充诊断层**，两者分工、不重复扣分：
 
 - writing-spec 已明令禁止的套话（如「随着 AI 发展」「总而言之」），由 writing-spec 维度负责；本维度可以指出，但**不要在两个维度各扣一次**。
 - **本仓库 writing-spec 鼓励的写法，一律不算 AI 味**，包括：用「你/大家」直接对话、用生活化类比解释概念、短句短段、口语化。这些是规范要求的「人味」，**不得反过来当 AI 味命中**。

@@ -2,7 +2,7 @@
 
 Adapted from Matt Pocock's [grilling skill](https://github.com/mattpocock/skills/blob/abeeaf95660ba9e8b7c753eb38f441ca707a8823/skills/productivity/grilling/SKILL.md),
 revision `abeeaf95660ba9e8b7c753eb38f441ca707a8823`, under the
-[MIT license](grilling-LICENSE). This adaptation keeps its decision tree,
+MIT license. This adaptation keeps its decision tree,
 frontier, rounds, agent-led fact finding and explicit confirmation, and bounds
 the interview to decisions needed for the requested inference task.
 

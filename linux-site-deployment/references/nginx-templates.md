@@ -471,7 +471,7 @@ sudo systemctl reload apache2
 Certbot's Nginx plugin can install certificates; treat it as a privileged
 config change. Preserve the file, obtain authority, review the diff, run
 `nginx -t`, and verify external health. Use
-[`linux-firewall-ssl`](../../../07-security-and-hardening/linux-firewall-ssl/SKILL.md)
+`linux-firewall-ssl`
 for certificate and renewal steps.
 
 ```bash

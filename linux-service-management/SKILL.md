@@ -37,8 +37,8 @@ Alma, Oracle) equivalents are in the matrix.
 
 In `sk-*` scripts, resolve unit names with the `svc_name` helper from
 `common.sh` (e.g. `svc_name apache` → `apache2` or `httpd`) instead of
-hardcoding — see [`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+hardcoding — see [`linux-bash-scripting`](../linux-bash-scripting/SKILL.md) and
+`docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -93,8 +93,6 @@ hardcoding — see [`linux-bash-scripting`](../../10-automation-and-scripting/li
 
 ## References
 
-- [`../../docs/continuous-improvement/safe-reversible-operations-standard.md`](../../docs/continuous-improvement/safe-reversible-operations-standard.md)
-- [`../../docs/continuous-improvement/incident-learning-standard.md`](../../docs/continuous-improvement/incident-learning-standard.md)
 
 - [`references/service-reference.md`](references/service-reference.md)
 - [`references/timers-and-cron.md`](references/timers-and-cron.md)

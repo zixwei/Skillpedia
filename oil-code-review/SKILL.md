@@ -95,5 +95,5 @@ REVIEW_HELPER --workspace "<项目路径>" --base main --allow "src/export/**" -
 ## 资源导航
 
 - [references/review-playbook.md](references/review-playbook.md)：执行深度审查或评估规则去留时阅读，含五维判定细则、独立审查提示词与严进常删标准。
-- [scripts/review_helper.py](scripts/review_helper.py)：零第三方依赖的 Git 改动文件（含删除、重命名）、行号范围、方案范围比对与现存规范采集脚本。
-- [tests/test_review_helper.py](tests/test_review_helper.py)：`review_helper.py` 的回归测试，仅在修改脚本时运行。
+- scripts/review_helper.py：零第三方依赖的 Git 改动文件（含删除、重命名）、行号范围、方案范围比对与现存规范采集脚本。
+- tests/test_review_helper.py：`review_helper.py` 的回归测试，仅在修改脚本时运行。

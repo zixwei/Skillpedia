@@ -1,6 +1,6 @@
 # Apple target declaration helper
 
-[audit_apple_target_declarations.py](../scripts/audit_apple_target_declarations.py)
+audit_apple_target_declarations.py
 provides audit(plan) and example(). It reproduces six selected source hint,
 suffix, prefix and host-declaration rules, not TVM Target parsing, autodetection,
 callback registration, compilation, ABI/link/load checks or GPU execution.

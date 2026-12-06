@@ -109,7 +109,7 @@ curl -X GET 'http://<oa>/api/<业务接口>' \
 
 > RSA 加密用 **OPENSSL 格式公钥**（`spk`），填充模式必须 `RSA/ECB/PKCS1Padding`。
 > Java 用 hutool `new RSA(null, spk).encryptBase64(...)`；其它语言与完整代码见
-> [`references/auth/auth_token.md`](./references/auth/auth_token.md)。
+> `references/auth/auth_token.md`。
 
 ### 2.5 关键注意
 
@@ -118,8 +118,8 @@ curl -X GET 'http://<oa>/api/<业务接口>' \
 - `token` 有时效，缓存并按 `time` 续期；集群环境 token 不存在/超时优先查 redis。
 
 > 完整认证手册（服务端配置、Java/C# 三段式代码、jar 冲突、FAQ、时序图）见
-> [`references/auth/auth_token.md`](./references/auth/auth_token.md)，
-> 避坑红线见 [`references/auth/auth_quickstart.md`](./references/auth/auth_quickstart.md)。
+> `references/auth/auth_token.md`，
+> 避坑红线见 `references/auth/auth_quickstart.md`。
 
 ---
 
@@ -127,21 +127,21 @@ curl -X GET 'http://<oa>/api/<业务接口>' \
 
 | 块 | 内容 | 规模 | 入口 |
 | :--- | :--- | :--- | :--- |
-| **块一 数据库** | 全量物理表结构、核心表全景字典、高频业务 SQL | 1,699 张表 / 26 模块 | [`references/01_database/`](./references/01_database/) |
-| **块二 后端接口** | 官方全量 REST API（认证见第二节） | 538 个接口 / 8 模块 | [`references/02_backend_api/`](./references/02_backend_api/) |
-| **块三 前端 JSAPI** | 流程表单 `WfForm` + 建模表单 `ModeForm` | 138 个方法 | [`references/03_frontend_jsapi/`](./references/03_frontend_jsapi/) |
-| **块四 集成与扩展** | SOAP / Java 二次开发 / 消息推送 / SSO | 4 篇专题 | [`references/04_integration/`](./references/04_integration/) |
+| **块一 数据库** | 全量物理表结构、核心表全景字典、高频业务 SQL | 1,699 张表 / 26 模块 | `references/01_database/` |
+| **块二 后端接口** | 官方全量 REST API（认证见第二节） | 538 个接口 / 8 模块 | `references/02_backend_api/` |
+| **块三 前端 JSAPI** | 流程表单 `WfForm` + 建模表单 `ModeForm` | 138 个方法 | `references/03_frontend_jsapi/` |
+| **块四 集成与扩展** | SOAP / Java 二次开发 / 消息推送 / SSO | 4 篇专题 | `references/04_integration/` |
 
 各块都有 `_INDEX.md` 总索引（由 `scripts/build_index.py` 从 Markdown 自动生成）。
 
 **块一 数据库** 还包含两篇速查：
 
-- [`core_tables.md`](./references/01_database/core_tables.md) —— 最常用核心表（流程引擎、组织架构、知识文档）的表名/中文说明/关键字段/关联关系。
-- [`sql_cookbook.md`](./references/01_database/sql_cookbook.md) —— 生产级 SQL 模版：待办分页、审批流转历史、部门递归 CTE、主子表动态关联。
+- `core_tables.md` —— 最常用核心表（流程引擎、组织架构、知识文档）的表名/中文说明/关键字段/关联关系。
+- `sql_cookbook.md` —— 生产级 SQL 模版：待办分页、审批流转历史、部门递归 CTE、主子表动态关联。
 
 > `tables/` 下 **1,703 个表结构文档由上游「数据字典」导出全量重建**，字段信息完整：
 > 除列名/中文名/类型/长度/可空外，还含 **主键、是否为外键、是否自增长、外键信息、默认值**。
-> 解析后的原始数据存档在 [`_source/db_dictionary.json`](./references/01_database/_source/db_dictionary.json)。
+> 解析后的原始数据存档在 `_source/db_dictionary.json`。
 > 注意 `1,703` 是文件数，去重后为 **1,691 张唯一表**——12 张考勤表在
 > `E9新版考勤表结构` 与 `人力资源` 下各有一份。
 >
@@ -156,10 +156,10 @@ curl -X GET 'http://<oa>/api/<业务接口>' \
 
 **块四 集成与扩展**：
 
-- [`webservice_soap.md`](./references/04_integration/webservice_soap.md) —— `WorkflowService` / `DocService` / `HrmService` WSDL 规范与 SOAP 报文。
-- [`custom_backend_dev.md`](./references/04_integration/custom_backend_dev.md) —— Java 自定义 Action、`RecordSet`/`RecordSetTrans`、`BaseCronJob` 定时调度、JAX-RS 自定义 REST 服务。
-- [`message_push.md`](./references/04_integration/message_push.md) —— E9 与第三方系统双向消息推送、待办状态同步。
-- [`sso_and_sync.md`](./references/04_integration/sso_and_sync.md) —— 钉钉 / 企业微信 / 飞书免密登录与通讯录实时同步。
+- `webservice_soap.md` —— `WorkflowService` / `DocService` / `HrmService` WSDL 规范与 SOAP 报文。
+- `custom_backend_dev.md` —— Java 自定义 Action、`RecordSet`/`RecordSetTrans`、`BaseCronJob` 定时调度、JAX-RS 自定义 REST 服务。
+- `message_push.md` —— E9 与第三方系统双向消息推送、待办状态同步。
+- `sso_and_sync.md` —— 钉钉 / 企业微信 / 飞书免密登录与通讯录实时同步。
 
 ---
 
@@ -211,8 +211,8 @@ PY="<你的 python3 路径>"
 
 ## 五、Node.js / Python 客户端 SDK
 
-[`scripts/ecology_token_client.js`](./scripts/ecology_token_client.js)（Node.js）与
-[`scripts/ecology_token_client.py`](./scripts/ecology_token_client.py)（Python）已封装完整鉴权流程，
+`scripts/ecology_token_client.js`（Node.js）与
+`scripts/ecology_token_client.py`（Python）已封装完整鉴权流程，
 **零第三方依赖**，自动完成 RSA 加密握手与 Cookie 隔离：
 
 ```javascript
@@ -236,8 +236,8 @@ async function main() {
 main();
 ```
 
-更多可运行示例见 [`examples/`](./examples/)：含脱敏的端到端待办查询
-（[`todo_workflow.md`](./examples/todo_workflow.md)）、工作流集成、组织架构同步、
+更多可运行示例见 `examples/`：含脱敏的端到端待办查询
+（`todo_workflow.md`）、工作流集成、组织架构同步、
 表单代码块、SOAP 客户端，以及 Java 自定义 Action / 定时任务 / REST 服务。
 
 ---

@@ -192,7 +192,7 @@ After generating a meme, verify:
 - **[SKILL.md](SKILL.md)** - Complete skill documentation
 - **[markdown-memes-guide.md](references/markdown-memes-guide.md)** - 15+ textual meme formats
 - **[examples.md](references/examples.md)** - Practical usage examples
-- **[meme_generator.py](scripts/meme_generator.py)** - Python helper script
+- **meme_generator.py** - Python helper script
 - **memegen.link API docs** - https://api.memegen.link/docs/
 - **Template list** - https://api.memegen.link/templates/
 

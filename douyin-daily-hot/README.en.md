@@ -63,7 +63,7 @@ Results are presented as a Markdown table, default TOP 20:
 
 | Rank | Title                        | Author (Followers) | Category | Collects | Comments | Shares | **Likes** | Published   |
 | ---- | ---------------------------- | ------------------- | -------- | -------- | -------- | ------ | --------- | ----------- |
-| 1    | [How to Make Braised Pork](link) | Food Master (10w+) | Food     | 10w+     | 10w+     | 10w+   | **10w+**  | 05-28 12:00 |
+| 1    | How to Make Braised Pork | Food Master (10w+) | Food     | 10w+     | 10w+     | 10w+   | **10w+**  | 05-28 12:00 |
 
 > The "Category" column is omitted when querying a specific category; item titles are clickable links to the original Douyin work.
 

@@ -29,7 +29,7 @@ loss, expected gradients, intended parameter update and restorable state.
    as appropriate; loading only weights does not resume optimization history.
    Use the distributed/checkpoint route for trust and storage details.
 
-Run the bundled [tiny update](../scripts/tiny_training.py) with `--steps 2`
+Run the bundled tiny update with `--steps 2`
 for an in-memory CPU diagnostic. It does not download a dataset or qualify a
 model's convergence. Compare state before/after, not loss monotonicity from two
 random batches. Treat `nn` architecture families (conv, recurrent, transformer,

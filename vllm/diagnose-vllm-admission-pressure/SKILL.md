@@ -75,13 +75,13 @@ That engine graph retains `2521446ac8c92937b5a32b7dc2a84ef7fa8e99c5`
 Neither navigation nor shared terminology proves cross-pin compatibility or
 concrete worker/connector conformance.
 
-Use [audit-vllm-kv-lifetimes](../audit-vllm-kv-lifetimes/SKILL.md) when the blocking branch involves receive completion or retained blocks. [optimization-search-policy](../../../../playbooks/planning/optimization-search-policy/SKILL.md) governs experiment selection, not scheduler admission. [kv-tier-management](../../lmcache/kv-tier-management/SKILL.md) covers LMCache tier policy at an independent pin; it does not establish this scheduler's behavior.
+Use [audit-vllm-kv-lifetimes](../audit-vllm-kv-lifetimes/SKILL.md) when the blocking branch involves receive completion or retained blocks. optimization-search-policy governs experiment selection, not scheduler admission. kv-tier-management covers LMCache tier policy at an independent pin; it does not establish this scheduler's behavior.
 
 ## Paper-derived scheduling alternatives
 
-[Serving preemption](../../../../playbooks/planning/assess-serving-preemption/SKILL.md) distinguishes iteration
+Serving preemption distinguishes iteration
 eligibility, service ordering and suspended-KV residency.
-[Elastic placement](../../../../playbooks/planning/evaluate-elastic-serving-placement/SKILL.md) distinguishes
+Elastic placement distinguishes
 replica migration from changing a sequence-parallel group. The
 [boundary comparison](references/papers-20261015/knowledge/scheduling-state-boundaries.md)
 and [hypothetical pressure case](references/papers-20261015/cases/preemption-under-kv-pressure.md)

@@ -35,8 +35,8 @@ preserves the context only when source and target both label the same way.
 
 In `sk-*` scripts use the `common.sh` package primitives (`pkg_install`, etc.)
 rather than hardcoding apt/dnf. See
-[`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md)
-and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`](../linux-bash-scripting/SKILL.md)
+and `../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use When
@@ -51,7 +51,7 @@ and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
 
 - You need a *restore* of an existing GPG-encrypted backup or an emergency
   recovery checklist; use
-  [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md).
+  [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../linux-disaster-recovery/SKILL.md).
 - You need a single sealed, integrity-verified archive (tar.gz/tar.xz with
   checksums); use
   [`../linux-archive-integrity/SKILL.md`](../linux-archive-integrity/SKILL.md).

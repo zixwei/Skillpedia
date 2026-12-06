@@ -8,9 +8,9 @@
 
 | Craft ID | 工艺名称 | 视觉标杆 | 适用题材 |
 | --- | --- | --- | --- |
-| `cardstock` | **水彩卡纸**（默认经典） | [samples/craft-0-watercolor-cardstock.jpg](samples/craft-0-watercolor-cardstock.jpg) | 历史典故、成语故事、传统民间传说 |
-| `papercut` | **镂空纸雕**（光影灯箱） | [samples/craft-1-papercut-lightbox.jpg](samples/craft-1-papercut-lightbox.jpg) | 东方神话、诗词意境、博物馆文创风、节庆贺岁故事 |
-| `clay` | **黏土毛毡**（定格微缩） | [samples/craft-2-clay-felt-diorama.jpg](samples/craft-2-clay-felt-diorama.jpg) | 亲子绘本、低幼动物寓言、温馨童话、定格动画感故事 |
+| `cardstock` | **水彩卡纸**（默认经典） | samples/craft-0-watercolor-cardstock.jpg | 历史典故、成语故事、传统民间传说 |
+| `papercut` | **镂空纸雕**（光影灯箱） | samples/craft-1-papercut-lightbox.jpg | 东方神话、诗词意境、博物馆文创风、节庆贺岁故事 |
+| `clay` | **黏土毛毡**（定格微缩） | samples/craft-2-clay-felt-diorama.jpg | 亲子绘本、低幼动物寓言、温馨童话、定格动画感故事 |
 
 > **展示要求**：向用户展示三大手工工艺供选择时，必须一次性嵌入展示全部 3 张标杆样图（`craft-0-watercolor-cardstock.jpg`、`craft-1-papercut-lightbox.jpg`、`craft-2-clay-felt-diorama.jpg`），缺一不可。
 

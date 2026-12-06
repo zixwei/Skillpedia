@@ -2,7 +2,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo/dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="docs/logo/light.svg">
-    <img alt="HyperFrames" src="docs/logo/light.svg" width="300">
   </picture>
 </p>
 
@@ -224,7 +223,6 @@ Define a video as HTML. Add data attributes for timing and tracks. Use GSAP, CSS
     data-start="0"
     data-duration="6"
     data-track-index="0"
-    src="intro.mp4"
     muted
     playsinline
   ></video>
@@ -236,7 +234,6 @@ Define a video as HTML. Add data attributes for timing and tracks. Use GSAP, CSS
     data-duration="6"
     data-track-index="2"
     data-volume="0.5"
-    src="music.wav"
   ></audio>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
@@ -318,14 +315,14 @@ Full documentation: [hyperframes.heygen.com/introduction](https://hyperframes.he
 
 | Package                                                          | Description                                                       |
 | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
-| [`hyperframes`](packages/cli)                                    | CLI for creating, previewing, linting, and rendering compositions |
-| [`@hyperframes/core`](packages/core)                             | Types, parsers, generators, linter, runtime, and frame adapters   |
-| [`@hyperframes/engine`](packages/engine)                         | Seekable page-to-video capture engine using Puppeteer and FFmpeg  |
-| [`@hyperframes/producer`](packages/producer)                     | Full rendering pipeline for capture, encode, and audio mix        |
-| [`@hyperframes/studio`](packages/studio)                         | Browser-based composition editor UI                               |
-| [`@hyperframes/player`](packages/player)                         | Embeddable `<hyperframes-player>` web component                   |
-| [`@hyperframes/shader-transitions`](packages/shader-transitions) | WebGL shader transitions for compositions                         |
-| [`@hyperframes/aws-lambda`](packages/aws-lambda)                 | AWS Lambda SDK and deployment surface for distributed renders     |
+| `hyperframes`                                    | CLI for creating, previewing, linting, and rendering compositions |
+| `@hyperframes/core`                             | Types, parsers, generators, linter, runtime, and frame adapters   |
+| `@hyperframes/engine`                         | Seekable page-to-video capture engine using Puppeteer and FFmpeg  |
+| `@hyperframes/producer`                     | Full rendering pipeline for capture, encode, and audio mix        |
+| `@hyperframes/studio`                         | Browser-based composition editor UI                               |
+| `@hyperframes/player`                         | Embeddable `<hyperframes-player>` web component                   |
+| `@hyperframes/shader-transitions` | WebGL shader transitions for compositions                         |
+| `@hyperframes/aws-lambda`                 | AWS Lambda SDK and deployment surface for distributed renders     |
 
 ## Community
 

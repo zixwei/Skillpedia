@@ -11,7 +11,7 @@ metadata:
   publisher: google
 ---
 
-# MuJoCo Playground Sim-to-Real Composition ([`playground_sim2real.py`](scripts/playground_sim2real.py))
+# MuJoCo Playground Sim-to-Real Composition (`playground_sim2real.py`)
 
 Compose live MuJoCo Studio visualization, perception, IK, collision-aware planning, and visual servoing on `mujoco_playground`'s out-of-the-box `so101` and `yam` 50 Hz `DeviceLayer` stacks with identical code in `mode="sim"` and `mode="real"`:
 
@@ -19,7 +19,7 @@ Compose live MuJoCo Studio visualization, perception, IK, collision-aware planni
    - Clone & sync: `git clone https://github.com/google-deepmind/mujoco_playground.git && cd mujoco_playground && make sync-cpu` (or `make sync` for CUDA 13 / `make sync-cu12` for Linux CUDA 12; add `--extra so101` or `--extra yam` alongside the same `--group`, and pass `--no-sync` to `uv run`). For composed skills, run `uv pip install --python .venv/bin/python ruckig opencv-python-headless scipy mink daqp`. Set `MUJOCO_GL=osmesa` only on headless Linux (omit on macOS).
    - Hardware bringup & CLI (also runnable without cloning via `uvx --python 3.13 --from "playground[so101]>=1.1"`): identify/calibrate SO-101 with `uv run --no-sync python -m mujoco_playground.robots.so101.real.{get_ports --identify --roles=follower, get_cameras --identify, get_calibration --roles=follower}`, and run tasks via `uv run --no-sync playground <train|play|deploy|teleop|sysid|view_log>`.
 
-2. **Unified `sim` / `real` `DeviceLayer` Execution ([`PlaygroundSim2Real`](scripts/playground_sim2real.py))**:
+2. **Unified `sim` / `real` `DeviceLayer` Execution (`PlaygroundSim2Real`)**:
    - Wrap `SO101Follower` / `SO101FollowerDevice` (`so101_aloha_table`, arm in `rad`, gripper in `[0, 100]`) or `YamFollower` / `YamFollowerDevice` (`yam_aloha_table`, arm in `rad`, gripper in `[0, 1]`) via `with PlaygroundSim2Real(robot="yam", mode="sim", setup_scene=...) as env:`, passing `setup_scene(spec)` (`mujoco-spec-editing` / `mujoco-python`) to customize objects, containers, conveyors, or camera/base poses for any scene.
    - Never bypass the follower `DeviceLayer` or read privileged object `mj_data.xpos` inside controllers; `PlaygroundSim2Real` steps through `follower/goal_position/*`, reads `follower/joint_position/*` + camera streams, and cosine-interpolates safely to `FOLLOWER_HOME` on `close()`.
 
@@ -34,7 +34,7 @@ Compose live MuJoCo Studio visualization, perception, IK, collision-aware planni
      with `<playground_dir>/.venv/bin/python`
      (`<mujoco-studio-sidecar>/scripts/studiod.py --workspace_dir=<dir>`,
      `IsDaemon: true`), include
-     `[MuJoCo Studio](sidecar://robotics/mujoco_studio/)`, and verify
+     `MuJoCo Studio`, and verify
      `/_studio/status` after edits (or stream `PlaygroundSim2Real` rollouts to
      a Studio `ViewerHandle` via `env.attach_studio(handle)`).
 

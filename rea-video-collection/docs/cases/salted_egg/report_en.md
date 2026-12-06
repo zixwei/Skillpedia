@@ -9,8 +9,6 @@
 
 <!--mix-->
 
-![storyboard](storyboard_en.jpg)
-
 ## What makes it work
 
 - **The hook**: From 0 s a large title fixed at the top asks the question 咸鸭蛋为什么会流油？ (why do salted eggs ooze oil?); at 1.5–7 s Yabao cracks the fluffy egg and the yolk oozes oil and pink wisps on its own, while the 
@@ -54,35 +52,35 @@ Picture, Camera and Overlays are what is visible on screen; Made with and Materi
 
 | # | Frames | Time | Length | What it says | Picture | Camera | Overlays | Made with (inferred) | Material (inferred) | Remake |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ![#1](shots/shot_001_first.jpg) | 0:00.0 | 1.5s | grab attention: Opens with cute characters in an… | Medium eye-level shot. White tabletop, s… | static (subject moves) | text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G1 |
-| 2 | ![#2](shots/shot_002_first.jpg) | 0:01.5 | 2.2s | grab attention: The hero cracks the egg, tying t… | Close eye-level shot. The yellow-green p… | static | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G1 |
-| 3 | ![#3](shots/shot_003_first.jpg) | 0:03.7 | 1.5s | grab attention: Shows the counterintuitive resul… | Medium eye-level shot. An orange yolk in… | smooth move | text, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G1 |
-| 4 | ![#4](shots/shot_004_first.jpg) | 0:05.2 | 1.8s | grab attention: Stresses the contradiction (oil … | Medium eye-level shot. The oily yolk in … | static | text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G1 |
-| 5 | ![#5](shots/shot_005_first.jpg) | 0:07.0 | 1.9s | grab attention: A wide-eyed character reaction a… | Close eye-level shot. The long-haired or… | smooth move | text, title | 3D render 79% | rendered by the creator | AI generation / 3D render · G2 |
-| 6 | ![#6](shots/shot_006_first.jpg) | 0:08.9 | 2.6s | grab attention: Asks the question again: where d… | Medium eye-level shot. Yabao, Huamao, th… | static | subtitle, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G2 |
-| 7 | ![#7](shots/shot_007_first.jpg) | 0:11.5 | 2.2s | turn: Turns the story toward revealing the real … | Medium eye-level shot. Three long-haired… | smooth move | subtitle, title | 3D render 90% | rendered by the creator | AI generation / 3D render · G2 |
-| 8 | ![#8](shots/shot_008_first.jpg) | 0:13.7 | 2.2s | add information: Names the real protagonist and … | Medium, slightly high-angle shot. A shal… | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G3 |
-| 9 | ![#9](shots/shot_009_first.jpg) | 0:15.8 | 3.8s | add information: Step 1: sets up the curing envi… | Medium eye-level shot. A large brown tra… | static | subtitle, title | 3D render 90% | rendered by the creator | AI generation / 3D render · G4 |
-| 10 | ![#10](shots/shot_010_first.jpg) | 0:19.6 | 1.5s | add information: Uses a cross-section model to d… | Close eye-level shot. An upright egg cro… | smooth move | subtitle, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G5 |
-| 11 | ![#11](shots/shot_011_first.jpg) | 0:21.0 | 2.0s | add information: Step 2, first half: salt fills … | Medium eye-level shot. A glass cylinder … | static | subtitle, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G5 |
-| 12 | ![#12](shots/shot_012_first.jpg) | 0:23.0 | 1.3s | add information: Step 2, second half: salt cross… | Medium eye-level shot. A glass of white … | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G5 |
-| 13 | ![#13](shots/shot_013_first.jpg) | 0:24.3 | 1.8s | add information: The camera moves into the yolk:… | Close-up, eye level. The yolk of the cro… | smooth move | subtitle, text, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G5 |
-| 14 | ![#14](shots/shot_014_first.jpg) | 0:26.1 | 1.7s | add information: Points out that the yolk holds … | Close-up, eye level. The cross-section y… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G5 |
-| 15 | ![#15](shots/shot_015_first.jpg) | 0:27.8 | 1.7s | add information: Shows salt pulling water out of… | Close-up, eye level. The cross-section m… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G5 |
-| 16 | ![#16](shots/shot_016_first.jpg) | 0:29.5 | 1.2s | add information: A character reaction bridges to… | Close eye-level shot. The grey-brown plu… | smooth move | subtitle, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G6 |
-| 17 | ![#17](shots/shot_017_first.jpg) | 0:30.6 | 3.1s | add information: Gives the result of dehydration… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G7 |
-| 18 | ![#18](shots/shot_018_first.jpg) | 0:33.8 | 4.3s | add information: Step 3: turns proteins clumping… | Medium eye-level shot. A wooden plank ac… | static (subject moves) | subtitle, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G7 |
-| 19 | ![#19](shots/shot_019_first.jpg) | 0:38.0 | 2.0s | add information: Shows the trapped oil starting … | Close-up, eye level. In the cross-sectio… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G8 |
-| 20 | ![#20](shots/shot_020_first.jpg) | 0:40.0 | 1.6s | add information: The released oil gathers on the… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G8 |
-| 21 | ![#21](shots/shot_021_first.jpg) | 0:41.6 | 3.7s | show evidence: Compares proteins squeezing out o… | Medium eye-level shot. A pale blue fuzzy… | static | subtitle, title | 3D render 92% | rendered by the creator | AI generation / 3D render · G8 |
-| 22 | ![#22](shots/shot_022_first.jpg) | 0:45.2 | 2.1s | add information: Step 4: lets the picture carry … | Medium eye-level shot. Huamao, Yabao and… | static | text, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G9 |
-| 23 | ![#23](shots/shot_023_first.jpg) | 0:47.3 | 2.2s | add information: Gives a concrete number of days… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 82% | rendered by the creator | AI generation / 3D render · G10 |
-| 24 | ![#24](shots/shot_024_first.jpg) | 0:49.6 | 1.7s | deliver the conclusion: After enough curing time… | Close eye-level shot. Yabao stands at le… | static | text, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G11 |
-| 25 | ![#25](shots/shot_025_first.jpg) | 0:51.3 | 3.7s | deliver the conclusion: Replays the opening oil … | Medium eye-level shot. The oily yolk in … | static (subject moves) | subtitle, text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G11 |
-| 26 | ![#26](shots/shot_026_first.jpg) | 0:55.0 | 2.2s | deliver the conclusion: A celebratory character … | Close eye-level shot. Yabao, in the cent… | static | subtitle, title, styled text | 3D render 84% | rendered by the creator | AI generation / 3D render · G12 |
-| 27 | ![#27](shots/shot_027_first.jpg) | 0:57.2 | 3.5s | turn: A "however" clears up a misconception: not… | Close eye-level shot. Yabao and Huamao s… | static | subtitle, title | 3D render 82% | rendered by the creator | AI generation / 3D render · G12 |
-| 28 | ![#28](shots/shot_028_first.jpg) | 1:00.8 | 2.2s | deliver the conclusion: A balance shows the oil … | Medium eye-level shot. A wooden balance … | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G13 |
-| 29 | ![#29](shots/shot_029_first.jpg) | 1:03.0 | 3.5s | deliver the conclusion: Ends on a balanced line … | Close to medium shot. Yabao, Huamao and … | static (subject moves) | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G14 |
+| 1 | | 0:00.0 | 1.5s | grab attention: Opens with cute characters in an… | Medium eye-level shot. White tabletop, s… | static (subject moves) | text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G1 |
+| 2 | | 0:01.5 | 2.2s | grab attention: The hero cracks the egg, tying t… | Close eye-level shot. The yellow-green p… | static | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G1 |
+| 3 | | 0:03.7 | 1.5s | grab attention: Shows the counterintuitive resul… | Medium eye-level shot. An orange yolk in… | smooth move | text, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G1 |
+| 4 | | 0:05.2 | 1.8s | grab attention: Stresses the contradiction (oil … | Medium eye-level shot. The oily yolk in … | static | text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G1 |
+| 5 | | 0:07.0 | 1.9s | grab attention: A wide-eyed character reaction a… | Close eye-level shot. The long-haired or… | smooth move | text, title | 3D render 79% | rendered by the creator | AI generation / 3D render · G2 |
+| 6 | | 0:08.9 | 2.6s | grab attention: Asks the question again: where d… | Medium eye-level shot. Yabao, Huamao, th… | static | subtitle, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G2 |
+| 7 | | 0:11.5 | 2.2s | turn: Turns the story toward revealing the real … | Medium eye-level shot. Three long-haired… | smooth move | subtitle, title | 3D render 90% | rendered by the creator | AI generation / 3D render · G2 |
+| 8 | | 0:13.7 | 2.2s | add information: Names the real protagonist and … | Medium, slightly high-angle shot. A shal… | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G3 |
+| 9 | | 0:15.8 | 3.8s | add information: Step 1: sets up the curing envi… | Medium eye-level shot. A large brown tra… | static | subtitle, title | 3D render 90% | rendered by the creator | AI generation / 3D render · G4 |
+| 10 | | 0:19.6 | 1.5s | add information: Uses a cross-section model to d… | Close eye-level shot. An upright egg cro… | smooth move | subtitle, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G5 |
+| 11 | | 0:21.0 | 2.0s | add information: Step 2, first half: salt fills … | Medium eye-level shot. A glass cylinder … | static | subtitle, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G5 |
+| 12 | | 0:23.0 | 1.3s | add information: Step 2, second half: salt cross… | Medium eye-level shot. A glass of white … | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G5 |
+| 13 | | 0:24.3 | 1.8s | add information: The camera moves into the yolk:… | Close-up, eye level. The yolk of the cro… | smooth move | subtitle, text, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G5 |
+| 14 | | 0:26.1 | 1.7s | add information: Points out that the yolk holds … | Close-up, eye level. The cross-section y… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G5 |
+| 15 | | 0:27.8 | 1.7s | add information: Shows salt pulling water out of… | Close-up, eye level. The cross-section m… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G5 |
+| 16 | | 0:29.5 | 1.2s | add information: A character reaction bridges to… | Close eye-level shot. The grey-brown plu… | smooth move | subtitle, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G6 |
+| 17 | | 0:30.6 | 3.1s | add information: Gives the result of dehydration… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G7 |
+| 18 | | 0:33.8 | 4.3s | add information: Step 3: turns proteins clumping… | Medium eye-level shot. A wooden plank ac… | static (subject moves) | subtitle, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G7 |
+| 19 | | 0:38.0 | 2.0s | add information: Shows the trapped oil starting … | Close-up, eye level. In the cross-sectio… | smooth move | text, title | 3D render 84% | rendered by the creator | AI generation / 3D render · G8 |
+| 20 | | 0:40.0 | 1.6s | add information: The released oil gathers on the… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G8 |
+| 21 | | 0:41.6 | 3.7s | show evidence: Compares proteins squeezing out o… | Medium eye-level shot. A pale blue fuzzy… | static | subtitle, title | 3D render 92% | rendered by the creator | AI generation / 3D render · G8 |
+| 22 | | 0:45.2 | 2.1s | add information: Step 4: lets the picture carry … | Medium eye-level shot. Huamao, Yabao and… | static | text, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G9 |
+| 23 | | 0:47.3 | 2.2s | add information: Gives a concrete number of days… | Close-up, eye level. In the cross-sectio… | smooth move | subtitle, title | 3D render 82% | rendered by the creator | AI generation / 3D render · G10 |
+| 24 | | 0:49.6 | 1.7s | deliver the conclusion: After enough curing time… | Close eye-level shot. Yabao stands at le… | static | text, title | 3D render 86% | rendered by the creator | AI generation / 3D render · G11 |
+| 25 | | 0:51.3 | 3.7s | deliver the conclusion: Replays the opening oil … | Medium eye-level shot. The oily yolk in … | static (subject moves) | subtitle, text, title | 3D render 89% | rendered by the creator | AI generation / 3D render · G11 |
+| 26 | | 0:55.0 | 2.2s | deliver the conclusion: A celebratory character … | Close eye-level shot. Yabao, in the cent… | static | subtitle, title, styled text | 3D render 84% | rendered by the creator | AI generation / 3D render · G12 |
+| 27 | | 0:57.2 | 3.5s | turn: A "however" clears up a misconception: not… | Close eye-level shot. Yabao and Huamao s… | static | subtitle, title | 3D render 82% | rendered by the creator | AI generation / 3D render · G12 |
+| 28 | | 1:00.8 | 2.2s | deliver the conclusion: A balance shows the oil … | Medium eye-level shot. A wooden balance … | static | text, title | 3D render 91% | rendered by the creator | AI generation / 3D render · G13 |
+| 29 | | 1:03.0 | 3.5s | deliver the conclusion: Ends on a balanced line … | Close to medium shot. Yabao, Huamao and … | static (subject moves) | subtitle, title | 3D render 85% | rendered by the creator | AI generation / 3D render · G14 |
 
 ## Remake it yourself: do it in this order
 
@@ -671,8 +669,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 ## Sound
 
-![audio](audio_en.png)
-
 - loudness -17.3 dBFS, peak -0.5 dBFS; sound runs across cuts, laid in post as one bed (background changes 10.2dB at cuts vs 9.6dB within shots)
 - Sources: Video type: voice-over / talking head + music → voice: TTS voice-over; music: stock library music (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)
 
@@ -700,12 +696,12 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 | Sound | Listen | Type | Times used | At | On screen |
 |---|---|---|---|---|---|
-| F1 | [listen](sfx/sfx_01.wav) | other | 1 | 6.7s | — |
-| F2 | [listen](sfx/sfx_02.wav) | ding | 1 | 15.3s | — |
-| F3 | [listen](sfx/sfx_03.wav) | ding | 1 | 34.1s | title "第3步·蛋白挤油" appears |
-| F4 | [listen](sfx/sfx_04.wav) | click | 1 | 35.1s | — |
-| F5 | [listen](sfx/sfx_05.wav) | ding | 1 | 36.9s | — |
-| F6 | [listen](sfx/sfx_06.wav) | ding | 1 | 62.9s | subtitle "一滴也没少" appears |
+| F1 | | other | 1 | 6.7s | — |
+| F2 | | ding | 1 | 15.3s | — |
+| F3 | | ding | 1 | 34.1s | title "第3步·蛋白挤油" appears |
+| F4 | | click | 1 | 35.1s | — |
+| F5 | | ding | 1 | 36.9s | — |
+| F6 | | ding | 1 | 62.9s | subtitle "一滴也没少" appears |
 
 - Remake: play each sound first (separated out, without voice or music), find one similar effect in the editor's library, and place it at every time listed under “At”
 
@@ -724,8 +720,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 Each shot has two parts: what is visible on screen, and how the tools infer it was made (with the basis); remake prompts last. Folded by default.
 
 <details class="ref"><summary>#1 00:00.000–00:01.458 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_001](shots/shot_001.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. White tabletop, sage-green wall and low-poly mountain shapes behind. A yellow-green plush monkey (Yabao), an orange-brown one (Huamao) and a grey-brown one walk to the right; a woven basket at left holds two white fluffy balls (the duck eggs). Static camera.
@@ -750,8 +744,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#2 00:01.458–00:03.667 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_002](shots/shot_002.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. The yellow-green plush monkey Yabao stands at left; in front of it a long-haired white fluffy ball (the egg) floats up and turns above a small wooden bowl. Behind on the right, a brown jar with a red lid and a 咸 label. Static camera.
@@ -779,8 +771,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#3 00:03.667–00:05.208 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_003](shots/shot_003.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. An orange yolk in a white porcelain bowl; a pale oil layer bubbles up on top and pinkish-white S-shaped wisps rise above it. Parts of the plush characters show at the left and right edges; a small bowl of white salt sits at lower right. Static camera.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.2 stops); soft light (almost no lit / shadow edge)
@@ -803,8 +793,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#4 00:05.208–00:07.000 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_004](shots/shot_004.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. The oily yolk in its white bowl sits in the center against the sage-green wall; the camera slowly pushes in.
@@ -829,8 +817,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#5 00:07.000–00:08.875 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_005](shots/shot_005.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. The long-haired orange-brown plush monkey Huamao faces the camera in the center, wearing a blue collar; its big eyes blink, its body sways slightly and white four-point sparkles flash above its head. Static camera.
 - Camera / lighting: medium close-up; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.1:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -854,8 +840,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#6 00:08.875–00:11.458 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_006](shots/shot_006.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. Yabao, Huamao, the grey-brown monkey and the bowl with the oily yolk stand in a row with the jar on the right; orange question marks float up at upper right while the characters sway. Static camera.
@@ -882,8 +866,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#7 00:11.458–00:13.667 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_007](shots/shot_007.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. Three long-haired white fluffy balls (the eggs) sit in a row on the table, a rope ring at left, white four-point sparkles in the background. The camera trucks slowly.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -906,8 +888,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#8 00:13.667–00:15.833 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_008](shots/shot_008.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium, slightly high-angle shot. A shallow wooden bowl of white salt on a white table; small white balls with black eyes (personified salt grains) pop out of the pile one by one. Static camera.
@@ -932,8 +912,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#9 00:15.833–00:19.583 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_009](shots/shot_009.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A large brown translucent cup (the brine crock) with a white fluffy egg showing at its rim; the grey-brown plush monkey peeks in from the right; a small wooden-handled hammer hangs in the background. Static camera.
 - Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -956,8 +934,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#10 00:19.583–00:21.042 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_010](shots/shot_010.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. An upright egg cross-section model on a rope-ring base: an off-white shell with fine fuzz, translucent egg white and an orange yolk inside. A few small salt balls slip in through pores at the top of the shell. Static camera.
@@ -983,8 +959,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#11 00:21.042–00:23.042 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_011](shots/shot_011.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A glass cylinder of white liquid (the egg white) on a wooden coaster on a white table; a few small salt grains fall into it from above. Static camera.
 - Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1008,8 +982,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#12 00:23.042–00:24.333 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_012](shots/shot_012.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A glass of white liquid at left (egg white), a glass of orange-yellow liquid at right (yolk), and a wooden-framed round membrane between them (yolk membrane). White salt grains pass from left to right through the membrane. Static camera.
@@ -1035,8 +1007,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#13 00:24.333–00:26.125 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
 
-![shot_013](shots/shot_013.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. The yolk of the cross-section model sits in the center; the camera slowly pushes in, and white four-point sparkles and a small 蛋黄 (yolk) label appear above it.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1061,8 +1031,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#14 00:26.125–00:27.792 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_014](shots/shot_014.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. The cross-section yolk in the center; the picture is almost still while the camera creeps in.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.1 stops); soft light (almost no lit / shadow edge)
@@ -1086,8 +1054,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#15 00:27.792–00:29.458 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_015](shots/shot_015.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. The cross-section model with the yolk in the center; pale blue droplets appear at the right edge of the shell and move outward. Static camera.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1110,8 +1076,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#16 00:29.458–00:30.625 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_016](shots/shot_016.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. The grey-brown plush monkey looks up at left while a white fluffy ball (the yolk, personified) rises and grows beside it, the jar behind. The camera slowly pushes in.
@@ -1137,8 +1101,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#17 00:30.625–00:33.750 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_017](shots/shot_017.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. In the cross-section model the yolk shrinks evenly and a ring of empty space opens around it. Static camera.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1161,8 +1123,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#18 00:33.750–00:38.042 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_018](shots/shot_018.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A wooden plank across the white table; several white furry blobs with black eyes (the proteins) bounce down onto it and squeeze together, then a few small orange balls (oil droplets) pop out from between them. Static camera.
@@ -1187,8 +1147,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#19 00:38.042–00:40.000 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_019](shots/shot_019.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. In the cross-section model, a few translucent orange oil beads rise from the top of the yolk. Static camera.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1211,8 +1169,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#20 00:40.000–00:41.583 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_020](shots/shot_020.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. In the cross-section model, the oil beads above the yolk spread out and settle back on top as a layer of oil. Static camera.
@@ -1237,8 +1193,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#21 00:41.583–00:45.250 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_021](shots/shot_021.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A pale blue fuzzy square towel hangs on a metal rod; the rod pulls outward and wrings the towel into a T shape while clear drops fall on both sides. Static camera.
 - Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1261,8 +1215,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#22 00:45.250–00:47.333 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_022](shots/shot_022.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. Huamao, Yabao and the grey-brown monkey stand side by side swaying, the jar behind on the right, while small brown flakes keep falling from above (time passing). Static camera.
@@ -1288,8 +1240,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#23 00:47.333–00:49.583 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_023](shots/shot_023.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close-up, eye level. In the cross-section model the oil layer on the yolk gradually thickens and white four-point sparkles flash around it. The camera slowly pushes in.
 - Camera / lighting: medium shot; moving camera (gimbal / handheld pan); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1310,8 +1260,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#24 00:49.583–00:51.292 · 3D render + code / editor overlays (text labels, title)</summary>
-
-![shot_024](shots/shot_024.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. Yabao stands at left; the white fluffy ball (the egg) in front of it turns into an oily yolk in a white bowl, the jar behind on the right. Static camera.
@@ -1338,8 +1286,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#25 00:51.292–00:54.958 · 3D render + code / editor overlays (subtitles, text labels, title)</summary>
 
-![shot_025](shots/shot_025.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. The oily yolk in its white bowl in the center; pinkish-white S-shaped wisps rise above it and a small 红油 (red oil) label appears. Static camera.
 - Camera / lighting: medium close-up; fixed camera (tripod / mount / on the desk); backlit / background brighter than subject; key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)
@@ -1363,8 +1309,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#26 00:54.958–00:57.208 · 3D render + code / editor overlays (subtitles, title, styled text)</summary>
-
-![shot_026](shots/shot_026.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. Yabao, in the center, lifts the white bowl with the oily yolk over its head with both hands, eyes closed in a smile; Huamao and the grey-brown monkey smile on either side; white four-point sparkles flash around. Static camera.
@@ -1392,8 +1336,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#27 00:57.208–01:00.750 · 3D render + code / editor overlays (subtitles, title)</summary>
 
-![shot_027](shots/shot_027.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Close eye-level shot. Yabao and Huamao stand beside the bowl with the oily yolk, the jar with the 咸 label behind them and a small purple bottle at right; finally a red no-sign slides in from the right. Static camera.
 - Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.2:1 (0.3 stops); soft light (almost no lit / shadow edge)
@@ -1419,8 +1361,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#28 01:00.750–01:03.000 · 3D render + code / editor overlays (text labels, title)</summary>
 
-![shot_028](shots/shot_028.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Medium eye-level shot. A wooden balance with an orange yolk ball in the left pan, beam low on the left; a small orange ball drops from above, the beam levels out and white four-point sparkles flash above. Static camera.
 - Camera / lighting: medium shot; fixed camera (tripod / mount / on the desk); soft frontal light (flat light); key light frontal (from the camera side; both sides of the subject about equally bright); lighting ratio about 1.0:1 (0.0 stops); soft light (almost no lit / shadow edge)
@@ -1443,8 +1383,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#29 01:03.000–01:06.542 · 3D render + code / editor overlays (subtitles, title)</summary>
-
-![shot_029](shots/shot_029.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Close to medium shot. Yabao, Huamao and the grey-brown monkey stand side by side smiling with closed eyes and swaying; pink balls and a short white bar float in the background. The camera slowly pulls back.

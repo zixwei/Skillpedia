@@ -11,7 +11,7 @@ component can be mixed. Package `.postN` is not a CANN or product-version suffix
 Retain the selected release row, Python ABI and hardware-specific driver/firmware
 requirements together. Do not install development master against a released
 2.12 wheel and call the result source-aligned. Evidence: F1, F2 in the
-[source map](../../../references/source-map.md).
+[source map](source-map.md).
 
 Create a private environment for the selected release. Substitute versions
 from a single approved row:

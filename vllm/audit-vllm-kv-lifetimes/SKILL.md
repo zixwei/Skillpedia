@@ -73,11 +73,11 @@ That engine graph retains `2521446ac8c92937b5a32b7dc2a84ef7fa8e99c5`
 Neither navigation nor shared terminology proves cross-pin compatibility or
 concrete worker/connector conformance.
 
-Use [diagnose-vllm-admission-pressure](../diagnose-vllm-admission-pressure/SKILL.md) for budget and admission branches. [kv-tier-management](../../lmcache/kv-tier-management/SKILL.md) addresses LMCache tier policy at a different pin; this skill addresses engine/connector ownership, not that backend's conformance or physical storage.
+Use [diagnose-vllm-admission-pressure](../diagnose-vllm-admission-pressure/SKILL.md) for budget and admission branches. kv-tier-management addresses LMCache tier policy at a different pin; this skill addresses engine/connector ownership, not that backend's conformance or physical storage.
 
 ## Paper-derived state-placement decisions
 
-[Elastic serving placement](../../../../playbooks/planning/evaluate-elastic-serving-placement/SKILL.md)
+Elastic serving placement
 adds a separate decision about migrating request ownership or changing sequence
 groups. It requires source/destination reservations, catch-up progress, commit/
 abort ownership and class-specific SLO costs. The

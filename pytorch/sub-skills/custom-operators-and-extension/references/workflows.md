@@ -47,7 +47,7 @@ Python module alone does not register a dispatcher operator for export/compile.
    noncontiguous inputs when the contract supports them; reject them explicitly
    when it does not.
 
-Run the bundled [operator diagnostic](../scripts/custom_operator.py) for a tiny
+Run the bundled operator diagnostic for a tiny
 fresh-output scale operator with a fake implementation and registered gradient.
 Use `--check-registration` to add opcheck; the default compares eager values
 and double-precision gradcheck. The helper is an adapted public-API example,

@@ -172,7 +172,7 @@ python3 -B scripts/validate_protocol_json.py \
 ```
 
 The local contract and
-[`assets/protocol-snapshot.schema.json`](assets/protocol-snapshot.schema.json)
+`assets/protocol-snapshot.schema.json`
 are intentionally conservative envelopes around documented protocol
 responses, not official protocols.io schemas.
 

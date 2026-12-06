@@ -6,7 +6,7 @@ A hardening reference with Ubuntu 22.04/24.04 examples for Nginx, PHP-FPM,
 MySQL/MariaDB and optional Redis. These are Ubuntu release examples, not Debian
 version numbers. Resolve the actual distro release and package/service names
 before applying a command. For the paired Debian/RHEL plan and missing-input
-gates, see [the practitioner baseline](../../../docs/kaizen/2026-10-engine-kaizen/samples/hardened-baseline.md). Every
+gates, see the practitioner baseline. Every
 section follows the same shape: back up the current config, apply the
 change, test, and show the rollback. Paste-ready. Do one area at a time
 on a live server, verify, then move to the next — never batch all of them
@@ -607,7 +607,7 @@ Which archive is "security" depends on the distribution. Ubuntu suites are named
 found that can be upgraded unattended` with a security update pending). On Debian keep the shipped
 `Origins-Pattern`, which already names `codename=${distro_codename}-security,label=Debian-Security`, and
 add only the reboot options. The exact security-only file is in the
-[provisioning procedure](../../../01-provisioning-and-bootstrap/linux-server-provisioning/references/provisioning-steps.md#5-unattended-security-upgrades).
+[provisioning procedure](../../linux-server-provisioning/references/provisioning-steps.md#5-unattended-security-upgrades).
 
 Debian, reboot window:
 

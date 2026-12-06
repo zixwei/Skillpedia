@@ -1,6 +1,5 @@
 # charles-design-tips
 
-![All 20 tips as cards, each a small app screen before its fix (top, the flaw marked in red) and after it (bottom, the fix marked in green), from a left-aligned paragraph and slimmer buttons to an empty state with a New project button and a bigger Get started button](examples/tips.jpg)
 
 Makes your screens look designed instead of thrown together: 20 practical design tips, as steps your agent follows
 whenever it builds or reviews a screen.
@@ -35,11 +34,11 @@ Nothing beyond your agent.
 
 ## Pairs with
 
-[charles-polish](../../design/charles-polish/) for the details people feel, like hit areas, focus and layout shift,
-[charles-unslop](../../design/charles-unslop/) first if the screen still looks AI-made,
-[charles-color-analysis](../../design/charles-color-analysis/) when the colours themselves are the problem, and
+charles-polish for the details people feel, like hit areas, focus and layout shift,
+charles-unslop first if the screen still looks AI-made,
+charles-color-analysis when the colours themselves are the problem, and
 [charles-design-laws](../charles-design-laws/) for what belongs on the screen and how it's grouped, and
-[charles-ux-animation](../../design/charles-ux-animation/) for how it moves and responds.
+charles-ux-animation for how it moves and responds.
 
 ## Credits
 

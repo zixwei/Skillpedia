@@ -100,7 +100,7 @@ This skill's selected workflow, search cadence, validation rules, and definition
 **Plugin API basics** (from use_figma skill — enforced here too):
 - Use `return` to send data back (auto-serialized). Do NOT wrap in IIFE or call closePlugin.
 - Return ALL created/mutated node IDs in every return value
-- Page context resets each call — always `await figma.setCurrentPageAsync(page)` at start. **Call it at most once per script**: each component or doc page is its own `use_figma` call. Never loop over `figma.root.children` and switch pages inside a mutating script — split that work into one focused call per target page (see [figma-use → gotchas.md → Set current page once per `use_figma` call](../figma-use/references/gotchas.md#set-current-page-once-per-use_figma-call--split-multi-page-work-across-calls))
+- Page context resets each call — always `await figma.setCurrentPageAsync(page)` at start. **Call it at most once per script**: each component or doc page is its own `use_figma` call. Never loop over `figma.root.children` and switch pages inside a mutating script — split that work into one focused call per target page (see figma-use → gotchas.md → Set current page once per `use_figma` call)
 - `figma.notify()` throws — never use it
 - Colors are 0–1 range, not 0–255
 - Font MUST be loaded before any text write: `await figma.loadFontAsync({family, style})`. Use `await figma.listAvailableFontsAsync()` to discover available fonts and verify exact style strings — if a load fails, query available fonts to find the correct name or a fallback.
@@ -110,7 +110,7 @@ This skill's selected workflow, search cadence, validation rules, and definition
 2. **Inspect before creating** — run read-only `use_figma` to discover existing conventions. Match them.
 3. **Match the file's component organization** — full libraries usually use one page per component; tightly related families may share a page. A single-component task may use an existing component area instead of creating a library skeleton.
 4. **Bind visual properties to variables** *(default)* — fills, strokes, padding, radius, gap. Exceptions: intentionally fixed geometry (icon pixel-grid sizes, static dividers). When using variables from an earlier `use_figma` call, use the real Figma variable IDs returned by that call to resolve fresh handles before binding; JavaScript references do not persist across calls.
-   In `$fig`, resolve variable handles with `$fig.getVar(id)` and pass them directly into builder properties (`fills` color, `cornerRadius`, `itemSpacing`, padding). Use variable handles rather than literal values whenever a compatible token exists ([worked recipe](../figma-use/references/fig-builder.md#building-a-component-with-bound-variables-the-default-for-components)).
+   In `$fig`, resolve variable handles with `$fig.getVar(id)` and pass them directly into builder properties (`fills` color, `cornerRadius`, `itemSpacing`, padding). Use variable handles rather than literal values whenever a compatible token exists (worked recipe).
 5. **Scopes on every variable** — NEVER leave as `ALL_SCOPES`. Background: `FRAME_FILL, SHAPE_FILL`. Text: `TEXT_FILL`. Border: `STROKE_COLOR`. Spacing: `GAP`. Radii: `CORNER_RADIUS`. Primitives: `[]` (hidden).
 6. **Code syntax on every variable** — WEB syntax MUST use the `var()` wrapper: `var(--color-bg-primary)`, not `--color-bg-primary`. Use the actual CSS variable name from the codebase. ANDROID/iOS do NOT use a wrapper.
 7. **Alias semantics to primitives** — `{ type: 'VARIABLE_ALIAS', id: primitiveVar.id }`. Never duplicate raw values in semantic layer.
@@ -342,11 +342,11 @@ Reusable Plugin API helper functions. Embed in `use_figma` calls:
 
 | Script | Purpose |
 |--------|---------|
-| [inspectFileStructure.js](scripts/inspectFileStructure.js) | Discover all pages, components, variables, styles; returns full inventory |
-| [createVariableCollection.js](scripts/createVariableCollection.js) | Create a named collection with modes; returns `{collectionId, modeIds}` |
-| [createSemanticTokens.js](scripts/createSemanticTokens.js) | Create aliased semantic variables from a token map |
-| [createComponentWithVariants.js](scripts/createComponentWithVariants.js) | Build a component set from a variant matrix; handles grid layout |
-| [bindVariablesToComponent.js](scripts/bindVariablesToComponent.js) | Bind design tokens to all component visual properties |
-| [createDocumentationPage.js](scripts/createDocumentationPage.js) | Create a page with title + description + section structure |
-| [validateCreation.js](scripts/validateCreation.js) | Verify created nodes match expected counts, names, structure |
-| [cleanupOrphans.js](scripts/cleanupOrphans.js) | Remove only the exact node, variable, and collection IDs supplied from the state ledger |
+| inspectFileStructure.js | Discover all pages, components, variables, styles; returns full inventory |
+| createVariableCollection.js | Create a named collection with modes; returns `{collectionId, modeIds}` |
+| createSemanticTokens.js | Create aliased semantic variables from a token map |
+| createComponentWithVariants.js | Build a component set from a variant matrix; handles grid layout |
+| bindVariablesToComponent.js | Bind design tokens to all component visual properties |
+| createDocumentationPage.js | Create a page with title + description + section structure |
+| validateCreation.js | Verify created nodes match expected counts, names, structure |
+| cleanupOrphans.js | Remove only the exact node, variable, and collection IDs supplied from the state ledger |

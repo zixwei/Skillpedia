@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 Phân tích ngược mọi video.
 
 Soi từng shot xem cảnh đó quay thật, tạo bằng AI hay render từ code — và chỉ cách làm lại.
@@ -25,8 +20,6 @@ Mỗi bản phân tích được ghi theo định dạng **[VIDEO.md](https://vi
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *Thấy hữu ích thì tặng repo một Star để nhiều người biết đến rea-video hơn nhé!*
-
-<img src="../docs/cases/demo.gif" width="440" alt="Trái: video gốc trên TikTok quay bằng điện thoại; phải: bản làm lại bằng AI với sản phẩm khác">
 
 Bên trái là quảng cáo TikTok quay bằng điện thoại. Bên phải là bản remake bằng AI với một sản phẩm khác. Kết luận của rea-video: bên trái 100% quay thật với 1 bối cảnh và 2 góc máy; bên phải 100% là AI, gồm 8 shot trong 3 lần tạo.
 
@@ -78,38 +71,33 @@ Các video mẫu trong `docs/cases/videos/` đã được nén lại để giữ
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>Video hỗn hợp</b> · 19 giây · 10 shot<br>
 Nhân vật AI nói chuyện + UI dựng bằng code + 8 giây quay màn hình thật. 5 shot đối thoại bị ngắt quãng bởi các đoạn UI nhưng chung 1 bối cảnh, nên chỉ cần 1 lượt tạo là phủ trọn tất cả.<br>
-<a href="../docs/cases/videos/dual_role.mp4">Video</a> · <a href="../docs/cases/dual_role/report_en.md">Báo cáo</a>
+<a href="../docs/cases/dual_role/report_en.md">Báo cáo</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>Video giải thích 3D</b> · 67 giây · 21 shot<br>
 Toàn bộ là 3D kèm lời bình AI. Bạn có thể tạo trong 10 lượt video AI, hoặc nhờ LLM viết code Blender / Three.js.<br>
-<a href="../docs/cases/videos/salted_egg.mp4">Video</a> · <a href="../docs/cases/salted_egg/report_en.md">Báo cáo</a>
+<a href="../docs/cases/salted_egg/report_en.md">Báo cáo</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>Video quảng bá sản phẩm</b> · 70 giây · 12 shot<br>
 83% là motion graphics chạy bằng code, 12% quay màn hình. Không cần dùng model tạo video; chỉ một project Remotion là xử lý xong.<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">Video</a> · <a href="../docs/cases/v10/report_en.md">Báo cáo</a>
+<a href="../docs/cases/v10/report_en.md">Báo cáo</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>MV nhạc AI</b> · 165 giây · 86 shot<br>
 Bắt đúng bài hát do AI tạo (làm bằng Suno). Vision model từng nhận nhầm vài shot là "phim cổ trang người đóng"; agent soi ra chữ Hán giả trên cuộn giấy nên kết luận là AI.<br>
-<a href="../docs/cases/videos/qing_mv.mp4">Video</a> · <a href="../docs/cases/qing_mv/report_en.md">Báo cáo</a>
+<a href="../docs/cases/qing_mv/report_en.md">Báo cáo</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>Mở hộp quay thật</b> · 72 giây · 29 shot<br>
 100% quay thật: điện thoại gắn giá quay từ trên xuống, một tấm thảm, một góc máy, không thu lời bình, chỉ có tiếng phòng và nhạc nền từ kho. Sau khi bị nền tảng nén lại, công cụ offline đoán nhầm 35% là AI; qua bước agent rà soát ảnh thì kết quả về đúng 97% quay thật.<br>
-<a href="../docs/cases/videos/unboxing.mp4">Video</a> · <a href="../docs/cases/unboxing/report_en.md">Báo cáo</a>
+<a href="../docs/cases/unboxing/report_en.md">Báo cáo</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ Mỗi ảnh GIF phát đồng bộ 4 phiên bản: bản gốc, bản remake c�
 <tr><td>
 <b>Thay trang phục góc quay từ trên xuống</b> · 12 giây<br>
 Thay tương đương: nữ → nam, 3 bộ đồ → trang phục nam tương ứng. Thay thành phần: cô gái mặc 3 bộ Hán phục cổ trang trong thư phòng Trung Hoa; điều khiển từ xa biến thành quạt tròn.<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">Video đối chiếu HD (có âm thanh)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">ảnh cắt cùng thời điểm</a>
 </td></tr>
 <tr><td>
 <b>Hoạt hình cắt giấy / màu nước</b> · 30 giây<br>
 Thay tương đương: cô bé đất sét mới làm nhân vật chính. Thay thành phần: một chú cáo; rừng → rạn san hô, mây → bầu trời sao, hoàng hôn → cực quang.<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">Video đối chiếu HD (có âm thanh)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">ảnh cắt cùng thời điểm</a>
 </td></tr>
 <tr><td>
 <b>Video sản phẩm cầm tay</b> · 21 giây · 11 shot<br>
 Thay tương đương: một sản phẩm mới hoàn toàn, nhãn dán tiếng Anh → chú thích tiếng Trung. Thay thành phần: sản phẩm màu hồng, nhà bếp → bàn cắm trại, nguyên liệu mới.<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">Video đối chiếu HD (có âm thanh)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">ảnh cắt cùng thời điểm</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ Bạn cũng có thể remake bằng [ChatCut](https://chatcut.io/r/github-e4rd),
 rea-video miễn phí và mã nguồn mở. Nhà tài trợ giúp dự án được duy trì.
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> là công cụ dựng video AI dùng trong Claude Code và Codex: tạo các cảnh quay, sắp lên timeline và xuất video hoàn chỉnh.<br>
 <a href="https://chatcut.io/r/github-e4rd">Dùng thử ChatCut miễn phí</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ Với file gốc, riêng bộ công cụ thường đã đủ chuẩn. Video t�
 Nhận diện tư liệu thật đạt 97–99%; trên 9 clip gắn nhãn thủ công, nhận diện điểm cắt cảnh đạt recall 95% và precision 94%. Chi tiết số liệu và cách chạy lại phép đo: [eval/RESULTS.md](../eval/RESULTS.md).
 
 ## Cơ chế hoạt động
-
-![Quy trình rea-video](../docs/flow/rea-flow_vi.svg)
 
 1. Tách lớp: cắt video thành từng shot và tách âm thanh thành 3 track gồm lời thoại, nhạc nền và hiệu ứng.
 2. Thu thập bằng chứng: đo đạc thông số (nhịp lặp khung hình, nhiễu cảm biến, xem toàn khung hình có chuyển động như một mặt phẳng hay không, thẻ AIGC trong metadata), nhìn ảnh (bàn tay, chữ viết, quy luật vật lý) và lắng nghe âm thanh (BPM, giọng điệu, hát hay nói).

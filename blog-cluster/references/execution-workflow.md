@@ -147,7 +147,7 @@ If `blog-image` is available, generate a 16:9 hero image per post:
 3. Delegate provider selection to `blog-image`, prefer current Gemini image models when available, and record the selected model ID.
 4. Save to `cluster-<slug>/images/<post-slug>-hero.png`.
 5. Add `coverImage: "images/<post-slug>-hero.png"` to the post frontmatter.
-6. Insert `![<descriptive alt>](images/<post-slug>-hero.png)` near the top of the body.
+6. Insert `` near the top of the body.
 
 If image generation is unavailable, log one warning at the start of execution and
 proceed without images. Do not retry per post. Do not block.

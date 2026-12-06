@@ -10,6 +10,6 @@ metadata:
 
 # Social Content
 
-This name moved. Load [`social`](../social/SKILL.md) and follow it, keeping the user's social content scope.
+This name moved. Load [`social`](../marketingskills-53/skills/social/SKILL.md) and follow it, keeping the user's social content scope.
 
 If `social` is not installed, say so and suggest installing it.

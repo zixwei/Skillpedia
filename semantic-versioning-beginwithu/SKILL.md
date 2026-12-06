@@ -363,7 +363,7 @@ import subprocess
 def get_current_version():
     with open('setup.py', 'r') as f:
         content = f.read()
-        match = re.search(r"version=['\"]([^'\"]+)['\"]", content)
+        match = re.search(r"version='\"['\"]", content)
         return match.group(1) if match else None
 
 def bump_version(current, bump_type):
@@ -473,5 +473,5 @@ npx changeset publish
 ## Related Skills
 
 - [git-workflow](../git-workflow/) - Branching strategies
-- [github-actions](../../ci-cd/github-actions/) - CI automation
-- [feature-flags](../feature-flags/) - Progressive rollout
+- github-actions - CI automation
+- feature-flags - Progressive rollout

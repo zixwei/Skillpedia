@@ -99,7 +99,7 @@ Both modes are craft work with 0 credits. No step calls an AI model. When a scen
 
 ## Reference
 
-- [examples/impeccable-reference.mp4](examples/impeccable-reference.mp4): a 25 s before and after. An invented invoicing product, Plumtrace, starts as a generic AI landing page, gets a numbered `critique`, then the same page is rebuilt with `distill`, `clarify`, `typeset`, `colorize`, `layout`, `animate` and `polish` named on screen. Three HyperFrames layers, no AI model, CC0 music.
-- [examples/impeccable-reference-sheet.jpg](examples/impeccable-reference-sheet.jpg): one frame per second of the same video.
+- examples/impeccable-reference.mp4: a 25 s before and after. An invented invoicing product, Plumtrace, starts as a generic AI landing page, gets a numbered `critique`, then the same page is rebuilt with `distill`, `clarify`, `typeset`, `colorize`, `layout`, `animate` and `polish` named on screen. Three HyperFrames layers, no AI model, CC0 music.
+- examples/impeccable-reference-sheet.jpg: one frame per second of the same video.
 
 Adapted for Subclip from [pbakaus/impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus, Apache-2.0.

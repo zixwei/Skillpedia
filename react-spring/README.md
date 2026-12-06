@@ -85,15 +85,14 @@ Pages contain their own [examples](https://react-spring.dev/hooks/use-spring#dem
 ## 📣 What others say
 
 <p align="middle">
-  <img src="assets/testimonies.jpg" />
 </p>
 
 ## Used by
 
 <p align="middle">
-  <a href="https://nextjs.org/"><img width="285" src="assets/projects/next.png"></a>
-  <a href="https://codesandbox.io/"><img width="285" src="assets/projects/csb.png"></a>
-  <a href="https://aragon.org/"><img width="285" src="assets/projects/aragon.png"></a>
+  <a href="https://nextjs.org/"></a>
+  <a href="https://codesandbox.io/"></a>
+  <a href="https://aragon.org/"></a>
 </p>
 
 And [many others...](https://github.com/pmndrs/react-spring/network/dependents)

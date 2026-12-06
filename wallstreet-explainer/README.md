@@ -2,17 +2,13 @@
 
 让 AI 做华尔街风格的财经解读短片：真实的新闻和画面，金色大数字，深蓝织物底，镜头一直在走。
 
-<img src="examples/gold-rates/sample.gif" alt="真人口播样片" width="100%">
 
 **真人口播版**：《打仗了，黄金为什么反而跌》，29 秒。主持人是 AI 生成的数字人。
 
-<img src="examples/ai-burn-money/sample.gif" alt="无人出镜样片" width="100%">
 
 **无人出镜版**：《AI 到底有多烧钱》，77 秒，GIF 是前 29 秒。
 
 <p>
-<img src="examples/nvda-vertical/sample.gif" alt="竖屏真人口播样片" width="49%">
-<img src="examples/nvda-vertical/sample_nohost.gif" alt="竖屏无人出镜样片" width="49%">
 </p>
 
 **竖屏版**（9:16）：《英伟达拒绝老黄回归》，29 秒。左边是真人口播，右边是无人出镜：同一份镜头表，把她的实拍换成图，配音换成 TTS。
@@ -30,7 +26,6 @@ GIF 没有声音。片中新闻截图和实拍为引用，出处见 [CREDITS.md]
 
 竖屏版有 20 个现成的组件，一个强调色管全片（从口播画面里取），加上会动的道具（真东西的抠图或生图）。下面是其中 12 个图形组件的样张，全部见 [kit/VERTICAL.md](kit/VERTICAL.md)：
 
-<img src="examples/vpro-gallery/gallery12.jpg" alt="竖屏图形组件样张" width="100%">
 
 ## 能做什么
 

@@ -64,8 +64,8 @@ metadata:
 Use for missing kernel coverage, a recipe rejected by shape/layout checks,
 incorrect fusion, synchronization failures or apparent dispatch reductions.
 Source-derived candidate; empirical validation **not_run**. Read the
-[root](../../SKILL.md) for version scope and the
-[source readset](../../references/source-notes.md) for exact evidence.
+root for version scope and the
+source readset for exact evidence.
 
 ## Inputs and owner
 

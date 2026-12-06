@@ -1,6 +1,6 @@
 # Explicit generation evidence records
 
-The bundled [auditor](../scripts/audit_generation_evidence.py) validates and
+The bundled auditor validates and
 summarizes **caller declarations**, not Swift concurrency, GPU state or elapsed
 time. API: `audit(plan) -> dict`, `example() -> dict`; invalid schema raises
 `EvidenceError` (a ValueError). `--example` emits synthetic input. A regular JSON

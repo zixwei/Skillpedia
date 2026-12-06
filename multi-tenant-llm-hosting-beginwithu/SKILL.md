@@ -600,8 +600,8 @@ groups:
 
 ## Related Skills
 
-- [llm-gateway](../../networking/llm-gateway/) - Key management and traffic routing
-- [llm-cost-optimization](../../../devops/ai/llm-cost-optimization/) - Cost controls and optimization tactics
-- [zero-trust](../../../security/network/zero-trust/) - Identity-centric network and access patterns
+- llm-gateway - Key management and traffic routing
+- llm-cost-optimization - Cost controls and optimization tactics
+- zero-trust - Identity-centric network and access patterns
 - [gpu-kubernetes-operations](../gpu-kubernetes-operations/) - GPU cluster management
 - [llm-inference-scaling](../llm-inference-scaling/) - Autoscaling inference workloads

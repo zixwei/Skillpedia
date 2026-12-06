@@ -138,7 +138,7 @@ For detailed theme selection guidance, read `references/theme-selection.md`.
 
 6. **Add images**
    - If needed, consult `references/image-patterns.md`
-   - Common: `![bg right:40%](image.png)` for side images
+   - Common: `![bg right:40%](...)` for side images
    - Use proper Marp image syntax
 
 7. **Output file**
@@ -176,16 +176,15 @@ When users give vague instructions like "良い感じにして", "かっこよ�
 For slides with images, consult `references/image-patterns.md` for detailed syntax.
 
 Common patterns:
-- **Side image**: `![bg right:40%](image.png)` - Image on right, text on left
-- **Centered**: `![w:600px](image.png)` - Centered with specific width
-- **Full background**: `![bg](image.png)` - Full-screen background
+- **Side image**: `![bg right:40%](...)` - Image on right, text on left
+- **Centered**: `![w:600px](...)` - Centered with specific width
+- **Full background**: `![bg](...)` - Full-screen background
 - **Multiple images**: Multiple `![bg]` declarations
 
 Example lecture pattern:
 ```markdown
 ## Slide Title
 
-![bg right:40%](diagram.png)
 
 - Explanation point 1
 - Explanation point 2

@@ -19,7 +19,6 @@ npx skills add social-media-skills/auto-captions-skill -g -a claude-code -y
 
 **Post it from your agent:** to have your agent schedule the captioned videos to TikTok, Instagram, YouTube and more, [make a free WoopSocial account](https://app.woopsocial.com/signup?utm_source=auto-captions-skill&utm_medium=readme&utm_content=top) (free for 2 social accounts, no card).
 
-![The same NASA clip five ways: the original frame, then auto captions in the pop, highlight and bold styles, and a Spanish version](skills/auto-captions-skill/examples/showcase.png)
 
 *From the example in [`examples/iss-radio/`](skills/auto-captions-skill/examples/iss-radio/): two clips of NASA astronaut Nichole Ayers on the International Space Station, captioned in English and Spanish for TikTok, Reels, Shorts, YouTube and LinkedIn. Every file in it was made by the skill's scripts. See [CREDITS](skills/auto-captions-skill/examples/iss-radio/CREDITS.md).*
 
@@ -108,13 +107,11 @@ python3 <skill>/scripts/render.py captions.json         # six captioned videos
 
 The transcription missed a word and most commas; the proofread put them back, because commas decide where captions break. The review sheet shows each version with TikTok's, Reels' and Shorts' buttons drawn on:
 
-![Review sheet: the clip in the pop style at three moments, then the same frame with TikTok, Reels and Shorts buttons drawn on, the Spanish version, the 16:9 version with clean subtitles and the 4:5 LinkedIn version](skills/auto-captions-skill/examples/iss-radio/captioned/speed/review-speed.jpg)
 
 ## Caption styles
 
 All 8 presets on one frame of the example, made by `styles.py`:
 
-![The eight caption styles on one frame: bold, clean, highlight, lines, minimal, one-word, pop and reveal](skills/auto-captions-skill/examples/iss-radio/captioned/styles-speed.jpg)
 
 | Style | Looks like | Good for |
 |---|---|---|

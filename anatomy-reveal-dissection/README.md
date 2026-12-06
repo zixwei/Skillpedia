@@ -10,11 +10,9 @@ It works from **a photo of the object** or from **just its name**. Espresso mach
 The included worked example is a dual-boiler espresso machine with a built-in grinder (82 parts): the hopper, gauge and steam knob in macro, the portafilter unlocking, then the shell, boilers, pump and grinder coming apart.
 
 <p>
-  <img src="demo/apart.png" width="270" alt="The espresso machine taken apart">
-  <img src="demo/hero.png" width="270" alt="The espresso machine put back together">
 </p>
 
-Watch the demo film: [demo/espresso-machine.mp4](demo/espresso-machine.mp4)
+Watch the demo film: demo/espresso-machine.mp4
 
 ## Requirements
 

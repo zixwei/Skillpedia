@@ -7,7 +7,7 @@ allowed-tools: Bash(*), Read, Write, mcp__codex__codex, mcp__antigravity__antigr
 
 # /render-html: Markdown → single-file HTML for human reading
 
-> **Before each reviewer slot**, follow [Selectable Reviewers](../shared-references/reviewer-backends.md):
+> **Before each reviewer slot**, follow Selectable Reviewers:
 > resolve invocation → `.aris/reviewer.json` → Claude Code default (Codex MCP)
 > with `reviewer_route.py` through the canonical helper resolver, preserving this
 > slot's tier, fresh contexts, source/image inputs and deterministic gates.
@@ -53,7 +53,7 @@ allowed-tools: Bash(*), Read, Write, mcp__codex__codex, mcp__antigravity__antigr
 
 Arch C self-contained: the canonical implementation lives at `skills/render-html/scripts/render_html.py` (this SKILL's own `scripts/` subdirectory), together with its templates at `skills/render-html/scripts/templates/{academic,dashboard}.html`. The helper is new — no legacy `tools/` shim exists.
 
-Resolve `$RENDER_HTML` with the hybrid chain (Layer 0 prefers the self-contained location for the owning SKILL; Layers 1-3 are the shared-runtime chain documented in [`shared-references/integration-contract.md`](../shared-references/integration-contract.md) §2, **Policy A — skill-local gate**):
+Resolve `$RENDER_HTML` with the hybrid chain (Layer 0 prefers the self-contained location for the owning SKILL; Layers 1-3 are the shared-runtime chain documented in `shared-references/integration-contract.md` §2, **Policy A — skill-local gate**):
 
 ```bash
 # Layer 0: self-contained (CC 1.0+ exposes $CLAUDE_SKILL_DIR).

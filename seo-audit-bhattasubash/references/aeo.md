@@ -111,6 +111,6 @@ AEO results are harder to measure than SEO. Use these signals:
 - [ ] Verify authorship, dates, and About page exist
 - [ ] Check structured data is in place (defer to `structured-data.md`)
 - [ ] Review `robots.txt` AI crawler policy — **ask user before changes**
-- [ ] Check `/llms.txt` availability or `<link rel="alternate" type="text/plain" href="/llms.txt">` advisory
+- [ ] Check `/llms.txt` availability or `` advisory
 - [ ] Test 3 topic queries in at least one AI assistant, record results
 - [ ] Log all findings in state file

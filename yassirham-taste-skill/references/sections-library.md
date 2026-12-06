@@ -780,7 +780,7 @@ frame keeps the section one screen; the contained poster then sits letterboxed o
 holding `<video class="frame__img" playsinline preload="none" poster="<the stand-in still>">`, the
 poster a stand-in photograph that already reads as the film's first frame (a game: the widest
 photograph of its setting; hardware: the same kind of machine at work). The play control is real or absent, never
-dead. With the file: `controls`, `preload="metadata"`, `<source src="assets/client/trailer.mp4"
+dead. With the file: `controls`, `preload="metadata"`, `<source src=""
 type="video/mp4">`, the client's poster. Without it: no `<source>` and no `controls` (a missing
 file or a dead control bar is a broken frame); a photograph poster covers the frame. A render
 still (only when the brief asks for 3D) is transparent, so the video

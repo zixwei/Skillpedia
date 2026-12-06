@@ -377,11 +377,11 @@ Assemble everything into the standard DESIGN.md format. Place it at
 if it doesn't exist).
 
 > [!IMPORTANT]
-> You **MUST** include the YAML frontmatter at the top of the file with `name` and `colors` mapping, exactly as shown in the example at [examples/DESIGN.md](examples/DESIGN.md). This structured data is required for other skills to parse the design system.
+> You **MUST** include the YAML frontmatter at the top of the file with `name` and `colors` mapping, exactly as shown in the example at [examples/DESIGN.md](../extract-design-md/examples/DESIGN.md). This structured data is required for other skills to parse the design system.
 >
 > Failure to include this YAML block with at least the core color tokens is a failure to use this skill correctly.
 
-Use the format from the example at [examples/DESIGN.md](examples/DESIGN.md) as your template. The file must start with the YAML block, followed by the markdown sections:
+Use the format from the example at [examples/DESIGN.md](../extract-design-md/examples/DESIGN.md) as your template. The file must start with the YAML block, followed by the markdown sections:
 
 ```markdown
 # Design System: [Project Name]

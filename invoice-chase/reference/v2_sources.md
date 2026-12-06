@@ -59,7 +59,7 @@ Queuing into the owner's actual mail client is a meaningful improvement over han
 
 ## Voice
 
-Reminders go out under the owner's name. Read [the shared voice profile](../../../shared/voice-profile.md) before drafting.
+Reminders go out under the owner's name. Read the shared voice profile before drafting.
 
 Two separate things are at work and both matter:
 

@@ -28,7 +28,7 @@ style="text;html=1;fontSize=27;fontFamily=Noto Sans JP;"
 
 ## 3. Conversion Commands
 
-See conversion script at [scripts/convert-drawio-to-png.sh](scripts/convert-drawio-to-png.sh).
+See conversion script at scripts/convert-drawio-to-png.sh.
 
 ```sh
 # Convert all .drawio files
@@ -238,7 +238,6 @@ Good example (sufficient margin):
 
 - [Layout Guidelines](references/layout-guidelines.md)
 - [AWS Icons](references/aws-icons.md)
-- [AWS Icon Search Script](scripts/find_aws_icon.py)
 
 AWS icon search examples:
 

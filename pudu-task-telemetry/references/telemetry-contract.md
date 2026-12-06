@@ -1,7 +1,7 @@
 # Telemetry contract
 
 Schema identifier: `pudu-task-telemetry/v1`. See
-[task-schema.json](task-schema.json) for the persisted task envelope. This is not
+task-schema.json for the persisted task envelope. This is not
 an existing Pudu TaskTrace import format. Potential future mapping: task IDs and
 timestamps to TaskTrace identity, attempts to AgentRun, final token sums to llm,
 checks to verification. No import API is assumed or modified.

@@ -17,7 +17,6 @@
 ## 起手
 
 ```html
-<script type="text/babel" src="animations.jsx"></script>
 <script type="text/babel">
   const { Stage, Sprite, useTime, useSprite, Easing, interpolate } = window.Animations;
 

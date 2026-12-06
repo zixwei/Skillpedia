@@ -148,15 +148,15 @@ python ${CLAUDE_PLUGIN_ROOT}/skills/compliance-os/scripts/audit_simulator.py fda
 
 ## Related Agents
 
-- [cs-compliance-officer](cs-compliance-officer.md) — Multi-framework orchestrator
-- [cs-cqm-iso13485](cs-cqm-iso13485.md) — ISO 13485 audit (substantially harmonized post-Feb 2026)
-- [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — Medical-device orchestrator
-- [cs-general-counsel-advisor](../../c-level-agents/agents/cs-general-counsel-advisor.md) — Warning Letter response coordination
+- [cs-compliance-officer](../../compliance-readiness/references/cs-compliance-officer.md) — Multi-framework orchestrator
+- [cs-cqm-iso13485](../../iso13485-audit-prep/references/cs-cqm-iso13485.md) — ISO 13485 audit (substantially harmonized post-Feb 2026)
+- cs-quality-regulatory — Medical-device orchestrator
+- cs-general-counsel-advisor — Warning Letter response coordination
 
 ## References
 
 - Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md)
-- Sibling command: [`/compliance-os:fda-qsr-audit-prep`](../skills/fda-qsr-audit-prep/SKILL.md)
+- Sibling command: [`/compliance-os:fda-qsr-audit-prep`](../SKILL.md)
 
 ---
 

@@ -25,7 +25,7 @@ disable `builtinTools.askUser` when the product does not support questions.
 
 ## Stream, show the proposal, respond, continue
 
-Use the complete [streamWithApprovals helper](../assets/local-script/organizer.mjs).
+Use the complete streamWithApprovals helper.
 Its core flow is:
 
 ```typescript

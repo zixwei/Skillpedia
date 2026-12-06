@@ -45,7 +45,7 @@ When resuming after interruption:
 The read-before-write guard accepts an existing file only when this session has
 a successful read record whose content hash still matches. Older path-only read
 records do not establish freshness and require a new read. See
-[EC-1.1 and EC-1.2](../../../docs/edge-cases.md#pillar-1-reconnaissance-before-mutation)
+EC-1.1 and EC-1.2
 for the matching edge-case guidance.
 
 ## Failure Log: .gravitas/sessions/<task-id>/failures.jsonl

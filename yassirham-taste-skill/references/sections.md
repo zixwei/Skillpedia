@@ -620,8 +620,8 @@ short page is for a place whose frames, counted as in Plan and length, total und
 
 - **UI** (`cards.md`): paste `assets/ui/<name>/fragment.html` into the slot its recipe gives and
   rewrite every name, number, subject and logo, and a loop's arriving text in `data-ui-opts` (its
-  `meta.json` `edit`). A pasted `<img src="assets/ui/icons/x.svg">` is the kit's sample mark: write
-  each as the client's tool, `<img data-icon="<id>" src="assets/icons/<id>.svg" alt="">`, and
+  `meta.json` `edit`). A pasted `` is the kit's sample mark: write
+  each as the client's tool, `<img data-icon="`, and
   `icons.mjs scan --colour` fetches it. The product UI section shows the product's own subject, never a stand-in
   fragment. `data-ui-load` shows the kit's sample text: drafts only. None on gaming.
 - **Diagram cards** (`diagrams.md`): when the point is how things connect; tech 0 to 2 with pulses,

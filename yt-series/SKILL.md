@@ -33,7 +33,7 @@ thing in the sidebar. This designs that.
    a reason to continue watching. Measure actual continuation instead of claiming an algorithmic reward.
 3. **The shared package.** A title pattern (numbered or named), a thumbnail template that varies one
    element per part, and a playlist title that is itself a search query. Hand the per-video packaging
-   to [$yt-package](../yt-package/SKILL.md) and [$yt-thumbnail](../yt-thumbnail/SKILL.md) so each one is still linted on its own.
+   to $yt-package and [$yt-thumbnail](../yt-thumbnail/SKILL.md) so each one is still linted on its own.
 4. **The entry point.** Decide which video a stranger lands on first - usually not part 1. Order the
    playlist so the strongest standalone is the front door and the spine still holds.
 

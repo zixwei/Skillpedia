@@ -29,7 +29,7 @@
 | 用户说某字读错 | TTS 猜错 | pronunciation.md 的"用户说某个字读错了" |
 | 字幕折成 2~3 行、盖住图形 | 句子太长 | 拆成两句（`--check` 的 warn 会提示） |
 | 字幕里出现 `d_A`、`v_0^2` 原样字符 | engine.js 是数学版（没用 mtx 渲染字幕）或 phys.js 没加载 | 用本技能 template 的 engine.js + phys.js；index.html 里 `phys.js` 在 `engine.js` 之后、`anim.js` 之前 |
-| `mtx is not defined` / `vec is not defined` | index.html 没加载 phys.js | 在 index.html 加 `<script src="phys.js"></script>` |
+| `mtx is not defined` / `vec is not defined` | index.html 没加载 phys.js | 在 index.html 加 `</script>` |
 | 画面数值与答案差一点（12.8 画成 12.77） | 用了 `Math.sin(37°)` 而不是课本值 0.6 | anim.js 常量区用 `SIN = 0.6, COS = 0.8`，与解题一致 |
 | 物体运动"看起来不对"（先快后慢却说匀加速） | 用 eio 缓动驱动了物体位置 | 位置 = 解析解 `sPos(simT(...))`，时间线性映射 |
 | 力的标签互相遮挡 | 两个箭头尖太近 | `vec` 的 `lo` / `lside` 侧移标签，或标签只写符号、数值写到板子上 |

@@ -107,5 +107,5 @@ scope:
 
 ## Related Skills
 
-- [dast-scanning](../../scanning/dast-scanning/) - Automated testing
-- [vulnerability-scanning](../../scanning/vulnerability-scanning/) - Vulnerability discovery
+- dast-scanning - Automated testing
+- vulnerability-scanning - Vulnerability discovery

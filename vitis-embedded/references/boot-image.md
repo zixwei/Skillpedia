@@ -31,7 +31,7 @@ when the user asks to build/generate the image (or asks to create *and* build in
   ELFs), or from the user. A prerequisite that is only **created-but-unbuilt** has no ELF/PDI to
   package — **offer to build it (ask + approve) before running Bootgen** (see step 3 / *Resolve*).
   See the shared chaining contract
-  ([`chaining.md`](chaining.md)):
+  ([`chaining.md`](app/chaining.md)):
   this skill **consumes verified artifact PATHs**. Programming and on-target debug are
   optional follow-on work outside this skill.
 

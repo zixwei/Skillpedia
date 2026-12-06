@@ -1,10 +1,6 @@
 # charles-explainers-assets
 
 <p align="center">
-<img src="examples/clean-before.jpg" width="49%" alt="The clean look, before: an Edit project dialog whose Delete button sits right beside Cancel and Save, a purple Agent cursor on it, and the CSS margin-right: 0 under it">
-<img src="examples/clean-after.jpg" width="49%" alt="The clean look, after: Delete has moved to the far left, away from Save, and the CSS now reads margin-right: auto, with the new value highlighted">
-<img src="examples/playful-before.jpg" width="49%" alt="The playful look, before: on a lit teal background, a wooden rubber stamp has stamped INVALID three times over a sign-in form while the email is still being typed">
-<img src="examples/playful-after.jpg" width="49%" alt="The playful look, after: the email is finished and the field has been left, so the stamp marks it VALID in green, and the code now reads onBlur">
 </p>
 
 Builds the visual for each point you make in a reel, timed to your words, in one of two looks: clean (top) or playful
@@ -49,7 +45,6 @@ In a fast list, each playful card is the after alone. Four from my 20 psychology
 whose flame gutters as it resets at midnight, a candy game's out-of-moves screen, a dating app's blurred likes and a
 daily prize wheel.
 
-![Four playful cards: a 46-day streak whose flame gutters as it resets at midnight, a candy game's out-of-moves screen with one jelly left and +5 moves, a dating app's blurred likes grid with 24 likes, and a daily prize wheel landing on +500 coins](examples/playful-list.jpg)
 
 ## Try it
 
@@ -72,7 +67,7 @@ daily prize wheel.
 - [charles-claude-editing](../charles-claude-editing/), which asks for these at the size its layout needs
 - [charles-reel-plans](../charles-reel-plans/), which puts the finished cards into the plan page's mockup of the reel
 - [charles-3d-explainers](../charles-3d-explainers/) when an idea needs depth
-- [charles-unreasonable-craft](../../design/charles-unreasonable-craft/): the critique rubric and the "render the
+- charles-unreasonable-craft: the critique rubric and the "render the
   directions" habit the playful look borrows
 
 ## Credits

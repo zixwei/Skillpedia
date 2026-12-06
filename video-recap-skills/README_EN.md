@@ -264,15 +264,12 @@ During viewing tweaks, [`revision-log.json`](examples/guohuo-60s/revision-log.js
 
 Ask the agent to "export a JianYing draft" and `timeline.json` becomes a self-contained multi-track draft folder—source clips, per-line voiceover, BGM, captions, and frame graphics on separate tracks, with media packed into `Resources/local` so the draft opens cleanly on another computer:
 
-<img alt="Exported JianYing multi-track draft: source clips, narration, BGM, and captions on separate tracks" src="docs/jianying-export.jpg" width="100%">
 
 ### 4. Local review page and asset browser
 
 Bound to `127.0.0.1` and strictly read-only, the local review page splits into two tabs: **Finished Films** lets you toggle between narrated recaps and raw cuts while clicking any line or shot to jump to that timestamp; **Asset Library** organizes **Source Series, BGM, SFX, Voices, and Styles & Samples** so you can audition voices and music or preview 9:16 / 16:9 frame and subtitle styles:
 
-<img alt="Local review page film tab: finished recap and raw-cut toggle with synced narration and shot list" src="docs/dashboard-film.png" width="100%">
 
-<img alt="Local review page asset tab: browse series, BGM, SFX, voices, and frame/subtitle styles" src="docs/dashboard-templates.png" width="100%">
 
 ## Advanced capabilities
 

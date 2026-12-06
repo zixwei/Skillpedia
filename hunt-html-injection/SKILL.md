@@ -36,7 +36,7 @@ HTML Injection occurs when user input is inserted into a page's HTML without esc
 **For an explicitly authorized XSS follow-up only, an active vector may carry a unique numeric canary** — e.g. `"><img src=x onerror=alert(91234)>` or `<svg onload=alert(91234)>`. A distinctive 4+ digit number (not `alert(1)`) distinguishes YOUR reflected injection from the example payloads practice pages embed in their own hint text. Raw reflection alone is not execution proof: verify the effective HTML context, browser parsing and actual behavior without collecting real credentials or secrets.
 
 **Impact:**
-- Phishing via injected `<form>` or `<a href="attacker.com">` tags
+- Phishing via injected `<form>` or `<a >` tags
 - UI defacement — `<h1>HACKED</h1>` renders visually on the page
 - Credential harvesting via injected login forms
 - Redirect via `<meta http-equiv="refresh">`

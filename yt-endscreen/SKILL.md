@@ -18,14 +18,14 @@ viewer behavior rather than assuming the newest upload is best. Verify current f
 before giving implementation steps. Shorts need a Shorts-appropriate related-video or spoken CTA
 plan; do not assume long-form end screens/cards are available in the Shorts feed.
 
-Pair it with [$yt-retention](../yt-retention/SKILL.md) - the retention curve says where the viewer still is at the end, and
+Pair it with $yt-retention - the retention curve says where the viewer still is at the end, and
 whether a card mid-video would catch a leak or cause one.
 
 ## Before you place
 
 1. Use the available voice profile or creator context (see the operating guide) for the close - the end screen has a spoken hand-off, and "one
-   ask, not three" is the rule from [$yt-script](../yt-script/SKILL.md) applied here too.
-2. If there is a retention export, read it first ([$yt-retention](../yt-retention/SKILL.md)). The end-screen timing is only as
+   ask, not three" is the rule from $yt-script applied here too.
+2. If there is a retention export, read it first ($yt-retention). The end-screen timing is only as
    good as knowing how many viewers are left to see it.
 
 ## The rules

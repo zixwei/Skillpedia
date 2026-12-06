@@ -1,4 +1,4 @@
-**English** · [简体中文](KNOWN_LIMITATIONS.zh-CN.md)
+**English** · 简体中文
 
 # Known limitations (measured)
 

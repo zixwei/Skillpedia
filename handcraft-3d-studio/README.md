@@ -12,9 +12,9 @@
 
 | 工艺 ID | 风格名称 | 视觉特征与动效 | 标杆样图 |
 | --- | --- | --- | --- |
-| `cardstock` | **水彩卡纸**（默认） | 温暖宣纸水彩 + 5px 暖白手剪边 + 3D 铰链折立 | ![水彩卡纸](./references/samples/craft-0-watercolor-cardstock.jpg) |
-| `papercut` | **镂空纸雕** | 0px 锐利激光镂空 + 暖琥珀光影灯箱 + 真透光投影 | ![镂空纸雕](./references/samples/craft-1-papercut-lightbox.jpg) |
-| `clay` | **黏土毛毡** | 软陶体积感与指纹质感 + 羊毛毡草地 + 12fps 定格动画 | ![黏土毛毡](./references/samples/craft-2-clay-felt-diorama.jpg) |
+| `cardstock` | **水彩卡纸**（默认） | 温暖宣纸水彩 + 5px 暖白手剪边 + 3D 铰链折立 |  |
+| `papercut` | **镂空纸雕** | 0px 锐利激光镂空 + 暖琥珀光影灯箱 + 真透光投影 |  |
+| `clay` | **黏土毛毡** | 软陶体积感与指纹质感 + 羊毛毡草地 + 12fps 定格动画 |  |
 
 ---
 

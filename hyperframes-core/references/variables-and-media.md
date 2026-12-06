@@ -27,7 +27,7 @@ Declare variables on the `<html>` element with `data-composition-variables`. Eac
 </style>
 ```
 
-- `data-var-src="id"` substitutes the element's `src` (URL string or image `{url}`); the authored `src` is the fallback.
+- `data-var-src=""` substitutes the element's `src` (URL string or image `{url}`); the authored `src` is the fallback.
 - `data-var-text="id"` substitutes the element's own text; element children (nested clips, animated spans) are preserved.
 - Every scalar variable is applied automatically as a `--{id}` CSS custom property on the composition root, so `var(--id)` CSS responds to overrides — no `setProperty` boilerplate.
 - Bindings resolve identically in preview and render, and per-instance for sub-compositions.

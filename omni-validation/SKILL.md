@@ -12,7 +12,7 @@ Read [extension and validation contracts](references/validation.md) before chang
 
 For abort receipts, partial outputs, timeout or retained transfer resources, load [abort acknowledgment](references/abort-acknowledgment.md). Its incremental source pin is `18c3bd5d2d4323bc7adca1ac3c465c4a53bbfb6e`; keep it distinct from the original engine guide's pin. An abort acknowledgment covers logical teardown while transfer reclamation may still be queued.
 
-The [engine source and responsibility map](../../SKILL.md#source-and-responsibility-map)
+The engine source and responsibility map
 separates this supplement from the 2026-10-14 stage/model and output guide at
 `52194f24fa42e14d1c5e096f4bea4dc7f95cffa1`. Use the original
 [validation contracts](references/validation.md) for general extension gates;

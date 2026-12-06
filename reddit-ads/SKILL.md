@@ -32,7 +32,7 @@ If a tool is not found: in Hyper chat, find its toolkit id with `discover_toolki
 
 ## Out of scope — defer to other skills
 
-- **Organic Reddit research** (mining subreddit discussions, pain points, voice-of-customer) → [`customer-research`](../customer-research).
+- **Organic Reddit research** (mining subreddit discussions, pain points, voice-of-customer) → `customer-research`.
 - **Creative generation** (ad copy, images) → [`ad-creative-generation`](../ad-creative-generation).
 - **Cross-platform campaign launches** → use this skill for Reddit, then invoke `meta-ads` / `google-ads` / `tiktok-ads` separately.
 

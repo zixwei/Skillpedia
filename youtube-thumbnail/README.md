@@ -1,6 +1,5 @@
 # Thumbnail Engine
 
-![Thumbnail Engine](assets/thumbnail-engine.png)
 
 A Claude Code custom skill that generates professional YouTube thumbnails using the **Higgsfield MCP** (Nano Banana Pro). Produces 4 different thumbnail variations at once, composited with your headshot, and creates a 2x2 comparison grid so you can quickly pick a direction.
 

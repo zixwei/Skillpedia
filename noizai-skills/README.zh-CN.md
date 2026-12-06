@@ -106,4 +106,4 @@ Key 会持久化到 `~/.noiz_api_key` 并自动加载。也可以传 `--backend 
 
 ### Git Clone 趋势图
 
-[![Git Clone Trend](./Clones.png)]()
+![Git Clone Trend]()

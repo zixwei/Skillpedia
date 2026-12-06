@@ -49,4 +49,4 @@ If a scanner flags valid code, markup, or configuration as an issue:
 
 ## Submitting Evaluation Results
 
-See [`evals/README.md`](evals/README.md) and the **Eval Result** issue template in [`.github/ISSUE_TEMPLATE/eval-result.md`](.github/ISSUE_TEMPLATE/eval-result.md) to share measured `evals/grade.mjs` runs.
+See [`evals/README.md`](../README.md) and the **Eval Result** issue template in [`.github/ISSUE_TEMPLATE/eval-result.md`](.github/ISSUE_TEMPLATE/eval-result.md) to share measured `evals/grade.mjs` runs.

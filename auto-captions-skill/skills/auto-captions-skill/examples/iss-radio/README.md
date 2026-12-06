@@ -15,15 +15,15 @@ What the skill did, in order:
    chose the words to stress ("16 times", "17,500", "25 times", "9 or 10 minutes"). NASA's own
    subtitle file for this video spells her name "Nicole"; the captions here use "Nichole", as on
    NASA's name title in the video.
-3. `captions.py`: subtitle files ([`speed.en.srt`](captioned/speed/speed.en.srt), `.vtt`, `.txt`) and a
+3. `captions.py`: subtitle files (`speed.en.srt`, `.vtt`, `.txt`) and a
    translation template the agent filled ([`translate.es.json`](work/speed/translate.es.json)). The
    speed is converted for the Spanish audience: 17,500 mph became 28 000 km/h. Where the Spanish
    would read faster than 20 characters a second, the agent shortened it ("No tendremos mucho
    tiempo,").
-4. `styles.py --at 9.9`: all 8 styles on one frame ([`styles-speed.jpg`](captioned/styles-speed.jpg)).
+4. `styles.py --at 9.9`: all 8 styles on one frame (`styles-speed.jpg`).
 5. `render.py --preview`: the review sheets with TikTok's, Reels' and Shorts' buttons drawn on
-   ([`review-speed.jpg`](captioned/speed/review-speed.jpg)), then `render.py`: eight videos.
-   Half-size copies are in [`previews/`](previews/).
+   (`review-speed.jpg`), then `render.py`: eight videos.
+   Half-size copies are in `previews/`.
 6. `post_plan.py post.json`: [`plan.md`](plan.md) and one WoopSocial request per post in
    [`requests/captions/`](requests/captions/). The accounts are placeholders, so the plan lists them as not connected.
 

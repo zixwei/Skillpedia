@@ -32,10 +32,10 @@ Oracle) — **SELinux labeling of the docroot**.
 **RHEL deploy gotcha:** after copying a site into a custom docroot, set the
 SELinux context or it serves 403s despite correct unix permissions:
 `sudo semanage fcontext -a -t httpd_sys_content_t "/var/www/example(/.*)?" && sudo restorecon -Rv /var/www/example`.
-See [`../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md`](../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md)
-and [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md).
+See `../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md`
+and `../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`.
 In `sk-*` scripts use `svc_name`, `web_conf_dir`, `web_reload`, `firewall_allow`
-from `common.sh`. Plan: [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+from `common.sh`. Plan: `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -94,11 +94,11 @@ from `common.sh`. Plan: [`docs/multi-distro/plan.md`](../../docs/multi-distro/pl
 - [`references/deployment-checklist.md`](references/deployment-checklist.md)
 - [`references/nginx-templates.md`](references/nginx-templates.md)
 - [`references/apache-backend.md`](references/apache-backend.md)
-- [`../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md`](../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md) — httpd conf.d model (RHEL family)
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux docroot labeling (RHEL family)
-- [`../../07-security-and-hardening/linux-firewall-ssl/SKILL.md`](../../07-security-and-hardening/linux-firewall-ssl/SKILL.md) — firewall changes and certificate issue/renewal authority
-- [`../../05-services-and-virtualization/linux-service-management/SKILL.md`](../../05-services-and-virtualization/linux-service-management/SKILL.md) — generic systemd actions and service-health evidence
-- [`../../10-automation-and-scripting/linux-repo-sync/SKILL.md`](../../10-automation-and-scripting/linux-repo-sync/SKILL.md) — repository registration, update permissions, and conflict recovery
+- `../../04-web-and-mail-services/linux-webstack/references/httpd-reference.md` — httpd conf.d model (RHEL family)
+- `../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md` — SELinux docroot labeling (RHEL family)
+- `../../07-security-and-hardening/linux-firewall-ssl/SKILL.md` — firewall changes and certificate issue/renewal authority
+- `../../05-services-and-virtualization/linux-service-management/SKILL.md` — generic systemd actions and service-health evidence
+- `../../10-automation-and-scripting/linux-repo-sync/SKILL.md` — repository registration, update permissions, and conflict recovery
 - [Apache `apachectl` reference](https://httpd.apache.org/docs/2.4/programs/apachectl.html) — config-test behavior; checked 2026-09-26
 - [Debian `a2ensite(8)` reference](https://manpages.debian.org/testing/apache2/a2ensite.8.en.html) — Debian available/enabled site layout; checked 2026-09-26
 - [Ubuntu Apache2 configuration guide](https://ubuntu.com/server/docs/how-to/web-services/configure-apache2-settings/) — Ubuntu vhost configuration and `a2ensite`; checked 2026-09-26
@@ -192,7 +192,7 @@ passed validation and its rollback path is known.
    Stop on any failed check or unexplained diff.
 6. **Complete TLS and firewall work through their owner.** Check DNS, challenge
    reachability, certificate names/expiry, and intended exposure. Use
-   [`linux-firewall-ssl`](../../07-security-and-hardening/linux-firewall-ssl/SKILL.md)
+   `linux-firewall-ssl`
    for certificate or firewall actions. Certificate issuance, web-server
    installation by a Certbot plugin, and firewall changes are privileged
    mutations; approve each action and revalidate any configuration the tool
@@ -206,7 +206,7 @@ passed validation and its rollback path is known.
    release pointer, validate them, then verify the prior external health check.
 8. **Register the update path.** Add the repository to the authorized update
    mechanism as required by the engine's new-repository policy. Follow
-   [`linux-repo-sync`](../../10-automation-and-scripting/linux-repo-sync/SKILL.md)
+   `linux-repo-sync`
    for exact permissions and recovery. Do not edit system update scripts or
    run an update until the change owner authorizes it; test the registered
    revision/build procedure outside the live release first.
@@ -214,7 +214,7 @@ passed validation and its rollback path is known.
 For the shared Nginx/Apache/PHP-FPM configuration, route to
 [`linux-webstack`](../linux-webstack/SKILL.md). For service mutation and generic
 systemd recovery, route to
-[`linux-service-management`](../../05-services-and-virtualization/linux-service-management/SKILL.md).
+`linux-service-management`.
 These references preserve distinct task entrypoints; they do not grant
 additional host authority.
 
@@ -234,7 +234,7 @@ Full Nginx/Apache config templates: `references/nginx-templates.md`
 
 ## Repository update boundary
 
-The `sk-update-all-repos` command belongs to [`linux-repo-sync`](../../10-automation-and-scripting/linux-repo-sync/SKILL.md).
+The `sk-update-all-repos` command belongs to `linux-repo-sync`.
 It updates registered working trees from their configured Git upstream and may
 run an approved post-pull command. It is not a pinned-revision, staged site
 release tool and must not be used as a substitute for the release and cutover

@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 逆向一切视频。
 
 逐个镜头看一条视频是拍的、AI 生成的还是代码做的，再告诉你怎么复刻。
@@ -25,8 +20,6 @@
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![微信交流群](https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E4%BA%A4%E6%B5%81%E7%BE%A4-07C160?style=for-the-badge&logo=wechat&logoColor=white)](#社区) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *觉得有用就点个 Star 吧，能让更多人看到它！*
-
-<img src="../docs/cases/demo.gif" width="440" alt="左：TikTok 手机实拍原片；右：别人用 AI 换产品重做的版本">
 
 左边是 TikTok 上手机实拍的原片，右边是别人换了个产品、用 AI 重做的版本。rea-video 的判断：左边全是实拍，一个场景、两个机位；右边全是 AI，8 个镜头分 3 次生成。
 
@@ -85,38 +78,33 @@ agent 会自己装好命令行工具、看懂拆解流程，然后一路跑完�
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>混合片</b> · 19 秒 · 10 镜<br>
 AI 人物对话 + 代码界面 + 8 秒真实录屏。5 个对话镜头被界面隔开，但同一个场景，一次生成就够。<br>
-<a href="../docs/cases/videos/dual_role.mp4">视频</a> · <a href="../docs/cases/dual_role/report.md">报告</a>
+<a href="../docs/cases/dual_role/report.md">报告</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D 科普片</b> · 67 秒 · 21 镜<br>
 全部 3D 渲染，AI 旁白。可以合并成 10 次视频生成，也可以让大模型写 Blender / Three.js 代码。<br>
-<a href="../docs/cases/videos/salted_egg.mp4">视频</a> · <a href="../docs/cases/salted_egg/report.md">报告</a>
+<a href="../docs/cases/salted_egg/report.md">报告</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>产品宣传片</b> · 70 秒 · 12 镜<br>
 83% 是代码动效，12% 录屏。不需要视频模型，写一个 Remotion 工程就能做。<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">视频</a> · <a href="../docs/cases/v10/report.md">报告</a>
+<a href="../docs/cases/v10/report.md">报告</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>AI 音乐 MV</b> · 165 秒 · 86 镜<br>
 判出歌是 AI 生成的（实际用的是 Suno）。有些镜头看图模型说是「影视剧实拍」，agent 从奏折上的假汉字认出是 AI。<br>
-<a href="../docs/cases/videos/qing_mv.mp4">视频</a> · <a href="../docs/cases/qing_mv/report.md">报告</a>
+<a href="../docs/cases/qing_mv/report.md">报告</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>实拍开箱带货</b> · 72 秒 · 29 镜<br>
 全部实拍：头顶俯拍支架、一块地毯一个机位，无口播，同期声 + 曲库 BGM。平台转码后，工具把 35% 判成了 AI，agent 看图复核后回到 97% 实拍。<br>
-<a href="../docs/cases/videos/unboxing.mp4">视频</a> · <a href="../docs/cases/unboxing/report.md">报告</a>
+<a href="../docs/cases/unboxing/report.md">报告</a>
 </td>
 </tr>
 </table>
@@ -132,20 +120,14 @@ rea-video 拆完，交给 [capsule-cinema](https://github.com/JuneYaooo/capsule-
 <tr><td>
 <b>俯拍换装</b> · 12 秒<br>
 同款：女生换成男生，三套衣服换成对应男装。换元素：古风少女、三套汉服、中式书房，遥控器换成团扇。<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">高清对比视频（带声音）</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">同一时刻抽帧</a>
 </td></tr>
 <tr><td>
 <b>纸艺 / 水彩动画</b> · 30 秒<br>
 同款：主角换成黏土小女孩。换元素：主角换成小狐狸，森林换成海底，云端换成星空，晚霞换成极光。<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">高清对比视频（带声音）</a> · <a href="../docs/cases/remake/paper_sheet.jpg">同一时刻抽帧</a>
 </td></tr>
 <tr><td>
 <b>实拍带货</b> · 21 秒 · 11 镜<br>
 同款：产品换成原创新款，英文贴字换成中文。换元素：樱花粉产品，厨房换成户外露营，食材换成草莓、燕麦奶、猕猴桃。<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">高清对比视频（带声音）</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">同一时刻抽帧</a>
 </td></tr>
 </table>
 
@@ -158,10 +140,7 @@ rea-video 拆完，交给 [capsule-cinema](https://github.com/JuneYaooo/capsule-
 rea-video 免费开源，赞助商的支持让它能持续维护。
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> 是在 Claude Code 和 Codex 里用的 AI 视频剪辑工具，能生成镜头、上时间线、加字幕配乐并导出成片。<br>
 <a href="https://chatcut.io/r/github-e4rd">免费试用 ChatCut</a></td>
 </tr></table>
@@ -187,8 +166,6 @@ rea-video 免费开源，赞助商的支持让它能持续维护。
 真实素材识别 97–99%；9 条逐帧手标的片子上，镜头切点召回 95%、精确率 94%。明细和复现方法在 [eval/RESULTS.md](../eval/RESULTS.md)。
 
 ## 怎么判断的
-
-![rea-video 流程](../docs/flow/rea-flow.svg)
 
 1. 切镜头：把视频按镜头切开，声音拆成人声、配乐、音效。
 2. 取证据：测画面（帧率规律、噪点、是不是整张图在推拉、文件里有没有 AIGC 标识）；看图（手指、文字、物理细节对不对）；听声音（BPM、调性、是唱还是说）。
@@ -268,7 +245,6 @@ rea-video 每次拆解都会在输出目录里写一个（`out/ref/VIDEO.md`）�
 也欢迎加微信交流群：拆视频时遇到的问题、判断制作方式的方法、复刻经验和案例，都可以在群里交流、分享：
 
 <div align="center">
-<img src="../docs/wechat-group-qr.jpg" width="260" alt="rea-video 微信交流群二维码">
 </div>
 
 ## 致谢

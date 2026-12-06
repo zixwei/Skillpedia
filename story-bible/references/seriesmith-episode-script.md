@@ -119,7 +119,7 @@ sound: rustling raincoat, dripping water, distant birds
 ```
 
 Build it with `seriesmith check Shows\ep01` and then `seriesmith build
-Shows\ep01`; [INSTALL.md](../INSTALL.md) has the rest of the commands, and
+Shows\ep01`; INSTALL.md has the rest of the commands, and
 `docs/SCRIPT_CONVERSION.md` works a real screenplay scene through to
 shots if you are starting from one (the script-writing skill bundles it as
 `references/script_conversion.md`).
@@ -312,7 +312,7 @@ target-from-workflow`), named in `target:` like any other.
   **Final resolution** below.
 - `steps`, `lora` and `model` are optional per pass. `lora` takes one LoRA or a chain, as
   the script's `lora:` line does (`"lora": "turbo_8step.safetensors, soft_light.safetensors:0.6"`);
-  see [COMMANDS.md](COMMANDS.md), **Steps, model and LoRA**.
+  see COMMANDS.md, **Steps, model and LoRA**.
 - `series.target` names the video model the episode renders on. Leave it out unless you
   want one in particular: the series then renders on this machine's default, the model
   its owner picked or the first one installed (MiniMax H3, else LTX-2, else Wan 2.2), and

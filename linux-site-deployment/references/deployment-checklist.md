@@ -40,7 +40,7 @@ For an Apache backend, [`apache-backend.md`](apache-backend.md) gives Debian/Ubu
 - [ ] Review a narrow diff of the candidate config, route, document root, proxy target, and listener exposure.
 - [ ] Confirm the backend and management ports are not exposed unintentionally.
 - [ ] Confirm persistent SELinux labels and required permissions for custom content paths; do not disable SELinux to make a deployment work.
-- [ ] Keep firewall rules and certificate lifecycle under [`linux-firewall-ssl`](../../../07-security-and-hardening/linux-firewall-ssl/SKILL.md).
+- [ ] Keep firewall rules and certificate lifecycle under `linux-firewall-ssl`.
 
 ## 4. Preflight and cutover gate
 

@@ -99,7 +99,7 @@ It changes a report only by a dated note at its end. It reads the project's code
 
    | Report | Date | Question | Feeds | Replaced by |
    |---|---|---|---|---|
-   | [NN-<topic>.md](NN-<topic>.md) | YYYY-MM-DD | <the question>, or "Compares NN and NN" | <the choice it feeds> | — |
+   | NN-<topic>.md | YYYY-MM-DD | <the question>, or "Compares NN and NN" | <the choice it feeds> | — |
 
    ## Change log
 

@@ -66,6 +66,6 @@ first failing boundary.
 5. Validate with a fresh interpreter and the actual NPU stack. Record CPU fallback
    rather than describing a CPU result as NPU coverage.
 
-For broad CUDA-to-NPU migration, [the support reference](../../references/support-workflows.md)
+For broad CUDA-to-NPU migration, [the support reference](../torch-npu/references/support-workflows.md)
 describes the opt-in transfer shim and its process-wide effects. Importing this
 skill never enables that shim.

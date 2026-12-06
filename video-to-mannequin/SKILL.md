@@ -47,7 +47,7 @@ python3 scripts/inspect_video.py "<source_video_path>" --out "<work_dir>"
 
 ### 第 2 步：确定视觉标准与防风控安全规格
 
-默认采用经实测验证的 **「标准 3D 黏土睁眼白模 + 基础 T 恤长裤 + 绿幕」** 规格（详细模板见 [references/stage1-prompt-templates.md](./references/stage1-prompt-templates.md)）：
+默认采用经实测验证的 **「标准 3D 黏土睁眼白模 + 基础 T 恤长裤 + 绿幕」** 规格（详细模板见 references/stage1-prompt-templates.md）：
 
 | 维度 | 默认标准（已验证高过审 & 高还原） | 可选变体 |
 |---|---|---|
@@ -57,7 +57,7 @@ python3 scripts/inspect_video.py "<source_video_path>" --out "<work_dir>"
 | **背景光影** | 均匀平整、无纹理、无绿溢的标准哑光绿幕无缝影棚（`Matte Studio Chroma Key Green`）+ 柔和棚拍漫反射主光与细腻 AO | 纯净无缝浅灰白色影棚（`Clean Matte Light-Grey Cyclorama`） |
 | **音轨策略** | **模型侧静音生成（`audioGeneration: false`）+ 本地 FFmpeg 无损合回原音轨** | 网页端无版权语音素材可直接保留模型音频 |
 
-更多踩坑规避细节（输出审核拦截、眯眼变睁眼、1s 前遮挡露边、丝带失控拉长等）见 [references/troubleshooting-and-safety.md](./references/troubleshooting-and-safety.md)。
+更多踩坑规避细节（输出审核拦截、眯眼变睁眼、1s 前遮挡露边、丝带失控拉长等）见 references/troubleshooting-and-safety.md。
 
 ---
 
@@ -66,10 +66,10 @@ python3 scripts/inspect_video.py "<source_video_path>" --out "<work_dir>"
 无论用户是否直接调用模型生视频，每次均成套输出以下两段即用提示词：
 
 1. **阶段 1 提示词（原视频 → 白模 / 红白模母版）**：
-   - 按 [references/stage1-prompt-templates.md](./references/stage1-prompt-templates.md) 组装，包含精确分段时间戳、标准睁眼眼神规范、防风控 T 恤长裤规范、干扰物清除清单与 `ceil(duration)` 收尾段。
+   - 按 references/stage1-prompt-templates.md 组装，包含精确分段时间戳、标准睁眼眼神规范、防风控 T 恤长裤规范、干扰物清除清单与 `ceil(duration)` 收尾段。
    - 若供用户手动粘贴到即梦 / Seedance / 其他平台，统一用通用引用 **`@视频1`**；若通过 Renoise MCP 直接提交，替换为实际 `@material:<id>`。
 2. **阶段 2 提示词（白模 / 红白模母版 → 二创换人换背景）**：
-   - 按 [references/stage2-restyle-templates.md](./references/stage2-restyle-templates.md) 自动匹配当前人数模式（单人 / 多人红白 C 位锁人 / 多人全白），附带素材职责分离与防串人规则。
+   - 按 references/stage2-restyle-templates.md 自动匹配当前人数模式（单人 / 多人红白 C 位锁人 / 多人全白），附带素材职责分离与防串人规则。
 
 ---
 
@@ -85,7 +85,7 @@ python3 scripts/inspect_video.py "<source_video_path>" --out "<work_dir>"
      - 眼睛是否清晰睁开、视线方向准确（无误判眯眼）
      - 人物数量、入画时机与红白颜色是否全程锁定（无串色、无遮挡提前露边）
      - 原片字幕、水印、花屏、多余丝带/服装残影是否彻底清除
-     - 若被内容审核拦截，参照 [references/troubleshooting-and-safety.md](./references/troubleshooting-and-safety.md) 定位并修正后再请用户确认重跑。
+     - 若被内容审核拦截，参照 references/troubleshooting-and-safety.md 定位并修正后再请用户确认重跑。
 
 ---
 
@@ -105,8 +105,8 @@ bash scripts/mux_original_audio.sh "<silent_mannequin.mp4>" "<source_video.mp4>"
 
 ## 参考资料与案例
 
-- 阶段 1 全场景提示词模板：[references/stage1-prompt-templates.md](./references/stage1-prompt-templates.md)
-- 阶段 2 二创转绘提示词模板：[references/stage2-restyle-templates.md](./references/stage2-restyle-templates.md)
-- 实测避坑与审核风控手册：[references/troubleshooting-and-safety.md](./references/troubleshooting-and-safety.md)
-- 实战案例 1（16:9 5 人分批入画红白模 14s）：[examples/case1-multi-dance-redwhite.md](./examples/case1-multi-dance-redwhite.md)
-- 实战案例 2（9:16 单人卡通转人类白模 10s）：[examples/case2-cartoon-to-human.md](./examples/case2-cartoon-to-human.md)
+- 阶段 1 全场景提示词模板：references/stage1-prompt-templates.md
+- 阶段 2 二创转绘提示词模板：references/stage2-restyle-templates.md
+- 实测避坑与审核风控手册：references/troubleshooting-and-safety.md
+- 实战案例 1（16:9 5 人分批入画红白模 14s）：examples/case1-multi-dance-redwhite.md
+- 实战案例 2（9:16 单人卡通转人类白模 10s）：examples/case2-cartoon-to-human.md

@@ -54,4 +54,4 @@ IMG=$(./scripts/upload.sh grandma.jpg)
 | `scripts/download.sh` | Download the finished file by job record or `assetId` |
 | `scripts/account.sh` | Read the account's plan and weekly allowance used |
 
-[`SKILL.md`](./SKILL.md) is what the agent reads: the options, allowance costs, prompting rules (aspect ratio, dialogue, what to keep the same), chaining by `assetId`, and what to do on each error without paying twice. The full API reference is at [useapi.net/docs/api-muse-v1](https://useapi.net/docs/api-muse-v1?utm_source=github.com&utm_medium=skill&utm_campaign=muse-skill). A worked pipeline is in [`images-videos/`](../../images-videos).
+[`SKILL.md`](./SKILL.md) is what the agent reads: the options, allowance costs, prompting rules (aspect ratio, dialogue, what to keep the same), chaining by `assetId`, and what to do on each error without paying twice. The full API reference is at [useapi.net/docs/api-muse-v1](https://useapi.net/docs/api-muse-v1?utm_source=github.com&utm_medium=skill&utm_campaign=muse-skill). A worked pipeline is in `images-videos/`.

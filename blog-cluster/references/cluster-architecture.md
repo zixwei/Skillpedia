@@ -84,7 +84,7 @@ Mandatory links per spoke:
 1. **Spoke to pillar** (one link minimum)
    - Anchor: pillar primary keyword (natural variation allowed)
    - Position: within the first 3 paragraphs and again in the conclusion
-   - Example: `For a complete walkthrough, see our [AI marketing guide](pillar.md).`
+   - Example: `For a complete walkthrough, see our AI marketing guide.`
 2. **Pillar to each spoke**
    - Anchor: spoke's primary keyword
    - Position: in the relevant section of the pillar body

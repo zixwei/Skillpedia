@@ -37,14 +37,14 @@ Mitigation: Validate rule data against current official city notices and local o
 ## Reference(s):
 
 - [ClawHub skill page](https://clawhub.ai/danfeistar/skills/house-skills-kit)
-- [Repository overview](README.md)
-- [Calculator toolkit skill](skills/calc-toolkit/SKILL.md)
-- [Calculator toolkit README](skills/calc-toolkit/README.md)
-- [Sales talk library](skills/sales-talk-library/SKILL.md)
-- [Objection handling](skills/sales-objection-handling/SKILL.md)
-- [Closing SOP](skills/sales-closing-sop/SKILL.md)
-- [Reception SOP](skills/sales-reception-sop/SKILL.md)
-- [Kunming district reference](examples/kunming/references/plates.md)
+- Repository overview
+- Calculator toolkit skill
+- Calculator toolkit README
+- Sales talk library
+- Objection handling
+- Closing SOP
+- Reception SOP
+- Kunming district reference
 
 ## Skill Output:
 

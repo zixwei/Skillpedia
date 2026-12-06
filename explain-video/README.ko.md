@@ -21,7 +21,7 @@ TTS 음성 → 자막 → 배경 음악 → Playwright 화면 녹화 → ffmpeg 
 
 ## 사용법
 
-설치한 뒤([저장소 루트 README](../../README.ko.md#설치) 참고) Claude Code에 바로 말합니다:
+설치한 뒤(저장소 루트 README 참고) Claude Code에 바로 말합니다:
 
 > XXX를 주제로 설명 영상 하나 만들어 줘
 

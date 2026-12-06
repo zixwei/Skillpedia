@@ -1,12 +1,6 @@
 # charles-hero-mockups
 
 <p align="center">
-<img src="gallery/vanta.jpg" width="49%" alt="Vanta, electric motorcycles: white and graphite, with a line of signal red">
-<img src="gallery/halden.jpg" width="49%" alt="Halden Dance Theatre: bottle green and bone, with vermilion silk">
-<img src="gallery/glimra.jpg" width="49%" alt="Glimra sunglasses: blush and deep wine, with kelly green">
-<img src="gallery/flow-lab.jpg" width="49%" alt="Flow Lab dance classes: mauve taupe and pale lavender, with lavender chrome">
-<img src="gallery/tropi.jpg" width="49%" alt="Tropi mango soda: orange and cream, with lime">
-<img src="gallery/still-waters.jpg" width="49%" alt="Still Waters retreats: brown and pale gold, with glowing gold">
 </p>
 
 See a landing page's look before you build it: poster-like hero images, each with one bold accent colour.
@@ -42,7 +36,7 @@ check that reads every word back only runs on macOS.
 
 ## Pairs with
 
-[charles-color-analysis](../../design/charles-color-analysis/) to check the palette, and
-[charles-unreasonable-craft](../../design/charles-unreasonable-craft/) to build the real page.
+charles-color-analysis to check the palette, and
+charles-unreasonable-craft to build the real page.
 
 It was called `charles-accent-heroes` until 16 Nov 2026.

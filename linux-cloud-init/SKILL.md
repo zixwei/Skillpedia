@@ -38,7 +38,7 @@ Two-family skill — but mind the distinction:
 Write **distro-neutral** cloud-config where possible (use `package_update`,
 network-config v2, and group `wheel` on RHEL). See
 [`references/kickstart-reference.md`](references/kickstart-reference.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -407,4 +407,4 @@ cd /tmp/autoinstall && python3 -m http.server 3003
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

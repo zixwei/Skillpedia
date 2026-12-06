@@ -47,5 +47,5 @@ bitstream/PDI) — it does not build them. *Segmented Configuration* (`boot.pdi`
 that flow already produced.
 
 For **which** skill does what and how they connect (who produces the ELFs / bitstream / PDI this
-skill packages), see [`chaining.md`](../chaining.md). This skill's own `SKILL.md` holds the BIF rules
+skill packages), see [`chaining.md`](../app/chaining.md). This skill's own `SKILL.md` holds the BIF rules
 and the full `bootgen` recipe.

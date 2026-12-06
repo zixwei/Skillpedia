@@ -396,6 +396,6 @@ int main() {
 
 ## See Also
 
-- [Authentication Flow Pattern](../examples/authentication-pattern.md)
+- [Authentication Flow Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md)
 - [Common Build Errors](build-errors.md)
 - [SDK Initialization](../SKILL.md#initialization)

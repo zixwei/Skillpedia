@@ -73,9 +73,9 @@ naming the project and offering a first draft.
 
 | Script | Role |
 |---|---|
-| [`scripts/headline_scorer.py`](scripts/headline_scorer.py) | Headline 0-100 on audience / outcome / proof / searchability / clarity, plus the 220-char cap and front-load check. |
-| [`scripts/profile_completeness_auditor.py`](scripts/profile_completeness_auditor.py) | Whole profile 0-100 across 14 weighted checks; fixes ranked by points per hour with a first-hour plan. |
-| [`scripts/about_section_builder.py`](scripts/about_section_builder.py) | Assembles the About section from named parts and refuses a broken fold, a missing CTA, or an over-length section. |
+| `scripts/headline_scorer.py` | Headline 0-100 on audience / outcome / proof / searchability / clarity, plus the 220-char cap and front-load check. |
+| `scripts/profile_completeness_auditor.py` | Whole profile 0-100 across 14 weighted checks; fixes ranked by points per hour with a first-hour plan. |
+| `scripts/about_section_builder.py` | Assembles the About section from named parts and refuses a broken fold, a missing CTA, or an over-length section. |
 
 ## References and assets
 
@@ -83,7 +83,7 @@ naming the project and offering a first draft.
 - [`references/headline_and_positioning.md`](references/headline_and_positioning.md) — the 220 characters that follow you everywhere (7 sources)
 
 - [`assets/profile_worksheet.md`](assets/profile_worksheet.md) — fillable section-by-section worksheet
-- [`assets/example_profile.json`](assets/example_profile.json) — input shape for the auditor
+- `assets/example_profile.json` — input shape for the auditor
 
 ## Distinct from
 

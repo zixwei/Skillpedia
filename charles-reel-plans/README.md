@@ -1,7 +1,6 @@
 # charles-reel-plans
 
 <p align="center">
-<img src="examples/plan-page.jpg" width="100%" alt="The plan page: the reel at 2009 with the list, the stopwatch and Facebook's Like row under the chin, and the script beside it with that line lit">
 </p>
 
 Plans a reel before you film it, and gives you one page with everything for the video.

@@ -101,7 +101,7 @@ Standalone one-folder installs may prepare a bounded proposal only; without the 
 - **AI-citable page work:** [geo-content-optimizer](../geo-content-optimizer/SKILL.md)
 - **New page:** [content-writer](../content-writer/SKILL.md)
 - **Canon conflict:** [narrative-registry](../narrative-registry/SKILL.md)
-- **Archive/erase:** [memory-management](../memory-management/SKILL.md)
+- **Archive/erase:** memory-management
 
 ## Helper notes
 

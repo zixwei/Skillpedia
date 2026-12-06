@@ -6,7 +6,7 @@ Required and optional connectors per skill, plus each skill's zero-connector fal
 
 Every skill works with zero connectors. "Required" below means required for the *connected* path — the fallback column is always available.
 
-**Call shapes.** Parameter shapes that connectors require and tool descriptions do not make obvious are collected in [`../../../shared/connector-call-shapes.md`](../../../shared/connector-call-shapes.md); a skill reads the row for a connector before its first call to it.
+**Call shapes.** Parameter shapes that connectors require and tool descriptions do not make obvious are collected in `../../../shared/connector-call-shapes.md`; a skill reads the row for a connector before its first call to it.
 
 **One product, possibly two entries.** The owner's own connector and the plugin's manifest registration of it (`small-business:<name>`) count as one; a gate opens if either is authorized (`../../../shared/connector-neutrality.md`, "One connector, two registrations").
 

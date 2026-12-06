@@ -244,7 +244,7 @@ function List<T extends HasId>({ items }: { items: T[] }) {
 }
 ```
 
-See [generic-components.md](examples/generic-components.md) for Select, List, Modal, FormField patterns.
+See generic-components.md for Select, List, Modal, FormField patterns.
 
 </generic_components>
 
@@ -305,7 +305,7 @@ function UserProfile({ userPromise }: { userPromise: Promise<User> }) {
 }
 ```
 
-See [server-components.md](examples/server-components.md) for parallel fetching, streaming, error boundaries.
+See server-components.md for parallel fetching, streaming, error boundaries.
 
 </server_components>
 
@@ -383,8 +383,8 @@ NEVER:
 - [hooks.md](references/hooks.md) - useState, useRef, useReducer, useContext, custom hooks
 - [event-handlers.md](references/event-handlers.md) - all event types, generic handlers
 - [react-19-patterns.md](references/react-19-patterns.md) - useActionState, use(), useOptimistic, migration
-- [generic-components.md](examples/generic-components.md) - Table, Select, List, Modal patterns
-- [server-components.md](examples/server-components.md) - async components, Server Actions, streaming
+- generic-components.md - Table, Select, List, Modal patterns
+- server-components.md - async components, Server Actions, streaming
 - [tanstack-router.md](references/tanstack-router.md) - TanStack Router typed routes, search params, navigation
 - [react-router.md](references/react-router.md) - React Router v7 loaders, actions, type generation, forms
 

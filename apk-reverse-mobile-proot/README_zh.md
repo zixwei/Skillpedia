@@ -45,7 +45,7 @@
 </p>
 
 <p align="center">
-  🌐 <a href="README.md">English</a> · <strong>中文</strong>
+  🌐 English · <strong>中文</strong>
 </p>
 
 <p align="center">
@@ -190,7 +190,7 @@ bash $SK/scripts/build_sign.sh ./work out.apk        # 重打包 + 签名
 
 - **修改类需求**（去广告 / 解锁权益 / 改功能 / 改限制）会先做**只读可行性预检**，先出一页报告回答
   **广告能不能 / 权益能不能 / 能否满足要求**，再决定是否补丁；没有预检报告不进补丁阶段。
-- 流程规则与补丁模式都在 [`SKILL.md`](SKILL.md)，每一步的细节在 [`references/`](references/)。
+- 流程规则与补丁模式都在 [`SKILL.md`](SKILL.md)，每一步的细节在 `references/`。
 - 全部命令在 proot Ubuntu（ARM64）实测可用，普通 Linux 也能跑。
 - 打发行包：`bash scripts/make_release.sh --name apk-reverse --public` → zip（+ 本地 `.sha256`；发布附件只传 `SHA256SUMS`），并解压复检。
 - 校验发行包：`bash scripts/verify_release.sh <zip>`（读 `.sha256` 或 `SHA256SUMS`）。
@@ -224,29 +224,29 @@ apk-reverse/
 
 ## 文档
 
-- [`references/identity-check.md`](references/identity-check.md) — 本地身份卡，不联网查应用
-- [`references/mobile-toolchain.md`](references/mobile-toolchain.md) — 工具链与安装
-- [`references/patch-patterns.md`](references/patch-patterns.md) — smali / 清单 / 布局补丁
-- [`references/protection-map.md`](references/protection-map.md) — 加固 / 完整性 / 抓包
-- [`references/device-verify.md`](references/device-verify.md)、[`references/device-control.md`](references/device-control.md) — 真机验证与操控
-- [`references/security-audit.md`](references/security-audit.md) — 导出组件、WebView、密钥
-- [`docs/STAGES.md`](docs/STAGES.md) — 六阶段总控：每阶段入口 / 产物 / 过门条件
-- [`docs/REPORT-TEMPLATE.md`](docs/REPORT-TEMPLATE.md) — 分析报告模板（结论先行 + 证据链）
-- [`docs/FEASIBILITY-REPORT.md`](docs/FEASIBILITY-REPORT.md) — 可行性预检模板（广告 / 权益 / 能否满足目标）
+- `references/identity-check.md` — 本地身份卡，不联网查应用
+- `references/mobile-toolchain.md` — 工具链与安装
+- `references/patch-patterns.md` — smali / 清单 / 布局补丁
+- `references/protection-map.md` — 加固 / 完整性 / 抓包
+- `references/device-verify.md`、`references/device-control.md` — 真机验证与操控
+- `references/security-audit.md` — 导出组件、WebView、密钥
+- `docs/STAGES.md` — 六阶段总控：每阶段入口 / 产物 / 过门条件
+- `docs/REPORT-TEMPLATE.md` — 分析报告模板（结论先行 + 证据链）
+- `docs/FEASIBILITY-REPORT.md` — 可行性预检模板（广告 / 权益 / 能否满足目标）
 - [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) — 第三方许可与署名（从 NOTICE 拆出）
-- [`docs/MCP-INTEGRATION.md`](docs/MCP-INTEGRATION.md) — JADX / Ghidra / IDA / Burp MCP 接入说明
-- [`scripts/frida/README.md`](scripts/frida/README.md) — Frida 脚本库（SSL unpinning / 反调试 / 退出拦截 / root 伪装 / Frida 隐藏 / 返回值替换）
-- [`tests/routing_cases.json`](tests/routing_cases.json) — 路由回归用例（CI 用 `scripts/check_routing.py` 校验）
-- [`docs/ENVIRONMENTS.md`](docs/ENVIRONMENTS.md) — 本机 proot / Termux / 桌面 Agent 三种环境对比与定位
-- [`references/kotlin-r8-recovery.md`](references/kotlin-r8-recovery.md) — R8/ProGuard 混淆与 Kotlin 名称恢复
-- [`references/api-extraction.md`](references/api-extraction.md) — 接口 / 鉴权头 / 第三方域名提取
-- [`references/on-device-tooling.md`](references/on-device-tooling.md) — 手机 GUI 工具链：MT 管理器 / NP 管理器 / LSPosed / Termux 与脚本分工
-- [`references/lsposed-modules.md`](references/lsposed-modules.md) — 重打包被拒时的 LSPosed 模块备选
-- [`references/decompilers.md`](references/decompilers.md) — 反编译器选型：jadx / Fernflower / ddc（含手机安装）
-- [`references/triage-playbook.md`](references/triage-playbook.md) — 15 分钟分诊清单
-- [`docs/EVIDENCE.md`](docs/EVIDENCE.md) — 证据分级与台账纪律（`scripts/ledger.py`）
-- [`docs/APP-INTEGRATION.md`](docs/APP-INTEGRATION.md) — 在手机 App 里使用本技能
-- [`references/native-fuzzing.md`](references/native-fuzzing.md) — 原生层模糊测试（AFL++/ASan）可行性
+- `docs/MCP-INTEGRATION.md` — JADX / Ghidra / IDA / Burp MCP 接入说明
+- `scripts/frida/README.md` — Frida 脚本库（SSL unpinning / 反调试 / 退出拦截 / root 伪装 / Frida 隐藏 / 返回值替换）
+- `tests/routing_cases.json` — 路由回归用例（CI 用 `scripts/check_routing.py` 校验）
+- `docs/ENVIRONMENTS.md` — 本机 proot / Termux / 桌面 Agent 三种环境对比与定位
+- `references/kotlin-r8-recovery.md` — R8/ProGuard 混淆与 Kotlin 名称恢复
+- `references/api-extraction.md` — 接口 / 鉴权头 / 第三方域名提取
+- `references/on-device-tooling.md` — 手机 GUI 工具链：MT 管理器 / NP 管理器 / LSPosed / Termux 与脚本分工
+- `references/lsposed-modules.md` — 重打包被拒时的 LSPosed 模块备选
+- `references/decompilers.md` — 反编译器选型：jadx / Fernflower / ddc（含手机安装）
+- `references/triage-playbook.md` — 15 分钟分诊清单
+- `docs/EVIDENCE.md` — 证据分级与台账纪律（`scripts/ledger.py`）
+- `docs/APP-INTEGRATION.md` — 在手机 App 里使用本技能
+- `references/native-fuzzing.md` — 原生层模糊测试（AFL++/ASan）可行性
 - 完整索引见 [`SKILL.md`](SKILL.md) 末尾
 
 <p align="right">(<a href="#关于">返回顶部</a>)</p>
@@ -316,7 +316,7 @@ bash scripts/verify_release.sh apk-reverse.zip SHA256SUMS
 
 **私有材料不公开**：游戏修改资料、过程记录、内部材料等私有包不公开、不授权。
 
-**第三方工具**：第三方工具、SDK、商标（jadx、apktool、Frida 等）按各自条款，本项目不代其授权，也不随包分发；方法参考与许可见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)，项目整体声明见 [`NOTICE`](NOTICE)。
+**第三方工具**：第三方工具、SDK、商标（jadx、apktool、Frida 等）按各自条款，本项目不代其授权，也不随包分发；方法参考与许可见 [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md)，项目整体声明见 `NOTICE`。
 
 **使用范围与免责**：本项目仅用于学习研究，以及**自己拥有或已获授权**应用的逆向分析；使用者自行承担数据丢失、设备与法律风险；不得用于攻击他人设备、未授权修改他人应用或违反平台条款。不提供任何担保，作者不对使用后果负责。
 

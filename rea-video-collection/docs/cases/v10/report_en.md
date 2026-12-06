@@ -9,8 +9,6 @@
 
 <!--mix-->
 
-![storyboard](storyboard_en.jpg)
-
 ## What makes it work
 
 - **The hook**: 0–4 s: a white screen with only the pale-purple line "OiiOi 视频复刻 现已上线" surfacing word by word; at 4.4 s the app UI slides in at an angle and the cursor immediately picks "视频复刻" and heads for "开始复刻": t
@@ -53,15 +51,15 @@ Picture, Camera and Overlays are what is visible on screen; Made with and Materi
 
 | # | Frames | Time | Length | What it says | Picture | Camera | Overlays | Made with (inferred) | Material (inferred) | Remake |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ![#1](shots/shot_001_first.jpg) | 0:00.0 | 8.8s | grab attention: Show the product name and "now l… | White background; 1–4 s a pale-purple li… | smooth move | — | code / template render 90% | rendered by the creator | code render · Part 1 |
-| 2 | ![#2](shots/shot_002_first.jpg) | 0:08.8 | 17.8s | add information: Explain how the tool works: bre… | Four code-animated segments joined by di… | static | — | code / template render 92% | logo / brand mark | code render · Part 1 |
-| 3 | ![#3](shots/shot_003_first.jpg) | 0:26.6 | 1.8s | turn: A light-to-dark change of scene signals th… | Navy-black background with fine grid lin… | static | — | code / template render 94% | rendered by the creator | code render · Part 1 |
-| 4 | ![#4](shots/shot_004_first.jpg) | 0:28.4 | 10.5s | add information: Turn the one-line instruction i… | Navy-black background with fine grid lin… | static | — | code / template render 94% | rendered by the creator | code render · Part 1 |
-| 5 | ![#5](shots/shot_005_first.jpg) | 0:38.9 | 2.3s | show evidence: One input yields finished videos … | Three cards in a row on the navy grid: a… | static | — | code / template render 85% | rendered by the creator; real or not, to confirm: embedded video clip | code render · Part 1 |
-| 6 | ![#6](shots/shot_006_first.jpg) | 0:41.2 | 3.3s | show evidence: Put the original and the remake s… | White UI: "OiiOi 视频复刻 · 保温杯带货" top left,… | whole-frame zoom / pan | — | code / template render 55% | rendered by the creator | code render · Part 1 |
-| 7 | ![#7](shots/shot_007_first.jpg) | 0:44.5 | 2.4s | add information: A bridging line introduces the … | Plain white background; one pale-purple … | static | — | code / template render 90% | rendered by the creator | code render · Part 1 |
-| 8 | ![#8](shots/shot_008_first.jpg) | 0:46.9 | 8.6s | add information: Show that versions can be confi… | White UI, first the reference / remake c… | static | — | code / template render 79% | rendered by the creator | code render · Part 1 |
-| 9 | ![#9](shots/shot_009_first.jpg) | 0:55.5 | 14.5s | deliver the conclusion: Close the pitch with "ea… | Plain white background; 55.5–58 s the pa… | smooth move | — | code / template render 94% | logo / brand mark | code render · Part 1 |
+| 1 | | 0:00.0 | 8.8s | grab attention: Show the product name and "now l… | White background; 1–4 s a pale-purple li… | smooth move | — | code / template render 90% | rendered by the creator | code render · Part 1 |
+| 2 | | 0:08.8 | 17.8s | add information: Explain how the tool works: bre… | Four code-animated segments joined by di… | static | — | code / template render 92% | logo / brand mark | code render · Part 1 |
+| 3 | | 0:26.6 | 1.8s | turn: A light-to-dark change of scene signals th… | Navy-black background with fine grid lin… | static | — | code / template render 94% | rendered by the creator | code render · Part 1 |
+| 4 | | 0:28.4 | 10.5s | add information: Turn the one-line instruction i… | Navy-black background with fine grid lin… | static | — | code / template render 94% | rendered by the creator | code render · Part 1 |
+| 5 | | 0:38.9 | 2.3s | show evidence: One input yields finished videos … | Three cards in a row on the navy grid: a… | static | — | code / template render 85% | rendered by the creator; real or not, to confirm: embedded video clip | code render · Part 1 |
+| 6 | | 0:41.2 | 3.3s | show evidence: Put the original and the remake s… | White UI: "OiiOi 视频复刻 · 保温杯带货" top left,… | whole-frame zoom / pan | — | code / template render 55% | rendered by the creator | code render · Part 1 |
+| 7 | | 0:44.5 | 2.4s | add information: A bridging line introduces the … | Plain white background; one pale-purple … | static | — | code / template render 90% | rendered by the creator | code render · Part 1 |
+| 8 | | 0:46.9 | 8.6s | add information: Show that versions can be confi… | White UI, first the reference / remake c… | static | — | code / template render 79% | rendered by the creator | code render · Part 1 |
+| 9 | | 0:55.5 | 14.5s | deliver the conclusion: Close the pitch with "ea… | Plain white background; 55.5–58 s the pa… | smooth move | — | code / template render 94% | logo / brand mark | code render · Part 1 |
 
 ## Remake it yourself: do it in this order
 
@@ -116,28 +114,22 @@ Per-shot motion timeline (measured: positions in % of frame width / height, colo
 
 <details class="ref"><summary>Motion #1 0.0–8.8s · 9 events</summary>
 
-![#1 0.0–8.8s](shots/shot_001_strip.jpg)
-
 - Ground #fbfcfd; other main colours #f1f4f9 #e3cec5 #caa290 #4171fc
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#1 0.0–8.8s](shots/shot_001_elements.jpg)
-
-1. 1.13–4.13s · middle (x 36%–56%, y 48%–56%) · appears, slides rightward, ease-out · #e7e5fd · text “OiiOi 视频复刻 / OiiOi 视频复刻现已上线” · [crop](shots/shot_001_el_01.jpg)
-2. 4.13–5.13s · middle (x 44%–62%, y 44%–56%) · disappears, ease-out · #dad8fb · text “OiiOi 视频复刻现已上线” · [crop](shots/shot_001_el_02.jpg)
-3. 4.53–8.73s · middle left (x 2%–40%, y 32%–88%) · appears, slides upward, linear · #e6d7cf · text “Oiioi / OiiOi 视频复刻 / 我的作品” · [crop](shots/shot_001_el_03.jpg)
-4. 4.53–5.13s · middle right (x 80%–96%, y 52%–64%) · appears, linear · #486ffd · text “开始复刻” · [crop](shots/shot_001_el_04.jpg)
-5. 4.53–5.53s · bottom (x 40%–42%, y 68%–80%) · appears, slides upward, linear · #d8d7de · [crop](shots/shot_001_el_05.jpg)
-6. 4.60–7.73s · middle (x 44%–67%, y 24%–64%) · changes, moves upward, ease-out · #ecedf6 · text “OiiOi 视频复刻现已上线 / 视频生成 / 上传” · [crop](shots/shot_001_el_06.jpg)
-7. 6.47–7.87s · middle right (x 60%–89%, y 20%–48%) · changes, moves rightward, ease-in-out · #efeef7 · text “视频生成 / 图片生成 / 视频复刻” · [crop](shots/shot_001_el_07.jpg)
-8. 6.93–7.73s · middle right (x 58%–87%, y 24%–48%) · changes, moves downward, ease-in-out · #fdfdfd · text “视频生成 / 图片生成 / 视频复刻” · [crop](shots/shot_001_el_08.jpg)
-9. 8.13–8.73s · middle right (x 67%–96%, y 44%–68%) · changes, moves upward, ease-in · #a7bafd · text “开始复刻” · [crop](shots/shot_001_el_09.jpg)
+1. 1.13–4.13s · middle (x 36%–56%, y 48%–56%) · appears, slides rightward, ease-out · #e7e5fd · text “OiiOi 视频复刻 / OiiOi 视频复刻现已上线”
+2. 4.13–5.13s · middle (x 44%–62%, y 44%–56%) · disappears, ease-out · #dad8fb · text “OiiOi 视频复刻现已上线”
+3. 4.53–8.73s · middle left (x 2%–40%, y 32%–88%) · appears, slides upward, linear · #e6d7cf · text “Oiioi / OiiOi 视频复刻 / 我的作品”
+4. 4.53–5.13s · middle right (x 80%–96%, y 52%–64%) · appears, linear · #486ffd · text “开始复刻”
+5. 4.53–5.53s · bottom (x 40%–42%, y 68%–80%) · appears, slides upward, linear · #d8d7de
+6. 4.60–7.73s · middle (x 44%–67%, y 24%–64%) · changes, moves upward, ease-out · #ecedf6 · text “OiiOi 视频复刻现已上线 / 视频生成 / 上传”
+7. 6.47–7.87s · middle right (x 60%–89%, y 20%–48%) · changes, moves rightward, ease-in-out · #efeef7 · text “视频生成 / 图片生成 / 视频复刻”
+8. 6.93–7.73s · middle right (x 58%–87%, y 24%–48%) · changes, moves downward, ease-in-out · #fdfdfd · text “视频生成 / 图片生成 / 视频复刻”
+9. 8.13–8.73s · middle right (x 67%–96%, y 44%–68%) · changes, moves upward, ease-in · #a7bafd · text “开始复刻”
 
 </details>
 
 <details class="ref"><summary>Motion #2 8.8–26.6s (dissolve in) · 0 events</summary>
-
-![#2 8.8–26.6s (dissolve in)](shots/shot_002_strip.jpg)
 
 - Ground #f9fcfd; other main colours #f4f3f8 #d9dee3 #bfc7c9
 - No element motion measured (still picture or only slight changes)
@@ -146,139 +138,111 @@ Element crops (numbers match the motion list below; L = the continuously moving 
 
 <details class="ref"><summary>Motion #3 26.6–28.4s · 1 events</summary>
 
-![#3 26.6–28.4s](shots/shot_003_strip.jpg)
-
 - Ground #070d15; other main colours #060f1d #0a132a #101724 #101d37
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#3 26.6–28.4s](shots/shot_003_elements.jpg)
-
-- [crop L1](shots/shot_003_ly_01.jpg) [crop L2](shots/shot_003_ly_02.jpg) · Continuous layer: 6% of the frame moves through the whole shot (x 22%–78%, y 40%–64%), e.g. drifting gradients, particle flow, breathing glow
-1. 28.23–28.30s · middle (x 27%–73%, y 24%–60%) · changes, instant · #2f3648 · text “Oiioi / 参考这条带货视频，把产品换成我的保温杯，保留原片的节奏、镜头 / 和卖点结构，再出一版广告片和三条投放素材” · [crop](shots/shot_003_el_01.jpg)
+- Continuous layer: 6% of the frame moves through the whole shot (x 22%–78%, y 40%–64%), e.g. drifting gradients, particle flow, breathing glow
+1. 28.23–28.30s · middle (x 27%–73%, y 24%–60%) · changes, instant · #2f3648 · text “Oiioi / 参考这条带货视频，把产品换成我的保温杯，保留原片的节奏、镜头 / 和卖点结构，再出一版广告片和三条投放素材”
 
 </details>
 
 <details class="ref"><summary>Motion #4 28.4–38.9s (dissolve in) · 10 events</summary>
 
-![#4 28.4–38.9s (dissolve in)](shots/shot_004_strip.jpg)
-
 - Ground #070d15; other main colours #161b28 #0f1723 #061018 #070e1a
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#4 28.4–38.9s (dissolve in)](shots/shot_004_elements.jpg)
-
-1. 28.43–28.50s · bottom (x 29%–71%, y 60%–100%) · changes, instant · #090d14 · text “解锁 / 海出 / 品牌广告” · [crop](shots/shot_004_el_01.jpg)
-2. 29.37–31.30s · bottom (x 38%–42%, y 80%–92%) · disappears, moves upward, ease-out · #171530 · text “解锁” · [crop](shots/shot_004_el_02.jpg)
-3. 29.70–29.90s · middle (x 56%–71%, y 32%–44%) · changes, moves rightward, linear · #090d14 · text “投放视频” · [crop](shots/shot_004_el_03.jpg)
-4. 32.83–32.90s · middle right (x 67%–87%, y 44%–48%) · appears, instant · #1b1e31 · text “保留” · [crop](shots/shot_004_el_04.jpg)
-5. 35.23–37.43s · middle (x 38%–53%, y 32%–40%) · changes, moves rightward, linear · #111422 · text “电商带货” · [crop](shots/shot_004_el_05.jpg)
-6. 36.03–37.97s · middle left (x 9%–13%, y 20%–52%) · disappears, moves upward, ease-in-out · #1e253e · [crop](shots/shot_004_el_06.jpg)
-7. 36.23–37.43s · middle (x 18%–56%, y 20%–64%) · disappears, moves leftward, linear · #202842 · text “电商带货 / 广告片 / 解锁” · [crop](shots/shot_004_el_07.jpg)
-8. 36.83–37.43s · middle left (x 7%–13%, y 16%–60%) · disappears, moves downward, ease-in-out · #20283e · [crop](shots/shot_004_el_08.jpg)
-9. 37.63–38.83s · middle (x 0%–84%, y 20%–100%) · appears, unfolds upward (draw-on / grow / wipe), ease-in-out · #171b28 · text “电商带货 / 保留 / 解锁” · [crop](shots/shot_004_el_09.jpg)
-10. 38.70–38.77s · middle right (x 89%–96%, y 24%–68%) · changes, instant · #090d14 · [crop](shots/shot_004_el_10.jpg)
+1. 28.43–28.50s · bottom (x 29%–71%, y 60%–100%) · changes, instant · #090d14 · text “解锁 / 海出 / 品牌广告”
+2. 29.37–31.30s · bottom (x 38%–42%, y 80%–92%) · disappears, moves upward, ease-out · #171530 · text “解锁”
+3. 29.70–29.90s · middle (x 56%–71%, y 32%–44%) · changes, moves rightward, linear · #090d14 · text “投放视频”
+4. 32.83–32.90s · middle right (x 67%–87%, y 44%–48%) · appears, instant · #1b1e31 · text “保留”
+5. 35.23–37.43s · middle (x 38%–53%, y 32%–40%) · changes, moves rightward, linear · #111422 · text “电商带货”
+6. 36.03–37.97s · middle left (x 9%–13%, y 20%–52%) · disappears, moves upward, ease-in-out · #1e253e
+7. 36.23–37.43s · middle (x 18%–56%, y 20%–64%) · disappears, moves leftward, linear · #202842 · text “电商带货 / 广告片 / 解锁”
+8. 36.83–37.43s · middle left (x 7%–13%, y 16%–60%) · disappears, moves downward, ease-in-out · #20283e
+9. 37.63–38.83s · middle (x 0%–84%, y 20%–100%) · appears, unfolds upward (draw-on / grow / wipe), ease-in-out · #171b28 · text “电商带货 / 保留 / 解锁”
+10. 38.70–38.77s · middle right (x 89%–96%, y 24%–68%) · changes, instant · #090d14
 
 </details>
 
 <details class="ref"><summary>Motion #5 38.9–41.2s (dissolve in) · 3 events</summary>
 
-![#5 38.9–41.2s (dissolve in)](shots/shot_005_strip.jpg)
-
 - Ground #070d15; other main colours #cdbbac #f1e4d7 #a79384 #2d2b36
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#5 38.9–41.2s (dissolve in)](shots/shot_005_elements.jpg)
-
-- S1. never moves: shape / text block · x 48%–54%, y 60%–64% · #3f455b · text “品牌广告 / 促单” · [crop](shots/shot_005_st_01.jpg)
-- S2. never moves: shape / text block · x 24%–30%, y 72%–76% · #4b4d67 · text “电商带货” · [crop](shots/shot_005_st_02.jpg)
-- S3. never moves: shape / text block · x 72%–79%, y 72%–76% · #454865 · text “信息流投放” · [crop](shots/shot_005_st_03.jpg)
-- [crop L1](shots/shot_005_ly_01.jpg) [crop L2](shots/shot_005_ly_02.jpg) · Continuous layer: 15% of the frame moves through the whole shot (x 38%–84%, y 20%–84%), e.g. drifting gradients, particle flow, breathing glow
-1. 38.93–39.60s · middle (x 18%–64%, y 20%–72%) · appears, slides downward, ease-out · #b99f96 · text “品牌广告 / 生成中46% / 生成中86%” · [crop](shots/shot_005_el_01.jpg)
-2. 38.93–39.00s · middle right (x 84%–87%, y 20%–72%) · changes, instant · #090d14 · [crop](shots/shot_005_el_02.jpg)
-3. 39.40–39.60s · bottom left (x 22%–33%, y 76%–84%) · appears, ease-in · #3c69f2 · text “电商带货 / 生成中73% / √已完成” · [crop](shots/shot_005_el_03.jpg)
+- S1. never moves: shape / text block · x 48%–54%, y 60%–64% · #3f455b · text “品牌广告 / 促单”
+- S2. never moves: shape / text block · x 24%–30%, y 72%–76% · #4b4d67 · text “电商带货”
+- S3. never moves: shape / text block · x 72%–79%, y 72%–76% · #454865 · text “信息流投放”
+- Continuous layer: 15% of the frame moves through the whole shot (x 38%–84%, y 20%–84%), e.g. drifting gradients, particle flow, breathing glow
+1. 38.93–39.60s · middle (x 18%–64%, y 20%–72%) · appears, slides downward, ease-out · #b99f96 · text “品牌广告 / 生成中46% / 生成中86%”
+2. 38.93–39.00s · middle right (x 84%–87%, y 20%–72%) · changes, instant · #090d14
+3. 39.40–39.60s · bottom left (x 22%–33%, y 76%–84%) · appears, ease-in · #3c69f2 · text “电商带货 / 生成中73% / √已完成”
 
 </details>
 
 <details class="ref"><summary>Motion #6 41.2–44.5s · 6 events</summary>
 
-![#6 41.2–44.5s](shots/shot_006_strip.jpg)
-
 - Ground #fbfcfd; other main colours #ededed #e1ddda #d6cec8 #918a88
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#6 41.2–44.5s](shots/shot_006_elements.jpg)
-
-- [crop L1](shots/shot_006_ly_01.jpg) [crop L2](shots/shot_006_ly_02.jpg) · Continuous layer: 31% of the frame moves through the whole shot (x 11%–89%, y 0%–96%), e.g. drifting gradients, particle flow, breathing glow
-1. 41.27–43.13s · bottom (x 42%–89%, y 68%–72%) · disappears, moves rightward, linear · #edd2c8 · [crop](shots/shot_006_el_01.jpg)
-2. 41.47–41.87s · bottom (x 40%–58%, y 80%–88%) · disappears, moves leftward, linear · #7b7b7b · [crop](shots/shot_006_el_02.jpg)
-3. 42.67–43.13s · bottom (x 33%–82%, y 68%–72%) · disappears, moves rightward, linear · #e1cbc1 · [crop](shots/shot_006_el_03.jpg)
-4. 44.00–44.47s · middle (x 11%–91%, y 28%–68%) · disappears, moves leftward, ease-in · #c4b3a8 · text “参考视频 / 复刻成片 / 钩子” · [crop](shots/shot_006_el_04.jpg)
-5. 44.00–44.47s · bottom left (x 11%–20%, y 76%–80%) · appears, ease-in-out · #e5e5e7 · text “播放对比 / 批量投放版本” · [crop](shots/shot_006_el_05.jpg)
-6. 44.20–44.47s · middle right (x 80%–89%, y 32%–44%) · disappears, moves upward, ease-in-out · #edcfb5 · [crop](shots/shot_006_el_06.jpg)
+- Continuous layer: 31% of the frame moves through the whole shot (x 11%–89%, y 0%–96%), e.g. drifting gradients, particle flow, breathing glow
+1. 41.27–43.13s · bottom (x 42%–89%, y 68%–72%) · disappears, moves rightward, linear · #edd2c8
+2. 41.47–41.87s · bottom (x 40%–58%, y 80%–88%) · disappears, moves leftward, linear · #7b7b7b
+3. 42.67–43.13s · bottom (x 33%–82%, y 68%–72%) · disappears, moves rightward, linear · #e1cbc1
+4. 44.00–44.47s · middle (x 11%–91%, y 28%–68%) · disappears, moves leftward, ease-in · #c4b3a8 · text “参考视频 / 复刻成片 / 钩子”
+5. 44.00–44.47s · bottom left (x 11%–20%, y 76%–80%) · appears, ease-in-out · #e5e5e7 · text “播放对比 / 批量投放版本”
+6. 44.20–44.47s · middle right (x 80%–89%, y 32%–44%) · disappears, moves upward, ease-in-out · #edcfb5
 
 </details>
 
 <details class="ref"><summary>Motion #7 44.5–46.9s (dissolve in) · 5 events</summary>
 
-![#7 44.5–46.9s (dissolve in)](shots/shot_007_strip.jpg)
-
 - Ground #fbfcfd; other main colours —
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#7 44.5–46.9s (dissolve in)](shots/shot_007_elements.jpg)
-
-- [crop L1](shots/shot_007_ly_01.jpg) [crop L2](shots/shot_007_ly_02.jpg) · Continuous layer: 3% of the frame moves through the whole shot (x 31%–78%, y 48%–56%), e.g. drifting gradients, particle flow, breathing glow
-1. 44.60–44.67s · top (x 47%–87%, y 8%–16%) · changes, instant · #fdfdfd · [crop](shots/shot_007_el_01.jpg)
-2. 44.60–44.67s · middle right (x 53%–91%, y 24%–68%) · disappears, instant · #f3ede8 · [crop](shots/shot_007_el_02.jpg)
-3. 44.60–44.67s · middle left (x 11%–47%, y 24%–80%) · disappears, instant · #e8e8e9 · text “以及 / 以及按需” · [crop](shots/shot_007_el_03.jpg)
-4. 46.87–46.93s · middle left (x 11%–38%, y 44%–84%) · changes, instant · #e7e5f5 · text “以及 / 以及按需” · [crop](shots/shot_007_el_04.jpg)
-5. 46.87–46.93s · bottom (x 47%–87%, y 88%–100%) · appears, instant · #ededef · [crop](shots/shot_007_el_05.jpg)
+- Continuous layer: 3% of the frame moves through the whole shot (x 31%–78%, y 48%–56%), e.g. drifting gradients, particle flow, breathing glow
+1. 44.60–44.67s · top (x 47%–87%, y 8%–16%) · changes, instant · #fdfdfd
+2. 44.60–44.67s · middle right (x 53%–91%, y 24%–68%) · disappears, instant · #f3ede8
+3. 44.60–44.67s · middle left (x 11%–47%, y 24%–80%) · disappears, instant · #e8e8e9 · text “以及 / 以及按需”
+4. 46.87–46.93s · middle left (x 11%–38%, y 44%–84%) · changes, instant · #e7e5f5 · text “以及 / 以及按需”
+5. 46.87–46.93s · bottom (x 47%–87%, y 88%–100%) · appears, instant · #ededef
 
 </details>
 
 <details class="ref"><summary>Motion #8 46.9–55.5s (fade in) · 8 events</summary>
 
-![#8 46.9–55.5s (fade in)](shots/shot_008_strip.jpg)
-
 - Ground #f1f4f9; other main colours #f9fcfd #dee2e9 #c8cdda
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#8 46.9–55.5s (fade in)](shots/shot_008_elements.jpg)
-
-1. 47.00–49.13s · middle (x 24%–91%, y 0%–100%) · appears, unfolds upward (draw-on / grow / wipe), instant · #fae9db · text “证明 / 促单 / 版本B” · [crop](shots/shot_008_el_01.jpg)
-2. 47.00–52.00s · bottom left (x 22%–42%, y 64%–76%) · changes, moves downward, ease-out · #efeff4 · text “导出 / 在同一套爆款结构上，按投放需求生成多个版本” · [crop](shots/shot_008_el_02.jpg)
-3. 47.53–48.80s · bottom (x 13%–89%, y 44%–100%) · disappears, moves downward, ease-in · #d6c5be · text “证明 / 促单 / 播放对比” · [crop](shots/shot_008_el_03.jpg)
-4. 47.60–51.87s · top (x 24%–91%, y 0%–24%) · disappears, moves rightward, ease-out · #eceffb · text “参考这条带货视频，把产品换成我的保温杯，保留原片的节奏、镜头和卖 / 点结构，再出一版广告片和三条投放素材 / 复刻成片” · [crop](shots/shot_008_el_04.jpg)
-5. 51.53–52.00s · middle right (x 91%–100%, y 0%–96%) · changes, moves downward, ease-in-out · #f0f6f9 · [crop](shots/shot_008_el_05.jpg)
-6. 55.20–55.47s · top left (x 0%–36%, y 16%–44%) · disappears, moves upward, ease-in-out · #d3dbe2 · text “参考视频 / 播放对比 / 导出” · [crop](shots/shot_008_el_06.jpg)
-7. 55.27–55.47s · top left (x 0%–18%, y 0%–12%) · disappears, linear · #5277fc · text “参考视频 / 播放对比” · [crop](shots/shot_008_el_07.jpg)
-8. 55.27–55.47s · bottom (x 2%–80%, y 40%–96%) · disappears, moves upward, linear · #c6c9d9 · text “卖点 / 证明 / 促单” · [crop](shots/shot_008_el_08.jpg)
+1. 47.00–49.13s · middle (x 24%–91%, y 0%–100%) · appears, unfolds upward (draw-on / grow / wipe), instant · #fae9db · text “证明 / 促单 / 版本B”
+2. 47.00–52.00s · bottom left (x 22%–42%, y 64%–76%) · changes, moves downward, ease-out · #efeff4 · text “导出 / 在同一套爆款结构上，按投放需求生成多个版本”
+3. 47.53–48.80s · bottom (x 13%–89%, y 44%–100%) · disappears, moves downward, ease-in · #d6c5be · text “证明 / 促单 / 播放对比”
+4. 47.60–51.87s · top (x 24%–91%, y 0%–24%) · disappears, moves rightward, ease-out · #eceffb · text “参考这条带货视频，把产品换成我的保温杯，保留原片的节奏、镜头和卖 / 点结构，再出一版广告片和三条投放素材 / 复刻成片”
+5. 51.53–52.00s · middle right (x 91%–100%, y 0%–96%) · changes, moves downward, ease-in-out · #f0f6f9
+6. 55.20–55.47s · top left (x 0%–36%, y 16%–44%) · disappears, moves upward, ease-in-out · #d3dbe2 · text “参考视频 / 播放对比 / 导出”
+7. 55.27–55.47s · top left (x 0%–18%, y 0%–12%) · disappears, linear · #5277fc · text “参考视频 / 播放对比”
+8. 55.27–55.47s · bottom (x 2%–80%, y 40%–96%) · disappears, moves upward, linear · #c6c9d9 · text “卖点 / 证明 / 促单”
 
 </details>
 
 <details class="ref"><summary>Motion #9 55.5–70.0s (dissolve in) · 13 events</summary>
 
-![#9 55.5–70.0s (dissolve in)](shots/shot_009_strip.jpg)
-
 - Ground #fbfcfd; other main colours #e4e6ea
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#9 55.5–70.0s (dissolve in)](shots/shot_009_elements.jpg)
-
 - Continuous layer: 2% of the frame moves through the whole shot (x 24%–64%, y 48%–56%), e.g. drifting gradients, particle flow, breathing glow
-1. 60.57–62.57s · middle (x 24%–100%, y 0%–100%) · appears, slides leftward, linear · #e9d8f0 · text “现在， / 现在，复刻任何爆款都更简单 / 成片” · [crop](shots/shot_009_el_01.jpg)
-2. 60.57–62.23s · top left (x 0%–27%, y 16%–32%) · changes, moves rightward, linear · #e7d2ec · text “复刻 / 我的作” · [crop](shots/shot_009_el_02.jpg)
-3. 60.57–64.03s · bottom (x 13%–58%, y 36%–100%) · changes, moves upward, ease-out · #ededf2 · text “现在， / 现在，复刻任何爆款都更简单 / 成片” · [crop](shots/shot_009_el_03.jpg)
-4. 60.57–62.23s · bottom left (x 2%–16%, y 76%–100%) · changes, moves upward, linear · #fdfdfd · [crop](shots/shot_009_el_04.jpg)
-5. 60.57–62.23s · bottom (x 49%–80%, y 76%–100%) · appears, slides upward, ease-in-out · #decdf2 · [crop](shots/shot_009_el_05.jpg)
-6. 60.90–63.83s · middle (x 51%–60%, y 44%–56%) · disappears, moves upward, linear · #f6ebfc · text “现在，复刻任何爆款都更简单 / 成片也更懂你的品牌 / Oiioi视频复刻” · [crop](shots/shot_009_el_06.jpg)
-7. 61.17–62.17s · top left (x 0%–20%, y 0%–12%) · disappears, moves rightward, ease-in-out · #e9b3f5 · [crop](shots/shot_009_el_07.jpg)
-8. 61.57–62.37s · bottom (x 47%–80%, y 76%–100%) · disappears, moves rightward, linear · #f5d8f3 · [crop](shots/shot_009_el_08.jpg)
-9. 61.63–62.23s · top left (x 0%–16%, y 16%–36%) · disappears, moves rightward, linear · #e1dafa · text “模板 / 复刻 / 刻成片·品牌动效” · [crop](shots/shot_009_el_09.jpg)
-10. 61.77–62.23s · bottom left (x 4%–20%, y 76%–96%) · disappears, moves downward, linear · #e5a7ef · [crop](shots/shot_009_el_10.jpg)
-11. 63.17–63.77s · middle (x 49%–67%, y 48%–56%) · disappears, moves leftward, ease-in-out · #b6acf7 · text “现在，复刻任何爆款都更简单 / 成片也更懂你的品牌 / Oiioi视频复刻” · [crop](shots/shot_009_el_11.jpg)
-12. 64.03–66.03s · bottom (x 60%–71%, y 72%–88%) · disappears, moves upward, ease-out · #ebdff2 · [crop](shots/shot_009_el_12.jpg)
-13. 65.57–67.23s · middle left (x 2%–33%, y 24%–44%) · disappears, moves leftward, linear · #ededf2 · text “紫材库 / 复刻 / 模板” · [crop](shots/shot_009_el_13.jpg)
+1. 60.57–62.57s · middle (x 24%–100%, y 0%–100%) · appears, slides leftward, linear · #e9d8f0 · text “现在， / 现在，复刻任何爆款都更简单 / 成片”
+2. 60.57–62.23s · top left (x 0%–27%, y 16%–32%) · changes, moves rightward, linear · #e7d2ec · text “复刻 / 我的作”
+3. 60.57–64.03s · bottom (x 13%–58%, y 36%–100%) · changes, moves upward, ease-out · #ededf2 · text “现在， / 现在，复刻任何爆款都更简单 / 成片”
+4. 60.57–62.23s · bottom left (x 2%–16%, y 76%–100%) · changes, moves upward, linear · #fdfdfd
+5. 60.57–62.23s · bottom (x 49%–80%, y 76%–100%) · appears, slides upward, ease-in-out · #decdf2
+6. 60.90–63.83s · middle (x 51%–60%, y 44%–56%) · disappears, moves upward, linear · #f6ebfc · text “现在，复刻任何爆款都更简单 / 成片也更懂你的品牌 / Oiioi视频复刻”
+7. 61.17–62.17s · top left (x 0%–20%, y 0%–12%) · disappears, moves rightward, ease-in-out · #e9b3f5
+8. 61.57–62.37s · bottom (x 47%–80%, y 76%–100%) · disappears, moves rightward, linear · #f5d8f3
+9. 61.63–62.23s · top left (x 0%–16%, y 16%–36%) · disappears, moves rightward, linear · #e1dafa · text “模板 / 复刻 / 刻成片·品牌动效”
+10. 61.77–62.23s · bottom left (x 4%–20%, y 76%–96%) · disappears, moves downward, linear · #e5a7ef
+11. 63.17–63.77s · middle (x 49%–67%, y 48%–56%) · disappears, moves leftward, ease-in-out · #b6acf7 · text “现在，复刻任何爆款都更简单 / 成片也更懂你的品牌 / Oiioi视频复刻”
+12. 64.03–66.03s · bottom (x 60%–71%, y 72%–88%) · disappears, moves upward, ease-out · #ebdff2
+13. 65.57–67.23s · middle left (x 2%–33%, y 24%–44%) · disappears, moves leftward, linear · #ededf2 · text “紫材库 / 复刻 / 模板”
 
 </details>
 
@@ -324,8 +288,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 ## Sound
 
-![audio](audio_en.png)
-
 - loudness -17.4 dBFS, peak -0.8 dBFS; sound runs across cuts, laid in post as one bed (background changes 4.2dB at cuts vs 2.9dB within shots)
 - Sources: Video type: music bed only (no voice) → music: stock library music (leaning, to confirm); SFX: added in post from an SFX library / editor (leaning, to confirm)
 
@@ -349,7 +311,7 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 | Sound | Listen | Type | Times used | At | On screen |
 |---|---|---|---|---|---|
-| F1 | [listen](sfx/sfx_01.wav) | pop | 1 | 60.6s | — |
+| F1 | | pop | 1 | 60.6s | — |
 
 - Remake: play each sound first (separated out, without voice or music), find one similar effect in the editor's library, and place it at every time listed under “At”
 
@@ -370,8 +332,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 Each shot has two parts: what is visible on screen, and how the tools infer it was made (with the basis); remake prompts last. Folded by default.
 
 <details class="ref"><summary>#1 00:00.000–00:08.800 · code / template render</summary>
-
-![shot_001](shots/shot_001.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: White background; 1–4 s a pale-purple line "OiiOi 视频复刻 现已上线" (OiiOi Video Remake, now live) fades in word by word and fades out; at 4.4 s a tilted app window (icon rail on the left, tabs "创作 / 模板 / 复刻 / 素材库 / 我的作品" on top, a "参考视频.mp4" card with the host thumbnail in the middle, a "模式" dropdown and a blue "开始复刻" button on the right) slides up from the lower right while the virtual camera slowly pushes in and pans left; at 6.5 s the cursor opens the dropdown, three items unfold and "视频复刻" is picked; at 8 s the cursor moves to "开始复刻" and the shot dissolves to the next.
@@ -399,8 +359,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#2 00:08.800–00:26.567 · code / template render; brings in real material (logo / brand mark)</summary>
 
-![shot_002](shots/shot_002.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Four code-animated segments joined by dissolves: (1) white tagline "开启 一种 复刻爆款 的新方式" (a new way to remake hit videos) fading in word by word; (2) a tilted shot-breakdown UI: five host thumbnails on top, a shot table below (shot 01 0.0–2.1s close-up "开场钩子·主播举杯", shot 02 2.1–4.8s medium "卖点·倒入热水", shot 03 close "证明·12小时仍冒热气", shot 04 wide "场景·通勤与办公"), slowly panning; (3) white tagline "逐帧拉片，读懂 每一个 爆款结构" (frame-by-frame breakdown, understand every hit's structure); (4) the colorful "OiiOi" wordmark centered on white, a rounded input box (purple-blue gradient outline) reading "问问OiiOi，想复刻什么？", then the prompt types out letter by letter: "参考这条带货视频，把产品换成我的保温杯，保留原片的节奏、镜头和卖点结构，再出一版广告片和三条投放素材" (use this sales video, swap in my insulated cup, keep the pacing, shots and selling-point structure, and also make a brand ad and three paid-media cuts), blue send button bottom right; at the end the whole screen dims to grey.
 - Text track (text in the picture/bottom): 开场钩子·主播举杯 / 特写 / 卖点·倒入热水 / 证明·12小时仍冒热气
@@ -427,8 +385,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#3 00:26.567–00:28.367 · code / template render</summary>
 
-![shot_003](shots/shot_003.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Navy-black background with fine grid lines; a grey-white "OiiOi" wordmark in the center and a rounded input box holding the full prompt below it; the outline turns from grey to a glowing blue stroke, blue send button bottom right; a blue radial-gradient glow in the lower left slowly pulses; static frame, dissolving into the dark section after 1.8 s.
 - Text track (text in the picture/middle): Oiioi
@@ -451,8 +407,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#4 00:28.367–00:38.867 · code / template render</summary>
-
-![shot_004](shots/shot_004.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Navy-black background with fine grid lines; 28.4–30 s dozens of small pale-purple words fly in from the edges and assemble into one line "解锁 电商带货 · 广告片 · 投放视频" (unlock live-commerce · brand ads · paid-media videos), key words in blue-violet; 31.9 s the line fades out and at 32.9 s "实时生成 分镜 与 素材" (storyboards and assets generated live) appears word by word, a thin line sweeping left to right beneath it; at 35 s a monospaced code block types out line by line in the lower left: "# 复刻脚本 · 保温杯带货 · 9:16 / ref = 拉片(“参考视频.mp4”) 5 镜头·快-慢-快 / shot_01…shot_05 = Shot(t=…, 景别=…, 内容=…) / generate(ref.结构, 产品=my_cup, 节奏=ref.节奏) / variants([“电商带货”, “品牌广告”, “信息流投放”])", with the blue glow breathing in the lower left; at 37.6 s the code block slides up and fades, and three rounded card outlines unfold from the bottom.
@@ -480,8 +434,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#5 00:38.867–00:41.200 · code / template render</summary>
 
-![shot_005](shots/shot_005.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Three cards in a row on the navy grid: a portrait card "电商带货" (live commerce) with the host holding the insulated cup on the left, a landscape card "品牌广告" (brand ad) with a glass perfume bottle on misty water in the middle, a portrait card "信息流投放" (feed ads) with a runner checking a smartwatch on a backlit street on the right; at 38.9 s all three pictures are blurred with "生成中 xx%" and a blue progress bar beneath; the left card sharpens first and turns into a "✓ 已完成" pill, the middle and right follow, and by 41 s all three are done; static frame.
 - Text track (text in the picture/bottom): 电商带货 / 信息流投放 / 生成中73% / 生成中19%
@@ -504,8 +456,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#6 00:41.200–00:44.533 · code / template render</summary>
-
-![shot_006](shots/shot_006.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: White UI: "OiiOi 视频复刻 · 保温杯带货" top left, the user's prompt in a pale-purple bubble top right; two video boxes side by side, "参考视频" (reference, black-and-white) on the left and "复刻成片" (remake, color) on the right, both the smiling host holding the insulated cup; between them four small blue-violet tags "钩子 / 卖点 / 证明 / 促单" (hook / selling point / proof / close) map the two structures one to one; a blue "▶ 播放对比" button and an "导出" (export) button bottom left, with the top of the "批量投放版本" form peeking in below; the cursor moves to "播放对比" and clicks, the progress bar under the right box advances; the page slowly pushes in; at 44 s it blurs out.
@@ -531,8 +481,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#7 00:44.533–00:46.933 · code / template render</summary>
 
-![shot_007](shots/shot_007.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Plain white background; one pale-purple line centered, "以及 按需 批量生成的 投放版本" (plus paid-media versions batch-generated on demand), fading in word by word from left to right with key words slightly darker; dissolves into the next UI after 2.4 s.
 - Text track (text in the picture/middle): 以及 / 以及按需 / 以及按需批量生成的投放版本
@@ -551,8 +499,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#8 00:46.933–00:55.500 · code / template render</summary>
-
-![shot_008](shots/shot_008.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: White UI, first the reference / remake comparison page, then the whole page scrolls up: the "批量投放版本" (batch ad versions) title and the line "在同一套爆款结构上，按投放需求生成多个版本" (several versions on the same hit structure, per your media needs), a "生成数量" field below where the cursor clicks in and changes the number to 3, then 12; two columns of version cards "版本A / 版本B …" appear below, each with a small blue square title and fields: length 15秒 / 30秒, main selling point "12小时长效保温" / "一键开盖·单手可喝", aspect 9:16竖屏 / 1:1方屏, asset count 2 / 6, predicted completion rate 31% / 38%; numbers and text fade in field by field; at 55 s the frame fades to white.
@@ -580,8 +526,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#9 00:55.500–01:10.000 · code / template render; brings in real material (logo / brand mark)</summary>
-
-![shot_009](shots/shot_009.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Plain white background; 55.5–58 s the pale-purple line "现在， 复刻任何爆款 都更简单" (now remaking any hit is easier) appears word by word and fades, then at 58.5 s "成片 也更懂 你的品牌" (and the result understands your brand better) does the same; at 60.3 s hundreds of red, pink, purple and blue glowing dots burst from the center to fill the frame, pull back at 61.5 s and at 62.7 s gather into a ring of tiny colored dots with a blue triangular play icon in the middle; at 63.9 s the camera pulls back and the ring lands on a tilted UI ("复刻成片 · 品牌动效" on top, icon rail on the left, a few grey placeholder text lines) that slowly pans; at 67.5 s the UI fades out and at 68.5 s the OiiOi gradient-ring logo + black "OiiOi" + grey "视频复刻" appear centered on white and hold to the end.

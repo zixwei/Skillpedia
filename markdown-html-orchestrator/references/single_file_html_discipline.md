@@ -50,9 +50,9 @@ Both fall back gracefully: if the CDN is blocked, fonts default to the system st
 
 ## Anti-patterns
 
-- ❌ External CSS file (`<link rel="stylesheet" href="./style.css">`) — recipient gets a broken page.
-- ❌ External JS file (`<script src="./app.js">`) — same problem.
-- ❌ External image references for hero/logo (`<img src="./logo.png">`) — base64-embed instead.
+- ❌ External CSS file (``) — recipient gets a broken page.
+- ❌ External JS file (``) — same problem.
+- ❌ External image references for hero/logo (``) — base64-embed instead.
 - ❌ React/Vue/Svelte/Alpine runtime — vanilla JS only.
 - ❌ Tailwind via CDN (`cdn.tailwindcss.com`) — 200 KB of unused CSS; just inline what you use.
 - ❌ Web Components requiring a custom-element registry from CDN — same problem.

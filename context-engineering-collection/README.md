@@ -26,9 +26,9 @@ These skills establish the foundational understanding required for all subsequen
 
 | Skill | Description |
 |-------|-------------|
-| [context-fundamentals](skills/context-fundamentals/) | Understand what context is, why it matters, and the anatomy of context in agent systems |
-| [context-degradation](skills/context-degradation/) | Recognize patterns of context failure: lost-in-middle, poisoning, distraction, and clash |
-| [context-compression](skills/context-compression/) | Design and evaluate compression strategies for long-running sessions |
+| [context-fundamentals](../context-fundamentals) | Understand what context is, why it matters, and the anatomy of context in agent systems |
+| [context-degradation](../context-degradation) | Recognize patterns of context failure: lost-in-middle, poisoning, distraction, and clash |
+| [context-compression](../context-compression) | Design and evaluate compression strategies for long-running sessions |
 
 ### Architectural Skills
 
@@ -36,12 +36,12 @@ These skills cover the patterns and structures for building effective agent syst
 
 | Skill | Description |
 |-------|-------------|
-| [multi-agent-patterns](skills/multi-agent-patterns/) | Master orchestrator, peer-to-peer, and hierarchical multi-agent architectures |
-| [long-horizon-prompting](skills/long-horizon-prompting/) | **NEW** Write pseudo-formal task briefs for long-running autonomous agents and parallel orchestrations: exact success predicates, non-counting outcomes, audit-gated return conditions, per-worker handoff contracts, effort floors, and diversity policies, modeled on the published GPT-5.6 Sol Ultra Cycle Double Cover prompt and Sakana AI's MASS workflow contracts |
-| [memory-systems](skills/memory-systems/) | Design short-term, long-term, and graph-based memory architectures |
-| [tool-design](skills/tool-design/) | Build tools that agents can use effectively |
-| [filesystem-context](skills/filesystem-context/) | Use filesystems for dynamic context discovery, tool output offloading, and plan persistence |
-| [hosted-agents](skills/hosted-agents/) | **NEW** Build background coding agents with sandboxed VMs, pre-built images, multiplayer support, and multi-client interfaces |
+| [multi-agent-patterns](../multi-agent-patterns) | Master orchestrator, peer-to-peer, and hierarchical multi-agent architectures |
+| [long-horizon-prompting](../long-horizon-prompting) | **NEW** Write pseudo-formal task briefs for long-running autonomous agents and parallel orchestrations: exact success predicates, non-counting outcomes, audit-gated return conditions, per-worker handoff contracts, effort floors, and diversity policies, modeled on the published GPT-5.6 Sol Ultra Cycle Double Cover prompt and Sakana AI's MASS workflow contracts |
+| [memory-systems](../memory-systems) | Design short-term, long-term, and graph-based memory architectures |
+| [tool-design](../tool-design) | Build tools that agents can use effectively |
+| [filesystem-context](../filesystem-context) | Use filesystems for dynamic context discovery, tool output offloading, and plan persistence |
+| [hosted-agents](../hosted-agents) | **NEW** Build background coding agents with sandboxed VMs, pre-built images, multiplayer support, and multi-client interfaces |
 
 ### Operational Skills
 
@@ -49,15 +49,15 @@ These skills address the ongoing operation and optimization of agent systems.
 
 | Skill | Description |
 |-------|-------------|
-| [context-optimization](skills/context-optimization/) | Apply compaction, masking, and caching strategies |
-| [self-managed-context](skills/self-managed-context/) | **NEW** Give the model read-write control over its own live context: context as an editable file, harness invariants (pinned prefix, edit gate, receipts, budget readouts, rollback), edit-position cache cost and suffix cache reuse, and steering or training context-editing strategy, based on Context Language Models |
-| [compaction-control-profiling](skills/compaction-control-profiling/) | **NEW** Qualify a model before it controls its own compaction: cross-policy context-budget sweeps, a five-metric compaction behavior profile, context anxiety and timing-instruction calibration, and per-model control assignment, based on NVIDIA's cross-model study of model-driven context management |
-| [latent-briefing](skills/latent-briefing/) | Share task-relevant orchestrator state with workers via task-guided KV cache compaction when the worker runtime is controllable |
-| [evaluation](skills/evaluation/) | Build evaluation frameworks for agent systems |
-| [advanced-evaluation](skills/advanced-evaluation/) | Master LLM-as-a-Judge techniques: direct scoring, pairwise comparison, rubric generation, and bias mitigation |
-| [harness-engineering](skills/harness-engineering/) | Design autonomous agent harnesses with locked metrics, durable logs, novelty gates, rollback, and human approval boundaries |
-| [instruction-surface-security](skills/instruction-surface-security/) | Protect persistent agent instructions and capabilities with a loader-enforced review boundary and fresh-session regression checks |
-| [self-improvement-loops](skills/self-improvement-loops/) | **NEW** Build loops where the harness itself is the optimization target: RSI, meta-harness search, failure-driven self-edits, evolutionary scaffold search, and acceptance gates for self-modifying systems |
+| [context-optimization](../context-optimization) | Apply compaction, masking, and caching strategies |
+| [self-managed-context](../self-managed-context) | **NEW** Give the model read-write control over its own live context: context as an editable file, harness invariants (pinned prefix, edit gate, receipts, budget readouts, rollback), edit-position cache cost and suffix cache reuse, and steering or training context-editing strategy, based on Context Language Models |
+| [compaction-control-profiling](../compaction-control-profiling) | **NEW** Qualify a model before it controls its own compaction: cross-policy context-budget sweeps, a five-metric compaction behavior profile, context anxiety and timing-instruction calibration, and per-model control assignment, based on NVIDIA's cross-model study of model-driven context management |
+| [latent-briefing](../latent-briefing) | Share task-relevant orchestrator state with workers via task-guided KV cache compaction when the worker runtime is controllable |
+| [evaluation](../evaluation) | Build evaluation frameworks for agent systems |
+| [advanced-evaluation](../advanced-evaluation) | Master LLM-as-a-Judge techniques: direct scoring, pairwise comparison, rubric generation, and bias mitigation |
+| [harness-engineering](../harness-engineering) | Design autonomous agent harnesses with locked metrics, durable logs, novelty gates, rollback, and human approval boundaries |
+| [instruction-surface-security](../instruction-surface-security) | Protect persistent agent instructions and capabilities with a loader-enforced review boundary and fresh-session regression checks |
+| [self-improvement-loops](../self-improvement-loops) | **NEW** Build loops where the harness itself is the optimization target: RSI, meta-harness search, failure-driven self-edits, evolutionary scaffold search, and acceptance gates for self-modifying systems |
 
 ### Development Methodology
 
@@ -65,7 +65,7 @@ These skills cover the meta-level practices for building LLM-powered projects.
 
 | Skill | Description |
 |-------|-------------|
-| [project-development](skills/project-development/) | Design and build LLM projects from ideation through deployment, including task-model fit analysis, pipeline architecture, and structured output design |
+| [project-development](../project-development) | Design and build LLM projects from ideation through deployment, including task-model fit analysis, pipeline architecture, and structured output design |
 
 ### Cognitive Architecture Skills
 
@@ -73,7 +73,7 @@ These skills cover formal cognitive modeling for rational agent systems.
 
 | Skill | Description |
 |-------|-------------|
-| [bdi-mental-states](skills/bdi-mental-states/) | **NEW** Transform external RDF context into agent mental states (beliefs, desires, intentions) using formal BDI ontology patterns for deliberative reasoning and explainability |
+| [bdi-mental-states](../bdi-mental-states) | **NEW** Transform external RDF context into agent mental states (beliefs, desires, intentions) using formal BDI ontology patterns for deliberative reasoning and explainability |
 
 ## Design Philosophy
 
@@ -201,12 +201,12 @@ The [examples](examples/) folder contains complete system designs that demonstra
 | Example | Description | Skills Applied |
 |---------|-------------|----------------|
 | [digital-brain-skill](examples/digital-brain-skill/) | **NEW** Personal operating system for founders and creators. Complete Claude Code skill with 6 modules, 4 automation scripts | context-fundamentals, context-optimization, memory-systems, tool-design, multi-agent-patterns, evaluation, project-development |
-| [x-to-book-system](examples/x-to-book-system/) | Multi-agent system that monitors X accounts and generates daily synthesized books | multi-agent-patterns, memory-systems, context-optimization, tool-design, evaluation |
-| [llm-as-judge-skills](examples/llm-as-judge-skills/) | Production-ready LLM evaluation tools with TypeScript implementation, 19 passing tests | advanced-evaluation, tool-design, context-fundamentals, evaluation |
-| [book-sft-pipeline](examples/book-sft-pipeline/) | Train models to write in any author's style. Includes Gertrude Stein case study with 70% human score on Pangram, $2 total cost | project-development, context-compression, multi-agent-patterns, evaluation |
-| [interleaved-thinking](examples/interleaved-thinking/) | Reasoning trace optimizer that captures, analyzes, and converts agent failure patterns into generated skills | evaluation, advanced-evaluation, context-degradation, harness-engineering |
-| [long-horizon-prompt-lab](examples/long-horizon-prompt-lab/) | Production-ready educational website: method guide, copyable task-brief template, four complete prompt rewrites, structural audits, and a caveated research/vendor reference catalog | long-horizon-prompting, harness-engineering, multi-agent-patterns, advanced-evaluation |
-| [instruction-surface-smoke-test](examples/instruction-surface-smoke-test/) | Smoke test of the instruction-surface protocol on Claude Code: a signed-approval launcher gate (11/11 decisions), 24 fresh sessions observed through canaries, and a finding that a nested `staged/CLAUDE.md` is lazily loaded | instruction-surface-security, evaluation, harness-engineering |
+| x-to-book-system | Multi-agent system that monitors X accounts and generates daily synthesized books | multi-agent-patterns, memory-systems, context-optimization, tool-design, evaluation |
+| llm-as-judge-skills | Production-ready LLM evaluation tools with TypeScript implementation, 19 passing tests | advanced-evaluation, tool-design, context-fundamentals, evaluation |
+| book-sft-pipeline | Train models to write in any author's style. Includes Gertrude Stein case study with 70% human score on Pangram, $2 total cost | project-development, context-compression, multi-agent-patterns, evaluation |
+| interleaved-thinking | Reasoning trace optimizer that captures, analyzes, and converts agent failure patterns into generated skills | evaluation, advanced-evaluation, context-degradation, harness-engineering |
+| long-horizon-prompt-lab | Production-ready educational website: method guide, copyable task-brief template, four complete prompt rewrites, structural audits, and a caveated research/vendor reference catalog | long-horizon-prompting, harness-engineering, multi-agent-patterns, advanced-evaluation |
+| instruction-surface-smoke-test | Smoke test of the instruction-surface protocol on Claude Code: a signed-approval launcher gate (11/11 decisions), 24 fresh sessions observed through canaries, and a finding that a nested `staged/CLAUDE.md` is lazily loaded | instruction-surface-security, evaluation, harness-engineering |
 
 Each example includes:
 - Complete PRD with architecture decisions
@@ -226,7 +226,7 @@ Includes detailed traceability in [HOW-SKILLS-BUILT-THIS.md](examples/digital-br
 
 ### LLM-as-Judge Skills Example
 
-The [llm-as-judge-skills](examples/llm-as-judge-skills/) example is a complete TypeScript implementation demonstrating:
+The llm-as-judge-skills example is a complete TypeScript implementation demonstrating:
 
 - **Direct Scoring**: Evaluate responses against weighted criteria with rubric support
 - **Pairwise Comparison**: Compare responses with position bias mitigation
@@ -235,7 +235,7 @@ The [llm-as-judge-skills](examples/llm-as-judge-skills/) example is a complete T
 
 ### Book SFT Pipeline Example
 
-The [book-sft-pipeline](examples/book-sft-pipeline/) example demonstrates training small models (8B) to write in any author's style:
+The book-sft-pipeline example demonstrates training small models (8B) to write in any author's style:
 
 - **Intelligent Segmentation**: Two-tier chunking with overlap for maximum training examples
 - **Prompt Diversity**: 15+ templates to prevent memorization and force style learning
@@ -346,7 +346,7 @@ skill-name/
 └── references/           # Optional: additional documentation and resources
 ```
 
-See the [template](template/) folder for the canonical skill structure.
+See the template folder for the canonical skill structure.
 
 ## Contributing
 

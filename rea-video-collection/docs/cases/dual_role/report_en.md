@@ -9,8 +9,6 @@
 
 <!--mix-->
 
-![storyboard](storyboard_en.jpg)
-
 ## What makes it work
 
 - **The hook**: 0–1.4 s opens on the diagnosis screenshot, red text 「不会。9 成扑街概率」 ("90% chance it flops") with the subtitle 「这条才发二十一分钟」 ("posted only 21 minutes ago"); at 1.4 s it cuts to the woman with the phone aski
@@ -55,16 +53,16 @@ Picture, Camera and Overlays are what is visible on screen; Made with and Materi
 
 | # | Frames | Time | Length | What it says | Picture | Camera | Overlays | Made with (inferred) | Material (inferred) | Remake |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ![#1](shots/shot_001_first.jpg) | 0:00.0 | 1.4s | grab attention: Open straight on a glaring bad-r… | Vertical template: dark grey background,… | smooth move | — | code / template render 77% | screen recording, UI screenshot | code render · Part 1 |
-| 2 | ![#2](shots/shot_002_first.jpg) | 0:01.4 | 1.5s | grab attention: The person affected asks back in… | Living room at night: a short-haired you… | smooth move | text, title | AI-generated video 85% | AI-generated | AI generation · G1 |
-| 3 | ![#3](shots/shot_003_first.jpg) | 0:02.8 | 1.0s | add information: The one who knows names the rea… | Study at night: a short-haired woman in … | smooth move | text, title | AI-generated video 68% | AI-generated | AI generation · G2 |
-| 4 | ![#4](shots/shot_004_first.jpg) | 0:03.9 | 2.0s | show evidence: Lay the three images side by side… | On the dark grey template, a horizontal … | smooth move | — | code / template render 79% | screen recording, UI screenshot | code render · Part 2 |
-| 5 | ![#5](shots/shot_005_first.jpg) | 0:05.8 | 1.7s | turn: Voice the viewer's most direct doubt | Same living room and young woman as #2: … | static | subtitle, title | AI-generated video 88% | AI-generated | AI generation · G3 |
-| 6 | ![#6](shots/shot_006_first.jpg) | 0:07.5 | 3.0s | show evidence: Compare against the top posts in … | On the dark grey template, a diagnosis-r… | smooth move | — | code / template render 79% | screen recording, UI screenshot | code render · Part 3 |
-| 7 | ![#7](shots/shot_007_first.jpg) | 0:10.5 | 1.0s | turn: A delighted follow-up that moves from diag… | Same living room and young woman as #2: … | static (subject moves) | subtitle, title | AI-generated video 85% | AI-generated | AI generation · G3 |
-| 8 | ![#8](shots/shot_008_first.jpg) | 0:11.5 | 1.9s | show evidence: Show the ready-made fixes the too… | On the dark grey template, a diagnosis-r… | smooth move | — | code / template render 77% | screen recording, UI screenshot | code render · Part 4 |
-| 9 | ![#9](shots/shot_009_first.jpg) | 0:13.5 | 2.7s | add information: State the requirement up front … | Same study and woman in the newsboy cap … | smooth move | subtitle, title | AI-generated video 88% | AI-generated | AI generation · G4 |
-| 10 | ![#10](shots/shot_010_first.jpg) | 0:16.1 | 2.9s | call to action: Land on the tool itself and tell… | On the dark grey template, a screenshot … | smooth move | — | code / template render 73% | UI screenshot | code render · Part 5 |
+| 1 | | 0:00.0 | 1.4s | grab attention: Open straight on a glaring bad-r… | Vertical template: dark grey background,… | smooth move | — | code / template render 77% | screen recording, UI screenshot | code render · Part 1 |
+| 2 | | 0:01.4 | 1.5s | grab attention: The person affected asks back in… | Living room at night: a short-haired you… | smooth move | text, title | AI-generated video 85% | AI-generated | AI generation · G1 |
+| 3 | | 0:02.8 | 1.0s | add information: The one who knows names the rea… | Study at night: a short-haired woman in … | smooth move | text, title | AI-generated video 68% | AI-generated | AI generation · G2 |
+| 4 | | 0:03.9 | 2.0s | show evidence: Lay the three images side by side… | On the dark grey template, a horizontal … | smooth move | — | code / template render 79% | screen recording, UI screenshot | code render · Part 2 |
+| 5 | | 0:05.8 | 1.7s | turn: Voice the viewer's most direct doubt | Same living room and young woman as #2: … | static | subtitle, title | AI-generated video 88% | AI-generated | AI generation · G3 |
+| 6 | | 0:07.5 | 3.0s | show evidence: Compare against the top posts in … | On the dark grey template, a diagnosis-r… | smooth move | — | code / template render 79% | screen recording, UI screenshot | code render · Part 3 |
+| 7 | | 0:10.5 | 1.0s | turn: A delighted follow-up that moves from diag… | Same living room and young woman as #2: … | static (subject moves) | subtitle, title | AI-generated video 85% | AI-generated | AI generation · G3 |
+| 8 | | 0:11.5 | 1.9s | show evidence: Show the ready-made fixes the too… | On the dark grey template, a diagnosis-r… | smooth move | — | code / template render 77% | screen recording, UI screenshot | code render · Part 4 |
+| 9 | | 0:13.5 | 2.7s | add information: State the requirement up front … | Same study and woman in the newsboy cap … | smooth move | subtitle, title | AI-generated video 88% | AI-generated | AI generation · G4 |
+| 10 | | 0:16.1 | 2.9s | call to action: Land on the tool itself and tell… | On the dark grey template, a screenshot … | smooth move | — | code / template render 73% | UI screenshot | code render · Part 5 |
 
 ## Remake it yourself: do it in this order
 
@@ -255,125 +253,105 @@ Per-shot motion timeline (measured: positions in % of frame width / height, colo
 
 <details class="ref"><summary>Motion #1 0.0–1.4s · 5 events</summary>
 
-![#1 0.0–1.4s](shots/shot_001_strip.jpg)
-
 - Ground #1e2931; other main colours #fbeef3 #b6aeb0 #ddd0d7 #8e8a8d
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#1 0.0–1.4s](shots/shot_001_elements.jpg)
-
-- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #ded9c9 · text “笔记没人看，先别删 / 笔记没人看，先别册” · [crop](shots/shot_001_st_01.jpg)
-- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e9e6d1 · [crop](shots/shot_001_st_02.jpg)
-- S3. never moves: shape / text block · x 0%–100%, y 40%–61% · #fdeff3 · text “0.TL;DR一这条会爆吗？ / 不会。9成扑街概率。预计24h数据：5-15赞/1-3评/3-8收藏 / 核心诊断（三个一票否决项）：” · [crop](shots/shot_001_st_03.jpg)
-- S4. never moves: shape / text block · x 24%–76%, y 88%–91% · #dde1e5 · text “这条才发二十一分钟” · [crop](shots/shot_001_st_04.jpg)
-- [crop L1](shots/shot_001_ly_01.jpg) [crop L2](shots/shot_001_ly_02.jpg) · Continuous layer: 35% of the frame moves through the whole shot (x 0%–100%, y 28%–71%), e.g. drifting gradients, particle flow, breathing glow
-1. 0.07–0.40s · middle right (x 76%–100%, y 44%–45%) · disappears, linear · #e290ad · [crop](shots/shot_001_el_01.jpg)
-2. 0.07–0.93s · middle right (x 36%–100%, y 55%–58%) · appears, slides rightward, ease-in · #b6acaf · text “2.正文承诺没兑现一标题/desc都说「附提示词，但3张图全是效果图+1句吐槽，没有任何提 / 3.冷启信号已经走弱一21分钟3赞1评2收藏，作者历史10条平均3.6赞（全是日报系列），账号 / 了」大字图被埋到第3张。小红书CTR只看第1张→直接判死开” · [crop](shots/shot_001_el_02.jpg)
-3. 0.07–0.80s · middle right (x 64%–100%, y 59%–63%) · disappears, scales up, ease-in-out · #212831 · [crop](shots/shot_001_el_03.jpg)
-4. 1.00–1.07s · bottom (x 0%–100%, y 71%–72%) · appears, instant · #b3aeb5 · [crop](shots/shot_001_el_04.jpg)
-5. 1.07–1.13s · top (x 0%–100%, y 26%–27%) · changes, instant · #353b45 · [crop](shots/shot_001_el_05.jpg)
+- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #ded9c9 · text “笔记没人看，先别删 / 笔记没人看，先别册”
+- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e9e6d1
+- S3. never moves: shape / text block · x 0%–100%, y 40%–61% · #fdeff3 · text “0.TL;DR一这条会爆吗？ / 不会。9成扑街概率。预计24h数据：5-15赞/1-3评/3-8收藏 / 核心诊断（三个一票否决项）：”
+- S4. never moves: shape / text block · x 24%–76%, y 88%–91% · #dde1e5 · text “这条才发二十一分钟”
+- Continuous layer: 35% of the frame moves through the whole shot (x 0%–100%, y 28%–71%), e.g. drifting gradients, particle flow, breathing glow
+1. 0.07–0.40s · middle right (x 76%–100%, y 44%–45%) · disappears, linear · #e290ad
+2. 0.07–0.93s · middle right (x 36%–100%, y 55%–58%) · appears, slides rightward, ease-in · #b6acaf · text “2.正文承诺没兑现一标题/desc都说「附提示词，但3张图全是效果图+1句吐槽，没有任何提 / 3.冷启信号已经走弱一21分钟3赞1评2收藏，作者历史10条平均3.6赞（全是日报系列），账号 / 了」大字图被埋到第3张。小红书CTR只看第1张→直接判死开”
+3. 0.07–0.80s · middle right (x 64%–100%, y 59%–63%) · disappears, scales up, ease-in-out · #212831
+4. 1.00–1.07s · bottom (x 0%–100%, y 71%–72%) · appears, instant · #b3aeb5
+5. 1.07–1.13s · top (x 0%–100%, y 26%–27%) · changes, instant · #353b45
 
 </details>
 
 <details class="ref"><summary>Motion #4 3.9–5.8s · 3 events</summary>
 
-![#4 3.9–5.8s](shots/shot_004_strip.jpg)
-
 - Ground #1e2931; other main colours #fafafa #dad6c8 #999484 #bab4a2
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#4 3.9–5.8s](shots/shot_004_elements.jpg)
-
-- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #dfdac9 · text “笔记没人看，先别册 / 笔记没人看，先别删” · [crop](shots/shot_004_st_01.jpg)
-- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #ebe5d0 · [crop](shots/shot_004_st_02.jpg)
-- S3. never moves: shape / text block · x 67%–100%, y 35%–65% · #fdfdfd · text “image2王炸 / 效果，设计师 / 又又又要失业了” · [crop](shots/shot_004_st_03.jpg)
-- S4. never moves: shape / text block · x 21%–79%, y 87%–91% · #d9dee1 · text “带钩子那张埋在第三张” · [crop](shots/shot_004_st_04.jpg)
-- [crop L1](shots/shot_004_ly_01.jpg) [crop L2](shots/shot_004_ly_02.jpg) · Continuous layer: 38% of the frame moves through the whole shot (x 0%–100%, y 26%–72%), e.g. drifting gradients, particle flow, breathing glow
-1. 4.01–4.41s · middle right (x 62%–100%, y 32%–38%) · disappears, linear · #222a33 · text “image2王炸” · [crop](shots/shot_004_el_01.jpg)
-2. 5.28–5.41s · bottom (x 0%–100%, y 72%–74%) · appears, instant · #b1b4b6 · [crop](shots/shot_004_el_02.jpg)
-3. 5.34–5.41s · top (x 0%–100%, y 25%–26%) · appears, instant · #d3d9de · [crop](shots/shot_004_el_03.jpg)
+- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #dfdac9 · text “笔记没人看，先别册 / 笔记没人看，先别删”
+- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #ebe5d0
+- S3. never moves: shape / text block · x 67%–100%, y 35%–65% · #fdfdfd · text “image2王炸 / 效果，设计师 / 又又又要失业了”
+- S4. never moves: shape / text block · x 21%–79%, y 87%–91% · #d9dee1 · text “带钩子那张埋在第三张”
+- Continuous layer: 38% of the frame moves through the whole shot (x 0%–100%, y 26%–72%), e.g. drifting gradients, particle flow, breathing glow
+1. 4.01–4.41s · middle right (x 62%–100%, y 32%–38%) · disappears, linear · #222a33 · text “image2王炸”
+2. 5.28–5.41s · bottom (x 0%–100%, y 72%–74%) · appears, instant · #b1b4b6
+3. 5.34–5.41s · top (x 0%–100%, y 25%–26%) · appears, instant · #d3d9de
 
 </details>
 
 <details class="ref"><summary>Motion #6 7.5–10.5s · 8 events</summary>
 
-![#6 7.5–10.5s](shots/shot_006_strip.jpg)
-
 - Ground #1e2931; other main colours #fbfcfd #dedddf #aaa8a8 #c7c2c3
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#6 7.5–10.5s](shots/shot_006_elements.jpg)
-
-- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #dfdac8 · text “笔记没人看，先别册 / 笔记没人看，先别删” · [crop](shots/shot_006_st_01.jpg)
-- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e8e6d0 · [crop](shots/shot_006_st_02.jpg)
-- S3. never moves: shape / text block · x 47%–100%, y 41%–50% · #fdfdfd · text “2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面没有人群 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面 / 1.封面有大字/强视觉钩子一9/9全做了，你0/3” · [crop](shots/shot_006_st_03.jpg)
-- S4. never moves: shape / text block · x 0%–4%, y 46%–57% · #fdfdfd · [crop](shots/shot_006_st_04.jpg)
-- S5. never moves: shape / text block · x 69%–76%, y 49%–50% · #fefefe · [crop](shots/shot_006_st_05.jpg)
-- S6. never moves: shape / text block · x 78%–84%, y 49%–50% · #fdfdfd · [crop](shots/shot_006_st_06.jpg)
-- [crop L1](shots/shot_006_ly_01.jpg) [crop L2](shots/shot_006_ly_02.jpg) · Continuous layer: 20% of the frame moves through the whole shot (x 0%–100%, y 35%–64%), e.g. drifting gradients, particle flow, breathing glow
-1. 7.61–8.74s · middle left (x 0%–38%, y 45%–46%) · disappears, moves leftward, linear · #979797 · text “top9都在做的事（你这条1个都没做）： / 1.封面有大字/强视觉钩子一9/9全做了，你0/3” · [crop](shots/shot_006_el_01.jpg)
-2. 7.68–9.01s · middle left (x 11%–51%, y 49%–50%) · disappears, moves leftward, linear · #d8d7d7 · text “1.封面有大字/强视觉钩子一9/9全做了，你0/3 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面没有人群 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面” · [crop](shots/shot_006_el_02.jpg)
-3. 7.74–8.54s · middle right (x 44%–100%, y 39%–41%) · disappears, unfolds rightward (draw-on / grow / wipe), linear · #222c32 · [crop](shots/shot_006_el_03.jpg)
-4. 8.54–9.94s · middle (x 0%–100%, y 32%–44%) · changes, moves rightward, ease-in · #fdfdfd · text “6.共性总结一用户该抄什么 / top9都在做的事（你这条1个都没做）：” · [crop](shots/shot_006_el_04.jpg)
-5. 8.54–9.61s · middle (x 0%–100%, y 56%–65%) · changes, unfolds downward (draw-on / grow / wipe), ease-in · #fdfcfc · text “4.具体可见的「原型对比]一5/9用截图/海报/试卷做「AVS真品]对照，你纯插画 / 5.垂直号沉淀一7/9是AI/设计/工具垂类号，标签明确，你是「AI资讯日报]杂牌 / 4.具体可见的「原型对比]一5/9用截图/海报/试卷做「Alvs真品]对照，你” · [crop](shots/shot_006_el_05.jpg)
-6. 8.88–9.94s · middle right (x 67%–93%, y 46%–49%) · appears, slides rightward, ease-in · #adadad · [crop](shots/shot_006_el_06.jpg)
-7. 9.14–9.21s · bottom (x 20%–80%, y 88%–91%) · changes, instant · #202831 · text “它对比了同赛道前九名 / 第一张全有钩子 / 连改法都给了？” · [crop](shots/shot_006_el_07.jpg)
-8. 9.61–9.88s · middle (x 0%–100%, y 65%–66%) · appears, linear · #fdfefe · [crop](shots/shot_006_el_08.jpg)
+- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #dfdac8 · text “笔记没人看，先别册 / 笔记没人看，先别删”
+- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e8e6d0
+- S3. never moves: shape / text block · x 47%–100%, y 41%–50% · #fdfdfd · text “2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面没有人群 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面 / 1.封面有大字/强视觉钩子一9/9全做了，你0/3”
+- S4. never moves: shape / text block · x 0%–4%, y 46%–57% · #fdfdfd
+- S5. never moves: shape / text block · x 69%–76%, y 49%–50% · #fefefe
+- S6. never moves: shape / text block · x 78%–84%, y 49%–50% · #fdfdfd
+- Continuous layer: 20% of the frame moves through the whole shot (x 0%–100%, y 35%–64%), e.g. drifting gradients, particle flow, breathing glow
+1. 7.61–8.74s · middle left (x 0%–38%, y 45%–46%) · disappears, moves leftward, linear · #979797 · text “top9都在做的事（你这条1个都没做）： / 1.封面有大字/强视觉钩子一9/9全做了，你0/3”
+2. 7.68–9.01s · middle left (x 11%–51%, y 49%–50%) · disappears, moves leftward, linear · #d8d7d7 · text “1.封面有大字/强视觉钩子一9/9全做了，你0/3 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面没有人群 / 2.明确身份锚定一设计师/老师/家长/品牌方/二次元一你的封面”
+3. 7.74–8.54s · middle right (x 44%–100%, y 39%–41%) · disappears, unfolds rightward (draw-on / grow / wipe), linear · #222c32
+4. 8.54–9.94s · middle (x 0%–100%, y 32%–44%) · changes, moves rightward, ease-in · #fdfdfd · text “6.共性总结一用户该抄什么 / top9都在做的事（你这条1个都没做）：”
+5. 8.54–9.61s · middle (x 0%–100%, y 56%–65%) · changes, unfolds downward (draw-on / grow / wipe), ease-in · #fdfcfc · text “4.具体可见的「原型对比]一5/9用截图/海报/试卷做「AVS真品]对照，你纯插画 / 5.垂直号沉淀一7/9是AI/设计/工具垂类号，标签明确，你是「AI资讯日报]杂牌 / 4.具体可见的「原型对比]一5/9用截图/海报/试卷做「Alvs真品]对照，你”
+6. 8.88–9.94s · middle right (x 67%–93%, y 46%–49%) · appears, slides rightward, ease-in · #adadad
+7. 9.14–9.21s · bottom (x 20%–80%, y 88%–91%) · changes, instant · #202831 · text “它对比了同赛道前九名 / 第一张全有钩子 / 连改法都给了？”
+8. 9.61–9.88s · middle (x 0%–100%, y 65%–66%) · appears, linear · #fdfefe
 
 </details>
 
 <details class="ref"><summary>Motion #8 11.5–13.5s · 5 events</summary>
 
-![#8 11.5–13.5s](shots/shot_008_strip.jpg)
-
 - Ground #1e2931; other main colours #fbfcfd #cbccce #e4e4e4 #b2b1af
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#8 11.5–13.5s](shots/shot_008_elements.jpg)
-
-- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #e0d9c6 · text “笔记没人看，先别册” · [crop](shots/shot_008_st_01.jpg)
-- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e9e6d2 · [crop](shots/shot_008_st_02.jpg)
-- S3. never moves: shape / text block · x 0%–4%, y 41%–60% · #fdfdfd · [crop](shots/shot_008_st_03.jpg)
-- S4. never moves: shape / text block · x 31%–36%, y 44%–45% · #fdfdfd · [crop](shots/shot_008_st_04.jpg)
-- S5. never moves: horizontal line · x 44%–71%, y 44%–45% · #fdfdfd · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期CTR从估算2-3 / 2.正文补提示词一至少给一段ChatGPTimage-2的prompt例子，兑现「附提示词承诺 / 2.正文补提示词一至少给一段ChatGPTimage-2的prompt例子，兑现「” · [crop](shots/shot_008_st_05.jpg)
-- S6. never moves: shape / text block · x 73%–84%, y 44%–45% · #fdfdfd · [crop](shots/shot_008_st_06.jpg)
-- S7. never moves: shape / text block · x 29%–100%, y 50%–60% · #fdfdfd · text “of British Industrial Revolution illustration,double exposure with steam l / o候选1:「3个提示词，设计师又要失业了|GPTimage-2实测] / o候选2：「我用GPTimage-2复刻了爆款桌游封面，附提示词]” · [crop](shots/shot_008_st_07.jpg)
-- S8. never moves: shape / text block · x 24%–76%, y 87%–91% · #d1d2d4 · text “三个新标题都写好了” · [crop](shots/shot_008_st_08.jpg)
-- [crop L1](shots/shot_008_ly_01.jpg) [crop L2](shots/shot_008_ly_02.jpg) · Continuous layer: 24% of the frame moves through the whole shot (x 0%–100%, y 34%–65%), e.g. drifting gradients, particle flow, breathing glow
-1. 11.61–12.14s · middle right (x 47%–100%, y 38%–39%) · disappears, linear · #1e2831 · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。” · [crop](shots/shot_008_el_01.jpg)
-2. 11.67–12.27s · middle (x 31%–51%, y 51%–52%) · disappears, moves rightward, linear · #c6c6c6 · text “3.改标题一套公式1（数字+人群+效果）重写：” · [crop](shots/shot_008_el_02.jpg)
-3. 11.67–12.54s · middle left (x 0%–9%, y 55%–61%) · disappears, moves rightward, linear · #abb0b3 · [crop](shots/shot_008_el_03.jpg)
-4. 12.34–13.07s · middle right (x 44%–100%, y 38%–41%) · appears, slides rightward, ease-in · #bcbabb · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期CTR从估算2-3 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。” · [crop](shots/shot_008_el_04.jpg)
-5. 12.94–13.07s · middle (x 0%–84%, y 65%–66%) · appears, slides leftward, instant · #93989e · text “o候选3:「GPTimage-2双曝光神技，设计师抄作业]” · [crop](shots/shot_008_el_05.jpg)
+- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #e0d9c6 · text “笔记没人看，先别册”
+- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #e9e6d2
+- S3. never moves: shape / text block · x 0%–4%, y 41%–60% · #fdfdfd
+- S4. never moves: shape / text block · x 31%–36%, y 44%–45% · #fdfdfd
+- S5. never moves: horizontal line · x 44%–71%, y 44%–45% · #fdfdfd · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期CTR从估算2-3 / 2.正文补提示词一至少给一段ChatGPTimage-2的prompt例子，兑现「附提示词承诺 / 2.正文补提示词一至少给一段ChatGPTimage-2的prompt例子，兑现「”
+- S6. never moves: shape / text block · x 73%–84%, y 44%–45% · #fdfdfd
+- S7. never moves: shape / text block · x 29%–100%, y 50%–60% · #fdfdfd · text “of British Industrial Revolution illustration,double exposure with steam l / o候选1:「3个提示词，设计师又要失业了|GPTimage-2实测] / o候选2：「我用GPTimage-2复刻了爆款桌游封面，附提示词]”
+- S8. never moves: shape / text block · x 24%–76%, y 87%–91% · #d1d2d4 · text “三个新标题都写好了”
+- Continuous layer: 24% of the frame moves through the whole shot (x 0%–100%, y 34%–65%), e.g. drifting gradients, particle flow, breathing glow
+1. 11.61–12.14s · middle right (x 47%–100%, y 38%–39%) · disappears, linear · #1e2831 · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。”
+2. 11.67–12.27s · middle (x 31%–51%, y 51%–52%) · disappears, moves rightward, linear · #c6c6c6 · text “3.改标题一套公式1（数字+人群+效果）重写：”
+3. 11.67–12.54s · middle left (x 0%–9%, y 55%–61%) · disappears, moves rightward, linear · #abb0b3
+4. 12.34–13.07s · middle right (x 44%–100%, y 38%–41%) · appears, slides rightward, ease-in · #bcbabb · text “1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期CTR从估算2-3 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。预期 / 1.把第3张设成封面一编辑笔记→拖图重排序→第3张拉到第1位。”
+5. 12.94–13.07s · middle (x 0%–84%, y 65%–66%) · appears, slides leftward, instant · #93989e · text “o候选3:「GPTimage-2双曝光神技，设计师抄作业]”
 
 </details>
 
 <details class="ref"><summary>Motion #10 16.1–19.0s · 10 events</summary>
 
-![#10 16.1–19.0s](shots/shot_010_strip.jpg)
-
 - Ground #1e2931; other main colours #f5f9fa #000102 #d1dae0 #b5b6b8
 Element crops (numbers match the motion list below; L = the continuously moving layer mid-shot and at the end, S = elements that never move), full-size files in `shots/`:
 
-![#10 16.1–19.0s](shots/shot_010_elements.jpg)
-
-- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #e0d9c6 · text “笔记没人看，先别删 / 笔记没人看，先别册” · [crop](shots/shot_010_st_01.jpg)
-- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #ece6d1 · [crop](shots/shot_010_st_02.jpg)
-- S3. never moves: shape / text block · x 0%–100%, y 12%–19% · #000000 · text “Sign in / Sig” · [crop](shots/shot_010_st_03.jpg)
-- S4. never moves: shape / text block · x 0%–2%, y 24%–30% · #f4f6f9 · [crop](shots/shot_010_st_04.jpg)
-- S5. never moves: shape / text block · x 0%–2%, y 42%–48% · #fdfdfd · [crop](shots/shot_010_st_05.jpg)
-- S6. never moves: vertical line · x 0%–4%, y 51%–87% · #fdfdfd · [crop](shots/shot_010_st_06.jpg)
-- [crop L1](shots/shot_010_ly_01.jpg) [crop L2](shots/shot_010_ly_02.jpg) · Continuous layer: 28% of the frame moves through the whole shot (x 0%–100%, y 15%–86%), e.g. drifting gradients, particle flow, breathing glow
-1. 16.19–17.12s · top (x 0%–100%, y 14%–20%) · disappears, moves leftward, linear · #eeeeee · text “Sign in / Sig” · [crop](shots/shot_010_el_01.jpg)
-2. 16.19–18.39s · bottom left (x 2%–24%, y 64%–86%) · changes, moves upward, linear · #eef6fd · text “tests / tikhub / .env.example” · [crop](shots/shot_010_el_02.jpg)
-3. 16.26–18.26s · top left (x 0%–38%, y 22%–43%) · changes, moves leftward, ease-in-out · #cacfda · text “JuneYaooo/social-account-doctor / <>Code / Issues” · [crop](shots/shot_010_el_03.jpg)
-4. 16.26–17.93s · middle right (x 67%–100%, y 55%–59%) · disappears, moves leftward, ease-in-out · #bfbfbf · text “last month / 2v” · [crop](shots/shot_010_el_04.jpg)
-5. 17.06–18.32s · middle (x 42%–67%, y 32%–38%) · appears, unfolds downward (draw-on / grow / wipe), ease-in-out · #b4b6b9 · text “Pullrequests / Pull requests / Issues” · [crop](shots/shot_010_el_05.jpg)
-6. 17.26–17.66s · middle (x 31%–98%, y 42%–48%) · disappears, moves downward, ease-in-out · #ececee · text “2weeksago / JuneYaooo2weeksago” · [crop](shots/shot_010_el_06.jpg)
-7. 17.32–18.39s · bottom (x 2%–100%, y 61%–86%) · changes, linear · #e8ebec · text “scripts / 2weeksago / tests” · [crop](shots/shot_010_el_07.jpg)
-8. 17.59–18.46s · top right (x 56%–98%, y 26%–30%) · appears, slides rightward, ease-in · #8ab5eb · text “Actions / Pullrequests / Public” · [crop](shots/shot_010_el_08.jpg)
-9. 17.79–18.46s · middle (x 29%–60%, y 57%–59%) · appears, slides leftward, ease-in-out · #cfd1d3 · text “JuneYaooo2weeksago” · [crop](shots/shot_010_el_09.jpg)
-10. 17.93–17.99s · bottom (x 22%–78%, y 88%–91%) · changes, instant · #494d4f · text “行，下回发了没人看” · [crop](shots/shot_010_el_10.jpg)
+- S1. never moves: shape / text block · x 16%–56%, y 6%–11% · #e0d9c6 · text “笔记没人看，先别删 / 笔记没人看，先别册”
+- S2. never moves: shape / text block · x 61%–84%, y 6%–11% · #ece6d1
+- S3. never moves: shape / text block · x 0%–100%, y 12%–19% · #000000 · text “Sign in / Sig”
+- S4. never moves: shape / text block · x 0%–2%, y 24%–30% · #f4f6f9
+- S5. never moves: shape / text block · x 0%–2%, y 42%–48% · #fdfdfd
+- S6. never moves: vertical line · x 0%–4%, y 51%–87% · #fdfdfd
+- Continuous layer: 28% of the frame moves through the whole shot (x 0%–100%, y 15%–86%), e.g. drifting gradients, particle flow, breathing glow
+1. 16.19–17.12s · top (x 0%–100%, y 14%–20%) · disappears, moves leftward, linear · #eeeeee · text “Sign in / Sig”
+2. 16.19–18.39s · bottom left (x 2%–24%, y 64%–86%) · changes, moves upward, linear · #eef6fd · text “tests / tikhub / .env.example”
+3. 16.26–18.26s · top left (x 0%–38%, y 22%–43%) · changes, moves leftward, ease-in-out · #cacfda · text “JuneYaooo/social-account-doctor / <>Code / Issues”
+4. 16.26–17.93s · middle right (x 67%–100%, y 55%–59%) · disappears, moves leftward, ease-in-out · #bfbfbf · text “last month / 2v”
+5. 17.06–18.32s · middle (x 42%–67%, y 32%–38%) · appears, unfolds downward (draw-on / grow / wipe), ease-in-out · #b4b6b9 · text “Pullrequests / Pull requests / Issues”
+6. 17.26–17.66s · middle (x 31%–98%, y 42%–48%) · disappears, moves downward, ease-in-out · #ececee · text “2weeksago / JuneYaooo2weeksago”
+7. 17.32–18.39s · bottom (x 2%–100%, y 61%–86%) · changes, linear · #e8ebec · text “scripts / 2weeksago / tests”
+8. 17.59–18.46s · top right (x 56%–98%, y 26%–30%) · appears, slides rightward, ease-in · #8ab5eb · text “Actions / Pullrequests / Public”
+9. 17.79–18.46s · middle (x 29%–60%, y 57%–59%) · appears, slides leftward, ease-in-out · #cfd1d3 · text “JuneYaooo2weeksago”
+10. 17.93–17.99s · bottom (x 22%–78%, y 88%–91%) · changes, instant · #494d4f · text “行，下回发了没人看”
 
 </details>
 
@@ -472,8 +450,6 @@ Remake: burn subtitles and styled text in with `packaging/overlays.ass` (ffmpeg 
 
 ## Sound
 
-![audio](audio_en.png)
-
 - loudness -16.8 dBFS, peak -3.5 dBFS; each clip carries its own sound (background jumps 23.6dB at cuts vs 9.3dB within shots)
 - Sources: Video type: AI video with native audio (each clip carries its own sound) → voice: native dialogue from the AI video model; SFX: generated with the picture by the video model (native audio)
 
@@ -507,8 +483,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#1 00:00.000–00:01.375 · code / template render; brings in real material (screen recording, UI screenshot)</summary>
 
-![shot_001](shots/shot_001.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Vertical template: dark grey background, the title 「笔记没人看，先别删」 ("Nobody reads your post? Don't delete it yet") at the top, subtitles at the bottom. In the middle, a screenshot of a diagnosis report (pink heading 「0. TL;DR — 这条会爆吗？」, red verdict 「不会。9 成扑街概率」 "No. 90% chance it flops", three "core diagnosis" items). The screenshot scales up fast from its left edge while its top moves up, so the verdict line grows larger.
 - Text track (text in the picture/bottom): 这条才发二十一分钟
@@ -532,8 +506,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#2 00:01.375–00:02.833 · AI-generated video + code / editor overlays (text labels, title)</summary>
-
-![shot_002](shots/shot_002.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Living room at night: a short-haired young woman in teal thick-rimmed glasses and a pale yellow hoodie sits cross-legged on the sofa hugging an off-white cushion, phone in her right hand; she looks up toward frame right and speaks in surprise. Warm floor lamp, curtains and plants behind; locked-off medium shot.
@@ -560,8 +532,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#3 00:02.833–00:03.875 · AI-generated video + code / editor overlays (text labels, title)</summary>
 
-![shot_003](shots/shot_003.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: Study at night: a short-haired woman in a black newsboy cap and thin metal round glasses, white shirt under a dark green V-neck knit vest, sits in an off-white armchair holding a white mug in both hands; she blinks, then looks toward frame left and speaks. Bookshelf, warm pendant lamp and plants behind; locked-off medium shot.
 - Camera / lighting: medium close-up; eye level; tripod / fixed mount; night / low-light ambient, no dedicated fill; key light frame left, three-quarter front; lighting ratio about 2.0:1 (1.0 stops); medium-soft
@@ -585,8 +555,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#4 00:03.875–00:05.833 · code / template render; brings in real material (screen recording, UI screenshot)</summary>
-
-![shot_004](shots/shot_004.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: On the dark grey template, a horizontal screenshot shows the post's three images: 1) a steampunk train illustration, 2) a double-exposure elf queen, 3) a white card with big black text 「image2王炸效果，设计师又又又要失业了」 ("设计师" highlighted in yellow). The strip scales up while panning left and settles on images 2 and 3, matching the line 「带钩子那张埋在第三张」 ("the one with the hook is buried third").
@@ -612,8 +580,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#5 00:05.833–00:07.542 · AI-generated video + code / editor overlays (subtitles, title)</summary>
-
-![shot_005](shots/shot_005.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Same living room and young woman as #2: she goes from an open smile to a puzzled frown, looking toward frame right as she asks; body almost still, phone in hand. Locked-off medium shot.
@@ -643,8 +609,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#6 00:07.542–00:10.542 · code / template render; brings in real material (screen recording, UI screenshot)</summary>
 
-![shot_006](shots/shot_006.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: On the dark grey template, a diagnosis-report screenshot: pink heading 「6. 共性总结 — 用户该抄什么」 ("What the top posts have in common"), black line 「top 9 都在做的事（你这条 1 个都没做）」 and five items (big text on the cover, a clear audience, contrast, a visible before/after comparison, a niche account). The screenshot pushes in slowly, growing about a third over 3 s.
 - Text track (text in the picture/bottom): 它对比了同赛道前九名 / 第一张全有钩子 / 连改法都给了？
@@ -669,8 +633,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#7 00:10.542–00:11.542 · AI-generated video + code / editor overlays (subtitles, title)</summary>
-
-![shot_007](shots/shot_007.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Same living room and young woman as #2: she looks toward frame right and asks with delight, then glances down at her phone and looks up again. Locked-off medium shot.
@@ -699,8 +661,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 
 <details class="ref"><summary>#8 00:11.542–00:13.458 · code / template render; brings in real material (screen recording, UI screenshot)</summary>
 
-![shot_008](shots/shot_008.jpg)
-
 **Visible on screen** (check against the frames)
 - Picture: On the dark grey template, a diagnosis-report screenshot: heading 「P0 — 现在就改（5 分钟内，决定生死）」 ("P0: fix now"), three fixes (make image 3 the cover, add the prompts to the body, rewrite the title) and three candidate titles. The screenshot pushes in slowly and settles on the candidate titles.
 - Text track (text in the picture/bottom): 三个新标题都写好了
@@ -725,8 +685,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#9 00:13.458–00:16.125 · AI-generated video + code / editor overlays (subtitles, title)</summary>
-
-![shot_009](shots/shot_009.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: Same study and woman in the newsboy cap as #3: she looks toward frame left, smiling and nodding as she talks, both hands on the mug almost still. Locked-off medium shot.
@@ -756,8 +714,6 @@ Each shot has two parts: what is visible on screen, and how the tools infer it w
 </details>
 
 <details class="ref"><summary>#10 00:16.125–00:19.042 · code / template render; brings in real material (UI screenshot)</summary>
-
-![shot_010](shots/shot_010.jpg)
 
 **Visible on screen** (check against the frames)
 - Picture: On the dark grey template, a screenshot of a GitHub mobile repository page (repo JuneYaooo/social-account-doctor, Code button, branch main, file list). It starts at full width and keeps pushing in, ending on the repo name and the first few folders.

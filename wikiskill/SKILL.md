@@ -113,4 +113,4 @@ This skill implements the Google Research **WikiSkill** framework (Tang et al., 
 
 ## 📚 Reference Assets
 - **Asymmetric Rollback Protocol**: [references/rollback_protocol.md](references/rollback_protocol.md)
-- **Trace Analyzer**: [scripts/analyze_trace.py](scripts/analyze_trace.py)
+- **Trace Analyzer**: scripts/analyze_trace.py

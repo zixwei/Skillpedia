@@ -1,6 +1,6 @@
 
 
-Compatibility reference for an existing EDL project or an explicitly selected legacy workflow. It does not introduce plan approvals for current scene-timeline requests; follow [video-studio](../../video-studio/SKILL.md) for those.
+Compatibility reference for an existing EDL project or an explicitly selected legacy workflow. It does not introduce plan approvals for current scene-timeline requests; follow video-studio for those.
 
 # Legacy EDL format
 

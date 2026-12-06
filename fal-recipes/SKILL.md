@@ -50,7 +50,7 @@ Every reference follows the same skeleton so the agent knows where to look:
 
 - For endpoint defaults: [fal-models-catalog](../fal-models-catalog/SKILL.md)
 - For prompt-craft per model family: [fal-prompting](../fal-prompting/SKILL.md)
-- For pipeline patterns (fan-out, sequential, frame-bridging, etc.): [fal-workflow](../fal-workflow/SKILL.md) Mode B
-- For utility endpoints (resize, composite, audio merge, subtitle, etc.): [fal-workflow/references/utility-endpoints.md](../fal-workflow/references/utility-endpoints.md)
+- For pipeline patterns (fan-out, sequential, frame-bridging, etc.): fal-workflow Mode B
+- For utility endpoints (resize, composite, audio merge, subtitle, etc.): fal-workflow/references/utility-endpoints.md
 
 Information lives in one place. If a recipe needs an endpoint listed in the catalog, it links to the catalog instead of duplicating the list.

@@ -6,7 +6,7 @@ license: MIT
 
 # shadcn/ui
 
-A framework for building UI, components and design systems. Components are added as source code to the user's project via the CLI. See [NOTICE.txt](./NOTICE.txt) for the upstream revision and Scopeway adaptations.
+A framework for building UI, components and design systems. Components are added as source code to the user's project via the CLI. See NOTICE.txt for the upstream revision and Scopeway adaptations.
 
 `shadcn` in these examples means the project-authorized, exact-version CLI. Invoke its verified local binary or an existing project runner that resolves the lockfile-pinned version. For authorized scaffolding without a local CLI, select and verify an exact published release using the project’s package manager, then pass that release explicitly to the runner. The [CLI reference](./cli.md#cli-version-and-execution) describes both paths. Loading this skill performs no CLI actions.
 

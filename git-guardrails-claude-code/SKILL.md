@@ -19,7 +19,7 @@ When blocked, the agent sees a message telling it that it does not have authorit
 
 ## How the hook works
 
-The bundled script is at: [bin/block-dangerous-git.sh](bin/block-dangerous-git.sh)
+The bundled script is at: bin/block-dangerous-git.sh
 
 It reads a JSON payload from stdin (`{"tool_input":{"command":"..."}}`, the Claude Code hook payload format), matches the command against a list of dangerous patterns, and exits non-zero with a BLOCKED message on a match.
 
@@ -31,7 +31,7 @@ Ask the user: install for **this project only** (a `.agent-hooks/` dir in the re
 
 ### 2. Copy the hook script
 
-Copy [bin/block-dangerous-git.sh](bin/block-dangerous-git.sh) to the target location based on scope:
+Copy bin/block-dangerous-git.sh to the target location based on scope:
 
 - **Project**: `<repo>/.agent-hooks/block-dangerous-git.sh`
 - **Global**: this skill's `bin/block-dangerous-git.sh`

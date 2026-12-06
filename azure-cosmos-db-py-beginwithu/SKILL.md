@@ -240,9 +240,9 @@ async def test_get_project_by_id_returns_project(mock_cosmos_container):
 
 | File | Purpose |
 |------|---------|
-| [assets/cosmos_client_template.py](assets/cosmos_client_template.py) | Ready-to-use client module |
-| [assets/service_template.py](assets/service_template.py) | Service class skeleton |
-| [assets/conftest_template.py](assets/conftest_template.py) | pytest fixtures for Cosmos mocking |
+| assets/cosmos_client_template.py | Ready-to-use client module |
+| assets/service_template.py | Service class skeleton |
+| assets/conftest_template.py | pytest fixtures for Cosmos mocking |
 
 ## Quality Attributes (NFRs)
 

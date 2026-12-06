@@ -52,7 +52,7 @@ python scripts/previz_manifest.py --verify D:/work/multicam/previz_manifest.json
 - 最终白模用 headless 脚本；交互搭景、看机位、搜资产才用可选的 `mcp-for-blender`。
 - 通用 bpy 片段、MCP 安装与安全边界、从 MCP 到 headless 的交接见 [`references/blender-integration.md`](references/blender-integration.md)。
 - 社区 AI 控 Blender 的实战经验（计划→相机→分层→截图对比循环→MCP 协议→headless 交接）见 [`references/ai-blender-playbook.md`](references/ai-blender-playbook.md)。
-- 场景交接用 [`scripts/blender_scene_snapshot.py`](scripts/blender_scene_snapshot.py) 导出 `scene_info.json` + 1 帧 smoke；`--audit` 检查相机/命名/帧率/分辨率/动作，`--fail-on-warnings` 可当门禁。不要把 viewport 截图当 H3 参考。
+- 场景交接用 `scripts/blender_scene_snapshot.py` 导出 `scene_info.json` + 1 帧 smoke；`--audit` 检查相机/命名/帧率/分辨率/动作，`--fail-on-warnings` 可当门禁。不要把 viewport 截图当 H3 参考。
 - MCP 需要 Blender GUI + addon + `uvx`；socket 无认证，只在本机 localhost 使用，且只留一个 server。
 
 ## 调动作六条
@@ -120,7 +120,7 @@ def place_camera(t_seconds):
 ### 两份文件
 
 - **审片母版**：24 fps、与成片同画幅（例如 1344×768）、带完整相机；用于检查动作、构图和接触表。
-- **motion proxy**：只给 H3 的轻量序列。本机稳定配方为 12 fps、864×480、SAR 1:1；10 秒片源对应 120 帧。用 [`scripts/make_motion_proxy.py`](scripts/make_motion_proxy.py) 生成并校验。
+- **motion proxy**：只给 H3 的轻量序列。本机稳定配方为 12 fps、864×480、SAR 1:1；10 秒片源对应 120 帧。用 `scripts/make_motion_proxy.py` 生成并校验。
 
 ```bash
 python scripts/make_motion_proxy.py \
@@ -188,7 +188,7 @@ python scripts/h3_generate.py `
 3. 相机五点日志 + 五格接触表，确认完整环绕和主体不被遮死。
 4. 生成 motion proxy，确认 fps、分辨率、SAR 1:1、帧数和来源 SHA-256。
 5. H3 成片验帧数、时长、音轨、身份、动作密度；12 fps 输入不代表成片也是 12 fps。
-6. 上下对比用 [`scripts/qa_reference_stack.py`](scripts/qa_reference_stack.py) 验面板来源、运动、尾部冻结和旧版差异；数值合格后仍要看接触表。
+6. 上下对比用 `scripts/qa_reference_stack.py` 验面板来源、运动、尾部冻结和旧版差异；数值合格后仍要看接触表。
 7. 交付命名、封面、响度和最终 SHA 交给 `h3-post`。
 
 ```bash

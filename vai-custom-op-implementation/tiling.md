@@ -96,7 +96,6 @@ All overlays share the same 4x4 core-tile grid and the same connection topology 
 
 | AIE2 (STX) overlay (`rai_1x4x4`) | AIE2PS overlay (`aie2p_6x4x4`, stamp 0) |
 |---|---|
-| ![AIE2 1x4x4 overlay](resources/AIE-1x4x4-overlay.svg) | ![AIE2PS 6x4x4 overlay](resources/AIE-6x4x4-overlay-stamp0.svg) |
 
 **L3 to L2 channels:** On the `rai_1x4x4` and `aie2p_6x4x4` overlays, there are six L3 to L2 channels that can be used for inputs; each pair of channels targets a different memory tile. That tile and its neighbor may be used as write addresses for L3 to L2 transfers; this means:
 
@@ -278,7 +277,6 @@ static inline void conv1d_kernel(
 
 This breakdown can be visualized as the breakdown of the output feature map into chunks of size T each. Notably, it can be seen that each OFM tile of size `T` needs an IFM window of width `T + K - 1`; this relation determine how much data needs to live in each AIE core for computations to happen.
 
-![OFM partitioned into output tiles of width T](resources/1d-conv-ofm-tiles.svg)
 
 #### Extract key information about the tile's inputs and outputs
 
@@ -608,7 +606,6 @@ The `in` tensor goes through the IFM channel. According to the overlay (see [AIE
 
 The IFM broacasting scheme is shown in blue in the following figure:
 
-![Column 0 IFM broadcast + per-core OFM tiles for 1-D conv (k=3)](resources/AIE-1x4x4-overlay-1d-conv-lanes.svg)
 
 Two consecutive tiles `i` and `i+1` require the following input:
 * Tile `i`: `in[T * i]` to `in[T * (i+1) + K - 1]`
@@ -950,7 +947,7 @@ The compute floor for the same op: a 1x1 conv is `Cout * Cin` MACs per pixel, so
 `384 * 384 * 32 * 32` ~= **151 M MACs** (the Add and ReLU add one elementwise pass
 each over 393 K elements -- negligible). On one 4x4 stamp at 512 bf16 MACs per
 cycle per core (one `aie::mmul<8,8,8>` issue; see
-[the conv2d tutorial](/docs/30_custom_ops/tutorial/conv2d/conv3x3_int8_2stamp)), that is
+the conv2d tutorial), that is
 `151e6 / (512 * 16)` ~= 18.4 K cycles, i.e. **~15 us** at a 1.25 GHz core clock.
 
 Compute is therefore ~10x cheaper than the transfers, so the op is DMA-bound: in
@@ -1180,7 +1177,6 @@ On each 4x4 set of cores, the IFM is routed **broadcast down each column**, and 
 * **L1 buffer sizing**: all L1 buffers mut fit within L1 capacity, accounting for ping/pong (double-buffering, which doubles the size of each buffer) and the reserved stack/heap region.
 * **L2 Buffer sizing**. The L2 buffers need to hold enough data such that each tile along each column (resp. row) has the IFM (resp. WTS) data it needs to produce its output; but, the total buffer size must not exceed the L2 buffer capacity.
 
-![`AIE-1x4x4-overlay.svg`](resources/AIE-1x4x4-overlay.svg)
 
 **Heuristic**: in general, one will try to maximize the reuse of IFM within a column and WTS within a row: if, like in the example (see [Tiling process example](#tiling-process-example)), tiles are overlapping, then the overlapping portions should be used more than once across a column. This is sometimes not possible (e.g. with element-wise operations).
 
@@ -1471,7 +1467,7 @@ The following transformations are available on the buffer and its traversal orde
 | `SpatialDistribute` | Buffers, traversal orders | Cuts the traversal order into `tileCount` equal blocks on the specified `dimension`, and returns a list with each piece as a traversal order. | List of traversal orders |
 | `SpatialDistribute2D` | Buffers, traversal orders | Cuts the traversal order into `tileCountA`, `tileCountB` equal blocks on the specified dimensions `dimA`, `dimB`. Returns a list of lists, with pieces along `dimA` on the outer lists and along `dimB` on the inner lists. | List of lists of traversal orders |
 
-The reference API for all available calls is located in [the Tensor Expression API reference](tiling_api/TensorExpr.md).
+The reference API for all available calls is located in the Tensor Expression API reference.
 
 **Remarks:**
 * Before tiling a tensor, you can zero-pad the tensor to align it to a multiple of the tile size using `RightPadTo`:
@@ -1529,7 +1525,6 @@ The number of kernel calls, in most cases, is the product of the number of tiles
 **Example:**
 For instance, take the following IFM tiling:
 
-![Tiling example](resources/mk-rep-calc.svg)
 
 * The L3 buffer of shape [5, 2, 8, 4, 64] is split into 5x2 = 10 L2 tiles of shape [8, 4, 64],
 * Each L2 tile of shape [8, 4, 64] is reshaped into [2, 4, 4, 64], then split into 2x4x4 = 32 L1 tiles of shape [64],
@@ -1584,7 +1579,6 @@ These setters expect to be given a buffer and its traversal order, as `TensorExp
 
 The following schematic shows the data flow in each 4x4 grid of AI Engine processors, and what each setter configures:
 
-![Data movement flow: L3 → L2 → L1 kernel → L2 → L3](resources/data-movement-flow.svg)
 
 See also [the DMA engine documentation](https://docs.amd.com/r/en-US/ug1603-ai-engine-ml-kernel-graph/Memory-and-DMA-Programming) for details on which features each DMA engine supports.
 
@@ -1674,7 +1668,6 @@ Consider an OFM whose L2 buffer is shaped `[32, 8, 3]`. We divide the buffer for
 - The next (second outermost) dimension is split into 4 chunks of size 2 → *giving 4 rows*,
 - The innermost dimension stays 3.
 
-![Spatial distribution](resources/automatic-spatial-distribution.svg)
 
 Using `SpatialDistribute2D`, we divide the OFM into 16 tiles, and create a pattern for each of them:
 ```py

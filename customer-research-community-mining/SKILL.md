@@ -20,7 +20,7 @@ The goal is always the same: surface what customers actually say (in their own w
 
 | Request | Send them to |
 | --- | --- |
-| Researching competitor brands (site, ads, search rank) | [`competitor-intel`](../competitor-intel) |
+| Researching competitor brands (site, ads, search rank) | `competitor-intel` |
 | Writing copy *informed by* the research | `copywriting` |
 | Optimizing a page using VOC insights | `page-cro` |
 | Keyword research and SERP analysis | [`seo-research`](../seo-research) |

@@ -232,7 +232,7 @@ Keep your main SKILL.md under 500 lines. Move detailed reference material to sep
 ​
 File references
 When referencing other files in your skill, use relative paths from the skill root:
-See [the reference guide](references/REFERENCE.md) for details.
+See the reference guide for details.
 
 Run the extraction script:
 scripts/extract.py
@@ -553,9 +553,9 @@ with pdfplumber.open("file.pdf") as pdf:
 
 ## Advanced features
 
-**Form filling**: See [FORMS.md](FORMS.md) for complete guide
-**API reference**: See [REFERENCE.md](REFERENCE.md) for all methods
-**Examples**: See [EXAMPLES.md](EXAMPLES.md) for common patterns
+**Form filling**: See FORMS.md for complete guide
+**API reference**: See REFERENCE.md for all methods
+**Examples**: See EXAMPLES.md for common patterns
 Claude loads FORMS.md, REFERENCE.md, or EXAMPLES.md only when needed.
 
 Pattern 2: Domain-specific organization
@@ -573,10 +573,10 @@ SKILL.md
 
 ## Available datasets
 
-**Finance**: Revenue, ARR, billing → See [reference/finance.md](reference/finance.md)
-**Sales**: Opportunities, pipeline, accounts → See [reference/sales.md](reference/sales.md)
-**Product**: API usage, features, adoption → See [reference/product.md](reference/product.md)
-**Marketing**: Campaigns, attribution, email → See [reference/marketing.md](reference/marketing.md)
+**Finance**: Revenue, ARR, billing → See reference/finance.md
+**Sales**: Opportunities, pipeline, accounts → See reference/sales.md
+**Product**: API usage, features, adoption → See reference/product.md
+**Marketing**: Campaigns, attribution, email → See reference/marketing.md
 
 ## Quick search
 
@@ -594,14 +594,14 @@ Show basic content, link to advanced content:
 
 ## Creating documents
 
-Use docx-js for new documents. See [DOCX-JS.md](DOCX-JS.md).
+Use docx-js for new documents. See DOCX-JS.md.
 
 ## Editing documents
 
 For simple edits, modify the XML directly.
 
-**For tracked changes**: See [REDLINING.md](REDLINING.md)
-**For OOXML details**: See [OOXML.md](OOXML.md)
+**For tracked changes**: See REDLINING.md
+**For OOXML details**: See OOXML.md
 Claude reads REDLINING.md or OOXML.md only when the user needs those features.
 
 Avoid deeply nested references
@@ -612,10 +612,10 @@ Keep references one level deep from SKILL.md. All reference files should link di
 Bad example: Too deep:
 
 # SKILL.md
-See [advanced.md](advanced.md)...
+See advanced.md...
 
 # advanced.md
-See [details.md](details.md)...
+See details.md...
 
 # details.md
 Here's the actual information...
@@ -624,9 +624,9 @@ Good example: One level deep:
 # SKILL.md
 
 **Basic usage**: [instructions in SKILL.md]
-**Advanced features**: See [advanced.md](advanced.md)
-**API reference**: See [reference.md](reference.md)
-**Examples**: See [examples.md](examples.md)
+**Advanced features**: See advanced.md
+**API reference**: See reference.md
+**Examples**: See examples.md
 Structure longer reference files with table of contents
 For reference files longer than 100 lines, include a table of contents at the top. This ensures Claude can see the full scope of available information even when previewing with partial reads.
 

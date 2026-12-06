@@ -90,7 +90,7 @@ The command installs missing packages, saves assets to `public/`, writes an `.el
 
 - Adapt the text, colors and props to the video.
 - Adjust the wrapping `<Sequence>` for timing and placement.
-- Load [Remotion Markup Best Practices](../remotion-markup/SKILL.md) before editing the markup.
+- Load Remotion Markup Best Practices before editing the markup.
 - Open the composition in Studio and check that the Element renders. Fix errors and check again.
 
 ## Reference

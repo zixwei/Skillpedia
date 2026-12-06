@@ -39,4 +39,4 @@ The test tree loads package fixtures; a CPU marker does not promise a stdlib-onl
 
 The portable package's local probe loads the real stdlib-only output enum by file path, checks valid/invalid strings, retention sets and accumulation rules, and parses a concrete deployment as YAML. It does **not** import the full engine, run its pytest suite, validate schema resolution or execute GPU inference. This narrow probe can catch guidance drift but cannot certify an engine.
 
-See [source evidence](../../../references/evidence.md) and [serving recovery](../../omni-serving/references/serving.md).
+See source evidence and [serving recovery](../../omni-serving/references/serving.md).

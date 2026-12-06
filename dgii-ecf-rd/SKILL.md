@@ -57,18 +57,18 @@ Compatible con **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf /
 
 | Si la tarea trata de... | Lee primero... | Recursos relacionados |
 | :--- | :--- | :--- |
-| **Ambientes, URLs, capacidades `CERTECF`, `statusecf`** | [`docs/01-arquitectura-y-ambientes.md`](docs/01-arquitectura-y-ambientes.md) | `src/cli/probeDgii.ts` |
-| **Semilla, JWT, XMLDSig C14N, `.p12`, CAs INDOTEL TSL** | [`docs/02-autenticacion-semilla-y-xmldsig.md`](docs/02-autenticacion-semilla-y-xmldsig.md) | `src/xmlSigner.ts`, `src/tslIndotel.ts`, `examples/xml/semilla.xml` |
-| **Tipos `E31`–`E47`, ITBIS, retenciones, Norma 10-07** | [`docs/03-tipos-ecf-y-reglas-fiscales.md`](docs/03-tipos-ecf-y-reglas-fiscales.md) | `catalogs/tipos-ecf-y-serie-b.json`, `examples/xml/e*.xml` |
-| **Consumo < RD$250k (`RFCE` vs `<ECF>`)** | [`docs/04-rfce-consumo-menor-250k.md`](docs/04-rfce-consumo-menor-250k.md) | `examples/xml/rfce-32-consumo-menor-250k.xml` |
-| **Receptor B2B `/fe/...`, `ARECF`, `ACECF` o servicio B2B** | [`docs/05-receptor-b2b-arecf-acecf.md`](docs/05-receptor-b2b-arecf-acecf.md) | `examples/xml/arecf-*.xml`, `examples/xml/acecf-*.xml` |
-| **Contingencia Modos 1–3 y Serie B (`B01/B02/B14/B15`)** | [`docs/06-contingencia-modos-1-2-3-y-serie-b.md`](docs/06-contingencia-modos-1-2-3-y-serie-b.md) | `examples/xml/e32-reemplazo-serie-b-mod4.xml` |
-| **Anulaciones `E34` vs `ANECF`, devoluciones, vales/cambios** | [`docs/07-anulaciones-e34-anecf-y-cambios-pos.md`](docs/07-anulaciones-e34-anecf-y-cambios-pos.md) | `examples/xml/e34-nota-credito.xml`, `examples/xml/anecf-*.xml` |
-| **Representación Impresa (PDF/Carta/80mm/58mm) y QR** | [`docs/08-representacion-impresa-y-qr.md`](docs/08-representacion-impresa-y-qr.md) | `src/qrBuilder.ts`, `catalogs/tabla3-*.json` |
-| **Certificación 15 Pasos, Set 25 casos y Proveedor FE** | [`docs/09-certificacion-15-pasos-y-set-pruebas.md`](docs/09-certificacion-15-pasos-y-set-pruebas.md) | `schemas/*.xsd` |
-| **Formatos `606`, `607`, `608`, RNC Mod11 y Luhn** | [`docs/10-reportes-606-607-608-y-padron-rnc.md`](docs/10-reportes-606-607-608-y-padron-rnc.md) | `src/rncValidator.ts` |
-| **Bypass Geo-IP en VPS Cloud y Puente `.exe`/`.apk`** | [`docs/11-puente-ip-dominicana-y-arquitectura-cloud.md`](docs/11-puente-ip-dominicana-y-arquitectura-cloud.md) | — |
-| **Depurar errores DGII / trampas conocidas** | [`docs/12-errores-comunes-y-trampas-dgii.md`](docs/12-errores-comunes-y-trampas-dgii.md) | Todos los `.xsd` en `schemas/` |
+| **Ambientes, URLs, capacidades `CERTECF`, `statusecf`** | `docs/01-arquitectura-y-ambientes.md` | `src/cli/probeDgii.ts` |
+| **Semilla, JWT, XMLDSig C14N, `.p12`, CAs INDOTEL TSL** | `docs/02-autenticacion-semilla-y-xmldsig.md` | `src/xmlSigner.ts`, `src/tslIndotel.ts`, `examples/xml/semilla.xml` |
+| **Tipos `E31`–`E47`, ITBIS, retenciones, Norma 10-07** | `docs/03-tipos-ecf-y-reglas-fiscales.md` | `catalogs/tipos-ecf-y-serie-b.json`, `examples/xml/e*.xml` |
+| **Consumo < RD$250k (`RFCE` vs `<ECF>`)** | `docs/04-rfce-consumo-menor-250k.md` | `examples/xml/rfce-32-consumo-menor-250k.xml` |
+| **Receptor B2B `/fe/...`, `ARECF`, `ACECF` o servicio B2B** | `docs/05-receptor-b2b-arecf-acecf.md` | `examples/xml/arecf-*.xml`, `examples/xml/acecf-*.xml` |
+| **Contingencia Modos 1–3 y Serie B (`B01/B02/B14/B15`)** | `docs/06-contingencia-modos-1-2-3-y-serie-b.md` | `examples/xml/e32-reemplazo-serie-b-mod4.xml` |
+| **Anulaciones `E34` vs `ANECF`, devoluciones, vales/cambios** | `docs/07-anulaciones-e34-anecf-y-cambios-pos.md` | `examples/xml/e34-nota-credito.xml`, `examples/xml/anecf-*.xml` |
+| **Representación Impresa (PDF/Carta/80mm/58mm) y QR** | `docs/08-representacion-impresa-y-qr.md` | `src/qrBuilder.ts`, `catalogs/tabla3-*.json` |
+| **Certificación 15 Pasos, Set 25 casos y Proveedor FE** | `docs/09-certificacion-15-pasos-y-set-pruebas.md` | `schemas/*.xsd` |
+| **Formatos `606`, `607`, `608`, RNC Mod11 y Luhn** | `docs/10-reportes-606-607-608-y-padron-rnc.md` | `src/rncValidator.ts` |
+| **Bypass Geo-IP en VPS Cloud y Puente `.exe`/`.apk`** | `docs/11-puente-ip-dominicana-y-arquitectura-cloud.md` | — |
+| **Depurar errores DGII / trampas conocidas** | `docs/12-errores-comunes-y-trampas-dgii.md` | Todos los `.xsd` en `schemas/` |
 
 ---
 
@@ -83,7 +83,7 @@ Compatible con **Google Antigravity**, **Claude Code**, **Cursor**, **Windsurf /
 3. Comprueba `verifyXmlSignature` (firma válida, 1 sola `<Signature>`) y que `FechaHoraFirma` tenga formato `DD-MM-YYYY HH:MM:SS`.
 
 ### Workflow B: Diagnosticar rechazo en DGII (`Error de Firma` / `Especificación`)
-1. Consulta primero [`docs/12-errores-comunes-y-trampas-dgii.md`](docs/12-errores-comunes-y-trampas-dgii.md).
+1. Consulta primero `docs/12-errores-comunes-y-trampas-dgii.md`.
 2. Revisa que `DigestValue` no esté roto por serialización `<Tag/>` (ver regla de oro #1) y que los códigos de municipio/provincia existan en `catalogs/tabla3-provincias-municipios.json` (`582` códigos oficiales).
 3. Si el error ocurre en `CERTECF`, confirma que no estés invocando un endpoint deshabilitado (`ConsultaEstado`, `ConsultaDirectorio`, `ANECF`).
 

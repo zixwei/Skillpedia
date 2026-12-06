@@ -151,7 +151,6 @@ export const VlogComposition: React.FC = () => {
     <AbsoluteFill>
       {/* Main footage */}
       <Sequence from={0} durationInFrames={300}>
-        <Video src="/segments/intro.mp4" />
       </Sequence>
 
       {/* Title overlay */}
@@ -172,7 +171,6 @@ export const VlogComposition: React.FC = () => {
 
       {/* Next segment */}
       <Sequence from={300} durationInFrames={450}>
-        <Video src="/segments/demo.mp4" />
       </Sequence>
     </AbsoluteFill>
   );

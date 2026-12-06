@@ -29,11 +29,11 @@ metadata:
 > measure, model, sculpt, UV-unwrap, texture, bake, export, verify, and
 > interactively preview new assets from scratch using headless Blender
 > (`PYTHONDONTWRITEBYTECODE=1 "$BLENDER_BIN" -b -P ...`),
-> [`scripts/blender_mesh_utils.py`](scripts/blender_mesh_utils.py) (`bmu`),
-> [`scripts/asset_build_utils.py`](scripts/asset_build_utils.py) (`abu`),
+> `scripts/blender_mesh_utils.py` (`bmu`),
+> `scripts/asset_build_utils.py` (`abu`),
 > [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md),
 > [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md)
-> ([`render_showcase_shot.py`](../mujoco-showcase-shot/scripts/render_showcase_shot.py)),
+> (`render_showcase_shot.py`),
 > and [`mujoco-studio-sidecar/SKILL.md`](../mujoco-studio-sidecar/SKILL.md)
 > so they look, behave, and inspect accurately in **MuJoCo's Filament PBR
 > renderer** and **MuJoCo Studio**.
@@ -57,7 +57,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
 
 1. **If you are the top-level / parent conversation**:
    - Spawn a `self` subagent (`Model: "inherit"`) via `invoke_subagent` to build and verify the asset, passing all user-specified instructions, URLs, and overrides, `Parent Conversation ID: <parent_conv_id>`, and the target asset output parent directory, and instructing the subagent to read this `blender-creation` skill, [`rules/mujoco_asset_standards.md`][asset-standards], [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md), and [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md). Do **not** instruct the subagent to write scratch/intake files inside the parent conversation's `brain/<parent_conv_id>/` directory (macOS Seatbelt sandboxing blocks cross-conversation `brain/` access with `PermissionError`); let the subagent use its own `<ArtifactDir>/scratch/` and return the finished asset and preview paths.
-   - **When the subagent finishes**: Follow **Step 7.6** ([`mujoco-studio-sidecar/SKILL.md`](../mujoco-studio-sidecar/SKILL.md)) in the top-level conversation to launch (or reuse) the MuJoCo Studio Web sidecar daemon (`studiod.py`) pointed at the finished asset directory (`--workspace_dir=<asset_dir>`) and verify `/_studio/status` (`"ok": true`, `"daemon_connected": true`). Launch `studiod.py` from the top-level conversation rather than inside the builder subagent so the background daemon is not reaped when the subagent exits. In your final response, first present the finished asset path, model summary (dimensions, mass, joints, visual/collision breakdown, audit status), side-by-side comparison, and turntable video (unless skipped via `Fast (No Turntable)`, briefly noting in a 1-line caption that the reel shows a full 360° textured visual spin followed by translucent physics collision hull inspection), and **place `[MuJoCo Studio](sidecar://robotics/mujoco_studio/)` (plus `http://127.0.0.1:<http_port>/` from `$SESSION_FILE` if the Node sidecar proxy is not active) as the very last item at the bottom of your response** so the interactive sidecar pill is never missed at the top.
+   - **When the subagent finishes**: Follow **Step 7.6** ([`mujoco-studio-sidecar/SKILL.md`](../mujoco-studio-sidecar/SKILL.md)) in the top-level conversation to launch (or reuse) the MuJoCo Studio Web sidecar daemon (`studiod.py`) pointed at the finished asset directory (`--workspace_dir=<asset_dir>`) and verify `/_studio/status` (`"ok": true`, `"daemon_connected": true`). Launch `studiod.py` from the top-level conversation rather than inside the builder subagent so the background daemon is not reaped when the subagent exits. In your final response, first present the finished asset path, model summary (dimensions, mass, joints, visual/collision breakdown, audit status), side-by-side comparison, and turntable video (unless skipped via `Fast (No Turntable)`, briefly noting in a 1-line caption that the reel shows a full 360° textured visual spin followed by translucent physics collision hull inspection), and **place `MuJoCo Studio` (plus `http://127.0.0.1:<http_port>/` from `$SESSION_FILE` if the Node sidecar proxy is not active) as the very last item at the bottom of your response** so the interactive sidecar pill is never missed at the top.
 
 2. **If you are already the spawned Main Builder Subagent**:
    - Do **not** spawn a nested build subagent—execute **Sections 1.1 through 7.5** directly (you may still invoke the read-only `browser` subagent during Step 1.1 if a product URL requires client-side JS rendering). Keep all scratch/intake files in **this subagent's own** `<ArtifactDir>/scratch/` so sandboxed `run_command` steps have local read/write access without `PermissionError`. Do **not** run **Step 7.6** (`studiod.py`) inside the subagent; instead, return the finished `<asset_dir>` path, model summary, comparison images, and turntable video path to the parent conversation so the parent conversation launches `studiod.py` and presents the Studio link.
@@ -110,7 +110,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
 
 ### 2.1 Quick Helper API Reference (`blender_mesh_utils`, `asset_build_utils`, `render_showcase_shot`)
 
-- **`blender_mesh_utils as bmu`** *(inside headless Blender `"$BLENDER_BIN" -b -P`, from [`scripts/blender_mesh_utils.py`](scripts/blender_mesh_utils.py))*:
+- **`blender_mesh_utils as bmu`** *(inside headless Blender `"$BLENDER_BIN" -b -P`, from `scripts/blender_mesh_utils.py`)*:
   - `bmu.clear_scene() -> None`
   - `bmu.assign_pbr_material(objects, name=None, *, base_color=None, base_color_srgb=(200, 200, 200), roughness=0.4, metallic=0.0, normal_bump_mm=0.0, bump_height_mm=0.0, bump_scale=250.0) -> bpy.types.Material`
   - `bmu.skin_skeleton(name, nodes_xyzr, edges=None, *, subsurf_levels=2) -> obj`
@@ -124,7 +124,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
   - `bmu.finalize_and_export_obj(target_obj, out_obj_path, *, crease_deg=None, world_pos=None, body_pos=None, ensure_uvs=True) -> {'verts', 'quads', 'tris', 'earclipped_ngons'}`
   - `bmu.export_convex_hull_col(source_obj_or_points, out_obj_path, *, clip_bounds_world_m=None, clip_bounds_m=None, max_verts=64, name=None, world_pos=(0,0,0), body_pos=None) -> col_obj`
   - `bmu.bake_pbr_maps(out_dir, *, material_groups=None, resolution=1024, samples=8) -> {key: {'basecolor', 'roughness', 'metallic', 'normal'}}`
-- **`asset_build_utils as abu`** *(inside `uv run` scripts, from [`scripts/asset_build_utils.py`](scripts/asset_build_utils.py))*:
+- **`asset_build_utils as abu`** *(inside `uv run` scripts, from `scripts/asset_build_utils.py`)*:
   - `abu.build_ref_contact_and_detail_sheets(ref_paths, detail_crops, out_contact_png, out_details_png, *, raw_crops_dir=None, rgb_sample_boxes=None, cols=3, cell_size=440, include_shadow_lift=False) -> dict`
   - `abu.fetch_ambientcg_maps(asset_id, *, cache_dir=None, resolution='1K') -> {'color', 'roughness', 'normal_gl', 'metallic', 'ao', 'opacity', ...}`
   - `abu.rasterize_uv_world_fields(obj_paths, canvas_size=1024, *, part_offsets=None) -> dict`
@@ -136,7 +136,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
   - `abu.compute_volume_weighted_hull_masses(mesh_dir, col_names, total_mass_kg, *, density_weights=None) -> {col_name: mass_kg}`
   - `abu.render_blender_diagnostic_sheet(blend_path, out_png, *, xml_path=None, part_pivots=None, panel_size=420) -> {'out_png', 'has_backfaces', 'backface_pixels_per_view'}`
   - `abu.build_variant_bundles(base_asset_dir, parent_assets_dir, base_name, variants, render_variant_textures_fn) -> list[str]`
-- **`render_showcase_shot`** *(inside `uv run` scripts, from [`../mujoco-showcase-shot/scripts/render_showcase_shot.py`](../mujoco-showcase-shot/scripts/render_showcase_shot.py))*:
+- **`render_showcase_shot`** *(inside `uv run` scripts, from `../mujoco-showcase-shot/scripts/render_showcase_shot.py`)*:
   - `render_side_by_side_comparison(asset_path, ref_specs, out_png, *, detail_crops_out_png=None, six_view_out_png=None, six_view_panel_size=420, six_view_qpos=None, fovy=35.0, white_bg=True, clay_only=False) -> {'comparison_png', 'detail_crops_png', 'six_view_png'}`
   - `render_filament_still(asset_path, views, *, width=800, height=800, fovy=None, white_bg=False, show_plinth=False) -> list[np.ndarray]`
   - `render_6view_inspection_sheet(asset_path, out_png, *, panel_size=420, qpos=None) -> out_png`
@@ -166,7 +166,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
 
 ### 3.1 Freedom of Geometry & Modular `blender_mesh_utils` (`bmu`) Builders
 
-You have full freedom in Python (`bpy` / `bmesh` / `mathutils` / modifiers) plus the zero-magic builders in [`scripts/blender_mesh_utils.py`](scripts/blender_mesh_utils.py) (`bmu`) to construct whatever geometry faithfully captures each component:
+You have full freedom in Python (`bpy` / `bmesh` / `mathutils` / modifiers) plus the zero-magic builders in `scripts/blender_mesh_utils.py` (`bmu`) to construct whatever geometry faithfully captures each component:
 
 - **Profile Lofting, Extrusion, Bevels & Boolean Split Shells (`bmesh` + `bmu.apply_boolean_cutter`)**:
   - For faceted or contoured industrial housings (e.g., an ergonomic tool housing with shoulder chamfers, plan-view taper, and two-shot elastomer/ABS overmold parting lines), drive cross-sections from your named parameter dictionary `P`.
@@ -409,7 +409,7 @@ render_showcase_shot.render_side_by_side_comparison(
 
 ### 7.3 Programmatic Physics Scenario Audit (`audit_scenarios`)
 
-By default (unless overridden by `Skip Physics Audit` / `Fast Audit`; see [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md) and [`audit_scenarios.py`](../mujoco-audit/scripts/audit_scenarios.py)), run the 10-scenario physical drop/tip/grasp simulation test suite:
+By default (unless overridden by `Skip Physics Audit` / `Fast Audit`; see [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md) and `audit_scenarios.py`), run the 10-scenario physical drop/tip/grasp simulation test suite:
 
 ```bash
 uv run "$PLUGIN_DIR/skills/mujoco-audit/scripts/audit_scenarios.py" \
@@ -422,7 +422,7 @@ Verify that all scenarios pass. If a scenario fails (e.g., penetration, excessiv
 
 ### 7.4 Final 360° Filament PBR Turntable Showcase (`render_showcase_shot`)
 
-By default (unless overridden by `Fast (No Turntable)`; see [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md) and [`render_showcase_shot.py`](../mujoco-showcase-shot/scripts/render_showcase_shot.py)):
+By default (unless overridden by `Fast (No Turntable)`; see [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md) and `render_showcase_shot.py`):
 
 ```bash
 uv run "$PLUGIN_DIR/skills/mujoco-showcase-shot/scripts/render_showcase_shot.py" \
@@ -479,7 +479,7 @@ Once the asset bundle (`<asset_dir>/model.xml`, `meshes/*.obj`, `textures/*.png`
      sidecar discovery file exists (for example, on Antigravity clients where
      `enable-ui-sidecars` is disabled), add `--open_browser` so `studiod.py`
      also opens the local WebViewer tab automatically.
-   - Launch [`studiod.py`](../mujoco-studio-sidecar/scripts/studiod.py) in the background (`IsDaemon: true`, and `BypassSandbox: true` if running inside a sandboxed shell so loopback IPC is accessible) from the **top-level / parent conversation**:
+   - Launch `studiod.py` in the background (`IsDaemon: true`, and `BypassSandbox: true` if running inside a sandboxed shell so loopback IPC is accessible) from the **top-level / parent conversation**:
 
    ```bash
    ~/.venvs/mujoco-studio/bin/python "$PLUGIN_DIR/skills/mujoco-studio-sidecar/scripts/studiod.py" \
@@ -492,8 +492,8 @@ Once the asset bundle (`<asset_dir>/model.xml`, `meshes/*.obj`, `textures/*.png`
    - If you refine `model.xml`, `meshes/*.obj`, or `textures/*.png` after launching, MuJoCo Studio automatically watches and hot-reloads the model in place — re-check `/_studio/status` or `status_file` after edits to confirm reload succeeded without errors.
    - If the user wants custom interactive controls or a live drop/manipulate testbench alongside the asset, keep `<asset_dir>/model.xml` pure and load it via `mujoco.MjSpec.from_file("<asset_dir>/model.xml")` (`spec.worldbody.add_body(...).add_freejoint()` + `self.handle.set_model(spec, watch=[...])`) in a separate Studio workspace outside `<asset_dir>`.
 4. **Surface the interactive link(s) at the very end of the final response**:
-   - **Placement requirement**: Put `[MuJoCo Studio](sidecar://robotics/mujoco_studio/)` (and any fallback `[MuJoCo Studio Web](http://127.0.0.1:<http_port>/)` link) as the **very last thing at the end of your final response** — **after** the finished asset path, model summary, side-by-side comparison images, and turntable video. Never place the `sidecar://` link at the top or middle of the response, where the rendered pill is easy to overlook.
-   - Always include `[MuJoCo Studio](sidecar://robotics/mujoco_studio/)` (do not suppress it even if the host client does not auto-open `sidecar://` panes).
+   - **Placement requirement**: Put `MuJoCo Studio` (and any fallback `[MuJoCo Studio Web](http://127.0.0.1:<http_port>/)` link) as the **very last thing at the end of your final response** — **after** the finished asset path, model summary, side-by-side comparison images, and turntable video. Never place the `sidecar://` link at the top or middle of the response, where the rendered pill is easy to overlook.
+   - Always include `MuJoCo Studio` (do not suppress it even if the host client does not auto-open `sidecar://` panes).
    - If no active Node sidecar discovery file is present (so the sidecar aux-pane proxy is not running on the user's client), also include the direct local WebViewer URL `[MuJoCo Studio Web](http://127.0.0.1:<http_port>/)` (using `http_port` from `$SESSION_FILE` / `/_studio/status`) right alongside it at the end so the user can open the interactive 3D viewer in one click.
 
 [asset-standards]: ../../rules/mujoco_asset_standards.md

@@ -117,7 +117,7 @@ python scripts/cover_ab.py out/aura.mp4 --images build/still00.png build/still03
 | 中文成片（帧） | English version (frames) |
 |---|---|
 | <img src="https://upload.maynor1024.live/file/1791117345401_evs-aura-gallery.jpg" width="420" alt="zh frames"> | <img src="https://upload.maynor1024.live/file/1791117349101_evs-aura-gallery-en.jpg" width="420" alt="en frames"> |
-| [▶ MP4 中文](https://upload.maynor1024.live/file/1791117346796_evs-aura-bottle-9x16-zh.mp4) · 仓库内 [docs/media/aura-bottle-9x16.mp4](docs/media/aura-bottle-9x16.mp4) | [▶ MP4 English](https://upload.maynor1024.live/file/1791117344714_evs-aura-bottle-9x16-en.mp4) |
+| [▶ MP4 中文](https://upload.maynor1024.live/file/1791117346796_evs-aura-bottle-9x16-zh.mp4) · 仓库内 docs/media/aura-bottle-9x16.mp4 | [▶ MP4 English](https://upload.maynor1024.live/file/1791117344714_evs-aura-bottle-9x16-en.mp4) |
 
 **封面 A/B**（`cover-title-ab`，用干净底图 + 3 种标题/版式）：
 

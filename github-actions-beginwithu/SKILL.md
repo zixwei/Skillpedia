@@ -339,6 +339,6 @@ permissions:
 
 ## Related Skills
 
-- [gitlab-ci](../gitlab-ci/) - GitLab CI/CD alternative
-- [docker-management](../../containers/docker-management/) - Container builds
-- [semantic-versioning](../../release/semantic-versioning/) - Automated releases
+- [gitlab-ci](../gitlab-ci-beginwithu/SKILL.md) - GitLab CI/CD alternative
+- docker-management - Container builds
+- semantic-versioning - Automated releases

@@ -280,16 +280,16 @@ Comprehensive visualization guide for publication-quality figures.
 
 | Topic | Reference |
 |-------|-----------|
-| Full workflow | [reference/standard_workflow.md](reference/standard_workflow.md) |
-| API reference | [reference/api_reference.md](reference/api_reference.md) |
-| Plotting guide | [reference/plotting_guide.md](reference/plotting_guide.md) |
-| Preprocessing | [PREPROCESSING.md](PREPROCESSING.md) |
-| Spike sorting | [SPIKE_SORTING.md](SPIKE_SORTING.md) |
-| Motion correction | [MOTION_CORRECTION.md](MOTION_CORRECTION.md) |
-| Quality metrics | [QUALITY_METRICS.md](QUALITY_METRICS.md) |
-| Automated curation | [AUTOMATED_CURATION.md](AUTOMATED_CURATION.md) |
-| AI-assisted curation | [AI_CURATION.md](AI_CURATION.md) |
-| Waveform analysis | [ANALYSIS.md](ANALYSIS.md) |
+| Full workflow | reference/standard_workflow.md |
+| API reference | reference/api_reference.md |
+| Plotting guide | reference/plotting_guide.md |
+| Preprocessing | PREPROCESSING.md |
+| Spike sorting | SPIKE_SORTING.md |
+| Motion correction | MOTION_CORRECTION.md |
+| Quality metrics | QUALITY_METRICS.md |
+| Automated curation | AUTOMATED_CURATION.md |
+| AI-assisted curation | AI_CURATION.md |
+| Waveform analysis | ANALYSIS.md |
 
 ## Installation
 

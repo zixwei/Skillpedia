@@ -35,8 +35,6 @@ HTML里加载方式：
 <script src="https://unpkg.com/@babel/standalone@7.29.0/..."></script>
 
 <!-- 然后你的组件文件 -->
-<script type="text/babel" src="components.jsx"></script>
-<script type="text/babel" src="pages.jsx"></script>
 
 <!-- 最后主入口 -->
 <script type="text/babel">
@@ -209,7 +207,6 @@ window.claude = {
   <div id="root"></div>
 
   <!-- 你的组件文件 -->
-  <script type="text/babel" src="components.jsx"></script>
 
   <!-- 主入口 -->
   <script type="text/babel">
@@ -268,13 +265,6 @@ window.claude = {
 
 HTML里按顺序加载：
 ```html
-<script type="text/babel" src="src/primitives.jsx"></script>
-<script type="text/babel" src="src/components.jsx"></script>
-<script type="text/babel" src="src/pages/home.jsx"></script>
-<script type="text/babel" src="src/pages/detail.jsx"></script>
-<script type="text/babel" src="src/pages/settings.jsx"></script>
-<script type="text/babel" src="src/router.jsx"></script>
-<script type="text/babel" src="src/app.jsx"></script>
 ```
 
 **每个文件末尾**都要`Object.assign(window, {...})`导出要共享的东西。

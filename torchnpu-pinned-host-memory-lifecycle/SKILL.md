@@ -51,7 +51,7 @@ Status: candidate; empirical validation: **not_run**.
 
 ## Related capabilities
 
-[host-memory-management](../../host/host-memory-management/SKILL.md) is general CUDA-oriented guidance; its examples, thresholds and synchronization advice do not establish TorchNPU behavior. Use this pinned ledger for TorchNPU ownership, readiness and reuse. [torchnpu-device-memory-lifecycle](../torchnpu-device-memory-lifecycle/SKILL.md) is the separate device-HBM domain, with different counters and controls.
+[host-memory-management](../host-memory-management/SKILL.md) is general CUDA-oriented guidance; its examples, thresholds and synchronization advice do not establish TorchNPU behavior. Use this pinned ledger for TorchNPU ownership, readiness and reuse. [torchnpu-device-memory-lifecycle](../torchnpu-device-memory-lifecycle/SKILL.md) is the separate device-HBM domain, with different counters and controls.
 
 ## Required evidence
 

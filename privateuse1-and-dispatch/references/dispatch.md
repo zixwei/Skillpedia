@@ -50,4 +50,4 @@ on device; inspect trace events if the concern is hidden transfers.
 Return `Python call -> schema -> dispatch key -> registration/generated wrapper
 -> op-plugin/adapter -> ACLNN or ACL boundary`, plus independent autograd and
 Meta edges. Mark the last inspected boundary; do not invent a CANN kernel body.
-Provenance and inspected spans are in the [source map](../../../references/source-map.md).
+Provenance and inspected spans are in the [source map](source-map.md).

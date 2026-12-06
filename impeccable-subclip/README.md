@@ -17,7 +17,7 @@ See [SKILL.md](SKILL.md), [video/commands.md](video/commands.md) and [video/desi
 
 ## Reference
 
-[examples/impeccable-reference.mp4](examples/impeccable-reference.mp4) is a 25 s before and after made with this skill in Subclip: a generic AI landing page for an invented invoicing product, a numbered critique of what reads as AI slop, then the same page fixed step by step with each command named on screen. [examples/impeccable-reference-sheet.jpg](examples/impeccable-reference-sheet.jpg) shows it one frame per second.
+examples/impeccable-reference.mp4 is a 25 s before and after made with this skill in Subclip: a generic AI landing page for an invented invoicing product, a numbered critique of what reads as AI slop, then the same page fixed step by step with each command named on screen. examples/impeccable-reference-sheet.jpg shows it one frame per second.
 
 ## Try it
 
@@ -42,7 +42,7 @@ See [SKILL.md](SKILL.md), [video/commands.md](video/commands.md) and [video/desi
 - Not included: the launcher binary, helper scripts, font index and browser bundles (`scripts/`), and the `live`, `generate`, `hooks`, `doctor` and `foundations` references, which only drive those scripts. Install the original skill for them.
 - `harden`, `optimize` and `onboard` stay as website-only commands; video mode says why.
 - In [reference/critique.md](reference/critique.md) one middle dot separator was replaced with a semicolon, and the links to `live.md` in `init.md`, `layout.md`, `typeset.md` and `colorize.md` now point to the original file on GitHub at the pinned commit. The other reference files are unchanged copies of the original's `.claude/skills/impeccable/reference/` at version 4.11.1.
-- [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) are the original files, byte for byte. The iOS and Android references are distilled from ehmo's MIT licensed platform-design-skills, as NOTICE.md states. The original's fonts and consent rules are not copied.
+- LICENSE and [NOTICE.md](NOTICE.md) are the original files, byte for byte. The iOS and Android references are distilled from ehmo's MIT licensed platform-design-skills, as NOTICE.md states. The original's fonts and consent rules are not copied.
 - Examples and the cover are our own, made in Subclip with no AI model.
 
 ## Install
@@ -53,9 +53,9 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/impeccable-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/impeccable/impeccable-reference.gif" alt="Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model." width="480"></a><br><sub>Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model. <a href="examples/impeccable-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/impeccable/impeccable-reference.gif" alt="Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model." width="480"><br><sub>Before and after: a generic AI landing page, a numbered critique, then the same page fixed command by command. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/impeccable-reference-sheet.jpg" alt="The same video one frame per second: before, critique, then distill, clarify, typeset, colorize, layout, animate, polish. No AI model." width="720"><br><sub>The same video one frame per second: before, critique, then distill, clarify, typeset, colorize, layout, animate, polish. No AI model.</sub></p>
+<p align="center"><br><sub>The same video one frame per second: before, critique, then distill, clarify, typeset, colorize, layout, animate, polish. No AI model.</sub></p>
 
 <p align="center"><sub>Test outputs made with this skill in Subclip. Plumtrace is an invented product. Scenes rendered in code (HyperFrames), no AI model. Music: Tape No. R-S 5 (Lo-fi loop) by Dwy, CC0.</sub></p>
 

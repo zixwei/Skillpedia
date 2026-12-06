@@ -72,7 +72,7 @@ VK.film({
 `examples/kit_gallery` 把所有件各演一遍。
 
 **长片按章拆文件。** 一条 3 分钟的片子大约 600–1000 行。超过 400 行就拆：在 `index.html` 里 `film.js` 之前加
-`<script src="ch1.js"></script>`，每个文件往 `window.CH` 上挂自己的函数（`(window.CH = window.CH || {}).urn = function (fr, t) { … }`），
+`</script>`，每个文件往 `window.CH` 上挂自己的函数（`(window.CH = window.CH || {}).urn = function (fr, t) { … }`），
 `film.js` 只留字幕表、章节表和 `draw` 里的调度。改一章不碰别的章。
 
 ## 时间

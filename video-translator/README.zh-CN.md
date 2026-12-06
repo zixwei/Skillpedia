@@ -1,4 +1,3 @@
-![video-translator 头图](assets/readme/header-simple.svg)
 
 # video-translator 中文说明
 
@@ -17,7 +16,6 @@ https://github.com/user-attachments/assets/e43f7d48-e07e-4288-9261-0db247a54f14
 
 ## 工作流程
 
-![视频翻译工作流](assets/readme/pipeline.svg)
 
 1. 接收本地视频文件或 `video_url`。
 2. 进行预处理、背景音分离、说话人分离、ASR、翻译、声音克隆、配音生成、字幕渲染和最终混音。

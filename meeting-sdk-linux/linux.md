@@ -9,7 +9,7 @@ Embed Zoom meeting capabilities into Linux applications for headless meeting bot
 - C++ development toolchain (cmake, gcc, g++)
 - GLib 2.0, libcurl, pthread
 
-> **Need help with authentication?** See the **[zoom-oauth](../../oauth/SKILL.md)** skill for JWT token generation.
+> **Need help with authentication?** See the **zoom-oauth** skill for JWT token generation.
 
 ## Overview
 
@@ -276,11 +276,11 @@ int main(int argc, char* argv[]) {
 
 ### Authentication
 - **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
-- **[../references/bot-authentication.md](../references/bot-authentication.md)** - Bot token types (ZAK, OBF, JWT)
+- **../references/bot-authentication.md** - Bot token types (ZAK, OBF, JWT)
 
 ### Features
-- **[../references/breakout-rooms.md](../references/breakout-rooms.md)** - Programmatic breakout room management
-- **[../references/ai-companion.md](../references/ai-companion.md)** - AI Companion controls
+- **../references/breakout-rooms.md** - Programmatic breakout room management
+- **../references/ai-companion.md** - AI Companion controls
 
 ## Sample Repositories
 

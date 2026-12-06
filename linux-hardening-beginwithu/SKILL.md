@@ -126,5 +126,5 @@ apt install auditd
 
 ## Related Skills
 
-- [cis-benchmarks](../cis-benchmarks/) - Compliance scanning
-- [firewall-config](../../network/firewall-config/) - Firewall rules
+- cis-benchmarks - Compliance scanning
+- firewall-config - Firewall rules

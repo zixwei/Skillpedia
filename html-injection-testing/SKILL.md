@@ -119,7 +119,7 @@ Test with simple HTML tags:
 
 <!-- Images -->
 <img src="http://attacker.com/image.png">
-<img src="x" onerror="alert(1)">  <!-- XSS attempt -->
+  <!-- XSS attempt -->
 ```
 
 Testing workflow:
@@ -445,7 +445,7 @@ Server-side protections:
 |---------|---------|
 | `<h1>Test</h1>` | Basic rendering test |
 | `<b>Bold</b>` | Simple formatting |
-| `<a href="evil.com">Link</a>` | Link injection |
+| `Link` | Link injection |
 | `<img src=x>` | Image tag test |
 | `<div style="color:red">` | Style injection |
 | `<form action="evil.com">` | Form hijacking |

@@ -358,7 +358,7 @@ spelling (ISSUE-034 to 036).
   - `technical-www-redirect` follows redirects, so it can report "both
     accessible" on a site that redirects correctly.
   - `links-localhost` flags dev ports on any host.
-  - `links-local-file` matches `href="/home/"`.
+  - `links-local-file` matches `href` = `/home/`.
   - `crawl-blocked-images` reads SEOmator's own robots.txt group, not
     Googlebot's.
   - `crawl-pdf-size` sends HEAD requests to PDFs on any host, even with

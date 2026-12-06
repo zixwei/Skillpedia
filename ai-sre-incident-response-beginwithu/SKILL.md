@@ -304,8 +304,8 @@ Regularly test incident readiness:
 
 ## Related Skills
 
-- [incident-response](../../../security/operations/incident-response/) - Standard incident process and evidence
-- [alerting-oncall](../../observability/alerting-oncall/) - Paging and escalation policy
-- [llm-cost-optimization](../llm-cost-optimization/) - Spend controls and efficiency patterns
-- [agent-observability](../agent-observability/) - Instrument requests, traces, and costs
-- [rag-observability-evals](../rag-observability-evals/) - RAG quality monitoring
+- incident-response - Standard incident process and evidence
+- alerting-oncall - Paging and escalation policy
+- [llm-cost-optimization](../llm-cost-optimization-beginwithu/SKILL.md) - Spend controls and efficiency patterns
+- [agent-observability](../agent-observability-beginwithu/SKILL.md) - Instrument requests, traces, and costs
+- [rag-observability-evals](../rag-observability-evals-beginwithu/SKILL.md) - RAG quality monitoring

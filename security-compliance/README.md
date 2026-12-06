@@ -18,8 +18,8 @@ This skill pack provides frameworks, methodologies, tools, and best practices fo
 
 **Getting Started Checklist**:
 1. Read [SKILL.md](SKILL.md) for core principles and lifecycle
-2. Review [security-architecture.md](reference/security-architecture.md) for foundational concepts
-3. Study [compliance-frameworks.md](reference/compliance-frameworks.md) for your industry
+2. Review security-architecture.md for foundational concepts
+3. Study compliance-frameworks.md for your industry
 4. Practice with risk calculator: `python scripts/risk_calculator.py --interactive`
 
 **First 30 Days**:
@@ -31,9 +31,9 @@ This skill pack provides frameworks, methodologies, tools, and best practices fo
 ### For Experienced Security Professionals
 
 **Quick Reference**:
-- [Security Operations](reference/security-operations.md): SOC playbooks, SIEM use cases, IR procedures
-- [Threat Modeling](reference/threat-modeling-risk.md): STRIDE methodology, attack trees, vulnerability scoring
-- [Application Security](reference/application-security.md): Secure coding, OWASP Top 10, DevSecOps pipeline
+- Security Operations: SOC playbooks, SIEM use cases, IR procedures
+- Threat Modeling: STRIDE methodology, attack trees, vulnerability scoring
+- Application Security: Secure coding, OWASP Top 10, DevSecOps pipeline
 
 **Common Tasks**:
 - Risk assessment: `python scripts/risk_calculator.py risks.csv`
@@ -69,7 +69,7 @@ security-compliance/
 **Situation**: You need to assess cybersecurity risks for your organization and create a risk register.
 
 **Steps**:
-1. Review risk assessment methodology in [threat-modeling-risk.md](reference/threat-modeling-risk.md)
+1. Review risk assessment methodology in threat-modeling-risk.md
 2. Create CSV file with your risks (use [risks.csv](examples/risks.csv) as template)
 3. Run risk calculator:
    ```bash
@@ -88,7 +88,7 @@ security-compliance/
 **Situation**: Your SaaS company needs SOC 2 Type II certification to close enterprise deals.
 
 **Steps**:
-1. Read SOC 2 section in [compliance-frameworks.md](reference/compliance-frameworks.md)
+1. Read SOC 2 section in compliance-frameworks.md
 2. Follow 6-month readiness roadmap:
    - Months 6-4: Scoping, gap assessment, policy development
    - Months 4-2: Control implementation, evidence preparation
@@ -107,7 +107,7 @@ security-compliance/
 **Situation**: Your SOC detected ransomware on multiple systems.
 
 **Steps**:
-1. Follow incident response lifecycle in [security-operations.md](reference/security-operations.md)
+1. Follow incident response lifecycle in security-operations.md
 2. Use IR playbook for ransomware (included in security-operations.md)
 3. Document everything using [incident-response-template.md](examples/incident-response-template.md)
 4. Execute response:
@@ -157,7 +157,7 @@ security-compliance/
 **Situation**: Your organization is moving to cloud and wants to implement Zero Trust.
 
 **Steps**:
-1. Read Zero Trust section in [security-architecture.md](reference/security-architecture.md)
+1. Read Zero Trust section in security-architecture.md
 2. Follow Zero Trust implementation roadmap:
    - **Phase 1 (Months 1-3)**: Foundation - Strong IAM, MFA everywhere, asset inventory, logging
    - **Phase 2 (Months 4-6)**: Visibility - Map data flows, deploy EDR, implement UEBA

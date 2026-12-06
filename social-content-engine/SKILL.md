@@ -30,7 +30,7 @@ Owners do not stop posting because they lack ideas. They stop because posting fa
 
 ## Step 1 — Learn the voice before writing anything
 
-Read [the shared voice profile](../../shared/voice-profile.md). Every skill that writes in the owner's name reads the same file, so a correction the owner makes once holds everywhere.
+Read the shared voice profile. Every skill that writes in the owner's name reads the same file, so a correction the owner makes once holds everywhere.
 
 If no profile exists, build one from their existing posts, newsletter, and sent mail, then confirm it. Do not guess a personality — a guessed voice produces exactly the generic copy the owner came here to avoid.
 

@@ -33,7 +33,7 @@ field in the response is the only proof of identity.**
 ## When NOT to use
 
 - No bridge exists yet — start with
-  [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md).
+  [rea-bridge-triage](../rea-bridge-triage/SKILL.md).
 - Pure availability checks (is the process up) — uptime is not
   identity, and this skill is about identity.
 - Quota or billing reconciliation — different evidence, different
@@ -83,7 +83,6 @@ it skips.
      FAIL, do not release.
 7. **File new patterns.** IF anything failed in a way not already
    recorded, THEN append a case to
-   [../../data/masking-cases.jsonl](../../data/masking-cases.jsonl)
    per [masking-cases.md](references/masking-cases.md).
 8. **Complete the release gate.** Fill
    [release-checklist.md](references/release-checklist.md) in
@@ -111,7 +110,7 @@ it skips.
   [masking-cases.md](references/masking-cases.md)).
 - Sampling one model and extrapolating to the catalog: masking
   is per-slug and per-leg, including silent fallback legs.
-- Simulator note: [../../tools/masking_simulator.py](../../tools/masking_simulator.py)
+- Simulator note: ../../tools/masking_simulator.py
   reproduces masking locally for practice and regression checks;
   a simulator PASS is training evidence, never release evidence.
 
@@ -119,7 +118,7 @@ it skips.
 
 - This skill **is** the gate. A bridge may be called done only
   with: (1) PASS from
-  [../../tools/verify_bridge.py](../../tools/verify_bridge.py),
+  ../../tools/verify_bridge.py,
   (2) the replay battery clear, (3)
   [release-checklist.md](references/release-checklist.md)
   completed and dated.

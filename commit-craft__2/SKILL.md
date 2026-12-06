@@ -76,6 +76,6 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/commit_series_design.md`](references/commit_series_design.md): split, order and verify, with sources (7)
 - [`references/message_discipline.md`](references/message_discipline.md): subject, why-body, breaking changes, trailers (7)
 - [`references/secret_response.md`](references/secret_response.md): what the gate catches, its limits, and the leak response order (7)
-- [`assets/hooks/`](assets/hooks/): `pre-commit`, `commit-msg`, `pre-push`
-- [`assets/commit-craft-allow.example`](assets/commit-craft-allow.example): waiver format
+- `assets/hooks/`: `pre-commit`, `commit-msg`, `pre-push`
+- `assets/commit-craft-allow.example`: waiver format
 - [`assets/series_checklist.md`](assets/series_checklist.md): pre-push sign-off

@@ -32,15 +32,15 @@ Backup fork: [subclip-app/hyperframes](https://github.com/subclip-app/hyperframe
 
 ## Reference
 
-The [reference with sound](examples/screen-recording-polish-reference.mp4) and its [one-frame-per-second sheet](examples/screen-recording-polish-contact.jpg): a capture of the public excalidraw.com page, an oversized cursor that selects a tool, draws a box, types a label and shares, rail captions and one LIVE embed behind the window. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, voice: Subclip local TTS (Alba). The [silent preview](preview.mp4) is the hero.
+The reference with sound and its one-frame-per-second sheet: a capture of the public excalidraw.com page, an oversized cursor that selects a tool, draws a box, types a label and shares, rail captions and one LIVE embed behind the window. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, voice: Subclip local TTS (Alba). The silent preview is the hero.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/screen-recording-polish-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/screen-recording-polish/screen-recording-polish-reference.gif" alt="1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP. <a href="examples/screen-recording-polish-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/screen-recording-polish/screen-recording-polish-reference.gif" alt="1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP." width="480"><br><sub>1. excalidraw.com demo: oversized cursor, a click per beat, rail captions, one LIVE embed. Edited by Claude Opus 5.5 over MCP. Play with sound</sub></p>
 
-<p align="center"><img src="examples/screen-recording-polish-contact.jpg" alt="2. One frame per second of the demo. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: Subclip local TTS, no cloud model." width="720"><br><sub>2. One frame per second of the demo. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: Subclip local TTS, no cloud model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the demo. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: Subclip local TTS, no cloud model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits from a capture of excalidraw.com. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS (Alba), captions: local Whisper, no cloud model. Music: Upbeat Piano Loop by deadrobotmusic (CC0). Click and whoosh: Subclip catalog.</sub></p>
 

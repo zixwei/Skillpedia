@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 Engenharia reversa de qualquer vídeo.
 
 Plano a plano: descobre se foi filmado, gerado por IA ou feito em código, e como refazer.
@@ -25,8 +20,6 @@ Toda análise é escrita em **[VIDEO.md](https://videomd.github.io/videomd/)**, 
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *Dá uma estrela no repo para mais gente achar o rea-video!*
-
-<img src="../docs/cases/demo.gif" width="440" alt="Esquerda: original do TikTok gravado com celular; direita: remake com IA feito por outra pessoa, com outro produto">
 
 Esquerda: anúncio do TikTok gravado no celular. Direita: remake feito com IA, com outro produto. O que o rea-video diz: a esquerda é toda filmada, um cenário só e duas posições de câmera; a direita é toda IA, 8 planos em 3 gerações.
 
@@ -78,38 +71,33 @@ Os vídeos de exemplo em `docs/cases/videos/` foram recomprimidos para deixar o 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>Clipe misto</b> · 19 s · 10 planos<br>
 Personagens de IA conversando + interface feita em código + 8 s de gravação de tela real. Os 5 planos de diálogo aparecem intercalados com trechos de interface, mas é o mesmo cenário, então uma geração só dá conta de todos.<br>
-<a href="../docs/cases/videos/dual_role.mp4">Vídeo</a> · <a href="../docs/cases/dual_role/report_en.md">Relatório</a>
+<a href="../docs/cases/dual_role/report_en.md">Relatório</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>Explicativo em 3D</b> · 67 s · 21 planos<br>
 Todo em 3D, narração por IA. Dá para fazer com 10 gerações de vídeo ou pedir para um LLM escrever o código em Blender / Three.js.<br>
-<a href="../docs/cases/videos/salted_egg.mp4">Vídeo</a> · <a href="../docs/cases/salted_egg/report_en.md">Relatório</a>
+<a href="../docs/cases/salted_egg/report_en.md">Relatório</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>Vídeo promocional de produto</b> · 70 s · 12 planos<br>
 83% motion graphics feitos em código, 12% gravação de tela. Não precisa de modelo de vídeo; um projeto Remotion resolve.<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">Vídeo</a> · <a href="../docs/cases/v10/report_en.md">Relatório</a>
+<a href="../docs/cases/v10/report_en.md">Relatório</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>Videoclipe de IA</b> · 165 s · 86 planos<br>
 Acerta que a música foi gerada por IA (foi feita no Suno). O modelo de visão chamou alguns planos de "drama com atores reais"; o agente reparou em caracteres chineses que não existem num pergaminho e marcou esses planos como IA.<br>
-<a href="../docs/cases/videos/qing_mv.mp4">Vídeo</a> · <a href="../docs/cases/qing_mv/report_en.md">Relatório</a>
+<a href="../docs/cases/qing_mv/report_en.md">Relatório</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>Unboxing filmado</b> · 72 s · 29 planos<br>
 Tudo filmado: celular num suporte apontado de cima, um tapete, uma posição de câmera, sem narração, som ambiente e trilha de biblioteca. Como a plataforma recomprimiu o vídeo, a ferramenta offline marcou 35% como IA; depois da revisão do agente, ficou em 97% filmagem real.<br>
-<a href="../docs/cases/videos/unboxing.mp4">Vídeo</a> · <a href="../docs/cases/unboxing/report_en.md">Relatório</a>
+<a href="../docs/cases/unboxing/report_en.md">Relatório</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ Cada GIF roda quatro versões sincronizadas: original, remake da OiiOii, nosso r
 <tr><td>
 <b>Troca de roupa vista de cima</b> · 12 s<br>
 Mesma troca: mulher → homem, três looks → roupas masculinas equivalentes. Troca de elementos: uma garota com três trajes Hanfu históricos num escritório chinês; o controle remoto vira um leque redondo.<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">Vídeo comparativo em HD (com áudio)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">quadros do mesmo instante</a>
 </td></tr>
 <tr><td>
 <b>Animação em papel / aquarela</b> · 30 s<br>
 Mesma troca: uma nova garota de massinha como protagonista. Troca de elementos: uma raposa; floresta → recife de coral, nuvens → céu estrelado, pôr do sol → aurora.<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">Vídeo comparativo em HD (com áudio)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">quadros do mesmo instante</a>
 </td></tr>
 <tr><td>
 <b>Vídeo de produto na mão</b> · 21 s · 11 planos<br>
 Mesma troca: um produto novo, original; adesivo em inglês → legenda em chinês. Troca de elementos: produto rosa, cozinha → mesa de camping, novos ingredientes.<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">Vídeo comparativo em HD (com áudio)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">quadros do mesmo instante</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ Você também pode fazer o remake no [ChatCut](https://chatcut.io/r/github-e4rd)
 O rea-video é gratuito e open source. Os patrocinadores ajudam a mantê-lo.
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> é um editor de vídeo com IA para Claude Code e Codex que gera as tomadas, monta tudo numa linha do tempo e exporta o vídeo final.<br>
 <a href="https://chatcut.io/r/github-e4rd">Experimente o ChatCut de graça</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ Com os arquivos originais, as ferramentas sozinhas quase sempre dão conta. Víd
 A detecção de material real fica entre 97% e 99%; em nove clipes anotados à mão, os limites dos planos são detectados com 95% de recall e 94% de precisão. Os números e como reproduzir: [eval/RESULTS.md](../eval/RESULTS.md).
 
 ## Como funciona
-
-![Pipeline do rea-video](../docs/flow/rea-flow_pt.svg)
 
 1. Dividir: corta o vídeo em planos e separa o áudio em voz, música e efeitos.
 2. Juntar evidências: mede os quadros (cadência de quadros, ruído do sensor, se a imagem inteira se desloca como um único plano, tags de AIGC nos metadados); olha as imagens (mãos, texto, física); ouve o áudio (BPM, tom, se é canto ou fala).

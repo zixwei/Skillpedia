@@ -9,7 +9,7 @@ miles is an enterprise-grade RL framework built on slime, adding advanced featur
 - Rollout Routing Replay (R3)
 - Speculative RL training
 
-**Note**: miles inherits slime's configuration system. See [slime API Reference](../../slime/references/api-reference.md) for base arguments.
+**Note**: miles inherits slime's configuration system. See slime API Reference for base arguments.
 
 ## Core Data Structures
 

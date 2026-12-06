@@ -111,4 +111,4 @@ For skill authoring rules, directory conventions, and PR guidance, see `CONTRIBU
 
 ### Git Clone Trend
 
-[![Git Clone Trend](./Clones.png)]()
+![Git Clone Trend]()

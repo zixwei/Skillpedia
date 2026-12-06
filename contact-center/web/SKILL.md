@@ -20,7 +20,6 @@ Official docs:
 ## Quick Links
 
 1. [concepts/lifecycle-and-events.md](concepts/lifecycle-and-events.md)
-2. [examples/app-context-and-state.md](examples/app-context-and-state.md)
 3. [references/web-reference-map.md](references/web-reference-map.md)
 4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 

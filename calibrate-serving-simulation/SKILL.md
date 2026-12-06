@@ -112,4 +112,4 @@ Stop predictive certification if profiles are missing, topology is substituted, 
 
 ## Resource contract
 
-The local `references/source-notes.md` retains the Vidur evidence. The [Infera reference](references/infera-serving-search/README.md) and its [source record](references/infera-serving-search/source-record.json) retain the separate implementation example and its limits. These owner-local resources support selective consumption. Optional comparison notes and cases are linked through the owning ceiling skill. Existing InferRSI skill names above are reconciliation targets, not runtime dependencies.
+The local `references/source-notes.md` retains the Vidur evidence. The [Infera reference](references/infera-serving-search/README.md) and its source record retain the separate implementation example and its limits. These owner-local resources support selective consumption. Optional comparison notes and cases are linked through the owning ceiling skill. Existing InferRSI skill names above are reconciliation targets, not runtime dependencies.

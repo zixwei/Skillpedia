@@ -514,7 +514,7 @@ steps:
 
 ## Related Skills
 
-- [audit-logging](../../../compliance/auditing/audit-logging/) - Log analysis
-- [alerting-oncall](../../../devops/observability/alerting-oncall/) - Alert management
-- [security-automation](../security-automation/) - Automated response workflows
-- [threat-modeling](../threat-modeling/) - Proactive threat identification
+- audit-logging - Log analysis
+- alerting-oncall - Alert management
+- security-automation - Automated response workflows
+- threat-modeling - Proactive threat identification

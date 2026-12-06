@@ -147,7 +147,7 @@ Two result families matter most:
 - **Recap-oriented results**: AI summary, meeting-linked documents, recordings, and related assets
 - **Recording-oriented results**: cloud recording references and transcript-capable resources
 
-Use [examples/transcript-retrieval.md](examples/transcript-retrieval.md) for the main retrieval
+Use examples/transcript-retrieval.md for the main retrieval
 workflow.
 
 ## Tool Catalog
@@ -209,10 +209,10 @@ Full error reference: [references/error-codes.md](references/error-codes.md)
 - [concepts/oauth-setup.md](concepts/oauth-setup.md) — OAuth app creation, connector-specific scopes, AI Companion prerequisites, token lifecycle
 
 ### Examples
-- [examples/transcript-retrieval.md](examples/transcript-retrieval.md) — Search/assets and recording-resource workflows
-- [examples/create-zoom-doc.md](examples/create-zoom-doc.md) — Verified Zoom Docs creation flow
-- [examples/search-and-act.md](examples/search-and-act.md) — Search, inspect assets, and hand off CRUD work to REST when needed
-- [examples/meeting-lifecycle.md](examples/meeting-lifecycle.md) — Why meeting CRUD belongs in REST, plus the connector-to-REST handoff pattern
+- examples/transcript-retrieval.md — Search/assets and recording-resource workflows
+- examples/create-zoom-doc.md — Verified Zoom Docs creation flow
+- examples/search-and-act.md — Search, inspect assets, and hand off CRUD work to REST when needed
+- examples/meeting-lifecycle.md — Why meeting CRUD belongs in REST, plus the connector-to-REST handoff pattern
 
 ### References
 - [references/tools.md](references/tools.md) — Current Zoom connector tool reference

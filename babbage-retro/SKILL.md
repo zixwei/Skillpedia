@@ -19,7 +19,7 @@ before running commands or passing paths.
   threads only, skips subagent threads and is not exhaustive — while sizing shards from indexes, directory listings,
   counts and lightweight metadata, keeping step 2's bounded `activity` drill-down and sample verification. Ask for
   clarification only if the target cannot be identified.
-- Follow §1–2 of [Routing Rules](../babbage/docs/routing.md) for read-only routing. Use existing Git refs, record
+- Follow §1–2 of Routing Rules for read-only routing. Use existing Git refs, record
   each ref and SHA, keep refs unchanged and skip `git fetch`. Apply user-selected models to named shards and resolve
   the rest via `Sharded Exploration` and `Deep Exploration`. Check local availability and fixed effort before
   dispatch; if missing or unavailable, stop and direct the user to `/babbage-setup` (`$babbage-setup` in Codex).
@@ -27,11 +27,11 @@ before running commands or passing paths.
 ## 2. Run N+1 Parallel Read-only Explorations
 
 Dispatch locally with `delegate_task` (`isolation: "shared"`, `mode: "async"`), explicit `target.providerInstanceId`,
-`target.model`, `target.options` and a `title` under [Thread Titles](../babbage/docs/thread-titles.md). Start each
+`target.model`, `target.options` and a `title` under Thread Titles. Start each
 prompt with expanded `Role instruction: Read <skill-dir>/docs/roles/explorer.md first.` and `Skill dir: <skill-dir>`.
 Cite a source for every observation.
 
-Read [Exploration Prompt Templates](../babbage/docs/retro-reference.md#1-exploration-prompt-templates-and-checklists)
+Read Exploration Prompt Templates
 first. Dispatch N `Sharded Exploration` shards (sample shards plus a `Trace Shard` when threads are in scope) and one
 `Deep Exploration` covering all seven questions. Collect all reports before concluding; dispatch at most one extra
 read-only investigation if a shard needs wider scope, keeping full session/log/dataset reads inside shards.
@@ -39,12 +39,12 @@ read-only investigation if a shard needs wider scope, keeping full session/log/d
 ## 3. Attribute Model and Workflow Results
 
 - **Model efficiency.** Compare the metrics in
-  [Model Comparison](../babbage/docs/retro-reference.md#section-1-exploration-summary-and-model-comparison)
+  Model Comparison
   by actual model ID and effort with sample sizes to identify mismatched roles, excessive effort or slots
   needing a substitute. Count false positives only for evidenced factual errors or scope-expanding suggestions
   in the Rejection List.
 - **Workflow and gates.** Use the seven questions in
-  [Workflow Investigation](../babbage/docs/retro-reference.md#workflow-investigation-deep-exploration) to
+  Workflow Investigation to
   diagnose workflow and gate bottlenecks. Prefer existing scripts, linters or CI for mechanically checkable
   problems.
 - Cite Evidence for every attribution and mark conclusions uncertain when samples are insufficient.
@@ -52,12 +52,12 @@ read-only investigation if a shard needs wider scope, keeping full session/log/d
 ## 4. Present Three Sections for Approval
 
 Before presenting, read
-[Report Format](../babbage/docs/retro-reference.md#2-three-section-report-format-and-table-specifications).
+Report Format.
 Draft code, gate and domain rule changes under sections 2–3 of [Babbage Tickets](../babbage-tickets/SKILL.md).
 
 **Stop for explicit approval.** Keep drafts in the current conversation and leave files, Git refs, routing
 tables and the Issue tracker unchanged until the user approves specific actions. Sanitize and pass
-[Outbound Check](../babbage/docs/outbound.md) for each new Ticket title and body and any clarification or
+Outbound Check for each new Ticket title and body and any clarification or
 Supersede comment before publishing.
 
 ## 5. Execute Approved Actions

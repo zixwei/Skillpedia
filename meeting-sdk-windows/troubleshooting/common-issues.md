@@ -250,7 +250,7 @@ authService->SetEvent(authListener);  // Too late!
 - [ ] Created raw data helper: `CreateRawdataRenderer()`
 - [ ] Set renderer delegate: `setRawDataResolution(...)` and `subscribe(...)`
 
-**Fix**: See [Raw Video Capture Guide](../examples/raw-video-capture.md) for complete workflow.
+**Fix**: See [Raw Video Capture Guide](../../meeting-sdk/windows/examples/raw-video-capture.md) for complete workflow.
 
 **Quick test**:
 ```cpp
@@ -558,7 +558,7 @@ This section provides comprehensive error code tables from official Zoom documen
 1. **Check SDK logs**: `%APPDATA%\Zoom\logs\`
 2. **Enable debug output**: Add `std::cout` to all callbacks
 3. **Verify SDK version**: Different versions have different requirements
-4. **Review working example**: See complete working code in [Authentication Pattern](../examples/authentication-pattern.md)
+4. **Review working example**: See complete working code in [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md)
 5. **Check Zoom Developer Forums**: https://devforum.zoom.us/
 
 ---
@@ -568,7 +568,7 @@ This section provides comprehensive error code tables from official Zoom documen
 - [Windows Message Loop](windows-message-loop.md) - Why callbacks don't fire
 - [Build Errors Guide](build-errors.md) - Header dependency issues
 - [Interface Methods Guide](../references/interface-methods.md) - Required virtual methods
-- [Authentication Pattern](../examples/authentication-pattern.md) - Complete working auth code
+- [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md) - Complete working auth code
 
 ---
 

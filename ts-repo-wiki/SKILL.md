@@ -64,7 +64,7 @@ description: >-
 
 ### 1. 运行 AST 图谱扫描脚本（生成 `_generated/` 与初始化骨架）
 
-在目标工作区运行本技能自带的扫描脚本 [scan_ts_graph.mjs](./scripts/scan_ts_graph.mjs)（脚本位于当前 `SKILL.md` 同级的 `scripts/scan_ts_graph.mjs`；优先自动调用工作区 `node_modules/typescript` 的编译器 AST 解析，未安装依赖时自动降级为轻量解析）：
+在目标工作区运行本技能自带的扫描脚本 scan_ts_graph.mjs（脚本位于当前 `SKILL.md` 同级的 `scripts/scan_ts_graph.mjs`；优先自动调用工作区 `node_modules/typescript` 的编译器 AST 解析，未安装依赖时自动降级为轻量解析）：
 
 ```bash
 node "<本技能目录>/scripts/scan_ts_graph.mjs" "<项目根目录绝对路径>"

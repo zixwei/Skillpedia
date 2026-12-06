@@ -406,4 +406,4 @@ When building from git bash on Windows, use this invocation pattern:
 
 - [Windows Message Loop](windows-message-loop.md) - Runtime callback issues
 - [Virtual Method Implementation](../references/interface-methods.md) - Complete method listings
-- [Authentication Pattern](../examples/authentication-pattern.md) - Getting started
+- [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md) - Getting started

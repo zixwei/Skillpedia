@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="static/video-use-banner.png" alt="video-use" width="100%">
 </p>
 
 # video-use
@@ -73,7 +72,6 @@ $EDITOR .env                    # ELEVENLABS_API_KEY=...
 The LLM never watches the video. It **reads** it — through two layers that together give it everything it needs to cut with word-boundary precision.
 
 <p align="center">
-  <img src="static/timeline-view.svg" alt="timeline_view composite — filmstrip + speaker track + waveform + word labels + silence-gap cut candidates" width="100%">
 </p>
 
 **Layer 1 — Audio transcript (always loaded).** One ElevenLabs Scribe call per source gives word-level timestamps, speaker diarization, and audio events (`(laughter)`, `(applause)`, `(sigh)`). All takes pack into a single ~12KB `takes_packed.md` — the LLM's primary reading view.

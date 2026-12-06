@@ -64,7 +64,7 @@ metadata:
 
 Use this route for the task named in the description. Produce a rank and collective schedule and a state-restore contract with explicit trust and backend boundaries.
 This is a source-derived **candidate**, with native backend checks separate from
-source support. Read the root [provenance](../../references/repo-provenance.md)
+source support. Read the root provenance
 when package, API or platform identity differs.
 
 ## Operating sequence

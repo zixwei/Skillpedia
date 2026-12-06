@@ -37,7 +37,7 @@ Both families ship `psql`, `pg_dump`, `pg_dumpall`, `pg_restore`,
 `pg_basebackup`, and connect over the same `postgres` superuser via **peer
 auth** locally. Use `pkg_install`/`svc_name` from `common.sh` in `sk-*` scripts;
 the service name `postgresql` is identical on both. See
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 > [GROUNDING-GAP: DB tuning/WAL PITR — postgresql.conf tuning, WAL archiving and
 > point-in-time recovery are NOT in the corpus; grounded on official PostgreSQL

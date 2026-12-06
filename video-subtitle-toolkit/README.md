@@ -68,7 +68,6 @@ cd ~/.agents/skills/video-subtitle-toolkit && git pull
 
 ## 🖼️ Preview
 
-![Bilingual Subtitle Preview](docs/preview.png)
 
 *한국어(상단 굵게) + 영어(하단 얇게) 이중자막 스타일 — v6 최종 승인 스타일*
 

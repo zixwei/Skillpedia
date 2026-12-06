@@ -79,7 +79,7 @@ Standalone one-folder installs may prepare an ordinary proposal, erasure safety 
 - **Apply exclusions:** [list-segment-builder](../list-segment-builder/SKILL.md)
 - **Audit SEND:** [email-quality-auditor](../email-quality-auditor/SKILL.md)
 - **Deliverability incident:** [deliverability-qa](../deliverability-qa/SKILL.md)
-- **Erase/archive:** [memory-management](../memory-management/SKILL.md)
+- **Erase/archive:** memory-management
 
 ## Helper notes
 

@@ -645,8 +645,8 @@ for (int i = 0; i < count; i++) {
 ## Related Documentation
 
 - [Interface Methods Guide](../references/interface-methods.md) - How to implement event listeners
-- [Authentication Pattern](../examples/authentication-pattern.md) - How to get meetingService
-- [Raw Video Capture](../examples/raw-video-capture.md) - Example using recording controller
+- [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md) - How to get meetingService
+- [Raw Video Capture](../../meeting-sdk/windows/examples/raw-video-capture.md) - Example using recording controller
 - [Windows Message Loop](../troubleshooting/windows-message-loop.md) - Required for callbacks
 
 ---

@@ -93,7 +93,6 @@ description: >-
 ## 配套资源
 
 - [通用结构化摘要骨架](templates/abstract-structure-skeleton.md)
-- [离线期刊配置目录](templates/journals/)
 - [中文术语候选骨架](data/term-store.yaml)
 - [虚构裁剪示例](examples/worked-example-zhonghua-trimming.md)
 - [规范参考](references/abstract-reporting-references.md)

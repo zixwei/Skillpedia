@@ -55,9 +55,9 @@ Uses pre-built templates with embedded CSS:
 
 ### 4. Image Integration
 Supports official Marp image syntax:
-- Side images: `![bg right:40%](image.png)`
-- Centered images: `![w:600px](image.png)`
-- Full backgrounds: `![bg](image.png)`
+- Side images: `![bg right:40%](...)`
+- Centered images: `![w:600px](...)`
+- Full backgrounds: `![bg](...)`
 - Multiple images and filters
 
 ## Available Themes

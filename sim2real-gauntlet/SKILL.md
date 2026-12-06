@@ -13,7 +13,7 @@ metadata:
 
 # Sim-to-Real Gauntlet (`robosim_gauntlet`)
 
-Library and CLI in `src/robosim_gauntlet` (put `src/` on `sys.path`; `cli.ensure_gl_backend()` preserves explicit `MUJOCO_GL` or selects packaged `egl`/`osmesa`). Reference consumers: [playground_tasks.py](examples/playground_tasks.py) and [color_blob_ik_controller.py](examples/color_blob_ik_controller.py).
+Library and CLI in `src/robosim_gauntlet` (put `src/` on `sys.path`; `cli.ensure_gl_backend()` preserves explicit `MUJOCO_GL` or selects packaged `egl`/`osmesa`). Reference consumers: playground_tasks.py and color_blob_ik_controller.py.
 
 ## Workflow
 

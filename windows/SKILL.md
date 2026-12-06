@@ -22,12 +22,12 @@ Embed Zoom meeting capabilities into Windows desktop applications for native C++
 **The fastest way to master the SDK:**
 
 1. **[SDK Architecture Pattern](concepts/sdk-architecture-pattern.md)** - Learn the universal pattern that works for ALL 35+ features
-2. **[Authentication Pattern](examples/authentication-pattern.md)** - Get a working bot joining meetings
+2. **[Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md)** - Get a working bot joining meetings
 3. **[Windows Message Loop](troubleshooting/windows-message-loop.md)** - Fix the #1 reason callbacks don't fire
 
 **Building a Custom UI?**
 - [Custom UI Architecture](concepts/custom-ui-architecture.md) - How SDK rendering actually works (child HWNDs, D3D, etc.)
-- [Custom UI Video Rendering Example](examples/custom-ui-video-rendering.md) - Complete working code
+- [Custom UI Video Rendering Example](../meeting-sdk/windows/examples/custom-ui-video-rendering.md) - Complete working code
 - [SDK-Rendered vs Self-Rendered](concepts/custom-ui-vs-raw-data.md) - Choose the right approach
 - [Custom UI Interface Methods](references/interface-methods.md) - All 13 required virtual methods
 
@@ -35,7 +35,7 @@ Embed Zoom meeting capabilities into Windows desktop applications for native C++
 - Build errors → [Build Errors Guide](troubleshooting/build-errors.md)
 - Callbacks not firing → [Windows Message Loop](troubleshooting/windows-message-loop.md)
 - Quick diagnostics → [Common Issues](troubleshooting/common-issues.md)
-- Performance / service quality → [service-quality.md](examples/service-quality.md)
+- Performance / service quality → [service-quality.md](../meeting-sdk/windows/examples/service-quality.md)
 - Deployment notes → [deployment.md](references/deployment.md)
 - MSBuild from git bash → [Build Errors Guide](troubleshooting/build-errors.md#msbuild-command-pattern)
 - Complete navigation → [SKILL.md](SKILL.md)
@@ -48,7 +48,7 @@ Embed Zoom meeting capabilities into Windows desktop applications for native C++
 - C++ development environment
 - vcpkg for dependency management
 
-> **Need help with authentication?** See the **[zoom-oauth](../../oauth/SKILL.md)** skill for JWT token generation.
+> **Need help with authentication?** See the **[zoom-oauth](../oauth/SKILL.md)** skill for JWT token generation.
 
 ## Project Preferences & Learnings
 
@@ -229,8 +229,8 @@ See: [Windows Message Loop Guide](troubleshooting/windows-message-loop.md)
 ## Code Examples
 
 > **💡 Pro Tip**: These are minimal examples. For complete, tested code see:
-> - [Authentication Pattern](examples/authentication-pattern.md) - Full auth workflow
-> - [Raw Video Capture](examples/raw-video-capture.md) - Complete video capture
+> - [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - Full auth workflow
+> - [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md) - Complete video capture
 > - [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - Implement any feature
 
 ### Important: Include Order
@@ -349,7 +349,7 @@ private:
 };
 ```
 
-**See complete working code**: [Authentication Pattern Guide](examples/authentication-pattern.md)
+**See complete working code**: [Authentication Pattern Guide](../meeting-sdk/windows/examples/authentication-pattern.md)
 
 ### 3. Join Meeting
 
@@ -547,7 +547,7 @@ public:
 };
 ```
 
-**Complete video capture guide**: [Raw Video Capture Guide](examples/raw-video-capture.md)
+**Complete video capture guide**: [Raw Video Capture Guide](../meeting-sdk/windows/examples/raw-video-capture.md)
 
 ### 5. Subscribe to Raw Audio
 
@@ -637,7 +637,7 @@ int main() {
 | **Abstract class error** | Implement all virtual methods → [Guide](references/interface-methods.md) |
 | **How to implement [feature]?** | Follow universal pattern → [Guide](concepts/sdk-architecture-pattern.md) |
 | **Authentication fails** | Check JWT token & error codes → [Guide](troubleshooting/common-issues.md) |
-| **No video frames received** | Call StartRawRecording() first → [Guide](examples/raw-video-capture.md) |
+| **No video frames received** | Call StartRawRecording() first → [Guide](../meeting-sdk/windows/examples/raw-video-capture.md) |
 
 **Complete troubleshooting**: [Common Issues Guide](troubleshooting/common-issues.md)
 
@@ -693,8 +693,8 @@ The SDK has **35+ feature controllers** (audio, video, chat, recording, particip
 - **[concepts/sdk-architecture-pattern.md](concepts/sdk-architecture-pattern.md)** - **Universal pattern for implementing ANY feature** - Understanding this unlocks the entire SDK!
 
 ### 📚 Complete Examples
-- **[examples/authentication-pattern.md](examples/authentication-pattern.md)** - Complete working authentication with JWT tokens
-- **[examples/raw-video-capture.md](examples/raw-video-capture.md)** - YUV420 video capture with detailed format explanation
+- **[examples/authentication-pattern.md](../meeting-sdk/windows/examples/authentication-pattern.md)** - Complete working authentication with JWT tokens
+- **[examples/raw-video-capture.md](../meeting-sdk/windows/examples/raw-video-capture.md)** - YUV420 video capture with detailed format explanation
 
 ### 🔧 Troubleshooting Guides
 - **[troubleshooting/windows-message-loop.md](troubleshooting/windows-message-loop.md)** - **Why callbacks don't fire** (MOST CRITICAL!)
@@ -705,11 +705,11 @@ The SDK has **35+ feature controllers** (audio, video, chat, recording, particip
 - **[references/interface-methods.md](references/interface-methods.md)** - How to implement ALL required virtual methods
 - **[references/windows-reference.md](references/windows-reference.md)** - Dependencies, Visual Studio setup
 - **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
-- **[../references/bot-authentication.md](../references/bot-authentication.md)** - Bot token types (ZAK, OBF, JWT)
+- **[../references/bot-authentication.md](../meeting-sdk/references/bot-authentication.md)** - Bot token types (ZAK, OBF, JWT)
 
 ### 🎨 Feature-Specific Guides
-- **[../references/breakout-rooms.md](../references/breakout-rooms.md)** - Programmatic breakout room management
-- **[../references/ai-companion.md](../references/ai-companion.md)** - AI Companion controls
+- **[../references/breakout-rooms.md](../meeting-sdk/references/breakout-rooms.md)** - Programmatic breakout room management
+- **[../references/ai-companion.md](../meeting-sdk/references/ai-companion.md)** - AI Companion controls
 
 ## Sample Repositories
 
@@ -782,8 +782,8 @@ This skill includes comprehensive guides created from real-world debugging:
 - [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - How every feature works (singleton + observer pattern)
 
 **Complete Examples:**
-- [Authentication Pattern](examples/authentication-pattern.md) - Working JWT auth with all code
-- [Raw Video Capture](examples/raw-video-capture.md) - YUV420 video capture explained
+- [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - Working JWT auth with all code
+- [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md) - YUV420 video capture explained
 
 **Troubleshooting:**
 - [Windows Message Loop](troubleshooting/windows-message-loop.md) - **CRITICAL**: Why callbacks don't fire
@@ -794,9 +794,9 @@ This skill includes comprehensive guides created from real-world debugging:
 - [Interface Methods](references/interface-methods.md) - All required virtual methods (6 auth + 9 meeting)
 - [Windows Reference](references/windows-reference.md) - Platform setup
 - [Authorization](../references/authorization.md) - JWT generation
-- [Bot Authentication](../references/bot-authentication.md) - Bot token types
-- [Breakout Rooms](../references/breakout-rooms.md) - Breakout room API
-- [AI Companion](../references/ai-companion.md) - AI features
+- [Bot Authentication](../meeting-sdk/references/bot-authentication.md) - Bot token types
+- [Breakout Rooms](../meeting-sdk/references/breakout-rooms.md) - Breakout room API
+- [AI Companion](../meeting-sdk/references/ai-companion.md) - AI features
 
 ### 🚨 Most Critical Issues (From Real Debugging)
 
@@ -846,7 +846,7 @@ See: [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md)
    - SDK header dependencies issues
    - Required include order
 
-3. **Implement authentication** → [examples/authentication-pattern.md](examples/authentication-pattern.md)
+3. **Implement authentication** → [examples/authentication-pattern.md](../meeting-sdk/windows/examples/authentication-pattern.md)
    - Complete working JWT authentication code
 
 4. **Fix callback issues** → [troubleshooting/windows-message-loop.md](troubleshooting/windows-message-loop.md)
@@ -857,7 +857,7 @@ See: [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md)
    - Complete lists of all required methods
    - How to avoid abstract class errors
 
-6. **Capture video (optional)** → [examples/raw-video-capture.md](examples/raw-video-capture.md)
+6. **Capture video (optional)** → [examples/raw-video-capture.md](../meeting-sdk/windows/examples/raw-video-capture.md)
    - YUV420 format explained
    - Complete raw data capture workflow
 
@@ -925,7 +925,7 @@ meeting-sdk/windows/
 
 ### I want to build a meeting bot
 1. [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - Understand the pattern
-2. [Authentication Pattern](examples/authentication-pattern.md) - Join meetings
+2. [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - Join meetings
 3. [Windows Message Loop](troubleshooting/windows-message-loop.md) - Fix callback issues
 4. [Interface Methods](references/interface-methods.md) - Implement callbacks
 
@@ -936,47 +936,47 @@ meeting-sdk/windows/
 
 ### I'm getting runtime errors
 1. [Windows Message Loop](troubleshooting/windows-message-loop.md) - Callbacks not firing
-2. [Authentication Pattern](examples/authentication-pattern.md) - Auth timeout
+2. [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - Auth timeout
 3. [Common Issues](troubleshooting/common-issues.md) - Error code tables
 
 ### I want to build a Custom UI meeting app
 1. [Custom UI Architecture](concepts/custom-ui-architecture.md) - How SDK rendering works
 2. [SDK-Rendered vs Self-Rendered](concepts/custom-ui-vs-raw-data.md) - Choose your approach
-3. [Custom UI Video Rendering](examples/custom-ui-video-rendering.md) - Complete working code
+3. [Custom UI Video Rendering](../meeting-sdk/windows/examples/custom-ui-video-rendering.md) - Complete working code
 4. [Interface Methods](references/interface-methods.md) - 13 Custom UI virtual methods
 5. [Build Errors Guide](troubleshooting/build-errors.md) - MSBuild from git bash
 
 ### I want to capture video/audio
-1. [Raw Video Capture](examples/raw-video-capture.md) - Complete video workflow
+1. [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md) - Complete video workflow
    - Recording vs Streaming approaches
    - Permission requirements (host, OAuth tokens)
    - Audio PCM capture
-2. [Share Raw Data Capture](examples/share-raw-data-capture.md) - Screen share capture
+2. [Share Raw Data Capture](../meeting-sdk/windows/examples/share-raw-data-capture.md) - Screen share capture
    - Subscribe to RAW_DATA_TYPE_SHARE
    - Handle dynamic resolution
 3. [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - Controller pattern
 4. [Common Issues](troubleshooting/common-issues.md) - No frames received
 
 ### I want to use breakout rooms
-1. [Breakout Rooms Guide](examples/breakout-rooms.md) - Complete breakout room workflow
+1. [Breakout Rooms Guide](../meeting-sdk/windows/examples/breakout-rooms.md) - Complete breakout room workflow
    - 5 roles: Creator, Admin, Data, Assistant, Attendee
    - Create, configure, manage, join/leave rooms
 2. [Common Issues](troubleshooting/common-issues.md) - Breakout room error codes
 
 ### I want to implement chat
-1. [Chat Guide](examples/chat.md) - Send/receive messages
+1. [Chat Guide](../meeting-sdk/windows/examples/chat.md) - Send/receive messages
    - Rich text formatting (bold, italic, links)
    - Private messages and threading
    - File transfer events
 
 ### I want to use live transcription
-1. [Captions & Transcription Guide](examples/captions-transcription.md) - Live transcription
+1. [Captions & Transcription Guide](../meeting-sdk/windows/examples/captions-transcription.md) - Live transcription
    - Automatic speech-to-text
    - Multi-language translation
    - Manual closed captions (host feature)
 
 ### I want to record meetings
-1. [Local Recording Guide](examples/local-recording.md) - Local MP4 recording
+1. [Local Recording Guide](../meeting-sdk/windows/examples/local-recording.md) - Local MP4 recording
    - Permission request workflow
    - zTscoder.exe encoder monitoring
    - Gallery view vs active speaker
@@ -991,7 +991,7 @@ meeting-sdk/windows/
 1. [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - Complete architecture overview
 2. [Singleton Hierarchy](concepts/singleton-hierarchy.md) - Navigate the service tree (4 levels)
 3. [Interface Methods](references/interface-methods.md) - Event listener pattern
-4. [Authentication Pattern](examples/authentication-pattern.md) - Service pattern
+4. [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - Service pattern
 
 ---
 
@@ -1041,15 +1041,15 @@ SDK headers have dependency bugs that cause build errors. This document provides
 - [Singleton Hierarchy](concepts/singleton-hierarchy.md) - Navigation guide for SDK services (4 levels deep)
 
 ### Examples (Complete Working Code)
-- [Authentication Pattern](examples/authentication-pattern.md) - JWT authentication
-- [Raw Video Capture](examples/raw-video-capture.md) - Video capture with YUV420, recording vs streaming
-- [Custom UI Video Rendering](examples/custom-ui-video-rendering.md) - SDK-rendered video containers
-- [Breakout Rooms](examples/breakout-rooms.md) - Create, manage, join breakout rooms
-- [Chat](examples/chat.md) - Send/receive messages with rich formatting
-- [Captions & Transcription](examples/captions-transcription.md) - Live transcription and closed captions
-- [Local Recording](examples/local-recording.md) - Local MP4 recording with permission flow
-- [Share Raw Data Capture](examples/share-raw-data-capture.md) - Screen share raw data capture
-- [Send Raw Data](examples/send-raw-data.md) - Virtual camera, microphone, and share
+- [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) - JWT authentication
+- [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md) - Video capture with YUV420, recording vs streaming
+- [Custom UI Video Rendering](../meeting-sdk/windows/examples/custom-ui-video-rendering.md) - SDK-rendered video containers
+- [Breakout Rooms](../meeting-sdk/windows/examples/breakout-rooms.md) - Create, manage, join breakout rooms
+- [Chat](../meeting-sdk/windows/examples/chat.md) - Send/receive messages with rich formatting
+- [Captions & Transcription](../meeting-sdk/windows/examples/captions-transcription.md) - Live transcription and closed captions
+- [Local Recording](../meeting-sdk/windows/examples/local-recording.md) - Local MP4 recording with permission flow
+- [Share Raw Data Capture](../meeting-sdk/windows/examples/share-raw-data-capture.md) - Screen share raw data capture
+- [Send Raw Data](../meeting-sdk/windows/examples/send-raw-data.md) - Virtual camera, microphone, and share
 
 ### Troubleshooting (Problem Solving)
 - [Windows Message Loop](troubleshooting/windows-message-loop.md) - Callback issues
@@ -1060,9 +1060,9 @@ SDK headers have dependency bugs that cause build errors. This document provides
 - [Interface Methods](references/interface-methods.md) - Required virtual methods
 - [Windows Reference](references/windows-reference.md) - Platform setup
 - [Authorization](../references/authorization.md) - JWT generation
-- [Bot Authentication](../references/bot-authentication.md) - Bot tokens
-- [Breakout Rooms](../references/breakout-rooms.md) - Breakout room API
-- [AI Companion](../references/ai-companion.md) - AI features
+- [Bot Authentication](../meeting-sdk/references/bot-authentication.md) - Bot tokens
+- [Breakout Rooms](../meeting-sdk/references/breakout-rooms.md) - Breakout room API
+- [AI Companion](../meeting-sdk/references/ai-companion.md) - AI features
 
 ---
 
@@ -1109,12 +1109,12 @@ These documents were created from actual debugging of a non-functional Zoom SDK 
 
 ### Beginner (Never used Zoom SDK)
 1. Read [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) to understand the overall design
-2. Follow [Authentication Pattern](examples/authentication-pattern.md) to join your first meeting
+2. Follow [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md) to join your first meeting
 3. Reference [Common Issues](troubleshooting/common-issues.md) when you hit problems
 
 ### Intermediate (Familiar with SDK basics)
 1. Deep dive into [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md) - implement multiple features
-2. Learn [Raw Video Capture](examples/raw-video-capture.md) for media processing
+2. Learn [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md) for media processing
 3. Use [Interface Methods](references/interface-methods.md) as reference
 
 ### Advanced (Building production bots)
@@ -1142,16 +1142,16 @@ These documents were created from actual debugging of a non-functional Zoom SDK 
 → [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md)
 
 ### "How do I join a meeting?"
-→ [Authentication Pattern](examples/authentication-pattern.md)
+→ [Authentication Pattern](../meeting-sdk/windows/examples/authentication-pattern.md)
 
 ### "How do I capture video?"
-→ [Raw Video Capture](examples/raw-video-capture.md)
+→ [Raw Video Capture](../meeting-sdk/windows/examples/raw-video-capture.md)
 
 ### "What error code means what?"
 → [Common Issues](troubleshooting/common-issues.md) - Comprehensive error code tables (SDKERR, AUTHRET, Login, BO, Phone, OBF)
 
 ### "How do I use breakout rooms?"
-→ [Breakout Rooms Guide](examples/breakout-rooms.md)
+→ [Breakout Rooms Guide](../meeting-sdk/windows/examples/breakout-rooms.md)
 
 ### "How does the SDK work?"
 → [SDK Architecture Pattern](concepts/sdk-architecture-pattern.md)
@@ -1160,16 +1160,16 @@ These documents were created from actual debugging of a non-functional Zoom SDK 
 → [Singleton Hierarchy](concepts/singleton-hierarchy.md)
 
 ### "How do I send/receive chat messages?"
-→ [Chat Guide](examples/chat.md)
+→ [Chat Guide](../meeting-sdk/windows/examples/chat.md)
 
 ### "How do I use live transcription?"
-→ [Captions & Transcription Guide](examples/captions-transcription.md)
+→ [Captions & Transcription Guide](../meeting-sdk/windows/examples/captions-transcription.md)
 
 ### "How do I record locally?"
-→ [Local Recording Guide](examples/local-recording.md)
+→ [Local Recording Guide](../meeting-sdk/windows/examples/local-recording.md)
 
 ### "How do I capture screen share?"
-→ [Share Raw Data Capture](examples/share-raw-data-capture.md)
+→ [Share Raw Data Capture](../meeting-sdk/windows/examples/share-raw-data-capture.md)
 
 ---
 

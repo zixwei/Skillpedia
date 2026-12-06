@@ -127,7 +127,7 @@ assert features.shape == (2, 960)
 ```
 
 `output.last_hidden_state` has shape `(B,T,D)` and includes CLS, EOS and padding;
-`T` is not the raw residue count. [scripts/esm_embeddings.py](scripts/esm_embeddings.py)
+`T` is not the raw residue count. scripts/esm_embeddings.py
 performs one real padded batch, excludes special/padding tokens, validates the
 residue count, and returns `(B,D)` CPU features in input order. Choose batch size
 by sequence lengths and available memory. It does not truncate, download weights

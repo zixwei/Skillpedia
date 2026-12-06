@@ -1,4 +1,3 @@
-<p align="center"><img src="assets/omnicad-precision-hero.svg" alt="OmniCAD — editable 2D CAD and evidence-led verification" width="100%"></p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1683b8?style=flat-square" alt="MIT"></a>
@@ -26,7 +25,6 @@ See the [OmniGB audit and compatibility matrix](references/omnigb-rc1-audit.md) 
 
 ## Drawing showcase
 
-<p align="center"><img src="assets/OmniCAD-light(1).gif" alt="OmniCAD automated flange drafting showcase" width="100%"></p>
 
 <p align="center"><sub>Actual OmniCAD-generated DXF geometry, animated replay with OQA evidence; not a live AutoCAD recording.</sub></p>
 
@@ -36,7 +34,6 @@ Native AutoCAD 2023 plots reproduced from synthetic repository inputs. Click eit
 
 | 01 / Transmission shaft | 02 / Boss flange |
 | :---: | :---: |
-| [![Stepped shaft engineering drawing](examples/previews/shaft-c.png)](examples/previews/shaft-c.png) | [![Flange engineering drawing](examples/previews/flange-b.png)](examples/previews/flange-b.png) |
 | 240 mm overall · 5 lands · keyway and sections | Ø160 mm · Ø50 bore · 6 × Ø12 on PCD 120 |
 | [Source parameters](examples/shaft-c.json) · [Validation](references/validation.md) | [Source parameters](examples/flange-b.json) · [Validation](references/validation.md) |
 
@@ -44,7 +41,6 @@ Other practical work includes industrial layouts, process diagrams and roof drai
 
 ## Evidence-driven engineering
 
-<p align="center"><img src="assets/omnicad-evidence-crystal.svg" alt="Evidence-driven CAD: geometric measurement, acceptance gates and traceable delivery" width="100%"></p>
 
 A drawing can look right while its dimensions are wrong. OmniCAD verifies measured geometry against reviewed requirements, rather than trusting the drawing's appearance or the agent's own assessment.
 
@@ -188,7 +184,6 @@ Open an [issue](https://github.com/Haruhi764/OmniCAD-Skill/issues) with your sof
 
 ## Community & Support
 
-<p align="center"><img src="assets/omnicad-community-card.svg" width="560" alt="OmniCAD official QQ community — 313181842"></p>
 
 **OmniCAD official QQ technical community — `313181842`**
 
@@ -196,14 +191,14 @@ Join the group for installation questions, bug reports, compatibility testing an
 
 ---
 
-<p align="center"><img src="assets/omnicad-precision-crystal.svg" width="96" alt="OmniCAD logo"></p>
 <p align="center"><strong>OmniCAD · Draft / Verify / Deliver</strong></p>
 <p align="center"><a href="CONTRIBUTING.md">Contribute</a> · <a href="https://github.com/Haruhi764/OmniCAD-Skill/issues">Report an issue</a> · <a href="https://github.com/Haruhi764/OmniCAD-Skill/releases">Releases</a></p>
 
 ## Omni family · Two dimensions, one philosophy
 
-| <img src="assets/omnicad-precision-crystal.svg" width="88" alt="OmniCAD"> | <a href="https://github.com/Haruhi764/OmniSolidWorks-Skill"><img src="https://raw.githubusercontent.com/Haruhi764/OmniSolidWorks-Skill/main/assets/brand/omnisw-logo.svg" width="88" alt="OmniSolidWorks"></a> |
+|  | <a href="https://github.com/Haruhi764/OmniSolidWorks-Skill"><img src="https://raw.githubusercontent.com/Haruhi764/OmniSolidWorks-Skill/main/assets/brand/omnisw-logo.svg" width="88" alt="OmniSolidWorks"></a> |
 | :---: | :---: |
 | **OmniCAD** | **[OmniSolidWorks](https://github.com/Haruhi764/OmniSolidWorks-Skill)** |
 | 2D engineering drawings · Draft / Verify / Deliver | 3D mechanical design · Model / Assemble / Verify |
+
 

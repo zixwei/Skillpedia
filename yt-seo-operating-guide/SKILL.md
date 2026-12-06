@@ -34,12 +34,12 @@ when the request asks why reach is low, rather than diagnosing an SEO problem fr
 
 1. **Title:** name the topic or moment early, with an accurate reason to watch. Use relevant wording
    naturally. No unrelated celebrity, trend, or outcome claims. Respect a request to keep the current
-   title; otherwise use the [packaging skill](../yt-package/SKILL.md) for paired title/thumbnail options.
+   title; otherwise use the packaging skill for paired title/thumbnail options.
 2. **Opening description:** write a clear, video-specific summary with the main phrase where it fits.
    The first lines should explain the content before channel boilerplate; no repeated keyword lists.
 3. **Useful context:** add only relevant details, verified credits, resources, or a concise call to
    action. Do not pad the text to fill the field. Add chapters through the
-   [chapters skill](../yt-chapters/SKILL.md) only when meaningful and supported by actual timestamps.
+   chapters skill only when meaningful and supported by actual timestamps.
 4. **Length:** validate the final title at no more than 100 characters and description at no more
    than 5,000 characters, including links and hashtags. These are platform limits; shorter preview
    targets are readability heuristics. Preview the opening lines when the relevant UI is available.

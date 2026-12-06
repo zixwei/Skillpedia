@@ -9,8 +9,8 @@ Establish which checks still catch real regressions and which costs can be
 removed without losing that protection. The outcome may be a verified fix,
 an evidence-backed recommendation, or an explicit decision to stop.
 
-Follow the checkout's `AGENTS.md`, [testing guide](../../../docs/development/testing.md),
-and [contribution rules](../../../CONTRIBUTING.md). Use their current commands
+Follow the checkout's `AGENTS.md`, testing guide,
+and contribution rules. Use their current commands
 and pinned toolchain, rather than commands remembered from an earlier audit.
 Preserve the requested scope: investigation alone does not authorize edits;
 this skill does not grant permission to publish issues, push, or merge. Existing
@@ -99,7 +99,7 @@ gates. Do not suppress a failure, add blanket retries, raise timeouts, or delete
 distinct assertions solely to make CI green. Changes to these controls need
 their own demonstrated reason and retained failure detection. A slow-host
 failure at a literal test, child, or wait deadline belongs to the
-[test deadline policy](../../../docs/development/testing.md#developer-commands):
+test deadline policy:
 remove the literal rather than raise it, and keep promptness oracles explicit.
 
 Report each confirmed issue with exact revision, reproduction, consequence,

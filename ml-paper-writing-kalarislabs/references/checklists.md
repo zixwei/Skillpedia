@@ -344,4 +344,4 @@ templates/
 └── colm2025/       # COLM 2025
 ```
 
-**Systems conference templates** (OSDI, NSDI, ASPLOS, SOSP) are in the [systems-paper-writing](../../systems-paper-writing/templates/) skill.
+**Systems conference templates** (OSDI, NSDI, ASPLOS, SOSP) are in the systems-paper-writing skill.

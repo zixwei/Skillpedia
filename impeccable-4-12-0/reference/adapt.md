@@ -269,7 +269,6 @@ body {
 
 ```html
 <img
-  src="hero-800.jpg"
   srcset="
     hero-400.jpg 400w,
     hero-800.jpg 800w,
@@ -293,7 +292,6 @@ When you need different crops/compositions (not just resolutions):
 <picture>
   <source media="(min-width: 768px)" srcset="wide.jpg">
   <source media="(max-width: 767px)" srcset="tall.jpg">
-  <img src="fallback.jpg" alt="...">
 </picture>
 ```
 

@@ -44,7 +44,7 @@ Load references on demand:
 - **[references/catalog.md](references/catalog.md)** — the full inventory: nine intents, ~70 chart types, what each can express, when not to use it
 - **[references/decision-rules.md](references/decision-rules.md)** — data-structure gates, encoding-channel ranking, and how to break ties
 - **[references/antipatterns.md](references/antipatterns.md)** — symptom → cause → prescription table, and the figures that mislead
-- **[assets/profile_data.py](assets/profile_data.py)** — Step 0 profiler: column kinds, group sizes, composition sets, repeated-measures structure, and the settled/open decision points
+- **assets/profile_data.py** — Step 0 profiler: column kinds, group sizes, composition sets, repeated-measures structure, and the settled/open decision points
 
 ## When to use this skill
 

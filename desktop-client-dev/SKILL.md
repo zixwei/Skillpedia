@@ -5,7 +5,7 @@ description: Develop, extend, test and release the OpenMotion / OpenDesign Next 
 
 # OpenMotion Desktop Client (OD Next) Development
 
-Use this repository-local contributor Skill for all desktop client work (`desktop/`, `packages/local-atoms/`, `packages/signed-config/`, `packages/connect-script/`, `shared/desktop-*.ts`, `shared/signed-config.ts`, and `studio/src/utils/platformHost.ts`). Read [AGENTS.md](../../../AGENTS.md) and [docs/layout-contract.md](../../../docs/layout-contract.md) alongside this Skill. For the complete file-by-file module map, capability inventory, and key-rotation runbook, read [references/architecture-map.md](references/architecture-map.md).
+Use this repository-local contributor Skill for all desktop client work (`desktop/`, `packages/local-atoms/`, `packages/signed-config/`, `packages/connect-script/`, `shared/desktop-*.ts`, `shared/signed-config.ts`, and `studio/src/utils/platformHost.ts`). Read AGENTS.md and docs/layout-contract.md alongside this Skill. For the complete file-by-file module map, capability inventory, and key-rotation runbook, read [references/architecture-map.md](references/architecture-map.md).
 
 ## Architecture at a glance
 

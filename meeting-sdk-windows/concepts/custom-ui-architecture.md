@@ -219,6 +219,6 @@ pShareRender->SetViewMode(CSM_FULLFILL); // or CSM_LETTER_BOX
 ---
 
 **See also:**
-- [Custom UI Working Code Example](../examples/custom-ui-video-rendering.md)
+- [Custom UI Working Code Example](../../meeting-sdk/windows/examples/custom-ui-video-rendering.md)
 - [Two Approaches: SDK-Rendered vs Self-Rendered](custom-ui-vs-raw-data.md)
 - [Custom UI Interface Methods](../references/interface-methods.md)

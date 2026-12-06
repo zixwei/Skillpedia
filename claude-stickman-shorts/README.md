@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Stickman Shorts: a Claude Code skill that makes stick-figure 'You Decide' story shorts" width="100%">
 
 # Stickman Shorts
 
@@ -15,7 +14,6 @@ Just tell Claude the story.**
 [![YouTube](https://img.shields.io/badge/YouTube-@ForgottenEarthYT-red?logo=youtube&logoColor=white)](https://www.youtube.com/@ForgottenEarthYT)
 [![GitHub stars](https://img.shields.io/github/stars/SyedBahjat/claude-stickman-shorts?style=social)](https://github.com/SyedBahjat/claude-stickman-shorts/stargazers)
 
-<img src="assets/lasttrain-p1.gif" width="24%"> <img src="assets/lasttrain-p2b.gif" width="24%"> <img src="assets/freshco-p1.gif" width="24%"> <img src="assets/freshco-p2b.gif" width="24%">
 
 **Every frame, voice, sound effect and note of music in these clips was made by this repo.**
 Watch the full series live on YouTube: **[@ForgottenEarthYT](https://www.youtube.com/@ForgottenEarthYT)**
@@ -55,12 +53,12 @@ These are real episodes from the channel, rendered straight from this repo. Clic
 
 | Series | Part | Video |
 | --- | --- | --- |
-| **Last Train** (subway blackout, Season 1) | Part 1: *the last train out* | [<img src="assets/lasttrain-p1.gif" width="140">](examples/videos/lasttrain-p1.mp4) |
-| | Part 2B: *follow the stranger* | [<img src="assets/lasttrain-p2b.gif" width="140">](examples/videos/lasttrain-p2b.mp4) |
-| | Ending 3: *the lie* | [▶ lasttrain-p3a.mp4](examples/videos/lasttrain-p3a.mp4) |
-| | Ending 4: *the truth* | [▶ lasttrain-p3b.mp4](examples/videos/lasttrain-p3b.mp4) |
-| **FreshCo** (zombie outbreak in a supermarket) | Part 1: *trapped at closing time* | [<img src="assets/freshco-p1.gif" width="140">](examples/videos/freshco-p1.mp4) |
-| | Part 2B: *put him outside* | [<img src="assets/freshco-p2b.gif" width="140">](examples/videos/freshco-p2b.mp4) |
+| **Last Train** (subway blackout, Season 1) | Part 1: *the last train out* |  |
+| | Part 2B: *follow the stranger* |  |
+| | Ending 3: *the lie* | ▶ lasttrain-p3a.mp4 |
+| | Ending 4: *the truth* | ▶ lasttrain-p3b.mp4 |
+| **FreshCo** (zombie outbreak in a supermarket) | Part 1: *trapped at closing time* |  |
+| | Part 2B: *put him outside* |  |
 
 The scripts behind them, including every unchosen branch and a full Season 2, are in [`stories/`](stories).
 
@@ -223,7 +221,7 @@ returning viewers for every next part.
 - [ ] Auto-generated title, description and thumbnail per part
 - [ ] More HUD and caption themes
 
-Ideas and PRs welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+Ideas and PRs welcome: see CONTRIBUTING.md.
 
 ## Support the project
 

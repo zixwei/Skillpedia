@@ -180,7 +180,7 @@ The `isTopLevel` constraint and the `createCustomOp` rewrite come from the compi
 
 Constraining the match (here, `blocksize = 2`) keeps the rewrite limited to what your kernel actually implements; anything that does not match is left alone and falls back to the regular VAIML lowering.
 
-Because the model keeps its original, standard ONNX operation, it also stays runnable outside VAIML, and no custom-op schema registration is needed in ONNX Runtime (see [Using Custom Ops with ONNX Runtime](#using-custom-ops-with-onnx-runtime)). The [spacetodepth tutorial](/docs/30_custom_ops/tutorial/spacetodepth) is a worked example.
+Because the model keeps its original, standard ONNX operation, it also stays runnable outside VAIML, and no custom-op schema registration is needed in ONNX Runtime (see [Using Custom Ops with ONNX Runtime](#using-custom-ops-with-onnx-runtime)). The spacetodepth tutorial is a worked example.
 
 #### Heap and stack size
 
@@ -301,7 +301,7 @@ test(float[2, 64] in) => (float[2, 64] result) {
 }
 ```
 
-> Note: The onnxtxt format is not supported as input format, we use it here for readability purposes. If you would like to convert an onnxtxt to onnx (or the other way around) you can use [this conversion script](/scripts/utils/convertonnx.py). Be aware that the format does have its limitations right now though, especially for `bfloat16` not every model can be parsed properly by the onnx python package.
+> Note: The onnxtxt format is not supported as input format, we use it here for readability purposes. If you would like to convert an onnxtxt to onnx (or the other way around) you can use this conversion script. Be aware that the format does have its limitations right now though, especially for `bfloat16` not every model can be parsed properly by the onnx python package.
 
 This model contains the custom operation `mydomain.myop`, which we want to run on AIE.
 Make sure that the model contains the data type and shape for all custom ops.
@@ -364,13 +364,12 @@ The CustomOp development methodology which can be divided into 3 stages:
 - Verification
 
 
-![Development Diagram](resources/development_diagram.svg)
 
 It is very important to start developing custom ops by extracting the subgraph with the ONNX operations ([Operation Extraction](#subgraph-extraction)) that we want to convert to custom ops. Reducing the size of the model will make verifying the custom op faster while helping with debugging.
 
 The extracted subgraph (Model A) serves as a golden reference that we can use to verify the custom op(s) against Model B.
 
-After creating both Model A and B, the actual custom op development can start. There is tooling (see [here](/scripts)) that automates the process of both compiling and running models on the board.
+After creating both Model A and B, the actual custom op development can start. There is tooling (see here) that automates the process of both compiling and running models on the board.
 
 The last step missing after having tested the custom op standalone is to integrate it into the final model. That last stage is beyond the scope of this document.
 

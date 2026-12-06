@@ -1,10 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/logo-light.svg">
-  <img src="../docs/brand/logo-dark.svg" width="400" alt="rea-video">
-</picture>
-
 যেকোনো ভিডিওকে রিভার্স-ইঞ্জিনিয়ার করুন।
 
 শট ধরে ধরে দেখায়: ক্যামেরায় শুট করা, AI দিয়ে বানানো নাকি কোডে তৈরি, আর কীভাবে আবার বানাবেন।
@@ -25,8 +20,6 @@
 [![Visit our website](https://img.shields.io/badge/Visit%20our%20website-6644D8?style=for-the-badge)](https://www.reavideo.ai) [![Join our Discord](https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/dZj8D3GqWT) [![Follow on X](https://img.shields.io/badge/Follow%20%40yao__june12106-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yao_june12106)
 
 ⭐ *কাজে লাগলে রিপোতে একটা Star দিন, তাতে আরও মানুষ rea-video খুঁজে পাবে!*
-
-<img src="../docs/cases/demo.gif" width="440" alt="বাঁয়ে: ফোনে শুট করা আসল TikTok ভিডিও; ডানে: অন্য প্রোডাক্ট দিয়ে কারও বানানো AI রিমেক">
 
 বাঁয়ে ফোনে শুট করা একটি TikTok বিজ্ঞাপন, ডানে অন্য প্রোডাক্ট দিয়ে বানানো তার AI রিমেক। rea-video-র রায়: বাঁয়েরটা পুরোটাই আসল ফুটেজ, একটি সেট আর দুটি ক্যামেরা পজিশন; ডানেরটা পুরোটাই AI, ৩ বারের জেনারেশনে ৮টি শট।
 
@@ -78,38 +71,33 @@ https://github.com/JuneYaooo/rea-video ইনস্টল করো, তার�
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#2-混合片ai-人物对话--代码界面--真实录屏"><img src="../docs/cases/dual_role/thumb.jpg"></a><br>
 <b>মিশ্র মিডিয়ার ক্লিপ</b> · ১৯ সেকেন্ড · ১০টি শট<br>
 AI চরিত্রদের কথোপকথন + কোডে বানানো UI + ৮ সেকেন্ডের আসল স্ক্রিন রেকর্ডিং। সংলাপের ৫টি শট মাঝে মাঝে UI অংশ দিয়ে ভাগ হয়ে গেলেও সবগুলো একই সেটে, তাই একবারের জেনারেশনেই সব হয়ে যায়।<br>
-<a href="../docs/cases/videos/dual_role.mp4">ভিডিও</a> · <a href="../docs/cases/dual_role/report_en.md">রিপোর্ট</a>
+<a href="../docs/cases/dual_role/report_en.md">রিপোর্ট</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#3-3d-科普片咸鸭蛋为什么会流油"><img src="../docs/cases/salted_egg/thumb.jpg"></a><br>
 <b>3D এক্সপ্লেইনার</b> · ৬৭ সেকেন্ড · ২১টি শট<br>
 পুরোটাই 3D, ন্যারেশন AI-এর। ১০ বার ভিডিও জেনারেট করে বানানো যায়, অথবা LLM দিয়ে Blender / Three.js কোড লিখিয়ে নেওয়া যায়।<br>
-<a href="../docs/cases/videos/salted_egg.mp4">ভিডিও</a> · <a href="../docs/cases/salted_egg/report_en.md">রিপোর্ট</a>
+<a href="../docs/cases/salted_egg/report_en.md">রিপোর্ট</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#4-代码-ui-动效产品宣传片"><img src="../docs/cases/v10/thumb.jpg"></a><br>
 <b>প্রোডাক্ট প্রোমো</b> · ৭০ সেকেন্ড · ১২টি শট<br>
 ৮৩% কোডে বানানো মোশন গ্রাফিক্স, ১২% স্ক্রিন রেকর্ডিং। কোনো ভিডিও মডেল লাগে না; একটি Remotion প্রজেক্টেই হয়ে যায়।<br>
-<a href="../docs/cases/videos/v10_oiioii_gen_coding_first.mp4">ভিডিও</a> · <a href="../docs/cases/v10/report_en.md">রিপোর্ট</a>
+<a href="../docs/cases/v10/report_en.md">রিপোর্ট</a>
 </td>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#5-ai-音乐-mv歌是-ai-写的还是曲库的"><img src="../docs/cases/qing_mv/thumb.jpg"></a><br>
 <b>AI মিউজিক ভিডিও</b> · ১৬৫ সেকেন্ড · ৮৬টি শট<br>
 গানটি যে AI দিয়ে বানানো, তা ঠিকঠাক ধরেছে (Suno দিয়ে বানানো)। ভিশন মডেল কয়েকটি শটকে "লাইভ-অ্যাকশন ড্রামা" বলেছিল; এজেন্ট একটি স্ক্রোলে ভুয়া চীনা অক্ষর দেখে সেগুলোকে AI বলে রায় দেয়।<br>
-<a href="../docs/cases/videos/qing_mv.mp4">ভিডিও</a> · <a href="../docs/cases/qing_mv/report_en.md">রিপোর্ট</a>
+<a href="../docs/cases/qing_mv/report_en.md">রিপোর্ট</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="../docs/cases.md#6-实拍带货沉浸式开箱"><img src="../docs/cases/unboxing/thumb.jpg"></a><br>
 <b>আসল ফুটেজে আনবক্সিং</b> · ৭২ সেকেন্ড · ২৯টি শট<br>
 পুরোটাই আসল ফুটেজ: ওপর থেকে ফোন রিগ, একটি কার্পেট, একটি ক্যামেরা পজিশন, কোনো ভয়েস-ওভার নেই, ঘরের শব্দ আর লাইব্রেরির BGM। প্ল্যাটফর্মের ট্রান্সকোডের পর অফলাইন টুল এর ৩৫%-কে AI বলেছিল; এজেন্টের রিভিউয়ের পর দাঁড়ায় ৯৭% আসল ফুটেজ।<br>
-<a href="../docs/cases/videos/unboxing.mp4">ভিডিও</a> · <a href="../docs/cases/unboxing/report_en.md">রিপোর্ট</a>
+<a href="../docs/cases/unboxing/report_en.md">রিপোর্ট</a>
 </td>
 </tr>
 </table>
@@ -125,20 +113,14 @@ rea-video ভিডিও বিশ্লেষণ করার পর [capsule-
 <tr><td>
 <b>ওপর থেকে তোলা পোশাক বদল</b> · ১২ সেকেন্ড<br>
 একই বদল: নারী → পুরুষ, তিনটি পোশাক → মানানসই পুরুষদের পোশাক। উপাদান বদল: চীনা পড়ার ঘরে তিনটি ঐতিহাসিক হানফু পোশাকে এক মেয়ে; রিমোটটি হয়ে যায় গোল হাতপাখা।<br>
-<img src="../docs/cases/remake/outfit.gif"><br>
-<a href="../docs/cases/remake/outfit_compare.mp4">HD তুলনামূলক ভিডিও (অডিওসহ)</a> · <a href="../docs/cases/remake/outfit_sheet.jpg">একই মুহূর্তের স্থিরচিত্র</a>
 </td></tr>
 <tr><td>
 <b>কাগজের কারুকাজ / জলরঙের অ্যানিমেশন</b> · ৩০ সেকেন্ড<br>
 একই বদল: প্রধান চরিত্রে নতুন একটি মাটির পুতুল-মেয়ে। উপাদান বদল: একটি শিয়াল; বন → প্রবালপ্রাচীর, মেঘ → তারাভরা আকাশ, সূর্যাস্ত → মেরুজ্যোতি।<br>
-<img src="../docs/cases/remake/paper.gif"><br>
-<a href="../docs/cases/remake/paper_compare.mp4">HD তুলনামূলক ভিডিও (অডিওসহ)</a> · <a href="../docs/cases/remake/paper_sheet.jpg">একই মুহূর্তের স্থিরচিত্র</a>
 </td></tr>
 <tr><td>
 <b>হাতে ধরা প্রোডাক্ট ভিডিও</b> · ২১ সেকেন্ড · ১১টি শট<br>
 একই বদল: একেবারে নতুন একটি প্রোডাক্ট, ইংরেজি স্টিকার → চীনা ক্যাপশন। উপাদান বদল: গোলাপি প্রোডাক্ট, রান্নাঘর → ক্যাম্পিং টেবিল, নতুন উপকরণ।<br>
-<img src="../docs/cases/remake/juicer.gif"><br>
-<a href="../docs/cases/remake/juicer_compare.mp4">HD তুলনামূলক ভিডিও (অডিওসহ)</a> · <a href="../docs/cases/remake/juicer_sheet.jpg">একই মুহূর্তের স্থিরচিত্র</a>
 </td></tr>
 </table>
 
@@ -151,10 +133,7 @@ HD তুলনামূলক ভিডিওগুলোতে মূল অ�
 rea-video বিনামূল্যে ও ওপেন সোর্স। স্পনসররা এর রক্ষণাবেক্ষণ চালিয়ে যেতে সাহায্য করেন।
 
 <table><tr>
-<td align="center" width="200"><a href="https://chatcut.io/r/github-e4rd"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/brand/chatcut-logo-light.svg">
-  <img src="../docs/brand/chatcut-logo-dark.svg" height="32" alt="ChatCut">
-</picture></a></td>
+
 <td><b><a href="https://chatcut.io/r/github-e4rd">ChatCut</a></b> হলো Claude Code আর Codex-এর জন্য একটি AI ভিডিও এডিটর: শট জেনারেট করে, টাইমলাইনে কাটে আর তৈরি ভিডিও এক্সপোর্ট করে।<br>
 <a href="https://chatcut.io/r/github-e4rd">বিনামূল্যে ChatCut ব্যবহার করে দেখুন</a></td>
 </tr></table>
@@ -178,8 +157,6 @@ rea-video বিনামূল্যে ও ওপেন সোর্স। স
 আসল ম্যাটেরিয়াল শনাক্তকরণে নির্ভুলতা ৯৭–৯৯%; হাতে লেবেল করা নয়টি ক্লিপে শটের সীমানা ধরায় রিকল ৯৫% আর প্রিসিশন ৯৪%। সংখ্যাগুলো আর নিজে কীভাবে যাচাই করবেন: [eval/RESULTS.md](../eval/RESULTS.md)।
 
 ## কীভাবে কাজ করে
-
-![rea-video পাইপলাইন](../docs/flow/rea-flow_bn.svg)
 
 1. ভাগ করা: ভিডিওকে শটে কাটা, আর অডিওকে কণ্ঠ, মিউজিক আর ইফেক্টে আলাদা করা।
 2. প্রমাণ জোগাড়: মাপা (ফ্রেমের ছন্দ, সেন্সর নয়েজ, পুরো ছবিটা একটি সমতল প্লেনের মতো একসাথে নড়ে কি না, মেটাডেটায় AIGC ট্যাগ), দেখা (হাত, লেখা, পদার্থবিদ্যা) আর শোনা (BPM, স্কেল, গান নাকি কথা)।

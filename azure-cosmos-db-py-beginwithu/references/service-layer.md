@@ -302,4 +302,4 @@ async def get_by_id(self, project_id: str, workspace_id: str) -> Optional[Projec
 
 ## Complete Example
 
-See [assets/service_template.py](../assets/service_template.py) for a production-ready service implementation.
+See assets/service_template.py for a production-ready service implementation.

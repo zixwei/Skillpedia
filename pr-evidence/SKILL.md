@@ -128,5 +128,5 @@ See [`.claude/skills/README.md`](../README.md#when-to-upgrade-a-skill-to-a-subag
 - [`ship-task/SKILL.md`](../ship-task/SKILL.md) — Step 7 invokes this skill.
 - [`verify-with-playwright/SKILL.md`](../verify-with-playwright/SKILL.md) — for per-task evidence that's lighter than a full journey spec.
 - [`cuj-guardian/SKILL.md`](../cuj-guardian/SKILL.md) — triage protocol when a journey fails.
-- [`scripts/run-journeys.mjs`](../../../scripts/run-journeys.mjs) — implementation.
-- [`web/tests/e2e/journeys/README.md`](../../../web/tests/e2e/journeys/README.md) — journey catalog + conventions.
+- `scripts/run-journeys.mjs` — implementation.
+- `web/tests/e2e/journeys/README.md` — journey catalog + conventions.

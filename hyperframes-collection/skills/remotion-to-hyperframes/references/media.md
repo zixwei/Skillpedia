@@ -11,7 +11,6 @@ HF uses relative paths from the composition's `index.html`, conventionally
 ```
 
 ```html
-<img src="assets/logo.png" />
 ```
 
 When translating, copy the asset from `remotion-src/public/x` to
@@ -30,7 +29,6 @@ see T2's `setup.sh` for an example pattern.
   data-duration="6"
   data-track-index="2"
   data-volume="0.5"
-  src="assets/music.wav"
 ></audio>
 ```
 
@@ -61,7 +59,6 @@ is the static baseline.
   data-trim-start="2"
   data-trim-end="6"
   data-playback-rate="1.5"
-  src="assets/music.wav"
 ></audio>
 ```
 
@@ -82,7 +79,6 @@ is the static baseline.
   data-start="0"
   data-duration="5"
   data-track-index="0"
-  src="assets/intro.mp4"
 ></video>
 
 <!-- intro.mp4 is silent (or the Remotion element is muted) -->
@@ -92,7 +88,6 @@ is the static baseline.
   data-start="0"
   data-duration="5"
   data-track-index="0"
-  src="assets/intro.mp4"
 ></video>
 ```
 
@@ -116,7 +111,6 @@ emit `muted`. Silent b-roll with `data-has-audio="true"` aborts the render
 ```
 
 ```html
-<img src="assets/logo.png" style="width: 200px; height: 200px;" />
 ```
 
 Width/height get rounded to integer px. If the original style has

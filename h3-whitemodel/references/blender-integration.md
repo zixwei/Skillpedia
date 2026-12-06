@@ -118,7 +118,7 @@ bpy.ops.render.render(animation=True)
 MCP 里的修改不是交付物。每次交互搭景后：
 
 1. 保存 `.blend`，记录 Blender 版本、addon 版本、相机、fps、分辨率、帧范围。
-2. 用 [`scripts/blender_scene_snapshot.py`](../scripts/blender_scene_snapshot.py) 导出场景 JSON：
+2. 用 `scripts/blender_scene_snapshot.py` 导出场景 JSON：
    `blender -b scene.blend --python blender_scene_snapshot.py -- --out scene_info.json`
    或在 MCP 里 `execute_blender_code` 读取该脚本执行。
 3. 先渲 1 帧 smoke（`--render-frame`），确认机位/构图；再跑现有 `whitemodel_video.py` 或项目脚本高清全量。

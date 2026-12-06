@@ -837,7 +837,6 @@ tape, and flash; the host timeline only animates the real cutout:
 <img
   id="hf-freeze-cutout"
   class="clip"
-  src="./.media/generated/freeze-cutout.png"
   alt=""
   data-start="6"
   data-duration="3"

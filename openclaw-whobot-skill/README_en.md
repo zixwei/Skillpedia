@@ -1,4 +1,4 @@
-[简体中文](README.md) | [English](README_en.md)
+简体中文 | [English](README_en.md)
 
 # WhoBot AI Phone Agent Skill
 
@@ -39,7 +39,7 @@ Restart or reload your host. Disable an existing legacy `openclaw-whobot` instal
 
 `openclaw-whobot.skill` is the updated ZIP package containing `whobot-phonecall-skill/`. ClawHub releases are maintained separately; this repository sync does not update ClawHub.
 
-Follow [SKILL.md](SKILL.md) and [setup](references/setup.md) to install or check the official CLI:
+Follow [SKILL.md](SKILL.md) and setup to install or check the official CLI:
 
 ```bash
 npx --yes @whobot/cli@latest install

@@ -7,7 +7,7 @@ description: "Generate only missing explanatory reel images, motion clips or eff
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [generation recipes](../../references/generation-recipes.md) and the current installed provider skill/schema. Require a specific visual job and planned slot from `reel-assets` or the user; do not generate a generic reel or replace Samin's filmed performance.
+Read generation recipes and the current installed provider skill/schema. Require a specific visual job and planned slot from `reel-assets` or the user; do not generate a generic reel or replace Samin's filmed performance.
 
 Choose static authored graphics for exact labels/counts, an image model for a visual metaphor, and image-to-video when a short action adds meaning. Keep the approved still/reference, palette and entities consistent. Request one clear action with no competing captions or fake app output. Match the intended top-split/full-screen crop.
 

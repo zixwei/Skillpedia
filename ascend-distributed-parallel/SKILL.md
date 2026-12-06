@@ -113,7 +113,7 @@ their original workload and stack; they are not universal HCCL eligibility rules
 ## Native HCCL AllReduce qualification
 
 Use the [pinned native AllReduce procedure](references/hccl-allreduce.md) and
-[exact source readset](references/hccl-allreduce-readset.json) when the question
+exact source readset when the question
 is how a collective is selected and executed. It follows one positive-count,
 multi-rank OPBASE path through `AicpuAllReduceSoleMeshOneShot`, AICPU
 orchestration, peer writes, synchronization and local reduction. It does not

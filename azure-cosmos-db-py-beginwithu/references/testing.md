@@ -492,4 +492,4 @@ def test_with_factory(mock_cosmos_async):
 
 ## Complete Fixture File
 
-See [assets/conftest_template.py](../assets/conftest_template.py) for a production-ready conftest.py.
+See assets/conftest_template.py for a production-ready conftest.py.

@@ -2,7 +2,7 @@
 
 This directory contains official LaTeX templates for major machine learning and AI conferences.
 
-**Systems conference templates** (OSDI, NSDI, ASPLOS, SOSP) have moved to the [systems-paper-writing](../../systems-paper-writing/templates/) skill.
+**Systems conference templates** (OSDI, NSDI, ASPLOS, SOSP) have moved to the systems-paper-writing skill.
 
 ## Compiling LaTeX to PDF
 
@@ -116,7 +116,7 @@ tlmgr install <package-name>
 
 ### Systems Conferences
 
-Systems conference templates (OSDI, NSDI, ASPLOS, SOSP) are now in the [systems-paper-writing](../../systems-paper-writing/templates/) skill.
+Systems conference templates (OSDI, NSDI, ASPLOS, SOSP) are now in the systems-paper-writing skill.
 
 ## Usage
 
@@ -214,7 +214,7 @@ Key files:
 | AAAI 2026 | 7 pages | 8 pages | +unlimited refs/appendix |
 | COLM 2025 | 9 pages | 10 pages | +unlimited refs/appendix |
 
-**Systems conferences** (OSDI, NSDI, ASPLOS, SOSP): See the [systems-paper-writing](../../systems-paper-writing/templates/) skill for page limits and templates.
+**Systems conferences** (OSDI, NSDI, ASPLOS, SOSP): See the systems-paper-writing skill for page limits and templates.
 
 ## Common Issues
 

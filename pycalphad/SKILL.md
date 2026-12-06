@@ -28,7 +28,7 @@ database's experimental accuracy.
 
 1. Identify the TDB's source, license, assessment/publication, valid temperature/pressure
    and composition range, and required elements. Use the user's database for real alloys.
-   The bundled [assets/ideal-cu-ni.tdb](assets/ideal-cu-ni.tdb) is an original hypothetical
+   The bundled assets/ideal-cu-ni.tdb is an original hypothetical
    teaching model, **not an assessed Cu-Ni database**.
 2. Inspect database elements and phases. Select the relevant phases deliberately; record
    exclusions because they can turn the calculation into a metastable constrained result.

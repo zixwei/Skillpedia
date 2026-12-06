@@ -33,8 +33,8 @@ per this matrix.
 **RHEL-family note:** the admin group is `wheel`, not `sudo`. RHEL manages the
 PAM/nsswitch stack through `authselect` (don't hand-edit what it owns), and
 SELinux can confine users (`semanage login`, `semanage user`). See
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md)
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -91,7 +91,7 @@ and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
 
 - [`references/users-sudoers-pam.md`](references/users-sudoers-pam.md)
 - [`references/permissions-reference.md`](references/permissions-reference.md)
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux user confinement (RHEL family)
+- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md) — SELinux user confinement (RHEL family)
 
 ## Evidence Produced
 
@@ -193,4 +193,4 @@ Full permission patterns and audit commands: `references/permissions-reference.m
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

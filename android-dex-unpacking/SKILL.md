@@ -21,7 +21,7 @@ Always run the bundled zero-dependency scanner first before opening JADX or IDA:
 ```bash
 python skills/android-dex-unpacking/scripts/apk_packer_detector.py target.apk --json
 ```
-Helper script: [apk_packer_detector.py](./scripts/apk_packer_detector.py)
+Helper script: apk_packer_detector.py
 
 Inspect three critical outputs from the JSON report:
 1. **`detected_packers` & `stub_dex_suspect`**: If `dex_count == 1` (`< 180 KB`) while `lib/arm64-v8a/` contains native shell libraries (`libjiagu*.so`, `libshella*.so`, `libSecShell*.so`, `libexec.so`, `libnesec.so`), all real Java code is encrypted.

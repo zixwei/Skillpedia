@@ -12,7 +12,7 @@ description: >-
 
 Before going deep, consider loading:
 
-- [linux-privilege-escalation](../linux-privilege-escalation/SKILL.md) if you need root on the current host before pivoting
+- linux-privilege-escalation if you need root on the current host before pivoting
 - [linux-security-bypass](../linux-security-bypass/SKILL.md) when restricted shells or security modules block lateral movement tools
 - [container-escape-techniques](../container-escape-techniques/SKILL.md) when the target network includes containerized hosts
 - [kubernetes-pentesting](../kubernetes-pentesting/SKILL.md) when pivoting into a Kubernetes cluster

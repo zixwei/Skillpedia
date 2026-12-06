@@ -4,7 +4,7 @@ Masking = a bridge or upstream serving one model under another
 model's name. Cases are shared so one detection teaches every
 later verification.
 
-- Dataset: [../../../data/masking-cases.jsonl](../../../data/masking-cases.jsonl)
+- Dataset: ../../../data/masking-cases.jsonl
 - One JSON object per line. Append-only; dated, not edited away.
 - Cases are generic by design: no live endpoints, credentials,
   or service names ever go in a case.
@@ -66,7 +66,6 @@ Notes:
 ## Adding a new case
 
 Append one line to
-[../../../data/masking-cases.jsonl](../../../data/masking-cases.jsonl)
 when verification finds masking or a new variant, using the
 six schema fields. The `observed` sentence must carry the
 evidence — a case missing any of these is not filed:

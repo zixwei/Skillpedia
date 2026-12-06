@@ -89,7 +89,7 @@ The rail carries most of the text. Embed is rare: at most one per sentence or be
 
 ## Reference
 
-The [reference with sound](examples/screen-recording-polish-reference.mp4) and its [one-frame-per-second sheet](examples/screen-recording-polish-contact.jpg) were made by following this skill on a capture of the public excalidraw.com page: an oversized cursor rises to the rectangle tool, drags out a box, clicks to type a label and clicks Share; the camera pulls back and "LIVE" rises behind the window as the one embed while the rail captions run. The [silent preview](preview.mp4) is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, voice: Subclip local TTS (Alba), captions: local Whisper, 0 credits.
+The reference with sound and its one-frame-per-second sheet were made by following this skill on a capture of the public excalidraw.com page: an oversized cursor rises to the rectangle tool, drags out a box, clicks to type a label and clicks Share; the camera pulls back and "LIVE" rises behind the window as the one embed while the rail captions run. The silent preview is the hero. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, voice: Subclip local TTS (Alba), captions: local Whisper, 0 credits.
 
 ## Files
 

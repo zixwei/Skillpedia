@@ -14,7 +14,7 @@ Este repositorio nació para ahorrarle meses de prueba y error a toda la comunid
    - Casos borde fiscales (`ISC`, propina legal, regímenes especiales `E44`, exportación `E46`, pagos al exterior `E47`, etc.).
 2. **💻 Aportar ejemplos en otros lenguajes (`examples/languages/`):**
    - Implementaciones limpias y autocontenidas de firma **XMLDSig (`C14N 1.0` + `RSA-SHA256`)**, consumo de `Semilla` o generación de URL QR en **C# (.NET)**, **Python**, **PHP (Laravel)**, **Java**, **Go**, **Rust** o **Ruby**.
-   - Consulta [`examples/languages/README.md`](examples/languages/README.md) para ver la estructura recomendada.
+   - Consulta `examples/languages/README.md` para ver la estructura recomendada.
 3. **📄 Nuevos ejemplos XML verificados (`examples/xml/`):**
    - Variantes reales de comprobantes multi-ítem, descuentos/recargos globales, subtotales informativos, retenciones parciales o casos del Set de Pruebas de Certificación.
    - Todo XML agregado debe pasar obligatoriamente `npm test` contra los 15 esquemas `.xsd` oficiales.

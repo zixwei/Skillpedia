@@ -503,7 +503,7 @@ resource "google_secret_manager_secret_iam_member" "app_accessor" {
 
 ## Related Skills
 
-- [hashicorp-vault](../hashicorp-vault/) - Multi-cloud secrets
-- [gcp-gke](../../../infrastructure/cloud-gcp/gcp-gke/) - GKE integration
-- [aws-secrets-manager](../aws-secrets-manager/) - AWS secret management
-- [azure-keyvault](../azure-keyvault/) - Azure secret management
+- hashicorp-vault - Multi-cloud secrets
+- gcp-gke - GKE integration
+- [aws-secrets-manager](../aws-secrets-manager-beginwithu/SKILL.md) - AWS secret management
+- [azure-keyvault](../azure-keyvault-beginwithu/SKILL.md) - Azure secret management

@@ -14,7 +14,7 @@ Empty client-rendered SPA containers (`<div id="root"></div>`) appear blank to w
 <body>
   <div id="root"></div>
   <noscript>Please enable JavaScript to view this application.</noscript>
-  <script type="module" src="/src/main.jsx"></script>
+  </script>
 </body>
 ```
 
@@ -30,7 +30,7 @@ Use Static Site Generation (SSG), pre-rendering, or Server-Side Rendering (SSR) 
       <p>Automate workflows, audit dependencies, and enforce web standards across your repositories.</p>
     </main>
   </div>
-  <script type="module" src="/src/main.jsx"></script>
+  </script>
 </body>
 ```
 

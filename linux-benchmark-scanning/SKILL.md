@@ -39,7 +39,7 @@ operational weaknesses (file perms, kernel params, missing tooling). Run
 both: OpenSCAP for the audit trail, Lynis for the quick wins. They complement
 the other two compliance layers — `linux-auditd-rules` (attribution) and
 `linux-file-integrity` (drift). See
-[`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use When
@@ -126,7 +126,7 @@ On RHEL 9, confirm `ssg-rhel9-ds.xml`, list the exact profile, run a read-only e
 
 ## References
 
-- [`../../docs/continuous-improvement/linux-product-audit-checklist.md`](../../docs/continuous-improvement/linux-product-audit-checklist.md)
+- `../../docs/continuous-improvement/linux-product-audit-checklist.md`
 
 - [`references/openscap-reference.md`](references/openscap-reference.md) — install SSG, list profiles, evaluate against CIS/STIG/PCI-DSS, generate HTML reports and remediation (bash + Ansible), and pick datastreams per distro.
 - [`references/lynis-reference.md`](references/lynis-reference.md) — install, `lynis audit system`, reading the hardening index, prioritizing suggestions, and CI/cron usage.

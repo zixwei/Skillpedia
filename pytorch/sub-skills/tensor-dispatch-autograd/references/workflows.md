@@ -23,7 +23,7 @@ contract mismatch and a tiny eager reproduction.
    ownership before mutation. Keep autograd-tracked computation in torch or
    provide an explicit custom derivative; foreign code is not automatically AD.
 
-The bundled [tensor diagnostic](../scripts/tensor_contracts.py) exercises a tiny
+The bundled tensor diagnostic exercises a tiny
 view mutation, reverse-mode derivative and coalesced sparse COO duplicate. Run
 `python <SUBSKILL_DIR>/scripts/tensor_contracts.py`; it uses CPU only and is a
 bounded control, not validation of every tensor layout/operator.

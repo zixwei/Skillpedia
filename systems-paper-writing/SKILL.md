@@ -266,7 +266,7 @@ Step 6: Use ml-paper-writing for citation verification and LaTeX formatting
 - [references/reviewer-guidelines.md](references/reviewer-guidelines.md) — How systems conference reviewers evaluate papers, with venue-specific criteria and common concerns
 
 ### LaTeX Templates
-- [templates/osdi2026/](templates/osdi2026/) — OSDI 2026 (USENIX format)
-- [templates/nsdi2027/](templates/nsdi2027/) — NSDI 2027 (USENIX format)
-- [templates/asplos2027/](templates/asplos2027/) — ASPLOS 2027 (ACM SIGPLAN format)
-- [templates/sosp2026/](templates/sosp2026/) — SOSP 2026 (ACM SIGPLAN format)
+- templates/osdi2026/ — OSDI 2026 (USENIX format)
+- templates/nsdi2027/ — NSDI 2027 (USENIX format)
+- templates/asplos2027/ — ASPLOS 2027 (ACM SIGPLAN format)
+- templates/sosp2026/ — SOSP 2026 (ACM SIGPLAN format)

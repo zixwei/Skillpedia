@@ -326,7 +326,7 @@ fi
 
 ## Related Skills
 
-- [terraform-aws](../../cloud-aws/terraform-aws/) — AWS IaC patterns (works with both)
-- [terraform-azure](../../cloud-azure/terraform-azure/) — Azure IaC patterns
-- [terraform-gcp](../../cloud-gcp/terraform-gcp/) — GCP IaC patterns
-- [policy-as-code](../../../compliance/governance/policy-as-code/) — OPA policy checks for IaC
+- terraform-aws — AWS IaC patterns (works with both)
+- terraform-azure — Azure IaC patterns
+- terraform-gcp — GCP IaC patterns
+- policy-as-code — OPA policy checks for IaC

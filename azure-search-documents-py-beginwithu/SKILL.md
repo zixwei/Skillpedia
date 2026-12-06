@@ -336,7 +336,7 @@ with SearchIndexerClient(endpoint, DefaultAzureCredential()) as indexer_client:
 |------|----------|
 | [references/vector-search.md](references/vector-search.md) | HNSW configuration, integrated vectorization, multi-vector queries |
 | [references/semantic-ranking.md](references/semantic-ranking.md) | Semantic configuration, captions, answers, hybrid patterns |
-| [scripts/setup_vector_index.py](scripts/setup_vector_index.py) | CLI script to create vector-enabled search index |
+| scripts/setup_vector_index.py | CLI script to create vector-enabled search index |
 
 
 ---

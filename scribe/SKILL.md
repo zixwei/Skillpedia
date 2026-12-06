@@ -44,8 +44,8 @@ Official docs:
 
 1. [concepts/auth-and-processing-modes.md](concepts/auth-and-processing-modes.md)
 2. [scenarios/high-level-scenarios.md](scenarios/high-level-scenarios.md)
-3. [examples/fast-mode-node.md](examples/fast-mode-node.md)
-4. [examples/batch-webhook-pipeline.md](examples/batch-webhook-pipeline.md)
+3. examples/fast-mode-node.md
+4. examples/batch-webhook-pipeline.md
 5. [references/api-reference.md](references/api-reference.md)
 6. [references/environment-variables.md](references/environment-variables.md)
 7. [references/samples-validation.md](references/samples-validation.md)

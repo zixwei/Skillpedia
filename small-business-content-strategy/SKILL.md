@@ -135,7 +135,7 @@ See [`reference/gotchas.md`](reference/gotchas.md) for common pitfalls.
 
 ## Examples
 
-See [`reference/examples/`](reference/examples/) for worked examples (SaaS, retail, services).
+See `reference/examples/` for worked examples (SaaS, retail, services).
 
 ---
 

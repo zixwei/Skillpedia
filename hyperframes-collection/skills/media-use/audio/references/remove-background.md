@@ -48,7 +48,6 @@ Putting a headline behind a presenter cutout:
 
 ```html
 <video
-  src="presenter.mp4"
   id="bg"
   data-start="0"
   data-duration="6"
@@ -61,7 +60,6 @@ Putting a headline behind a presenter cutout:
 
 <div class="cutout-wrap" style="position:absolute; inset:0; z-index:3; opacity:0">
   <video
-    src="presenter.webm"
     data-start="0"
     data-duration="6"
     data-track-index="1"
@@ -112,7 +110,6 @@ Ship just the two transparent layers and let arbitrary content live between them
 ```html
 <!-- z=1 plate: surroundings opaque, subject silhouette transparent -->
 <video
-  src="plate.webm"
   data-start="0"
   data-duration="6"
   data-track-index="0"
@@ -126,7 +123,6 @@ Ship just the two transparent layers and let arbitrary content live between them
 <!-- z=3 cutout floats the subject back on top -->
 <div class="cutout-wrap" style="position:absolute; inset:0; z-index:3">
   <video
-    src="subject.webm"
     data-start="0"
     data-duration="6"
     data-track-index="1"

@@ -19,7 +19,7 @@ Use this skill as the entry point whenever a penetration test or security assess
 ## End-to-end workflow
 
 1. **Prepare the source data.** Collect the assessment metadata, exact scope, exclusions, methodology, validated findings, evidence references, remediation and retest state. Follow [Report authoring](../report-authoring/SKILL.md).
-2. **Normalize the dataset.** Use [the report data schema](../../templates/report-data.schema.json) and the fictional [example dataset](../../examples/report.example.json) as a structural reference only.
+2. **Normalize the dataset.** Use the report data schema and the fictional example dataset as a structural reference only.
 3. **Redact evidence.** Follow [Evidence redaction](../evidence-redaction/SKILL.md). Never place secrets, private keys, access tokens, session cookies or personal/customer data into the export dataset.
 4. **Export requested formats.** Follow [Multi-format report export](../multi-format-report-export/SKILL.md) and use `scripts/report_builder.py`.
 5. **Perform QA.** Follow [Report quality assurance](../report-quality-assurance/SKILL.md). Open each exported file and compare finding IDs, severity, counts, metadata and redactions across formats.
@@ -48,7 +48,7 @@ python scripts/report_builder.py \
   --output /secure/reports/security-assessment.html
 ```
 
-For all commands and optional reporting platforms, see [Report Generation](../../docs/reporting.md).
+For all commands and optional reporting platforms, see Report Generation.
 
 ## Quality rules
 

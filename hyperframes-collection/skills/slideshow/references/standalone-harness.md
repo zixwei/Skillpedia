@@ -35,8 +35,6 @@ For public or user-facing generated projects, make this wrapper the root `index.
       The global builds register <hyperframes-player> and <hyperframes-slideshow>
       as custom elements — no import map needed.
     -->
-    <script src="../../../packages/player/dist/hyperframes-player.global.js"></script>
-    <script src="../../../packages/player/dist/slideshow/hyperframes-slideshow.global.js"></script>
 
     <style>
       *,
@@ -68,7 +66,6 @@ For public or user-facing generated projects, make this wrapper the root `index.
       <hyperframes-player
         interactive
         style="position: absolute; inset: 0"
-        src="composition/index.html"
       ></hyperframes-player>
 
       <!--
@@ -729,7 +726,6 @@ Every copied `<video>` / `<audio>` with a `src` must be timed for HyperFrames ow
 
 ```html
 <video
-  src="assets/demo.mp4"
   controls
   playsinline
   preload="metadata"

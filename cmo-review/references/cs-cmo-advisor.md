@@ -108,15 +108,15 @@ echo "📚 Reference: positioning + playbooks"
 
 ## Related Agents
 
-- [cs-cpo-advisor](cs-cpo-advisor.md) — positioning ↔ product alignment
-- [cs-cro-advisor](cs-cro-advisor.md) — pipeline contribution
-- [cs-content-creator](../../agents/marketing/cs-content-creator.md) — execution
-- [cs-demand-gen-specialist](../../agents/marketing/cs-demand-gen-specialist.md) — execution
+- [cs-cpo-advisor](../../cpo-review/references/cs-cpo-advisor.md) — positioning ↔ product alignment
+- [cs-cro-advisor](../../cro-review/references/cs-cro-advisor.md) — pipeline contribution
+- cs-content-creator — execution
+- cs-demand-gen-specialist — execution
 
 ## References
 
 - Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cmo-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cmo-advisor/SKILL.md)
-- Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
+- Voice spec: [../references/persona-voices.md](../../c-level-agents/references/persona-voices.md)
 
 ---
 

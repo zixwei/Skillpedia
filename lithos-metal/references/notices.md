@@ -2,7 +2,7 @@
 
 This candidate distills `lithos-ai/lithos-metal` at
 `6653b7df5f2c4392ec7b038960f2796b1499923f` (Apache-2.0). The owner-local
-[LICENSE](../LICENSE) is preserved from that snapshot. The
+[LICENSE](../LICENSE.upstream) is preserved from that snapshot. The
 [upstream third-party registry](upstream-notice.md) and [MLX license](mlx-license.md)
 are preserved verbatim; retaining them does not claim that this skill copies
 every listed implementation. No Metal kernel or model weights are bundled.

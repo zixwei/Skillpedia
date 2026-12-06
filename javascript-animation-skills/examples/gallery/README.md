@@ -2,7 +2,6 @@
 
 Each piece here was made by a fresh agent (Claude Opus 5.5) working only from this pack's skill docs and a one-line request: it didn't open any example, got no follow-up, and the result has no human edits. They come from a test of how varied the pack's output is: the same few requests were run through several versions of the skills, and these were picked for range.
 
-![Three films made by an agent from one prompt each](./gallery.gif)
 
 | Piece | The request | What the agent chose | Checks |
 |---|---|---|---|

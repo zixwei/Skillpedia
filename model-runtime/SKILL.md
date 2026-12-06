@@ -36,7 +36,7 @@ formats or lifetimes.
    dimensions, expert counts and 40-layer attention pattern. The top-level
    quantization is required; absent mode defaults to affine, but a non-affine
    mode, non-Q4 bits or group size other than 64 is rejected. An offline first
-   screen is available in [screen_config.py](scripts/screen_config.py); its
+   screen is available in screen_config.py; its
    successful result is deliberately only `passed_selected_rules`.
 2. **Verify actual tensor representation.** Ordinary projections and embedding
    use low-element-first packed U32 codes with BF16 scales and additive biases.

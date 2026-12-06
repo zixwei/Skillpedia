@@ -6,7 +6,7 @@ boundary lives in DDR.
 
 | Example | Description |
 |---|---|
-| [0_l3_scratch](/docs/30_custom_ops/tutorial/addmul/0_l3_scratch) | Two sequential phases on the same 16 cores, tied together by an L3 scratch buffer. Shows `create_l3_scratch()`, `create_phase()`, two separate L1 input buffers reached over the two broadcast families, and `setTemporalIterations()` for streaming a tensor through chunk-sized memory tiles. |
+| 0_l3_scratch | Two sequential phases on the same 16 cores, tied together by an L3 scratch buffer. Shows `create_l3_scratch()`, `create_phase()`, two separate L1 input buffers reached over the two broadcast families, and `setTemporalIterations()` for streaming a tensor through chunk-sized memory tiles. |
 
 ## Why two phases
 

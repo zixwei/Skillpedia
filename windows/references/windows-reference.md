@@ -780,7 +780,7 @@ Options:
 - **ZAK Token** - Zoom Access Key (`userZAK`)
 - **On Behalf Token** - For specific use cases (`onBehalfToken`)
 
-See [bot-authentication.md](../../references/bot-authentication.md) for details.
+See [bot-authentication.md](../../meeting-sdk/references/bot-authentication.md) for details.
 
 ## Resources
 

@@ -253,7 +253,7 @@ However, bundling the DLLs gives you more control and ensures compatibility.
 
 - [Build Errors Guide](../troubleshooting/build-errors.md) - Project setup
 - [Common Issues](../troubleshooting/common-issues.md) - Error 105035 details
-- [Authentication Pattern](../examples/authentication-pattern.md) - Complete working code
+- [Authentication Pattern](../../meeting-sdk/windows/examples/authentication-pattern.md) - Complete working code
 
 ---
 

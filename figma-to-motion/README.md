@@ -31,15 +31,15 @@ Backup fork: [subclip-app/hyperframes](https://github.com/subclip-app/hyperframe
 
 ## Reference
 
-The [reference with sound](examples/figma-to-motion-reference.mp4) and its [one-frame-per-second sheet](examples/figma-to-motion-contact.jpg): a three-frame habit card storyboard designed for the test becomes one live card that two clicks move through its states. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, no AI generation model. The [silent preview](preview.mp4) is the hero.
+The reference with sound and its one-frame-per-second sheet: a three-frame habit card storyboard designed for the test becomes one live card that two clicks move through its states. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP, no AI generation model. The silent preview is the hero.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/figma-to-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/figma-to-motion/figma-to-motion-reference.gif" alt="1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model." width="480"></a><br><sub>1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model. <a href="examples/figma-to-motion-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/figma-to-motion/figma-to-motion-reference.gif" alt="1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model." width="480"><br><sub>1. Three storyboard frames become one live habit card moved by two clicks. Edited by Claude Opus 5.5 over MCP, no AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/figma-to-motion-contact.jpg" alt="2. One frame per second of the storyboard film. Edited by Claude Opus 5.5 (claude-opus-5-5), no AI generation model." width="720"><br><sub>2. One frame per second of the storyboard film. Edited by Claude Opus 5.5 (claude-opus-5-5), no AI generation model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the storyboard film. Edited by Claude Opus 5.5 (claude-opus-5-5), no AI generation model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits from a storyboard designed for the test. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP. One HyperFrames layer, no AI generation model. Music: cute loop ambient by deadrobotmusic (CC0). Click and whoosh from the Subclip catalog.</sub></p>
 

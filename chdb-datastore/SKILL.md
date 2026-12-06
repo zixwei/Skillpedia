@@ -138,7 +138,7 @@ target.insert_into("category", "total", "count").select_from(
 - [API Reference](references/api-reference.md) — Full DataStore method signatures
 - [Connectors](references/connectors.md) — All 16+ data source connection methods
 - [Examples](examples/examples.md) — 10+ runnable examples with expected output
-- [Verify Install](scripts/verify_install.py) — Environment verification script
+- Verify Install — Environment verification script
 - [Official Docs](https://clickhouse.com/docs/chdb)
 
 > Note: This skill teaches how to *use* chdb DataStore.
