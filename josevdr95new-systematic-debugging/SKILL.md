@@ -1,5 +1,5 @@
 ---
-name: Systematic Debugging
+name: josevdr95new-systematic-debugging
 description: Método de depuración de causa raíz en 4 fases — reproducir, aislar, corregir al mínimo y verificar con regresión. Para cualquier bug, antes de tocar código.
 ---
 

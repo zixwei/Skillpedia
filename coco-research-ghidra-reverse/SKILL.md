@@ -1,5 +1,5 @@
 ---
-name: ghidra-reverse
+name: coco-research-ghidra-reverse
 description: Use for free/open reverse engineering with Ghidra (headless or GUI), including decompile, cross-refs, and optional Ghidra MCP workflows when IDA is unavailable.
 user-invocable: true
 ---

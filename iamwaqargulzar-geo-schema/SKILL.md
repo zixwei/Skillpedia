@@ -1,5 +1,5 @@
 ---
-name: geo-schema
+name: iamwaqargulzar-geo-schema
 description: "Schema.org structured data audit and generation optimized for AI discoverability — detect, validate, and generate JSON-LD markup"
 license: MIT
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: launch-strategy
+name: iamwaqargulzar-launch-strategy
 description: "Earlier name for launch, kept so existing setups keep working. Use when launch strategy is requested by this exact name."
 license: Apache-2.0
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: systematic-debugging
+name: najuaircrack-systematic-debugging
 description: "Diagnose a reproducible defect, failed check, crash, hang, or repeated speculative fix; trace evidence to a cause before repairing it."
 license: MIT
 ---

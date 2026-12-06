@@ -32,7 +32,7 @@ Use this skill when building Unity apps that integrate Zoom Video SDK wrapper AP
 
 - Docs: https://developers.zoom.us/docs/video-sdk/unity/
 - API reference: https://marketplacefront.zoom.us/sdk/custom/unity/index.html
-- Broader guide: [../SKILL.md](../SKILL.md)
+- Broader guide: [video-sdk](../video-sdk/SKILL.md)
 
 ## Operations
 

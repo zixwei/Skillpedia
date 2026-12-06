@@ -1,5 +1,5 @@
 ---
-name: Code Review
+name: josevdr95new-code-review
 description: Checklist de revisión de código para el debugger y el orquestador — corrección, casos borde, tests y seguridad básica, con hallazgos por severidad.
 ---
 

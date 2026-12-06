@@ -1,5 +1,5 @@
 ---
-name: digital-forensics
+name: coco-research-digital-forensics
 description: Use for authorized digital forensics including memory dumps, disk timelines, PCAP investigation, artifact triage, and IR evidence preservation.
 user-invocable: true
 ---

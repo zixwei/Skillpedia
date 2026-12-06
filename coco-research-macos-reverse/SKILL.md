@@ -1,5 +1,5 @@
 ---
-name: macos-reverse
+name: coco-research-macos-reverse
 description: Use for authorized macOS and Mach-O reverse engineering including codesign, Objective-C/Swift recovery, endpoint security surfaces, and Apple platform malware analysis.
 user-invocable: true
 ---

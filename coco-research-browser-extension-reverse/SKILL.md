@@ -1,5 +1,5 @@
 ---
-name: browser-extension-reverse
+name: coco-research-browser-extension-reverse
 description: Use for authorized reverse engineering of browser extensions (Chrome/Firefox) including manifest analysis, background workers, and extension-based credential or traffic logic recovery.
 user-invocable: true
 ---

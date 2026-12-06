@@ -1,5 +1,5 @@
 ---
-name: qa-review
+name: yassirham-qa-review
 description: Production QA gate for Blender assets using viewport screenshots, validation checklists, naming audits, and ship/no-ship verdicts via MCP.
 license: MIT
 metadata:

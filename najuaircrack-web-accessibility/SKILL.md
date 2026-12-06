@@ -1,5 +1,5 @@
 ---
-name: web-accessibility
+name: najuaircrack-web-accessibility
 description: "Change browser UI behavior, accessibility, responsive layout, or measured client performance; check the actual browser/WebView target, not native or backend performance claims."
 license: MIT
 ---

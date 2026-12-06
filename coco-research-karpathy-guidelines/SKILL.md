@@ -1,5 +1,5 @@
 ---
-name: karpathy-guidelines
+name: coco-research-karpathy-guidelines
 description: Pointer to the upstream skill for behavioural guidelines that reduce common LLM coding mistakes, installed from upstream.
 domain: foundational
 ---

@@ -1,5 +1,5 @@
 ---
-name: change-review
+name: najuaircrack-change-review
 description: "Review an actual patch for correctness, contract changes, lifecycle, authorization, regressions, and maintainability; use for requested review or consequential changes."
 license: MIT
 ---

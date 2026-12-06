@@ -1,5 +1,5 @@
 ---
-name: icon-system
+name: najuaircrack-icon-system
 description: "Maintain a shared icon collection and its naming, rendering conventions, and compatibility with existing callers."
 license: MIT
 ---

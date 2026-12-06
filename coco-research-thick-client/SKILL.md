@@ -1,5 +1,5 @@
 ---
-name: thick-client
+name: coco-research-thick-client
 description: Use for authorized security testing of desktop thick clients including local storage, update channels, IPC, traffic, and client-side trust boundaries.
 user-invocable: true
 ---

@@ -1,5 +1,5 @@
 ---
-name: seo-profound
+name: iamwaqargulzar-seo-profound
 description: "Profound LLM citation tracker (extension). Time-series brand citation rates across ChatGPT, Perplexity, and other LLMs. Pairs with seo-seranking for triangulated AI visibility coverage."
 license: MIT AND Apache-2.0
 metadata:

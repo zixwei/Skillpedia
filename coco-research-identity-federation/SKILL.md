@@ -1,5 +1,5 @@
 ---
-name: identity-federation
+name: coco-research-identity-federation
 description: Use for authorized assessment of federated identity systems including SAML, OIDC, OAuth2 flows, SSO misconfiguration, and token confusion issues.
 user-invocable: true
 ---

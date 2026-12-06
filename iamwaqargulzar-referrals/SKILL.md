@@ -1,5 +1,5 @@
 ---
-name: referrals
+name: iamwaqargulzar-referrals
 description: "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, see influencer-marketing."
 license: MIT AND Apache-2.0
 metadata:

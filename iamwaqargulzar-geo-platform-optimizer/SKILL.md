@@ -1,5 +1,5 @@
 ---
-name: geo-platform-optimizer
+name: iamwaqargulzar-geo-platform-optimizer
 description: "Platform-specific AI search optimization — audit and optimize for Google AI Overviews, ChatGPT, Perplexity, Gemini, and Bing Copilot individually"
 license: MIT
 metadata:

@@ -1,5 +1,5 @@
 ---
-name: information-architecture
+name: najuaircrack-information-architecture
 description: "Organize product objects and destinations through categories, hierarchies, facets, and labels that users can predict."
 license: MIT
 ---

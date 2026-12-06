@@ -1,5 +1,5 @@
 ---
-name: vercel-react-best-practices
+name: coco-research-vercel-react-best-practices
 description: "Pointer to the upstream skill for React and Next.js performance work (data fetching, bundle size, re-renders), installed from upstream."
 domain: engineering
 ---

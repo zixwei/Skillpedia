@@ -36,7 +36,7 @@ Use this skill when building custom iOS video session experiences.
 
 - Docs: https://developers.zoom.us/docs/video-sdk/ios/
 - API reference: https://marketplacefront.zoom.us/sdk/custom/ios/annotated.html
-- Broader guide: [../SKILL.md](../SKILL.md)
+- Broader guide: [video-sdk](../video-sdk/SKILL.md)
 
 ## Operations
 

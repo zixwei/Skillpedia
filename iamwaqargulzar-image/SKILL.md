@@ -1,5 +1,5 @@
 ---
-name: image
+name: iamwaqargulzar-image
 description: "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
 license: MIT AND Apache-2.0
 metadata:

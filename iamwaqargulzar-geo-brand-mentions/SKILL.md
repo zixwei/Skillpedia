@@ -1,5 +1,5 @@
 ---
-name: geo-brand-mentions
+name: iamwaqargulzar-geo-brand-mentions
 description: "Brand mention and authority scanner for AI visibility. Analyzes brand presence across platforms that AI models rely on for entity recognition and citation decisions. Produces a Brand Authority Score (0-100) with platform-specific recommendations."
 license: MIT
 metadata:

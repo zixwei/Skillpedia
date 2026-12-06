@@ -1,5 +1,5 @@
 ---
-name: cloud-k8s
+name: coco-research-cloud-k8s
 description: Use for authorized cloud, container, and Kubernetes security assessment including metadata SSRF, IAM misconfig, container escape paths, and cluster RBAC review.
 user-invocable: true
 ---

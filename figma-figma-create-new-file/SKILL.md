@@ -1,5 +1,5 @@
 ---
-name: figma-create-new-file
+name: figma-figma-create-new-file
 description: "Always use this skill when the user wants to create a new Figma Design, FigJam, or Slides file. You MUST invoke this skill BEFORE every `create_new_file` tool call."
 disable-model-invocation: false
 ---

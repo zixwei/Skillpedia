@@ -1,5 +1,5 @@
 ---
-name: skillscout
+name: skillscout-mcp
 description: Find, security-vet and install agent skills, MCP servers and Claude Code plugins that fit the current project. Use when starting work in a new or unfamiliar repo, when the user asks what skills/MCP servers/plugins/tools would help, before installing any third-party skill, MCP server or plugin, or when asked to remove one.
 ---
 

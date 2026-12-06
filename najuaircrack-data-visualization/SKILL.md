@@ -1,5 +1,5 @@
 ---
-name: data-visualization
+name: najuaircrack-data-visualization
 description: "Choose and verify charts for a specific comparison, trend, distribution, or share using the actual data and its limits."
 license: MIT
 ---

@@ -1,5 +1,5 @@
 ---
-name: context-budget
+name: coco-research-context-budget
 description: "Audit token consumption across agents, skills, MCP servers, and rules. Identifies bloat, redundant components, and produces prioritized token-savings recommendations. Use when the context window is filling up too fast or before adding new components."
 domain: meta
 supports: [claude-code, cursor, codex, generic, windsurf, zed, cline, roo-code, amazon-q]

@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: ggml-org-code-review
 description: Review llama.cpp changes against project conventions and common reviewer pitfalls before a PR. Use when the user wants to review a diff, branch, or PR.
 ---
 

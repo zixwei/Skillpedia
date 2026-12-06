@@ -1,5 +1,5 @@
 ---
-name: hardware-security
+name: coco-research-hardware-security
 description: Use for authorized hardware and embedded interface security research including UART/JTAG discovery, debug pad triage, secure boot overview, and offline firmware extraction support.
 user-invocable: true
 ---

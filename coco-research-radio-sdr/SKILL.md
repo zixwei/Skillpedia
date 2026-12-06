@@ -1,5 +1,5 @@
 ---
-name: radio-sdr
+name: coco-research-radio-sdr
 description: Use for authorized RF/SDR security research including signal identification, replay feasibility study in shielded labs, and wireless protocol analysis outside classic Wi-Fi.
 user-invocable: true
 ---

@@ -1,5 +1,5 @@
 ---
-name: code-audit
+name: coco-research-code-audit
 description: Use for authorized source-code security review and SAST workflows including Semgrep, CodeQL patterns, dangerous API hunting, and fix verification.
 user-invocable: true
 ---

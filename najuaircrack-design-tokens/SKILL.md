@@ -1,5 +1,5 @@
 ---
-name: design-tokens
+name: najuaircrack-design-tokens
 description: "Define, reuse, or migrate shared design tokens when visual roles must stay consistent across components or themes."
 license: MIT
 ---

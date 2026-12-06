@@ -1,5 +1,5 @@
 ---
-name: journey-map
+name: coco-research-journey-map
 description: >
   Loads full context for a React Flow (@xyflow/react) user journey mapping
   project. Use when working on, extending, debugging, or building features for

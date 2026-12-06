@@ -1,5 +1,5 @@
 ---
-name: wifi-wireless
+name: coco-research-wifi-wireless
 description: Use for authorized wireless security assessment including Wi-Fi capture, WPA handshake analysis, rogue AP detection research, and lab-only deauth testing.
 user-invocable: true
 ---

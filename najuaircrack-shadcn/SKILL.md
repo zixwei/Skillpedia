@@ -1,5 +1,5 @@
 ---
-name: shadcn
+name: najuaircrack-shadcn
 description: "Manage shadcn/ui projects with components.json, including component selection, installation, composition, theming, debugging, chat UI, registries, and presets. Use when initializing or updating shadcn/ui or implementing a DESIGN.md or brand spec with shadcn/ui, including UI SDK projects."
 license: MIT
 ---

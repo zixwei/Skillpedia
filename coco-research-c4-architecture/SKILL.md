@@ -1,5 +1,5 @@
 ---
-name: c4-architecture
+name: coco-research-c4-architecture
 description: "Generate architecture documentation using C4 model Mermaid diagrams. Use when asked to create architecture diagrams, document system architecture, visualize software structure, or generate context/container/component/deployment diagrams."
 domain: engineering
 supports: [claude-code, cursor, codex, generic]

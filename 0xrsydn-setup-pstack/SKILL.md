@@ -1,5 +1,5 @@
 ---
-name: setup-pstack
+name: 0xrsydn-setup-pstack
 description: Explain or troubleshoot pstack model routing. Use for pstack setup questions, configuration errors, or requests to change pstack models. The native /setup-pstack command performs interactive configuration.
 ---
 

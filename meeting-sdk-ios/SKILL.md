@@ -38,7 +38,7 @@ Use this skill when building iOS apps with embedded Zoom meeting capabilities.
 
 - Docs: https://developers.zoom.us/docs/meeting-sdk/ios/
 - API reference: https://marketplacefront.zoom.us/sdk/meeting/ios/annotated.html
-- Broader guide: [../SKILL.md](../SKILL.md)
+- Broader guide: [meeting-sdk](../meeting-sdk/SKILL.md)
 
 ## Operations
 

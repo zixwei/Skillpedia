@@ -1,5 +1,5 @@
 ---
-name: api-design-principles
+name: coco-research-api-design-principles
 description: "Use when designing a new REST or GraphQL API, reviewing an API spec before implementation, setting team API standards, or migrating REST to GraphQL. Covers resources, HTTP semantics, pagination, error handling, and pitfalls."
 domain: engineering
 ---

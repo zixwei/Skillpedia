@@ -1,5 +1,5 @@
 ---
-name: poteto-mode
+name: till3005-poteto-mode
 description: poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.
 icon: crown
 color: yellow

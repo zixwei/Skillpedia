@@ -1,5 +1,5 @@
 ---
-name: database-security
+name: coco-research-database-security
 description: Use for authorized database security assessment covering PostgreSQL/MySQL/MSSQL/Mongo/Redis exposure, authz, UDF/command paths, and misconfiguration review.
 user-invocable: true
 ---

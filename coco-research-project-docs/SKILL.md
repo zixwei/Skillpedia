@@ -1,5 +1,5 @@
 ---
-name: project-docs
+name: coco-research-project-docs
 description: "Use when starting a new project, onboarding to an existing product, or auditing an existing folder structure against the standard. Scaffolds the 16-document set, folder structure, project memory and doc-sync config."
 domain: pm
 ---

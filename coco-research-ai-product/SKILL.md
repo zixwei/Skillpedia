@@ -1,5 +1,5 @@
 ---
-name: ai-product
+name: coco-research-ai-product
 description: "Use when building AI features into a product: LLM integration, RAG pipelines, guardrails, streaming, AI UX, prompt engineering, or AI cost control. Treats prompts as code and validates every model output."
 domain: pm
 supports: [claude-code, cursor, codex, generic]

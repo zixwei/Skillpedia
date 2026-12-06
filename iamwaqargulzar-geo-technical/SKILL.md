@@ -1,5 +1,5 @@
 ---
-name: geo-technical
+name: iamwaqargulzar-geo-technical
 description: "Technical SEO audit with GEO-specific checks — crawlability, indexability, security, performance, SSR, and AI crawler access"
 license: MIT
 metadata:

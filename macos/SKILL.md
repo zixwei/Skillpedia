@@ -34,7 +34,7 @@ Use this skill when building macOS apps with embedded Zoom meeting capabilities.
 
 - Docs: https://developers.zoom.us/docs/meeting-sdk/macos/
 - API reference: https://marketplacefront.zoom.us/sdk/meeting/macos/annotated.html
-- Broader guide: [../SKILL.md](../SKILL.md)
+- Broader guide: [meeting-sdk](../meeting-sdk/SKILL.md)
 
 ## Operations
 
