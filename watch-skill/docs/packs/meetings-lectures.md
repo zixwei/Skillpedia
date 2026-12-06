@@ -41,6 +41,6 @@ watch-skill ask <video_id> "what happened around 40:00?"
   pack works without it.
 
 Live example: the cross-meeting question pattern is exercised in
-[`examples/12-library-memory/`](../../examples/12-library-memory/) —
+`examples/12-library-memory/` —
 the incident story spread over four clips is structurally the same
 problem.

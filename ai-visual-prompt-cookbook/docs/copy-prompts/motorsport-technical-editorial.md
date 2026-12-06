@@ -1,6 +1,5 @@
 # Motorsport Technical Editorial
 
-![Motorsport Technical Editorial preview](../../styles/motorsport-technical-editorial/preview-16x9.jpg)
 
 A high-energy motorsport editorial visual system that combines a dramatic original racing photograph with oversized condensed typography, industrial information cards, signal-yellow accents, and disciplined technical-document graphic grammar.
 

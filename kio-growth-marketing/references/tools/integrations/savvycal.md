@@ -8,7 +8,7 @@ Scheduling platform with a REST API for scheduling links, available time slots, 
 |-------------|-----------|-------|
 | API | ✓ | REST API v1 - scheduling links, slots, events, webhooks, workflows, time zones |
 | MCP | ✓ | Official remote server at `https://savvycal.com/mcp` (OAuth with dynamic client registration, no API key) ([docs](https://docs.savvycal.com/integrating-with-ai-assistants)), checked 2026-10-28 |
-| CLI | ✓ | [savvycal.js](../../../scripts/clis/savvycal.js) |
+| CLI | ✓ | savvycal.js |
 | SDK | - | No official SDK |
 
 ## Authentication

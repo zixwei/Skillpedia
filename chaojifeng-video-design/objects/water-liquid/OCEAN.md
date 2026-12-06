@@ -70,7 +70,7 @@
 
 ## 当前基准
 
-[代表帧](baseline/frame-001.png)、[连续抽帧](baseline/contact.jpg)和[1秒原生短片](baseline/ocean.mp4)对应 [完整参数](baseline/preset.json)，在 Blender 5.2.1 上生成。详细范围见 [验证摘要](baseline/verification.json)。它们用于回归当前实现，不作为已达到参考质感的证明。
+代表帧、连续抽帧和1秒原生短片对应 [完整参数](baseline/preset.json)，在 Blender 5.2.1 上生成。详细范围见 [验证摘要](baseline/verification.json)。它们用于回归当前实现，不作为已达到参考质感的证明。
 
 72帧几何检查及乱序恢复通过；独立重建的同帧图像平均通道差约0.08/255，99%通道差不超过1，并非逐像素一致。已检查代表帧和连续抽帧，完成编码全解码；实时播放审查仍未完成。当前远景偏平、天空层次弱，中波与微表面含艺术近似，没有泡沫、近岸、水下、焦散或浮力。
 

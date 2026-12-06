@@ -29,10 +29,10 @@ observed-token stop threshold 200. The fixed client records **10 calls**; no rea
 model calls occur. Monetary cost is unknown. Publication retry updates the same
 single simulated comment with **zero additional evaluation calls**.
 
-The [offline integration control](../../skill_eval/test_skill_eval_pr.py) verifies
+The offline integration control verifies
 these outcomes, including addition/update, lost publication response, stale
 heads and retained evidence validation. The
-[demo command](../../../tests/fixtures/skill_eval_pr_demo.py) saves the complete
+demo command saves the complete
 plan, results, regenerated reports and simulated summary for local inspection.
 Simulated GitHub links are not live evidence. Real Actions evidence is requested
 for 30 days; after expiry the comment alone cannot substantiate its outcomes.

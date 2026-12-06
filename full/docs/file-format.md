@@ -1,7 +1,7 @@
 # 工作区文件格式
 
 本技能建出的备考工作区有一套固定结构与题库 schema。本文件是**规范化文档**，也是
-[`scripts/validate_workspace.py`](../scripts/validate_workspace.py) 校验的依据。
+`scripts/validate_workspace.py` 校验的依据。
 
 ## 1. 工作区结构
 
@@ -223,7 +223,7 @@ question metadata 中已有的 `keywords` 优先，否则才继承 paired answer
 
 > `chapter`（或 `phase`）用于章节复习过滤抽题，强烈建议每题都带；但 `ingest.py` 不强制，故缺失只报**告警**（不判工作区无效）。
 
-> 这些字段与随包提供的 [中文题库模板](../locales/zh/templates/quiz_bank_template.json) / [English quiz-bank template](../locales/en/templates/quiz_bank_template.json) 一致；`ingest.py` 的 `VALID_QUIZ_TYPES`
+> 这些字段与随包提供的 中文题库模板 / English quiz-bank template 一致；`ingest.py` 的 `VALID_QUIZ_TYPES`
 > 定义了上述 6 类。本规范在其基础上补充了各题型的可选字段与来源校验，供 `validate_workspace.py` 静态检查使用，**不改变既有生成逻辑**。
 
 ## 4. 资源依赖与原页引用 (asset-aware fields)
@@ -305,7 +305,7 @@ For any item with `requires_assets=true` or `maybe_requires_assets=true`:
 ### Markdown / local path display guidance
 
 - Prefer the workspace-relative asset path stored in the schema:
-  `![题面图 / question-side asset: Venn diagram](references/assets/ch01_p012_quiz_1_1.png)`.
+  .
 - Do **not** emit slash-prefixed Windows drive-letter pseudo-paths in Markdown image links.
 - If a host requires an absolute path and you have verified that it renders, use that host's supported form. Otherwise show the normal local path as an instruction (for example `D:\course\ws\references\assets\a.png`) and treat the image as **not displayed** for the contract above.
 - The skill must not claim that an image was displayed when it only printed a path or a non-rendering Markdown link.

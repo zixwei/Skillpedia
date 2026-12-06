@@ -116,7 +116,7 @@ identity. Inspect that boundary before interpreting a cache hit as correctness.
    a fresh bounded inspection; do not transfer recipe qualification by name.
 3. Read [package and API contract](references/package-api.md) for installation,
    namespaces, optional dependencies and CPU-versus-Metal boundaries.
-4. Optionally run the bundled [inspect_contract.py](scripts/inspect_contract.py)
+4. Optionally run the bundled inspect_contract.py
    in the selected installed environment. It reports software/API facts;
    `--check-contract` adds tiny CPU checks. It never creates a device, downloads
    weights, starts a server or runs automatically when this skill is read.
@@ -163,6 +163,6 @@ execution are implied by reading this guide.
 ## Attribution and reuse
 
 Read [notices](references/notices.md) when adapting material. The bundled
-[LICENSE](LICENSE), [upstream NOTICE](references/upstream-notice.md) and
+LICENSE, [upstream NOTICE](references/upstream-notice.md) and
 [MLX license](references/mlx-license.md) preserve source attribution. This guide
 adds no runtime dependency on Lithos Metal, MPK/Mirage, MLX or DSpark references.

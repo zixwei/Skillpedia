@@ -13,4 +13,4 @@ On narrow screens shorten the visible labels or show the icons alone. Give each 
 
 Try the last link, return to the first, then use browser Back. Check the selected and hovered states together, long translations and keyboard order at 320px.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

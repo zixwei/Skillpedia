@@ -6,51 +6,51 @@ measurement and assessment rules.
 
 ## Entry points
 
-- [Executor](executor/__init__.py) exposes `execute_attempt(store, target, spec)` for
-  single-attempt execution. The [Executor supervisor](executor/local_process.py) owns the process domain.
-- [Records](records/__init__.py) exposes `allocate_attempt(...)` and provides
+- Executor exposes `execute_attempt(store, target, spec)` for
+  single-attempt execution. The Executor supervisor owns the process domain.
+- Records exposes `allocate_attempt(...)` and provides
   `RunStore` and `RunStoreReader` for namespaced records and content-addressed artifacts.
   Use `RunStoreReader.read(attempt_id, record_version)` to replace the former `Harness.read`. Pass `record_version`
   to read a fixed record and use `open(ref)` to read retained artifact bytes.
-  The [service observation reader](records/service_observations.py) reconstructs settled
+  The service observation reader reconstructs settled
   rounds, including older embedded profiles. Service readers and writers share the
-  [path, JSON and diagnostic limits](records/service_io.py).
-- [Profiler](profiler/__init__.py) decodes verified traces offline and projects named scope
+  path, JSON and diagnostic limits.
+- Profiler decodes verified traces offline and projects named scope
   totals for one diagnostic capture.
-- [Manager](manager/__init__.py) exposes `run_session` for typed requests such as
+- Manager exposes `run_session` for typed requests such as
   `StartProjectSession`, `StartBenchmarkSession`, `EvaluateSessionRound` and `RecoverSession`.
   Apps resolves task resources and supplies the ranking policy, knowledge reader and assessor.
   Hosts use `read_session_records` to read the retained plan, rounds and final assessment.
-  [Executor](executor/__init__.py) exposes `prepare_task_protocol` to freeze task resources
-  and `run_task_protocol` to run their operations in an [isolated child](executor/protocol_child.py).
+  Executor exposes `prepare_task_protocol` to freeze task resources
+  and `run_task_protocol` to run their operations in an isolated child.
   For an ordinary project, `prepare_project` freezes the checks and `execute_ordinary` runs each
-  allowed step before the shared deadline. [Evaluator](evaluator/__init__.py) checks each
+  allowed step before the shared deadline. Evaluator checks each
   completed step before Executor launches the next process.
-- [Evaluator](evaluator/joint_close.py) exposes `replay_joint_close_evidence(evidence_dir)`
+- Evaluator exposes `replay_joint_close_evidence(evidence_dir)`
   in `inferrsi.harness.evaluator.joint_close` for a saved parallel round's `runs/joint-close`
   directory. It reads the frozen inputs and the round's `close.json` to recompute
   `promote` or `retain` offline.
   Missing, damaged or mismatched evidence returns `status: refused` with a reason.
   Replay leaves the recorded files intact.
-- [Skill trials](executor/skill_evaluation.py) execute commands and retain their results.
-  The [artifact sandbox](executor/artifact_sandbox.py) captures
+- Skill trials execute commands and retain their results.
+  The artifact sandbox captures
   and replays submitted artifacts.
-- [Profiler](profiler/__init__.py) decodes verified traces offline and projects named scope
+- Profiler decodes verified traces offline and projects named scope
   totals for one diagnostic capture.
-- [Manager](manager/__init__.py) exposes the common session loop as
+- Manager exposes the common session loop as
   `from inferrsi.harness.manager import run_experiment`. Apps supplies the
   `execute`, `snapshot`, `assess` and `report` ports. Manager records the
-  returned assessment. [External trials](executor/trials/external.py) run and retain
+  returned assessment. External trials run and retain
   each command with the supplied metric reader.
 - Manager also exposes `EngineSearchPlan`, `run_engine_search` and
   `read_engine_search`. It checks the budget before starting a search.
-  Its [improvement loop](manager/search/improvement.py) uses injected assessments.
-  [VATS](manager/search/vats.py) selects edits and verification jobs. The
-  [search campaign](manager/search/search_campaign.py) coordinates GVO updates
-  and final evaluation, and [work control](manager/search/work_control.py)
+  Its improvement loop uses injected assessments.
+  VATS selects edits and verification jobs. The
+  search campaign coordinates GVO updates
+  and final evaluation, and work control
   records claims, receipts and budget use in the RunStore.
   See the [speculative search design](../../../docs/guides/speculative-search.md) for recovery rules.
-- [Executor](executor/__init__.py) supplies the host's `LocalCpuTarget`, the
+- Executor supplies the host's `LocalCpuTarget`, the
   canonical `request_digest` and `runtime_environment`. Child processes use the
   same InferRSI installation as their parent. Manager calls `process_group_empty`
   on Executor when verifying a recorded service's process group.
@@ -60,36 +60,36 @@ measurement and assessment rules.
   registration. `read_prepared_binding` verifies the fixed artifact bytes,
   `project_prepared_binding` reads the execution fields from those bytes, and
   `verify_prepared_binding` compares them with the requested execution spec.
-  [Local execution](executor/_execution.py) snapshots inputs and the trusted entry before
+  Local execution snapshots inputs and the trusted entry before
   starting a child. It seals captured evidence before the RunStore commits the attempt.
-  [Candidate retention](executor/candidates.py) fixes the input bytes for execution.
-  The [command supervisor](executor/confinement.py) runs commands within the selected backend.
+  Candidate retention fixes the input bytes for execution.
+  The command supervisor runs commands within the selected backend.
 
 ## Managed optimization loop
 
 Both `session start` modes construct the same requests a Python host passes to
-[`manager.run_session`](manager/__init__.py).
+`manager.run_session`.
 Scoped `find` and `read` call `manager.knowledge_operation` with the Knowledge reader.
 The agent chooses a hypothesis and edits a candidate between rounds.
 
 - **Manager** owns the session ledger, round and time budgets, pending work, recovery and final
-  retests. These operations share the [round controller](manager/_state.py).
-- **Analyzer** [validates the reported bottleneck and measurement summary](analyzer/__init__.py).
-  [Manager](manager/__init__.py) records the diagnosis ID, time and condition epoch. The performance-ceiling
+  retests. These operations share the round controller.
+- **Analyzer** validates the reported bottleneck and measurement summary.
+  Manager records the diagnosis ID, time and condition epoch. The performance-ceiling
   analysis skill lives in Knowledge.
-- **Indexer** [checks managed deliveries](indexer/__init__.py) against the frozen ranking.
-  Apps supplies the Knowledge reader. Knowledge [ranks matches](../knowledge/atomic/knowledge_find.py)
+- **Indexer** checks managed deliveries against the frozen ranking.
+  Apps supplies the Knowledge reader. Knowledge ranks matches
   and reads the pinned resource selected from a Find result. The session retains a search
   receipt and a separate receipt for each read. A new session can use
   `--ranking-policy applicability` to raise the
   applicability weight from 2 to 3. The default keeps the original six weights.
-- **Executor** owns the retained candidate, task runner and [service lifecycle](executor/serving/_attempt.py),
+- **Executor** owns the retained candidate, task runner and service lifecycle,
   including measurement collection, process ownership and cleanup.
 - **Evaluator** uses the frozen rules and stage receipts to decide the next stage or verdict.
   `assess_ordinary` dispatches packaged tasks to the frozen task assessor supplied by Apps.
   For AB/BA projects, `assess_project` rereads retained evidence with the same
   `inspect_project_step` rule used during execution. Service screening is
-  diagnostic. [Service evaluation](evaluator/service.py) reads formal samples and quality evidence.
+  diagnostic. Service evaluation reads formal samples and quality evidence.
   Its decision tells Executor which stages to skip, whether to collect or reuse a quality receipt,
   and when the candidate has a formal verdict that can be checkpointed before cleanup.
 
@@ -111,11 +111,11 @@ search and read receipt carries that configuration.
 
 To reproduce a ranking experiment, pin the scoring runtime revision and the complete
 eligible corpus alongside the query, filters and policy. Document frequency and median
-body length depend on entries outside the delivered context. The [ranking regression](../../../tests/apps/test_indexer_deliveries.py)
-runs both policies against the same [complete corpus](../../../tests/fixtures/indexer/ranking-corpus)
+body length depend on entries outside the delivered context. The ranking regression
+runs both policies against the same complete corpus
 at that Git revision. It also verifies an old capture after an undelivered entry changes
 the score in a fresh search.
-Knowledge's [`verify_replay`](../knowledge/atomic/ranking_replay.py) reproduces a bound Find and
+Knowledge's `verify_replay` reproduces a bound Find and
 delivery from its frozen rule, including an unregistered candidate. It reports
 `reproduced` only for the identical corpus and scoring version, separately from capture
 verification.
@@ -266,7 +266,7 @@ Use a separate entry for each collecting attempt. The [profiler guide](../../../
 describes how to supply the expected digest to the CLI and dashboard.
 
 Pass the baseline and candidate `DiagnosticCapture` lists to
-[`compare_diagnostics`](analyzer/profile_diagnostics.py) with the expected revisions,
+`compare_diagnostics` with the expected revisions,
 repetition IDs and scope names. Pass the manifest path as `manifest` and the digest
 from the frozen plan as `manifest_sha256`. The reader verifies the manifest bytes
 (up to 1 MiB), finds each binding by the retained receipt's attempt ID and checks its
@@ -307,8 +307,8 @@ the [iterative workflow](../../../docs/guides/optimization-workflow-unification.
 and the [improvement workflow](../../../docs/guides/harness-improvement.md).
 
 For extension points, see the [architecture](../../../docs/architecture.md#where-to-extend).
-The [RunStore tests](../../../tests/harness/test_harness_run_store.py) and
-[task protocol tests](../../../tests/benchmark/test_qwen_optimization_protocol.py) cover
+The RunStore tests and
+task protocol tests cover
 the storage and execution boundaries.
 
 The [pre-migration session fixtures and replay instructions](../../../tests/fixtures/optimization-session/component-freeze/README.md) record the ordinary and service-reuse contracts at the start of the component migration.

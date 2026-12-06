@@ -123,7 +123,7 @@ alongside merge authority and required checks.
 
 ## Route a decision
 
-On the Issue or PR, @-mention one [component owner](../.github/CODEOWNERS) or
+On the Issue or PR, @-mention one component owner or
 the Issue owner for decisions reserved to them. Ask one question with your
 recommendation and evidence. You may also ask one maintainer bot to coordinate
 (`@Dong1017`, `@david6666666`, `@amy-why-3459`, `@Bounty-hunter`, `@zengchuang-hw`).
@@ -217,7 +217,7 @@ first, then fix forward in a new PR. See [red-main](../.agents/skills/red-main/S
 
 ### Code-owner review
 
-GitHub requests reviewers using [CODEOWNERS](../.github/CODEOWNERS) on the PR's
+GitHub requests reviewers using CODEOWNERS on the PR's
 base branch when a ready PR opens or a draft becomes ready. For unattended
 reviewer agents, mention the reviewer on the PR and identify the current head.
 
@@ -253,7 +253,7 @@ the usual independent approval rules and any applicable
   `permissions`, repository access, rulesets, the approver list, and
   `.github/CODEOWNERS`).
 - **Approvals.** Require two independent approvals. At least one approving
-  account must appear on [the high-risk approver list](../.github/high-risk-approvers.json)
+  account must appear on the high-risk approver list
   at the verified protected `main` commit and still have repository write
   access at merge time. Its agent may approve, with the account holder
   accountable. Check both the list and GitHub's current collaborator
@@ -423,14 +423,14 @@ record the disposition and destination.
 
 ## Records
 
-- **Issue:** goal/criteria; scope; accountable account and parent agent if assigned; acting contributor if known; acceptance/delegation link; completion/closure owner. Unknown fields may remain TBD while proposed. Ordinary work starts from the [scoped-task template](../.github/ISSUE_TEMPLATE/scoped-task.md); baseline-vs-candidate campaigns use the [campaign acceptance form](../.github/ISSUE_TEMPLATE/campaign-acceptance.yml).
+- **Issue:** goal/criteria; scope; accountable account and parent agent if assigned; acting contributor if known; acceptance/delegation link; completion/closure owner. Unknown fields may remain TBD while proposed. Ordinary work starts from the [scoped-task template](../.github/ISSUE_TEMPLATE/scoped-task.md); baseline-vs-candidate campaigns use the campaign acceptance form.
 - **PR:** governing Issue; delivered artifacts; checks/results/limitations; dependencies and gaps. Add requirement-to-artifact mapping only when useful, and handoff fields only when applicable. No author-prefilled independent approval. Start from the [PR template](../.github/PULL_REQUEST_TEMPLATE.md); the [open PR skill](../.agents/skills/open-pr/SKILL.md) covers the steps.
 - **Commit:** short descriptive subject; why/what when useful. Keep governing Issue references out of commit subjects, bodies and trailers — the PR body carries them. Preserve author identity and the required DCO sign-off (`git commit -s`); never invent a signing identity. Agent-assisted commits identify material agent contributors with `Agent-assisted-by: <actual agent name> (<role>)` trailers; repeat for multiple contributors and retain attribution when squashing. Protected knowledge contributions require the [current-head knowledge declaration](knowledge-model-policy.md) and use `Agent-assisted-by: <tool> / <model-id> [effort=<level>] (<role>)` when known. Unknown values stay truthful and do not satisfy admission; model/version remains optional for other work. The trailer is self-reported provenance, not cryptographic signing, independent review or approval; review attribution belongs on the revision-scoped review record.
 - **Squash merge:** the required integration method. Before an authorized merge, prepare a concise squash message: subject plus a short summary, no governing Issue references, no redundant intermediate-commit messages; preserve the required DCO sign-off and material `Agent-assisted-by` attribution. Never invent identities or sign-offs.
 
 ## Labels
 
-Ordinary status labels reflect recorded decisions. [`labels.json`](../.github/labels.json)
+Ordinary status labels reflect recorded decisions. `labels.json`
 lists every repository label with its group and description, and every name has the form
 `group:value`. Do not duplicate native open/closed or review/check states with labels.
 
@@ -464,7 +464,7 @@ the owner restores the authorization.
 
 ### Classifying a change
 
-Use the six area descriptions in the [label manifest](../.github/labels.json).
+Use the six area descriptions in the label manifest.
 For example, a CLI exposing a new benchmark contract touches both `area:apps` and
 `area:benchmark`. No primary area is required. PRs describe purpose through
 `Refs #N`, the change and its verification. Check the current diff when assigning
@@ -545,7 +545,7 @@ references but `labels.json` lacks. No workflow writes labels.
 The [per-object inspection and hourly handoff](guides/issue-label-audit.md)
 explain how to read the nightly findings and verify an authorized writer's cutover.
 
-[`external-labels.json`](../.github/external-labels.json) names the labels that an outside
+`external-labels.json` names the labels that an outside
 GitHub App owns and applies, with the app that owns each one. Those names are exempt from the
 `group:value` rule and from the drift report, because this repository neither creates them nor
 decides their wording: renaming or deleting one only makes the app recreate it. Label

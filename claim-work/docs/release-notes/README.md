@@ -1,6 +1,6 @@
 # Daily previews and weekly stable releases
 
-The [release bot](../../.github/workflows/release.yml) runs on the default branch.
+The release bot runs on the default branch.
 Both schedules use Asia/Shanghai time. GitHub may delay a scheduled run.
 
 | Schedule | Version | Changes since | GitHub designation |
@@ -83,7 +83,7 @@ configuration does not silently change their access or existing branch rules.
    created with `GITHUB_TOKEN` do not trigger another workflow.
 
 All source-tree changes, including documentation, are eligible. The
-[notes configuration](../../.github/release.yml) groups existing `enhancement`,
+notes configuration groups existing `enhancement`,
 `bug` and `documentation` labels and includes other merged PRs. Notes use the
 channel's previous published tag. A release describes
 software changes; CPU/package checks do not establish campaign `PASS`, model
@@ -118,7 +118,7 @@ Redirects remain disabled. Additional providers require a reviewed allowlist
 change. Without the secret, the workflow skips AI generation and continues ordinary
 publication.
 
-The [notes helper](../../tools/generate_release_notes.py) sends bounded commit
+The notes helper sends bounded commit
 subjects, source links and file-change statistics from the previous successful
 tag through the planned commit. It omits author metadata, commit bodies and raw
 patches. Recognizable email/IP literals, URLs, personal paths and common

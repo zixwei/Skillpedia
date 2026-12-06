@@ -29,7 +29,7 @@ ground truth. "Describe this scene" cannot be scored.
 |---|---|
 | char-hit | Share of the truth's characters recovered, as a multiset — word order cannot hide a missing character. Same metric as the [perception bench](../perception/README.md). |
 | latency | Wall clock for one call, including image upload. |
-| USD | The provider's **own reported** input tokens × the dated price in [`prices.json`](../../src/watch_skill/vision/prices.json). A provider that reports no usage gets `-`, never an estimate. |
+| USD | The provider's **own reported** input tokens × the dated price in `prices.json`. A provider that reports no usage gets `-`, never an estimate. |
 
 ## Reading it honestly
 

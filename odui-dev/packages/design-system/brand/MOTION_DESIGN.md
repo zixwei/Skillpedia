@@ -1,6 +1,6 @@
 # Ink & Water — Motion Design
 
-**Version:** 0.1 · **Status:** creative direction / draft · **Author:** OpenMotion contributors · **License:** [Apache-2.0](../../../LICENSE).
+**Version:** 0.1 · **Status:** creative direction / draft · **Author:** OpenMotion contributors · **License:** Apache-2.0.
 
 **Reference:** the blue, green and cream painterly visual language of the [OpenDesign website](https://open-design.ai/), adapted for OpenMotion's public README artwork. This describes an art direction; it is not a copy of the website's assets or an automatically imported rendering theme.
 

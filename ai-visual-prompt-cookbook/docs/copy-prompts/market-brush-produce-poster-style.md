@@ -1,6 +1,5 @@
 # Market Brush Produce Poster Style
 
-![Market Brush Produce Poster Style preview](../../styles/market-brush-produce-poster-style/preview-16x9.jpg)
 
 A sparse fresh-market poster system with a warm ivory paper field, one oversized glossy produce hero, a smaller echo product, violent black hand-cut brush typography, thin editorial header text, and tiny bottom seal-like captions.
 

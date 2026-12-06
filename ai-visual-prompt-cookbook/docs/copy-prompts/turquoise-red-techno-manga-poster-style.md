@@ -1,6 +1,5 @@
 # Turquoise Red Techno Manga Poster Style
 
-![Turquoise Red Techno Manga Poster Style preview](../../styles/turquoise-red-techno-manga-poster-style/preview-16x9.jpg)
 
 A retro techno-manga poster system with a cream paper ground, huge red display lettering, turquoise technical clothing or hardware, dense mechanical linework, annotation panels, cel-shaded figure drawing, and slightly faded printed texture.
 

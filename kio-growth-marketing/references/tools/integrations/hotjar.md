@@ -8,7 +8,7 @@ Behavior analytics platform with heatmaps, session recordings, and surveys for u
 |-------------|-----------|-------|
 | API | ✓ | Survey export and user lookup (Scale plans) |
 | MCP | - | Not available |
-| CLI | ✓ | [hotjar.js](../../../scripts/clis/hotjar.js) |
+| CLI | ✓ | hotjar.js |
 | SDK | ✓ | JavaScript tracking snippet, Identify API, Events API |
 
 ## Authentication

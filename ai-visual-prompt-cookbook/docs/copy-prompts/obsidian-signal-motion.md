@@ -1,6 +1,5 @@
 # Obsidian Signal Motion
 
-![Obsidian Signal Motion preview](../../styles/obsidian-signal-motion/preview-16x9.jpg)
 
 Near-black photographic forms against cool white silence, a concentrated ember-orange translucent signal, and horizontally stretched optical afterimages; restrained futuristic editorial typography.
 

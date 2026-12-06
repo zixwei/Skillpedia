@@ -2,9 +2,8 @@
 
 ONE_SENTENCE_DESCRIPTION
 
-[**View the live project**](PUBLIC_URL) · [**View the source**](REPOSITORY_URL) · **Read the build prompt**
+**View the live project** · **View the source** · **Read the build prompt**
 
-![PROJECT_NAME preview](assets/PROJECT_PREVIEW.jpg)
 
 ## What it does
 

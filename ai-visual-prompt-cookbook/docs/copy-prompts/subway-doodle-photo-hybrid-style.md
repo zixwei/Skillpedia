@@ -1,6 +1,5 @@
 # Subway Doodle Photo Hybrid
 
-![Subway Doodle Photo Hybrid preview](../../styles/subway-doodle-photo-hybrid-style/preview-16x9.jpg)
 
 A phone-shot urban transit poster style combining documentary subway or street transport photography with expressive hand-drawn cartoon overlays, doodled character faces, oversized foreground gestures, handwritten notes, and social media screenshot texture.
 

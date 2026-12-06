@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 5
 
-![Chromatic Gesture Characters — Part 5 preview](../../styles/chromatic-gesture-characters-part-05/preview-16x9.jpg)
 
 Part 5 of Chromatic Gesture Characters: carries the exaggerated geometry, hot-pink clashes, minimal black faces and grainy print texture into tea pouring, threading a needle, bowling and a snail.
 

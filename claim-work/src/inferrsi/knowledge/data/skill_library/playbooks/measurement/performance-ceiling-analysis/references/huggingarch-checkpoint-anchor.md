@@ -2,7 +2,7 @@
 
 Source: [HuggingArch](https://github.com/shenh10/HuggingArch) at
 `facbbbc96856e558b9084a94a5070b2e2c86cf0b` (MIT). The
-[source identity record](huggingarch-source-identity.json) gives each file's git
+source identity record gives each file's git
 blob, sha256, size and the part that was read.
 
 Status: candidate guidance. `locally_verified: false`,

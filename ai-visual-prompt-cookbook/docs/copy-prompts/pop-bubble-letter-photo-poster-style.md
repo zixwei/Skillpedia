@@ -1,6 +1,5 @@
 # Pop Bubble Letter Photo Poster Style
 
-![Pop Bubble Letter Photo Poster Style preview](../../styles/pop-bubble-letter-photo-poster-style/preview-16x9.jpg)
 
 A punchy photo-and-illustration poster style built around a central low-angle fashion portrait framed by oversized flat bubble-letter shapes, saturated candy colors, thick black outlines, oval highlights, and crisp sparkle marks.
 

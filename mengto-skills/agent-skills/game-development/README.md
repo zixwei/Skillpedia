@@ -51,7 +51,7 @@ Start with the narrowest matching skill. Combine skills only when the task cross
 
 ## Assets, performance, QA, and release
 
-- [`game-dev-character-model`](game-dev-character-model/SKILL.md) — make a photoreal character as a textured, rigged GLB: A-pose concept image, image-to-3D, rig, pose by direction, hangar lighting, headless capture and checks. [Demo](game-dev-character-model/demo/index.html).
+- [`game-dev-character-model`](game-dev-character-model/SKILL.md) — make a photoreal character as a textured, rigged GLB: A-pose concept image, image-to-3D, rig, pose by direction, hangar lighting, headless capture and checks. Demo.
 - [`build-rigged-game-assets`](build-rigged-game-assets/SKILL.md) — production-ready rigged characters and monsters with a skeleton, animation library, sockets, collision, equipment and catalog media.
 - [`build-hybrid-game-assets`](build-hybrid-game-assets/SKILL.md) — choose the correct runtime representation and preserve provenance, scale, sockets, collision, and budgets.
 - [`build-vesperfall-review-assets`](build-vesperfall-review-assets/SKILL.md) — pair transparent catalog references with truthful live model previews, provenance, grounding, and deterministic review routes.

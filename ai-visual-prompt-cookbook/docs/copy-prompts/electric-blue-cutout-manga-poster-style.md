@@ -1,6 +1,5 @@
 # Electric Blue Cutout Manga Poster Style
 
-![Electric Blue Cutout Manga Poster Style preview](../../styles/electric-blue-cutout-manga-poster-style/preview-16x9.jpg)
 
 A reusable illustrated poster style built from saturated electric-blue fields, sharp white cutout geometry, oversized rounded modular typography, warm orange microtype, and one cel-shaded manga subject with a large foreground prop in exaggerated perspective.
 

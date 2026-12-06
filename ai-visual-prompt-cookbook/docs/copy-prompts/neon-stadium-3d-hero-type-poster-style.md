@@ -1,6 +1,5 @@
 # Neon Stadium 3D Hero Type Poster Style
 
-![Neon Stadium 3D Hero Type Poster Style preview](../../styles/neon-stadium-3d-hero-type-poster-style/preview-16x9.jpg)
 
 A hyper-saturated 3D event-poster style with toy-like heroic figures, extreme low-angle action, enormous cropped condensed typography, neon lime and purple color fields, orange-red graphic slashes, stadium light bloom, foreground motion blur, debris, and clean high-resolution tactile surfaces.
 

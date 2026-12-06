@@ -1,6 +1,5 @@
 # Soft Giants
 
-![Soft Giants preview](../../styles/soft-giants/preview-16x9.jpg)
 
 Original 3D toy-mascot giant posters in plush and vinyl: wide-angle near-far scale exaggeration, creatures playing with the frame and gravity, giant acid-lime spray-edged fuzzy titles, four-point star eye highlights, rainbow light leaks and drifting particles.
 

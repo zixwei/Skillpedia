@@ -9,7 +9,7 @@
 - Additional source: [Ascend/op-plugin](https://github.com/Ascend/op-plugin/tree/ad946817034b3270e309c81c54f0ee808d0b62cb)
   at the exact parent gitlink `ad946817034b3270e309c81c54f0ee808d0b62cb`. The declared submodule remote is
   GitCode; the public GitHub mirror supplied the same commit object.
-- Source integrity and actual reading: [source manifest](source-manifest.json).
+- Source integrity and actual reading: source manifest.
   Git blob bytes and inspected checkout bytes have separate hashes because
   Windows checkout line endings can differ. Span hashes use UTF-8 text joined
   with LF without a trailing newline; all recorded spans match the Git text.

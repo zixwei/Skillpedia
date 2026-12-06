@@ -36,7 +36,7 @@ https://github.com/user-attachments/assets/dbc46343-0914-4c86-a258-c79100bd1997
 
 穿越无穷符号，展开波形与公式。15秒连续选段，原片 36.0–51.0 秒；保留《三角函数之歌》音轨。
 
-README 使用720p原生视频预览，以当前封面作为第一帧，时长和音乐时间线保持不变。1080p片段与封面保存在 [作品目录](../../assets/gallery/originals/)，选段、校验值及预览对应见 [作品清单](../../assets/gallery/originals.json)。制作方法见 [音乐驱动三维世界](../../references/music-driven-world.md)。
+README 使用720p原生视频预览，以当前封面作为第一帧，时长和音乐时间线保持不变。1080p片段与封面保存在 作品目录，选段、校验值及预览对应见 [作品清单](../../assets/gallery/originals.json)。制作方法见 [音乐驱动三维世界](../../references/music-driven-world.md)。
 
 ## 说唱知识解说
 

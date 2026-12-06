@@ -134,13 +134,13 @@ If the user provides multiple inputs (local files, pasted text, and/or document 
 
 ### Multimedia content processing (mandatory; images/flowcharts must be checked)
 
-`![](path)` in local Markdown is only a placeholder; business logic in the image (flow branches, interface calls, table data) does not enter the text automatically. **Every document (including child docs) must be scanned for image markers and processed per this section** — lost image content = a high-frequency root cause of missed functions.
+ in local Markdown is only a placeholder; business logic in the image (flow branches, interface calls, table data) does not enter the text automatically. **Every document (including child docs) must be scanned for image markers and processed per this section** — lost image content = a high-frequency root cause of missed functions.
 
-**Execution order**: finish multimedia transcription **before** document cleaning — first parse/transcribe per this section and insert results back at the corresponding place in the original (replace the image placeholder and delete the original `![](path)` marker), then run the "Document cleaning rules" below on the complete document that contains the transcribed text. That is: multimedia transcription is a prerequisite input to cleaning, not a post-cleaning patch. `ingest_local_docs.py` first inserts flowchart summaries and "pending visual transcription" placeholders; Stage 0 must complete raster-image visual transcription before cleaning and persist.
+**Execution order**: finish multimedia transcription **before** document cleaning — first parse/transcribe per this section and insert results back at the corresponding place in the original (replace the image placeholder and delete the original  marker), then run the "Document cleaning rules" below on the complete document that contains the transcribed text. That is: multimedia transcription is a prerequisite input to cleaning, not a post-cleaning patch. `ingest_local_docs.py` first inserts flowchart summaries and "pending visual transcription" placeholders; Stage 0 must complete raster-image visual transcription before cleaning and persist.
 
 #### Image identification and classification
 
-Before cleaning, scan all `![...](...)` image markers and `<img src="...">` tags in the Markdown, and compare them with `assets` in `ingest-manifest.json`:
+Before cleaning, scan all  image markers and `<img>` tags in the Markdown, and compare them with `assets` in `ingest-manifest.json`:
 
 | Type | Identification features | Handling |
 |------|---------|---------|

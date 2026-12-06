@@ -1,6 +1,5 @@
 # Vermilion Marker Folk
 
-![Vermilion Marker Folk preview](../../styles/vermilion-marker-folk/preview-16x9.jpg)
 
 Folk event poster in full-bleed vermilion with uneven thick black marker strokes: naive round-headed figures sharing an action, patches of dense dot texture, and a compact two-typeface information hierarchy. By default it redesigns the figures' interaction and layout around a new theme.
 

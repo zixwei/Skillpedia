@@ -7,7 +7,7 @@ adaptation. They differ only in `.local/venus/profile.json`:
 - baseline: `{"enforce_eager": true}`
 - candidate: `{"enforce_eager": false}`
 
-Managed source fingerprints are retained in [the RunSpec](../plan/runspec.json),
+Managed source fingerprints are retained in the RunSpec,
 under `baseline_source_sha256` and `candidate_source_sha256`. A later explicit
 `isinstance(entry, dict)` guard only narrows a type already implied by the
 existing `full`-mapping validation; it fixed mypy without changing accepted

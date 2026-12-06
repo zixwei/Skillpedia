@@ -45,10 +45,10 @@ English README is available at [`README.md`](README.md).
 | 目的 | ワークフロー | 主要スキル | API プロファイル |
 | --- | --- | --- | --- |
 | 毎朝15分で相場を確認したい | [`market-regime-daily`](workflows/market-regime-daily.yaml) | market-breadth-analyzer, uptrend-analyzer, exposure-coach | API なし可 |
-| 長期ポートフォリオを週次で見直したい | [`core-portfolio-weekly`](workflows/core-portfolio-weekly.yaml)（[実行例](examples/workflows/core-portfolio-weekly/sample-run/)） | portfolio-manager, kanchi-dividend-review-monitor, trader-memory-core | Alpaca 必須。手動 CSV は劣後フォールバック |
-| 相場環境が許すときだけスイング候補を探す | [`swing-opportunity-daily`](workflows/swing-opportunity-daily.yaml)（[実行例](examples/workflows/swing-opportunity-daily/sample-run/)） | vcp-screener, drawdown-circuit-breaker, technical-analyst, position-sizer, trader-memory-core, pre-trade-discipline-gate | FMP 必須。リスク/規律ゲートはローカル state |
+| 長期ポートフォリオを週次で見直したい | [`core-portfolio-weekly`](workflows/core-portfolio-weekly.yaml)（実行例） | portfolio-manager, kanchi-dividend-review-monitor, trader-memory-core | Alpaca 必須。手動 CSV は劣後フォールバック |
+| 相場環境が許すときだけスイング候補を探す | [`swing-opportunity-daily`](workflows/swing-opportunity-daily.yaml)（実行例） | vcp-screener, drawdown-circuit-breaker, technical-analyst, position-sizer, trader-memory-core, pre-trade-discipline-gate | FMP 必須。リスク/規律ゲートはローカル state |
 | 約定後にトレードを記録して学ぶ | [`trade-memory-loop`](workflows/trade-memory-loop.yaml) | trader-memory-core, signal-postmortem | API なし可 |
-| 月次でパフォーマンスとルールを見直す | [`monthly-performance-review`](workflows/monthly-performance-review.yaml)（[実行例](examples/workflows/monthly-performance-review/sample-run/)） | trader-memory-core, signal-postmortem, backtest-expert | API なし可 |
+| 月次でパフォーマンスとルールを見直す | [`monthly-performance-review`](workflows/monthly-performance-review.yaml)（実行例） | trader-memory-core, signal-postmortem, backtest-expert | API なし可 |
 
 manifest の読み方や手動実行手順は [`workflows/README.md`](workflows/README.md) を参照してください。「自分の状況にどのワークフローが合うか」を 1 ページで知りたい場合は [ワークフローの選び方](docs/ja/find-your-workflow.md)（[English](docs/en/find-your-workflow.md)）を参照してください。
 
@@ -60,15 +60,12 @@ manifest の読み方や手動実行手順は [`workflows/README.md`](workflows/
 
 画像を選ぶと原寸のSVGを開けます。スマートフォンでは開いた後に拡大できます。
 
-[![架空の毎朝15分の確認目標に対し、必要な3スキルと有料API不要の経路を示すNavigatorの出力例](docs/assets/previews/navigator-recommendation.svg)](docs/assets/previews/navigator-recommendation.svg)
 
 **ワークフローを選ぶ:** [Trading Skills Navigator](docs/ja/skills/trading-skills-navigator.md)が目的に合う開始経路を提案します。
 
-[![架空のスコアから計算したエクスポージャー上限36%、REDUCE_ONLY、重要入力不足によるLOWの信頼度を示す出力例](docs/assets/previews/market-posture.svg)](docs/assets/previews/market-posture.svg)
 
 **相場リスクを確認する:** [市場レジーム日次ワークフロー](workflows/market-regime-daily.yaml)は、人間が確認するための方針を示します。注文は行いません。
 
-[![架空の決済済み4取引を使い、勝率50%と実現損益プラス75ドルを示す週次振り返りの出力例](docs/assets/previews/weekly-digest.svg)](docs/assets/previews/weekly-digest.svg)
 
 **決済済み取引を振り返る:** [Weekly Performance Digest](docs/ja/skills/weekly-performance-digest.md)は実現損益と改善点を整理します。
 
@@ -130,7 +127,7 @@ FMP / FINVIZ / Alpaca の有料サブスクをまだ持っていない場合は�
 
 ### エージェント向けスキルマーケットプレイスの導入
 
-エントリポイントは [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json) です。`analysis` / `screeners` / `backtesting` / `portfolio` の4プラグインは、[`plugins/`](plugins/) 配下にスキルの実体コピーを持ちます（シンボリックリンクなし）。[`skills/`](skills/) からの同期により、Codex などプラグインルート内でパス解決するインストーラでも読み込めます。
+エントリポイントは `.agents/plugins/marketplace.json` です。`analysis` / `screeners` / `backtesting` / `portfolio` の4プラグインは、`plugins/` 配下にスキルの実体コピーを持ちます（シンボリックリンクなし）。[`skills/`](skills/) からの同期により、Codex などプラグインルート内でパス解決するインストーラでも読み込めます。
 
 プラグインが配布するスキルを編集したら、コピーを再生成してください:
 

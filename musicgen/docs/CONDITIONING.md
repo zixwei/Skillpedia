@@ -1,7 +1,7 @@
 # AudioCraft conditioning modules
 
 AudioCraft provides a
-[modular implementation of conditioning modules](../audiocraft/modules/conditioners.py)
+modular implementation of conditioning modules
 that can be used with the language model to condition the generation.
 The codebase was developed in order to easily extend the set of modules
 currently supported to easily develop new ways of controlling the generation.
@@ -88,9 +88,9 @@ by the different conditioners.
 provided that the metadata used by the dataset implements the `SegmentWithAttributes` abstraction.
 
 All metadata-enabled datasets to use for conditioning in AudioCraft inherits
-the [`audiocraft.data.info_dataset.InfoAudioDataset`](../audiocraft/data/info_audio_dataset.py) class
+the `audiocraft.data.info_dataset.InfoAudioDataset` class
 and the corresponding metadata inherits and implements the `SegmentWithAttributes` abstraction.
-Refer to the [`audiocraft.data.music_dataset.MusicAudioDataset`](../audiocraft/data/music_dataset.py)
+Refer to the `audiocraft.data.music_dataset.MusicAudioDataset`
 class as an example.
 
 
@@ -143,4 +143,4 @@ not to expect all conditioning signals to be provided at once.
 Conditioners that require some heavy computation on the waveform can be cached, in particular
 the `ChromaStemConditioner` or `CLAPEmbeddingConditioner`. You just need to provide the
 `cache_path` parameter to them. We recommend running dummy jobs for filling up the cache quickly.
-An example is provided in the [musicgen.musicgen_melody_32khz grid](../audiocraft/grids/musicgen/musicgen_melody_32khz.py).
+An example is provided in the musicgen.musicgen_melody_32khz grid.

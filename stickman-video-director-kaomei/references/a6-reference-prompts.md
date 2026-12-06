@@ -4,7 +4,7 @@ Apply only after selecting [A6](amber-noir.md). This fixes reference delivery an
 
 ## Read the files, not just their names
 
-1. Resolve the [manifest](../assets/a6/reference-manifest.json) relative to this installed Skill. Run `python3 scripts/a6_reference_check.py`; then actually open the [apartment example](../assets/a6/apartment-style-example.png) and the relevant [face](../assets/a6/cafe-face-and-light.jpg)/[body](../assets/a6/shop-full-body.jpg) detail. Follow the provenance/acceptance limits in [source notes](../assets/a6/SOURCE-NOTES.md).
+1. Resolve the manifest relative to this installed Skill. Run `python3 scripts/a6_reference_check.py`; then actually open the apartment example and the relevant face/body detail. Follow the provenance/acceptance limits in [source notes](../assets/a6/SOURCE-NOTES.md).
 2. Separate three jobs: **style** (drawing, proportions, light), **identity** (this story's approved role, wardrobe, props), **first frame** (one shot's approved camera, location, incoming pose and contact). Bundled examples supply style; they do not approve a new cast or force the sample hoodie. A neutral environment reference has no cast. A multi-panel identity sheet is never the automatic video opening.
 3. After the proposal is approved and image generation authorized, attach the actual readable files using the chosen tool's supported mechanism. A pathname mentioned in prose is not proof of attachment. Record asset/upload IDs when a provider supplies them. For tools without local-file input, use their supported upload step; never invent a hosted URL or ID. Use the story's established cast and checked shot first frame for subsequent continuity.
 4. If capability is missing, name it precisely: image reading, file attachment, browser access, export or generation. Offer the complete prompts and existing files for a user-assisted route. Reuse the supplied style references. State which assets you delivered and which shots still need generation or visual review.
@@ -23,8 +23,8 @@ Use a separate **short motion prompt** with one action or reaction and an option
 
 Two deliberately different, ungenerated fixture stories demonstrate the contract:
 
-- [Night library](../tests/fixtures/a6-night-library.plan.json): a teal-coated archivist, a library world reference, and a book-reaching first-frame composition.
-- [Coastal station](../tests/fixtures/a6-coastal-station.plan.json): a navy-jacketed station keeper at a seaside platform. No cafe, sample hoodie or inherited opening.
+- Night library: a teal-coated archivist, a library world reference, and a book-reaching first-frame composition.
+- Coastal station: a navy-jacketed station keeper at a seaside platform. No cafe, sample hoodie or inherited opening.
 
 These are complete **text fixtures**, not approved new-story designs or provider-tested outputs. Each uses a real bundled style image but no fabricated new identity/first-frame file. Generate and check the current story's images against the approved storyboard before listing them as identity or first-frame inputs for video.
 

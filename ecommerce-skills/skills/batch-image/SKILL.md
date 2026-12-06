@@ -15,8 +15,8 @@ description: 多商品批量生图流水线。商品清单 CSV → 整批统一�
 
 | 输入：商品清单（2 个 SKU） |
 | --- |
-| `SKU001` <img src="../../docs/batch-image/sku-a-sweater.jpg" width="150"> `军绿色麻花针织圆领毛衣，落肩宽松版型` |
-| `SKU002` <img src="../../docs/batch-image/sku-b-shoes.jpg" width="150"> `黑色亮面皮革布洛克德比鞋，厚底系带` |
+| `SKU001`  `军绿色麻花针织圆领毛衣，落肩宽松版型` |
+| `SKU002`  `黑色亮面皮革布洛克德比鞋，厚底系带` |
 
 实际执行的命令（循环体，两个 SKU 只有 `DESC` 与 `--images` 不同，规范段逐字相同）：
 
@@ -37,7 +37,6 @@ done
 
 | SKU001 | SKU002 |
 | --- | --- |
-| <img src="../../docs/batch-image/example-output-a-sweater.jpg" width="280"> | <img src="../../docs/batch-image/example-output-b-shoes.jpg" width="280"> |
 | 1:1 / 2K，5 credits | 1:1 / 2K，5 credits |
 
 两张的背景色、光位、视角与投影方向一致——因为规范段逐字相同；商品各自保真。100 个 SKU 就是这个循环跑 100 次，总价约 500 credits。

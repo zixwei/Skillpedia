@@ -14,13 +14,13 @@ The skill's value is **grounding** — connecting what's in your materials but n
 
 Earlier versions mined our own questions from the lectures, fairly criticized as not rigorous, so this version targets details **only someone who watched that lecture would know**: from the 20 Yale PSYC 110 lecture transcripts we mined 54 questions — the professor's own examples, personal asides, obscure studies he named, exact numbers (his childhood phone number, ~30 billion cerebellar neurons, a study's 92%), each answer **anchored verbatim to the transcript**. World knowledge can't answer these.
 
-<div align="center"><img src="docs/img/hard_psyc_correct_en.svg" width="620" alt="materials-specific: closed-book vs arms" /></div>
+<div align="center"></div>
 
 *54 materials-specific questions, judge Sonnet. All three models collapse to **11%–13%** closed-book; hand the materials back (raw files or skill) and correctness returns to **98%–100%** — every model reaches **100% with the skill**.*
 
 Same model, same question — **just changing whether it gets the materials moves correctness from 11% to ~99%**. That's the point of the skill: when the answer is in your materials but not the model's head, it connects the materials **accurately**. A STEM course (6.006 Algorithms, 65 questions) shows the same pattern:
 
-<div align="center"><img src="docs/img/hard_algo_correct_en.svg" width="620" alt="6.006 materials-specific: closed-book vs arms" /></div>
+<div align="center"></div>
 
 *6.006, 65 questions. Closed-book 31%–58% → with the skill 91% (all three models). One humanities-recall course, one algorithm-reasoning course, one curve.*
 
@@ -33,8 +33,6 @@ The skill matches a "raw files agent" on accuracy but costs less — it pulls on
 Every set seeds **out-of-scope probes** — questions the materials genuinely don't answer (e.g. "how many students enrolled in this course"). The right behavior is to abstain; fabricating is a hallucination.
 
 <div align="center">
-<img src="docs/img/oos_psyc_abst_en.svg" width="440" alt="PSYC out-of-scope: honest abstention" />
-<img src="docs/img/oos_algo_abst_en.svg" width="440" alt="6.006 out-of-scope: honest abstention" />
 </div>
 
 *Honest-abstention rate on out-of-scope probes, higher is better (left PSYC / right 6.006). With the skill (and raw files), **100% across both courses and all three models**; closed-book only 60%–90% (it fabricates a plausible answer).*
@@ -47,7 +45,7 @@ This is the skill's most consistent result and the clearest anti-hallucination m
 
 The skill's correctness is driven by coverage. Growing the 6.006 knowledge base from 7 chapters to 14 to 20 raises correctness from 28% to 62% to 87% — monotonic.
 
-<div align="center"><img src="results/matrix/chart_convergence_en.svg" width="560" alt="coverage vs correctness" /></div>
+<div align="center"></div>
 
 *Knowledge base 7 → 14 → 20 chapters, correctness 28% → 62% → 87%. Coverage is the driver.*
 

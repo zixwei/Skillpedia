@@ -63,7 +63,7 @@ for concrete failures.
    its weights. `--sparse-kv-memory` has a floor and no `off`. `--max-cache-disk 0`
    disables the disk tier. Context units differ from byte units. For safe
    offline syntax validation, run the bundled
-   [budget parser](scripts/parse_budget.py); it does not calculate fit.
+   budget parser; it does not calculate fit.
 6. **Treat precision as a semantic condition.** Target KV `int8`/`bf16` is
    independent of recurrent state `fp32`/`bf16`. BF16 state keeps FP32 compute
    but rounds at stored chunk/capture/decode boundaries, so chunking and

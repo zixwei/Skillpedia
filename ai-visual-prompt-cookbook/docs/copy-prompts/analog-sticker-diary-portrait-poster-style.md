@@ -1,6 +1,5 @@
 # Analog Sticker Diary Portrait Poster Style
 
-![Analog Sticker Diary Portrait Poster Style preview](../../styles/analog-sticker-diary-portrait-poster-style/preview-16x9.jpg)
 
 A nostalgic analog diary-collage portrait system with a large side-profile illustrated subject, cream graph-paper background, sticker-like personal objects, distressed orange hand lettering, and heavy scanned print texture.
 

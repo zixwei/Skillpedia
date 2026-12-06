@@ -22,8 +22,8 @@ If a translation passes T2, the skill correctly handles `<Sequence>` boundaries,
 | ------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
 | `<Sequence from={0} durationInFrames={60}>`                         | `<div data-start="0" data-duration="2" data-track-index="0">`                                            |
 | `spring({frame, fps, config: {damping:12, stiffness:100, mass:1}})` | `gsap.to(target, { scale: 1, duration: 0.7, ease: "back.out(1.4)" })`                                    |
-| `<Audio src={staticFile("music.wav")} volume={0.5} />`              | `<audio src="assets/music.wav" data-start="0" data-duration="6" data-volume="0.5" data-track-index="1">` |
-| `<Img src={staticFile("square.png")} />`                            | `<img src="assets/square.png">` (with setup.sh copying into both trees)                                  |
+| `<Audio src={staticFile("music.wav")} volume={0.5} />`              | `<audio data-start="0" data-duration="6" data-volume="0.5" data-track-index="1">` |
+| `<Img src={staticFile("square.png")} />`                            | `<img>` (with setup.sh copying into both trees)                                  |
 | `interpolate(frame, [0, 15], [0, 1])` at 30 fps                     | `gsap.to(target, { opacity: 1, duration: 0.5, ease: "none" })`                                           |
 
 The scene crossfading is a HyperFrames idiom, not a Remotion one: at scene boundaries

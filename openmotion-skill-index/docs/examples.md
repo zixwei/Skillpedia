@@ -19,9 +19,8 @@ These are reference-led creative inputs, not new runtime tools, automatic platfo
 
 **Three minutes of footage. One sharp story.**
 
-[Watch reference: Ali Abdaal · 5 tools I use every day](../library/skills/openmotion-presenter-story/assets/ali-abdaal-workflow-reference.mp4)
+Watch reference: Ali Abdaal · 5 tools I use every day
 
-![AI talking-head edits](readme/examples/talking-head.jpg)
 
 - **Input:** Your recording + transcript / timecodes
 - **Creative focus:** A clear hook, tighter speech, captions and well-timed B-roll.
@@ -47,9 +46,8 @@ approval.
 
 **Scattered clips become a 100-day story.**
 
-[100 days with stickers and photo cards · Hyperframes catalog](https://www.instagram.com/reel/Dd6vHlQgpok/) · [▶ Full reference](readme/media/hundred-days-story-reference.mp4)
+[100 days with stickers and photo cards · Hyperframes catalog](https://www.instagram.com/reel/Dd6vHlQgpok/) · ▶ Full reference
 
-![AI recuts & revisions](readme/examples/story-recut.jpg)
 
 - **Input:** Your clips, photos, voice-over and story outline
 - **Creative focus:** A personal montage with photo cutouts, chapter beats and a new pace.
@@ -74,9 +72,8 @@ by changing the sequence and holds, not just speeding everything up.
 
 **Make the feature the hero.**
 
-[Stripe Treasury · 00:21.50–00:26.50](https://x.com/stripe/status/2049621560743608481) · [Editable Coast study](../examples/brand-studies/stripe/index.html)
+[Stripe Treasury · 00:21.50–00:26.50](https://x.com/stripe/status/2049621560743608481) · Editable Coast study
 
-![Product launches & demos](../examples/brand-studies/stripe/coast.jpg)
 
 - **Input:** Product screens + feature brief + Brandkit
 - **Creative focus:** A feature reveal, a focused UI demonstration and a memorable finish.
@@ -100,9 +97,8 @@ Deliver editable scenes and a reviewed MP4.
 
 **Remix the rhythm. Make it yours.**
 
-[Watch reference: Lovable: Aesthetics Update · @lovable_dev](readme/media/jake-lovable-reference.mp4)
+Watch reference: Lovable: Aesthetics Update · @lovable_dev
 
-![Viral video recreation](readme/examples/viral-remix.jpg)
 
 - **Input:** A reference + your copy, visuals and brand
 - **Creative focus:** A new editable cut built around the hook, typography and visual rhythm.
@@ -127,9 +123,8 @@ with the agreed shot list before exporting.
 
 **One workflow. Three clear steps.**
 
-[Watch reference: Authorize Once, Everyone Connected](readme/media/remix-authorize-once-reference.mp4)
+Watch reference: Authorize Once, Everyone Connected
 
-![Explainers & tutorials](readme/examples/explainer.jpg)
 
 - **Input:** Your workflow + script + accurate UI captures
 - **Creative focus:** A guided sequence with one idea per scene and purposeful callouts.
@@ -154,9 +149,8 @@ Deliver an editable project for review before MP4 export.
 
 **Give every number a point.**
 
-[Animated comparison bars · @Vintage_god](https://x.com/Vintage_god/status/2106817967967056165) · [▶ Full reference](readme/media/M1128-clip.mp4)
+[Animated comparison bars · @Vintage_god](https://x.com/Vintage_god/status/2106817967967056165) · ▶ Full reference
 
-![Data stories & charts](readme/examples/data-story.jpg)
 
 - **Input:** Your data, units, source and conclusion
 - **Creative focus:** A legible chart reveal with animated values and one clear comparison.
@@ -182,9 +176,8 @@ after review.
 
 **Give your track a visual identity.**
 
-[Lyria 3 visual sequence · @GoogleAI](https://x.com/GoogleAI/status/2024154215182926027) · [▶ Full reference](readme/media/M1139-clip.mp4)
+[Lyria 3 visual sequence · @GoogleAI](https://x.com/GoogleAI/status/2024154215182926027) · ▶ Full reference
 
-![Music & art visuals](readme/examples/music-visual.jpg)
 
 - **Input:** Your audio + mood + beat markers / cue points
 - **Creative focus:** Layered color, kinetic type and a visual sequence timed to your track.
@@ -207,4 +200,4 @@ motion parameters editable. Review with sound, then export MP4.
 
 Preview and export checks do not establish audience understanding, reach or human visual acceptance. Verify content accuracy, pacing against the brief, editability and actual file playback before recording the result of a new production. Third-party brands, people and business metrics in the references are not OpenMotion product claims.
 
-The [original catalog](../web/catalog/hyperframes.json) retains each entry. The [excerpt manifest](readme/examples/manifest.json) records exact sources, time ranges and file hashes. Attribution follows the catalog; the two entries labeled Hyperframes catalog identify the collection, without inferring the original author.
+The original catalog retains each entry. The excerpt manifest records exact sources, time ranges and file hashes. Attribution follows the catalog; the two entries labeled Hyperframes catalog identify the collection, without inferring the original author.

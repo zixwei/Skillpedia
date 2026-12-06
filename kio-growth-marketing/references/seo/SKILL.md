@@ -52,7 +52,7 @@ export CLAUDE_PLUGIN_ROOT="<kio-growth-marketing install dir>/references/seo"   
 
 Requires Python 3.11–3.14. Until setup is done you can still run tool-free analysis (reading HTML, judging content) and must say which findings were not verified with tools. Without Chromium, rendered-page features (screenshots, visual analysis) are skipped.
 
-All tools live in [`scripts/`](scripts/):
+All tools live in `scripts/`:
 - **Core Web Vitals**: `pagespeed_check.py`, `crux_history.py`, `lcp_subparts.py`
 - **Google Search Console**: `gsc_inspect.py`, `gsc_query.py`, `google_report.py`
 - **Schema & Validation**: `schema_generate.py`, `schema_ecommerce_validate.py`

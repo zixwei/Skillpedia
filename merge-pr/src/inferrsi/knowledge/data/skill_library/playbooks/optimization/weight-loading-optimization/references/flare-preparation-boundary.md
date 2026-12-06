@@ -69,7 +69,7 @@ qualification follows from these contracts. Its GDS transport remains deferred;
 preparation serialization is unrelated to a claim of direct-storage execution.
 
 The selected repository files are under the root Apache-2.0
-[license retained by the Flare owner](../../../../systems/engines/flare-local-inference/audit-flare-session-lifecycle/LICENSE).
+license retained by the Flare owner.
 This notice covers source attribution, not a grant over model weights,
 tokenizer/assets or separate dependencies. Their own licenses and access
 conditions remain separate; none was imported or independently cleared here.

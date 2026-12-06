@@ -1,6 +1,5 @@
 # Sunlit Architectural Fashion Editorial
 
-![Sunlit Architectural Fashion Editorial preview](../../styles/sunlit-architectural-fashion-editorial/preview-16x9.jpg)
 
 A polished outdoor high-fashion editorial photography style built from low-angle architectural framing, hard Mediterranean daylight, warm stone neutrals, elongated model silhouettes, restrained luxury styling, and fine graphic lines from wires, railings, shadows, or facade geometry. It recreates the premium fashion-campaign feeling without copying the original models, wardrobe, plaza, prop placement, or poses.
 

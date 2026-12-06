@@ -27,7 +27,7 @@ fastboot -s <serial> reboot
 
 ## Verify a Xiaomi fastboot ROM
 
-[`check-rom.py`](../../scripts/check-rom.py) runs all of these checks on the archive or the unpacked folder:
+`check-rom.py` runs all of these checks on the archive or the unpacked folder:
 
 ```sh
 scripts/check-rom.py excalibur_in_global_images_….tgz --device excalibur --anti 1

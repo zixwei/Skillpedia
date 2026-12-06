@@ -2,7 +2,7 @@
 
 [中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português](README.pt-BR.md)
 
-[![One Skill saves 30 minutes of layout work — a complete tutorial on building a Skill that actually works](assets/post-cover.jpg)](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
+[One Skill saves 30 minutes of layout work — a complete tutorial on building a Skill that actually works](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
 
 **Companion tutorial**: [A complete tutorial on building a Skill that actually works — taking WeChat article layout apart](https://x.com/MinLiBuilds/status/2055980925452968351?s=20) · [@MinLiBuilds](https://x.com/MinLiBuilds)
 
@@ -65,7 +65,7 @@ The skill outputs only this one style — a deliberate constraint, so Claude doe
 | Paragraph containing the keywords "结论 / 重点" (conclusion / key point) | `callout-key` (key-point card) |
 | ` ``` ` code block | `code` (line numbers + dark theme) |
 | Numbered list of 1-3 steps | `steps` (three-column cards) |
-| `![alt](url)` | `figure` (placeholder, re-upload by hand) |
+|  | `figure` (placeholder, re-upload by hand) |
 | `- [x]` task list | `checklist` (two-column checkboxes) |
 | "## 总结" (Summary) at the end | `summary` |
 | Follow prompt at the end | `cta-follow` (CTA on black) |

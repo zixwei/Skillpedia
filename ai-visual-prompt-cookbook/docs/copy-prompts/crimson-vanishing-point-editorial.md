@@ -1,6 +1,5 @@
 # Crimson Vanishing Point Editorial
 
-![Crimson Vanishing Point Editorial preview](../../styles/crimson-vanishing-point-editorial/preview-16x9.jpg)
 
 A high-pressure editorial-poster system that turns a monochrome, ultra-wide one-point-perspective public interior into a typographic corridor. A lone central figure moves away from the viewer as enormous scarlet letters become receding floor, wall, and ceiling planes, while blurred peripheral bodies and faint technical text create urgency without clutter.
 

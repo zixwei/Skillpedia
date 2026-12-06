@@ -1155,7 +1155,7 @@ now **unwaivable**: a waiver accepts objections a reviewer raised, it cannot man
 review that never happened. Waiving a genuine objection still works. Same round: inline
 `style` joined `DROP_ATTRS` (a `background-image:url(https://…)` beacons the reviewer's IP on
 open with no script involved, breaking the stated no-network property — and the `<style>` tag
-was already dropped, so keeping the attribute was inconsistent too); Markdown `![alt](url)`
+was already dropped, so keeping the attribute was inconsistent too); Markdown
 now renders a real scheme-checked `<img>` instead of leaking a stray `!` before a link (which
 also made `_safe_href(image=True)` dead code on that path); an unterminated `<script>` now
 emits a diagnostic instead of silently truncating the body; and raw-HTML `target="_blank"`

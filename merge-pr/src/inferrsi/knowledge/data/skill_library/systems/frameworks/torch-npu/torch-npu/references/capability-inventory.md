@@ -2,7 +2,7 @@
 
 This is a complete tracked-tree discovery pass with bounded substantive
 readsets, not a claim that every file was read. The exact source and read spans
-are in the [source manifest](source-manifest.json). Every tracked file and every
+are in the source manifest. Every tracked file and every
 directory, including deeper levels, was classified in the external construction
 inventory; this runtime index exposes each top-two-level directory and its owner.
 Counts include descendant Git entries and are not additive across ancestor rows.

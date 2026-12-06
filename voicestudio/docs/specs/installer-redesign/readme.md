@@ -10,7 +10,6 @@ for landed changes and current overlap. Historical probes remain pinned to their
 - Current behavior: [runtime](../../electron-runtime.md), [model downloads](../../downloading-models.md),
   [repair](../../electron-repair.md), [uninstall](../../install/uninstall.md)
 
-![Illustrative plan, progress and recovery screens; not implemented UI](../../assets/installer-redesign.svg)
 
 ## Scope and existing behavior to preserve
 

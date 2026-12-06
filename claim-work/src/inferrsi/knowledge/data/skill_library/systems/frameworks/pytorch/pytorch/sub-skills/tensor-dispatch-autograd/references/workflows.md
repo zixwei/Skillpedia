@@ -23,7 +23,7 @@ contract mismatch and a tiny eager reproduction.
    ownership before mutation. Keep autograd-tracked computation in torch or
    provide an explicit custom derivative; foreign code is not automatically AD.
 
-The bundled [tensor diagnostic](../scripts/tensor_contracts.py) exercises a tiny
+The bundled tensor diagnostic exercises a tiny
 view mutation, reverse-mode derivative and coalesced sparse COO duplicate. Run
 `python <SUBSKILL_DIR>/scripts/tensor_contracts.py`; it uses CPU only and is a
 bounded control, not validation of every tensor layout/operator.
@@ -102,7 +102,7 @@ Private/experimental interfaces and every operator combination remain a named
 long-tail qualification requirement, not blanket support from a tensor import.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`docs/source/notes/autograd.md`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/docs/source/notes/autograd.md)
 - [`aten/src/ATen/core/dispatch/Dispatcher.h`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/aten/src/ATen/core/dispatch/Dispatcher.h)

@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | **Bahasa Indonesia** | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-Templat kreasi adalah folder di bawah [`template/<modul>/<id>/<versi>/`](../../../template/) dengan `template.json` dan aset lokalnya. Templat menggerakkan pemilih visual untuk generasi gambar, generasi video, dan generasi sampul — pengguna memulai dari preset Anda, bukan prompt kosong. Panduan ini menjelaskan cara menambahkannya.
+Templat kreasi adalah folder di bawah `template/<modul>/<id>/<versi>/` dengan `template.json` dan aset lokalnya. Templat menggerakkan pemilih visual untuk generasi gambar, generasi video, dan generasi sampul — pengguna memulai dari preset Anda, bukan prompt kosong. Panduan ini menjelaskan cara menambahkannya.
 
 ---
 

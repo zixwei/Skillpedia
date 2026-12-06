@@ -1,6 +1,5 @@
 # Red Yellow Grunge Skate Cover Style
 
-![Red Yellow Grunge Skate Cover Style preview](../../styles/red-yellow-grunge-skate-cover-style/preview-16x9.jpg)
 
 A raw underground action-culture magazine cover style with oversized warped red-and-yellow headline type, flash-lit photographic cutouts, dark tilted street or venue backgrounds, dense boxed callouts, and coarse analog print degradation.
 

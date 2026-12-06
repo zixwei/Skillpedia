@@ -47,7 +47,7 @@ does not qualify native transfers, model outputs, memory pressure or speed.
    `kv_cache_memory_bytes` budgets cache alone, with the host pool additional.
    A user-set host pool is not silently reduced like an automatic pool.
 5. For dense uniform arithmetic only, use
-   [screen_pool_budget.py](scripts/screen_pool_budget.py) and its
+   screen_pool_budget.py and its
    [input/output contract](references/helper-contract.md). It runs with Python
    standard library, reads at most 1 MiB and performs no native imports,
    allocation probe, service launch or file mutation:

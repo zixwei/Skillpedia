@@ -1,6 +1,6 @@
 # B9 · Whiteboard Animation — mandatory acceptance
 
-Use with [production](b9-live-sketch.md), the [reference index](../assets/b9/reference-index.json) and [review template](b9-live-sketch-review-template.json). V29 is the user-approved complete 16:9 baseline; V30 is the user-approved complete 9:16 baseline. Compare drawing processes as well as finished compositions. New-script subject matter, coordinates and absolute times are not copied from the samples.
+Use with [production](b9-live-sketch.md), the reference index and review template. V29 is the user-approved complete 16:9 baseline; V30 is the user-approved complete 9:16 baseline. Compare drawing processes as well as finished compositions. New-script subject matter, coordinates and absolute times are not copied from the samples.
 
 ## Six gates; no average score
 
@@ -67,4 +67,4 @@ Use the actual requested ratio and output path. New records start unchecked. The
 
 ## Separate publication readiness
 
-The [sample acceptance record](../assets/b9/release-readiness.json) identifies the three approved reference files by SHA-256. Apply the native and shared review requirements above to each newly rendered film.
+The sample acceptance record identifies the three approved reference files by SHA-256. Apply the native and shared review requirements above to each newly rendered film.

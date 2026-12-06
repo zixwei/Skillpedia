@@ -1,6 +1,6 @@
 # Adapt Presenter Tech
 
-Read the package's `motion.json`, `guide.json` and `CREATION.md` after extraction. Use its actual scene catalog and parameter schema; keep source, working instance and final exports separate. The pinned source identity and package checksum are in [source.json](source.json).
+Read the package's `motion.json`, `guide.json` and `CREATION.md` after extraction. Use its actual scene catalog and parameter schema; keep source, working instance and final exports separate. The pinned source identity and package checksum are in source.json.
 
 ## Pick a story and supply its materials
 

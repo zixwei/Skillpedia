@@ -15,7 +15,6 @@ description: 材质质感增强与纹理重建。糊掉的图 + 高清商品图 
 
 | 输入：原图（待增强） | 输入：高清商品图（真实面料） |
 | --- | --- |
-| <img src="../../docs/material-enhancement/source-image.jpg" width="240"> | <img src="../../docs/material-enhancement/hires-product.jpg" width="240"> |
 | `source-image.jpg` — 军绿麻花毛衣上身图，1024×1536 | `hires-product.jpg` — 同款毛衣高清平铺图，800×800 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/material-enhancement/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1536，60 credits。麻花辫的立体起伏、菱形提花的凹凸、羊毛的绒毛感与褶皱处的暗部层次被重建；模特五官、发型、手部、姿势、棕色长裤、灰墙背景与整体色调保持不变，毛衣轮廓与军绿色未偏移。
 

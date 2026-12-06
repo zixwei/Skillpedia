@@ -63,7 +63,7 @@ into context.
 | [references/case-data-material-planner/SKILL.md](references/case-data-material-planner/SKILL.md) | the request is a case-material job (see the next section) |
 | [references/workflow.md](references/workflow.md) | you need the full command syntax, experience-report payloads, or the FAQ for steps 1–4 |
 | [references/adapters.md](references/adapters.md) | wiring an enterprise platform, or an adapter behaves unexpectedly |
-| [references/script-template.ts](references/script-template.ts) | writing a step-4 construction script |
+| references/script-template.ts | writing a step-4 construction script |
 | [slot-scaffolder/SKILL.md](slot-scaffolder/SKILL.md) | building a reusable domain pack from OpenAPI |
 | [slots/SLOT_SPEC.md](slots/SLOT_SPEC.md) | authoring or reviewing a slot contract by hand |
 | `README.md` / `README.zh-CN.md`, [HOW_IT_WORKS.md](HOW_IT_WORKS.md), [INSTALL.md](INSTALL.md), [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md) (and `.zh-CN.md`) | human-facing: install, operations, method, and known gaps. Not needed by the agent |
@@ -343,7 +343,7 @@ If the workspace has no API source at all (no OpenAPI files, no `planId`, no `se
 
 ## Step 4 — Write and run a construction script
 
-Write `./testdata/<name>.ts` from [references/script-template.ts](references/script-template.ts), then run it.
+Write `./testdata/<name>.ts` from references/script-template.ts, then run it.
 
 Required shape: shebang + docstring, top-level constants, `main(params) -> {success, data, error}`, CLI entry via `import.meta.url`.
 Use adapter helpers only: `callHttp`, `callSql`, `getConfig`, `callFeatureFlag`.

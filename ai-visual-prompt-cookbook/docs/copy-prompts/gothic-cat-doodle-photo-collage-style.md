@@ -1,6 +1,5 @@
 # Gothic Cat Doodle Photo Collage Style
 
-![Gothic Cat Doodle Photo Collage Style preview](../../styles/gothic-cat-doodle-photo-collage-style/preview-16x9.jpg)
 
 A playful photo-illustration collage style combining dramatic real architectural photography with oversized flat cartoon creature overlays, bubbly hand-drawn headline lettering, and loose marker doodles.
 

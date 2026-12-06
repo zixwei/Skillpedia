@@ -1,6 +1,5 @@
 # One Manim explainer in Codex, Claude Code and OpenCode
 
-![The finished diagram from each run: Codex's list of project phases, Claude Code's flow chart of a video job, OpenCode's row of job stages](comparison.jpg)
 
 Left to right: Codex, Claude Code, OpenCode. Watch them:
 [Codex](https://demos.digitalsamba.com/video/agent-manim-codex.mp4),

@@ -1,6 +1,6 @@
 # postmarketOS on an unsupported variant
 
-How to install postmarketOS on a phone whose family is supported but whose exact variant isn't: build the image with pmbootstrap, make the bootloader pick the closest device tree, and flash. The Redmi Note 9 Pro Max ([`phones/xiaomi-excalibur`](../../../../phones/xiaomi-excalibur/)) is the example throughout. Read [Assess your phone](assess-your-phone.md) first, and [Safe flashing](safe-flashing.md) before you flash.
+How to install postmarketOS on a phone whose family is supported but whose exact variant isn't: build the image with pmbootstrap, make the bootloader pick the closest device tree, and flash. The Redmi Note 9 Pro Max (`phones/xiaomi-excalibur`) is the example throughout. Read [Assess your phone](assess-your-phone.md) first, and [Safe flashing](safe-flashing.md) before you flash.
 
 This is not a beginner path. Expect to reason about the boot chain rather than follow steps blindly.
 
@@ -23,7 +23,7 @@ The `pmbootstrap` on PyPI is from 2023 and too old for current pmaports. Clone i
 
 A few settings that `pmbootstrap init` would normally write need to be in place, plus a patch for the small boot partition.
 
-**The small-boot-partition patch.** On this family the kernel boot image goes into `cache`, which is 384 MiB: smaller than pmbootstrap insists on. Patch `pmb/install/_install.py`, function `sanity_check_boot_size()`, so that with `PMB_ALLOW_SMALL_BOOT=1` a `boot_size` below 512 is allowed ([`pmbootstrap-small-boot.patch`](../../scripts/pmbootstrap-small-boot.patch)). Then set `boot_size = 256` (`pmbootstrap config boot_size 256`).
+**The small-boot-partition patch.** On this family the kernel boot image goes into `cache`, which is 384 MiB: smaller than pmbootstrap insists on. Patch `pmb/install/_install.py`, function `sanity_check_boot_size()`, so that with `PMB_ALLOW_SMALL_BOOT=1` a `boot_size` below 512 is allowed (`pmbootstrap-small-boot.patch`). Then set `boot_size = 256` (`pmbootstrap config boot_size 256`).
 
 **The config file** `~/.config/pmbootstrap_v3.cfg` holds:
 
@@ -90,7 +90,7 @@ Make the phone match the `joyeuse` tree:
 
 Same length is required because you are overwriting bytes in place, not rebuilding the structure. With the patch, this phone matches `sm7125-xiaomi-joyeuse-huaxing`, and the Note 9S still matches `curtana` because its `hwname=curtana` string is untouched.
 
-[`uboot-match-patch.py`](../../scripts/uboot-match-patch.py) does the whole thing: it finds the placeholder, lists the match rules, patches the strings, and simulates the match before and after:
+`uboot-match-patch.py` does the whole thing: it finds the placeholder, lists the match rules, patches the strings, and simulates the match before and after:
 
 ```sh
 scripts/uboot-match-patch.py u-boot-sm7125.img --from joyeuse --to excalib \

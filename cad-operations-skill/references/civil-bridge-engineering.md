@@ -38,33 +38,33 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="../assets/showcase/bridge-03-elevation-2d.png" alt="图03 桥型总体布置立面图" width="100%"/><br/>
+      <br/>
       <sub><b>图 03 · 桥型总体布置图（1:400 立面）</b></sub>
     </td>
     <td width="50%" align="center">
-      <img src="../assets/showcase/bridge-05-cross-section-2d.png" alt="图05 主梁标准横断面及桥面铺装构造图" width="100%"/><br/>
+      <br/>
       <sub><b>图 05 · 主梁标准横断面及 2% 双向横坡铺装构造图</b></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <img src="../assets/showcase/bridge-09-tendon-coords-2d.png" alt="图09 预应力钢束束心坐标及定位钢筋图" width="100%"/><br/>
+      <br/>
       <sub><b>图 09 · 三维钢束束心坐标及 <code>DW1</code> 定位钢筋网</b></sub>
     </td>
     <td width="50%" align="center">
-      <img src="../assets/showcase/bridge-15-pier-general-2d.png" alt="图15 双柱式桥墩一般构造图" width="100%"/><br/>
+      <br/>
       <sub><b>图 15 · 双柱式桥墩一般构造及 <code>480+40+480=1000 mm</code> 支承尺寸链</b></sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="../assets/showcase/bridge-calc-figures-grid.png" alt="300 DPI 计算插图四宫格" width="98%"/><br/>
+  <br/>
   <sub><b>说明书与答辩 PPT 专用 300 DPI 计算插图</b>（三方案比选、弯矩/剪力包络、钢束线形与预应力损失、墩台分层桩基对比）</sub>
 </p>
 
 <p align="center">
-  <img src="../assets/showcase/bridge-web-studio-ui.png" alt="Web Studio 土木桥梁工作台与圈哪改哪 UI" width="98%"/><br/>
+  <br/>
   <sub><b>Web Studio <code>5. 🌉 土木桥梁</code> 交互工作台</b> — 支持全桥 ULS/SLS 实时验算、钢筋编号 6 维溯源查询、图层面板显隐与蓝色虚线框“圈哪改哪”局部精改</sub>
 </p>
 

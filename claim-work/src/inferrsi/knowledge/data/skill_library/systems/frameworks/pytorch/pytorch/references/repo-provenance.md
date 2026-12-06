@@ -17,7 +17,7 @@
   multi-device/multi-node, ONNX consumer and mobile/AOTI deployment are not_run.
 - Knowledge state: source-derived candidate. Empirical efficacy: not_run.
 
-The [readset](source-readset.json) records exact inspected spans, immutable Git
+The readset records exact inspected spans, immutable Git
 blob OIDs/SHA-256 values and inspected checkout SHA-256 values separately.
 CRLF checkout bytes are not represented as upstream blob hashes. Normalized
 line comparison establishes each inspected checkout file matches the pinned

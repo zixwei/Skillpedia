@@ -1,6 +1,5 @@
 # Scarlet Court Photo Type Poster
 
-![Scarlet Court Photo Type Poster preview](../../styles/scarlet-court-photo-type-poster-style/preview-16x9.jpg)
 
 A saturated action-ad poster style built from a flat scarlet field, a hard-edged blue photographic sports panel, one cutout subject crossing between those zones, oversized warm-cream display typography, vertical side microcopy, and gritty printed-poster texture.
 

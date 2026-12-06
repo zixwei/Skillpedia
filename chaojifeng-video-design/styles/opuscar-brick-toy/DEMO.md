@@ -2,7 +2,7 @@
 
 One example among many. Don't reuse its story, arc, shots, props or timings.
 
-Demo: *Rocket from Spare Parts* (54 s) · `brick-toy.mp4` · source in [`demo/`](demo/) · asset credits [`demo/CREDITS`](demo/CREDITS)
+Demo: *Rocket from Spare Parts* (54 s) · `brick-toy.mp4` · source in [`demo/`](demo/) · asset credits `demo/CREDITS`
 
 ## Story & structure
 

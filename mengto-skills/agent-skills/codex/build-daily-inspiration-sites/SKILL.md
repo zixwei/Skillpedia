@@ -61,7 +61,7 @@ Each brief must include:
 
 - the exact manifest item title and creator
 - absolute paths to `manifest.json` and `content.md`
-- exactly one inline local-image attachment using the item's absolute `fullPageImage` path in non-fenced Markdown image syntax: `![Full-page reference — <REFERENCE_TITLE>](<ABSOLUTE_FULL_PAGE_IMAGE_PATH>)`
+- exactly one inline local-image attachment using the item's absolute `fullPageImage` path in non-fenced Markdown image syntax:
 - the new brand name, category, audience, offer, and conversion goal
 - an explicit originality boundary and exhaustive replacement list
 - the requirement to use `sites:sites-building` and `sites:sites-hosting`

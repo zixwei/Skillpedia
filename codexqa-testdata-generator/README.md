@@ -134,4 +134,4 @@ Put existing IDs in the request. If no enterprise gateway is configured, have th
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0. See LICENSE.

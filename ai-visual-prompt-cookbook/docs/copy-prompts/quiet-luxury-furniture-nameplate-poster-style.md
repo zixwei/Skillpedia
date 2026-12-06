@@ -1,6 +1,5 @@
 # Quiet Luxury Furniture Nameplate Poster Style
 
-![Quiet Luxury Furniture Nameplate Poster Style preview](../../styles/quiet-luxury-furniture-nameplate-poster-style/preview-16x9.jpg)
 
 A premium furniture editorial poster system with a warm off-white studio field, oversized deep forest-green display typography behind one realistic hero furniture object, sparse catalog microcopy, thin rules, outlined catalog chips, and a dark green rounded bottom information bar.
 

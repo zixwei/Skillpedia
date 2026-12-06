@@ -1,6 +1,5 @@
 # Amber Orbit Editorial
 
-![Amber Orbit Editorial preview](../../styles/amber-orbit-editorial/preview-16x9.jpg)
 
 Intimate warm macro photography, grazing amber light, ivory serif typography and fine overlapping orbital lines turn tactile details into quiet editorial stories about attention, making and time.
 

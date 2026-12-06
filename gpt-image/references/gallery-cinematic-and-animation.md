@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/cinematic-animation/pixar-kitchen.png`
 
-  <img src="../../../docs/cinematic-animation/pixar-kitchen.png" alt="pixar kitchen" width="420"/>
 - Metadata: Cinematic & Animation · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -25,7 +24,6 @@ Art direction: full-CG Pixar aesthetic — subsurface scattering on ears and whi
 
 - Image: `docs/cinematic-animation/noir-detective.png`
 
-  <img src="../../../docs/cinematic-animation/noir-detective.png" alt="noir detective" width="420"/>
 - Metadata: Cinematic & Animation · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -40,7 +38,6 @@ Lighting: classic chiaroscuro — single hard key light above right, venetian-bl
 
 - Image: `docs/cinematic-animation/storyboard.png`
 
-  <img src="../../../docs/cinematic-animation/storyboard.png" alt="storyboard" width="420"/>
 - Metadata: Cinematic & Animation · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -62,7 +59,6 @@ Art direction: classic animation-school storyboard — pencil line-work, grey ma
 
 - Image: `docs/cinematic-animation/ghibli-cottage.png`
 
-  <img src="../../../docs/cinematic-animation/ghibli-cottage.png" alt="ghibli cottage" width="420"/>
 - Metadata: Cinematic & Animation · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -75,7 +71,6 @@ Art direction: classic Miyazaki / Studio Ghibli watercolor-gouache style. Soft p
 
 - Image: `docs/cinematic-animation/vhs-grocery-chaos.png`
 
-  <img src="../../../docs/cinematic-animation/vhs-grocery-chaos.png" alt="vhs grocery chaos" width="420"/>
 - Metadata: Cinematic & Animation · `landscape` · `1536x1024` · Author: Unknown · Source: [Reddit](https://www.reddit.com/r/ChatGPT/comments/1jk0p3v/tried_to_push_the_new_image_model_with_an/)
 
 ```text

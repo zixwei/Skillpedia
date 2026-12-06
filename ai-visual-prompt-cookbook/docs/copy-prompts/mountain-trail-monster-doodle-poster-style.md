@@ -1,6 +1,5 @@
 # Mountain Trail Monster Doodle Poster Style
 
-![Mountain Trail Monster Doodle Poster Style preview](../../styles/mountain-trail-monster-doodle-poster-style/preview-16x9.jpg)
 
 A candid outdoor hiking photograph remixed with a flat hand-drawn monster companion, oversized Spanish comic lettering, and loose sketch annotations, creating a playful adventure-poster collage.
 

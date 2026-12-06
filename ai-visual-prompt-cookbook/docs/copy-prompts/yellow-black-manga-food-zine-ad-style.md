@@ -1,6 +1,5 @@
 # Yellow Black Manga Food Zine Ad Style
 
-![Yellow Black Manga Food Zine Ad Style preview](../../styles/yellow-black-manga-food-zine-ad-style/preview-16x9.jpg)
 
 A dense Japanese-manga-inspired food and product zine advertisement style with black ink linework, yellow advertising blocks, cream paper fields, dramatic cropped character panels, glossy illustrated hero objects, giant warped display typography, small Chinese editorial copy, and rough print texture.
 

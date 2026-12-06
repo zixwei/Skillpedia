@@ -12,7 +12,7 @@ OpenCreator への貢献を検討していただきありがとうございま�
 |---|---|---|---|
 | バグ修正やワークフロー改善 | コード | `apps/web/`、`apps/daemon/` | テスト付きの焦点を絞った PR 1 件 |
 | 再利用可能なエージェントワークフローの追加 | **Skill** | [`skills/<your-skill>/`](../../skills/) | `SKILL.md` と任意の references を含む 1 フォルダ → [ガイド](./contributing/skills-contributing.md) |
-| 再利用可能な画像・動画・カバープリセットの追加 | **作成テンプレート** | [`template/<module>/<id>/<version>/`](../../template/) | `template.json` とアセットを含む 1 フォルダ → [ガイド](./contributing/templates-contributing.md) |
+| 再利用可能な画像・動画・カバープリセットの追加 | **作成テンプレート** | `template/<module>/<id>/<version>/` | `template.json` とアセットを含む 1 フォルダ → [ガイド](./contributing/templates-contributing.md) |
 | イラスト、アイコン、UI デザインの提供 | デザインアセット | 合意したアセット配置場所 | プレビュー、ソースファイル、ライセンスを含む PR 1 件 |
 | AI またはメディアサービスの接続 | **サービス連携** | 該当する Web または Daemon モジュール | エラーハンドリング、認証情報の安全性、テストを含む PR 1 件 |
 | ドキュメントや翻訳の改善 | ドキュメント | `README.md`、`docs/`、`docs/<locale>/README.md` | PR 1 件 |

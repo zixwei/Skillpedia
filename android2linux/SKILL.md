@@ -11,8 +11,8 @@ Where things are, relative to this file (the skill is installed as a link into a
 
 - [`references/guides/`](references/guides/): the method, step by step, for any phone. Read the relevant guide before acting; don't work from memory.
 - [`references/gotchas.md`](references/gotchas.md): pitfalls, one line each. Skim it before any step.
-- [`../../phones/`](../../phones/): one folder per phone already done (by codename), with what works and the fixes that phone needs. Check it first.
-- [`../../apps/`](../../apps/): web apps reworked for phone screens, their installer, and the tools to build more.
+- `../../phones/`: one folder per phone already done (by codename), with what works and the fixes that phone needs. Check it first.
+- `../../apps/`: web apps reworked for phone screens, their installer, and the tools to build more.
 - [`scripts/`](scripts/README.md): tools for the common steps. Read a script before running it, and tell the user what it will do.
 
 ## How to pair
@@ -29,7 +29,7 @@ Where things are, relative to this file (the skill is installed as a link into a
 ## The path
 
 1. **Identify the phone**: codename, SoC and variant, not the marketing name. Two phones with almost the same name can be unrelated inside. → [assess-your-phone.md](references/guides/assess-your-phone.md)
-2. **Find out what exists** for that codename: a folder in [`phones/`](../../phones/), then postmarketOS, Ubuntu Touch, Droidian and others; how mature; which hardware works. If nothing exists, say so plainly and offer what does work (a Linux VM on the phone, Termux, another phone). → [assess-your-phone.md](references/guides/assess-your-phone.md)
+2. **Find out what exists** for that codename: a folder in `phones/`, then postmarketOS, Ubuntu Touch, Droidian and others; how mature; which hardware works. If nothing exists, say so plainly and offer what does work (a Linux VM on the phone, Termux, another phone). → [assess-your-phone.md](references/guides/assess-your-phone.md)
 3. **Unlock the bootloader** with the vendor's process. → [xiaomi-unlock-from-linux.md](references/guides/xiaomi-unlock-from-linux.md)
 4. **Prepare the base** the chosen OS needs (for Halium ports, a specific Android version underneath), verifying every image and the anti-rollback index first. → [safe-flashing.md](references/guides/safe-flashing.md)
 5. **Install.** → [ubuntu-touch.md](references/guides/ubuntu-touch.md), [postmarketos-unsupported-variant.md](references/guides/postmarketos-unsupported-variant.md)

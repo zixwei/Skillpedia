@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | **Русский** | [العربية](../../ar/contributing/templates-contributing.md)
 
-Шаблон создания — это папка внутри [`template/<модуль>/<id>/<версия>/`](../../../template/) с файлом `template.json` и локальными ресурсами. Шаблоны питают визуальные селекторы генерации изображений, видео и обложек — пользователи начинают с вашего пресета, а не с пустого промпта. Это руководство объясняет, как добавить шаблон.
+Шаблон создания — это папка внутри `template/<модуль>/<id>/<версия>/` с файлом `template.json` и локальными ресурсами. Шаблоны питают визуальные селекторы генерации изображений, видео и обложек — пользователи начинают с вашего пресета, а не с пустого промпта. Это руководство объясняет, как добавить шаблон.
 
 ---
 

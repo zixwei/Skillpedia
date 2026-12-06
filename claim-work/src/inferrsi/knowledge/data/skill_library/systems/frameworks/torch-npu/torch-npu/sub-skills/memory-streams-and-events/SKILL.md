@@ -59,7 +59,7 @@ bounded discriminating check.
 1. Identify producer, consumer and completion boundaries.
 2. Establish stream ordering and allocation lifetime separately.
 3. Classify live, active, reserved and host-pinned memory independently.
-4. Run [the bundled stream case](../../scripts/runtime_smoke.py) with
+4. Run the bundled stream case with
    `--case streams --run` on the qualified NPU host.
 5. Route capture to [graphs](../graph-and-compile/SKILL.md) and communication
    ownership to [HCCL](../distributed-and-hccl/SKILL.md).

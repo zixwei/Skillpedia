@@ -80,7 +80,7 @@ provenance and must not be used to qualify a new run. The command in the frozen
 [follow-up plan](../plan/duplex-followup.md) describes that historical version.
 
 For a new functional check, use the maintained
-[revised probe](../../../tools/realtime_venus_lifecycle.py) from the InferRSI
+revised probe from the InferRSI
 repository root, with the same question WAV preparation described in the plan:
 
 ```bash

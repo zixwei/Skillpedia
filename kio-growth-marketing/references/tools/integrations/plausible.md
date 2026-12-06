@@ -8,7 +8,7 @@ Privacy-focused, open-source web analytics with a simple API for stats queries w
 |-------------|-----------|-------|
 | API | ✓ | Stats v2 Query, Sites Provisioning, Goals, Shared Links |
 | MCP | - | Not available |
-| CLI | ✓ | [plausible.js](../../../scripts/clis/plausible.js) |
+| CLI | ✓ | plausible.js |
 | SDK | - | REST API only |
 
 ## Authentication

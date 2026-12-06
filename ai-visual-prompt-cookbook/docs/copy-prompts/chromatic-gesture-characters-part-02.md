@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 2
 
-![Chromatic Gesture Characters — Part 2 preview](../../styles/chromatic-gesture-characters-part-02/preview-16x9.jpg)
 
 Part 2 of Chromatic Gesture Characters: the same exaggerated geometric figures, hot-pink clashes, airbrushed shadows and fine print grain, now built around bread baking, cycling, dog walking and photography.
 

@@ -1,6 +1,5 @@
 # Olive Scribble Sports Poster Style
 
-![Olive Scribble Sports Poster Style preview](../../styles/olive-scribble-sports-poster-style/preview-16x9.jpg)
 
 A kinetic flat editorial illustration style built from off-white paper, large olive-green poster blocks, oversized action figures, rough black ink contours, red marker motion arcs, yellow-green dry-brush swaths, sparse debris, and handmade screenprint texture.
 

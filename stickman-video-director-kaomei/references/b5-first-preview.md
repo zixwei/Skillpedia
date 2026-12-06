@@ -7,7 +7,7 @@ Use this route for an ordinary requested B5 preview, including a 10-second first
 Before composing this story:
 
 - Read the [latest approved filled Mei example](b5-mei-filled-example.md).
-- Watch its [exact approved relay film](../assets/b5/local-baselines/mei-event-relay/approved-sample.mp4), then read its [stage source and Mei rig](../examples/b5-mei-event-relay/README.md).
+- Watch its exact approved relay film, then read its [stage source and Mei rig](../examples/b5-mei-event-relay/README.md).
 - Read the [verified original Mei prompt](b5-mei-original-prompt.md) and use the [Mei scene template](b5-mei-scene-template.md).
 - Use [CrazyMei + Spider](b5-accepted-baselines.md) as the drawing/action quality standard in both 16:9 and 9:16; apply the [directing structure](b5-crazymei-directing-structure.md) and [motion contract](b5-left-stage-motion.md).
 

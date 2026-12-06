@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="Logoul REA: Reverse Engineer Anything" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@ să explice cum funcționează o funcționalitate, să arate dovezile și să co
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Agentul tău de programare îl întreabă pe REA ce face /usr/bin/true. REA îl deschide în Hopper, găsește punctul de intrare la 0x100000368 și arată cele două instrucțiuni: mov w0, #0x0 și ret. Programul raportează succes și se închide." width="1000" />
 
 <sub>REA deschide un program real în Hopper pentru un agent. Răspunsul vine împreună cu instrucțiunile din spatele lui.</sub>
 
@@ -79,21 +77,18 @@ rezultatul.
 
 ### Jocul cu dinozaurul: schimbă cât de repede merge
 
-<a href="https://rea.tools/ro/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Jocul cu dinozaurul reconstruit, în mijlocul unei sărituri, cu un cursor pentru viteză, lângă răspunsul agentului: viteza pornește de la 6 și crește cu 0,001 la fiecare actualizare, cât timp este sub 13." width="800" /></a>
 
 Găsește regula care face jocul să se accelereze, apoi reconstruiește-l cu un
 cursor pentru viteză. [Joacă jocul reconstruit](https://rea.tools/ro/examples/dino-lab/)
 
 ### Notion: urmărește o copiere de pe pagină până în clipboard
 
-<a href="https://rea.tools/ro/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Drumul acțiunii de copiere din Notion, de la pagină, prin preload și procesul principal, până la clipboardul Electron, legate prin canalul notion:clipboard:write." width="800" /></a>
 
 Urmărește pas cu pas cum copiază aplicația desktop Notion text și HTML, cu codul
 de la fiecare pas. [Citește studiul de caz](https://rea.tools/ro/showcase/notion/)
 
 ### Aegis: reconstruiește codurile de autentificare ale unei aplicații Android
 
-<a href="https://rea.tools/ro/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="O demonstrație care transformă o oră într-un interval de 30 de secunde și un cod de șase cifre, lângă răspunsul agentului: aplicația combină numărul intervalului cu cheia contului." width="800" /></a>
 
 Află cum creează aplicația de autentificare Aegis codurile de șase cifre, apoi
 reconstruiește calculul cu un ceas pe care îl poți muta.
@@ -101,7 +96,6 @@ reconstruiește calculul cu un ceas pe care îl poți muta.
 
 ### DX-Ball: recuperează panoramarea sunetului dintr-un joc
 
-<a href="https://rea.tools/ro/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="Calculul panoramării sunetului din DX-Ball, de la funcția de la 0x00406400 până la codul C întreținut, verificat față de 3.205 cazuri originale." width="800" /></a>
 
 Află cum poziția unei cărămizi decide din ce parte auzi lovitura și verifică
 codul C reconstruit față de original în 3.205 cazuri.
@@ -110,7 +104,6 @@ codul C reconstruit față de original în 3.205 cazuri.
 
 ### CTF: rezolvă un verificator de flag
 
-<a href="https://rea.tools/ro/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Una dintre măștile verificatorului de flag, care selectează o singură poziție, lângă răspunsul agentului: 26 de măști dau 26 de ecuații, iar rezolvarea lor dă flagul." width="800" /></a>
 
 Găsește verificările din provocarea cu pătrate mascate de la DownUnderCTF,
 transformă-le în ecuații și confirmă flagul cu programul original.
@@ -118,7 +111,6 @@ transformă-le în ecuații și confirmă flagul cu programul original.
 
 ### TH04: recuperează inelele de proiectile dintr-un joc DOS
 
-<a href="https://rea.tools/ro/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Două inele de câte 16 proiectile, unul fix și unul îndreptat spre jucător, la distanță de 16 unități de unghi unul de altul." width="800" /></a>
 
 Află cum distanțează jocul pentru PC-98 un inel de proiectile și cum îl îndreaptă
 spre jucător. [Citește studiul de caz](https://rea.tools/ro/showcase/th04/) ·
@@ -210,7 +202,6 @@ Mulțumim tuturor celor care folosesc REA, raportează erori, testează versiuni
 contribuie cu remedieri.
 
 <a href="https://rea.tools/ro/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Colaboratorii REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -235,7 +226,7 @@ să le examinezi.
 
 ## Licență
 
-[MIT](../../LICENSE)
+MIT
 
 Codul scris în cadrul REA este licențiat sub MIT. Materialele terților își păstrează
 propriile licențe și mențiuni privind drepturile de autor; consultă

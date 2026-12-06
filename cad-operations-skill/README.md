@@ -3,31 +3,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="CAD Operations Skill" src="assets/hero-light.svg" width="100%">
 </picture>
 
 <h3>Effortless, Zero-Hallucination 2D/3D CAD, Civil Bridge Suites &amp; Surgical Vector Revision for AI Agents</h3>
 
 <!-- Language Switcher Pills -->
 <p>
-  <a href="README.md"><img src="assets/badges/lang-en.svg" alt="English"></a>
-  <a href="README_ZH.md"><img src="assets/badges/lang-zh.svg" alt="简体中文"></a>
 </p>
 
 <!-- Primary Status & Capability Badges -->
 <p>
   <a href="https://github.com/XiaoGuai23/cad-operations-skill/actions/workflows/smoke-test.yml"><img src="https://github.com/XiaoGuai23/cad-operations-skill/actions/workflows/smoke-test.yml/badge.svg" alt="CI Tests"></a>
-  <a href="https://github.com/XiaoGuai23/cad-operations-skill/releases"><img src="assets/badges/release.svg" alt="Release v2.15.0"></a>
-  <img src="assets/badges/tests.svg" alt="1,480+ Tests Passed">
-  <img src="assets/badges/python.svg" alt="Python 3.11+">
-  <a href="references/mcp-server-guide.md"><img src="assets/badges/mcp-tools.svg" alt="MCP 42 Tools"></a>
-  <a href="SKILL.md"><img src="assets/badges/agent-skill.svg" alt="Agent Skill"></a>
-  <a href="LICENSE"><img src="assets/badges/license.svg" alt="MIT License"></a>
 </p>
 
 <p>
-  <img src="assets/badges/formats.svg" alt="Supported Formats">
-  <img src="assets/badges/drivers.svg" alt="CAD Drivers">
 </p>
 
 <!-- Quick Anchor Navigation Bar -->
@@ -59,28 +48,28 @@ Compile `.doc` / `.docx` / `.pdf` / `.md` specifications (including OMML math & 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/showcase/jig-assembly-3d.png"><img src="assets/showcase/jig-assembly-3d.png" alt="3D Drilling Jig Assembly" width="100%"/></a><br/>
+      <br/>
       <sub><b>3D Mechanical Assembly</b> — Multi-part drilling jig watertight solid model</sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/showcase/jig-assembly-2d.png"><img src="assets/showcase/jig-assembly-2d.png" alt="2D GB/T Sectioned Assembly Blueprint" width="100%"/></a><br/>
+      <br/>
       <sub><b>Matched GB/T 2D Assembly Sheet</b> — <code>A-A</code> section hatching, leader balloons &amp; 10-row bottom-up BOM</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/showcase/stamping-die-3d.png"><img src="assets/showcase/stamping-die-3d.png" alt="12-Plate Progressive Stamping Die" width="100%"/></a><br/>
+      <br/>
       <sub><b>Multi-Plate Die Tooling</b> — Color-coded 12-component progressive die STEP assembly</sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/showcase/cam-toolpath-3d.png"><img src="assets/showcase/cam-toolpath-3d.png" alt="Downstream CNC CAM Toolpath" width="100%"/></a><br/>
+      <br/>
       <sub><b>Downstream CAM Ready</b> — Watertight B-Rep/STEP geometry feeding directly into CNC toolpaths</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="assets/showcase/v22-surgical-diff-demo.svg" alt="Web Studio Red/Green Vector Diff and Legacy Audit" width="100%"/><br/>
+  <br/>
   <sub><b>Surgical Vector Diff &amp; Legacy Audit UI</b> — Left: Point-click / blue-marquee surgical revision with live <b>Red/Green Vector Diff</b> &amp; Undo/Redo · Right: <b>Legacy DXF Tampering <code>!1</code> &amp; Micro-Gap <code>!2</code> Audit</b></sub>
 </p>
 
@@ -89,13 +78,13 @@ Compile `.doc` / `.docx` / `.pdf` / `.md` specifications (including OMML math & 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="#mechanical-drafting"><img src="assets/showcase/zone-mechanical-cover.png" alt="Mechanical Drafting cover: 3D drilling jig solid silhouette" width="100%"/></a><br/>
+      <br/>
       <b>⚙️ Mechanical Drafting</b><br/>
       Draft part and assembly drawings, build watertight 3D models, and revise targets from comments.<br/>
       <a href="#mechanical-drafting"><b>See Flange Hole Revision ↓</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="#civil-engineering"><img src="assets/showcase/zone-civil-cover.png" alt="Civil Engineering cover: Highway T-girder and crowned bridge deck cross-section" width="100%"/></a><br/>
+      <br/>
       <b>🌉 Civil Engineering</b><br/>
       Run highway T-girder bridge checks &amp; 22-sheet CAD albums, and draw layered road pavement sections.<br/>
       <a href="#civil-engineering"><b>See Bridge CAD Album &amp; Workbench ↓</b></a>
@@ -103,13 +92,13 @@ Compile `.doc` / `.docx` / `.pdf` / `.md` specifications (including OMML math & 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="#environmental-science"><img src="assets/showcase/zone-environmental-cover.png" alt="Environmental Science cover: Adjacent WWTP treatment units, water line, and water-level elevation" width="100%"/></a><br/>
+      <br/>
       <b>💧 Environmental Science</b><br/>
       Generate parametric WWTP hydraulic &amp; sludge elevation sheets and inspect custom piping workflows.<br/>
       <a href="#environmental-science"><b>See WWTP Elevation Sheet ↓</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="#electrical-engineering"><img src="assets/showcase/zone-electrical-cover.png" alt="Electrical Engineering cover: Busbar, main transformer, and downstream feeder branches" width="100%"/></a><br/>
+      <br/>
       <b>⚡ Electrical Engineering</b><br/>
       Generate and verify substation main single-line diagrams from busbar and equipment schedules.<br/>
       <a href="#electrical-engineering"><b>See Substation Main SLD ↓</b></a>
@@ -168,12 +157,11 @@ Generate mechanical engineering drawings, build watertight 3D models, or revise 
 
 **From drawing to redline · 4 × Ø12 → Ø18 mm**
 
-![From drawing to redline](assets/showcase/flange-redline.gif)
 
 In local Studio, open the mechanical 2D tab and choose **法兰制图与圈改**. Replay the drawing, mark one hole and review the four proposed targets. Deselect individual holes before applying and downloading the revised DXF.
 
 <p align="center">
-  <a href="assets/showcase/demo-mechanical-revise-result.png"><img src="assets/showcase/demo-mechanical-revise-result.png" alt="Mechanical revision result: right bolt hole resized from Φ12 to Φ16 with Red/Green overlay diff and measured verification" width="96%"/></a><br/>
+  <br/>
   <sub><b>Result: Connecting Flange Single-Hole Resize (<code>Φ12 → Φ16 mm</code>)</b> — Solid green marks the measured new hole, dashed red marks the prior contour, with 0 collateral edits across the other 5 holes and outer rim.</sub>
 </p>
 
@@ -181,10 +169,9 @@ In local Studio, open the mechanical 2D tab and choose **法兰制图与圈改**
 - **Deliverables**: Editable part `DXF`, 3D `STEP/GLB`, 2D `PNG/SVG` previews, `revised.dxf` Red/Green diff, and `acceptance-report.json`.
 
 <details>
-<summary><b>▶ View the Φ12 → Φ16 Hole Revision Process (6–9s Animated GIF)</b> · <a href="assets/showcase/demo-mechanical-revise-result.png">Open Full-Size Diff</a></summary>
+<summary><b>▶ View the Φ12 → Φ16 Hole Revision Process (6–9s Animated GIF)</b> · Open Full-Size Diff</summary>
 <br/>
 <p align="center">
-  <img src="assets/showcase/demo-mechanical-revise.gif" alt="Mechanical surgical revision animation: selecting the Φ12 hole, resizing to Φ16, and reading the live acceptance report" width="96%"/>
 </p>
 </details>
 
@@ -210,28 +197,28 @@ Built for **civil engineering graduation designs, bridge coursework, road paveme
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/showcase/bridge-03-elevation-2d.png"><img src="assets/showcase/bridge-03-elevation-2d.png" alt="Sheet 03 Bridge General Elevation" width="100%"/></a><br/>
+      <br/>
       <sub><b>Sheet 03 · General Elevation (1:400)</b> — 4×25 m span chain, design flood level &amp; independent 21 m pier / 15 m abutment bored piles</sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/showcase/bridge-05-cross-section-2d.png"><img src="assets/showcase/bridge-05-cross-section-2d.png" alt="Sheet 05 Standard Deck Cross-Section" width="100%"/></a><br/>
+      <br/>
       <sub><b>Sheet 05 · Standard Deck Cross-Section</b> — 5 precast C50 T-girders, true 2% bidirectional cross-slope &amp; comb leaders</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/showcase/bridge-09-tendon-coords-2d.png"><img src="assets/showcase/bridge-09-tendon-coords-2d.png" alt="Sheet 09 3D Prestressing Tendon Coordinates & DW1 Mesh" width="100%"/></a><br/>
+      <br/>
       <sub><b>Sheet 09 · 3D Tendon Coordinates &amp; Positioning Mesh</b> — Spatial y/z schedule, end angles, net duct lengths &amp; <code>DW1</code> mesh</sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/showcase/bridge-15-pier-general-2d.png"><img src="assets/showcase/bridge-15-pier-general-2d.png" alt="Sheet 15 Double-Column Pier General Layout" width="100%"/></a><br/>
+      <br/>
       <sub><b>Sheet 15 · Double-Column Pier General Layout</b> — Twin columns, tie beam &amp; piles sharing the <code>480+40+480=1000 mm</code> support chain</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="assets/showcase/bridge-web-studio-ui.png"><img src="assets/showcase/bridge-web-studio-ui.png" alt="Web Studio Civil & Bridge Workbench and Marquee Revision UI" width="98%"/></a><br/>
+  <br/>
   <sub><b>Web Studio <code>5. 🌉 土木桥梁</code> Interactive Workbench</b> — Live ULS/SLS verification, 3D tendon clearance check &amp; 6-field rebar provenance lookup (<code>EB1</code> / <code>N4</code>) paired with a zoomable vector blueprint canvas and blue-marquee surgical revision pill.</sub>
 </p>
 
@@ -239,22 +226,21 @@ Built for **civil engineering graduation designs, bridge coursework, road paveme
 <summary><b>▶ View Animated Album Tour, 300-DPI Thesis Figures &amp; Sheet 19-1 Tie-Beam Rebar Detail</b></summary>
 <br/>
 <p align="center">
-  <img src="assets/showcase/demo-civil-album.gif" alt="Civil bridge album tour animation stepping through Sheet 03 Elevation, Sheet 05 Cross-Section, and Sheet 15 Pier" width="96%"/>
 </p>
 <p align="center">
-  <a href="assets/showcase/bridge-calc-figures-grid.png"><img src="assets/showcase/bridge-calc-figures-grid.png" alt="300-DPI Calculation Figures Grid" width="96%"/></a><br/>
+  <br/>
   <sub><b>Auto-Generated 300-DPI Thesis &amp; Defense Figures</b> — 3-scheme comparison, M/V envelopes, parabolic tendon &amp; effective prestress curve, and stratified pile-soil profiles.</sub>
 </p>
 <p align="center">
-  <a href="assets/showcase/bridge-19-1-tie-beam-2d.png"><img src="assets/showcase/bridge-19-1-tie-beam-2d.png" alt="Sheet 19-1 Pile-Top Tie-Beam Rebar & Joint Detail" width="94%"/></a><br/>
+  <br/>
   <sub><b>Sheet 19-1 · Pile-Top Tie-Beam Rebar &amp; Joint Detail</b> — Joint tension anchorage detail (<code>la=780 mm ≥ 35d</code>), 4-leg stirrup section, and synchronized rebar BOQ.</sub>
 </p>
 </details>
 
-- **Required Inputs**: Bridge span, girder count, section, and pier/abutment pile lengths (optional FEM tables), or road width, cross-slope, and layer materials/thicknesses. Includes both a standalone [`3×30m` 3-column river-crossing bridge spec (`bridge_3x30m_spec.json`)](examples/bridge_3x30m_spec.json) and the `4×25m` 22-sheet suite.
+- **Required Inputs**: Bridge span, girder count, section, and pier/abutment pile lengths (optional FEM tables), or road width, cross-slope, and layer materials/thicknesses. Includes both a standalone `3×30m` 3-column river-crossing bridge spec (`bridge_3x30m_spec.json`) and the `4×25m` 22-sheet suite.
 - **Deliverables**: 22 or 18 A3 bridge `DXF` sheets, bookmarked combined `PDF`, Word report `.docx`, 300-DPI calculation figures, and pavement `DXF`.
 
-**Next Steps**　[Standalone 3×30m Bridge Spec (`bridge_3x30m_spec.json`)](examples/bridge_3x30m_spec.json) · [Pavement Sample Input (`pavement_structure_spec.json`)](examples/pavement_structure_spec.json) · [Bridge Album Guide](references/civil-bridge-engineering.md) · [Road Pavement Guide](references/pavement-structure-cad.md)
+**Next Steps**　Standalone 3×30m Bridge Spec (`bridge_3x30m_spec.json`) · Pavement Sample Input (`pavement_structure_spec.json`) · [Bridge Album Guide](references/civil-bridge-engineering.md) · [Road Pavement Guide](references/pavement-structure-cad.md)
 
 ---
 
@@ -264,27 +250,26 @@ Focuses on wastewater treatment plants (WWTP) and water/sludge engineering: prov
 
 | Capability | What It Does |
 | --- | --- |
-| **Hydraulic &amp; Sludge Elevation Sheet** · Sample Available + Parametric | Generate layered A3 WWTP elevation `DXF/PNG` sheets from plant capacity, unit water levels, and receiving flood stage with backwater audits ([`wwtp_hydraulic_spec.json`](examples/wwtp_hydraulic_spec.json)), or explore the published `1.3×10⁴ m³/d` sample. |
+| **Hydraulic &amp; Sludge Elevation Sheet** · Sample Available + Parametric | Generate layered A3 WWTP elevation `DXF/PNG` sheets from plant capacity, unit water levels, and receiving flood stage with backwater audits (`wwtp_hydraulic_spec.json`), or explore the published `1.3×10⁴ m³/d` sample. |
 | **Process Flow Diagrams** · Custom by Project | Draft treatment sequences, flow directions, sludge lines, and recycle loops from confirmed unit and connection schedules. |
 | **Site Plans, Yard Piping &amp; Unit Sections** · Custom by Project | Draft or revise yard piping networks and unit plans/sections from base drawings, manhole/pipe schedules, and confirmed tank dimensions. |
 
 <p align="center">
-  <a href="assets/showcase/municipal-elevation-2d.png"><img src="assets/showcase/municipal-elevation-2d.png" alt="Environmental Science sample sheet: 1.3×10⁴ m³/d WWTP hydraulic and sludge elevation layout" width="96%"/></a><br/>
+  <br/>
   <sub><b>Published Sample &amp; Parametric Sheet: WWTP Hydraulic &amp; Sludge Elevation (Sample Available + Parametric DXF)</b> — Coordinates bar screens, grit chamber, biological basins, filtration/UV disinfection, and sludge thickening/dewatering elevations on one sheet.</sub>
 </p>
 
-- **Required Inputs**: Confirmed process sequence, unit IDs, and water/invert elevation tables (see [`examples/wwtp_hydraulic_spec.json`](examples/wwtp_hydraulic_spec.json)); site yard piping and tank plans (**Custom by Project**) also require base drawings and manhole/pipe schedules.
-- **Inspectable Sample &amp; Deliverables**: Parametric A3 WWTP elevation `DXF/PNG` + hydraulic head-loss audit report, guided [Full WWTP Hydraulic Elevation Sheet](assets/showcase/municipal-elevation-2d.png) tour, and local revision + tiered acceptance on existing water/wastewater `DXF` baselines.
+- **Required Inputs**: Confirmed process sequence, unit IDs, and water/invert elevation tables (see `examples/wwtp_hydraulic_spec.json`); site yard piping and tank plans (**Custom by Project**) also require base drawings and manhole/pipe schedules.
+- **Inspectable Sample &amp; Deliverables**: Parametric A3 WWTP elevation `DXF/PNG` + hydraulic head-loss audit report, guided Full WWTP Hydraulic Elevation Sheet tour, and local revision + tiered acceptance on existing water/wastewater `DXF` baselines.
 
 <details>
-<summary><b>▶ View the Main Water Line → Sludge Line → SBR Elevation Zoom Tour (6–9s Animated GIF)</b> · <a href="assets/showcase/municipal-elevation-2d.png">Open Full-Size Elevation Sheet</a></summary>
+<summary><b>▶ View the Main Water Line → Sludge Line → SBR Elevation Zoom Tour (6–9s Animated GIF)</b> · Open Full-Size Elevation Sheet</summary>
 <br/>
 <p align="center">
-  <img src="assets/showcase/demo-environmental-tour.gif" alt="Environmental WWTP elevation tour highlighting main water line, sludge line, and zoomed SBR design water levels" width="96%"/>
 </p>
 </details>
 
-**Next Steps**　[Parametric WWTP Spec (`wwtp_hydraulic_spec.json`)](examples/wwtp_hydraulic_spec.json) · [Open Full-Size WWTP Sample](assets/showcase/municipal-elevation-2d.png) · [Env Companion Skill](../cad-environmental-water/SKILL.md) · [Local Revision Guide](references/revision-tools.md) · [Review &amp; Environment Guide](references/review-and-environment.md)
+**Next Steps**　Parametric WWTP Spec (`wwtp_hydraulic_spec.json`) · Open Full-Size WWTP Sample · [Env Companion Skill](../cad-environmental-water/SKILL.md) · [Local Revision Guide](references/revision-tools.md) · [Review &amp; Environment Guide](references/review-and-environment.md)
 
 ---
 
@@ -299,7 +284,7 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
 | **Connectivity Check &amp; Export** | Cross-checks feeder and transformer counts across voltage levels and exports DXF, PDF, and SVG while distinguishing automated count checks from visual junction/crossover review. |
 
 <p align="center">
-  <a href="assets/showcase/electrical-sld-2d.png"><img src="assets/showcase/electrical-sld-2d.png" alt="Electrical Engineering result: 110kV/35kV substation main single-line diagram" width="96%"/></a><br/>
+  <br/>
   <sub><b>Result: 110kV/35kV Substation Main Single-Line Diagram</b> — Generated directly from the JSON bay schedule with 2 two-winding main transformers, sectionalized 35kV busbar, HV/LV feeders, PTs, and shunt capacitor banks.</sub>
 </p>
 
@@ -307,14 +292,13 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
 - **Deliverables**: Editable layered `DXF`, printable vector `PDF`, lossless `SVG`, and `audit_sld` count verification report.
 
 <details>
-<summary><b>▶ View the Bay Schedule → SLD Generation &amp; Junction Zoom Process (6–9s Animated GIF)</b> · <a href="assets/showcase/electrical-sld-2d.png">Open Full-Size SLD Sheet</a></summary>
+<summary><b>▶ View the Bay Schedule → SLD Generation &amp; Junction Zoom Process (6–9s Animated GIF)</b> · Open Full-Size SLD Sheet</summary>
 <br/>
 <p align="center">
-  <img src="assets/showcase/demo-electrical-sld.gif" alt="Electrical substation SLD animation from bay schedule to full single-line diagram and magnified breaker/bus junction" width="96%"/>
 </p>
 </details>
 
-**Next Steps**　[Sample Input (`electrical_sld_spec.json`)](examples/electrical_sld_spec.json) · [Electrical Main SLD Guide](references/electrical-main-sld.md)
+**Next Steps**　Sample Input (`electrical_sld_spec.json`) · [Electrical Main SLD Guide](references/electrical-main-sld.md)
 
 ---
 
@@ -323,7 +307,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
 <table>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-civil-bridge.svg" width="216" alt="Civil &amp; Bridge Suite"/>
     </td>
     <td>
       <b>Civil &amp; Highway Bridge Engineering Suite</b> — End-to-end JTG hydrology, lateral distribution, prestress loss, 3D tendon clearance audit, 2D planar frame substructure solver, strict Dr.Bridge/Midas verification, automatic <code>.docx/.dxf</code> template learning, Word thesis assembly, and 22-sheet / 18-sheet A3 CAD albums. <a href="references/civil-bridge-engineering.md">Docs →</a>
@@ -331,7 +314,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-2d-gbt.svg" width="216" alt="2D Blueprints"/>
     </td>
     <td>
       <b>GB/T &amp; ISO 2D Parametric Drafting &amp; HVAC/Tianzheng Engine</b> — Compiles <code>.md</code> / <code>.doc</code> / <code>.docx</code> / <code>.pdf</code> / <code>.csv</code> specs (with OMML math &amp; 3-bucket dimension provenance), reconstructs Tianzheng <code>PROXYGRAPHICS=0</code> base maps, and renders gears, bearing caps, brackets, flanges, shafts, <code>GB/T 50114</code> HVAC plans/axonometrics, electrical SLDs, pavement sections &amp; WWTP elevations with 100-point rubric scoring. <a href="../cad-2d-geometry/SKILL.md">Docs →</a>
@@ -339,7 +321,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-surgical-diff.svg" width="216" alt="Surgical Vector Diff"/>
     </td>
     <td>
       <b>Structured Revision IR (<code>v2</code>), <code>modify_where</code> &amp; Red/Green Diff</b> — Compiles natural-language or JSON intents into atomic transactions (<code>modify_where</code> batch filter, <code>add_bolt_circle</code>, <code>chamfer_corner</code>, <code>fillet_corner</code>, <code>mirror_entities</code>) with <code>$INSUNITS</code> scaling, <code>.cad-checkpoints</code> rollback, and <code>compare_untouched</code> guards. <a href="references/revision-tools.md">Docs →</a>
@@ -347,7 +328,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-legacy-audit.svg" width="216" alt="Legacy DXF Audit"/>
     </td>
     <td>
       <b>Standalone Legacy DXF Tampering &amp; Topology Auditor</b> — Zero internal spec required. Flags manually falsified dimension overrides (<code>TAMPERED_DIMENSION_TEXT</code>), exploded annotations, open contour micro-gaps blocking laser/CNC CAM, duplicate entities, and text collisions—plus atomic auto-cleaning. <a href="references/review-and-environment.md">Docs →</a>
@@ -355,7 +335,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-3d-step.svg" width="216" alt="3D STEP &amp; CAM"/>
     </td>
     <td>
       <b>Watertight 3D Manifold Kernel &amp; 3D→2D Projection</b> — Generates verified watertight 3D mechanical solids (full-tooth gears with keyways, stepped chambers, stiffened brackets, compound bosses/counterbores), exports <b>ISO 10303-21 <code>.step</code></b> / <code>.glb</code> / <code>.stl</code> / <code>.obj</code>, and projects multi-view 2D sheets. <a href="references/solidworks-mcp.md">Docs →</a>
@@ -363,7 +342,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-native-cad.svg" width="216" alt="Native CAD Drivers"/>
     </td>
     <td>
       <b>Authenticode-Verified Native CAD Drivers &amp; 1-Click DWG Converter</b> — Discovers and drives headless <b>AutoCAD 2021–2026</b>, <b>ZWCAD</b>, <b>GstarCAD</b>, <b>CAXA</b>, and <b>ODA File Converter</b>, plus 1-click portable <b>LibreDWG</b> provisioning (<code>cad-skill setup-dwg</code> or inside Studio) for zero-license <code>DWG ↔ DXF</code> import/export, live COM viewport snapshots (<code>live-session</code>), and round-trip checks. <a href="references/local-cad-environment.md">Docs →</a>
@@ -371,7 +349,6 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
   </tr>
   <tr>
     <td width="236" align="center">
-      <img src="assets/cards/card-mcp-studio.svg" width="216" alt="MCP &amp; Studio"/>
     </td>
     <td>
       <b>42-Tool MCP Server &amp; Interactive Web Studio</b> — Plugs directly into Claude Code, Cursor, Codex, and Antigravity via <code>stdio</code> or HTTP with <code>--read-only</code> mode, <code>--compact-tools</code> search, path-traversal sandboxing, DXF-bomb guards, 4-zone showcase portal, and marquee revision workbench. <a href="references/mcp-server-guide.md">Guide →</a>
@@ -448,7 +425,7 @@ cad-skill mcp-http --host 127.0.0.1 --port 8765 --workspace output/mcp_workspace
 ```
 
 <p align="center">
-  <a href="docs/index.html"><img src="assets/showcase/four-zones-portal-ui.png" alt="Local 4-Zone Web Portal and Live Blueprint Layer HUD" width="96%"/></a><br/>
+  <br/>
   <sub><b>Local 4-Zone Web Portal (<code>/</code> &amp; <code>/showcase</code>) and Drafting Studio (<code>/studio</code>)</b> — Interactive layer toggles, marquee revision, Red/Green vector diff, and multi-discipline drafting forms.</sub>
 </p>
 
@@ -524,4 +501,4 @@ flowchart LR
 
 ## License &amp; Credits
 
-Released under the [MIT License](LICENSE). Originally evolved from [2836048681/cad-operations-skill](https://github.com/2836048681/cad-operations-skill); third-party notices for adapted `ezdxf` rendering utilities are documented in [THIRD_PARTY_NOTICES.md](runtime/cad-2d-skill/THIRD_PARTY_NOTICES.md). Native `.dwg` conversion and ACIS solid execution invoke locally installed, signature-verified CAD consoles and do not bundle proprietary CAD binaries or fonts.
+Released under the MIT License. Originally evolved from [2836048681/cad-operations-skill](https://github.com/2836048681/cad-operations-skill); third-party notices for adapted `ezdxf` rendering utilities are documented in [THIRD_PARTY_NOTICES.md](runtime/cad-2d-skill/THIRD_PARTY_NOTICES.md). Native `.dwg` conversion and ACIS solid execution invoke locally installed, signature-verified CAD consoles and do not bundle proprietary CAD binaries or fonts.

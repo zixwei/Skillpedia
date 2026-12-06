@@ -116,7 +116,7 @@ The packaged 1.1.1 stays installed underneath. **If postmarketOS/Nura ever ships
 - NetworkManager logs an MTU warning on `qrtr0` and a failure from `50-dns-filter.sh`; neither affects connectivity.
 - In `tqftpserv`'s log, the modem tries several paths for `wlanmdsp.mbn` before the one that works, and asks for `ota_firewall/ruleset`, which doesn't exist.
 - The userspace `pd-mapper` service may not be installed: the kernel's built-in `qcom_pd_mapper` answers the modem's service lookups on current kernels.
-- Swapping in the phone variant's own modem firmware is not needed for this fix (on the Redmi Note 9 Pro Max it made no difference; see [`phones/xiaomi-excalibur`](../../../../phones/xiaomi-excalibur/)).
+- Swapping in the phone variant's own modem firmware is not needed for this fix (on the Redmi Note 9 Pro Max it made no difference; see `phones/xiaomi-excalibur`).
 
 ## Last verified
 

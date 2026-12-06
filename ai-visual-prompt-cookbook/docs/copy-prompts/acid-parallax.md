@@ -1,6 +1,5 @@
 # Acid Parallax
 
-![Acid Parallax preview](../../styles/acid-parallax/preview-16x9.jpg)
 
 Adult original-character posters on flat acid-yellow fields with extreme fisheye distortion: frame-breaking black type, wet blue brush gestures, magenta splatter, flat flower shapes and local hand-drawn RGB misregistration build a high-tension structure.
 

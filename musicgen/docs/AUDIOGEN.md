@@ -32,7 +32,7 @@ We provide a simple API and 1 pre-trained models for AudioGen:
 
 `facebook/audiogen-medium`: 1.5B model, text to sound - [🤗 Hub](https://huggingface.co/facebook/audiogen-medium)
 
-You can play with AudioGen by running the jupyter notebook at [`demos/audiogen_demo.ipynb`](../demos/audiogen_demo.ipynb) locally (if you have a GPU).
+You can play with AudioGen by running the jupyter notebook at `demos/audiogen_demo.ipynb` locally (if you have a GPU).
 
 See after a quick example for using the API.
 
@@ -53,7 +53,7 @@ for idx, one_wav in enumerate(wav):
 
 ## Training
 
-The [AudioGenSolver](../audiocraft/solvers/audiogen.py) implements the AudioGen's training pipeline
+The AudioGenSolver implements the AudioGen's training pipeline
 used to develop the released model. Note that this may not fully reproduce the results presented in the paper.
 Similarly to MusicGen, it defines an autoregressive language modeling task over multiple streams of
 discrete tokens extracted from a pre-trained EnCodec model (see [EnCodec documentation](./ENCODEC.md)
@@ -65,12 +65,12 @@ Note that **we do NOT provide any of the datasets** used for training AudioGen.
 ### Example configurations and grids
 
 We provide configurations to reproduce the released models and our research.
-AudioGen solvers configuration are available in [config/solver/audiogen](../config/solver/audiogen).
+AudioGen solvers configuration are available in config/solver/audiogen.
 The base training configuration used for the released models is the following:
-[`solver=audiogen/audiogen_base_16khz`](../config/solver/audiogen/audiogen_base_16khz.yaml)
+`solver=audiogen/audiogen_base_16khz`
 
 Please find some example grids to train AudioGen at
-[audiocraft/grids/audiogen](../audiocraft/grids/audiogen/).
+audiocraft/grids/audiogen.
 
 ```shell
 # text-to-sound
@@ -93,7 +93,7 @@ for more details on the requirements for each metric.
 
 We provide an off-the-shelf configuration to enable running the objective metrics
 for audio generation in
-[config/solver/audiogen/evaluation/objective_eval](../config/solver/audiogen/evaluation/objective_eval.yaml).
+config/solver/audiogen/evaluation/objective_eval.
 
 One can then activate evaluation the following way:
 ```shell
@@ -103,7 +103,7 @@ dora run solver=audiogen/debug solver/audiogen/evaluation=objective_eval
 dora run solver=audiogen/debug evaluate.metrics.kld=true
 ```
 
-See [an example evaluation grid](../audiocraft/grids/audiogen/audiogen_pretrained_16khz_eval.py).
+See an example evaluation grid.
 
 ### Generation stage
 

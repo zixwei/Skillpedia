@@ -151,7 +151,7 @@ complete upstream manual or a certified Apple backend recipe. Read
 | Prefix reuse, persistent cache, request isolation or Responses history is confusing | [serving-cache](sub-skills/serving-cache/SKILL.md) | Identity, state-lifetime, admission and recovery ledger |
 | Draft acceptance rises but speed/answers change; an ANE or precision path differs | [qualification](sub-skills/qualification/SKILL.md) | Semantic control, actual path and matching proof ladder |
 
-Use the bundled [request builder](scripts/request_template.py) to prepare a
+Use the bundled request builder to prepare a
 small Chat Completions body offline. It prints JSON; it never contacts a server,
 installs Splash, launches a client or downloads a model. Its deliberately small
 option set is not the complete upstream API.
@@ -207,7 +207,7 @@ Required Metal/ANE/model/actual disk-state evidence remains
 quality, service operation or behavioral skill efficacy. Final admission of a
 partially verified candidate requires an informed decision, not auto-import.
 
-The source [Apache-2.0 license](LICENSE) and
-[third-party notices](THIRD_PARTY_NOTICES) are retained. `NO_LICENSE` is the
+The source Apache-2.0 license and
+third-party notices are retained. `NO_LICENSE` is the
 actual AREX resolver's unauthenticated-CLI warning fallback, not a legal finding;
 models and external tools retain their own licenses.

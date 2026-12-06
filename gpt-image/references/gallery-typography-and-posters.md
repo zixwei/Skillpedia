@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/typography-posters/tea-poster.png`
 
-  <img src="../../../docs/typography-posters/tea-poster.png" alt="tea poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -34,7 +33,6 @@ Maintain a clear promotional hierarchy while keeping the overall feeling sophist
 
 - Image: `docs/typography-posters/propaganda-poster.png`
 
-  <img src="../../../docs/typography-posters/propaganda-poster.png" alt="propaganda poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: @akokoi1 · Source: [X](https://x.com/akokoi1)
 
 ```text
@@ -45,7 +43,6 @@ Generate a 1980s propaganda poster. Use the exact slogan "热烈庆祝GPT-Image-
 
 - Image: `docs/typography-posters/saul-bass-poster.png`
 
-  <img src="../../../docs/typography-posters/saul-bass-poster.png" alt="saul bass poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -63,7 +60,6 @@ Palette: cream, charcoal black, crimson red, mustard-yellow accent. Pure flat gr
 
 - Sunburst output using the same prompt: `docs/typography-posters/saul-bass-sunburst.png`
 
-  <img src="../../../docs/typography-posters/saul-bass-sunburst.png" alt="Sunburst thriller poster with the title THE LAST HEIR" width="420"/>
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `768x1024` · `2026-09-09`
 - Prompt attribution: Curated
 - Visual QA: The title, tagline, and credit wording are readable and correct; the knife-shaped shadow points down-right rather than up into the title as requested.
@@ -73,7 +69,6 @@ Palette: cream, charcoal black, crimson red, mustard-yellow accent. Pure flat gr
 
 - Image: `docs/typography-posters/vogue-cover.png`
 
-  <img src="../../../docs/typography-posters/vogue-cover.png" alt="vogue cover" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -101,7 +96,6 @@ Lighting: classic fashion editorial — soft single-source key, subtle fill, dee
 
 - Image: `docs/typography-posters/pulp-scifi-cover.png`
 
-  <img src="../../../docs/typography-posters/pulp-scifi-cover.png" alt="pulp scifi cover" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Curated
 
 ```text
@@ -121,7 +115,6 @@ Art direction: painted gouache with visible brush strokes, saturated pulp palett
 
 - Image: `docs/typography-posters/boston-poster.png`
 
-  <img src="../../../docs/typography-posters/boston-poster.png" alt="boston poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: @BubbleBrain · Source: [X](https://x.com/BubbleBrain)
 
 ```text
@@ -132,7 +125,6 @@ A striking Spring 2026 city poster for Boston with an elegant celebratory mood a
 
 - Image: `docs/typography-posters/epic-silhouette-poster.png`
 
-  <img src="../../../docs/typography-posters/epic-silhouette-poster.png" alt="epic silhouette poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e324cd0000000021039ca9)
 
 ```text
@@ -143,7 +135,6 @@ Design a collector's-edition epic poster for an original fantasy theme called "T
 
 - Image: `docs/typography-posters/dual-exposure-poster.png`
 
-  <img src="../../../docs/typography-posters/dual-exposure-poster.png" alt="dual exposure poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e7a01700000000230153f3)
 
 ```text
@@ -154,7 +145,6 @@ Create a high-aesthetic collector poster in a "silhouette universe / dual-exposu
 
 - Image: `docs/typography-posters/journey-west-silhouette.png`
 
-  <img src="../../../docs/typography-posters/journey-west-silhouette.png" alt="journey west silhouette" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e78cd4000000002103bdd3)
 
 ```text
@@ -165,7 +155,6 @@ Create a collector-edition epic narrative poster for 《西游记》. Use a gian
 
 - Image: `docs/typography-posters/japanese-pachinko-flyer.png`
 
-  <img src="../../../docs/typography-posters/japanese-pachinko-flyer.png" alt="japanese pachinko flyer" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: @midori_tatsuta · Source: [X](https://x.com/midori_tatsuta/status/2045441358530498797)
 
 ```text
@@ -176,7 +165,6 @@ Create a collector-edition epic narrative poster for 《西游记》. Use a gian
 
 - Image: `docs/typography-posters/spanish-fantasy-mobile-poster.png`
 
-  <img src="../../../docs/typography-posters/spanish-fantasy-mobile-poster.png" alt="spanish fantasy mobile poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: @palabraseca · Source: [X](https://x.com/palabraseca/status/2047079358326849911)
 
 ```text
@@ -187,7 +175,6 @@ Haz un póster vertical 4:5 para una película fantástica inexistente llamada "
 
 - Image: `docs/typography-posters/city-tourism-promo-poster.png`
 
-  <img src="../../../docs/typography-posters/city-tourism-promo-poster.png" alt="city tourism promo poster" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e5cb85000000001a027aa8)
 
 ```text
@@ -198,7 +185,6 @@ Haz un póster vertical 4:5 para una película fantástica inexistente llamada "
 
 - Image: `docs/typography-posters/athlete-journey-poster-aya-navarro.png`
 
-  <img src="../../../docs/typography-posters/athlete-journey-poster-aya-navarro.png" alt="athlete journey poster aya navarro" width="420"/>
 - Metadata: Typography & Posters · `portrait` · `1024x1536` · Author: @aleenaamiir · Source: [X](https://x.com/aleenaamiir/status/2047325329052823996)
 
 ```text

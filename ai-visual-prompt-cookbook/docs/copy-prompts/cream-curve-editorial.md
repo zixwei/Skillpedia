@@ -1,6 +1,5 @@
 # Cream Curve Editorial
 
-![Cream Curve Editorial preview](../../styles/cream-curve-editorial/preview-16x9.jpg)
 
 Sunlit photographic editorial posters shaped by monumental condensed cream lettering, elastic curves and deliberate subject/type depth exchanges. Each theme gives the lettering a different spatial job.
 

@@ -33,4 +33,4 @@ node --test tests/motion-package.test.ts
 
 ## Acknowledgements
 
-Document interoperability follows [DESIGN.md](https://github.com/google-labs-code/design.md) and [Agent Skills](https://github.com/agentskills/agentskills); the [reference review](../../docs/motion-package-spec.md#references-and-acknowledgements) also records the community design collection. The toolkit's original code follows the repository's [Apache-2.0 license](../../LICENSE).
+Document interoperability follows [DESIGN.md](https://github.com/google-labs-code/design.md) and [Agent Skills](https://github.com/agentskills/agentskills); the [reference review](../../docs/motion-package-spec.md#references-and-acknowledgements) also records the community design collection. The toolkit's original code follows the repository's Apache-2.0 license.

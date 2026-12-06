@@ -1,6 +1,5 @@
 # Fisheye Desktop Zine
 
-![Fisheye Desktop Zine preview](../../styles/fisheye-desktop-zine/preview-16x9.jpg)
 
 A tactile digital scrapbook that collides extreme fisheye cutout photography, charcoal grain, imperfect pencil outlines, off-white editorial type and tiny cyan desktop-file fragments.
 

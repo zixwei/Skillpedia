@@ -10,7 +10,7 @@ API facts below were checked against [developer.instantly.ai](https://developer.
 |-------------|-----------|-------|
 | API | ✓ | REST API v2. v1 was deprecated on 2026-01-19 ([migration guide](https://developer.instantly.ai/guides/api-v1-migration)) |
 | MCP | ✓ | Official hosted server at `https://mcp.instantly.ai/mcp`, exposing the full v2 API as tools ([docs](https://developer.instantly.ai/mcp/introduction)) |
-| CLI | [✓](../../../scripts/clis/instantly.js) | Zero-dependency Node.js CLI (API v2) |
+| CLI | ✓ | Zero-dependency Node.js CLI (API v2) |
 | SDK | - | API-only |
 
 ## Authentication

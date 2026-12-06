@@ -1,6 +1,5 @@
 # Tokyo Kawaii Travel Collage Poster
 
-![Tokyo Kawaii Travel Collage Poster preview](../../styles/tokyo-kawaii-travel-collage-poster-style/preview-16x9.jpg)
 
 A maximalist Japanese city-travel collage style with bold destination typography, cute sticker elements, manga speech bubbles, cutout fashion photography, halftone urban backgrounds, and scrapbook editorial layout.
 

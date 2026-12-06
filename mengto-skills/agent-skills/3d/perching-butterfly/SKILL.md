@@ -13,4 +13,4 @@ Move the butterfly through four states. Cruise between nearby waypoints, approac
 
 Force a landing during review. Orbit past a side view and check for floating feet, backwards approach, crossed wing hinges, and penetration on takeoff. Under reduced motion present the butterfly perched with open wings.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

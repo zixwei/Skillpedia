@@ -15,7 +15,6 @@ AI 生图上架前的**最后一道关**。判断这张图能不能直接投，�
 
 | 输入：待检图 |
 | --- |
-| <img src="../../docs/detect-task/candidate.jpg" width="280"> |
 | `candidate.jpg` — 由 [flat-lay](../flat-lay/SKILL.md) 生成的军绿毛衣模特上身图，1024×1536 |
 
 实际执行的命令：

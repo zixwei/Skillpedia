@@ -8,7 +8,6 @@ Load this file only when the request matches this category. For cross-cutting wr
 
 - Image: `docs/illustration/amalfi-poster.png`
 
-  <img src="../../../docs/illustration/amalfi-poster.png" alt="amalfi poster" width="420"/>
 - Metadata: Illustration · `portrait` · `1024x1536` · Author: @WolfRiccardo · Source: [X](https://x.com/WolfRiccardo)
 
 ```text
@@ -19,7 +18,6 @@ Modern pencil illustration of Vintage travel poster illustration of the Amalfi C
 
 - Image: `docs/illustration/papercut-forest-market.png`
 
-  <img src="../../../docs/illustration/papercut-forest-market.png" alt="papercut forest market" width="420"/>
 - Metadata: Illustration · `landscape` · `1536x1024` · Curated
 
 ```text
@@ -31,7 +29,6 @@ Create a landscape editorial illustration in layered paper-cut style: a tiny for
 - Image: `docs/illustration/find-engineer-night-market-26.png`
 - Display derivative: `docs/assets/previews/find-engineer-night-market-26.webp` (full-resolution lossless WebP; PNG retained).
 
-  <a href="../../../docs/illustration/find-engineer-night-market-26.png"><img src="../../../docs/assets/previews/find-engineer-night-market-26.webp" alt="Find Ling Yuan in the night market" width="420"/></a>
 - Input: [No. 31 character sheet](gallery-character-design.md), `docs/character-design/character-sheet.png`; reference prompt credited to @MANISH1027512.
 - Metadata: `gpt-image-2.6-flare` · `1536x1024` · `high` · reference edit · `2026-11-09` · Author: u/Ohsusannamarie · Source: [original post](https://www.reddit.com/r/ChatGPT/comments/1w0jh1w/i_started_asking_chatgpt_to_create_images_using/)
 - Adaptation: Adaptation of the original seek-and-find prompt, replacing private personal history with a fictional cyberpunk market and a supplied character. The exact executed prompt below includes our scenario and layout choices.

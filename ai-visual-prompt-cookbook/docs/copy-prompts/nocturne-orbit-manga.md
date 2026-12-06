@@ -1,6 +1,5 @@
 # Nocturne Orbit Manga
 
-![Nocturne Orbit Manga preview](../../styles/nocturne-orbit-manga/preview-16x9.jpg)
 
 Playful adult night workers seen through an extreme circular fisheye: lens-touching exaggerated faces or hands, densely wrapped workplaces, hard black ink and flat teal/coral/cream cel color.
 

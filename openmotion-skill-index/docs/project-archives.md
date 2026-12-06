@@ -66,7 +66,7 @@ Each file is located under its project's root, with exact byte counts and SHA-25
 ## Contents and limits
 
 - At most 500,000,000 bytes for the ZIP and its expanded contents, 5,000 files including the manifest, and 100 projects per operation.
-- Common web source, data, media, model, font, subtitle and license files are included. The maintained extension allowlist is `portableProjectFile` in [the archive service](../project-archive.ts).
+- Common web source, data, media, model, font, subtitle and license files are included. The maintained extension allowlist is `portableProjectFile` in the archive service.
 - Hidden files, `node_modules`, `renders`, `dist`, `output`, macOS metadata and OpenMotion's project/asset bookkeeping are excluded. Only `.hyperframes/studio-manual-edits.json` and `.hyperframes/studio-motion.json` are retained from hidden directories. Raw native imports discard excluded files; OpenMotion manifests must list only supported files.
 - Workspace provider credentials, chat records, export jobs, caches and version histories are not bundled. Authored source is shared as written; do not put private keys or private content in source files intended for sharing.
 - External URLs stay external. Fully offline playback requires every necessary resource to be stored locally and referenced by a relative project path. Missing external resources are not downloaded or substituted. Native lint checks do not establish visual quality or playback fidelity.

@@ -1,6 +1,5 @@
 # Fantasy Scribble Mascot Poster Style
 
-![Fantasy Scribble Mascot Poster Style preview](../../styles/fantasy-scribble-mascot-poster-style/preview-16x9.jpg)
 
 A raw hand-drawn fantasy poster system with oversized uneven lettering, neon marker mascot shapes, thick black outlines, loose scribble decorations, and dense childlike collage energy on a white paper field.
 

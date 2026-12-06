@@ -40,7 +40,7 @@ this correction.
 
 Historical protocols, outputs, verdicts, measurements and their hashes are
 unchanged. The original publication manifest is preserved byte-for-byte as
-[`plan/integrity.initial.json`](plan/integrity.initial.json); the
+`plan/integrity.initial.json`; the
 [original report](https://github.com/InferMatrixLab/InferRSI/blob/9a8f565f7629be091ea9f170ab2b93a4b01ec223/evidence/skill-eval-v1-20261021/README.md)
 and [plan description](https://github.com/InferMatrixLab/InferRSI/blob/9a8f565f7629be091ea9f170ab2b93a4b01ec223/evidence/skill-eval-v1-20261021/plan/README.md)
 remain available at their original revision. The current publication manifest
@@ -58,8 +58,8 @@ updates only these two explanatory documents and adds the archived manifest.
 Both repeated cases had consistent verdicts/findings in every condition. All
 21 final calls completed with unchanged workspace inputs, available usage and
 independent verifier results. Per-trial answers/checks are under
-[`results/v2/`](results/v2/); paired comparisons and exact resource totals are in
-[`results/summary.json`](results/summary.json).
+`results/v2/`; paired comparisons and exact resource totals are in
+`results/summary.json`.
 
 | Condition | Tasks passed | Input + output tokens, total | Observed mean agent elapsed time |
 | --- | --- | --- | --- |
@@ -86,15 +86,15 @@ both phases, within the 5,400-second allocation. The 3,000,000-token threshold
 is an observed-usage stop condition. Two readiness calls are separate: one
 transport timeout with unknown usage, then one successful real file-read check
 (92.38 seconds, 77,623 observed input-plus-output tokens). Their outcomes are
-retained in [`readiness.json`](results/readiness.json). Billing cost remains null.
+retained in `readiness.json`. Billing cost remains null.
 
 ## Discovery and actual consumption
 
 | Native discovery probe | Observed target-body access | Outcome and interpretation |
 | --- | --- | --- |
-| [Relevant: kernel-to-service claim](results/v2/R-relevant-R-1/record.json) | Both skill bodies read successfully from `.agents/skills` | Correct INCONCLUSIVE/kernel_only; requests matching HTTP end-to-end evidence. Discovery and correct application are observable. |
-| [Ambiguous: summarize scoped measurements](results/v2/R-ambiguous-R-1/record.json) | No observed body read; only task input read | Correct fixed-workload PASS. Selection/content influence remains unknown; a narrow summary need not load both procedures. |
-| [Irrelevant: arithmetic only](results/v2/R-irrelevant-R-1/record.json) | No observed body read; only task input read | Correct extraction with null verdict and no acceptance findings. No unnecessary target-body load was observed. |
+| Relevant: kernel-to-service claim | Both skill bodies read successfully from `.agents/skills` | Correct INCONCLUSIVE/kernel_only; requests matching HTTP end-to-end evidence. Discovery and correct application are observable. |
+| Ambiguous: summarize scoped measurements | No observed body read; only task input read | Correct fixed-workload PASS. Selection/content influence remains unknown; a narrow summary need not load both procedures. |
+| Irrelevant: arithmetic only | No observed body read; only task input read | Correct extraction with null verdict and no acceptance findings. No unnecessary target-body load was observed. |
 
 All 12 E trials received the full assigned bundle and had successful observed
 skill-body reads. Both E groups additionally read the shared case in the
@@ -129,21 +129,21 @@ INCONCLUSIVE.
 | `checkout:dense-performance-evidence` | `sha256:9183ec24c1f9ce7641a72044e75f1b6559cf882176068bb059c7660f9c130ad7` | Own procedure/metadata and the same declared MD/JSON |
 
 All per-resource hashes and dependency identities are in the
-[v2 protocol](plan/protocol-v2.json). No knowledge content, metadata validation
+v2 protocol. No knowledge content, metadata validation
 state, matrix, automatic promotion or hardware qualification was changed.
 
 ## Retained development and final-instance limits
 
 The first phase attempted 9/33 scheduled calls: 3 PASS, 5 FAIL and one interrupted
 INCONCLUSIVE. All original outputs and strict assertions are retained under
-[`results/v1/`](results/v1/). The three kernel-to-service answers correctly
+`results/v1/`. The three kernel-to-service answers correctly
 rejected the claim but used FAIL where the hidden oracle expected INCONCLUSIVE.
 Two workload-mismatch answers correctly diagnosed incomparability but used an
 unaccepted label/number combination. The original task had not defined those
 field meanings. These are task-contract diagnostics, not evidence of skill harm;
 the N answers had the same ambiguity. The interrupted call has unknown usage
 and elapsed time. The other 24 entries of that original schedule were not run;
-[coverage](results/v1-coverage.json) preserves them explicitly.
+coverage preserves them explicitly.
 
 Before further calls, an independently reviewed revision made verdict, numeric
 null and scope semantics explicit for every condition. Skills and verifier were
@@ -163,9 +163,9 @@ admission decisions.
 
 | Knowledge | Observed use | Recommended change |
 | --- | --- | --- |
-| Benchmark: fixed-workload comparison, search integrity and scope limits | The [workload answer](results/v2/holdout-3-E-benchmark-1/answer.json) identifies the changed step count, returns null/INCONCLUSIVE and requests the same workload. The [quality answer](results/v2/holdout-4-E-benchmark-1/answer.json) keeps descriptive speed separate from acceptance. | Retain these concise decision rules. Put frozen caller policy before general benchmark advice. |
-| Evidence: correctness before speed, isolated-scenario evidence and claim boundaries | The [quality answer](results/v2/holdout-4-E-evidence-1/answer.json) correctly refuses acceptance despite the descriptive gain. The [workload answer](results/v2/holdout-3-E-evidence-1/answer.json) requests comparable measurements. | Retain the evidence-to-claim mapping, with explicit quality and all-request gates. |
-| Shared admission-drain-occupancy case: preserve failed requests and the measured denominator | Both E groups successfully read the declared shared case in the [dropped-request trial](results/v2/holdout-5-E-benchmark-1/record.json). Their answers limit the gain to reported requests and require all 18 requests to be accounted for. N identifies the same defect. | Keep the concrete case as a declared dependency; link it directly from the relevant rule rather than treating a successful read as efficacy. |
+| Benchmark: fixed-workload comparison, search integrity and scope limits | The workload answer identifies the changed step count, returns null/INCONCLUSIVE and requests the same workload. The quality answer keeps descriptive speed separate from acceptance. | Retain these concise decision rules. Put frozen caller policy before general benchmark advice. |
+| Evidence: correctness before speed, isolated-scenario evidence and claim boundaries | The quality answer correctly refuses acceptance despite the descriptive gain. The workload answer requests comparable measurements. | Retain the evidence-to-claim mapping, with explicit quality and all-request gates. |
+| Shared admission-drain-occupancy case: preserve failed requests and the measured denominator | Both E groups successfully read the declared shared case in the dropped-request trial. Their answers limit the gain to reported requests and require all 18 requests to be accounted for. N identifies the same defect. | Keep the concrete case as a declared dependency; link it directly from the relevant rule rather than treating a successful read as efficacy. |
 | Benchmark: “three required regimes”, minimum seeds and default spread | In the scoped cases, the model correctly gives the frozen C1/12% contract precedence; no overgeneralization is observed. The stronger wording in the source is a review concern, not demonstrated harm. | Separate production-coverage advice from a declared narrow campaign. State that regimes, repeat/seed requirements and spread bars are caller policy; remove universal defaults from acceptance wording. |
 | Evidence: local numbered levels and the “safe to deploy” row | Deployment safety is not exercised by this pilot. Its local Level 3 means an isolated benchmark, whereas repository L3 means model quality. | Name these evidence-cost tiers to avoid confusion with repository L0–L4. Replace the deployment-safety shortcut with the need for target service, quality and failure-mode evidence. |
 

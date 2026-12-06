@@ -5,7 +5,6 @@ succeeded. It renders inside any host that supports the
 [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) specification,
 and standalone in a local dev host for development and testing.
 
-![The workspace, verified](../assets/workspace/workspace-verified.png)
 
 ## What it shows
 
@@ -22,7 +21,6 @@ A model reading is labelled by how current it is. A reading that arrived after
 the frame it describes had passed is shown as historical evidence rather than
 as a description of the present:
 
-![A model reading labelled as historical evidence](../assets/workspace/workspace-vlm-historical.png)
 
 ## Opening it
 
@@ -66,7 +64,6 @@ Desktop, ChatGPT, or any other production MCP host — see Known limitations.
 The approval panel renders the exact effect awaiting a decision, never a
 summary of it, and never the approval token:
 
-![Approval awaiting a decision](../assets/workspace/workspace-approval.png)
 
 
 Canonical state comes from `watch_skill.workspace`:
@@ -86,7 +83,6 @@ disconnected.
 
 Negotiated, and labelled honestly:
 
-![Live frame preview](../assets/workspace/workspace-live-preview.png)
 
 
 1. an MCP resource/blob where the host supports it;

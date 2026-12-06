@@ -122,7 +122,7 @@ For `sk-cifs-mount`, make share, mount point, and credentials source explicit fl
 ## References
 
 
-- [`references/script-template.sh`](references/script-template.sh)
+- `references/script-template.sh`
 - [`references/common-sh-contract.md`](references/common-sh-contract.md)
 - [`references/interactive-ux.md`](references/interactive-ux.md)
 
@@ -163,7 +163,7 @@ for context.
 ## The canonical script template
 
 Every `sk-*` script must start from this six-section layout. See
-[`references/script-template.sh`](references/script-template.sh) for a
+`references/script-template.sh` for a
 copy-pasteable version. The `sk-new-script` wrapper is not shipped in this
 checkout; copy and adapt the reference template manually into the owning
 skill's `scripts/` directory.
@@ -390,7 +390,7 @@ silent workaround.
 
 ## Reference files
 
-- [`references/script-template.sh`](references/script-template.sh) — the canonical six-section template.
+- `references/script-template.sh` — the canonical six-section template.
 - [`references/common-sh-contract.md`](references/common-sh-contract.md) — full function contract for the shared library.
 - [`references/interactive-ux.md`](references/interactive-ux.md) — interactive UX rules in detail.
 - `docs/engine-design/spec.md` — the binding engine specification.

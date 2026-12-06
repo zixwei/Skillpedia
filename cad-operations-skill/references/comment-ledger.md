@@ -96,5 +96,5 @@ python -m cad_skill_core revise BASELINE.dxf PLAN.json --ledger LEDGER.json --ou
 椭圆、样条、非平面/非默认法向及有宽度对象仍明确列为未覆盖。HATCH 的顺逆时针
 存储按 [ezdxf ArcEdge 文档](https://ezdxf.readthedocs.io/en/stable/dxfentities/hatch.html) 解释。
 
-可运行随技能附带的 [合成案例脚本](../examples/comment-ledger/make_demo.py)，传入一个新的
+可运行随技能附带的 合成案例脚本，传入一个新的
 输出目录，查看旧条件阻止回退、明确取代后的第二轮结果以及圆形填充脱离的对照图。

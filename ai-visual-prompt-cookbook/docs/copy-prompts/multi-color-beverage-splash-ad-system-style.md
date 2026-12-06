@@ -1,6 +1,5 @@
 # Multi-Color Beverage Splash Ad System Style
 
-![Multi-Color Beverage Splash Ad System Style preview](../../styles/multi-color-beverage-splash-ad-system-style/preview-16x9.jpg)
 
 A reusable beverage launch advertising system with four color-varied templates, built from giant white 3D typography, a diagonal hero drink pack, frozen liquid motion, dense launch-ad copy, and polished commercial product lighting.
 

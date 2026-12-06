@@ -117,7 +117,7 @@ npx hyperframes render . --workers 1 --quality draft --output tailwind-proof.mp4
 When Tailwind styles don't apply in a render, check in order:
 
 1. Project scaffolded with `npx hyperframes init --tailwind`?
-2. `index.html` `<head>` has `<script src="…@tailwindcss/browser@4.2.4…">` (not `cdn.tailwindcss.com`)?
+2. `index.html` `<head>` has `<script>` (not `cdn.tailwindcss.com`)?
 3. `window.__tailwindReady` Promise present in `<head>`?
 4. No v3 directives (`@tailwind base/components/utilities`) in the file?
 5. Tokens moved from `tailwind.config.js` to `@theme` (or `@config` reference for v3 migration)?

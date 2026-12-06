@@ -8,7 +8,7 @@ A look is one block of CSS variables. Scenes use only these, so changing the blo
 node scripts/read-look.mjs https://their-site.example --name brand --out looks
 ```
 
-It opens the page, measures what's really drawn (ground, ink, second ink, accent from buttons and links, panels, corners, edges, shadow, headline and body faces with weights, tracking and case, how fast its transitions run) and writes `looks/brand.css`, `looks/brand.md` and a screenshot. Add `<link rel="stylesheet" href="looks/brand.css">` to the film and open it with `?look=brand`.
+It opens the page, measures what's really drawn (ground, ink, second ink, accent from buttons and links, panels, corners, edges, shadow, headline and body faces with weights, tracking and case, how fast its transitions run) and writes `looks/brand.css`, `looks/brand.md` and a screenshot. Add `<link rel="stylesheet">` to the film and open it with `?look=brand`.
 
 Then finish it by eye. `brand.md` lists what's left:
 

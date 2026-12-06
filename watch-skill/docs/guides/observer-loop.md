@@ -185,7 +185,7 @@ survives a reload so verification reads the world rather than the page's
 memory.
 
 The full demonstration lives in
-[`tests/observer/test_observer_loop.py`](../../tests/observer/test_observer_loop.py).
+`tests/observer/test_observer_loop.py`.
 
 ## See also
 

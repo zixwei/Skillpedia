@@ -1,6 +1,5 @@
 # Split Ink Monumental Editorial
 
-![Split Ink Monumental Editorial preview](../../styles/split-ink-monumental-editorial/preview-16x9.jpg)
 
 A high-contrast editorial-collage system built from a strict warm-cream and vermilion split field, enormous cropped black letter architecture, a central monochrome full-body subject, and tactile foreground forms. A crumpled red material and an angular dark backdrop provide diagonal drama while microtype, dot grids, and distressed ink create a dense screenprinted poster surface.
 

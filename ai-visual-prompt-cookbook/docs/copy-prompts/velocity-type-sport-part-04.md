@@ -1,6 +1,5 @@
 # Velocity Type Sport — Part 4
 
-![Velocity Type Sport — Part 4 preview](../../styles/velocity-type-sport-part-04/preview-16x9.jpg)
 
 Continues the strong-perspective sports photography, giant white oblique type, near-black field and single-color haze, using a baseball swing, a barbell lift, barrel-wave surfing and a rhythmic-gymnastics ribbon to show four spatial structures: cylinder, heavy plates, wave tube and flexible curve.
 

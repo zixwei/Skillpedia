@@ -6,7 +6,7 @@ This repository separates “how to organize exam-preparation textbooks” from 
 
 Every Study Guide/PDF route on this page belongs only to explicit `processing_mode=full`. In lightweight mode, even a saved `artifact_mode=visual` preference is dormant and effective output remains `chat`; a one-shot PDF request cannot bypass the full-processing gate. Host-native visual reading of PDFs for a lightweight page batch is not “generating a Study Guide.” Its evidence must remain in `.lightweight/assets/` and follow the lightweight-session contract.
 
-See [`pdf-capability-adapters.json`](pdf-capability-adapters.json) for the machine-readable routing table. GitHub references in that table are pinned to `review_commit`. Installation commands still obtain the current upstream version, so they may be run only with the user’s explicit consent, followed by another review of the license, the skill actually loaded, and behavioral differences.
+See `pdf-capability-adapters.json` for the machine-readable routing table. GitHub references in that table are pinned to `review_commit`. Installation commands still obtain the current upstream version, so they may be run only with the user’s explicit consent, followed by another review of the license, the skill actually loaded, and behavioral differences.
 
 ## Routing order
 

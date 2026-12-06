@@ -8,7 +8,7 @@ AI content platform for crafting content that wins AI search. Build and execute 
 |-------------|-----------|-------|
 | API | ✓ | Flows, Workflows, Runs |
 | MCP | - | Not available |
-| CLI | ✓ | [airops.js](../../../scripts/clis/airops.js) |
+| CLI | ✓ | airops.js |
 | SDK | - | REST API only |
 
 ## Authentication

@@ -94,4 +94,4 @@ node scripts/install-library-skill.mjs openmotion-design-remix /absolute/path/to
 - **配方 / 草案：** 可阅读的指导，仍需在具体工程里验证。
 - **可编辑示例：** 提供源码，并注明已检查的修改与导出。
 
-记录工程版本、实际改编、导出与审片证据后，才称为已验证模板；封面、安装成功均不替代成片验证。PR 流程见[贡献指南](../CONTRIBUTING.zh-CN.md)。原创文字与示例遵循 [Apache-2.0](../LICENSE)，外部媒体和上游项目保留原许可与署名。
+记录工程版本、实际改编、导出与审片证据后，才称为已验证模板；封面、安装成功均不替代成片验证。PR 流程见[贡献指南](../CONTRIBUTING.zh-CN.md)。原创文字与示例遵循 Apache-2.0，外部媒体和上游项目保留原许可与署名。

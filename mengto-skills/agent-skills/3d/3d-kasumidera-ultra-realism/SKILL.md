@@ -7,9 +7,8 @@ description: Build or art-direct walkable Three.js environments in Kasumidera’
 
 A vermilion gate frames a pale valley. Honey-colored boards lead to a dark timber doorway. From across the ravine, the bridge reads as one red stroke. From a step away, you can follow a peg through a board to the beam carrying it. Build for both distances. The painterly quality comes from the arrangement of light, color and silhouettes. The sense of reality comes from what the player can walk around, under and across.
 
-![Six Kasumidera game frames showing the torii, eaves, bridge, mountain, clouds and paper journal](demo/preview.jpg)
 
-[Inspect six frames from the finished game](demo/index.html). The opening gate, under-eave light, bridge, cliff, cloud bank and journal each demonstrate a different test. [Frame provenance and credits](references/frame-credits.md)
+Inspect six frames from the finished game. The opening gate, under-eave light, bridge, cliff, cloud bank and journal each demonstrate a different test. [Frame provenance and credits](references/frame-credits.md)
 
 ## Establish the shot
 

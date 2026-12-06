@@ -2,14 +2,14 @@
 
 Repository: leejet/stable-diffusion.cpp. Declared revision:
 `b13a48219d5cdf408edcb93da6cd69b612ed03d3`. License: MIT, Copyright
-(c) 2023 leejet; the original [LICENSE](../LICENSE) is retained. Mechanisms are
+(c) 2023 leejet; the original LICENSE is retained. Mechanisms are
 rewritten guidance with immutable source links; no runtime implementation is
 transplanted.
 
 The readset was inspected on 2026-10-22 from the supplied codeload archive,
 without extracting the whole archive, executing its code or fetching models.
 The supplier manifest initially matched only the README Git blob. A separate
-2026-10-22 [identity receipt](source-identity.json) follows the pinned Git commit
+2026-10-22 identity receipt follows the pinned Git commit
 to tree `df847d004c6529eefb02bb629d7ee26e740121a9` and matches Git blob IDs and
 sizes for 18 bounded readset paths plus one separately identity-checked
 `README.md` against the archive bytes (19 blobs total). The readset includes

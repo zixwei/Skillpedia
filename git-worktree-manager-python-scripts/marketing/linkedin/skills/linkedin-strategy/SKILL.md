@@ -73,9 +73,9 @@ pillars, and a stop rule written before issue one.
 
 | Script | Role |
 |---|---|
-| [`scripts/positioning_brief.py`](scripts/positioning_brief.py) | Validates objective, audience, 2-4 proof-backed pillars, and the exclusion list; emits observable 90-day criteria. |
-| [`scripts/cadence_planner.py`](scripts/cadence_planner.py) | Prices the week in minutes, allocates by stage, refuses over-budget targets, emits the minimum viable week. |
-| [`scripts/newsletter_planner.py`](scripts/newsletter_planner.py) | Eligibility + six-month sustainability gate, 12-issue arc across pillars, stop rule. |
+| `scripts/positioning_brief.py` | Validates objective, audience, 2-4 proof-backed pillars, and the exclusion list; emits observable 90-day criteria. |
+| `scripts/cadence_planner.py` | Prices the week in minutes, allocates by stage, refuses over-budget targets, emits the minimum viable week. |
+| `scripts/newsletter_planner.py` | Eligibility + six-month sustainability gate, 12-issue arc across pillars, stop rule. |
 
 ## References and assets
 
@@ -84,7 +84,7 @@ pillars, and a stop rule written before issue one.
 - [`references/newsletter_playbook.md`](references/newsletter_playbook.md) — eligibility, cadence as a promise, the stop rule (7 sources)
 
 - [`assets/positioning_brief_template.md`](assets/positioning_brief_template.md) — fillable brief
-- [`assets/example_brief.json`](assets/example_brief.json) — a passing brief, for the validator
+- `assets/example_brief.json` — a passing brief, for the validator
 
 ## Distinct from
 

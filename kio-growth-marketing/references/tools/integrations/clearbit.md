@@ -10,7 +10,7 @@ Company and person data enrichment API for converting leads with 100+ firmograph
 |-------------|-----------|-------|
 | API | Legacy | Person, Company, Combined Enrichment, Reveal, Name to Domain, Prospector; existing keys only (see status) |
 | MCP | - | Not available |
-| CLI | ✓ | [clearbit.js](../../../scripts/clis/clearbit.js) |
+| CLI | ✓ | clearbit.js |
 | SDK | ✓ | Node, Ruby, Python, PHP |
 
 ## Authentication

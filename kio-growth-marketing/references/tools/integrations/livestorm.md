@@ -8,7 +8,7 @@ Video engagement platform for webinars, virtual events, and online meetings with
 |-------------|-----------|-------|
 | API | ✓ | Events, Sessions, People, Recordings, Webhooks |
 | MCP | ✓ | Official remote server at `mcp.livestorm.co` ([docs](https://developers.livestorm.co/docs/model-context-protocol-mcp)), checked 2026-10-27 |
-| CLI | ✓ | [livestorm.js](../../../scripts/clis/livestorm.js) |
+| CLI | ✓ | livestorm.js |
 | SDK | - | REST API with JSON:API format |
 
 ## Authentication

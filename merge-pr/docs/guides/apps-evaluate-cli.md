@@ -127,7 +127,7 @@ separate.
 | Archived primary `FAIL` | 8 |
 | Archived primary `INCONCLUSIVE` | 9 |
 
-The [existing Apps result mapping](../../src/inferrsi/apps/storage/result.py)
+The existing Apps result mapping
 remains authoritative. Publication failures preserve already committed refs
 in the printed result. Explicitly resubmitting the original saved execute
 request uses the original attempt and digest; H returns its original fixed

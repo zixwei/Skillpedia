@@ -1,6 +1,5 @@
 # Neon Type Photo Scribble Poster
 
-![Neon Type Photo Scribble Poster preview](../../styles/neon-type-photo-scribble-poster/preview-16x9.jpg)
 
 A high-impact event poster system built from a toxic neon color field, huge black condensed typography, a centered documentary photo crop, and a raw white spray-marker gesture that cuts across the middle of the composition.
 

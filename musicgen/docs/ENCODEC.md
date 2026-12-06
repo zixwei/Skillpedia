@@ -21,7 +21,7 @@ Please follow the AudioCraft installation instructions from the [README](../READ
 
 ## Training
 
-The [CompressionSolver](../audiocraft/solvers/compression.py) implements the audio reconstruction
+The CompressionSolver implements the audio reconstruction
 task to train an EnCodec model. Specifically, it trains an encoder-decoder with a quantization
 bottleneck - a SEANet encoder-decoder with Residual Vector Quantization bottleneck for EnCodec -
 using a combination of objective and perceptual losses in the forms of discriminators.
@@ -33,10 +33,10 @@ The default configuration matches a causal EnCodec training at a single bandwidt
 We provide sample configuration and grids for training EnCodec models.
 
 The compression configuration are defined in
-[config/solver/compression](../config/solver/compression).
+config/solver/compression.
 
 The example grids are available at
-[audiocraft/grids/compression](../audiocraft/grids/compression).
+audiocraft/grids/compression.
 
 ```shell
 # base causal encodec on monophonic audio sampled at 24 khz

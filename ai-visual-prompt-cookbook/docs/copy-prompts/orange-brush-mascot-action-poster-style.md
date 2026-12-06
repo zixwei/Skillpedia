@@ -1,6 +1,5 @@
 # Orange Brush Mascot Action Poster Style
 
-![Orange Brush Mascot Action Poster Style preview](../../styles/orange-brush-mascot-action-poster-style/preview-16x9.jpg)
 
 A sparse orange-white-black flat illustration system with a white mascot figure, oversized prop, rough black dry-brush linework, orange cheek circles, and screen-printed paper grain.
 

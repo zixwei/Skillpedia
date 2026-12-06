@@ -8,7 +8,7 @@ GitHub REST API for prospecting use cases: listing users who star, fork, or watc
 |-------------|-----------|-------|
 | API | ✓ | Public REST API, well-documented |
 | MCP | - | Several community MCP servers exist; not bundled here |
-| CLI | ✓ | [github-prospects.js](../../../scripts/clis/github-prospects.js) — stargazers, forks, watchers, user, rate-limit |
+| CLI | ✓ | github-prospects.js — stargazers, forks, watchers, user, rate-limit |
 | SDK | ✓ | Official Octokit (JS, Python, Ruby, .NET, Go) |
 
 ## Authentication

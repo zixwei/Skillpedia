@@ -1,6 +1,5 @@
 # Impact Burst Halftone Comic Poster Style
 
-![Impact Burst Halftone Comic Poster Style preview](../../styles/impact-burst-halftone-comic-poster-style/preview-16x9.jpg)
 
 A loud retro comic poster system built from thick black ink, flat high-saturation colors, oversized impact typography, exaggerated illustrated subjects, diagonal props, speech bursts, smoke puffs, halftone dots, and distressed screen-print grain.
 

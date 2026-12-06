@@ -1,6 +1,5 @@
 # Ink Orbit Club
 
-![Ink Orbit Club preview](../../styles/ink-orbit-club/preview-16x9.jpg)
 
 Flat, slightly naive hand-inked maker posters in densely lived-in workshops: cold teal/cyan and grey-green, strong fisheye perspective, fluorescent pink katakana and blue serif top mastheads.
 

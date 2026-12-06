@@ -385,10 +385,10 @@ the [source reading](references/huggingarch-model-sol.md).
 
 ## Helper
 
-[`scripts/model_sol.py`](scripts/model_sol.py) is pure: JSON in, JSON out, and
+`scripts/model_sol.py` is pure: JSON in, JSON out, and
 no I/O, network or device access. Its inputs, outputs and limits are in the
 [helper contract](references/model-sol-contract.md), with a synthetic
-[example](references/model-sol-example.json).
+example.
 
 - `join_checkpoint(header, inventory)`: the bidirectional join, per-name
   element and byte comparison, and the byte checksum.
@@ -411,7 +411,7 @@ includes an offline replay and an optional public checkpoint-header audit.
 
 [`references/huggingarch-model-sol.md`](references/huggingarch-model-sol.md)
 records the source method with per-claim markers, and
-[`references/huggingarch-source-identity.json`](references/huggingarch-source-identity.json)
+`references/huggingarch-source-identity.json`
 records the pinned commit, per-file digests and inspection scope. The checkpoint
 anchor and the two-threshold rule stay with `performance-ceiling-analysis`; this
 owner links to them. Candidate guidance; no local measurement.

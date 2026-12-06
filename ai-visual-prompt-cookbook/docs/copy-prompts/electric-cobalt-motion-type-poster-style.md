@@ -1,6 +1,5 @@
 # Electric Cobalt Motion Type Poster
 
-![Electric Cobalt Motion Type Poster preview](../../styles/electric-cobalt-motion-type-poster-style/preview-16x9.jpg)
 
 A high-energy community-event poster system that combines one full-bleed motion-smeared photograph, a cobalt-blue field, fluorescent green ultra-condensed display type, a compact white-and-orange center lockup, oversized lower-edge numerals, and deliberately imperfect analog print texture.
 

@@ -117,7 +117,7 @@ The next agent should be able to follow every link without needing additional co
 A good handoff is ~50-100 lines. Beyond that signals duplication.
 
 Tactics:
-- Use reference markers `[name](url)` aggressively
+- Use reference markers  aggressively
 - Compress "what's done" to bullet points with refs, not paragraphs
 - Move detailed reasoning into ADRs; reference them in handoff
 - Trust the next agent to read referenced docs

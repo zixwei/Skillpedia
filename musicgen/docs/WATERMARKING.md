@@ -16,10 +16,10 @@ Check the [Github repository](https://github.com/facebookresearch/audioseal) for
 
 ## Training
 
-The [WatermarkSolver](../audiocraft/solvers/watermark.py) implements the AudioSeal's training pipeline. It joins the generator and detector that wrap
-`audioseal.AudioSealWM` and `audioseal.AudioSealDetector` respectively. For the training recipe, see [config/solver/watermark/robustness.yaml](../config/solver/watermark/robustness.yaml).
+The WatermarkSolver implements the AudioSeal's training pipeline. It joins the generator and detector that wrap
+`audioseal.AudioSealWM` and `audioseal.AudioSealDetector` respectively. For the training recipe, see config/solver/watermark/robustness.yaml.
 
-For illustration, we use the three example audios in `datasets`, with datasourc definition in [dset/audio/example.yaml](../config/dset/audio/example.yaml) (Please read [DATASET](./DATASETS.md) to understand AudioCraft's dataset structure.)
+For illustration, we use the three example audios in `datasets`, with datasourc definition in dset/audio/example.yaml (Please read [DATASET](./DATASETS.md) to understand AudioCraft's dataset structure.)
 
 To run the Watermarking training pipeline locally:
 

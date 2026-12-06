@@ -131,7 +131,7 @@ Fields: flags (0 or 128), tag (`issue`, `issuewild`, `iodef`), value in quotes.
 
 ## TXT records: SPF, DKIM, DMARC
 
-These belong to the email stack and are covered in depth in [`linux-mail-server`](../../../04-web-and-mail-services/linux-mail-server/). Quick versions:
+These belong to the email stack and are covered in depth in `linux-mail-server`. Quick versions:
 
 ```
 ; SPF — authorised senders

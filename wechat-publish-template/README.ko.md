@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **한국어** · [Português](README.pt-BR.md)
 
-[![Skill 하나로 조판 30분 줄이기 — 진짜 쓸 수 있는 Skill 만들기 완전 가이드](assets/post-cover.jpg)](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
+[Skill 하나로 조판 30분 줄이기 — 진짜 쓸 수 있는 Skill 만들기 완전 가이드](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
 
 **함께 보는 튜토리얼**: [진짜 쓸 수 있는 Skill 만들기 완전 가이드 — 위챗 공식계정 조판 뜯어보기](https://x.com/MinLiBuilds/status/2055980925452968351?s=20) · [@MinLiBuilds](https://x.com/MinLiBuilds)
 
@@ -65,7 +65,7 @@ Claude Code에서 이렇게 말합니다:
 | "结论 / 重点"(결론 / 핵심) 키워드가 든 문단 | `callout-key`(핵심 카드) |
 | ` ``` ` 코드 블록 | `code`(줄 번호 + 어두운 배경) |
 | 1-3단계짜리 번호 목록 | `steps`(3열 카드) |
-| `![alt](url)` | `figure`(자리 표시, 직접 다시 업로드) |
+|  | `figure`(자리 표시, 직접 다시 업로드) |
 | `- [x]` 할 일 목록 | `checklist`(2열 체크) |
 | 글 끝의 "## 总结"(요약) | `summary` |
 | 글 끝의 팔로우 안내 | `cta-follow`(검정 배경 CTA) |

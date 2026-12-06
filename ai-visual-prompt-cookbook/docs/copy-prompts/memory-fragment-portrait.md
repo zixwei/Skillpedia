@@ -1,6 +1,5 @@
 # Memory Fragment Portrait
 
-![Memory Fragment Portrait preview](../../styles/memory-fragment-portrait/preview-16x9.jpg)
 
 A coarse-halftone black-and-white portrait tiled by a regular white grid; selected cells become faded life photographs, blank paper, and one fluorescent-pink key memory. From afar it is a face; up close it is a relationship.
 

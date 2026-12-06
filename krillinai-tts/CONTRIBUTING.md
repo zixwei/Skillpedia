@@ -12,7 +12,7 @@ Thanks for thinking about contributing. OpenCreator is a local-first creator wor
 |---|---|---|---|
 | Fix a bug or improve a workflow | code | `apps/web/`, `apps/daemon/` | one focused PR with tests |
 | Add a reusable Agent workflow | a **Skill** | [`skills/<your-skill>/`](skills/) | one folder with `SKILL.md` and optional references → [guide](docs/contributing/skills-contributing.md) |
-| Add a reusable image, video, or cover preset | a **Creation template** | [`template/<module>/<id>/<version>/`](template/) | one folder with `template.json` plus assets → [guide](docs/contributing/templates-contributing.md) |
+| Add a reusable image, video, or cover preset | a **Creation template** | `template/<module>/<id>/<version>/` | one folder with `template.json` plus assets → [guide](docs/contributing/templates-contributing.md) |
 | Contribute illustrations, icons, or UI designs | design assets | agreed asset location | one PR with previews, source files, and license |
 | Add an AI or media provider | a **service integration** | relevant Web or Daemon module | one PR with error handling, credential safety, and tests |
 | Improve docs or translations | docs | `README.md`, `docs/`, `docs/<locale>/README.md` | one PR |

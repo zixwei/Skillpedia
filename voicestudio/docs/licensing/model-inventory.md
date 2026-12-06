@@ -65,7 +65,7 @@ separate. Original upstream licence labels and evidence are data, not promises
 that all selected assets or activities are covered.
 
 `scripts/generate_model_license_data.py` generates
-[`model-license-data.json`](model-license-data.json) from the same registry and
+`model-license-data.json` from the same registry and
 catalogue without importing engines or downloading models. It includes all 63
 inventory rows, including dependencies outside the visible catalogue, the
 dynamic families, registry version/digest and source provenance. The website

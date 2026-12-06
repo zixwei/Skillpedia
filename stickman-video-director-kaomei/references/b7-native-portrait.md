@@ -4,7 +4,7 @@ Read this whenever making B7 in **9:16**, alongside the [B7 style contract](b7-p
 
 ## Approved reference and its scope
 
-Inspect the internal [Fast Forward portrait V3 — 10 seconds](../assets/b7/approved-portrait/fast-forward-portrait-v3-10s.mp4). The user accepted this exact preview's native layout and short-caption treatment on **2026-11-13**. It is 1080×1920, 24 fps, 10.000 seconds; SHA-256:
+Inspect the internal Fast Forward portrait V3 — 10 seconds. The user accepted this exact preview's native layout and short-caption treatment on **2026-11-13**. It is 1080×1920, 24 fps, 10.000 seconds; SHA-256:
 
 `b0aa0e97c3b74dbccc79b8cde042efaf25e98e98273e78a55be7485524345a8b`
 

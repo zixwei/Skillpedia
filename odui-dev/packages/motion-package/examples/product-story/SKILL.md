@@ -6,7 +6,7 @@ license: Apache-2.0
 
 # Product Story
 
-Read [MOTION.md](MOTION.md) and [DESIGN.md](DESIGN.md) for the chosen creative system. Read [material requirements](materials/requirements.md) and [input constraints](inputs.schema.json) when adapting content. Preserve user-specified changes and locked content; the supplied presets are fictional examples.
+Read [MOTION.md](MOTION.md) and [DESIGN.md](DESIGN.md) for the chosen creative system. Read [material requirements](materials/requirements.md) and input constraints when adapting content. Preserve user-specified changes and locked content; the supplied presets are fictional examples.
 
 For a concrete starting plan, run from this package directory:
 

@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   พื้นที่ทำงาน AI แบบโอเพนซอร์สและ Skills สำหรับครีเอเตอร์
@@ -27,7 +26,6 @@
 
 </div>
 
-![พื้นที่ทำงาน OpenCreator Agent](../images/opencreator-home-en.png)
 
 ## ภาพรวมโครงการ
 
@@ -61,7 +59,6 @@ Web เป็นการพัฒนาส่วนหน้าเพียง�
 
 เปิด Dashboard เพื่อเขียนบทความ โพสต์ Xiaohongshu หรือสคริปต์วิดีโอสั้น สร้างแอนิเมชันตัวละครเส้น แปลหรือดาวน์โหลดวิดีโอ สร้างภาพปก รูปภาพ หรือวิดีโอ และพากย์เสียงด้วย Text to Speech
 
-![OpenCreator Creator Dashboard](../images/product/opencreator-dashboard-en.png)
 
 > มีการเพิ่มเครื่องมือสร้างสรรค์อย่างต่อเนื่อง
 
@@ -103,7 +100,6 @@ Web เป็นการพัฒนาส่วนหน้าเพียง�
 
 เปิดเทมเพลตเพื่อดูผลลัพธ์ตัวอย่าง พรอมป์ การตั้งค่า แท็ก ผู้สร้าง และแหล่งที่มา เลือก **ใช้เทมเพลตนี้** เพื่อเริ่มสร้าง แล้วปรับอินพุตให้เหมาะกับงาน
 
-![รายละเอียดเทมเพลตสร้างภาพ](../images/product/creation-templates-detail-apex-summit-en.png)
 
 ## Skills
 
@@ -129,7 +125,6 @@ OpenCreator รองรับ Codex Skills ภายในเครื่อง
 
 อธิบายงานด้วยภาษาธรรมชาติ แล้วใช้เครื่องมือแบบภาพเมื่อจำเป็นต้องควบคุมรายละเอียด
 
-![การสนทนาและพื้นที่ทำงานของ OpenCreator](../images/examples/opencreator-auto-clips-en.png)
 
 ### ควบคุมรายละเอียดในพื้นที่ทำงาน
 
@@ -157,16 +152,16 @@ OpenCreator รองรับ Codex Skills ภายในเครื่อง
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -175,25 +170,25 @@ OpenCreator รองรับ Codex Skills ภายในเครื่อง
 ### รูปภาพ
 
 <table><tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr></table>
 
 ### วิดีโอ
 
 <table><tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr></table>
 
 ### เสียงและการถอดเสียง
 
 <table><tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -210,7 +205,6 @@ OpenCreator รองรับ Codex Skills ภายในเครื่อง
 
 โครงการสร้างไฟล์คำบรรยายด้านล่างจากวิดีโอในเครื่องความยาว 46 นาทีด้วยการรันครั้งเดียว โดยไม่ต้องปรับคำบรรยายเอง ผลลัพธ์ที่เผยแพร่ครอบคลุมทั้งวิดีโอ ไม่มีบรรทัดซ้อนกัน แบ่งข้อความอย่างเป็นธรรมชาติ และแปลได้คุณภาพสูง
 
-![ตัวอย่างการจัดแนวคำบรรยาย OpenCreator](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%"><tr>
 <td width="33%">
@@ -239,7 +233,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ตัวแก้ไขคำบรรยายในตัวช่วยให้แก้ไขข้อความต้นฉบับและคำแปลแบบเคียงข้างกัน ดูตัวอย่างวิดีโอแบบซิงโครไนซ์ ใช้รูปคลื่นและไทม์ไลน์ที่เชื่อมโยงกับการเล่น และปรับแต่งสไตล์คำบรรยายได้
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 ### ดาวน์โหลดวิดีโอ
 
@@ -248,37 +241,33 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 แหล่งวิดีโอที่รองรับ:
 
 <table align="center"><tr>
-<td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-<td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+<td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+<td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+<td align="center" width="48"><br /><small><small>X</small></small></td>
+<td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+<td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+<td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+<td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+<td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+<td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+<td align="center" width="48"><br /><small><small>Reddit</small></small></td>
 </tr></table>
 
 การใช้งานขึ้นอยู่กับวิดีโอและภูมิภาค บางแหล่งอาจต้องใช้คุกกี้ของแพลตฟอร์ม
 
-![การเลือกรูปแบบดาวน์โหลดวิดีโอ OpenCreator](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 ### สร้างวิดีโอ
 
 สร้างวิดีโอ AI จากพรอมป์ข้อความหรือภาพอ้างอิงด้วย Seedance ตั้งค่าโมเดล อัตราส่วนภาพ ความละเอียด และระยะเวลา แล้วดูตัวอย่าง สร้างใหม่ หรือดาวน์โหลดแต่ละเวอร์ชันจากพื้นที่ทำงานของโครงการ
 
-![การสร้างวิดีโอ OpenCreator ด้วย Seedance](../images/examples/video-generation-seedance-en.png)
 
 ### แอนิเมชันตัวละครเส้น
 
 OpenCreator พัฒนาชุดตัวละครต้นฉบับนี้ร่วมกับศิลปิน [Harbor Hsia](https://www.behance.net/xiaheyuan1) ผู้สร้าง [Stickman บน Behance](https://www.behance.net/gallery/254715463/Stickman) ตัวละครที่รวมมาช่วยให้รูปลักษณ์ของแต่ละตัวสอดคล้องกันตลอดเวิร์กโฟลว์แอนิเมชัน
 
-![ตัวละครเส้น OpenCreator ที่พัฒนาร่วมกับศิลปิน](../images/examples/stick-figure-characters.webp)
 
 แปลงข้อความหรือเนื้อหา YouTube เป็นแอนิเมชันสมบูรณ์ผ่านเวิร์กโฟลว์ที่แนะนำการตรวจสคริปต์ การบรรยายเสียง การกำหนดเวลา ภาพสตอรีบอร์ด คำบรรยาย การเรนเดอร์ และวิดีโอที่ดาวน์โหลดได้
 
-![เฟรมตัวอย่างแอนิเมชันตัวละครเส้น OpenCreator](../images/examples/stick-figure-animation-frame.jpg)
 
 ## เริ่มต้นใช้งาน
 
@@ -288,7 +277,6 @@ OpenCreator พัฒนาชุดตัวละครต้นฉบับ�
 
 เมื่อเปิดครั้งแรก Desktop จะเริ่ม Runtime ภายในเครื่อง เตรียมโครงการเริ่มต้น และตรวจการตั้งค่า Codex ในเครื่อง หากพบการเข้าสู่ระบบหรือ API key พร้อมการตั้งค่าโมเดลที่ใช้ได้ ให้เลือก **ใช้ Codex ในเครื่องและดำเนินการต่อ** เพื่อนำกลับมาใช้ หรือกำหนดผู้ให้บริการโมเดลรายอื่นในขั้นตอนเริ่มต้นเดียวกัน
 
-![การตั้งค่าผู้ให้บริการโมเดลเมื่อเปิด OpenCreator Desktop ครั้งแรก](../images/product/opencreator-codex-setup.png)
 
 หลังตั้งค่าแล้ว ให้พิมพ์คำขอในช่องสนทนาเพื่อเริ่มงาน หากพบปัญหา โปรดดู [คู่มือผู้ใช้และการแก้ปัญหา](../opencreator-user-guide-and-troubleshooting.md)
 
@@ -454,7 +442,6 @@ OpenCreator/
 
 เปิด **Settings → AI Services** เพื่อตั้งค่าผู้ให้บริการโมเดล การถอดเสียง เสียง และรูปภาพสำหรับพื้นที่ทำงานปัจจุบัน อาจมีหมวดบริการเพิ่มเติมเพื่อเตรียมเครื่องมือที่จะตามมา แต่ละหมวดแสดงเฉพาะฟิลด์ที่ผู้ให้บริการที่เลือกต้องใช้ เช่น Base URL, API Key, โมเดล พร็อกซี หรือข้อมูลรับรองเฉพาะ
 
-![การตั้งค่า API Key บริการ AI ของ OpenCreator](../images/product/opencreator-ai-services-en.png)
 
 ข้อมูลรับรองบันทึกผ่านที่เก็บข้อมูลรับรองของระบบใน Runtime ภายในเครื่อง และไม่ควร commit ลง repository ผู้ให้บริการบางรายที่ทำงานในเครื่องหรือใช้ระบบ เช่น Edge TTS ไม่ต้องใช้ API Key
 
@@ -462,7 +449,6 @@ OpenCreator/
 
 เปิด **Settings → Third-party Components** เพื่อตรวจเวอร์ชัน yt-dlp nightly ที่ใช้งานอยู่ เวอร์ชันที่รวมมากับ OpenCreator แหล่งที่มา และรุ่นล่าสุด OpenCreator ตรวจอัปเดตทุกเจ็ดวันแต่ไม่ติดตั้งอัตโนมัติ การอัปเดตต้องให้ผู้ใช้สั่ง และเวอร์ชันที่ใช้งานได้จะยังอยู่หากการดาวน์โหลด ตรวจสอบ หรือติดตั้งล้มเหลว
 
-![การตั้งค่าคอมโพเนนต์ภายนอกของ OpenCreator](../images/product/opencreator-third-party-components-en.png)
 
 ### ตัวแปรสภาพแวดล้อมของ Runtime
 
@@ -549,17 +535,16 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <p>ผู้ใช้ GitHub จาก<strong>อย่างน้อย 109 ประเทศและภูมิภาค</strong>ได้ให้ Star กับ OpenCreator</p>
 
-<img src="../images/star-coverage-map.svg" alt="แผนที่โลกแสดงประเทศและภูมิภาคที่มีผู้ให้ GitHub Star แก่ OpenCreator" width="760" />
 
 ### ทีมงาน
 
 สมาชิกทีมแต่ละคนรับผิดชอบด้านของตน รวมถึงมาตรฐาน การตรวจและรวมงานที่มีส่วนร่วม และการสนับสนุนชุมชน
 
 <table border="1" cellpadding="12"><tr>
-<td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien" /><br /><a href="https://github.com/wulien">wulien</a><br />โค้ดและแก้บั๊ก</td>
-<td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ออกแบบและทรัพยากรภาพ</td>
-<td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills และเอกสาร</td>
-<td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />การปรับใช้ระดับองค์กร</td>
+<td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />โค้ดและแก้บั๊ก</td>
+<td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ออกแบบและทรัพยากรภาพ</td>
+<td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills และเอกสาร</td>
+<td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />การปรับใช้ระดับองค์กร</td>
 </tr></table>
 
 ### ผู้มีส่วนร่วม
@@ -567,29 +552,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 ขอบคุณทุกคนที่ร่วมพัฒนาโค้ด เอกสาร ให้ข้อเสนอแนะ รายงานปัญหา สร้าง Skills งานออกแบบ และเสนอไอเดีย
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 ### การมีส่วนร่วม
@@ -600,7 +562,7 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 | --- | --- | --- | --- |
 | โค้ด | แก้บั๊ก เวิร์กโฟลว์สร้างสรรค์ ฟีเจอร์ที่ใช้ร่วมกัน | `apps/web/`, `apps/daemon/` | PR ที่มีขอบเขตชัดเจนหนึ่งรายการพร้อมการทดสอบ |
 | Skills | เวิร์กโฟลว์ Agent ที่ใช้ซ้ำได้ | [`skills/`](../../skills/) | หนึ่งโฟลเดอร์ที่มี `SKILL.md` และเอกสารอ้างอิงตามต้องการ → [คู่มือ](../contributing/skills-contributing.md) |
-| เทมเพลตสร้างสรรค์ | พรีเซ็ตภาพ วิดีโอ หรือภาพปกที่ใช้ซ้ำได้ | [`template/`](../../template/) | หนึ่งโฟลเดอร์ที่มี `template.json` และทรัพยากร → [คู่มือ](../contributing/templates-contributing.md) |
+| เทมเพลตสร้างสรรค์ | พรีเซ็ตภาพ วิดีโอ หรือภาพปกที่ใช้ซ้ำได้ | `template/` | หนึ่งโฟลเดอร์ที่มี `template.json` และทรัพยากร → [คู่มือ](../contributing/templates-contributing.md) |
 | ภาพประกอบและออกแบบ | ภาพประกอบ ไอคอน หรือ UI ต้นฉบับ | ตำแหน่งทรัพยากรที่ตกลงกัน | หนึ่ง PR พร้อมตัวอย่าง ไฟล์ต้นฉบับ และใบอนุญาต |
 | เชื่อมบริการภายนอก | รองรับผู้ให้บริการ AI หรือสื่อ | โมดูล Web หรือ Daemon ที่เกี่ยวข้อง | หนึ่ง PR พร้อมการจัดการข้อผิดพลาด ความปลอดภัยของข้อมูลรับรอง และการทดสอบ |
 | เอกสารและการแปล | ปรับปรุงเอกสารหรือเพิ่มภาษา | `README.md`, `docs/`, `docs/<locale>/` | หนึ่ง PR |

@@ -1,6 +1,6 @@
 # A7 · 橡皮管动画风 · Rubber Hose Animation
 
-This is an **A · Director video-model route**. Read [frozen prompts](a7-prompt-contract.md), [acceptance](a7-acceptance.md) and the [reference manifest](../assets/a7/reference-manifest.json). A7 owns its planning, generation and finishing: do not inherit A1–A5's ten-second rounding, five-stage structure, mandatory voice profiles or no-post-text contract, A6 lighting/narration, or a B-style code renderer.
+This is an **A · Director video-model route**. Read [frozen prompts](a7-prompt-contract.md), [acceptance](a7-acceptance.md) and the reference manifest. A7 owns its planning, generation and finishing: do not inherit A1–A5's ten-second rounding, five-stage structure, mandatory voice profiles or no-post-text contract, A6 lighting/narration, or a B-style code renderer.
 
 ## The approved visual grammar
 
@@ -10,7 +10,7 @@ Period scenery uses confident visible pen contours, architectural craftsmanship,
 
 ## Successful default: reference material directly to video
 
-Use the successful MV workflow: **reuse the approved character/style text and an existing kitchen drawing reference, write a compact new scene and timed action, then generate video directly**. The post-office and seaside-pier tests used this route and were explicitly accepted by the user. Their exact expanded prompts and evidence limits are [bundled](../assets/a7/validated-workflow.json).
+Use the successful MV workflow: **reuse the approved character/style text and an existing kitchen drawing reference, write a compact new scene and timed action, then generate video directly**. The post-office and seaside-pier tests used this route and were explicitly accepted by the user. Their exact expanded prompts and evidence limits are bundled.
 
 There is no mandatory new still, still-approval round or 360p/5s probe for every location. The accepted new-location tests used Flow Omni1.2 Flash, **720p · 10 seconds · native 16:9 · one result per scene**. These are observed settings, not a permanent provider guarantee or a universal A7 duration. Follow the user's chosen model, settings and existing spend authorization. A still, lower-cost probe or other diagnostic is useful when a specific failure needs it, or the user requests it; do not introduce extra paid stages automatically.
 
@@ -18,7 +18,7 @@ There is no mandatory new still, still-approval round or 360p/5s probe for every
 
 | Primary drawing reference | Additional location comparisons |
 |---|---|
-| [![Kitchen](../assets/a7/kitchen.jpg)](../assets/a7/kitchen.jpg) | [Courtyard](../assets/a7/courtyard.jpg) · [Attic](../assets/a7/attic.jpg) |
+| Kitchen | Courtyard · Attic |
 
 Inspect the primary image and attach it to the model's supported **material/reference-image input for identity and drawing style**, not its literal first-frame slot. In the successful Flow tests, this was video type **素材**, using the already saved kitchen frame from “02 橡皮管喜剧 · 720p精修”. Verify the attached thumbnail and output settings before submitting. Merely naming the image or viewing it locally does not condition the model. Additional images are optional; do not attach every comparison mechanically.
 

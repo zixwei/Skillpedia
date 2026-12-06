@@ -28,7 +28,7 @@ Write the pages in plain Markdown that reads well on GitHub. The docs site conve
 - The first `# ` heading is dropped (the title shows instead). `> [!TIP]`, `> [!NOTE]` and `> [!WARNING]` become callouts.
 - A line that is entirely `**bold**` followed directly by its answer becomes a collapsible question. Keep each answer to one paragraph.
 - `1. **Step title**` items with their content indented three spaces become steps.
-- `<!-- card icon="..." -->` before a `**[title](url)**` line and its description makes a card. `<!-- llms-ignore -->` and `<!-- /llms-ignore -->` hide a block from the AI index.
+- `<!-- card icon="..." -->` before a `**title**` line and its description makes a card. `<!-- llms-ignore -->` and `<!-- /llms-ignore -->` hide a block from the AI index.
 - Link other pages as `name.md` and other docs pages as `https://sync.so/docs/...`; both become site links. No other relative links, and no `<`, `{` or `}` outside code.
 
 Any change to an English page updates all four translations in the same change: translate the change, then set the translation's `source-sha256` to the sha256 of the new English file (`shasum -a 256 docs/<page>.md`). The validator fails when a translation is missing, stale or has no English page. Keep each language's voice: Spain Spanish with tú, French with vous, Brazilian Portuguese with você, German with du. Keep skill names, commands, URLs and code in English, and translate example prompts but not the paths or URLs inside them.

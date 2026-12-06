@@ -1,8 +1,7 @@
 # Electron dubbing workspace
 
-![Dubbing workspace with the Spanish preview, editable transcript and shared timeline](screenshot-dub.png)
 
-[Compact laptop layout](dubbing/workspace-laptop.webp)
+Compact laptop layout
 
 ## Start a dub
 
@@ -221,7 +220,6 @@ as quality warnings so the user can shorten the text and regenerate only that
 block. Short speech leaves silence at the end of its window.
 
 
-![Bundled original and dubbed samples in the default dark theme.](media/electron/dubbing.png)
 
 > **Historical context:** this page was written while the Electron and Tauri apps
 > coexisted. Mentions of Tauri helpers, pages, tests and regression results describe

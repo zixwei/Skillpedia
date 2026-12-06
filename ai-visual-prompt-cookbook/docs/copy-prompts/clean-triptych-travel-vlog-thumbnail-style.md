@@ -1,6 +1,5 @@
 # Clean Triptych Travel Vlog Thumbnail Style
 
-![Clean Triptych Travel Vlog Thumbnail Style preview](../../styles/clean-triptych-travel-vlog-thumbnail-style/preview-16x9.jpg)
 
 A clean travel-vlog thumbnail system built from three vertical photographic panels, oversized lowercase white destination type, small italic travel annotations, sparse hand-drawn marks, and a soft phone-camera editorial finish.
 

@@ -1,6 +1,5 @@
 # Lime Loop Megatype Action Poster
 
-![Lime Loop Megatype Action Poster preview](../../styles/lime-loop-megatype-action-poster-style/preview-16x9.jpg)
 
 A high-energy studio action-poster system combining an overhead wide-angle photographic subject, enormous stacked dark-green display type, a continuous fluorescent-lime motion loop, clean white negative space, and crisp commercial lighting.
 

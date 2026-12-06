@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | **Français** | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-Un modèle de création est un dossier sous [`template/<module>/<id>/<version>/`](../../../template/) avec un `template.json` et ses ressources locales. Les modèles alimentent les sélecteurs visuels de génération d'images, de vidéos et de couvertures — les utilisateurs partent de votre préréglage plutôt que d'un prompt vide. Ce guide explique comment en ajouter un.
+Un modèle de création est un dossier sous `template/<module>/<id>/<version>/` avec un `template.json` et ses ressources locales. Les modèles alimentent les sélecteurs visuels de génération d'images, de vidéos et de couvertures — les utilisateurs partent de votre préréglage plutôt que d'un prompt vide. Ce guide explique comment en ajouter un.
 
 ---
 

@@ -5,9 +5,9 @@ training, fine-tuning, and evaluating VoiceStudio.
 
 | Use Case | Script | Description |
 |---|---|---|
-| Training from scratch | [run_emilia.sh](run_emilia.sh) | Full pipeline on the Emilia dataset (data check, tokenization, training) |
-| Fine-tuning | [run_finetune.sh](run_finetune.sh) | Fine-tune from a pretrained checkpoint using your own JSONL data |
-| Evaluation | [run_eval.sh](run_eval.sh) | Evaluate WER, speaker similarity, and UTMOS on standard test sets |
+| Training from scratch | run_emilia.sh | Full pipeline on the Emilia dataset (data check, tokenization, training) |
+| Fine-tuning | run_finetune.sh | Fine-tune from a pretrained checkpoint using your own JSONL data |
+| Evaluation | run_eval.sh | Evaluate WER, speaker similarity, and UTMOS on standard test sets |
 
 Training and data preparation need the `train` extra (WebDataset):
 
@@ -19,7 +19,7 @@ uv sync --extra train
 
 ## Training from Scratch (Emilia)
 
-[run_emilia.sh](run_emilia.sh) runs the full pipeline in 3 stages:
+run_emilia.sh runs the full pipeline in 3 stages:
 
 | Stage | What it does |
 |---|---|
@@ -56,7 +56,7 @@ Or run individual stages by setting `stage` and `stop_stage` at the top of the s
 
 ## Fine-tuning
 
-[run_finetune.sh](run_finetune.sh) fine-tunes from a pretrained checkpoint on your own data.
+run_finetune.sh fine-tunes from a pretrained checkpoint on your own data.
 
 ### Step 1: Prepare Your Data
 
@@ -93,7 +93,7 @@ The script will:
 1. Tokenize your audio into WebDataset shards
 2. Launch fine-tuning with `accelerate`
 
-Main difference between fine-tuning config ([config/train_config_finetune.json](config/train_config_finetune.json)) and the Emilia training config ([config/train_config_emilia.json](config/train_config_emilia.json)) are:
+Main difference between fine-tuning config (config/train_config_finetune.json) and the Emilia training config (config/train_config_emilia.json) are:
 
 | Parameter | Emilia (from scratch) | Fine-tune | Why |
 |---|---|---|---|

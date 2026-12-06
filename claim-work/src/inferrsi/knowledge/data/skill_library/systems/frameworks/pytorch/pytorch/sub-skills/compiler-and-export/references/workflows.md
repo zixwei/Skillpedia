@@ -96,7 +96,7 @@ still change mutation, aliasing, hooks or parameter semantics.
    artifact loading and execution on that target; saving an ExportedProgram
    alone does not qualify AOTI deployment.
 
-Run the bundled [export diagnostic](../scripts/export_contract.py) with
+Run the bundled export diagnostic with
 `--batch 3` and optionally `--compile-backend eager`. It creates only a tiny
 module and temporary archive, checks a second valid batch and shape rejection,
 and removes the temporary artifact. `--compile-backend inductor` explicitly
@@ -121,7 +121,7 @@ separate repository or torchao requires independent source/version/consumer
 qualification, not a PyTorch wheel import or this graph's source coverage.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`torch/__init__.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/__init__.py)
 - [`torch/_dynamo/convert_frame.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/_dynamo/convert_frame.py)

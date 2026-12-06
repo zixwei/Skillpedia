@@ -1,6 +1,5 @@
 # Xerox Neon Editorial Collage
 
-![Xerox Neon Editorial Collage preview](../../styles/xerox-neon-editorial-collage-style/preview-16x9.jpg)
 
 A high-impact editorial poster system combining an oversized distressed black headline, one monochrome halftone photo cutout, electric cyan and green registration shadows, horizontal fluorescent paint swashes, loose marker scribbles, and a pale photocopied paper field.
 

@@ -174,8 +174,8 @@ stateDiagram-v2
 
 | 层次 | 已有证据入口 | 证明范围 |
 | --- | --- | --- |
-| 合约与故障 | [后端测试](../../tests/gateway.test.ts) | 路由、Key 脱敏、参考图快照、取消、幂等、供应商协议、工程绑定与真实文件校验 |
-| 上下文与原生保存 | [操作栏测试](../../studio/src/motion/TimelineMediaBar.test.tsx)、[生成流程](../../studio/src/motion/MediaGateway.test.tsx)、[替换桥接](../../studio/src/motion/MotionTimelineMedia.test.tsx)、[保存前校验](../../studio/src/hooks/useDomEditPersist.test.tsx) | 参数与目标传递、过期拒绝、保存与历史边界 |
+| 合约与故障 | 后端测试 | 路由、Key 脱敏、参考图快照、取消、幂等、供应商协议、工程绑定与真实文件校验 |
+| 上下文与原生保存 | 操作栏测试、生成流程、替换桥接、保存前校验 | 参数与目标传递、过期拒绝、保存与历史边界 |
 | 本机端到端 | `tests/` 中的相应用例 | 按当前提交运行；模型调用、实际播放器和目标平台需要独立验收 |
 | 真实产品价值 | 尚待任务观察 | 就地入口能否减少位置重述、候选选择是否减少返工、用户能否理解可用/验证状态；技术测试不证明留存或付费意愿 |
 

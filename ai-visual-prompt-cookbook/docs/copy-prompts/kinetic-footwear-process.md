@@ -1,6 +1,5 @@
 # Kinetic Footwear Process
 
-![Kinetic Footwear Process preview](../../styles/kinetic-footwear-process/preview-16x9.jpg)
 
 A premium, motion-led footwear campaign turns athletic movement into a compact visual process story: a newly invented shoe mechanism is shown through action, sequential states and tactile engineering close-ups, with restrained micro-labels.
 

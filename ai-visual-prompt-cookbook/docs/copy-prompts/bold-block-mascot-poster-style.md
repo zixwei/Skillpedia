@@ -1,6 +1,5 @@
 # Bold Block Mascot Poster Style
 
-![Bold Block Mascot Poster Style preview](../../styles/bold-block-mascot-poster-style/preview-16x9.jpg)
 
 A dense flat poster system built from giant black display type, chunky white mascot figures, thick cartoon outlines, tilted cyan or mint color panels, compact badges, tiny red accents, and a clean off-white print surface.
 

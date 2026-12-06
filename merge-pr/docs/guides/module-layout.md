@@ -5,7 +5,7 @@ execution and retention, Benchmark owns assessment, and Apps composes these
 through CLI and Python entry points. [Architecture](../architecture.md) describes
 the dependencies. This page defines placement, import rules and compatibility.
 The [retired path inventory](#retired-root-modules) records the old package
-root and the [Apps migration inventory](../apps-module-migrations.json) records
+root and the Apps migration inventory records
 retired Apps paths and their replacements.
 
 <a id="tentative-current-ownership"></a>
@@ -41,7 +41,7 @@ handoff binds and projects records; storage owns fixed reads, writes and result 
 Host inspection binds platform probes, integrations own external adapters, and delivery,
 views and legacy own report delivery, read-only presentation and previous run formats.
 
-The [migration inventory](../apps-module-migrations.json) gives each retired import, its
+The migration inventory gives each retired import, its
 replacement, exported names and first removal version. From 0.3.4 use those
 canonical imports. For the engineering verifier use
 `python -m inferrsi.apps.workflows.skill_eval_engineering`, or invoke that installed
@@ -100,7 +100,7 @@ nothing. C2 (#451) moved these out of root
 no forwarding shell or alias.
 
 The package root has exactly two tracked files, `__init__.py` and `__main__.py`,
-as pinned by [the inventory test](../../tests/repository/test_package_root_inventory.py).
+as pinned by the inventory test.
 The build-generated `_version.py` is wheel metadata. New implementation belongs
 in an owning subpackage. See [retired root modules](#retired-root-modules) for
 the former paths and their replacements.

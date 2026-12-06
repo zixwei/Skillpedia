@@ -52,7 +52,7 @@ ba351e8f96c162ed9c32309f24b1d2d75d11a7369168571ebbb0a79d13315332
 
 It is canonical `inferrsi-json-v1`: ASCII key ordering, UTF-8, no BOM, no spaces, no trailing LF. All other fields are byte-identical to the pre-D023 spec, including `request_digest`'s other inputs; the file deliberately does **not** carry a `request_digest` value, since the new digest must be recomputed over the new canonical bytes.
 
-The file itself still carries no `request_digest` field (the spec has none). The documentation digest is landed in [`MANIFEST-d023.json`](MANIFEST-d023.json): `request_digest` is `sha256:` plus the SHA-256 of these canonical bytes. **Who and when:** Apps, when building the evaluation-mode spec, only copies `prepared.recipe.code_sha256` into `CommandStep.expected_code_sha256`. H, at execute registration/claim time and after the final spec is complete (including V24 `seal_generation` when applicable), computes `request_digest` from those canonical bytes and stores it on the attempt and on `ExecutionRecordPayload.request_digest`. This PR records that documentation golden as a reviewable in-repo anchor; it does **not** implement the H path, run execute/assess, or claim a production codec.
+The file itself still carries no `request_digest` field (the spec has none). The documentation digest is landed in `MANIFEST-d023.json`: `request_digest` is `sha256:` plus the SHA-256 of these canonical bytes. **Who and when:** Apps, when building the evaluation-mode spec, only copies `prepared.recipe.code_sha256` into `CommandStep.expected_code_sha256`. H, at execute registration/claim time and after the final spec is complete (including V24 `seal_generation` when applicable), computes `request_digest` from those canonical bytes and stores it on the attempt and on `ExecutionRecordPayload.request_digest`. This PR records that documentation golden as a reviewable in-repo anchor; it does **not** implement the H path, run execute/assess, or claim a production codec.
 
 ## T36–T40 are specifications, not executed integration tests
 
@@ -71,14 +71,14 @@ Local specification files:
 - [`../gate-policy-runstore-and-first-prs.md`](../gate-policy-runstore-and-first-prs.md) — D009/D018, D012-r2 RunStore, D019 first PRs
 - [`../acceptance-criteria.md`](../acceptance-criteria.md) — T01–T40 unique outcomes
 - [`../figures.md`](../figures.md) — figures
-- [`../schemas/contract-v1.schema.json`](../schemas/contract-v1.schema.json) — Draft 2020-12 library, 106 named definitions
-- [`../schemas/INDEX.json`](../schemas/INDEX.json) — machine-derived definition index
+- `../schemas/contract-v1.schema.json` — Draft 2020-12 library, 106 named definitions
+- `../schemas/INDEX.json` — machine-derived definition index
 - [`../dto-field-index.md`](../dto-field-index.md) — machine-derived field index
-- [`d023-conformance-cases.json`](d023-conformance-cases.json) — T36–T40 document vectors plus V32/SCHEMA spec-time vectors (not T37 acceptance)
-- [`execution-spec-d023.json`](execution-spec-d023.json) — current D023 spec example
-- [`MANIFEST-d023.json`](MANIFEST-d023.json) — current-example byte and `request_digest` documentation anchor
-- [`pattern-boundary-cases.json`](pattern-boundary-cases.json) — current paired valid and CR/LF vectors for every schema `pattern`
-- [`t108-v4/MANIFEST.json`](t108-v4/MANIFEST.json) — historic baseline byte manifest (paths `fixtures/<name>` map to `fixtures/t108-v4/<name>`)
+- `d023-conformance-cases.json` — T36–T40 document vectors plus V32/SCHEMA spec-time vectors (not T37 acceptance)
+- `execution-spec-d023.json` — current D023 spec example
+- `MANIFEST-d023.json` — current-example byte and `request_digest` documentation anchor
+- `pattern-boundary-cases.json` — current paired valid and CR/LF vectors for every schema `pattern`
+- `t108-v4/MANIFEST.json` — historic baseline byte manifest (paths `fixtures/<name>` map to `fixtures/t108-v4/<name>`)
 
 Public sources:
 

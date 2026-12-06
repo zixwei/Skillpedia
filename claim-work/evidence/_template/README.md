@@ -8,10 +8,10 @@ Follow the [archiving contract](../../docs/guides/evidence-archiving.md).
 - Goal, compared variants and execution conditions: <description>
 - Source/configuration/input/validator identities: [plan/](plan/)
 - Conclusion and limitations: <PASS / FAIL / INCONCLUSIVE with rationale>
-- Performance and quality: [results/summary.json](results/summary.json)
-- Every attempted trial: [results/trials.jsonl](results/trials.jsonl)
-- Archive authority: [results/artifacts.json](results/artifacts.json)
-- Verification commands, identity pins and comparison rules: [validator/](validator/)
+- Performance and quality: results/summary.json
+- Every attempted trial: results/trials.jsonl
+- Archive authority: results/artifacts.json
+- Verification commands, identity pins and comparison rules: validator/
 
 State sample/failure counts, repetitions and variability, not only best results.
 Generate the trial index from the existing controller or frozen source records;

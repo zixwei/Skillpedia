@@ -8,7 +8,7 @@ Sales CRM for SMBs with built-in calling, email, and pipeline management designe
 |-------------|-----------|-------|
 | API | ✓ | Leads, Contacts, Opportunities, Activities, Tasks |
 | MCP | ✓ | Official remote server at `https://mcp.close.com/mcp` (OAuth) with read, safe-write, and destructive-write scopes ([docs](https://developer.close.com/mcp)) |
-| CLI | ✓ | [close.js](../../../scripts/clis/close.js) |
+| CLI | ✓ | close.js |
 | SDK | - | REST API only |
 
 ## Authentication

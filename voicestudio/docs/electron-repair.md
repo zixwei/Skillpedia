@@ -150,7 +150,7 @@ able to create (and immediately remove) a file there. Verification:
 
 ## Short audiobook test
 
-Use the [audiobook smoke sample](../tests/fixtures/audiobook-agent/audiobook-agent-smoke.txt), an original
+Use the audiobook smoke sample, an original
 four-paragraph narration fixture with clean
 paragraph breaks. Choose **Audiobook**, paste the text, and request a short preview with an
 existing saved voice. Verify the returned project and audio instead of starting a full book.

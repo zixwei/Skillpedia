@@ -1,6 +1,5 @@
 # Kinetic Geometric Doodle Cutouts
 
-![Kinetic Geometric Doodle Cutouts preview](../../styles/kinetic-geometric-doodle-cutouts/preview-16x9.jpg)
 
 A sparse, playful illustration system where a character or object is assembled from oversized flat geometric color pieces, loose black doodle lines, paper grain, and buoyant off-center motion on a warm cream background.
 

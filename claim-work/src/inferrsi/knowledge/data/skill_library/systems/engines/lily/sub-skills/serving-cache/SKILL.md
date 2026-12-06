@@ -32,7 +32,7 @@ is inherent, not configured through that parameter.
 ## Procedure
 
 1. **Screen the request offline.** Use the bundled
-   [request helper](scripts/request_template.py), which constructs or checks
+   request helper, which constructs or checks
    only the documented JSON surface and never contacts a server. The accepted
    fields are `model`, `messages`, `max_tokens`, `stream` and
    `prompt_cache_key`; messages have only `role` and string `content`.

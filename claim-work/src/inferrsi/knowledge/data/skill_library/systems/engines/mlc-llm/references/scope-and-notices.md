@@ -14,10 +14,10 @@ quality and service performance need their own supported consumer and evidence.
 A fallback module can serialize without being runnable, and an automatic
 estimate is not measured free memory or allocation success.
 
-The primary [Apache LICENSE](../LICENSE) and [MLC NOTICE](mlc-notice.md) are
+The primary Apache LICENSE and [MLC NOTICE](mlc-notice.md) are
 retained unchanged. The pinned TVM fork has its own [LICENSE](tvm-license.md)
 including bundled-component listings and [NOTICE](tvm-notice.md), also retained
-unchanged. Original names/hashes are in the [source ledger](source-identity.json).
+unchanged. Original names/hashes are in the source ledger.
 Their owners/bytes are not interchangeable. No vendor tree, model/weight,
 binary metallib or native artifact is copied into this portable graph.
 

@@ -1,6 +1,6 @@
 # Harness component migration baseline
 
-These five session archives were produced with the normal wheel from commit `3efb03ea71356786b19b705e53f65267c17d19bf`, after the runtime-closure and explicit continuation changes. They use synthetic CPU workloads. Keep the archives read-only and replay each case in a fresh directory. The [manifest](manifest.json) records the source archive, wheel and sample SHA-256 values, package version, launch receipts, commands and observed results. The [Harness interface diagram](../../../../src/inferrsi/harness/README.md#managed-session-interfaces) describes the component migration. [Frozen source](https://github.com/InferMatrixLab/InferRSI/archive/3efb03ea71356786b19b705e53f65267c17d19bf.zip) · [Migration and acceptance decisions](https://github.com/InferMatrixLab/InferRSI/issues/702)
+These five session archives were produced with the normal wheel from commit `3efb03ea71356786b19b705e53f65267c17d19bf`, after the runtime-closure and explicit continuation changes. They use synthetic CPU workloads. Keep the archives read-only and replay each case in a fresh directory. The manifest records the source archive, wheel and sample SHA-256 values, package version, launch receipts, commands and observed results. The [Harness interface diagram](../../../../src/inferrsi/harness/README.md#managed-session-interfaces) describes the component migration. [Frozen source](https://github.com/InferMatrixLab/InferRSI/archive/3efb03ea71356786b19b705e53f65267c17d19bf.zip) · [Migration and acceptance decisions](https://github.com/InferMatrixLab/InferRSI/issues/702)
 
 | Frozen input | What the old installed CLI did on a copy |
 | --- | --- |
@@ -28,7 +28,7 @@ py="$scratch/env/bin/python"
 "$py" "$checkout/tests/repository/check_harness_freeze.py" --wheel wheels/inferrsi-*.whl
 ```
 
-The driver compares the 1,021 installed package files to the supplied wheel, checks every registered repository pack through its reader, and verifies the [38 frozen runtime sources](runtime-sources.json). It opens independent copies outside the checkout, observes child launches and verifies both ordinary command paths. The manifest identifies the original wheel. A rebuilt wheel may have different archive timestamps. The source, version, static fingerprint and installed payload checks still apply.
+The driver compares the 1,021 installed package files to the supplied wheel, checks every registered repository pack through its reader, and verifies the 38 frozen runtime sources. It opens independent copies outside the checkout, observes child launches and verifies both ordinary command paths. The manifest identifies the original wheel. A rebuilt wheel may have different archive timestamps. The source, version, static fingerprint and installed payload checks still apply.
 
 Ordinary plans pin the runtime source bytes. A later slice that changes those bytes must check both refusal on old plans and positive recovery on a matching plan. Service-reuse plans pin the package version. P8 and P9 each supply their own normal-wheel version mismatch and version match results, plus a separate same-declared-version test wheel replay against independent copies of these exact samples. Record the actual build, wheel and sample digests in each case. [Recovery acceptance matrix](https://github.com/InferMatrixLab/InferRSI/issues/702#runtime-replay)
 
@@ -66,7 +66,7 @@ test wheel separate from normal build artifacts.
 
 ## Source inventory and related work
 
-The [inventory](inventory.tsv) lists all 72 tracked paths under `src/inferrsi/harness/` at the freeze, including 64 Python files, the README and seven resource packs. The importer column resolves absolute and relative Python imports. The other columns record standalone dotted names, embedded Python probes, file paths and documentation references. An entry in the reference columns can be historical documentation or a test that enforces a boundary. Split mixed modules by function, and repeat the caller search on each migration head.
+The inventory lists all 72 tracked paths under `src/inferrsi/harness/` at the freeze, including 64 Python files, the README and seven resource packs. The importer column resolves absolute and relative Python imports. The other columns record standalone dotted names, embedded Python probes, file paths and documentation references. An entry in the reference columns can be historical documentation or a test that enforces a boundary. Split mixed modules by function, and repeat the caller search on each migration head.
 
 Some dependencies require a symbol-level review when files move.
 

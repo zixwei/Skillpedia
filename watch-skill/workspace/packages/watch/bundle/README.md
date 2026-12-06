@@ -28,7 +28,7 @@ journals elsewhere and the Library reports `empty`.
 
 That is the whole installation. The package declares `dsh.bundle.patch`, so DSH
 reconciles it into the profile's layer stack and applies
-[`cordis.patch.yml`](cordis.patch.yml) after its own layers.
+`cordis.patch.yml` after its own layers.
 
 This bundle's media capabilities are the engine's, so install it with the
 extras rather than bare:

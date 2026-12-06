@@ -19,7 +19,7 @@ Upstream root LICENSE is Apache-2.0, copyright 2023-2024 SGLang Team (L1).
 The composed pipeline, executor and stage files carry FastVideo copied/adapted
 attribution; scheduler utilities also attribute Diffusers. Preserve those origins
 when adapting code. This guide paraphrases mechanisms and carries no upstream
-implementation. The candidate's [complete upstream license](../LICENSE) remains
+implementation. The candidate's complete upstream license remains
 packaged. A future code copy must separately retain applicable notices and licenses.
 
 ## F1: execution intervals and resource placement are separate

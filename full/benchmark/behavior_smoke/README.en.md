@@ -25,8 +25,8 @@ With no arguments it only prints help and **never** calls an LLM.
 
 ## What it covers
 
-The self-authored small workspace [`fixtures/mini_course/`](fixtures/mini_course) (**no copyrighted content**, general CS knowledge) covers all 6 question types
-and passes `scripts/validate_workspace.py`. Each scenario ([`scenarios.json`](scenarios.json)) has one **deterministic detector**:
+The self-authored small workspace `fixtures/mini_course/` (**no copyrighted content**, general CS knowledge) covers all 6 question types
+and passes `scripts/validate_workspace.py`. Each scenario (`scenarios.json`) has one **deterministic detector**:
 
 | Scenario | Behavior claim | Default (deterministic) check |
 | :-- | :-- | :-- |

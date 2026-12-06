@@ -159,9 +159,9 @@ substantive inspection from directory discovery and names remaining boundaries.
 3. Establish correctness before changing precision, compilation, allocator or
    overlap policy. Keep producer ordering, storage lifetime and completion
    observations distinct.
-4. Use [runtime smoke examples](scripts/runtime_smoke.py) only after selecting
+4. Use runtime smoke examples only after selecting
    their exact case and `--run`; the default is non-executing. The
-   [operator contract checker](scripts/operator_contract.py) requires only
+   operator contract checker requires only
    standard-library Python and checks declarations, not a device kernel.
 5. Return exact stack identities, chosen path, observations and pass/fail/not-run
    scope. Restore a known-correct configuration if a bounded experiment fails.

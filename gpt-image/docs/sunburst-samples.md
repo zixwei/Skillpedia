@@ -8,18 +8,18 @@ a new cutaway brief with the existing gallery image as its reference.
 
 | Sample | Prompt and attribution | Endpoint | Size | Result |
 |---|---|---|---|---|
-| [Watch assembly](technical-illustration/meridian8-sunburst.png) | [No. 113, Curated](../skills/gpt-image/references/gallery-technical-illustration.md) | `/v1/images/generations` | `2048x2048` | HTTP 200 |
-| [Cafe cutaway](isometric/cafe-cutaway-sunburst.png) | [No. 54, Curated adaptation; reference: EvoLinkAI](../skills/gpt-image/references/gallery-isometric.md) | `/v1/images/edits` | `2048x2048` | HTTP 200 |
-| [Thriller poster](typography-posters/saul-bass-sunburst.png) | [No. 35, Curated](../skills/gpt-image/references/gallery-typography-and-posters.md) | `/v1/images/generations` | `768x1024` | HTTP 200 |
-| [Oolong product](product-food/aurora-oolong-sunburst.png) | [No. 59, source credited in gallery](../skills/gpt-image/references/gallery-product-and-food.md) | `/v1/images/generations` | `1024x1024` | HTTP 200 |
-| [Winter chess edit](edit-endpoint-showcase/chess-winter-sunburst.png) | [No. 101, OpenAI Cookbook](../skills/gpt-image/references/gallery-edit-endpoint-showcase.md) | `/v1/images/edits` | `1536x1024` | HTTP 200 |
+| Watch assembly | [No. 113, Curated](../skills/gpt-image/references/gallery-technical-illustration.md) | `/v1/images/generations` | `2048x2048` | HTTP 200 |
+| Cafe cutaway | [No. 54, Curated adaptation; reference: EvoLinkAI](../skills/gpt-image/references/gallery-isometric.md) | `/v1/images/edits` | `2048x2048` | HTTP 200 |
+| Thriller poster | [No. 35, Curated](../skills/gpt-image/references/gallery-typography-and-posters.md) | `/v1/images/generations` | `768x1024` | HTTP 200 |
+| Oolong product | [No. 59, source credited in gallery](../skills/gpt-image/references/gallery-product-and-food.md) | `/v1/images/generations` | `1024x1024` | HTTP 200 |
+| Winter chess edit | [No. 101, OpenAI Cookbook](../skills/gpt-image/references/gallery-edit-endpoint-showcase.md) | `/v1/images/edits` | `1536x1024` | HTTP 200 |
 
 The watch and cafe are the current README showcase. The earlier poster,
 product and chess outputs remain in the Reference Gallery.
 
 All three generation requests used `moderation=auto`. The cafe edit used
-[`isometric-cafe.png`](isometric/isometric-cafe.png); the chess edit used
-[`chess-midgame.png`](photography/chess-midgame.png). Each edit had one
+`isometric-cafe.png`; the chess edit used
+`chess-midgame.png`. Each edit had one
 reference; mask, input fidelity and edit moderation were omitted. Output PNG
 dimensions match the requested dimensions. There were five requests and five
 saved images, with no retries or model switches.

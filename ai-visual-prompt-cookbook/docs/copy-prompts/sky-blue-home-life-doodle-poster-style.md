@@ -1,6 +1,5 @@
 # Sky Blue Home Life Doodle Poster Style
 
-![Sky Blue Home Life Doodle Poster Style preview](../../styles/sky-blue-home-life-doodle-poster-style/preview-16x9.jpg)
 
 A naive flat poster system with a full sky-blue field, a rough house-shaped white inset, giant uneven black hand-lettering, small badge labels, and simple thick-outlined cartoon home-life scenes drawn like marker doodles.
 

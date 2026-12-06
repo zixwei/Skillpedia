@@ -3,11 +3,11 @@
 - Governing [acceptance issue](https://github.com/InferMatrixLab/InferRSI/issues/593).
 - [Experience and limitations](../../docs/realtime-venus-vllm-omni.md).
 - [Frozen task](plan/TASK.md), [validator](validator/README.md),
-  [source pointer](patch/README.md), [results](results/summary.json) and the
-  complete managed-round [step index](results/trials.jsonl).
+  [source pointer](patch/README.md), results and the
+  complete managed-round step index.
 - The [full-duplex follow-up](plan/duplex-followup.md) has separate
-  [functional results](results/duplex-functional.json) and a public
-  [archived lifecycle probe](validator/duplex_lifecycle.py). For new runs, use
+  functional results and a public
+  archived lifecycle probe. For new runs, use
   the [revised probe and replay prerequisites](validator/README.md), which
   document the archived gate's limitations. These checks do not change
   the frozen HTTP performance experiment or establish a duplex speedup.

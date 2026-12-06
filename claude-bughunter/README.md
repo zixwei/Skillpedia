@@ -1,4 +1,3 @@
-![claude-bughunter banner](assets/banner-v2.svg)
 
 # claude-bughunter
 
@@ -13,14 +12,12 @@ Built by **[Sachin Sharma](https://www.linkedin.com/in/sachinsharma8080/)** — 
   <a href="https://www.apismart.ai/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/apismart-dark.png">
-      <img alt="ApiSmart" src="assets/sponsors/apismart-light.png" height="28" align="middle">
     </picture>
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://threatwatch360.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/tw360-badge-dark.svg">
-      <img alt="ThreatWatch360" src="assets/sponsors/tw360-badge-light.svg" height="26" align="middle">
     </picture>
   </a>
 </p>
@@ -106,7 +103,6 @@ That's it. Open Claude Code and describe what you're testing in plain English �
 
 ## Runs on multiple agent harnesses
 
-![One install, agent harnesses — Claude Code, OpenCode, Codex CLI, Hermes Agent, Google AntiGravity](assets/harness-routing.svg)
 
 The skills are plain [Agent Skills](https://docs.claude.com/en/docs/claude-code/skills) — the same `SKILL.md` format that **Claude Code · OpenCode · OpenAI Codex CLI · Hermes Agent · Google AntiGravity** all load. One command installs them everywhere:
 
@@ -138,7 +134,6 @@ pwsh ./scripts/install.ps1 -All -BurpMcp
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="assets/star-history-dark.svg" />
    <source media="(prefers-color-scheme: light)" srcset="assets/star-history-light.svg" />
-   <img alt="Star history chart for Claude-BugHunter" src="assets/star-history-light.svg" width="840" />
  </picture>
 </a>
 
@@ -293,7 +288,6 @@ The per-class `hunt-*` skills address gap-zero (*"what should I look for in weba
 <p align="center">
   <a href="https://www.apismart.ai/"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/apismart-dark.png">
-    <img alt="ApiSmart" src="assets/sponsors/apismart-light.png" width="210">
   </picture></a>
 </p>
 
@@ -302,7 +296,6 @@ The per-class `hunt-*` skills address gap-zero (*"what should I look for in weba
 <p align="center">
   <a href="https://threatwatch360.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/tw360-dark.svg">
-    <img alt="ThreatWatch360" src="assets/sponsors/tw360-light.svg" width="430">
   </picture></a>
 </p>
 

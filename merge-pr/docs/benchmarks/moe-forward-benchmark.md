@@ -8,7 +8,7 @@
 任务允许研究路由和重排开销、融合、冗余计算、通信组织及同步消除；
 例如比较 AllGather 和 AllToAll 派发，但某一种优化并不保证有效。
 完整定义在 [TASK.md](../../src/inferrsi/benchmark/tasks/moe-forward-npu/TASK.md)，
-固定形状和误差容差在 [task.json](../../src/inferrsi/benchmark/tasks/moe-forward-npu/task.json)。
+固定形状和误差容差在 task.json。
 题目参考所引用版本的 vLLM-Ascend MoE 结构，代码独立编写，按 Apache-2.0 分发。
 它不包含完整 vLLM 服务，也不能据此声称整模型或服务获得相同加速。
 

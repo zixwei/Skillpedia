@@ -12,7 +12,7 @@
 |---|---|---|---|
 | 修复 Bug 或改进工作流 | 代码 | `apps/web/`、`apps/daemon/` | 一个聚焦的 PR，附测试 |
 | 添加可复用的 Agent 工作流 | **Skill** | [`skills/<your-skill>/`](../../skills/) | 一个文件夹，含 `SKILL.md` 和可选的 references → [指南](./contributing/skills-contributing.md) |
-| 添加可复用的图像、视频或封面预设 | **创作模板** | [`template/<module>/<id>/<version>/`](../../template/) | 一个文件夹，含 `template.json` 和素材 → [指南](./contributing/templates-contributing.md) |
+| 添加可复用的图像、视频或封面预设 | **创作模板** | `template/<module>/<id>/<version>/` | 一个文件夹，含 `template.json` 和素材 → [指南](./contributing/templates-contributing.md) |
 | 贡献插画、图标或 UI 设计 | 设计资产 | 约定的资产位置 | 一个 PR，附预览、源文件和授权说明 |
 | 接入 AI 或媒体服务 | **服务集成** | 相关 Web 或 Daemon 模块 | 一个 PR，含错误处理、凭证安全和测试 |
 | 改进文档或翻译 | 文档 | `README.md`、`docs/`、`docs/<locale>/README.md` | 一个 PR |

@@ -228,5 +228,5 @@ source changes, writer locks, publication faults, hostile text/paths and histori
 adapters. Project and Benchmark lifecycle tests exercise automatic export through
 real CPU subprocess fixtures and retry without remeasurement. These verify software
 behavior, not accelerator performance. The service-reuse tests also cover
-[export without a file fingerprint](../../tests/apps/test_project_service_reuse.py).
+export without a file fingerprint.
 RFC adoption and real campaign performance acceptance remain separate.

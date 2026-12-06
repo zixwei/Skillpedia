@@ -27,7 +27,7 @@ Use this collection to prepare a dedicated engine, compare architectures or desi
 2. Use ordinary `inferrsi find "QUESTION"` separately for each decision about the model,
    framework, task, modality or mechanism. For MiniMax-H3, follow the hit for the
     to its
-   [model profile](../../../systems/engines/h3-c/audit-h3-runtime-residency/references/minimax-h3-profile.json).
+   model profile.
    For an unfamiliar model, derive the questions from its pinned model card and checkpoint.
    Open relevant hits at their returned revisions. Merge repeated owners at the same revision,
    retain each contributing question and note any unanswered ones. During an optimization round,

@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="VoiceStudio 在 Trendshift 上的熱度排名徽章" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>戰略贊助商</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>戰略贊助商</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>特別贊助商</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="應用導覽：聲音克隆、聲音設計、配音和模型管理" width="100%" />
     </picture>
-  </a><br />
-  <sub>演示工作區 · 預設深色主題 · <a href="../../docs/media/electron/voicestudio.mp4">觀看高畫質演示</a></sub>
+  <br />
+  <sub>演示工作區 · 預設深色主題 · 觀看高畫質演示</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="使用內建演示聲音的聲音克隆工作區" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">聲音克隆</a></strong><br />
       用一段清晰的參考錄音，生成熟悉聲音的語音。
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="影片配音工作區" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">影片配音</a></strong><br />
       翻譯並配音影片，讓語音與原片時間對齊。
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="在聲音設計工作區中描述聲音" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">聲音設計</a></strong><br />
       用文字描述你想要的聲音，然後生成。
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="安裝和管理本地語音模型" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">本地模型</a></strong><br />
       自由選擇引擎，只下載你需要的模型。
     </td>
@@ -95,8 +93,8 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="工作區概覽" width="100%" /></a><br /><strong>工作區概覽</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="模型組合" width="100%" /></a><br /><strong>模型組合</strong></td>
+    <td width="50%"><br /><strong>工作區概覽</strong></td>
+    <td width="50%"><br /><strong>模型組合</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@
 
 從預設的 **VoiceStudio**（由 k2-fsa/OmniVoice 驅動）開始，或在模型管理器中從數十種其他引擎中挑選。參見[功能與引擎目錄](../../docs/feature-catalog.md)。
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro 和 Cloud
 
@@ -117,7 +115,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       適合在多台機器上承接付費客戶專案。
       <ul>
         <li>用於客戶專案、涵蓋 VoiceStudio 程式碼的商業授權，透過電子郵件寄給你</li>
@@ -129,7 +127,7 @@
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">查看 Pro 方案 →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       託管的語音和配音 API，即將推出，不需要 GPU。
       <ul>
         <li>語音合成、聲音設計和經同意的聲音複製</li>
@@ -154,7 +152,7 @@
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · 安裝指令碼</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · 安裝指令碼</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ Intel Mac 可執行應用介面；請連線另一臺電腦上的 VoiceStudio 後
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 實驗性的 [Windows ROCm 設定](../../docs/install/windows-rocm.md)支援目標為 `gfx1030`、`gfx1031` 或 `gfx1032` 的部分 RDNA 2 RX 6000 顯示卡，不包括 RX 6500 XT（`gfx1034`）。個別固定版本的 CTranslate2 組建包含用於 RX 6700 XT 轉錄的原生 `gfx1031` 核心；設定程序會檢查 GPU 核心的實際執行。RX 6700 XT 測試也涵蓋原生 Torch 語音生成與 PyTorch Whisper。ROCm 10 的 faster-whisper 使用獨立的推論程序，以安全地選擇 CPU 或回退至 CPU。其他顯示卡與工作負載仍受指南中驗證範圍的限制。效能預設會在儲存已變更的引擎選擇前，透過離線子程序驗證執行環境的就緒狀態，並在已安裝的執行環境失敗時保留備援方案。
 
@@ -235,7 +233,7 @@ irm https://voicestudio.sh/install.ps1 | iex
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ printf 'API key: %s\n' "$OMNIVOICE_API_KEY"
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · F-Droid 軟體倉庫</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · F-Droid 軟體倉庫</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · 側載</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA · 側載</summary>
 
 <blockquote>
 
@@ -516,9 +514,9 @@ https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
 VoiceStudio 應用程式免費使用，不需要付費雲服務。贊助者讓它持續釋出新版本：贊助資金用於維護者時間、測試硬體、程式碼簽名和釋出基礎設施。
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 如有贊助意向，請聯絡 [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh)。
@@ -578,4 +576,4 @@ VoiceStudio 應用程式免費使用，不需要付費雲服務。贊助者讓�
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

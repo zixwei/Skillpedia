@@ -41,7 +41,7 @@ unavailable Apple Metal evidence remains **BLOCKED_REQUIRED_BACKEND**.
    length. Query packing and additive-mask packing are separate flags. Do not
    assume one determines the other in a real request.
 4. For declared arithmetic and selected metadata checks, use the bundled
-   [screen_prefill_metadata.py](scripts/screen_prefill_metadata.py) with its
+   screen_prefill_metadata.py with its
    [complete schema and limits](references/helper-contract.md):
 
    ```bash

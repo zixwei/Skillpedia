@@ -2,7 +2,6 @@
 
 A curated collection of **agent skills** for designers and builders using **Codex**, **Claude**, **Cursor**, and other AI coding agents to build rich user interfaces, playable games, frontend systems, agent loops, automations, and reusable workflows.
 
-![Aura Build super prompt workflow](assets/aura-build-superprompt.gif)
 
 Use these skills with **Codex**, **Claude Design**, [**Aura Build**](https://aura.build), **Lovable**, and the rest of your agent stack to turn references into prompts, generate detailed landing pages, build playable Three.js systems, and create reusable implementation workflows.
 
@@ -392,7 +391,7 @@ Player systems and feedback:
 Assets, performance, QA, and release:
 - `game-dev-character-model`, `build-rigged-game-assets`, `build-hybrid-game-assets`, `build-vesperfall-review-assets`, `optimize-threejs-games`, `test-playable-web-games`, `ship-web-games`
 
-Demo: [`game-dev-character-model`](agent-skills/game-development/game-dev-character-model/demo/index.html) - a concept image, the A-pose before/after and the four check views of an original heroine.
+Demo: `game-dev-character-model` - a concept image, the A-pose before/after and the four check views of an original heroine.
 
 ### Web design (97)
 
@@ -497,4 +496,4 @@ git push origin main
 ---
 
 ## License
-MIT License. See [LICENSE](LICENSE).
+MIT License. See LICENSE.

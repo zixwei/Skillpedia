@@ -25,7 +25,7 @@ MusicGen-Stem requires a GPU with at least 16 GB of memory for running inference
 
 ## Usage
 
-1. You can play with MusicGen-Style by running the jupyter notebook at [`demos/musicgen_style_demo.ipynb`](../demos/musicgen_style_demo.ipynb) locally (if you have a GPU).
+1. You can play with MusicGen-Style by running the jupyter notebook at `demos/musicgen_style_demo.ipynb` locally (if you have a GPU).
 2. You can use the gradio demo locally by running python -m demos.musicgen_style_app --share.
 3. You can play with MusicGen by running the jupyter notebook at demos/musicgen_style_demo.ipynb locally (if you have a GPU).
 
@@ -141,7 +141,7 @@ for idx, one_wav in enumerate(wav):
 
 
 ## Training
-To train MusicGen-Style, we use the [MusicGenSolver](../audiocraft/solvers/musicgen.py).
+To train MusicGen-Style, we use the MusicGenSolver.
 
 Note that **we do NOT provide any of the datasets** used for training MusicGen-Style.
 We provide a dummy dataset containing just a few examples for illustrative purposes.
@@ -151,12 +151,12 @@ Please read first the [TRAINING documentation](./TRAINING.md), in particular the
 
 ### Example configurations and grids
 
-We provide the configuration to reproduce the training of MusicGen-Style in [config/solver/musicgen/musicgen_style_32khz.yaml](../config/solver/musicgen/musicgen_style_32khz.yaml),
+We provide the configuration to reproduce the training of MusicGen-Style in config/solver/musicgen/musicgen_style_32khz.yaml,
 
-In particular, the conditioner configuration is provided in [/config/conditioner/style2music.yaml](../config/conditioner/style2music.yaml).
+In particular, the conditioner configuration is provided in /config/conditioner/style2music.yaml.
 
 The grid to train the model is 
-[audiocraft/grids/musicgen/musicgen_style_32khz.py](../audiocraft/grids/musicgen/musicgen_style_32khz.py).
+audiocraft/grids/musicgen/musicgen_style_32khz.py.
 
 ```shell
 # text-and-style-to-music

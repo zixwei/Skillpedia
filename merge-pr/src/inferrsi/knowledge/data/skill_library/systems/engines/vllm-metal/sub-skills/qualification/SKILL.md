@@ -36,7 +36,7 @@ native/model/serving qualification or an empirical skill-efficacy result.
    with controlled machine state and topology, retain failed/noisy/slow trials,
    and verify the worker's actual route separately from expensive captures.
    No helper or upstream reported number substitutes for that experiment.
-7. Use the offline [record summarizer](scripts/summarize_serving_records.py)
+7. Use the offline record summarizer
    only to inspect descriptive completed subsets while retaining failure
    counts. It executes no engine and always returns evidence `INCONCLUSIVE`.
    Read its [schema and limits](references/record-schema.md) before use.

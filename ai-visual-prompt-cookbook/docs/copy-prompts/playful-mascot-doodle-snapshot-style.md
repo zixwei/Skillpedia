@@ -1,6 +1,5 @@
 # Playful Mascot Doodle Snapshot Style
 
-![Playful Mascot Doodle Snapshot Style preview](../../styles/playful-mascot-doodle-snapshot-style/preview-16x9.jpg)
 
 A casual real-life social photo transformed into a playful poster by layering original cartoon mascot stickers, hand-drawn outlines, ribbon headline panels, sparkles, spirals, and sketchy decorative marks over the photographic scene.
 

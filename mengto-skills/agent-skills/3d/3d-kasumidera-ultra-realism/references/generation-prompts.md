@@ -1,6 +1,6 @@
 # Generation prompts from Kasumidera
 
-These are original text inputs from the production notebook and saved generation requests. Where a prompt refers to an attached image, supply your own locked frame, contact sheet or isolated specimen. The runtime game frames in the [visual study](../demo/index.html) show the result after modeling and lighting. The generation targets were art direction.
+These are original text inputs from the production notebook and saved generation requests. Where a prompt refers to an attached image, supply your own locked frame, contact sheet or isolated specimen. The runtime game frames in the visual study show the result after modeling and lighting. The generation targets were art direction.
 
 ## Gate target and isolated assets
 

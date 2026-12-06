@@ -6,7 +6,7 @@
 
 | Criterion | Level | Requirement | Common Violation |
 |-----------|-------|-------------|------------------|
-| 1.1.1 Non-text Content | A | All images have `alt` text; decorative images use `alt=""` or `role="presentation"` | `<img src="logo.png">` without alt |
+| 1.1.1 Non-text Content | A | All images have `alt` text; decorative images use `alt=""` or `role="presentation"` | `<img>` without alt |
 
 ### 1.2 Time-Based Media
 

@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | **Español** | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-Una plantilla de creación es una carpeta dentro de [`template/<módulo>/<id>/<versión>/`](../../../template/) con un `template.json` y sus recursos locales. Las plantillas alimentan los selectores visuales de generación de imágenes, videos y portadas: los usuarios empiezan desde tu preset en lugar de un prompt en blanco. Esta guía explica cómo añadir una.
+Una plantilla de creación es una carpeta dentro de `template/<módulo>/<id>/<versión>/` con un `template.json` y sus recursos locales. Las plantillas alimentan los selectores visuales de generación de imágenes, videos y portadas: los usuarios empiezan desde tu preset en lugar de un prompt en blanco. Esta guía explica cómo añadir una.
 
 ---
 

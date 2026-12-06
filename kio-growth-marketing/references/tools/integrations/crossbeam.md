@@ -8,7 +8,7 @@ Partner ecosystem platform (now part of Reveal) for sharing account data with pa
 |-------------|-----------|-------|
 | API | ✓ | Partners, Populations, Overlaps, Reports, Threads |
 | MCP | ✓ | [Claude connector](https://claude.com/connectors/crossbeam) |
-| CLI | ✓ | [crossbeam.js](../../../scripts/clis/crossbeam.js) |
+| CLI | ✓ | crossbeam.js |
 | SDK | - | REST API only |
 
 ## Authentication

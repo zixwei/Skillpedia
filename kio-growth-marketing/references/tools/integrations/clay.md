@@ -8,7 +8,7 @@ Data enrichment and outbound automation platform for building lead lists with wa
 |-------------|-----------|-------|
 | API | ✓ | Tables, People Enrichment, Company Enrichment |
 | MCP | ✓ | Official hosted server at `https://api.clay.com/v3/mcp` (OAuth): find and enrich people and companies, run your Clay workflows ([guide](https://www.clay.com/guides/clay-mcp)) |
-| CLI | ✓ | [clay.js](../../../scripts/clis/clay.js) |
+| CLI | ✓ | clay.js |
 | SDK | - | REST API only |
 
 ## Authentication

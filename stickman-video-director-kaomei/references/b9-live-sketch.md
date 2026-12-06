@@ -1,8 +1,8 @@
 # B9 · 白板图解风 · Whiteboard Animation
 
-Use for the user's selected B9 / 白板图解风 / Whiteboard Animation. This is one style with native 16:9 and 9:16 layouts, not two styles. Read this guide, [six-part acceptance](b9-live-sketch-acceptance.md) and the [approved reference index](../assets/b9/reference-index.json); inspect the exact V29 landscape and V30 portrait drawing processes before planning. Their accepted effect is the target for capable code agents such as Codex and Claude Code, not merely successful encoding. Genuine tool limitations must be stated; they do not establish sample equivalence or waive a required check.
+Use for the user's selected B9 / 白板图解风 / Whiteboard Animation. This is one style with native 16:9 and 9:16 layouts, not two styles. Read this guide, [six-part acceptance](b9-live-sketch-acceptance.md) and the approved reference index; inspect the exact V29 landscape and V30 portrait drawing processes before planning. Their accepted effect is the target for capable code agents such as Codex and Claude Code, not merely successful encoding. Genuine tool limitations must be stated; they do not establish sample equivalence or waive a required check.
 
-The two current gallery films demonstrate mouse editing at normal speed. In [Bridging the Gap](../assets/b9/b9-bridge.mp4), follow the copied plank from paste to alignment. In [One Umbrella for Two](../assets/b9/b9-umbrella.mp4), follow the grouped umbrella through dragging and resizing.
+The two current gallery films demonstrate mouse editing at normal speed. In Bridging the Gap, follow the copied plank from paste to alignment. In One Umbrella for Two, follow the grouped umbrella through dragging and resizing.
 
 ## Visual identity and explanatory method
 
@@ -18,7 +18,7 @@ New B9 work must visibly feel drawn **one stroke after another**, not like sever
 
 Plan semantic order before assigning times: establish the relevant contour/action, complete its necessary details, then add its label/relation. Give handwriting a readable letter/stroke sequence. Preserve changes of speed and deliberate pen lifts; a rigid constant-speed trace or a complex object completed in an imperceptible burst does not establish the required hand-drawn rhythm. Fit the work to the actual speech through simpler meaningful geometry or a better sequence, not by drawing more groups simultaneously. Do not blindly serialize an already crowded schedule without checking narration timing and explanatory order again.
 
-Keep an inspectable stroke ledger with `scene`, unique stroke identity, `gid` (owner), `start` and `end` in seconds. Before rendering, run [the scheduling check](../scripts/b9_check_stroke_schedule.py):
+Keep an inspectable stroke ledger with `scene`, unique stroke identity, `gid` (owner), `start` and `end` in seconds. Before rendering, run the scheduling check:
 
 ```sh
 python3 scripts/b9_check_stroke_schedule.py /absolute/project/strokes.json --report /absolute/project/stroke-schedule-review.json
@@ -40,7 +40,7 @@ Pause writing while acquiring, dragging, landing and releasing the selected obje
 
 ## Approved serial-drawing and drag regression
 
-The user-approved **Ctrl+Z landscape v2** in the [reference index](../assets/b9/reference-index.json) supplements V29/V30 specifically for the corrected one-pen process and visible editor dragging. Inspect the early drawing and later causal-map construction, and the completed-owner operations around 17s (align a statement), 26s (place the trophy/label) and 28s (place a memory card). Match the observable process: sequential stroke completion across all groups; selection acquisition; continuous same-owner movement with attached UI; clear landing and release before writing resumes.
+The user-approved **Ctrl+Z landscape v2** in the reference index supplements V29/V30 specifically for the corrected one-pen process and visible editor dragging. Inspect the early drawing and later causal-map construction, and the completed-owner operations around 17s (align a statement), 26s (place the trophy/label) and 28s (place a memory card). Match the observable process: sequential stroke completion across all groups; selection acquisition; continuous same-owner movement with attached UI; clear landing and release before writing resumes.
 
 This is an accepted effect reference, not a fixed storyboard: plan the operation count, duration, displacement and location for the new narration and target viewing size. Preserve native portrait composition and recheck perceptibility there; landscape acceptance does not approve a portrait output. User approval is recorded separately from the agent's frame-based review; it does not retroactively establish playback/listening that was not performed.
 
@@ -96,7 +96,7 @@ Use clean cuts between explanation canvases, starting the new drawing when its f
 
 ## Required handoff
 
-Apply the [acceptance contract](b9-live-sketch-acceptance.md) to **each actual encoded ratio**, using [the review template](b9-live-sketch-review-template.json). Check every semantic unit, later sequences and ending, repair internally, and preserve the recorded review method honestly. Technical success is one of six checks. `ready_for_user_review` means internally checked, not user accepted. Deliver video, verified containing-folder link, the actual review record and the written music notice/credits above; local standards updates alone authorize no generation, publication or installation.
+Apply the [acceptance contract](b9-live-sketch-acceptance.md) to **each actual encoded ratio**, using the review template. Check every semantic unit, later sequences and ending, repair internally, and preserve the recorded review method honestly. Technical success is one of six checks. `ready_for_user_review` means internally checked, not user accepted. Deliver video, verified containing-folder link, the actual review record and the written music notice/credits above; local standards updates alone authorize no generation, publication or installation.
 
 ## Default audiovisual completeness
 

@@ -27,8 +27,8 @@ See further required installation under **Data Preprocessing** section
 ## Usage
 
 We currently offer two ways to interact with JASCO:
-1. You can use the gradio demo locally by running [`python -m demos.jasco_app`](../demos/jasco_app.py), you can add `--share` to deploy a sharable space mounted on your device.
-2. You can play with JASCO by running the jupyter notebook at [`demos/jasco_demo.ipynb`](../demos/jasco_demo.ipynb) locally.
+1. You can use the gradio demo locally by running `python -m demos.jasco_app`, you can add `--share` to deploy a sharable space mounted on your device.
+2. You can play with JASCO by running the jupyter notebook at `demos/jasco_demo.ipynb` locally.
 
 ## API
 
@@ -120,7 +120,7 @@ tracks_train.txt: a list of track paths to process seperated by new lines
 
 ## Training
 
-The [JascoSolver](../audiocraft/solvers/jasco.py) implements JASCO's training pipeline.
+The JascoSolver implements JASCO's training pipeline.
 conditional flow matching objective over the continuous extracted latents from a pre-trained EnCodec model (see [EnCodec documentation](./ENCODEC.md)
 for more details on how to train such model).
 

@@ -5,7 +5,7 @@
   inspected 2026-10-28, tracked checkout clean; tree
   `bedf4b65161f774c287f43ff4a7c2686f0ff2448`.
 - Package/version: native C/Objective-C/Metal source, no Python distribution
-  installed or live engine version verified. [Identity/readset](source-identity.json)
+  installed or live engine version verified. Identity/readset
   records selected source bytes; no weights, remote headers or model config were
   downloaded for construction.
 - Method: portable compatible-agent adaptation of AREX-Skill create/prepare/
@@ -19,7 +19,7 @@
 
 ## Rights and machine resolution
 
-The exact pinned [LICENSE](../LICENSE) is MIT, copyright 2026 Salvatore
+The exact pinned LICENSE is MIT, copyright 2026 Salvatore
 Sanfilippo. [Third-party notices](THIRD_PARTY_NOTICES.md) retain the separate
 BSD-3-Clause attribution for ccv-derived shader designs. No shader code is
 bundled here. Source licensing does not license independent model weights,

@@ -1,6 +1,5 @@
 # Op Stripe Card Editorial
 
-![Op Stripe Card Editorial preview](../../styles/op-stripe-card-editorial/preview-16x9.jpg)
 
 Playing-card editorial language meets optical black ink ribbons, monumental high-contrast serif type and a crisp colored photographic person on subtly textured light paper.
 

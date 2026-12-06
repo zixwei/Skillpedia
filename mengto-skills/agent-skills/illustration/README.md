@@ -2,7 +2,6 @@
 
 Fourteen skills for drawing original spot illustrations as hand-written SVG, one skill per style. Each skill draws new cards that look like they came from the same hand as its three example cards: design and coding scenes at 480 × 360, for empty states, onboarding, 404 pages, blog headers, feature spots and marketing cards.
 
-![The fourteen illustration styles, one example card each](styles.jpg)
 
 The skills were extracted from a set of 42 original cards, three per style. Blind judges scored those cards against commercial illustration packs, with 8 out of 10 as the bar. Every rule in a skill comes either from measuring those cards' SVG code or from a fault the judges or a designer caught. After each skill was written, a fresh card on a new subject was drawn using only that skill's folder. Every test exposed something missing, and the skill was fixed.
 

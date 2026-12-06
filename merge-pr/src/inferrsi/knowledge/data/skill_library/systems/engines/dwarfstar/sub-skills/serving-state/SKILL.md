@@ -17,7 +17,7 @@ predicates and the evidence readset; use [troubleshooting](references/troublesho
 when an observed symptom violates an expected boundary.
 
 For offline request construction, use the bundled
-[request template](../../scripts/request_template.py); it prints JSON only and
+request template; it prints JSON only and
 does not contact the server. Its `--model` value is an API alias, not a file
 selector.
 

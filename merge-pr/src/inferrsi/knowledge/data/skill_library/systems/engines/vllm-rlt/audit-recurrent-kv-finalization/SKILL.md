@@ -131,4 +131,4 @@ Report separately: source call order, actual data/validity observations, actual 
 
 ## Sources and notices
 
-Read the owner-local [source observations and exact anchors](references/source-notes.md) and [immutable file ledger](references/source-identity.json) as needed. The retained [Apache-2.0 license](LICENSE) and [NOTICE](references/NOTICE.md) preserve upstream model/configuration attribution. These are source provenance, not a model-weight license audit.
+Read the owner-local [source observations and exact anchors](references/source-notes.md) and immutable file ledger as needed. The retained Apache-2.0 license and [NOTICE](references/NOTICE.md) preserve upstream model/configuration attribution. These are source provenance, not a model-weight license audit.

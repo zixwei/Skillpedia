@@ -12,7 +12,7 @@ Obrigado por pensar em contribuir. O OpenCreator é um workspace local-first par
 |---|---|---|---|
 | Corrigir um bug ou melhorar um fluxo de trabalho | código | `apps/web/`, `apps/daemon/` | um PR focado com testes |
 | Adicionar um fluxo de trabalho reutilizável para o agente | um **Skill** | [`skills/<seu-skill>/`](../../skills/) | uma pasta com `SKILL.md` e referências opcionais → [guia](./contributing/skills-contributing.md) |
-| Adicionar um preset reutilizável de imagem, vídeo ou capa | um **template de criação** | [`template/<módulo>/<id>/<versão>/`](../../template/) | uma pasta com `template.json` e seus recursos → [guia](./contributing/templates-contributing.md) |
+| Adicionar um preset reutilizável de imagem, vídeo ou capa | um **template de criação** | `template/<módulo>/<id>/<versão>/` | uma pasta com `template.json` e seus recursos → [guia](./contributing/templates-contributing.md) |
 | Contribuir ilustrações, ícones ou designs de UI | recursos de design | local de recursos combinado | um PR com prévias, arquivos-fonte e licença |
 | Integrar um serviço de IA ou mídia | uma **integração de serviço** | módulo Web ou Daemon relevante | um PR com tratamento de erros, segurança de credenciais e testes |
 | Melhorar documentação ou traduções | docs | `README.md`, `docs/`, `docs/<locale>/README.md` | um PR |

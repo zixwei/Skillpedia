@@ -29,7 +29,7 @@ loss, expected gradients, intended parameter update and restorable state.
    as appropriate; loading only weights does not resume optimization history.
    Use the distributed/checkpoint route for trust and storage details.
 
-Run the bundled [tiny update](../scripts/tiny_training.py) with `--steps 2`
+Run the bundled tiny update with `--steps 2`
 for an in-memory CPU diagnostic. It does not download a dataset or qualify a
 model's convergence. Compare state before/after, not loss monotonicity from two
 random batches. Treat `nn` architecture families (conv, recurrent, transformer,
@@ -121,7 +121,7 @@ changing a saved quantized model. External torchao algorithms/checkpoint formats
 are outside this repository's execution evidence; pin and qualify them separately.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`torch/utils/data/dataloader.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/utils/data/dataloader.py)
 - [`docs/source/notes/modules.md`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/docs/source/notes/modules.md)

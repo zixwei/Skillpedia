@@ -15,7 +15,6 @@ description: 服装工艺细节放大图。服装图 → 面料纹理、走线�
 
 | 输入：服装图 |
 | --- |
-| <img src="../../docs/clothing-detail/garment-flatlay.jpg" width="280"> |
 | `garment-flatlay.jpg` — 军绿麻花针织毛衣平铺图，800×800 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/clothing-detail/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1024，60 credits。领口罗纹与麻花panel的交接、每根纱线的捻向、羊毛纤维的绒毛感都被解析出来，侧光让菱形提花的凹凸立体可见，远端落入柔和虚化。
 

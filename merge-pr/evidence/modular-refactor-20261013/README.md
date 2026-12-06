@@ -5,18 +5,18 @@ Scope: [OmniRSI issue #1](https://github.com/ThinkFlowLab/OmniRSI/issues/1) and
 regression check of module extraction, not a new optimization campaign or
 backend qualification.
 
-- [Frozen controls and success criteria](plan/plan.json)
-- [Four-B300 runner comparison](results/summary.json): four corresponding pairs
+- Frozen controls and success criteria
+- Four-B300 runner comparison: four corresponding pairs
   (first response plus three formal request outputs), all native 1280×704 RGBA
   pixels identical. Both runners completed six warmups and three full native
   eight-step requests; source/dependency/model/helper checks passed; owned
   process groups exited cleanly. GPUs returned to zero allocated memory.
-- [Full CPU suite](results/cpu-tests.txt): 123 passed, 60 subtests, including new
+- Full CPU suite: 123 passed, 60 subtests, including new
   scenario/target/backend composition, real HTTP collection and quality gates.
-- [Independent installed-wheel CLI smoke](results/wheel-smoke.json): real external
+- Independent installed-wheel CLI smoke: real external
   processes, AB/BA ordering, validation, source checks, status/report and Ascend
   context export. Metrics are synthetic fixtures, not a model performance result.
-- [Historical files preserved byte for byte](results/frozen-compatibility.json).
+- Historical files preserved byte for byte.
 
 The one-run HTTP request means were 276.1044 ms before extraction and 276.4625 ms
 after extraction. These are descriptive smoke timings only: no performance

@@ -53,7 +53,7 @@ cleanup and adjudication. See [extension contracts](architecture.md#where-to-ext
 
 For a finding, edit one [record](../src/inferrsi/knowledge/data/skill_library/records/README.md). For a procedure, edit its registered owner. Commit changed skill sources, then regenerate the two build inputs with `python tools/build_skill_index.py --source-revision <source-commit>`. Verify with the same command plus `--check`. The catalog constructs schema-1 views when requested. See the [knowledge contribution workflow](guides/knowledge/knowledge-contribution-workflow.md).
 
-Regenerate the checkout [SearchSpace coordinate index](searchspace-index.json)
+Regenerate the checkout SearchSpace coordinate index
 after changing the SearchSpace Matrix, Skill registry or Skill metadata source
 files with `python tools/build_skill_coverage.py --searchspace-index`. Add
 `--check` to verify without writing. The index records resource and lifecycle
@@ -155,7 +155,7 @@ For software packaging and automatic daily Releases, follow the
 [release guide](release-notes/README.md). Release preparation is separate from campaign
 acceptance and the four CI lanes.
 
-Open an issue using the [acceptance form](../.github/ISSUE_TEMPLATE/campaign-acceptance.yml)
+Open an issue using the acceptance form
 before claiming a result. Record:
 
 1. Campaign name, owner, goal/non-goals and stop condition.
@@ -225,7 +225,7 @@ a retained warmup image cannot substitute for the measured workload.
 ## Validation levels
 
 Run `python tools/validate_evidence.py` for a read-only check of every committed
-evidence bundle. [The inventory](../tools/evidence_inventory.json) declares
+evidence bundle. The inventory declares
 campaign, template, source-import, review-summary and external-archive layouts;
 new directories and recognizable manifests require an explicit classification.
 The nightly lane runs this CPU-only check. It verifies available bytes using
@@ -287,10 +287,10 @@ Keep the existing four lanes:
 
 | Lane | Purpose |
 | --- | --- |
-| [Draft](../.github/workflows/ci-draft.yml) | Lint and lightweight CPU smoke |
-| [Ready](../.github/workflows/ci-ready.yml) | Full repository checks for PRs |
-| [Merge](../.github/workflows/ci-merge.yml) | Manifest check and lightweight CPU smoke on main |
-| [Nightly](../.github/workflows/ci-nightly.yml) | Scheduled lint/tests, evidence layout and label drift |
+| Draft | Lint and lightweight CPU smoke |
+| Ready | Full repository checks for PRs |
+| Merge | Manifest check and lightweight CPU smoke on main |
+| Nightly | Scheduled lint/tests, evidence layout and label drift |
 
 Ready CI builds the source distribution and wheel, installs the core wheel
 without extras in a fresh virtual environment, and runs
@@ -324,7 +324,7 @@ follow the [closure rules](agent-collaboration.md#closure-authorization) for the
 separate Issue closure. This advisory job reads the body at the triggering
 event. The integrator rechecks the live body and GitHub closing links at merge.
 The nightly `safety-net` job compares the repository labels with
-[`labels.json`](../.github/labels.json) and fails on drift
+`labels.json` and fails on drift
 ([labels](agent-collaboration.md#labels)). It reads labels with `issues: read` and never
 changes them.
 
@@ -360,7 +360,7 @@ reference, preflight and executable per-trial qualification checks.
 ## Recovering the Knowledge declaration check
 
 If `knowledge-model-policy` is missing from the current PR head and the
-[declaration workflow](../.github/workflows/knowledge-model-policy.yml) reports
+declaration workflow reports
 `startup_failure` before any job starts, check its annotation and Actions
 **Policy insights** for a blocked `pull_request_target` event. GitHub began
 blocking that event by default in affected public repositories on December 2,

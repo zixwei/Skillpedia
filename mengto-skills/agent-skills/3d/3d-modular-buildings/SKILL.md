@@ -5,7 +5,7 @@ description: Model human-scale buildings for a real-time 3D environment. Use for
 
 # 3D modular buildings
 
-Give each building a job and a route to its front door. A ferry terminal needs a weathered landing, a sheltered queue and a roof visible from the water. A freight hall needs truck clearance and a loading face. A relay station needs service access and a recognizable antenna. Those decisions give a district its identity before signage and neon. Compare the [approach, entrance and roof views](demo/index.html).
+Give each building a job and a route to its front door. A ferry terminal needs a weathered landing, a sheltered queue and a roof visible from the water. A freight hall needs truck clearance and a loading face. A relay station needs service access and a recognizable antenna. Those decisions give a district its identity before signage and neon. Compare the approach, entrance and roof views.
 
 ## Set the footprint and circulation first
 

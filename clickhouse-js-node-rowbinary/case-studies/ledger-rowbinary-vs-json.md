@@ -14,8 +14,8 @@ explicitly: "RowBinary clearly wins when the result is dominated by **wide
 numerics** — `Int128`/`Int256`/`UInt128`/`UInt256`, `Decimal128`/`Decimal256`."
 
 Reproduce: `npx vitest bench --run tests/ledger.bench.ts` (against a live
-ClickHouse server). Source: [`tests/ledger.bench.ts`](../tests/ledger.bench.ts),
-reader: [`src/examples/ledger.ts`](../src/examples/ledger.ts).
+ClickHouse server). Source: `tests/ledger.bench.ts`,
+reader: `src/examples/ledger.ts`.
 
 ## The data
 

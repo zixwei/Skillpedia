@@ -1,7 +1,6 @@
 <h1 align="center">AI Visual Prompt Cookbook</h1>
 
 <p align="center">
-  <img src="assets/hero-collage.jpg" alt="AI Visual Prompt Cookbook showcase">
 </p>
 
 <p align="center">
@@ -123,7 +122,6 @@ noise." as three short left-aligned lines with tight leading; put the first head
 
 #### Step 4 — The Result
 
-<img src="assets/thumbs/mono-noir-type-portrait-poster-style-16x9.jpg" alt="Mono Noir Type Portrait Poster Style result preview">
 
 ## Copy Prompt Library
 
@@ -139,42 +137,36 @@ noise." as three short left-aligned lines with tight leading; put the first head
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="styles/tourney-cover"><img src="assets/thumbs/tourney-cover-16x9.jpg" alt="Tourney Cover preview"></a>
 <h3>Tourney Cover</h3>
 <p>Fake vintage sports-magazine covers for invented medieval extreme sports: a painterly-realistic adult athlete in polished plate armour painted with heraldic enamel racing livery, overlapping a huge navy blackletter masthead on off-white paper, with crimson blackletter cover lines, a 1500s issue date and a barcode block.</p>
-<p><a href="styles/tourney-cover/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/tourney-cover.md">プロンプトをコピー</a> · <a href="styles/tourney-cover">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/tourney-cover.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 <td width="33%" valign="top">
-<a href="styles/thread-bloom"><img src="assets/thumbs/thread-bloom-16x9.jpg" alt="Thread Bloom preview"></a>
 <h3>Thread Bloom</h3>
 <p>Arthouse film key art where a tight black-and-white photographic portrait is hand-embroidered with loose, scribbly thread flowers in vermilion, lemon, cobalt, sage and lavender, set on a flat cobalt field with a white paper border and a vermilion condensed-serif title.</p>
-<p><a href="styles/thread-bloom/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/thread-bloom.md">プロンプトをコピー</a> · <a href="styles/thread-bloom">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/thread-bloom.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 <td width="33%" valign="top">
-<a href="styles/loudmouth-gig-ink-h3"><img src="assets/thumbs/loudmouth-gig-ink-h3-16x9.jpg" alt="Loudmouth Gig Ink H3 preview"></a>
 <h3>Loudmouth Gig Ink H3</h3>
 <p>Hand-drawn underground gig posters: one giant shouting ink cartoon hero, flat hot pink, lemon yellow and cyan spot colours on cream paper, wobbly marker and brush lettering with the event info drawn into the picture.</p>
-<p><a href="styles/loudmouth-gig-ink-h3/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/loudmouth-gig-ink-h3.md">プロンプトをコピー</a> · <a href="styles/loudmouth-gig-ink-h3">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/loudmouth-gig-ink-h3.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="styles/roughhouse-pop-h3"><img src="assets/thumbs/roughhouse-pop-h3-16x9.jpg" alt="Roughhouse Pop H3 preview"></a>
 <h3>Roughhouse Pop H3</h3>
 <p>A loud adult movement campaign fusing colour-band typography, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles.</p>
-<p><a href="styles/roughhouse-pop-h3/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/roughhouse-pop-h3.md">プロンプトをコピー</a> · <a href="styles/roughhouse-pop-h3">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/roughhouse-pop-h3.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 <td width="33%" valign="top">
-<a href="styles/modular-current-print"><img src="assets/thumbs/modular-current-print-16x9.jpg" alt="Modular Current Print preview"></a>
 <h3>Modular Current Print</h3>
 <p>Bold two- or three-ink geometric exhibition posters: a densely packed, flowing motif zone occupies roughly half the poster; open ivory paper outside it supplies the silence.</p>
-<p><a href="styles/modular-current-print/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/modular-current-print.md">プロンプトをコピー</a> · <a href="styles/modular-current-print">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/modular-current-print.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 <td width="33%" valign="top">
-<a href="styles/scarlet-ink-operative-dossiers"><img src="assets/thumbs/scarlet-ink-operative-dossiers-16x9.jpg" alt="Scarlet Ink Operative Dossiers preview"></a>
 <h3>Scarlet Ink Operative Dossiers</h3>
 <p>Segmented scarlet character dossiers with compact cream-on-black archive tabs, Swiss rails, local acid-yellow ink evidence and cold cinematic graphite 3D heroes.</p>
-<p><a href="styles/scarlet-ink-operative-dossiers/style.json"><strong>style.json を開く</strong></a> · <a href="docs/copy-prompts/scarlet-ink-operative-dossiers.md">プロンプトをコピー</a> · <a href="styles/scarlet-ink-operative-dossiers">フォルダ</a></p>
+<p><strong>style.json を開く</strong> · <a href="docs/copy-prompts/scarlet-ink-operative-dossiers.md">プロンプトをコピー</a> · フォルダ</p>
 </td>
 </tr>
 </table>
@@ -219,70 +211,61 @@ python3 scripts/validate-style-json.py .
 <tr>
 <td width="33%" valign="top">
 <a id="tourney-cover"></a>
-<a href="styles/tourney-cover"><img src="assets/thumbs/tourney-cover-16x9.jpg" alt="Tourney Cover preview"></a>
-<p><strong><a href="styles/tourney-cover">Tourney Cover</a></strong><br>
+<p><strong>Tourney Cover</strong><br>
 <em>Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines.</em><br>
-<a href="styles/tourney-cover/style.json">style.json</a> · <a href="docs/copy-prompts/tourney-cover.md">prompt</a> · <a href="styles/tourney-cover/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/tourney-cover.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="thread-bloom"></a>
-<a href="styles/thread-bloom"><img src="assets/thumbs/thread-bloom-16x9.jpg" alt="Thread Bloom preview"></a>
-<p><strong><a href="styles/thread-bloom">Thread Bloom</a></strong><br>
+<p><strong>Thread Bloom</strong><br>
 <em>Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title.</em><br>
-<a href="styles/thread-bloom/style.json">style.json</a> · <a href="docs/copy-prompts/thread-bloom.md">prompt</a> · <a href="styles/thread-bloom/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/thread-bloom.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="loudmouth-gig-ink-h3"></a>
-<a href="styles/loudmouth-gig-ink-h3"><img src="assets/thumbs/loudmouth-gig-ink-h3-16x9.jpg" alt="Loudmouth Gig Ink H3 preview"></a>
-<p><strong><a href="styles/loudmouth-gig-ink-h3">Loudmouth Gig Ink H3</a></strong><br>
+<p><strong>Loudmouth Gig Ink H3</strong><br>
 <em>Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture.</em><br>
-<a href="styles/loudmouth-gig-ink-h3/style.json">style.json</a> · <a href="docs/copy-prompts/loudmouth-gig-ink-h3.md">prompt</a> · <a href="styles/loudmouth-gig-ink-h3/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/loudmouth-gig-ink-h3.md">prompt</a> · 9:16</p>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="roughhouse-pop-h3"></a>
-<a href="styles/roughhouse-pop-h3"><img src="assets/thumbs/roughhouse-pop-h3-16x9.jpg" alt="Roughhouse Pop H3 preview"></a>
-<p><strong><a href="styles/roughhouse-pop-h3">Roughhouse Pop H3</a></strong><br>
+<p><strong>Roughhouse Pop H3</strong><br>
 <em>Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles.</em><br>
-<a href="styles/roughhouse-pop-h3/style.json">style.json</a> · <a href="docs/copy-prompts/roughhouse-pop-h3.md">prompt</a> · <a href="styles/roughhouse-pop-h3/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/roughhouse-pop-h3.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="modular-current-print"></a>
-<a href="styles/modular-current-print"><img src="assets/thumbs/modular-current-print-16x9.jpg" alt="Modular Current Print preview"></a>
-<p><strong><a href="styles/modular-current-print">Modular Current Print</a></strong><br>
+<p><strong>Modular Current Print</strong><br>
 <em>Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence.</em><br>
-<a href="styles/modular-current-print/style.json">style.json</a> · <a href="docs/copy-prompts/modular-current-print.md">prompt</a> · <a href="styles/modular-current-print/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/modular-current-print.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="scarlet-ink-operative-dossiers"></a>
-<a href="styles/scarlet-ink-operative-dossiers"><img src="assets/thumbs/scarlet-ink-operative-dossiers-16x9.jpg" alt="Scarlet Ink Operative Dossiers preview"></a>
-<p><strong><a href="styles/scarlet-ink-operative-dossiers">Scarlet Ink Operative Dossiers</a></strong><br>
+<p><strong>Scarlet Ink Operative Dossiers</strong><br>
 <em>Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks.</em><br>
-<a href="styles/scarlet-ink-operative-dossiers/style.json">style.json</a> · <a href="docs/copy-prompts/scarlet-ink-operative-dossiers.md">prompt</a> · <a href="styles/scarlet-ink-operative-dossiers/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/scarlet-ink-operative-dossiers.md">prompt</a> · 9:16</p>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a id="quiet-vector-operatives"></a>
-<a href="styles/quiet-vector-operatives"><img src="assets/thumbs/quiet-vector-operatives-16x9.jpg" alt="Quiet Vector Operatives preview"></a>
-<p><strong><a href="styles/quiet-vector-operatives">Quiet Vector Operatives</a></strong><br>
+<p><strong>Quiet Vector Operatives</strong><br>
 <em>Cool-toned cinematic character dossiers with large quiet fields, strong outlines, restrained technical type and local 3D-to-ink-line transitions, built from four fused sources.</em><br>
-<a href="styles/quiet-vector-operatives/style.json">style.json</a> · <a href="docs/copy-prompts/quiet-vector-operatives.md">prompt</a> · <a href="styles/quiet-vector-operatives/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/quiet-vector-operatives.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="signal-rupture-dossier"></a>
-<a href="styles/signal-rupture-dossier"><img src="assets/thumbs/signal-rupture-dossier-16x9.jpg" alt="Signal Rupture Dossier preview"></a>
-<p><strong><a href="styles/signal-rupture-dossier">Signal Rupture Dossier</a></strong><br>
+<p><strong>Signal Rupture Dossier</strong><br>
 <em>Cinematic sci-fi character dossiers mixing cold steel space, vermilion black blocks, acid-yellow offset ink lines and oversized narrow name type: ballast pilot, rail courier, archive keeper, orbital rigger.</em><br>
-<a href="styles/signal-rupture-dossier/style.json">style.json</a> · <a href="docs/copy-prompts/signal-rupture-dossier.md">prompt</a> · <a href="styles/signal-rupture-dossier/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/signal-rupture-dossier.md">prompt</a> · 9:16</p>
 </td>
 <td width="33%" valign="top">
 <a id="scarlet-diagonal-character"></a>
-<a href="styles/scarlet-diagonal-character"><img src="assets/thumbs/scarlet-diagonal-character-16x9.jpg" alt="Scarlet Diagonal Character preview"></a>
-<p><strong><a href="styles/scarlet-diagonal-character">Scarlet Diagonal Character</a></strong><br>
+<p><strong>Scarlet Diagonal Character</strong><br>
 <em>Scarlet sci-fi character dossiers with grayscale brush-rendered heroes, giant slanted solid and outline lettering, technical marginalia and forceful layered cropping.</em><br>
-<a href="styles/scarlet-diagonal-character/style.json">style.json</a> · <a href="docs/copy-prompts/scarlet-diagonal-character.md">prompt</a> · <a href="styles/scarlet-diagonal-character/preview-9x16.jpg">9:16</a></p>
+style.json · <a href="docs/copy-prompts/scarlet-diagonal-character.md">prompt</a> · 9:16</p>
 </td>
 </tr>
 </table>
@@ -302,4 +285,4 @@ python3 scripts/validate-style-json.py .
 
 ## ライセンス
 
-コード、スクリプト、ドキュメントは [MIT ライセンス](LICENSE) です。`style.json` のプロンプト内容は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) でライセンスされています——[@VigoCreativeAI](https://x.com/VigoCreativeAI) のクレジット表記のうえ、自由に再利用・改変できます。プレビュー画像は視覚参照として含まれています。
+コード、スクリプト、ドキュメントは MIT ライセンス です。`style.json` のプロンプト内容は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) でライセンスされています——[@VigoCreativeAI](https://x.com/VigoCreativeAI) のクレジット表記のうえ、自由に再利用・改変できます。プレビュー画像は視覚参照として含まれています。

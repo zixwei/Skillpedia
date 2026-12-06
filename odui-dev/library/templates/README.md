@@ -5,9 +5,9 @@ Start from an editable Studio project or a local template package. Their source 
 | Project | Duration | Try changing |
 | --- | --- | --- |
 | [OpenMotion Welcome](../../template-library/openmotion-welcome/TEMPLATE.md) | 37.3 seconds | Brand name, welcome copy, motion artwork and closing invitation. This is the first-run editor project. |
-| [Product Promo](../../template-library/product-promo/) | 20 seconds | Headline, product screenshots, reveal timing and closing copy. |
-| [NYT Graph](../../template-library/nyt-graph/) | 15 seconds | Values, labels, chart explanation and annotations. |
-| [Decision Tree](../../template-library/decision-tree/) | 10 seconds | Question, branch labels and reveal order. |
+| Product Promo | 20 seconds | Headline, product screenshots, reveal timing and closing copy. |
+| NYT Graph | 15 seconds | Values, labels, chart explanation and annotations. |
+| Decision Tree | 10 seconds | Question, branch labels and reveal order. |
 
 These are editable examples with source and posters. Open **Studio → Templates → Ready to edit** to create an independent project. Use [openmotion-template-to-video](../../skills/openmotion-template-to-video/SKILL.md) for adaptation. Validate your own changed copy and export.
 
@@ -19,9 +19,9 @@ Browse the [repository catalog](https://github.com/nexu-io/openmotion/tree/main/
 
 ## Presenter Tech · local template package
 
-[**Get Presenter Tech**](presenter-tech/README.md) for a landscape presenter-led film with metallic typography, motion cards and visual explanations. The local package includes editable source, parameters, fonts, sound recipes and its runner. [Download package](presenter-tech/presenter-tech.motion) · [Adaptation guide](presenter-tech/TEMPLATE.md) · [Motion Design](presenter-tech/MOTION_DESIGN.md).
+[**Get Presenter Tech**](presenter-tech/README.md) for a landscape presenter-led film with metallic typography, motion cards and visual explanations. The local package includes editable source, parameters, fonts, sound recipes and its runner. Download package · [Adaptation guide](presenter-tech/TEMPLATE.md) · [Motion Design](presenter-tech/MOTION_DESIGN.md).
 
-Use the included runner through your Agent; this Library package is separate from the four Studio-native templates above. See its [verification record](presenter-tech/verification.json) for actual local checks and [acknowledgments](presenter-tech/NOTICE.md) for source and license terms.
+Use the included runner through your Agent; this Library package is separate from the four Studio-native templates above. See its verification record for actual local checks and [acknowledgments](presenter-tech/NOTICE.md) for source and license terms.
 
 ## Agent-ready template direction
 

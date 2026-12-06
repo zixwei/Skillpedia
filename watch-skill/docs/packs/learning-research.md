@@ -37,5 +37,5 @@ decent map of the topic's load-bearing concepts.
 - Everything is local and persistent: the library you build this
   semester still answers next semester.
 
-Live example: [`examples/12-library-memory/`](../../examples/12-library-memory/)
+Live example: `examples/12-library-memory/`
 (a cross-video question answered with citations from four clips).

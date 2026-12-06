@@ -4,7 +4,7 @@ All source links below name LoopX commit
 `f094b2cfb2acde7a4a0d4d875bba52f64ac31ba9`. **Code** describes inspected control
 flow; **test** describes assertions in upstream tests, not a local test result;
 **document** describes stated intent; **deduction** is the resulting review
-guidance. The [ledger](source-ledger.json) gives the inspected sections.
+guidance. The ledger gives the inspected sections.
 
 ## Authority and projections
 

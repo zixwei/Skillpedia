@@ -1,6 +1,5 @@
 # Retro Pop Sticker Cutout
 
-![Retro Pop Sticker Cutout preview](../../styles/retro-pop-sticker-cutout/preview-16x9.jpg)
 
 A loud retro-pop scrapbook poster system that layers an oversized yellow display headline, red offset print shadows, a central natural-color portrait cutout with a thick irregular white die-cut border, cobalt-blue paper texture, and small playful sticker marks. The result feels handmade, glossy-magazine inspired, and high-energy without copying any character, celebrity, or source design.
 

@@ -1,5 +1,5 @@
 <div align="center">
-  <h1><sub><img src="../../docs/logo.png" alt="" width="36" height="36" /></sub> VoiceStudio</h1>
+  <h1><sub></sub> VoiceStudio</h1>
   <p>
     <a href="https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/28176" alt="Lencana pergeseran tren menunjukkan peringkat VoiceStudio di antara repositori yang sedang tren" width="220" height="48" /></a>
   </p>
@@ -33,23 +33,21 @@
     <a href="https://discord.gg/bzQavDfVV9"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Join Discord" /></a>
   </p>
   <p>
-    <sub>Sponsor strategis</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="32" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="32" align="middle" /></picture></a>
+    <sub>Sponsor strategis</sub>      <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
       ·   <sub>Sponsor khusus</sub> 
-    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /><img src="../../docs/sponsors/spicrawl.svg" alt="Spicrawl" height="32" align="middle" /></picture></a>
+    <a href="https://spicrawl.com?utm_source=voicestudio&amp;utm_medium=github_readme&amp;utm_campaign=special_sponsor&amp;utm_content=logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/spicrawl-dark.svg" /></picture></a>
   </p>
 </div>
 
 <p align="center">
-  <a href="../../docs/media/electron/voicestudio.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 768px)" srcset="../../docs/media/electron/voice-cloning.webp" />
       <source media="(prefers-reduced-motion: reduce)" srcset="../../docs/media/electron/voice-cloning.png" />
-      <img src="../../docs/media/electron/voicestudio.gif" alt="Tur aplikasi: kloning suara, desain suara, sulih suara, dan manajemen model" width="100%" />
     </picture>
-  </a><br />
-  <sub>Ruang kerja demo · Tema gelap default · <a href="../../docs/media/electron/voicestudio.mp4">Tonton tur HD</a></sub>
+  <br />
+  <sub>Ruang kerja demo · Tema gelap default · Tonton tur HD</sub>
 </p>
 
 <p align="center">
@@ -66,24 +64,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-cloning.png"><img src="../../docs/media/electron/voice-cloning.webp" alt="Ruang kerja kloning suara dengan suara demo yang dibundel" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/audio-quality.md">Kloning suara</a></strong><br />
 Ubah rekaman referensi yang jelas menjadi ucapan dengan suara yang familier.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/dubbing.png"><img src="../../docs/media/electron/dubbing.webp" alt="Ruang kerja sulih suara video" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-dubbing.md">Sulih suara video</a></strong><br />
 Terjemahkan dan sulih suara video dengan waktu bicara sesuai aslinya.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/voice-design.png"><img src="../../docs/media/electron/voice-design.webp" alt="Jelaskan suara di ruang kerja desain suara" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/electron-voice-design.md">Desain suara</a></strong><br />
 Jelaskan suara dalam kata-kata dan hasilkan.
     </td>
     <td width="50%" valign="top">
-      <a href="../../docs/media/electron/models.png"><img src="../../docs/media/electron/models.webp" alt="Menginstal dan mengelola model pidato lokal" width="100%" /></a><br />
+      <br />
       <strong><a href="../../docs/downloading-models.md">Model lokal</a></strong><br />
 Pilih mesin Anda dan unduh hanya model yang Anda perlukan.
     </td>
@@ -95,8 +93,8 @@ Pilih mesin Anda dan unduh hanya model yang Anda perlukan.
 
 <table>
   <tr>
-    <td width="50%"><a href="../../docs/media/electron/overview.png"><img src="../../docs/media/electron/overview.webp" alt="Ikhtisar ruang kerja" width="100%" /></a><br /><strong>Ikhtisar ruang kerja</strong></td>
-    <td width="50%"><a href="../../docs/media/electron/model-packs.png"><img src="../../docs/media/electron/model-packs.webp" alt="Paket model" width="100%" /></a><br /><strong>Paket model</strong></td>
+    <td width="50%"><br /><strong>Ikhtisar ruang kerja</strong></td>
+    <td width="50%"><br /><strong>Paket model</strong></td>
   </tr>
 </table>
 
@@ -108,7 +106,7 @@ Pilih mesin Anda dan unduh hanya model yang Anda perlukan.
 
 Mulailah dengan **VoiceStudio** (default, didukung oleh k2-fsa/OmniVoice), atau pilih dari lusinan mesin lain di Model Manager. Lihat [katalog fitur & mesin](../../docs/feature-catalog.md).
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>
 
 ## Pro dan Cloud
 
@@ -117,7 +115,7 @@ Semua yang di atas gratis, berjalan di perangkat keras Anda sendiri, dan tidak m
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-pro.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Pro</a></strong><br /><br />
       Untuk pekerjaan klien berbayar di lebih dari satu mesin.
       <ul>
         <li>Lisensi Komersial untuk kode VoiceStudio dalam pekerjaan klien Anda, dikirim lewat email</li>
@@ -129,7 +127,7 @@ Semua yang di atas gratis, berjalan di perangkat keras Anda sendiri, dan tidak m
       <strong><a href="https://voicestudio.sh/pro?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">Lihat paket Pro →</a></strong>
     </td>
     <td width="50%" valign="top">
-      <a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section"><img src="../assets/voicestudio-cloud.svg" alt="" width="56" height="56" align="middle" /></a>&nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
+      &nbsp;&nbsp;<strong><a href="https://app.voicestudio.sh/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=project&amp;utm_content=readme-section">VoiceStudio Cloud</a></strong><br /><br />
       API suara dan sulih suara yang di-hosting, segera hadir. Tanpa perlu GPU.
       <ul>
         <li>Ucapan, desain suara, dan kloning suara dengan persetujuan</li>
@@ -154,7 +152,7 @@ Mesin GGUF native juga mendukung akselerasi Vulkan khusus mesin pada GPU AMD, In
 <a id="install-macos"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>macOS</strong> · Homebrew · DMG · pemasang</summary>
+<summary> <strong>macOS</strong> · Homebrew · DMG · pemasang</summary>
 
 <blockquote>
 
@@ -205,7 +203,7 @@ UI aplikasi berjalan pada Intel; sambungkan ke backend VoiceStudio di komputer l
 <a id="install-windows"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/windows.svg" alt="" width="20" height="20" /> <strong>Windows</strong> · PowerShell · EXE</summary>
+<summary> <strong>Windows</strong> · PowerShell · EXE</summary>
 
 [Penyiapan Windows ROCm](../../docs/install/windows-rocm.md) eksperimental mendukung GPU RDNA 2 RX 6000 tertentu dengan target `gfx1030`, `gfx1031`, atau `gfx1032`; RX 6500 XT (`gfx1034`) tidak termasuk. Build CTranslate2 yang versinya dikunci secara terpisah menyertakan kernel asli `gfx1031` untuk transkripsi RX 6700 XT; penyiapan memeriksa eksekusi kernel GPU yang sebenarnya. Pengujian RX 6700 XT juga mencakup pembuatan suara Torch asli dan PyTorch Whisper. Pada ROCm 10, faster-whisper memakai proses inferensi terpisah agar pemilihan CPU dan peralihan ke CPU tetap aman. Kartu dan beban kerja lain tetap mengikuti batas validasi dalam panduan. Preset performa memvalidasi perubahan pilihan mesin dalam proses anak offline sebelum menyimpannya, dengan mempertahankan pilihan cadangan jika runtime yang terpasang gagal.
 
@@ -235,7 +233,7 @@ UI aplikasi asli; backend Python x64 berjalan di bawah emulasi pada CPU.
 <a id="install-linux"></a>
 
 <details open>
-<summary><img src="../../docs/assets/platforms/linux.svg" alt="" width="20" height="20" /> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
+<summary> <strong>Linux</strong> · AUR · Snap · DEB · AppImage · Nix</summary>
 
 <blockquote>
 
@@ -349,7 +347,7 @@ bun run dev
 <a id="install-docker"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/docker.svg" alt="" width="20" height="20" /> <strong>Docker</strong> · GHCR · Docker Hub</summary>
+<summary> <strong>Docker</strong> · GHCR · Docker Hub</summary>
 
 <blockquote>
 
@@ -383,7 +381,7 @@ Buka http://localhost:3900 dan gunakan kunci API yang dicetak di bawah.
 <a id="install-android"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/android.svg" alt="" width="20" height="20" /> <strong>Android</strong> · APK · Obtainium · Repositori F-Droid</summary>
+<summary> <strong>Android</strong> · APK · Obtainium · Repositori F-Droid</summary>
 
 <blockquote>
 
@@ -433,7 +431,7 @@ adb install -r VoiceStudio-*-android.apk
 <a id="install-ios"></a>
 
 <details>
-<summary><img src="../../docs/assets/platforms/apple.svg" alt="" width="20" height="20" /> <strong>iPhone / iPad</strong> · IPA · melakukan sideload</summary>
+<summary> <strong>iPhone / iPad</strong> · IPA · melakukan sideload</summary>
 
 <blockquote>
 
@@ -514,9 +512,9 @@ Skill agen: `npx skills add debpalash/VoiceStudio` (**voicestudio** untuk pekerj
 VoiceStudio gratis dan tidak bergantung pada layanan cloud berbayar. Sponsor membantu pengembangan dan rilis terus berjalan dengan mendanai waktu pengelola, perangkat keras pengujian, penandatanganan kode, dan infrastruktur rilis.
 
 <p>
-    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /><img src="../../docs/sponsors/opengtm.svg" alt="OpenGTM" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /><img src="../../docs/sponsors/opal.svg" alt="Opal" height="48" align="middle" /></picture></a>
-    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /><img src="../../docs/sponsors/supermetry.svg" alt="Supermetry" height="48" align="middle" /></picture></a>
+    <a href="https://github.com/debpalash/OpenGTM?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opengtm-dark.svg" /></picture></a>
+    <a href="https://github.com/debpalash/Opal?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/opal-dark.svg" /></picture></a>
+    <a href="https://github.com/velixio/supermetry?utm_source=voicestudio&utm_medium=sponsor&utm_campaign=strategic-sponsor&utm_content=readme-logo"><picture><source media="(prefers-color-scheme: dark)" srcset="../../docs/sponsors/supermetry-dark.svg" /></picture></a>
 </p>
 
 Untuk pertanyaan sponsorship, hubungi [sponsor@voicestudio.sh](mailto:sponsor@voicestudio.sh).
@@ -576,4 +574,4 @@ Terima kasih kepada semua orang yang mengirimkan kode, laporan, terjemahan, dan 
   <sub>Nafay 3D · Samuel Gregory · kilObit</sub>
 </p>
 
-<p align="center"><a href="https://discord.gg/bzQavDfVV9"><img src="../../docs/assets/discord-community.svg" alt="Come say hello! Join us on Discord" height="64" /></a></p>
+<p align="center"></p>

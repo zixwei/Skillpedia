@@ -29,7 +29,7 @@ Visual inspiration: [@HeyHistorically and the dated public channel data](b8-insp
 
 **证据绑定门槛：** 项目审查须清点实际执行的传递依赖闭包，包括动态导入、延迟加载的字体/素材、复用的源 MP4 和音轨；不能只列入口或任选几个祖先版本。将实际读取与保守保留的素材分别标注，不把“已保留”说成“已使用”。字幕须合并开场、正文及其他实际绘制分支，与已确认全文核对；只导出继承的正文字幕表不算完整。
 
-使用 [B8 证据检查器](../scripts/check-b8-evidence.mjs)：`node scripts/check-b8-evidence.mjs --manifest <evidence-manifest.json> --qa <qa.json>`。证据清单使用检查器的 schema 1，记录 `style: B8`、成片与依赖的 SHA-256、覆盖完整时长的逐镜方向记录和完整字幕；它与 B8 project.json 制作参数分开。QA 必须绑定清单原始字节及实际编码媒体的 SHA-256，检查项须有可复查证据。检查器只核对已列文件和记录，不发现依赖、不执行渲染，也不证明观感、听感或任意新故事已经达到样片质量。不能用全为 true 的自填记录代替项目审查。
+使用 B8 证据检查器：`node scripts/check-b8-evidence.mjs --manifest <evidence-manifest.json> --qa <qa.json>`。证据清单使用检查器的 schema 1，记录 `style: B8`、成片与依赖的 SHA-256、覆盖完整时长的逐镜方向记录和完整字幕；它与 B8 project.json 制作参数分开。QA 必须绑定清单原始字节及实际编码媒体的 SHA-256，检查项须有可复查证据。检查器只核对已列文件和记录，不发现依赖、不执行渲染，也不证明观感、听感或任意新故事已经达到样片质量。不能用全为 true 的自填记录代替项目审查。
 
 静帧/抽样技术检查、完整正常速度回放、实际听音和用户验收分开记录；缺失的验收保持 `pending`。仅在三项实际验收均有证据后使用 `--require-acceptance`，不能为让门槛通过而改状态。旧工程按固定时间切换遮挡顺序时，记录为时间编排例外并核对切换前后帧，不能写成已经验证空间触发；规范审查不自动授权重做已保留成片。
 

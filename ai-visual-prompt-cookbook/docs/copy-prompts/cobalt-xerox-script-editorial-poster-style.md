@@ -1,6 +1,5 @@
 # Cobalt Xerox Script Editorial Poster
 
-![Cobalt Xerox Script Editorial Poster preview](../../styles/cobalt-xerox-script-editorial-poster-style/preview-16x9.jpg)
 
 A compressed, confrontational cobalt editorial poster system in which fragmented grotesk headlines, two enormous repeated outline-script words, an ambiguous macro halftone photograph, a dark flat Xerox cutout, and dense microcopy collide across nearly the entire page.
 

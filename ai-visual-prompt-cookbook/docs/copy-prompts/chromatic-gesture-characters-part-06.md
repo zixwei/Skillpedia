@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 6
 
-![Chromatic Gesture Characters — Part 6 preview](../../styles/chromatic-gesture-characters-part-06/preview-16x9.jpg)
 
 Part 6 of Chromatic Gesture Characters: keeps the geometric exaggeration, hot-pink clashes and grainy print feel, building four new structures from roller painting, turning a key, tightrope balancing and a toucan holding fruit.
 

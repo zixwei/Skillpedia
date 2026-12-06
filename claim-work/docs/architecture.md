@@ -197,7 +197,6 @@ interfaces; existing CLI commands remain supported.
 
 ## Module responsibilities and dependencies
 
-![Implemented modules and their dependencies](assets/modular-components-en.svg)
 
 | Module | Owns | Does not own |
 | --- | --- | --- |
@@ -223,7 +222,7 @@ leaf, under the one permanent importer rule in
 [module-layout.md](guides/module-layout.md#permanent-neutral-leaf-importer-rule-proposed).
 
 The [target module layout](guides/module-layout.md) describes the migration and the
-scope of the static import checks. The [migration manifest](legacy-knowledge-manifest.json)
+scope of the static import checks. The migration manifest
 records the retired compatibility pairs and the permanent neutral-leaf importer rule.
 
 The caller still prepares the benchmark runtime and baseline/candidate source
@@ -264,7 +263,6 @@ the comparator; the engine AB/BA path retains its independent acceptance contrac
 
 ## Directory map
 
-![Implemented modules mapped to directories](assets/modular-directory-map-en.svg)
 
 The four core READMEs cover current entry points and extension rules.
 
@@ -274,7 +272,7 @@ The four core READMEs cover current entry points and extension rules.
 - [Apps](guides/apps.md) owns the CLI and Python composition, host adapters and result delivery.
 
 The [contracts](contracts/) define versioned interfaces. The neutral
-[resources package](../src/inferrsi/resources/) reads repository-pack
+resources package reads repository-pack
 descriptors. Use the [module layout](guides/module-layout.md) for ownership,
 compatibility and placement rules.
 
@@ -462,13 +460,13 @@ verify against the target workload.
 Run evidence remains in the caller-selected run directory. Frozen campaign
 plans, results, patches and validators live under [evidence/](../evidence/).
 
-The earlier [component design](assets/component-architecture-en.svg) and
-[complete workflow](assets/gpu-workflow-en.svg) remain long-term references.
-Their [Chinese component](assets/component-architecture.svg) and
-[Chinese workflow](assets/gpu-workflow.svg) originals are preserved.
+The earlier component design and
+complete workflow remain long-term references.
+Their Chinese component and
+Chinese workflow originals are preserved.
 
-The supplied system overview is also available in [English](assets/system-architecture-en.svg)
-and [Chinese](assets/system-architecture-zh-CN.svg). It summarizes inputs,
+The supplied system overview is also available in English
+and Chinese. It summarizes inputs,
 normalization, the AB/BA loop, adjudication and retained evidence. Its feedback
 arrow represents explicit review and reuse by the caller, not implemented
 automatic promotion into the knowledge catalog or RunSpec. The original diagram

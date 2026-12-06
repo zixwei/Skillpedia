@@ -19,6 +19,5 @@ For a one-time reveal, start when the illustrated area enters view. Decode the i
 
 ## Working example
 
-Open [the ferry landing](demo/index.html) and use **Replay brushwork** to inspect the line and wash passes. The small mask atlas stores the shape of each brush pass. Swap the registered plates to reuse it. On a narrow screen, check the ferry, the title and the point where the water meets the paper at the same time.
+Open the ferry landing and use **Replay brushwork** to inspect the line and wash passes. The small mask atlas stores the shape of each brush pass. Swap the registered plates to reuse it. On a narrow screen, check the ferry, the title and the point where the water meets the paper at the same time.
 
-![Preview of Animated drawing backgrounds](demo/preview.jpg)

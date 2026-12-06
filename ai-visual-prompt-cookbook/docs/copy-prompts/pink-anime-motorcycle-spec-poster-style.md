@@ -1,6 +1,5 @@
 # Pink Anime Motorcycle Spec Poster Style
 
-![Pink Anime Motorcycle Spec Poster Style preview](../../styles/pink-anime-motorcycle-spec-poster-style/preview-16x9.jpg)
 
 A dense motorsport dossier poster system that pairs one original anime rider with one hero motorcycle. Each poster combines a glossy three-quarter product view, a full-body cel-shaded character, oversized italic model-code typography, a pale cream and hot-magenta editorial grid, a monochrome halftone character echo, a three-panel detail strip, and a compact technical specification card. The series keeps one visual grammar while changing the motorcycle, rider styling, accent color, text, and performance details in every case.
 

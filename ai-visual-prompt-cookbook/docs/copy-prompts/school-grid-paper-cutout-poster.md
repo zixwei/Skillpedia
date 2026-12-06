@@ -1,6 +1,5 @@
 # School Grid Paper Cutout Poster
 
-![School Grid Paper Cutout Poster preview](../../styles/school-grid-paper-cutout-poster/preview-16x9.jpg)
 
 A sparse nostalgic poster system built from warm classroom grid paper, hand-drawn vertical notebook writing, and one large centered torn-paper collage object photographed with shallow real-paper shadows.
 

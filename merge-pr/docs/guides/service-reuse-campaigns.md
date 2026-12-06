@@ -229,7 +229,7 @@ typed session operation. The frozen evaluation settings identify the enrollment
 through `box_search_profile`. Admission matches the enrolled conditions,
 launcher and collectors, and the frozen sequential comparison and attempt
 lifetime. Candidates at the parent revision run independently. Each hot
-candidate must change only the enrolled module. [Box search profile](../../src/inferrsi/harness/executor/serving/box_search.py)
+candidate must change only the enrolled module. Box search profile
 
 Harness checks the frozen reference age and round limits before screening.
 Use `session round` when the campaign enables a candidate pre-check or an

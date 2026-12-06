@@ -4,7 +4,7 @@ This library retains the English editions of the five portable skill sets
 originally constructed in English and Chinese on 2026-10-14. The method was
 AREX-Skill's direct `distill-ml-knowledge` workflow: scope, source grounding,
 construction and verification. The five engine source
-snapshots and method revision are recorded in [source-manifest.json](source-manifest.json).
+snapshots and method revision are recorded in source-manifest.json.
 They are independent knowledge snapshots, not a tested dependency matrix.
 
 ## Included material

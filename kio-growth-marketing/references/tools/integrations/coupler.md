@@ -8,7 +8,7 @@ Data integration platform that connects marketing, sales, analytics, and e-comme
 |-------------|-----------|-------|
 | API | ✓ | Importers, Runs, Sources, Destinations |
 | MCP | ✓ | [Claude connector](https://claude.com/connectors/coupler-io) |
-| CLI | ✓ | [coupler.js](../../../scripts/clis/coupler.js) |
+| CLI | ✓ | coupler.js |
 | SDK | - | REST API only |
 
 ## Authentication

@@ -29,7 +29,7 @@ Verified stack: Three.js r170, WebGL2, GLSL `ShaderMaterial`s (one in GLSL3 for 
 
 ## Reuse the working effect
 
-Copy [assets/frost-energy.mjs](assets/frost-energy.mjs) and [assets/frost-growth.mjs](assets/frost-growth.mjs) side by side (`frost-energy` imports `./frost-growth.mjs`). You pass in your own `THREE`, and neither module imports a second copy. [The demo](demo/index.html) runs these same modules, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
+Copy [assets/frost-energy.mjs](assets/frost-energy.mjs) and [assets/frost-growth.mjs](assets/frost-growth.mjs) side by side (`frost-energy` imports `./frost-growth.mjs`). You pass in your own `THREE`, and neither module imports a second copy. The demo runs these same modules, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
 
 ```js
 import { createFrostEnergy, LIGHTS_GLSL, FROST_GLSL, TNOISE_GLSL, HASH_GLSL, LAYERS } from './frost-energy.mjs';

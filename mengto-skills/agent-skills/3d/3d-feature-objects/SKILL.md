@@ -5,7 +5,7 @@ description: Build a responsive feature grid with individual lit 3D objects that
 
 # 3D feature objects
 
-Give each feature a recognizable object. Saltmere pairs a tidal reading with a dial, water chemistry with a probe, and bloom tracking with a flowering branch. This [working shelf](demo/index.html) models a gauge, a flow meter and a probe. Hover a card, move left and right, then leave it.
+Give each feature a recognizable object. Saltmere pairs a tidal reading with a dial, water chemistry with a probe, and bloom tracking with a flowering branch. This working shelf models a gauge, a flow meter and a probe. Hover a card, move left and right, then leave it.
 
 ## Compose the objects
 

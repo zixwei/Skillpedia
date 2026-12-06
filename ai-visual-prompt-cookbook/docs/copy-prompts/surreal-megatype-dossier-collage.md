@@ -1,6 +1,5 @@
 # Surreal Megatype Dossier Collage
 
-![Surreal Megatype Dossier Collage preview](../../styles/surreal-megatype-dossier-collage/preview-16x9.jpg)
 
 A dense neo-editorial poster system that layers monumental white filled and outlined typography behind a centered surreal photographic cutout sculpture, then frames it with technical microcopy, serial numbers, ruled panels, small warning labels, celestial symbols, and coarse vintage print grain on a deep black field.
 

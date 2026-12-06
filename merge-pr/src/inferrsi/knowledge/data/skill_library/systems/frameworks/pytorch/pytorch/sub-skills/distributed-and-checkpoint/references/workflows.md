@@ -31,7 +31,7 @@ or restore procedure. Missing ranks or hardware remain explicit blockers.
    timeout/abort is not permission to continue using potentially corrupted
    asynchronous device state; restart through the job's failure policy.
 
-The bundled [rank diagnostic](../scripts/rank_contract.py) is a tiny public-API
+The bundled rank diagnostic is a tiny public-API
 all-reduce plus DDP backward/update. Run, for example, in a trusted local job:
 
 ```bash
@@ -117,12 +117,12 @@ device computation continues. The existing DCP async-save owner retains detailed
 staging/performance guidance and its own pin; this route supplies correctness,
 trust and ownership inputs rather than duplicating that evidence.
 
-Run [state roundtrip](../scripts/state_roundtrip.py) for a tiny self-created
+Run state roundtrip for a tiny self-created
 weights-only/mmap diagnostic. It never opens caller-supplied checkpoint files.
 It does not qualify DCP, sharding, asynchronous durability or artifact safety.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`torch/distributed/distributed_c10d.py`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/distributed/distributed_c10d.py)
 - [`torch/csrc/distributed/c10d/ProcessGroup.hpp`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/torch/csrc/distributed/c10d/ProcessGroup.hpp)

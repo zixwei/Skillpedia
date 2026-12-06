@@ -416,7 +416,7 @@ What is the risk level?
 
 | Tool | Purpose | Usage |
 |------|---------|-------|
-| [risk_matrix_calculator.py](scripts/risk_matrix_calculator.py) | Calculate risk levels and FMEA RPN | `python risk_matrix_calculator.py --help` |
+| risk_matrix_calculator.py | Calculate risk levels and FMEA RPN | `python risk_matrix_calculator.py --help` |
 
 **Risk Matrix Calculator Features:**
 - ISO 14971 5x5 risk matrix calculation
@@ -449,7 +449,7 @@ What is the risk level?
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS integration |
-| [capa-officer](../capa-officer/) | Risk-based CAPA |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Regulatory submissions |
+| quality-manager-qms-iso13485 | QMS integration |
+| capa-officer | Risk-based CAPA |
+| regulatory-affairs-head | Regulatory submissions |
 | [quality-documentation-manager](../quality-documentation-manager/) | Risk file management |

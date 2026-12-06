@@ -15,7 +15,6 @@ description: 已有模特图换模特、换背景。一张模特图 → 多人�
 
 | 输入：原模特图 |
 | --- |
-| <img src="../../docs/one-shot/source-model.jpg" width="280"> |
 | `source-model.jpg` — 男青年身穿灰色落肩短袖，浅灰棚拍背景，768×1024 |
 
 实际执行的命令（换模特换背景）：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/one-shot/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1536。灰色落肩短袖的颜色、版型、胸前 logo 与下摆弧线保持不变；模特换成另一位男青年，棚拍灰墙换成树影斑驳的街景，姿势与景别沿用原图。
 

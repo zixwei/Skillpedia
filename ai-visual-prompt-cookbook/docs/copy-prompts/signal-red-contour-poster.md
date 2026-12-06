@@ -1,6 +1,5 @@
 # Signal Red Contour Poster
 
-![Signal Red Contour Poster preview](../../styles/signal-red-contour-poster/preview-16x9.jpg)
 
 A severe two-ink public-information poster system built from a near-black field, one monumental flat silhouette defined by an agitated signal-red contour, and detached white grotesk text arranged around the perimeter like urgent fragments.
 

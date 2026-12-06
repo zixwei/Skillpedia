@@ -119,18 +119,18 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-caption-news/STYLE.md"><img src="styles/opuscar-caption-news/preview.jpg" alt="字幕新闻" width="300"></a><br><b>字幕新闻</b><br><sub>Caption News</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-caption-news/STYLE.md">规则</a> · <a href="styles/opuscar-caption-news/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-city-symphony/STYLE.md"><img src="styles/opuscar-city-symphony/preview.jpg" alt="延时交响" width="300"></a><br><b>延时交响</b><br><sub>Time-lapse Symphony</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-city-symphony/STYLE.md">规则</a> · <a href="styles/opuscar-city-symphony/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-countdown/STYLE.md"><img src="styles/opuscar-countdown/preview.jpg" alt="实时倒计时分屏" width="300"></a><br><b>实时倒计时分屏</b><br><sub>Live Countdown Split-screen</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-countdown/STYLE.md">规则</a> · <a href="styles/opuscar-countdown/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>字幕新闻</b><br><sub>Caption News</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-caption-news/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>延时交响</b><br><sub>Time-lapse Symphony</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-city-symphony/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>实时倒计时分屏</b><br><sub>Live Countdown Split-screen</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-countdown/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-kino-montage/STYLE.md"><img src="styles/opuscar-kino-montage/preview.jpg" alt="构成主义蒙太奇" width="300"></a><br><b>构成主义蒙太奇</b><br><sub>Constructivist Montage</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-kino-montage/STYLE.md">规则</a> · <a href="styles/opuscar-kino-montage/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-news-package/STYLE.md"><img src="styles/opuscar-news-package/preview.jpg" alt="电视新闻包装" width="300"></a><br><b>电视新闻包装</b><br><sub>Broadcast News Package</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-news-package/STYLE.md">规则</a> · <a href="styles/opuscar-news-package/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-newsreel/STYLE.md"><img src="styles/opuscar-newsreel/preview.jpg" alt="1920s 新闻影片" width="300"></a><br><b>1920s 新闻影片</b><br><sub>1920s Newsreel</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-newsreel/STYLE.md">规则</a> · <a href="styles/opuscar-newsreel/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>构成主义蒙太奇</b><br><sub>Constructivist Montage</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-kino-montage/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>电视新闻包装</b><br><sub>Broadcast News Package</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-news-package/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>1920s 新闻影片</b><br><sub>1920s Newsreel</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-newsreel/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-telestrator/STYLE.md"><img src="styles/opuscar-telestrator/preview.jpg" alt="体育战术板" width="300"></a><br><b>体育战术板</b><br><sub>Sports Telestrator</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-telestrator/STYLE.md">规则</a> · <a href="styles/opuscar-telestrator/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-visual-investigation/STYLE.md"><img src="styles/opuscar-visual-investigation/preview.jpg" alt="视觉调查" width="300"></a><br><b>视觉调查</b><br><sub>Visual Investigation</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-visual-investigation/STYLE.md">规则</a> · <a href="styles/opuscar-visual-investigation/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>体育战术板</b><br><sub>Sports Telestrator</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-telestrator/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>视觉调查</b><br><sub>Visual Investigation</sub><br><sub>资讯呈现／故事视频／图片成片</sub><br><a href="styles/opuscar-visual-investigation/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -138,18 +138,18 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-archive-lighttable/STYLE.md"><img src="styles/opuscar-archive-lighttable/preview.jpg" alt="档案灯台" width="300"></a><br><b>档案灯台</b><br><sub>Archive Light Table</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-archive-lighttable/STYLE.md">规则</a> · <a href="styles/opuscar-archive-lighttable/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-briefing-board/STYLE.md"><img src="styles/opuscar-briefing-board/preview.jpg" alt="工程简报板" width="300"></a><br><b>工程简报板</b><br><sub>Engineering Briefing Board</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-briefing-board/STYLE.md">规则</a> · <a href="styles/opuscar-briefing-board/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-data-physical/STYLE.md"><img src="styles/opuscar-data-physical/preview.jpg" alt="数据实物化" width="300"></a><br><b>数据实物化</b><br><sub>Data Physicalization</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-data-physical/STYLE.md">规则</a> · <a href="styles/opuscar-data-physical/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>档案灯台</b><br><sub>Archive Light Table</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-archive-lighttable/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>工程简报板</b><br><sub>Engineering Briefing Board</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-briefing-board/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>数据实物化</b><br><sub>Data Physicalization</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-data-physical/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-lidar-survey/STYLE.md"><img src="styles/opuscar-lidar-survey/preview.jpg" alt="点云测绘" width="300"></a><br><b>点云测绘</b><br><sub>LiDAR Survey</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-lidar-survey/STYLE.md">规则</a> · <a href="styles/opuscar-lidar-survey/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-microscope/STYLE.md"><img src="styles/opuscar-microscope/preview.jpg" alt="显微叙事" width="300"></a><br><b>显微叙事</b><br><sub>Microscope Story</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-microscope/STYLE.md">规则</a> · <a href="styles/opuscar-microscope/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-satellite-briefing/STYLE.md"><img src="styles/opuscar-satellite-briefing/preview.jpg" alt="卫星简报" width="300"></a><br><b>卫星简报</b><br><sub>Satellite Briefing</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-satellite-briefing/STYLE.md">规则</a> · <a href="styles/opuscar-satellite-briefing/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>点云测绘</b><br><sub>LiDAR Survey</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-lidar-survey/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>显微叙事</b><br><sub>Microscope Story</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-microscope/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>卫星简报</b><br><sub>Satellite Briefing</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-satellite-briefing/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-teardown/STYLE.md"><img src="styles/opuscar-teardown/preview.jpg" alt="产品拆解" width="300"></a><br><b>产品拆解</b><br><sub>Exploded Teardown</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-teardown/STYLE.md">规则</a> · <a href="styles/opuscar-teardown/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-white-model/STYLE.md"><img src="styles/opuscar-white-model/preview.jpg" alt="白模投影" width="300"></a><br><b>白模投影</b><br><sub>Projection on White Model</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-white-model/STYLE.md">规则</a> · <a href="styles/opuscar-white-model/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>产品拆解</b><br><sub>Exploded Teardown</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-teardown/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>白模投影</b><br><sub>Projection on White Model</sub><br><sub>知识讲解／资讯呈现／产品演示</sub><br><a href="styles/opuscar-white-model/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -157,17 +157,17 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-crayon-book/STYLE.md"><img src="styles/opuscar-crayon-book/preview.jpg" alt="蜡笔儿童绘本" width="300"></a><br><b>蜡笔儿童绘本</b><br><sub>Crayon Picture Book</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-crayon-book/STYLE.md">规则</a> · <a href="styles/opuscar-crayon-book/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-impasto/STYLE.md"><img src="styles/opuscar-impasto/preview.jpg" alt="油画厚涂" width="300"></a><br><b>油画厚涂</b><br><sub>Impasto Oil Painting</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-impasto/STYLE.md">规则</a> · <a href="styles/opuscar-impasto/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-ink-wash/STYLE.md"><img src="styles/opuscar-ink-wash/preview.jpg" alt="中国水墨" width="300"></a><br><b>中国水墨</b><br><sub>Chinese Ink Wash</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-ink-wash/STYLE.md">规则</a> · <a href="styles/opuscar-ink-wash/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>蜡笔儿童绘本</b><br><sub>Crayon Picture Book</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-crayon-book/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>油画厚涂</b><br><sub>Impasto Oil Painting</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-impasto/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>中国水墨</b><br><sub>Chinese Ink Wash</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-ink-wash/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-one-line/STYLE.md"><img src="styles/opuscar-one-line/preview.jpg" alt="一笔画" width="300"></a><br><b>一笔画</b><br><sub>One-line Drawing</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-one-line/STYLE.md">规则</a> · <a href="styles/opuscar-one-line/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-urban-sketch/STYLE.md"><img src="styles/opuscar-urban-sketch/preview.jpg" alt="钢笔淡彩" width="300"></a><br><b>钢笔淡彩</b><br><sub>Urban Sketch · Pen &amp; Wash</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-urban-sketch/STYLE.md">规则</a> · <a href="styles/opuscar-urban-sketch/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-watercolor/STYLE.md"><img src="styles/opuscar-watercolor/preview.jpg" alt="水彩笔刷" width="300"></a><br><b>水彩笔刷</b><br><sub>Watercolor Brush</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-watercolor/STYLE.md">规则</a> · <a href="styles/opuscar-watercolor/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>一笔画</b><br><sub>One-line Drawing</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-one-line/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>钢笔淡彩</b><br><sub>Urban Sketch · Pen &amp; Wash</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-urban-sketch/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>水彩笔刷</b><br><sub>Watercolor Brush</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-watercolor/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-whiteboard/STYLE.md"><img src="styles/opuscar-whiteboard/preview.jpg" alt="白板讲解" width="300"></a><br><b>白板讲解</b><br><sub>Whiteboard Explainer</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-whiteboard/STYLE.md">规则</a> · <a href="styles/opuscar-whiteboard/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>白板讲解</b><br><sub>Whiteboard Explainer</sub><br><sub>故事视频／知识讲解／品牌形象短片</sub><br><a href="styles/opuscar-whiteboard/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -175,12 +175,12 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-paper-lantern/STYLE.md"><img src="styles/opuscar-paper-lantern/preview.jpg" alt="纸雕灯影" width="300"></a><br><b>纸雕灯影</b><br><sub>Paper-cut Lightbox</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-paper-lantern/STYLE.md">规则</a> · <a href="styles/opuscar-paper-lantern/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-papercut-red/STYLE.md"><img src="styles/opuscar-papercut-red/preview.jpg" alt="红色窗花剪纸" width="300"></a><br><b>红色窗花剪纸</b><br><sub>Red Paper-cut</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-papercut-red/STYLE.md">规则</a> · <a href="styles/opuscar-papercut-red/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-shadow-puppet/STYLE.md"><img src="styles/opuscar-shadow-puppet/preview.jpg" alt="皮影戏" width="300"></a><br><b>皮影戏</b><br><sub>Shadow Puppetry</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-shadow-puppet/STYLE.md">规则</a> · <a href="styles/opuscar-shadow-puppet/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>纸雕灯影</b><br><sub>Paper-cut Lightbox</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-paper-lantern/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>红色窗花剪纸</b><br><sub>Red Paper-cut</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-papercut-red/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>皮影戏</b><br><sub>Shadow Puppetry</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-shadow-puppet/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-ukiyoe/STYLE.md"><img src="styles/opuscar-ukiyoe/preview.jpg" alt="浮世绘" width="300"></a><br><b>浮世绘</b><br><sub>Ukiyo-e</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-ukiyoe/STYLE.md">规则</a> · <a href="styles/opuscar-ukiyoe/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>浮世绘</b><br><sub>Ukiyo-e</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-ukiyoe/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -188,13 +188,13 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-engraving/STYLE.md"><img src="styles/opuscar-engraving/preview.jpg" alt="铜版画" width="300"></a><br><b>铜版画</b><br><sub>Copperplate Engraving</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-engraving/STYLE.md">规则</a> · <a href="styles/opuscar-engraving/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-halftone-dossier/STYLE.md"><img src="styles/opuscar-halftone-dossier/preview.jpg" alt="复古半调案卷" width="300"></a><br><b>复古半调案卷</b><br><sub>Halftone Dossier</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-halftone-dossier/STYLE.md">规则</a> · <a href="styles/opuscar-halftone-dossier/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-risograph/STYLE.md"><img src="styles/opuscar-risograph/preview.jpg" alt="Risograph 孔版印刷" width="300"></a><br><b>Risograph 孔版印刷</b><br><sub>Risograph Print</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-risograph/STYLE.md">规则</a> · <a href="styles/opuscar-risograph/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>铜版画</b><br><sub>Copperplate Engraving</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-engraving/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>复古半调案卷</b><br><sub>Halftone Dossier</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-halftone-dossier/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>Risograph 孔版印刷</b><br><sub>Risograph Print</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-risograph/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-silkscreen-poster/STYLE.md"><img src="styles/opuscar-silkscreen-poster/preview.jpg" alt="丝印旅行海报" width="300"></a><br><b>丝印旅行海报</b><br><sub>Silkscreen Travel Poster</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-silkscreen-poster/STYLE.md">规则</a> · <a href="styles/opuscar-silkscreen-poster/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-woodcut/STYLE.md"><img src="styles/opuscar-woodcut/preview.jpg" alt="木刻版画" width="300"></a><br><b>木刻版画</b><br><sub>Woodcut Print</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-woodcut/STYLE.md">规则</a> · <a href="styles/opuscar-woodcut/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>丝印旅行海报</b><br><sub>Silkscreen Travel Poster</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-silkscreen-poster/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>木刻版画</b><br><sub>Woodcut Print</sub><br><sub>资讯呈现／故事视频／品牌形象短片</sub><br><a href="styles/opuscar-woodcut/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -202,17 +202,17 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-art-deco/STYLE.md"><img src="styles/opuscar-art-deco/preview.jpg" alt="装饰艺术" width="300"></a><br><b>装饰艺术</b><br><sub>Art Deco</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-art-deco/STYLE.md">规则</a> · <a href="styles/opuscar-art-deco/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-ascii-crt/STYLE.md"><img src="styles/opuscar-ascii-crt/preview.jpg" alt="ASCII / CRT 终端" width="300"></a><br><b>ASCII / CRT 终端</b><br><sub>ASCII / CRT Terminal</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-ascii-crt/STYLE.md">规则</a> · <a href="styles/opuscar-ascii-crt/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-blueprint/STYLE.md"><img src="styles/opuscar-blueprint/preview.jpg" alt="蓝图 / 工程制图" width="300"></a><br><b>蓝图 / 工程制图</b><br><sub>Blueprint</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-blueprint/STYLE.md">规则</a> · <a href="styles/opuscar-blueprint/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>装饰艺术</b><br><sub>Art Deco</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-art-deco/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>ASCII / CRT 终端</b><br><sub>ASCII / CRT Terminal</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-ascii-crt/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>蓝图 / 工程制图</b><br><sub>Blueprint</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-blueprint/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-pictogram-motion/STYLE.md"><img src="styles/opuscar-pictogram-motion/preview.jpg" alt="象形运动图形" width="300"></a><br><b>象形运动图形</b><br><sub>Pictogram Motion</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-pictogram-motion/STYLE.md">规则</a> · <a href="styles/opuscar-pictogram-motion/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-spy-titles/STYLE.md"><img src="styles/opuscar-spy-titles/preview.jpg" alt="60s 间谍片头" width="300"></a><br><b>60s 间谍片头</b><br><sub>60s Spy Title Sequence</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-spy-titles/STYLE.md">规则</a> · <a href="styles/opuscar-spy-titles/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-stained-glass/STYLE.md"><img src="styles/opuscar-stained-glass/preview.jpg" alt="彩色玻璃窗" width="300"></a><br><b>彩色玻璃窗</b><br><sub>Stained Glass</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-stained-glass/STYLE.md">规则</a> · <a href="styles/opuscar-stained-glass/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>象形运动图形</b><br><sub>Pictogram Motion</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-pictogram-motion/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>60s 间谍片头</b><br><sub>60s Spy Title Sequence</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-spy-titles/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>彩色玻璃窗</b><br><sub>Stained Glass</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-stained-glass/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-swiss-motion/STYLE.md"><img src="styles/opuscar-swiss-motion/preview.jpg" alt="瑞士动态排版" width="300"></a><br><b>瑞士动态排版</b><br><sub>Swiss Motion Graphics</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-swiss-motion/STYLE.md">规则</a> · <a href="styles/opuscar-swiss-motion/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>瑞士动态排版</b><br><sub>Swiss Motion Graphics</sub><br><sub>知识讲解／功能动效／品牌形象短片</sub><br><a href="styles/opuscar-swiss-motion/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -220,13 +220,13 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-dark-keynote/STYLE.md"><img src="styles/opuscar-dark-keynote/preview.jpg" alt="暗色科技发布" width="300"></a><br><b>暗色科技发布</b><br><sub>Dark Tech Keynote</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-dark-keynote/STYLE.md">规则</a> · <a href="styles/opuscar-dark-keynote/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-dataviz/STYLE.md"><img src="styles/opuscar-dataviz/preview.jpg" alt="数据叙事" width="300"></a><br><b>数据叙事</b><br><sub>Data Storytelling</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-dataviz/STYLE.md">规则</a> · <a href="styles/opuscar-dataviz/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-hologram-hud/STYLE.md"><img src="styles/opuscar-hologram-hud/preview.jpg" alt="科幻全息界面" width="300"></a><br><b>科幻全息界面</b><br><sub>Sci-fi Hologram HUD</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-hologram-hud/STYLE.md">规则</a> · <a href="styles/opuscar-hologram-hud/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>暗色科技发布</b><br><sub>Dark Tech Keynote</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-dark-keynote/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>数据叙事</b><br><sub>Data Storytelling</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-dataviz/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>科幻全息界面</b><br><sub>Sci-fi Hologram HUD</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-hologram-hud/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-iso-infographic/STYLE.md"><img src="styles/opuscar-iso-infographic/preview.jpg" alt="等距信息图" width="300"></a><br><b>等距信息图</b><br><sub>Isometric Infographic</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-iso-infographic/STYLE.md">规则</a> · <a href="styles/opuscar-iso-infographic/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-living-screencast/STYLE.md"><img src="styles/opuscar-living-screencast/preview.jpg" alt="活体实机录屏" width="300"></a><br><b>活体实机录屏</b><br><sub>Living Screencast</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-living-screencast/STYLE.md">规则</a> · <a href="styles/opuscar-living-screencast/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>等距信息图</b><br><sub>Isometric Infographic</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-iso-infographic/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>活体实机录屏</b><br><sub>Living Screencast</sub><br><sub>产品演示／知识讲解／资讯呈现</sub><br><a href="styles/opuscar-living-screencast/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -234,12 +234,12 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-cel-anime-80s/STYLE.md"><img src="styles/opuscar-cel-anime-80s/preview.jpg" alt="80 年代赛璐璐动画" width="300"></a><br><b>80 年代赛璐璐动画</b><br><sub>80s Cel Anime</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-cel-anime-80s/STYLE.md">规则</a> · <a href="styles/opuscar-cel-anime-80s/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-midcentury-toon/STYLE.md"><img src="styles/opuscar-midcentury-toon/preview.jpg" alt="50s 扁平卡通" width="300"></a><br><b>50s 扁平卡通</b><br><sub>Mid-century Cartoon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-midcentury-toon/STYLE.md">规则</a> · <a href="styles/opuscar-midcentury-toon/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-rubber-hose/STYLE.md"><img src="styles/opuscar-rubber-hose/preview.jpg" alt="1930s 橡皮管卡通" width="300"></a><br><b>1930s 橡皮管卡通</b><br><sub>1930s Rubber Hose Cartoon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-rubber-hose/STYLE.md">规则</a> · <a href="styles/opuscar-rubber-hose/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>80 年代赛璐璐动画</b><br><sub>80s Cel Anime</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-cel-anime-80s/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>50s 扁平卡通</b><br><sub>Mid-century Cartoon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-midcentury-toon/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>1930s 橡皮管卡通</b><br><sub>1930s Rubber Hose Cartoon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-rubber-hose/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-scifi-toon/STYLE.md"><img src="styles/opuscar-scifi-toon/preview.jpg" alt="科幻情景喜剧卡通" width="300"></a><br><b>科幻情景喜剧卡通</b><br><sub>Sci-Fi Sitcom Toon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-scifi-toon/STYLE.md">规则</a> · <a href="styles/opuscar-scifi-toon/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>科幻情景喜剧卡通</b><br><sub>Sci-Fi Sitcom Toon</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-scifi-toon/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -247,12 +247,12 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-game-show/STYLE.md"><img src="styles/opuscar-game-show/preview.jpg" alt="综艺节奏扁平" width="300"></a><br><b>综艺节奏扁平</b><br><sub>Game Show Flat</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-game-show/STYLE.md">规则</a> · <a href="styles/opuscar-game-show/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-hd-2d/STYLE.md"><img src="styles/opuscar-hd-2d/preview.jpg" alt="HD-2D" width="300"></a><br><b>HD-2D</b><br><sub>HD-2D</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-hd-2d/STYLE.md">规则</a> · <a href="styles/opuscar-hd-2d/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-microgame/STYLE.md"><img src="styles/opuscar-microgame/preview.jpg" alt="微游戏快闪" width="300"></a><br><b>微游戏快闪</b><br><sub>Microgame Frenzy</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-microgame/STYLE.md">规则</a> · <a href="styles/opuscar-microgame/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>综艺节奏扁平</b><br><sub>Game Show Flat</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-game-show/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>HD-2D</b><br><sub>HD-2D</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-hd-2d/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>微游戏快闪</b><br><sub>Microgame Frenzy</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-microgame/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-pixel-rpg/STYLE.md"><img src="styles/opuscar-pixel-rpg/preview.jpg" alt="16-bit 像素 RPG" width="300"></a><br><b>16-bit 像素 RPG</b><br><sub>16-bit Pixel RPG</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-pixel-rpg/STYLE.md">规则</a> · <a href="styles/opuscar-pixel-rpg/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>16-bit 像素 RPG</b><br><sub>16-bit Pixel RPG</sub><br><sub>故事视频／知识讲解／音乐与视觉表演</sub><br><a href="styles/opuscar-pixel-rpg/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -260,8 +260,8 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-backrooms/STYLE.md"><img src="styles/opuscar-backrooms/preview.jpg" alt="后室 / 新怪谈" width="300"></a><br><b>后室 / 新怪谈</b><br><sub>Liminal Found Footage</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-backrooms/STYLE.md">规则</a> · <a href="styles/opuscar-backrooms/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-silent-film/STYLE.md"><img src="styles/opuscar-silent-film/preview.jpg" alt="1920s 默片" width="300"></a><br><b>1920s 默片</b><br><sub>1920s Silent Film</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-silent-film/STYLE.md">规则</a> · <a href="styles/opuscar-silent-film/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>后室 / 新怪谈</b><br><sub>Liminal Found Footage</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-backrooms/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>1920s 默片</b><br><sub>1920s Silent Film</sub><br><sub>故事视频／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-silent-film/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -269,13 +269,13 @@ https://github.com/user-attachments/assets/fed3445a-5270-4763-850a-0cdcd4f5d218
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-brick-toy/STYLE.md"><img src="styles/opuscar-brick-toy/preview.jpg" alt="积木玩具" width="300"></a><br><b>积木玩具</b><br><sub>Brick Toy</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-brick-toy/STYLE.md">规则</a> · <a href="styles/opuscar-brick-toy/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-glass-product/STYLE.md"><img src="styles/opuscar-glass-product/preview.jpg" alt="玻璃质感产品" width="300"></a><br><b>玻璃质感产品</b><br><sub>Glass Product Render</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-glass-product/STYLE.md">规则</a> · <a href="styles/opuscar-glass-product/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-lowpoly-island/STYLE.md"><img src="styles/opuscar-lowpoly-island/preview.jpg" alt="低多边形等距" width="300"></a><br><b>低多边形等距</b><br><sub>Low-poly Isometric Island</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-lowpoly-island/STYLE.md">规则</a> · <a href="styles/opuscar-lowpoly-island/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>积木玩具</b><br><sub>Brick Toy</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-brick-toy/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>玻璃质感产品</b><br><sub>Glass Product Render</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-glass-product/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>低多边形等距</b><br><sub>Low-poly Isometric Island</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-lowpoly-island/STYLE.md">规则</a> · 样片</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="styles/opuscar-paper-popup/STYLE.md"><img src="styles/opuscar-paper-popup/preview.jpg" alt="纸片立体书" width="300"></a><br><b>纸片立体书</b><br><sub>Paper Pop-up Book</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-paper-popup/STYLE.md">规则</a> · <a href="styles/opuscar-paper-popup/sample.mp4">样片</a></td>
-<td width="33%" valign="top"><a href="styles/opuscar-tilt-shift/STYLE.md"><img src="styles/opuscar-tilt-shift/preview.jpg" alt="移轴微缩" width="300"></a><br><b>移轴微缩</b><br><sub>Tilt-Shift Miniature</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-tilt-shift/STYLE.md">规则</a> · <a href="styles/opuscar-tilt-shift/sample.mp4">样片</a></td>
+<td width="33%" valign="top"><br><b>纸片立体书</b><br><sub>Paper Pop-up Book</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-paper-popup/STYLE.md">规则</a> · 样片</td>
+<td width="33%" valign="top"><br><b>移轴微缩</b><br><sub>Tilt-Shift Miniature</sub><br><sub>产品演示／品牌形象短片／音乐与视觉表演</sub><br><a href="styles/opuscar-tilt-shift/STYLE.md">规则</a> · 样片</td>
 </tr>
 </table>
 
@@ -384,9 +384,8 @@ Agent 会根据已有项目和工具选择实现方式。此仓库包含创作�
 
 从真实声音出发，把每个关键段落变成能看见变化、能听见联系的事件，再通过短段预演检查是否兑现。
 
-![音乐视频六层编排与短段返修流程](assets/diagrams/music-event-model.svg)
 
-[可编辑流程定义](assets/diagrams/music-event-model.mmd) · [矢量图](assets/diagrams/music-event-model.svg)
+可编辑流程定义 · 矢量图
 
 音乐视频默认以代码构建可动主体与场景，让前后景、镜头、动作、转场和字幕由同一音乐排程组织。图片可作为背景、纹理或局部素材；明确要求静态图片作品或其他形式时按你的要求制作。
 
@@ -422,9 +421,8 @@ Agent 会根据已有项目和工具选择实现方式。此仓库包含创作�
 
 关键转场在制作前定义出镜与入镜状态：接住哪个主体或视线落点，位置、尺度、方向和动作阶段如何延续，以及下一镜带来什么新信息。Agent 再用代码实现相机、对象、遮挡和字幕的交接，让峰值、剪切与落定分别对应选定的声音。
 
-![镜头接力与音乐转场：定义切口、代码实现、短段检查与返修](assets/diagrams/match-cut-relay.svg)
 
-[可编辑流程定义](assets/diagrams/match-cut-relay.mmd) · [完整方法与返修判断](references/match-cut-relay.md)
+可编辑流程定义 · [完整方法与返修判断](references/match-cut-relay.md)
 
 | 编排选择 | 画面怎样连接 |
 | --- | --- |
@@ -481,9 +479,8 @@ Agent 会根据已有项目和工具选择实现方式。此仓库包含创作�
 
 已有可用旁白、可信歌词和时间稿时直接复用。需要生成配音或缺少其他音频能力时，Agent 先检查已有环境、模型缓存与硬件资源，再按任务选择入口；四个入口独立，只补所需组件。
 
-![Qwen3-TTS、Whisper、ACE-Step 与 HTDemucs 按需检测安装流程](assets/diagrams/audio-capability-setup.svg)
 
-[可编辑流程定义](assets/diagrams/audio-capability-setup.mmd) · [矢量图](assets/diagrams/audio-capability-setup.svg)
+可编辑流程定义 · 矢量图
 
 | 能力 | 用途 | 入口与运行边界 |
 | --- | --- | --- |

@@ -1,6 +1,5 @@
 # Paddock Pop
 
-![Paddock Pop preview](../../styles/paddock-pop/preview-16x9.jpg)
 
 Original anime cel-shaded posters of racing drivers and machines: ink-line sketching with halftone shading, sticker-style cutouts with offset drop shadows, a custom title typeface per case (wedge racing type, dry-brush handwriting, slanted ultra-condensed, warning stencil), a rotating base color per case (ink black / vermilion / bone white with purple circle / electric violet), dry-brush speed scratches, checkerboards and sticker kits.
 

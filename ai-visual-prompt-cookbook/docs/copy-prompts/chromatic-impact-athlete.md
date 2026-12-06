@@ -1,6 +1,5 @@
 # Chromatic Impact Athlete
 
-![Chromatic Impact Athlete preview](../../styles/chromatic-impact-athlete/preview-16x9.jpg)
 
 High-contrast athletic editorial posters that turn a frozen movement into a collision of grayscale body photography, extreme perspective, and a single red-orange energy accent.
 

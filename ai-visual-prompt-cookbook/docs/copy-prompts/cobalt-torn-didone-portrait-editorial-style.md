@@ -1,6 +1,5 @@
 # Cobalt Torn Didone Portrait Editorial
 
-![Cobalt Torn Didone Portrait Editorial preview](../../styles/cobalt-torn-didone-portrait-editorial-style/preview-16x9.jpg)
 
 A sparse fashion-editorial poster system built from a warm paper field, one centered halftone portrait or sculptural subject, monumental cobalt Didone typography, an irregular horizontal torn-paper reveal, and restrained calligraphic and catalog-like corner notes.
 

@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | [Português](../../pt/contributing/templates-contributing.md) | [Русский](../../ru/contributing/templates-contributing.md) | **العربية**
 
-قالب الإنشاء هو مجلد داخل [`template/<module>/<id>/<version>/`](../../../template/) يحتوي على ملف `template.json` وأصوله المحلية. تغذي القوالب أدوات الاختيار المرئية لتوليد الصور والفيديو والأغلفة — يبدأ المستخدمون من الإعداد المسبق الخاص بك بدلًا من موجه فارغ. يشرح هذا الدليل كيفية إضافة واحد.
+قالب الإنشاء هو مجلد داخل `template/<module>/<id>/<version>/` يحتوي على ملف `template.json` وأصوله المحلية. تغذي القوالب أدوات الاختيار المرئية لتوليد الصور والفيديو والأغلفة — يبدأ المستخدمون من الإعداد المسبق الخاص بك بدلًا من موجه فارغ. يشرح هذا الدليل كيفية إضافة واحد.
 
 ---
 

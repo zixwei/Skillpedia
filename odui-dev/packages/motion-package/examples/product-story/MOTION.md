@@ -17,11 +17,11 @@ Video adaptation: the recipe targets a 1920 by 1080 landscape canvas. The design
 
 ## Brand and materials
 
-Use approved facts and supplied evidence. The fictional presets demonstrate input substitution only. Read [material requirements](materials/requirements.md) before production. The optional [emphasis element](elements/emphasis.svg) is supplied; bind its currentColor to the tertiary design role. Real logos, footage, screenshots, fonts and audio are user inputs, not bundled licensed media.
+Use approved facts and supplied evidence. The fictional presets demonstrate input substitution only. Read [material requirements](materials/requirements.md) before production. The optional emphasis element is supplied; bind its currentColor to the tertiary design role. Real logos, footage, screenshots, fonts and audio are user inputs, not bundled licensed media.
 
 ## Story and timing
 
-The maintained timing source is [sequence.json](materials/sequence.json), expressed in output seconds. Read it rather than inventing a second timing table. The scene order is promise → evidence → action. `scripts/plan.mjs` combines that sequence with an input preset; its JSON output is a plan, not a rendering format.
+The maintained timing source is sequence.json, expressed in output seconds. Read it rather than inventing a second timing table. The scene order is promise → evidence → action. `scripts/plan.mjs` combines that sequence with an input preset; its JSON output is a plan, not a rendering format.
 
 ## Motion and sound
 
@@ -31,9 +31,9 @@ The sample is silent. Narration, music or effects require approved assets and a 
 
 ## Invariants and replaceable inputs
 
-Keep the three scene purposes, one visual focal point per hold and a settled ending. Replace the subject, headline, evidence caption and action through [inputs.schema.json](inputs.schema.json). Limits count Unicode code points. For overflow, shorten approved copy or redesign/retime the affected scene; do not shrink it until unreadable.
+Keep the three scene purposes, one visual focal point per hold and a settled ending. Replace the subject, headline, evidence caption and action through inputs.schema.json. Limits count Unicode code points. For overflow, shorten approved copy or redesign/retime the affected scene; do not shrink it until unreadable.
 
-The [product preset](presets/product.json) introduces a fictional planning tool; the [lesson preset](presets/lesson.json) introduces a fictional geometry lesson. Changing the text does not supply proof imagery or create a complete video. A full education fork should change name/version, industry metadata, material requirements and any story overrides while preserving attribution.
+The product preset introduces a fictional planning tool; the lesson preset introduces a fictional geometry lesson. Changing the text does not supply proof imagery or create a complete video. A full education fork should change name/version, industry metadata, material requirements and any story overrides while preserving attribution.
 
 ## Review
 

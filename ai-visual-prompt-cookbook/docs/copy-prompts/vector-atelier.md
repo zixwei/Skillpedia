@@ -1,6 +1,5 @@
 # Visual OS 051 — Freeze the Gear
 
-![Visual OS 051 — Freeze the Gear preview](../../styles/vector-atelier/preview-16x9.jpg)
 
 Full-bleed future-sport posters isolate one razor-sharp piece of gear against directional motion trails, luminous gradients and a single giant white geometric slogan.
 

@@ -15,7 +15,6 @@ description: 生成带中文排版的详情页模块。商品图 + 卖点 → �
 
 | 输入：商品图 |
 | --- |
-| <img src="../../docs/item-detail/product-flatlay.jpg" width="280"> |
 | `product-flatlay.jpg` — 军绿麻花针织毛衣平铺图，800×800 |
 
 实际执行的命令（首屏 banner 模块）：
@@ -29,7 +28,6 @@ dlazy seedream-5.0-pro \
 
 **输出**
 
-<img src="../../docs/item-detail/example-output.jpg" width="320">
 
 `example-output.jpg` — 3:4 / 2K，5 credits。模特上身图占左侧，毛衣的军绿色、麻花与菱形提花保留；右上标题「粗棒麻花 复古落肩」与副标题「羊毛混纺 · 加厚保暖 · 男女同款」字形正确、层级分明；底部三个线描图标配「亲肤不扎」「不易变形」「机洗不缩」，米灰底暖调，排版对齐。
 

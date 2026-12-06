@@ -818,7 +818,7 @@ This release ships the complete v2 megaprompt collection (`megaprompts/01-13`) a
 - Plugin marketplace infrastructure (.claude-plugin/marketplace.json)
 - Multi-platform support: Claude Code, OpenAI Codex, OpenClaw, Hermes Agent, Gemini CLI, Cursor, and 6 more
 
-**Past Sprints:** See [documentation/delivery/](documentation/delivery/) and [CHANGELOG.md](CHANGELOG.md) for history.
+**Past Sprints:** See documentation/delivery/ and [CHANGELOG.md](CHANGELOG.md) for history.
 
 ## Roadmap
 
@@ -904,10 +904,10 @@ When I correct you, or you catch yourself making a mistake: before continuing ad
 ## Additional Resources
 
 - **.gitignore:** Excludes .vscode/, .DS_Store, AGENTS.md, PROMPTS.md, .env*
-- **Plugin Registry:** [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json) - Marketplace distribution
+- **Plugin Registry:** .claude-plugin/marketplace.json - Marketplace distribution
 - **Standards Library:** [standards/](standards/) - Communication, quality, git, documentation, security
-- **Implementation Plans:** [documentation/implementation/](documentation/implementation/)
-- **Sprint Delivery:** [documentation/delivery/](documentation/delivery/)
+- **Implementation Plans:** documentation/implementation/
+- **Sprint Delivery:** documentation/delivery/
 
 ---
 

@@ -56,7 +56,7 @@ Measure performance only for changes that target it or have a concrete regressio
 
 Treat code as the source of truth for implemented behavior and architecture. Keep specs, implementation plans, task lists, ADRs, and architecture diagrams in issue or pull request discussions or in local drafts outside Git. Use the [documentation directory](docs/README.md) and [authoring guide](docs/development/documentation.md) for guides and references.
 
-Use the toolchain pinned in [.nvmrc](.nvmrc) and `package.json#packageManager`. Cursor Cloud may place an older Node.js first on `PATH`; its environment setup installs the pinned toolchain under `/usr/local/bin`, so prefix `PATH="/usr/local/bin:$PATH"` before `node` and `npm`.
+Use the toolchain pinned in .nvmrc and `package.json#packageManager`. Cursor Cloud may place an older Node.js first on `PATH`; its environment setup installs the pinned toolchain under `/usr/local/bin`, so prefix `PATH="/usr/local/bin:$PATH"` before `node` and `npm`.
 
 - `npm ci`: install locked dependencies.
 - `npm run build:cached`: build the runtime and packaged skill.

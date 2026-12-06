@@ -8,7 +8,7 @@ Email finding, verification, and drip campaign platform for outreach.
 |-------------|-----------|-------|
 | API | ✓ | REST API for email finding, verification, prospects, drip campaigns |
 | MCP | - | Not available |
-| CLI | [✓](../../../scripts/clis/snov.js) | Zero-dependency Node.js CLI |
+| CLI | ✓ | Zero-dependency Node.js CLI |
 | SDK | - | API-only |
 
 ## Authentication

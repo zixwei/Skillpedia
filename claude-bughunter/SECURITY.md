@@ -54,7 +54,7 @@ You are installing 85 `SKILL.md` files plus shell and Python helpers into your A
 
 **What we do on our side:**
 
-- **CI gate on every skill change** — [`.github/workflows/skill-lint.yml`](.github/workflows/skill-lint.yml) runs `scripts/lint_skills.py` on each PR: it validates `SKILL.md` structure against `CONTRIBUTING.md` and scans for leaked secrets and client/engagement identifiers.
+- **CI gate on every skill change** — `.github/workflows/skill-lint.yml` runs `scripts/lint_skills.py` on each PR: it validates `SKILL.md` structure against `CONTRIBUTING.md` and scans for leaked secrets and client/engagement identifiers.
 - **Pinned, reviewable provenance** — installing via the **plugin marketplace** pins each release to a specific commit SHA and runs Anthropic's automated screening. From a clone you can pin yourself: `git checkout <tag-or-commit>` before running the installer (`bash scripts/install.sh` on macOS/Linux, `pwsh ./scripts/install.ps1` on Windows).
 - **No network calls at install time** — the installer only copies local files and (unless `--no-shell`/`-NoProfile`) appends one `source`/dot-source line to your shell rc / PowerShell profile, which it prints back to you.
 

@@ -1,6 +1,5 @@
 # Blue HUD Macro Creator Tech Poster
 
-![Blue HUD Macro Creator Tech Poster preview](../../styles/blue-hud-macro-product-poster/preview-16x9.jpg)
 
 A high-density blue creator-tech advertisement style built around macro 3D hardware heroes, oversized ribbed gloves, electric-blue HUD panels, massive condensed typography, glossy glass cards, and one warm gold performance badge.
 

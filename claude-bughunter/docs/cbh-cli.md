@@ -153,7 +153,7 @@ cbh classify "https://api.target.com/v1/users/42?next=https://evil.com"
 Two-stage matcher:
 
 1. **URL-pattern triggers** (high confidence) — 19 hand-curated regexes mapping URL shapes to `hunt-*` skill names. Examples:
-   - `[?&](url|next|redirect|return)=` → `hunt-ssrf`
+   - `?&=` → `hunt-ssrf`
    - `/api/users/{id}` → `hunt-idor` + `hunt-api-misconfig`
    - `/graphql` → `hunt-graphql`
    - `/oauth/(authorize|token|callback)` → `hunt-oauth`

@@ -24,7 +24,7 @@ Checkpoint bytes, logical elements, cumulative tensor allocation, live tensor
 bytes, physical footprint, compression and swap are different quantities.
 Unified-memory shared buffers are not an extra independent VRAM budget to add
 again to RAM. File-backed pages can be reclaimable while still incurring faults,
-I/O and pressure. The [header inventory](minimax-h3-weight-inventory.json) gives
+I/O and pressure. The header inventory gives
 stored components, not a sum of simultaneous allocations.
 
 ## AdaLN and prepared state

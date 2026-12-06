@@ -1,6 +1,5 @@
 # Warm Fisheye Product Impact Ad Style
 
-![Warm Fisheye Product Impact Ad Style preview](../../styles/warm-fisheye-product-impact-ad-style/preview-16x9.jpg)
 
 A high-impact product advertising style built from ultra-wide close-up photography, a tunnel of textured foreground pieces, oversized angled white Chinese display type, warm amber-brown contrast, tiny top navigation labels, product-pack callouts, and compressed social-banner density. It feels like a loud commercial thumbnail shot from inside a pile of snack-like objects, with the product and subject rushing toward the viewer.
 

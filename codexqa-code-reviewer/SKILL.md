@@ -367,7 +367,7 @@ End-to-end walkthrough: [examples/pr-review-walkthrough.md](examples/pr-review-w
 - Security card: [references/dimensions/security.md](references/dimensions/security.md)
 - Concurrency card: [references/dimensions/concurrency.md](references/dimensions/concurrency.md)
 - Correctness family checks: [references/dimensions/correctness-family-checks.md](references/dimensions/correctness-family-checks.md)
-- Eval gate: `scripts/validate-skill.sh` + [evals/eval.yaml](evals/eval.yaml)
+- Eval gate: `scripts/validate-skill.sh` + evals/eval.yaml
 - Plan audit: `scripts/audit-plan-coverage.sh` → [examples/plan-coverage-audit.md](examples/plan-coverage-audit.md)
 
 ## Common pitfalls

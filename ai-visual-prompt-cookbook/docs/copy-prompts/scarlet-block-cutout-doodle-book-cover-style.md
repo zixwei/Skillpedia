@@ -1,6 +1,5 @@
 # Scarlet Block Cutout Doodle Book Cover Style
 
-![Scarlet Block Cutout Doodle Book Cover Style preview](../../styles/scarlet-block-cutout-doodle-book-cover-style/preview-16x9.jpg)
 
 A stark literary cover system built from a white paper field, oversized scarlet serif letterforms, one central photoreal cutout object, rough black marker contour drawing, small bookish serif typography, and strong asymmetrical negative space.
 

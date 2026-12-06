@@ -2,7 +2,7 @@
 
 DeepWatch is a downstream distribution of DeepSeek Harness. The upstream
 project is not vendored: it is consumed as published npm packages pinned in
-[`upstream/deepseek-harness.lock`](upstream/deepseek-harness.lock), and a
+`upstream/deepseek-harness.lock`, and a
 source checkout is used only for audit and inventory generation.
 
 ## DeepSeek Harness

@@ -1,6 +1,5 @@
 # Orange Type Street Editorial
 
-![Orange Type Street Editorial preview](../../styles/orange-type-street-editorial/preview-16x9.jpg)
 
 White-paper street-magazine collage: giant vermilion-orange ultra-condensed type, high-saturation photoreal figures, black headline islands, thin oval callouts and electric-blue hand-drawn marks. The action and the shape of the props drive each case's layout.
 

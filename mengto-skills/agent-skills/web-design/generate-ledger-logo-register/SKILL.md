@@ -7,7 +7,7 @@ description: Generate a family of original fictional wordmarks on a Seedream con
 
 Design the family on one extraction sheet. Give each brand its own type construction and silhouette, then carry the independent transparent marks into a ledger with meaningful metadata.
 
-Extracted from the Folvra studio ledger. Open the [working example](demo/index.html) and its [recreation prompt](demo/PROMPT.md).
+Extracted from the Folvra studio ledger. Open the working example and its [recreation prompt](demo/PROMPT.md).
 
 ## Prepare the commission
 

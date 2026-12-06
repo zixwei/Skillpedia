@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA: 무엇이든 리버스 엔지니어링 로고" width="200">
 
 # REA: 무엇이든 리버스 엔지니어링
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="코딩 에이전트가 REA에게 /usr/bin/true가 무슨 일을 하는지 묻습니다. REA는 Hopper에서 프로그램을 열어 0x100000368의 진입점을 찾고, mov w0, #0x0과 ret 두 명령을 보여 줍니다. 프로그램은 성공을 알리고 종료합니다." width="1000" />
 
 <sub>REA가 에이전트를 위해 실제 프로그램을 Hopper에서 여는 모습. 답에는 그 근거가 된 명령이 함께 나옵니다.</sub>
 
@@ -73,28 +71,24 @@ Ghidra, IDA 또는 Kuna를 사용할 수 있고, 설정 과정에서 물어본 �
 
 ### 공룡 게임: 달리는 속도 바꾸기
 
-<a href="https://rea.tools/ko/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="속도 슬라이더가 달린 재구현 공룡 게임이 점프하는 장면과 에이전트의 답: 속도는 6에서 시작해 13보다 낮은 동안 업데이트마다 0.001씩 늘어납니다." width="800" /></a>
 
 게임이 빨라지는 규칙을 찾은 다음, 속도 슬라이더를 넣어 다시 만듭니다.
 [재구현한 게임 해 보기](https://rea.tools/ko/examples/dino-lab/)
 
 ### Notion: 페이지에서 클립보드까지 복사 과정 따라가기
 
-<a href="https://rea.tools/ko/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion의 복사 동작이 페이지에서 preload와 메인 프로세스를 거쳐 Electron 클립보드까지 이어지는 경로. notion:clipboard:write 채널로 연결됩니다." width="800" /></a>
 
 Notion 데스크톱 앱이 텍스트와 HTML을 복사하는 과정을 단계마다 코드와 함께
 따라갑니다. [사례 연구 읽기](https://rea.tools/ko/showcase/notion/)
 
 ### Aegis: Android 앱의 로그인 코드 다시 만들기
 
-<a href="https://rea.tools/ko/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="시계 시간을 30초 단위 구간과 여섯 자리 코드로 바꾸는 데모와 에이전트의 답: 앱은 구간 번호와 계정 키를 섞습니다." width="800" /></a>
 
 Aegis 인증 앱이 여섯 자리 로그인 코드를 만드는 방법을 찾은 다음, 시계를 직접
 움직여 볼 수 있게 계산을 다시 만듭니다. [사례 연구 읽기](https://rea.tools/ko/showcase/aegis/)
 
 ### DX-Ball: 게임의 사운드 패닝 복원하기
 
-<a href="https://rea.tools/ko/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball의 사운드 패닝 계산. 0x00406400의 함수에서 시작해 원본의 3,205가지 경우와 대조한 C 코드까지." width="800" /></a>
 
 벽돌의 위치가 맞는 소리가 들리는 방향을 어떻게 정하는지 복원하고, 다시 만든
 C 코드를 원본과 3,205가지 경우로 비교합니다.
@@ -103,7 +97,6 @@ C 코드를 원본과 3,205가지 경우로 비교합니다.
 
 ### CTF: 플래그 검사기 풀기
 
-<a href="https://rea.tools/ko/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="플래그 검사기의 마스크 하나가 한 위치를 고르는 모습과 에이전트의 답: 마스크 26개가 방정식 26개가 되고, 이를 풀면 플래그가 나옵니다." width="800" /></a>
 
 DownUnderCTF의 masked squares 문제에서 검사 과정을 찾아 방정식으로 바꾸고,
 원본 프로그램으로 플래그를 확인합니다.
@@ -111,7 +104,6 @@ DownUnderCTF의 masked squares 문제에서 검사 과정을 찾아 방정식으
 
 ### TH04: DOS 게임의 원형 탄막 복원하기
 
-<a href="https://rea.tools/ko/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="탄환 16개로 이루어진 고리 두 개. 하나는 고정되어 있고 하나는 플레이어를 겨냥하며, 16 각도 단위 간격으로 배치됩니다." width="800" /></a>
 
 PC-98 게임이 탄환 고리의 간격을 정하고 플레이어를 겨냥하는 방법을 찾습니다.
 [사례 연구 읽기](https://rea.tools/ko/showcase/th04/) ·
@@ -194,7 +186,6 @@ REA에 도움을 보태 주세요! [issue를 등록](https://github.com/morluto/
 REA를 사용하고, 버그를 보고하고, 빌드를 테스트하고, 수정에 기여해 주신 모든 분께 감사드립니다.
 
 <a href="https://rea.tools/ko/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA 기여자" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -215,7 +206,7 @@ REA는 법을 준수하는 연구, 교육, 상호운용성 확보, 소프트웨�
 
 ## 라이선스
 
-[MIT](../../LICENSE)
+MIT
 
 REA가 작성한 코드는 MIT 라이선스를 따릅니다. 제3자 자료에는 각자의 라이선스와 저작권 고지가 그대로 유지됩니다. 의존성 목록, 보존된 라이선스 원문, 외부 도구 약관은 [제3자 고지](../../THIRD_PARTY_NOTICES.md)를 참고하세요.
 

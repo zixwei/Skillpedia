@@ -1,6 +1,5 @@
 # Sunlit Kinetic Block Type Photo Poster
 
-![Sunlit Kinetic Block Type Photo Poster preview](../../styles/sunlit-kinetic-block-type-photo-poster-style/preview-16x9.jpg)
 
 A high-energy editorial sports and lifestyle poster style built from full-bleed sunlit photography, oversized cream condensed block typography, diagonal subject crops, compact microcopy clusters, and vivid blue-sky color fields.
 

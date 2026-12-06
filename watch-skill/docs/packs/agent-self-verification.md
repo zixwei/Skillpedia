@@ -41,6 +41,6 @@ watch-skill loop game "http://localhost:8080" "the SCORE counter always shows a 
   check. Small local vision models judge through the describe-then-judge
   critic, so this works offline on modest hardware.
 
-Live examples: [`examples/04-ui-loop/`](../../examples/04-ui-loop/) (the
-NaN price catch), [`examples/08-loop-types/`](../../examples/08-loop-types/)
+Live examples: `examples/04-ui-loop/` (the
+NaN price catch), `examples/08-loop-types/`
 (video-gen and game runs with real outputs).

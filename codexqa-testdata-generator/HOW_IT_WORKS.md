@@ -125,7 +125,7 @@ Install paths, commands, adapter tables, and troubleshooting. Agents still shoul
 ```
 
 Config lookup order: `$DATA_BUILD_CONFIG` → `./testdata/config.yaml` → `~/.testdata/config.yaml`.
-Example: [assets/config.example.yaml](assets/config.example.yaml).
+Example: assets/config.example.yaml.
 
 After install, pin the paths first:
 
@@ -537,7 +537,7 @@ Experiments / whitelist only when the user explicitly asks and `feature_flags.ty
 | [SKILL.md](SKILL.md) | Agent entry and decision tree |
 | [references/workflow.md](references/workflow.md) | Search examples, report payloads, FAQ |
 | [references/adapters.md](references/adapters.md) | HTTP adapter contracts + `slot_roots` |
-| [references/script-template.ts](references/script-template.ts) | Step 4 script template |
+| references/script-template.ts | Step 4 script template |
 | [slots/SLOT_SPEC.md](slots/SLOT_SPEC.md) | Domain slot spec (two-step enterprise extension) |
 | [slot-scaffolder/SKILL.md](slot-scaffolder/SKILL.md) | OpenAPI → slot scaffold |
 | [slots/catalog/SKILL.md](slots/catalog/SKILL.md) | Catalog routing and scenes |

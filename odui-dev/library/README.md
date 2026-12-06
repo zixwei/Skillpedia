@@ -98,4 +98,4 @@ Use these status labels in the entry description:
 
 Only claim a verified template after recording the project version, adaptation, export and review evidence. A cover image or a successful installation is not that evidence.
 
-See [Contributing](../CONTRIBUTING.md) for the PR workflow. Text and original examples follow [Apache-2.0](../LICENSE); external media and upstream projects keep their own licenses and credits.
+See [Contributing](../CONTRIBUTING.md) for the PR workflow. Text and original examples follow Apache-2.0; external media and upstream projects keep their own licenses and credits.

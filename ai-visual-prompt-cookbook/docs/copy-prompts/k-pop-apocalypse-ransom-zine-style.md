@@ -1,6 +1,5 @@
 # K-Pop Apocalypse Ransom Zine Style
 
-![K-Pop Apocalypse Ransom Zine Style preview](../../styles/k-pop-apocalypse-ransom-zine-style/preview-16x9.jpg)
 
 A maximalist K-pop fashion zine collage style built from a central portrait cutout, crumpled monochrome paper texture, skewed ransom-note typography, loud sticker blocks, saturated lime/blue/red accents, and a bold bottom masthead band.
 

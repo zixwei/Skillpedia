@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA: Reverse Engineer Anything ലോഗോ" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="/usr/bin/true എന്താണ് ചെയ്യുന്നതെന്ന് നിങ്ങളുടെ coding agent REA-യോട് ചോദിക്കുന്നു. REA അത് Hopper-ൽ തുറന്ന് 0x100000368-ലെ entry point കണ്ടെത്തുകയും mov w0, #0x0, ret എന്നീ രണ്ട് instructions കാണിക്കുകയും ചെയ്യുന്നു. Program വിജയം അറിയിച്ച് അവസാനിക്കുന്നു." width="1000" />
 
 <sub>ഒരു agent-നായി REA ഒരു യഥാർത്ഥ program Hopper-ൽ തുറക്കുന്നു. ഉത്തരത്തോടൊപ്പം അതിന് പിന്നിലെ instructions-ഉം ലഭിക്കുന്നു.</sub>
 
@@ -82,14 +80,12 @@ setup പ്രവർത്തിക്കും; local MCP servers പിന്
 
 ### ദിനോസർ game: അത് ഓടുന്ന വേഗത മാറ്റുക
 
-<a href="https://rea.tools/ml/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Speed slider ഉള്ള, പുനർനിർമ്മിച്ച ദിനോസർ game ചാട്ടത്തിനിടയിൽ; അരികിൽ agent-ന്റെ ഉത്തരം: വേഗത 6-ൽ തുടങ്ങി 13-ൽ താഴെയായിരിക്കുന്നിടത്തോളം ഓരോ update-ലും 0.001 വീതം കൂടുന്നു." width="800" /></a>
 
 Game-ന്റെ വേഗത കൂട്ടുന്ന നിയമം കണ്ടെത്തി, ഒരു speed slider-ഓടെ അത് വീണ്ടും
 നിർമ്മിക്കുക. [പുനർനിർമ്മിച്ച game കളിക്കൂ](https://rea.tools/ml/examples/dino-lab/)
 
 ### Notion: page-ൽ നിന്ന് clipboard വരെ ഒരു copy പിന്തുടരുക
 
-<a href="https://rea.tools/ml/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion-ന്റെ copy action-ന്റെ പാത: page-ൽ നിന്ന് preload-ഉം main process-ഉം വഴി Electron-ന്റെ clipboard വരെ, notion:clipboard:write channel ഉപയോഗിച്ച് ബന്ധിപ്പിച്ചിരിക്കുന്നു." width="800" /></a>
 
 Notion-ന്റെ desktop app text-ഉം HTML-ഉം എങ്ങനെ copy ചെയ്യുന്നു എന്ന് ഓരോ ഘട്ടത്തിലെയും
 code സഹിതം പടിപടിയായി പിന്തുടരുക.
@@ -97,7 +93,6 @@ code സഹിതം പടിപടിയായി പിന്തുടരു�
 
 ### Aegis: ഒരു Android app-ന്റെ login codes വീണ്ടും നിർമ്മിക്കുക
 
-<a href="https://rea.tools/ml/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="ഒരു സമയത്തെ 30 സെക്കൻഡ് block-ഉം ആറക്ക code-ഉം ആക്കി മാറ്റുന്ന demo; അരികിൽ agent-ന്റെ ഉത്തരം: app block number-നെ account key-യുമായി ചേർക്കുന്നു." width="800" /></a>
 
 Aegis authenticator അതിന്റെ ആറക്ക login codes എങ്ങനെ ഉണ്ടാക്കുന്നു എന്ന് കണ്ടെത്തി,
 നിങ്ങൾക്ക് നീക്കാവുന്ന ഒരു ഘടികാരത്തോടെ ആ കണക്കുകൂട്ടൽ വീണ്ടും നിർമ്മിക്കുക.
@@ -105,7 +100,6 @@ Aegis authenticator അതിന്റെ ആറക്ക login codes എങ്�
 
 ### DX-Ball: ഒരു game-ന്റെ sound panning വീണ്ടെടുക്കുക
 
-<a href="https://rea.tools/ml/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball-ന്റെ sound-pan കണക്കുകൂട്ടൽ: 0x00406400-ലെ function മുതൽ, 3,205 യഥാർത്ഥ cases-മായി ഒത്തുനോക്കിയ, പരിപാലിക്കുന്ന C code വരെ." width="800" /></a>
 
 ഒരു ഇഷ്ടികയുടെ സ്ഥാനം, ഇടിയുടെ ശബ്ദം എവിടെ നിന്ന് കേൾക്കുന്നു എന്ന് എങ്ങനെ
 തീരുമാനിക്കുന്നു എന്ന് വീണ്ടെടുക്കുക; പുനർനിർമ്മിച്ച C-യെ 3,205 cases-ൽ
@@ -115,7 +109,6 @@ Aegis authenticator അതിന്റെ ആറക്ക login codes എങ്�
 
 ### CTF: ഒരു flag checker പരിഹരിക്കുക
 
-<a href="https://rea.tools/ml/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Flag checker-ന്റെ masks-ൽ ഒന്ന് ഒരൊറ്റ സ്ഥാനം തിരഞ്ഞെടുക്കുന്നു; അരികിൽ agent-ന്റെ ഉത്തരം: 26 masks 26 സമവാക്യങ്ങൾ നൽകുന്നു, അവ പരിഹരിച്ചാൽ flag ലഭിക്കും." width="800" /></a>
 
 DownUnderCTF-ന്റെ masked squares challenge-ലെ പരിശോധനകൾ കണ്ടെത്തി, അവയെ
 സമവാക്യങ്ങളാക്കി, യഥാർത്ഥ program ഉപയോഗിച്ച് flag സ്ഥിരീകരിക്കുക.
@@ -123,7 +116,6 @@ DownUnderCTF-ന്റെ masked squares challenge-ലെ പരിശോധന�
 
 ### TH04: ഒരു DOS game-ന്റെ bullet rings വീണ്ടെടുക്കുക
 
-<a href="https://rea.tools/ml/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="16 bullets വീതമുള്ള രണ്ട് rings: ഒന്ന് സ്ഥിരം, മറ്റൊന്ന് player-നെ ലക്ഷ്യമാക്കിയത്; 16 angle units അകലത്തിൽ." width="800" /></a>
 
 PC-98 game ഒരു bullet ring-ലെ bullets എങ്ങനെ അകലത്തിൽ നിരത്തുന്നു എന്നും അത്
 player-നെ എങ്ങനെ ലക്ഷ്യമാക്കുന്നു എന്നും കണ്ടെത്തുക.
@@ -217,7 +209,6 @@ REA ഉപയോഗിക്കുന്നവർക്കും, bugs റിപ
 പരിശോധിക്കുന്നവർക്കും, fixes സംഭാവന ചെയ്യുന്നവർക്കും നന്ദി.
 
 <a href="https://rea.tools/ml/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA പദ്ധതിയിൽ സംഭാവന നൽകിയവർ" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -242,7 +233,7 @@ analysis എന്നിവയ്ക്കാണ് REA ഉദ്ദേശിച
 
 ## ലൈസൻസ്
 
-[MIT](../../LICENSE)
+MIT
 
 REA-യുടെ രചയിതാക്കൾ സൃഷ്ടിച്ച code MIT license പ്രകാരമാണ് ലൈസൻസ് ചെയ്തിരിക്കുന്നത്.
 Third-party material അതിന്റെ സ്വന്തം licenses-ഉം copyright notices-ഉം

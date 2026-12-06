@@ -1,6 +1,5 @@
 # Hot Ink Comic Poster
 
-![Hot Ink Comic Poster preview](../../styles/hot-ink-comic-poster/preview-16x9.jpg)
 
 A loud flat comic flyer style built from a mustard-yellow field, coral-red cutout figures, heavy irregular black marker outlines, hand-lettered bubble type, scribbled microcopy, and dense comic symbols. It feels like an underground club poster or xeroxed street handbill, but the reusable system changes the subject, text, props, and story completely.
 

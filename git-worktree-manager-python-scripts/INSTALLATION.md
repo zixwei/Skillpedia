@@ -132,7 +132,7 @@ This adds the skills library to your available marketplaces.
 
 ### Install Standalone Plugins
 
-Only names listed in [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) can be installed. Skills such as `content-creator`, `senior-fullstack` or `scrum-master` ship inside a domain bundle above; install that bundle to get them. Run `/plugin` and open the marketplace to browse every installable name.
+Only names listed in `.claude-plugin/marketplace.json` can be installed. Skills such as `content-creator`, `senior-fullstack` or `scrum-master` ship inside a domain bundle above; install that bundle to get them. Run `/plugin` and open the marketplace to browse every installable name.
 
 ```bash
 # Engineering

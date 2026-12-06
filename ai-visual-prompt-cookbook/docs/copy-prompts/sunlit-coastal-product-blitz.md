@@ -1,6 +1,5 @@
 # Sunlit Coastal Product Blitz
 
-![Sunlit Coastal Product Blitz preview](../../styles/sunlit-coastal-product-blitz/preview-16x9.jpg)
 
 A high-density photoreal coastal product advertising style built from sunlit tabletop hero products, tropical foreground botanicals, blue ocean depth, oversized distressed white brush typography, compact bilingual-style label blocks, curved callouts, and shiny gold seal badges.
 

@@ -1,6 +1,5 @@
 # Acid Burst Motion Type
 
-![Acid Burst Motion Type preview](../../styles/acid-burst-motion-type/preview-16x9.jpg)
 
 Extreme wide-angle action photography with an enlarged near-lens object, saturated blue environmental depth, one acid-colored angular burst behind the subject and oversized lean typography sweeping diagonally through the foreground.
 

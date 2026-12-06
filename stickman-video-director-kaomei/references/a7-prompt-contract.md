@@ -1,6 +1,6 @@
 # A7 · Four-block prompt contract
 
-Read [production](rubber-hose.md) and [acceptance](a7-acceptance.md). The authoritative strings are [approved-prompt-lock.json](../assets/a7/approved-prompt-lock.json). Copy Blocks 1 and 2 exactly into every standalone prompt. The “about 2 pixels wide at 360p” wording describes relative thinness; output resolution is a separate setting. Do not change it to a thick filled spine at 720p.
+Read [production](rubber-hose.md) and [acceptance](a7-acceptance.md). The authoritative strings are approved-prompt-lock.json. Copy Blocks 1 and 2 exactly into every standalone prompt. The “about 2 pixels wide at 360p” wording describes relative thinness; output resolution is a separate setting. Do not change it to a thick filled spine at 720p.
 
 ## Block 1 — fixed character
 
@@ -36,9 +36,9 @@ This is the **exact action block from the same accepted test**:
 
 ## Accepted expanded examples
 
-- [Post office: exact submitted prompt](../assets/a7/validated-prompts/post-office.txt)
-- [Seaside pier: exact submitted prompt](../assets/a7/validated-prompts/seaside-pier.txt)
-- [Settings, prompt hashes and review scope](../assets/a7/validated-workflow.json)
+- Post office: exact submitted prompt
+- Seaside pier: exact submitted prompt
+- Settings, prompt hashes and review scope
 
 Both examples contain the same short production introduction and exact frozen Blocks 1/2, then their own Blocks 3/4. They were tested with an existing kitchen image as **reference material**, not as a first frame, and accepted by the user. They are reference examples, not required plots or pre-cleared soundtracks. Do not copy their ten-second/720p/16:9 introduction unchanged if the new brief requests other settings. Lyrics are not required.
 

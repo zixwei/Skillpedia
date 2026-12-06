@@ -6,9 +6,9 @@ The package includes three **user-approved 10-second native portrait effect refe
 
 | Style | Exact approved clip | Fingerprints and scope | What to preserve |
 | --- | --- | --- | --- |
-| B1 | [Native portrait, 10s](../assets/b1/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b1/portrait-approved-2026-11-13.json) | Slender fine-line Ryan artwork, near-white faint grid, handwritten hierarchy and semantic sequential reveals |
-| B2 | [Native portrait, 10s](../assets/b2/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b2/portrait-approved-2026-11-13.json) | Original warm paper, irregular fine ink, colorful illustrated world and story-led small actions |
-| B3 | [Native portrait, 10s](../assets/b3/portrait-approved-2026-11-13.mp4) | [Manifest](../assets/b3/portrait-approved-2026-11-13.json) | Original dark field, refined white/gray artwork, local action and restrained CRT finish |
+| B1 | Native portrait, 10s | Manifest | Slender fine-line Ryan artwork, near-white faint grid, handwritten hierarchy and semantic sequential reveals |
+| B2 | Native portrait, 10s | Manifest | Original warm paper, irregular fine ink, colorful illustrated world and story-led small actions |
+| B3 | Native portrait, 10s | Manifest | Original dark field, refined white/gray artwork, local action and restrained CRT finish |
 
 The user's acceptance covers these exact clips and their effect, including the revised B1 sequential build. It does not approve unseen full films, future outputs, every platform interface or unperformed independent playback/listening. Keep that human acceptance separate from technical diagnostics and independent production review. The original landscape references remain valid style/source evidence; preserve their media and original-rate audio. A new engineering fixture, preset or successful export never inherits the samples' acceptance.
 

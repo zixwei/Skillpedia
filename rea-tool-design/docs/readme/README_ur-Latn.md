@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA: Reverse Engineer Anything ka logo" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@ feature kaise kaam karta hai samjhane, saboot dikhane aur aapke project ke liye 
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Aapka coding agent REA se poochhta hai ke /usr/bin/true kya karta hai. REA use Hopper mein kholta hai, 0x100000368 par entry point dhoondta hai aur do instructions dikhata hai: mov w0, #0x0 aur ret. Program kamyabi report karke band ho jata hai." width="1000" />
 
 <sub>REA ek agent ke liye ek asli program Hopper mein khol raha hai. Jawab ke saath uske peechhe ki instructions bhi milti hain.</sub>
 
@@ -79,7 +77,6 @@ natija kaise check hua, yeh dekhne ke liye case study parhein.
 
 ### Dinosaur game: iski raftar badlein
 
-<a href="https://rea.tools/ur-Latn/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Dobara banaya gaya dinosaur game chhalang ke beech, speed slider ke saath, aur saath mein agent ka jawab: raftar 6 se shuru hoti hai aur jab tak 13 se kam ho, har update par 0.001 barhti hai." width="800" /></a>
 
 Woh qaida dhoondein jo game ko tez karta hai, phir use speed slider ke saath
 dobara banayein.
@@ -87,7 +84,6 @@ dobara banayein.
 
 ### Notion: page se clipboard tak ek copy ka peechha karein
 
-<a href="https://rea.tools/ur-Latn/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion ke copy action ka raasta, page se preload aur main process ke zariye Electron ke clipboard tak, notion:clipboard:write channel se juda hua." width="800" /></a>
 
 Dekhein ke Notion ki desktop app text aur HTML kaise copy karti hai, qadam ba
 qadam, har qadam ke code ke saath.
@@ -95,7 +91,6 @@ qadam, har qadam ke code ke saath.
 
 ### Aegis: ek Android app ke login codes dobara banayein
 
-<a href="https://rea.tools/ur-Latn/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Ek demo jo ghari ke waqt ko 30 second ke block aur chhe hindson ke code mein badalta hai, aur saath mein agent ka jawab: app block number ko account key ke saath milati hai." width="800" /></a>
 
 Maloom karein ke Aegis authenticator apne chhe hindson wale login codes kaise
 banata hai, phir woh hisaab ek aisi ghari ke saath dobara banayein jise aap aage
@@ -104,7 +99,6 @@ peechhe kar sakein.
 
 ### DX-Ball: game ki sound panning wapas hasil karein
 
-<a href="https://rea.tools/ur-Latn/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball ka sound-pan hisaab, 0x00406400 wale function se le kar maintained C code tak, jo 3,205 asli cases ke muqable mein check kiya gaya." width="800" /></a>
 
 Maloom karein ke eent ki jagah yeh kaise tay karti hai ke takkar ki awaaz kahan
 se sunai de, aur dobara banaye gaye C ko 3,205 cases mein asal ke muqable mein
@@ -114,7 +108,6 @@ check karein.
 
 ### CTF: flag checker hal karein
 
-<a href="https://rea.tools/ur-Latn/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Flag checker ka ek mask jo sirf ek position chunta hai, aur saath mein agent ka jawab: 26 masks se 26 equations banti hain, aur unhe hal karne se flag milta hai." width="800" /></a>
 
 DownUnderCTF ke masked squares challenge mein checks dhoondein, unhe equations
 mein badlein, aur asli program ke saath flag ki tasdeeq karein.
@@ -122,7 +115,6 @@ mein badlein, aur asli program ke saath flag ki tasdeeq karein.
 
 ### TH04: DOS game ke bullet rings wapas hasil karein
 
-<a href="https://rea.tools/ur-Latn/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="16 bullets wale do rings, ek fixed aur ek player ki taraf nishana liye hue, 16 angle units ke faasle par." width="800" /></a>
 
 Maloom karein ke PC-98 game bullets ke ring mein faasla kaise rakhta hai aur use
 player ki taraf kaise nishana banata hai.
@@ -214,7 +206,6 @@ REA use karne, bugs report karne, builds test karne aur fixes contribute karne
 wale sab logon ka shukriya.
 
 <a href="https://rea.tools/ur-Latn/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA mein hissa lene wale" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -239,7 +230,7 @@ ijazat ho.
 
 ## License
 
-[MIT](../../LICENSE)
+MIT
 
 REA ka apna likha hua code MIT ke tehat licensed hai. Third-party material
 ke apne licenses aur copyright notices barqarar rehte hain. Dependency

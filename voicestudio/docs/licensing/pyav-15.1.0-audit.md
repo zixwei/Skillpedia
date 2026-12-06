@@ -36,9 +36,9 @@ alone also cannot establish that no other attribution text exists in a binary.
 - [FFmpeg's component-licensing documentation](https://ffmpeg.org/doxygen/trunk/md_LICENSE.html)
 - [PyAV maintainer discussion of source versus wheel terms](https://github.com/PyAV-Org/PyAV/issues/2270): this discussion concerns other wheel versions and is context, not licence clearance for these exact artifacts.
 
-The [accompanying JSON](pyav-15.1.0-wheels.json) records each wheel URL/hash, each inspected library's
+The accompanying JSON records each wheel URL/hash, each inspected library's
 member path/hash, build configuration, reported licence string, and notice-file
-inventory. The [inspection script](../../scripts/audit_pyav_wheels.py) can regenerate that evidence from `uv.lock`:
+inventory. The inspection script can regenerate that evidence from `uv.lock`:
 
 ```sh
 python3.11 scripts/audit_pyav_wheels.py --cache-dir /tmp/pyav-audit-wheels --output /tmp/pyav-audit.json

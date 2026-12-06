@@ -27,7 +27,7 @@ This 21-section handbook is single-source across Stage 1 and Stage 2. Inspect `t
 
 When the user asks to inspect existing files, finish with the preview. Game creation, media generation and edits belong to separate requests.
 
-- **Discuss or compare files.** Link each existing file naturally in the answer, using its path relative to the conversation workspace. For example, if the files exist, write `Follow the [coastal path](./maps/coast.tmj) and listen for the [beacon bell](./sound/beacon-chime.wav).` The reader chooses which preview to open. For a sprite atlas or Tiled map, link the manifest and keep its companion images and tilesets at the referenced paths.
+- **Discuss or compare files.** Link each existing file naturally in the answer, using its path relative to the conversation workspace. For example, if the files exist, write `Follow the coastal path and listen for the beacon bell.` The reader chooses which preview to open. For a sprite atlas or Tiled map, link the manifest and keep its companion images and tilesets at the referenced paths.
 - **Open a specific asset now.** When `openmotion_asset_manage` is exposed, call it with `action: "present_asset"` and the target Studio `conversationId` (supply workspace-relative `path` or exact `assetId` + `versionId`); in Stage 1 local mode, share the workspace-relative path and local HTTP preview link.
 - **Show an animation.** For a named clip embedded in a GLB, pass its exact name as `animation`. If the tool reports an unknown name, use the returned available names to resolve the request. Open a standalone BVH by its own path to show the skeleton; applying that motion to a character requires a separate retargeting step.
 
@@ -101,4 +101,4 @@ After publishing, optionally offer `openmotion_game_trailer` (`{ id, action: "st
 
 For diagnosing or verifying existing multiplayer projects only: clients must auto-join from `?room=` within 5 seconds without room-code inputs or a Join room button, expose Copy invite link + Start, pass `openmotion_game_validate` room checks, and pass `openmotion_game_playtest` `autoJoin` assertions before inputs.
 
-See [PROVENANCE.md](PROVENANCE.md) and [LICENSE-HIGGSFIELD](LICENSE-HIGGSFIELD).
+See [PROVENANCE.md](PROVENANCE.md) and LICENSE-HIGGSFIELD.

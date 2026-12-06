@@ -1,6 +1,5 @@
 # Halftone Chroma Fragment Editorial
 
-![Halftone Chroma Fragment Editorial preview](../../styles/halftone-chroma-fragment-editorial/preview-16x9.jpg)
 
 High-contrast editorial collage in which monumental coarse black-and-white photographic halftones interact with selective crisp color fragments, heavy display typography and sparse handwritten interventions.
 

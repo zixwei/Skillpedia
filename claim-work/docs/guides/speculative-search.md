@@ -164,8 +164,8 @@ The formal objectives are in [SpecRSI §3.4](https://arxiv.org/html/2610.16491v2
    receipts. Final measurements are reserved for independently retesting the
    selected candidate.
 
-The [collection and target code](../../src/inferrsi/harness/manager/search/gvo.py) and the
-[CPU role update](../../src/inferrsi/apps/workflows/search_roles.py) implement these
+The collection and target code and the
+CPU role update implement these
 steps with finite edit operators, a linear Policy and a linear Scorer. The
 caller supplies the initial checkpoint and its provenance.
 
@@ -392,8 +392,8 @@ Weight changes and development scores show what happened during training and
 selection. The cost of obtaining a checkpoint includes every collection
 search, even one that returned the root without an improvement.
 
-The [Qwen diagnostic plan](../../evidence/qwen-vats-gvo-910b1-20261124/plan/plan.json) fixes one
-worker, the two [allowed edits](../../evidence/qwen-vats-gvo-910b1-20261124/plan/edits.json), the
+The Qwen diagnostic plan fixes one
+worker, the two allowed edits, the
 initial weights, limits, seeds and arm order. Both edits reuse existing
 intermediates in the denoiser. One hoists the invariant text projection out of
 the denoising loop. The other hoists shared scale and gate computations out of
@@ -404,7 +404,7 @@ include the imported root check, leaving room to draft two candidates and
 verify both. The root qualification is physically executed once and shared.
 Each arm can spend up to two new candidate checks and receives a fresh final.
 
-The [experiment driver](../../evidence/qwen-vats-gvo-910b1-20261124/plan/run.py) calls the packaged
+The experiment driver calls the packaged
 Engine evaluator for all three arms and uses the PR's unmodified `Search`,
 `learn` and `finalize` for VATS. The serial control evaluates the declared
 order directly through the same Engine evaluator. To repeat from the checkout

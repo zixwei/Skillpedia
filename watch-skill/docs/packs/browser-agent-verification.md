@@ -38,7 +38,7 @@ watch-skill loop iterate <loop_id>
 
 ## Live example
 
-[`examples/14-browser-verification/`](../../examples/14-browser-verification/)
+`examples/14-browser-verification/`
 drives a checkout flow with a deliberately injected flow bug — the total
 flashes NaN for a few frames mid-update, invisible to any single
 screenshot — and shows the loop catching it, the fix, and the pass with

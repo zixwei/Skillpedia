@@ -8,7 +8,7 @@ Marketing data pipeline that connects 200+ marketing platforms. Pulls data from 
 |-------------|-----------|-------|
 | API | ✓ | Query any connected data source, manage accounts |
 | MCP | ✓ | [Claude connector](https://claude.com/connectors/supermetrics) |
-| CLI | ✓ | [supermetrics.js](../../../scripts/clis/supermetrics.js) |
+| CLI | ✓ | supermetrics.js |
 | SDK | - | REST API only |
 
 ## Authentication

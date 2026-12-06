@@ -5,7 +5,6 @@ and serving path. Explain the actual language/build layout, device ownership,
 memory/parallelism strategy, configuration boundaries and extension contracts.
 Separate implemented features from proposals and unsupported combinations.
 
-![Engine architecture template](figures/architecture.svg)
 
 The included SVG is an editable **template**, not a claim about this engine.
 Replace it with the implemented topology and keep the same figure embedded in

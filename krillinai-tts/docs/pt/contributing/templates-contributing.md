@@ -2,7 +2,7 @@
 
 > [English](../../contributing/templates-contributing.md) | [简体中文](../../zh/contributing/templates-contributing.md) | [日本語](../../ja/contributing/templates-contributing.md) | [한국어](../../ko/contributing/templates-contributing.md) | [Bahasa Indonesia](../../id/contributing/templates-contributing.md) | [Español](../../es/contributing/templates-contributing.md) | [Français](../../fr/contributing/templates-contributing.md) | [Deutsch](../../de/contributing/templates-contributing.md) | **Português** | [Русский](../../ru/contributing/templates-contributing.md) | [العربية](../../ar/contributing/templates-contributing.md)
 
-Um template de criação é uma pasta dentro de [`template/<módulo>/<id>/<versão>/`](../../../template/) com um `template.json` e seus recursos locais. Os templates alimentam os seletores visuais de geração de imagem, vídeo e capa — os usuários começam a partir do seu preset em vez de um prompt em branco. Este guia mostra como adicionar um.
+Um template de criação é uma pasta dentro de `template/<módulo>/<id>/<versão>/` com um `template.json` e seus recursos locais. Os templates alimentam os seletores visuais de geração de imagem, vídeo e capa — os usuários começam a partir do seu preset em vez de um prompt em branco. Este guia mostra como adicionar um.
 
 ---
 

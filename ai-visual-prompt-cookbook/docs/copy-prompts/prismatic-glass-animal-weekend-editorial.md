@@ -1,6 +1,5 @@
 # Prismatic Glass Animal Weekend Editorial
 
-![Prismatic Glass Animal Weekend Editorial preview](../../styles/prismatic-glass-animal-weekend-editorial/preview-16x9.jpg)
 
 A sparse black editorial-poster system built around one oversized translucent animal sculpture with smoky glass depth, liquid-chrome edges, and restrained rainbow refractions, framed by futuristic typographic micro-editorial content about small weekend rituals.
 

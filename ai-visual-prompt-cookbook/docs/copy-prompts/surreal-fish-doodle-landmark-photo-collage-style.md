@@ -1,6 +1,5 @@
 # Surreal Fish Doodle Landmark Photo Collage Style
 
-![Surreal Fish Doodle Landmark Photo Collage Style preview](../../styles/surreal-fish-doodle-landmark-photo-collage-style/preview-16x9.jpg)
 
 A bright travel-photo collage style that overlays giant flat 2D cartoon travelers, fantastical folk-art fish, black marker loops, splash marks, and comic starbursts onto realistic landmark photography.
 

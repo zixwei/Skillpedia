@@ -1,6 +1,5 @@
 # Felt Motion Brand Campaign
 
-![Felt Motion Brand Campaign preview](../../styles/felt-motion-brand-campaign/preview-16x9.jpg)
 
 An intimate sports photograph captures one bodily state through moody warm light, deep natural shadow and pronounced selective focus. A prominent white original logo and tight two-line wordmark overlap the optical center of the photograph.
 

@@ -8,7 +8,7 @@ Video hosting, management, and analytics platform built for marketers with detai
 |-------------|-----------|-------|
 | API | ✓ | Data API (v1/modern), Stats API, Upload API |
 | MCP | - | Not available |
-| CLI | ✓ | [wistia.js](../../../scripts/clis/wistia.js) |
+| CLI | ✓ | wistia.js |
 | SDK | ✓ | Ruby (official), community wrappers for other languages |
 
 ## Authentication

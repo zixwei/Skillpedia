@@ -6,7 +6,7 @@
 One file, written to `recon/<target>/manifest.json`, that the hunt side ingests so recon
 output flows straight into the engagement instead of being re-typed.
 
-JSON Schema: [`recon-manifest.schema.json`](recon-manifest.schema.json).
+JSON Schema: `recon-manifest.schema.json`.
 
 ## Producers — who writes it
 

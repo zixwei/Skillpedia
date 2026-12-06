@@ -1,7 +1,6 @@
 # claude-code-video-toolkit
 
 <p align="center">
-  <img src="assets/banner/toolkit-banner.gif" alt="claude-code-video-toolkit — NARRATE ▸ SCORE ▸ GENERATE ▸ COMPOSE ▸ RENDER" width="960" />
 </p>
 
 [![GitHub release](https://img.shields.io/github/v/release/digitalsamba/claude-code-video-toolkit)](https://github.com/digitalsamba/claude-code-video-toolkit/releases) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/digitalsamba/claude-code-video-toolkit?style=social)](https://github.com/digitalsamba/claude-code-video-toolkit/stargazers) [![YouTube: subscribe](https://img.shields.io/badge/YouTube-Subscribe-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@claudecodevideotoolkit?sub_confirmation=1)
@@ -12,23 +11,21 @@ Tell [Claude Code](https://claude.ai/code) what video you want: it writes the sc
 
 Every frame below was generated in this workspace. Click one to watch it.
 
-<a href="https://www.youtube.com/watch?v=CgxzhKQ0Afg"><img src="assets/readme-thumbs/just-a-quick-one.jpg" width="870" alt="Just a Quick One: a 3D character in his kitchen with a mug of tea, and a small computer with a face on the counter"></a><br>
+<br>
 **Just a Quick One**: the toolkit's trailer, with a 3D character acting from a JSON spec. He walks into his kitchen
 with his tea, sits down and opens the laptop; every move is a verb in the spec, checked before Blender renders it.
 [How it works](https://digitalsamba.github.io/claude-code-video-toolkit/3d-characters.html), and what your machine needs.
 
-<a href="https://www.youtube.com/watch?v=3HjPatdeal4"><img src="assets/readme-thumbs/made-with-itself.jpg" width="870" alt="Made with itself: the toolkit's own video, made in the toolkit"></a><br>
+<br>
 **Made with itself**: this toolkit in 90 seconds, made with this toolkit. Every terminal line on screen is the real
 output of the command that made that part, and the bill is measured ($0.33).
 
 | | |
 |:--:|:--:|
-| <a href="https://demos.digitalsamba.com/video/ds-release-650.mp4"><img src="assets/readme-thumbs/ds-release-650.jpg" width="430" alt="Release-notes video with product UI rebuilt from source"></a> | <a href="https://www.youtube.com/watch?v=AQLzseZ2aAY"><img src="assets/readme-thumbs/design-sources.jpg" width="430" alt="Design a video with Claude Code: one chart, three design skills"></a> |
 | **Release-notes video**<br>product UI rebuilt from source,<br>no screen recording | **Design sources**<br>one chart in three design skills,<br>plug in your own or use ours |
 
 | | | |
 |:--:|:--:|:--:|
-| <a href="https://demos.digitalsamba.com/video/ds-free-schedule-demo.mp4"><img src="assets/readme-thumbs/ds-free-schedule-demo.jpg" height="280" alt="Product demo with an AI narrator tile"></a> | <a href="https://demos.digitalsamba.com/video/hallucinations_short.mp4"><img src="assets/readme-thumbs/hallucinations-short.jpg" height="280" alt="AI hallucinations explainer short"></a> | <a href="https://youtube.com/shorts/1hyDgC5Qg_o"><img src="assets/readme-thumbs/youre-on-mute-short.jpg" height="280" alt="You're On Mute: every video call ever, as a horror trailer"></a> |
 | **Product demo**<br>scripted cursor and camera,<br>AI narrator tile | **AI hallucinations explainer**<br>9:16 Short: Ideogram 4 cards,<br>cloned voice, burned captions | **You're On Mute**<br>every video call ever, as a horror trailer;<br>invented cast, `parody-short` skill |
 
 More in the [showcase table](#templates) below, and new ones land on the [YouTube channel](https://www.youtube.com/@claudecodevideotoolkit) first ([subscribe](https://www.youtube.com/@claudecodevideotoolkit?sub_confirmation=1)). Made one yourself? Post it in [Show and tell](https://github.com/digitalsamba/claude-code-video-toolkit/discussions/categories/show-and-tell).
@@ -101,7 +98,7 @@ Claude Code has deep knowledge in:
 | **moviepy** | Python video composition — overlay text on LTX-2/SadTalker output, build.py-style projects |
 | **runpod** | Cloud GPU — setup, Docker images, endpoint management, costs |
 
-> The always-current catalog of skills, commands, tools, and templates lives in [`_internal/toolkit-registry.json`](_internal/toolkit-registry.json).
+> The always-current catalog of skills, commands, tools, and templates lives in `_internal/toolkit-registry.json`.
 
 ### Commands
 

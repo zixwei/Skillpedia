@@ -1,6 +1,5 @@
 # Cobalt Megatype Roadside Travel Editorial
 
-![Cobalt Megatype Roadside Travel Editorial preview](../../styles/cobalt-megatype-roadside-travel-editorial-style/preview-16x9.jpg)
 
 A nostalgic roadside-travel editorial poster system that combines cropped cobalt megatype, sparse locator graphics, warm straight-on architectural photography, cream uncoated paper, and one loose hand-painted word across the dark foreground.
 

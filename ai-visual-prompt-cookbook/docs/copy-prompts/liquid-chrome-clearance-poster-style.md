@@ -1,6 +1,5 @@
 # Liquid Chrome Clearance Poster Style
 
-![Liquid Chrome Clearance Poster Style preview](../../styles/liquid-chrome-clearance-poster-style/preview-16x9.jpg)
 
 A high-impact commercial poster system built around glossy liquid-chrome 3D typography, extreme editorial crop, acid-lime to mint gradients, black condensed sale-interface typography, micro technical markings, barcode-like metadata, and a dense grid of retail control panels.
 

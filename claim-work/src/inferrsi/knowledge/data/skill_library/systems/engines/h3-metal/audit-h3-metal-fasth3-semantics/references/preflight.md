@@ -1,6 +1,6 @@
 # Offline preflight contract
 
-The [bundled helper](../scripts/audit_fasth3.py) audits **caller-declared selected
+The bundled helper audits **caller-declared selected
 fields**, not this host or an engine. It has no source-checkout dependency,
 network, subprocess, model access, environment discovery or output-file option.
 It prints JSON only. Run from the unpacked owner directory using an available

@@ -1,6 +1,5 @@
 # Slice Signal Editorial
 
-![Slice Signal Editorial preview](../../styles/slice-signal-editorial/preview-16x9.jpg)
 
 Restrained, sharp experimental editorial posters built from oversized condensed headlines, black-white-and-scarlet blocks, and photographic subjects interrupted by vertical slices.
 

@@ -28,7 +28,7 @@ Verified stack: Three.js r170, WebGL2, GLSL `ShaderMaterial`s, HalfFloat render 
 
 ## Reuse the working effect
 
-Copy [assets/fire-fx.mjs](assets/fire-fx.mjs). You pass in your own `THREE`, and the module does not import a second copy. [The demo](demo/index.html) runs this same module, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
+Copy [assets/fire-fx.mjs](assets/fire-fx.mjs). You pass in your own `THREE`, and the module does not import a second copy. The demo runs this same module, inlined by `demo/build.mjs` because a page opened from disk cannot import modules.
 
 ```js
 import { createFireFX, FIRE_LIGHTS_GLSL, GROUND_HEAT_GLSL, TNOISE_GLSL } from './fire-fx.mjs';

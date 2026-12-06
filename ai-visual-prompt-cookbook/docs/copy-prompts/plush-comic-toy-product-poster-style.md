@@ -1,6 +1,5 @@
 # Plush Comic Toy Product Poster Style
 
-![Plush Comic Toy Product Poster Style preview](../../styles/plush-comic-toy-product-poster-style/preview-16x9.jpg)
 
 A loud toy-product poster style built around one fuzzy plush product hero, retro cream poster paper, a cyan circular backdrop, oversized slanted comic typography, thick black shadows, doodle annotations, sticker labels, lightning graphics, and dense campaign microcopy.
 

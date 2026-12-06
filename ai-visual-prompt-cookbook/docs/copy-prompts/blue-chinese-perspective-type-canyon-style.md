@@ -1,6 +1,5 @@
 # Blue Chinese Perspective Type Canyon Style
 
-![Blue Chinese Perspective Type Canyon Style preview](../../styles/blue-chinese-perspective-type-canyon-style/preview-16x9.jpg)
 
 A Chinese typographic poster system built from an extreme one-point perspective corridor: a saturated blue central trapezoid plane carries stacked oversized white Chinese display type, while black side walls are packed with warped white and pale gray Chinese support copy.
 

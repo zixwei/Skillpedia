@@ -1,6 +1,5 @@
 # Vector Process Study
 
-![Vector Process Study preview](../../styles/vector-process-study/preview-16x9.jpg)
 
 Premium footwear process boards explain load, flex, fit and construction through sequential image panels, tactile material macros, sparse micro-labels and a distinct sculptural shoe architecture.
 

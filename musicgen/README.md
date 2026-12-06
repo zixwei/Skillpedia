@@ -72,8 +72,8 @@ Finally, if you use a model that relies on Demucs (e.g. `musicgen-melody`) and w
 
 
 ## License
-* The code in this repository is released under the MIT license as found in the [LICENSE file](LICENSE).
-* The models weights in this repository are released under the CC-BY-NC 4.0 license as found in the [LICENSE_weights file](LICENSE_weights).
+* The code in this repository is released under the MIT license as found in the LICENSE file.
+* The models weights in this repository are released under the CC-BY-NC 4.0 license as found in the LICENSE_weights file.
 
 
 ## Citation

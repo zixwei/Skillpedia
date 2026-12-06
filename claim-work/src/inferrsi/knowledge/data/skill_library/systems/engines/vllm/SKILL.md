@@ -45,4 +45,4 @@ Preserve token accounting, request completion/abort behavior, KV ownership and s
 
 Use existing user authorization for model runs and infrastructure actions. Before resource-consuming work, identify the actual model, target resources and bounded run. Source/model plugins are executable code; inspect changes before running setup or enabling remote code. This graph includes no installation or mutation helper.
 
-Machine contracts: [routing](references/repo-routing-metadata.json), [provenance](references/repo-provenance.json), [evidence map](references/evidence-map.json). Human references are bundled; a live AREX installation is not required. API payload details, comprehensive model onboarding, every accelerator, and exhaustive kernel coverage are outside this graph.
+Machine contracts: routing, provenance, evidence map. Human references are bundled; a live AREX installation is not required. API payload details, comprehensive model onboarding, every accelerator, and exhaustive kernel coverage are outside this graph.

@@ -1,6 +1,5 @@
 # Red Monochrome Editorial Grid
 
-![Red Monochrome Editorial Grid preview](../../styles/red-monochrome-editorial-grid/preview-16x9.jpg)
 
 A confrontational editorial-poster system built from monumental condensed typography, red-and-black duotone photography, rigid off-white gutters, and paper-like ink grain. The design treats photographic crops and type blocks as equal grid modules rather than placing a single hero image behind type.
 

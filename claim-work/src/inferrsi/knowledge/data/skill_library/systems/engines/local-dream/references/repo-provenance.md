@@ -6,7 +6,7 @@
   distribution version was observed.
 - Method source: [VectorSpaceLab/AREX-Skill](https://github.com/VectorSpaceLab/AREX-Skill/tree/ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6)
   at `ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6`, selected create/prepare/verify
-  repo-skill workflow. The [identity ledger](source-identity.json) identifies
+  repo-skill workflow. The identity ledger identifies
   both owners' whole-file hashes and **bounded inspected spans**.
 - Dependencies: MNN and the happyyzy stable-diffusion.cpp fork are separate
   pinned gitlinks. Their implementation bodies, nested ggml and vendor SDK

@@ -8,7 +8,7 @@ Keyword research API for search volume, CPC, competition, related keywords, and 
 |-------------|-----------|-------|
 | API | ✓ | REST API for keyword data, related keywords, traffic |
 | MCP | - | Community MCP server available |
-| CLI | ✓ | [keywords-everywhere.js](../../../scripts/clis/keywords-everywhere.js) |
+| CLI | ✓ | keywords-everywhere.js |
 | SDK | - | API-only |
 
 ## Authentication

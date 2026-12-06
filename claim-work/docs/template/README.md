@@ -1,6 +1,5 @@
 # Engine delivery template
 
-![InferMatrix organization wordmark](engine-repo/docs/assets/infermatrix-logo.png)
 
 Use this scaffold to deliver an InferMatrixLab inference engine with reproducible
 deployment instructions, scoped evidence and a recipe for the
@@ -13,7 +12,7 @@ The engine retains its own language, build system, release process and license.
 | Source | Destination and purpose |
 | --- | --- |
 | [engine-repo/](engine-repo/) | Copy its **contents**, including `.github/`, into the engine repository; adapt existing files instead of overwriting them |
-| [recipe.yaml](recipe.yaml) | Copy to the engine's `recipes/` directory and rename for the recipe ID |
+| recipe.yaml | Copy to the engine's `recipes/` directory and rename for the recipe ID |
 | [branding.md](branding.md) | Shared reference; implement its attribution and asset rules in the engine |
 | InferRSI evidence template | Copy the four evidence segments when opening a campaign, as described below |
 
@@ -58,7 +57,7 @@ weights, logos or upstream code.
    Baseline/candidate pins, frozen gates, workload and numeric thresholds belong
    in that campaign's acceptance issue and evidence. The portable scaffold has
    no fixed campaign, hardware, metric target or acceptance revision.
-5. Fill [recipe.yaml](recipe.yaml) for **one** model × engine × backend × exact
+5. Fill recipe.yaml for **one** model × engine × backend × exact
    hardware/count × precision × task combination. Give each recipe a stable ID
    and one content owner. The source belongs in the engine's recipes directory;
    use a directly maintained recipe in the catalog only when no maintainable
@@ -68,7 +67,7 @@ weights, logos or upstream code.
    links after copying. Replace or remove every placeholder; search the adapted
    README, docs, recipes and workflows explicitly. Choose actual lint, build or
    CPU test commands before enabling the
-   [CI example](engine-repo/.github/workflows/ci-draft.yml.example). Keep model
+   CI example. Keep model
    downloads and hardware acceptance opt-in. InferRSI's existing four lanes are
    unchanged by this delivery template.
 7. On the exact target hardware, run install, startup, minimal request and the
@@ -101,12 +100,10 @@ then report scoped results and limitations with evidence links.
 
 | Required figure | Included source | Adaptation and verification |
 | --- | --- | --- |
-| Architecture | [Editable SVG](engine-repo/docs/figures/architecture.svg) and [architecture guide](engine-repo/docs/architecture.md) | Show the engine's actual request path, modules, processes/devices, memory and outputs; verify boxes against code |
-| End-to-end optimization progress | [SVG](engine-repo/docs/figures/end-to-end-optimization.svg), [example CSV](engine-repo/docs/figures/optimization-progress.example.csv) and [plot script](engine-repo/tools/plot_optimization_progress.py) | Use phase bands, labeled milestones and cumulative gain against one fixed baseline; verify each measured point against comparable E2E evidence |
+| Architecture | Editable SVG and [architecture guide](engine-repo/docs/architecture.md) | Show the engine's actual request path, modules, processes/devices, memory and outputs; verify boxes against code |
+| End-to-end optimization progress | SVG, example CSV and plot script | Use phase bands, labeled milestones and cumulative gain against one fixed baseline; verify each measured point against comparable E2E evidence |
 
-![Engine architecture template](engine-repo/docs/figures/architecture.svg)
 
-![Illustrative end-to-end optimization progress; synthetic values only](engine-repo/docs/figures/end-to-end-optimization.svg)
 
 Both previews are **templates**. The architecture is generic; the curve uses
 synthetic values and establishes no performance result. The curve's presentation

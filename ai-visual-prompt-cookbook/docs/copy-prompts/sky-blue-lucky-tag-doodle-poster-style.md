@@ -1,6 +1,5 @@
 # Sky Blue Lucky Tag Doodle Poster Style
 
-![Sky Blue Lucky Tag Doodle Poster Style preview](../../styles/sky-blue-lucky-tag-doodle-poster-style/preview-16x9.jpg)
 
 A sparse flat doodle-poster system built around a saturated sky-blue field, chunky white headline type, an off-white hanging lucky-tag plaque, thick uneven black outlines, bright toy colors, and one large simplified mascot or prop crossing the tag like a playful charm illustration.
 

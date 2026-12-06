@@ -8,7 +8,7 @@ B2B prospecting and data enrichment platform with 210M+ contacts and 35M+ compan
 |-------------|-----------|-------|
 | API | ✓ | People Search, Company Search, Enrichment, Sequences |
 | MCP | ✓ | Official hosted server at `https://mcp.apollo.io/mcp`: OAuth 2.0, or an `X-Api-Key` master key for headless use ([docs](https://docs.apollo.io/docs/apollo-mcp)); tool availability varies by plan |
-| CLI | ✓ | [apollo.js](../../../scripts/clis/apollo.js) |
+| CLI | ✓ | apollo.js |
 | SDK | - | REST API only |
 
 ## Authentication

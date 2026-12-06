@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 7
 
-![Chromatic Gesture Characters — Part 7 preview](../../styles/chromatic-gesture-characters-part-07/preview-16x9.jpg)
 
 Part 7 of Chromatic Gesture Characters: carries the geometric exaggeration, hot-pink clashes and grainy print feel into paper folding, headphone listening, canoe paddling and a sideways crab.
 

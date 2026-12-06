@@ -9,7 +9,7 @@ have a human (you) blind-label a small batch and measure human-vs-judge agreemen
 
 - **16-question spot check**: Cohen's kappa = **0.875**, agreement 93.8% (early; see the README and the report).
 - **24-question four-stratum blind test** (four strata: answerable and judged correct / judged wrong + out-of-scope and abstained / did not abstain; the judge's verdicts hidden from the human): agreement **91.7%**,
-  Cohen's kappa = **0.833**, with 8/8 agreement on the out-of-scope strata. The de-identified summary is in [`kappa_n24_summary.json`](kappa_n24_summary.json)
+  Cohen's kappa = **0.833**, with 8/8 agreement on the out-of-scope strata. The de-identified summary is in `kappa_n24_summary.json`
   (the real data, such as the blind sheet, answer key and human labels, is not committed; this directory is gitignored, and the summary is the only committed file).
   The disagreements in both rounds were **all cases of the judge being too strict** (marking correct answers wrong) → the report's numbers are more likely conservative than inflated.
 
@@ -41,4 +41,4 @@ python calibrate.py kappa
 
 - Treat **kappa ≥ ~0.6** as acceptable (judge and human broadly agree); only then trust the judge-based metrics in the report;
 - If it is low, improve the judge prompt/questions, or use a model from a different family as the judge (for example Codex/GPT later on).
-- When the label distribution is very skewed (almost everything in one class), kappa comes out low; look at Gwet's AC2 as well (more stable). The underlying algorithm is `cohen_kappa` in [`../stats.py`](../stats.py).
+- When the label distribution is very skewed (almost everything in one class), kappa comes out low; look at Gwet's AC2 as well (more stable). The underlying algorithm is `cohen_kappa` in `../stats.py`.

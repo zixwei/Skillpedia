@@ -18,8 +18,8 @@ and "pair it with HTTP response compression (`gzip` / `zstd`, which crushes
 JSON's repetitive keys)."
 
 Reproduce: `npx vitest bench --run tests/logs.bench.ts` (against a live
-ClickHouse server). Source: [`tests/logs.bench.ts`](../tests/logs.bench.ts),
-reader: [`src/examples/logs.ts`](../src/examples/logs.ts).
+ClickHouse server). Source: `tests/logs.bench.ts`,
+reader: `src/examples/logs.ts`.
 
 ## The data
 

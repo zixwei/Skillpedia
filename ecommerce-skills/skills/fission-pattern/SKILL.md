@@ -15,7 +15,6 @@ description: 一张商品图裂变成整套素材。商品图 + 卖点 → 多�
 
 | 输入：商品图 |
 | --- |
-| <img src="../../docs/fission-pattern/product-watch.jpg" width="280"> |
 | `product-watch.jpg` — 黑色鳄鱼纹皮带钢壳银色太阳纹表盘手表 |
 
 实际执行的命令（套图第 2 张，其余两张只换第三段镜位）：
@@ -32,7 +31,6 @@ dlazy gpt-image-2 \
 
 | 1 · 正面主图 | 2 · 场景使用图 | 3 · 细节微距图 |
 | --- | --- | --- |
-| <img src="../../docs/fission-pattern/example-output-1.jpg" width="230"> | <img src="../../docs/fission-pattern/example-output-2.jpg" width="230"> | <img src="../../docs/fission-pattern/example-output-3.jpg" width="230"> |
 | 蓝图纸 + 黄铜直尺，冷调侧光 | 手腕佩戴 + 咖啡桌，暖色窗光 | 表盘/刻度/表冠微距，硬光勾边 |
 
 三张的商品保真段逐字相同，只有镜位段在变。

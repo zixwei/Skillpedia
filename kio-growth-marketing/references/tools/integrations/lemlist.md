@@ -8,7 +8,7 @@ Multichannel outreach platform: email sequences plus LinkedIn steps (invitations
 |-------------|-----------|-------|
 | API | ✓ | REST API for campaigns, leads, activities, webhooks |
 | MCP | ✓ | Official hosted server at `https://app.lemlist.com/mcp`: OAuth, or an API key in `X-API-Key` ([setup](https://developer.lemlist.com/mcp/setup)) |
-| CLI | [✓](../../../scripts/clis/lemlist.js) | Zero-dependency Node.js CLI in this repo; lemlist also publishes an [official CLI](https://developer.lemlist.com/cli/overview) |
+| CLI | ✓ | Zero-dependency Node.js CLI in this repo; lemlist also publishes an [official CLI](https://developer.lemlist.com/cli/overview) |
 | SDK | - | API-only |
 
 ## Authentication

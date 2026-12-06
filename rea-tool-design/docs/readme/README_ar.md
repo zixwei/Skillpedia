@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="شعار REA: هندسة عكسية لأي شيء" width="200">
 
 # REA: هندسة عكسية لأي شيء
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="وكيل البرمجة الخاص بك يسأل REA عمّا يفعله /usr/bin/true. يفتح REA البرنامج في Hopper، ويجد نقطة الدخول عند العنوان 0x100000368، ويعرض التعليمتين: mov w0, #0x0 وret. يُبلغ البرنامج بالنجاح ثم ينتهي." width="1000" />
 
 <sub>REA يفتح برنامجًا حقيقيًا في Hopper لأحد الوكلاء. تأتي الإجابة مع التعليمات التي تستند إليها.</sub>
 
@@ -74,28 +72,24 @@ npx rea-agents setup
 
 ### لعبة الديناصور: غيّر سرعة اللعبة
 
-<a href="https://rea.tools/ar/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="لعبة الديناصور المعاد بناؤها في منتصف قفزة مع شريط تمرير للسرعة، بجانب إجابة الوكيل: تبدأ السرعة من 6 وتزداد بمقدار 0.001 مع كل تحديث، ما دامت أقل من 13." width="800" /></a>
 
 اعثر على القاعدة التي تجعل اللعبة تتسارع، ثم أعد بناءها مع شريط تمرير للسرعة.
 [العب اللعبة المعاد بناؤها](https://rea.tools/ar/examples/dino-lab/)
 
 ### Notion: تتبّع عملية النسخ من الصفحة إلى الحافظة
 
-<a href="https://rea.tools/ar/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="مسار أمر النسخ في Notion، من الصفحة مرورًا بـ preload والعملية الرئيسية وصولًا إلى حافظة Electron، عبر القناة notion:clipboard:write." width="800" /></a>
 
 تتبّع خطوة بخطوة كيف ينسخ تطبيق Notion لسطح المكتب النص وHTML، مع الشيفرة في
 كل خطوة. [اقرأ دراسة الحالة](https://rea.tools/ar/showcase/notion/)
 
 ### Aegis: أعد بناء رموز تسجيل الدخول في تطبيق Android
 
-<a href="https://rea.tools/ar/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="عرض توضيحي يحوّل وقتًا على الساعة إلى فترة مدتها 30 ثانية ورمز من ست خانات، بجانب إجابة الوكيل: يمزج التطبيق رقم الفترة مع مفتاح الحساب." width="800" /></a>
 
 اكتشف كيف يُنشئ تطبيق المصادقة Aegis رموز تسجيل الدخول المكوّنة من ست خانات،
 ثم أعد بناء الحساب مع ساعة يمكنك تحريكها. [اقرأ دراسة الحالة](https://rea.tools/ar/showcase/aegis/)
 
 ### DX-Ball: استعد توزيع الصوت في لعبة
 
-<a href="https://rea.tools/ar/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="حساب توزيع الصوت في DX-Ball، من الدالة عند العنوان 0x00406400 إلى شيفرة C مُصانة جرى التحقق منها مقابل 3,205 حالة من البرنامج الأصلي." width="800" /></a>
 
 استعد الطريقة التي يحدد بها موضع الطوبة الجهة التي تسمع منها صوت الاصطدام،
 وتحقق من شيفرة C المعاد بناؤها مقابل الأصل في 3,205 حالة.
@@ -104,7 +98,6 @@ npx rea-agents setup
 
 ### CTF: حلّ برنامج التحقق من العلم
 
-<a href="https://rea.tools/ar/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="إحدى أقنعة برنامج التحقق من العلم وهي تختار موضعًا واحدًا، بجانب إجابة الوكيل: 26 قناعًا تعطي 26 معادلة، وحلّها يكشف العلم." width="800" /></a>
 
 اعثر على عمليات التحقق في تحدي masked squares من DownUnderCTF، وحوّلها إلى
 معادلات، ثم أكّد العلم باستخدام البرنامج الأصلي.
@@ -112,7 +105,6 @@ npx rea-agents setup
 
 ### TH04: استعد حلقات الرصاص في لعبة DOS
 
-<a href="https://rea.tools/ar/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="حلقتان من 16 رصاصة، إحداهما ثابتة والأخرى موجّهة نحو اللاعب، تفصل بين رصاصاتها 16 وحدة زاوية." width="800" /></a>
 
 اكتشف كيف توزّع لعبة PC-98 حلقة من الرصاص وتوجّهها نحو اللاعب.
 [اقرأ دراسة الحالة](https://rea.tools/ar/showcase/th04/) ·
@@ -198,7 +190,6 @@ npx rea-agents setup
 بالإصلاحات.
 
 <a href="https://rea.tools/ar/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="المساهمون في REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -221,7 +212,7 @@ REA مخصص للبحث والتعليم والتشغيل البيني وحفظ 
 
 ## الترخيص
 
-[MIT](../../LICENSE)
+MIT
 
 الشيفرة التي كتبها مؤلفو REA مرخّصة بموجب MIT. تحتفظ مواد الأطراف الثالثة
 بتراخيصها وإشعارات حقوق النشر الخاصة بها؛ راجع

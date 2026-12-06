@@ -122,7 +122,7 @@ Evidence: `DEVELOPMENT.md:418-452,1092-1158,2992-3075`;
    the entire first emission, possibly several speculative tokens. These are
    elapsed native intervals, not isolated GPU time or client E2E latency.
 3. Use baseline/candidate/candidate/baseline rounds on one idle machine.
-   The bundled [descriptive summarizer](../scripts/summarize_rounds.py) computes
+   The bundled descriptive summarizer computes
    four sample medians, baseline/candidate means, relative change and within-pair
    spread for a positive lower-is-better metric. It deliberately omits the
    upstream release helper's fixed noise/regression verdict thresholds. Only

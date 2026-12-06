@@ -11,14 +11,14 @@ TorchNPU source includes Huawei and inherited PyTorch/Caffe2 contributor
 attribution. op-plugin source includes Huawei and inherited contributor notices.
 Retain the original terms with adapted material:
 
-- [TorchNPU source LICENSE](licenses/torch-npu-LICENSE.txt)
-- [TorchNPU documentation LICENSE, CC BY 4.0](licenses/torch-npu-docs-LICENSE.txt)
-- [op-plugin LICENSE](licenses/op-plugin-LICENSE.txt)
-- [TorchNPU third-party notices](licenses/torch-npu-THIRD-PARTY.txt)
-- [op-plugin third-party notices](licenses/op-plugin-THIRD-PARTY.txt)
+- TorchNPU source LICENSE
+- TorchNPU documentation LICENSE, CC BY 4.0
+- op-plugin LICENSE
+- TorchNPU third-party notices
+- op-plugin third-party notices
 
 These files are copied byte-for-byte from immutable Git blobs; the
-[retained-license ledger](licenses/source-identities.json) records their
+retained-license ledger records their
 identities and digests. The upstream documentation is
 adapted and reorganized rather than reproduced as a guide dump. Source URLs and
 revisions are in [repo provenance](repo-provenance.md).

@@ -48,7 +48,7 @@ content.
 - `videos` lists the page's own video addresses; nothing is downloaded. When
   live footage would serve a beat better than a still, fetch it only if the user
   owns or may use it. Otherwise name it in your reply.
-- In the page, place them as `<img src="./assets/product/...">` with explicit
+- In the page, place them as `<img>` with explicit
   geometry and `object-fit`, sized for the shot's purpose and readable content. Move
   them with push-ins, pans, crop reveals and sequenced stacks, and set the
   scene's own words in large type around them. Text inside a capture is image

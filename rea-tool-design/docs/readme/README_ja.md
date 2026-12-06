@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="REA：あらゆるものをリバースエンジニアリング ロゴ" width="200">
 
 # REA：あらゆるものをリバースエンジニアリング
 
@@ -20,7 +19,6 @@
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="コーディングエージェントが REA に /usr/bin/true が何をするのかを尋ねます。REA は Hopper でそれを開き、0x100000368 にあるエントリポイントを見つけて、mov w0, #0x0 と ret の 2 つの命令を示します。プログラムは成功を返して終了します。" width="1000" />
 
 <sub>REA がエージェントのために実際のプログラムを Hopper で開いているところ。答えには、その根拠となる命令が添えられています。</sub>
 
@@ -56,26 +54,22 @@ npx rea-agents setup
 
 ### 恐竜ゲーム：走る速さを変える
 
-<a href="https://rea.tools/ja/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="速度スライダー付きで作り直した恐竜ゲームがジャンプしている画面と、エージェントの答え：速度は 6 から始まり、13 未満のあいだ、更新ごとに 0.001 ずつ上がる。" width="800" /></a>
 
 ゲームが速くなっていくルールを見つけ、速度スライダー付きで作り直します。
 [作り直したゲームで遊ぶ](https://rea.tools/ja/examples/dino-lab/)
 
 ### Notion：コピーをページからクリップボードまで追う
 
-<a href="https://rea.tools/ja/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Notion のコピー操作の流れ。ページから preload とメインプロセスを経て Electron のクリップボードに届き、notion:clipboard:write チャネルでつながっている。" width="800" /></a>
 
 Notion のデスクトップアプリがテキストと HTML をどのようにコピーするのかを、各段階のコードとともに一歩ずつたどります。[事例を読む](https://rea.tools/ja/showcase/notion/)
 
 ### Aegis：Android アプリのログインコードを作り直す
 
-<a href="https://rea.tools/ja/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="時計の時刻を 30 秒ごとの区切りと 6 桁のコードに変換するデモと、エージェントの答え：アプリは区切りの番号とアカウントの鍵を組み合わせて計算している。" width="800" /></a>
 
 Aegis 認証アプリが 6 桁のログインコードをどう作っているのかを突き止め、時計を動かせる形でその計算を作り直します。[事例を読む](https://rea.tools/ja/showcase/aegis/)
 
 ### DX-Ball：ゲームの音の左右の振り分けを取り戻す
 
-<a href="https://rea.tools/ja/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="DX-Ball の音の左右の振り分け計算。0x00406400 にある関数から、元の 3,205 ケースと照合済みの保守できる C コードまで。" width="800" /></a>
 
 ブロックの位置によって、当たった音がどこから聞こえるかが決まる仕組みを取り戻し、作り直した C コードを 3,205 ケースで元のプログラムと照合します。
 [事例を読む](https://rea.tools/ja/showcase/dx-ball/) ·
@@ -83,14 +77,12 @@ Aegis 認証アプリが 6 桁のログインコードをどう作っている�
 
 ### CTF：フラグチェッカーを解く
 
-<a href="https://rea.tools/ja/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="フラグチェッカーのマスクのひとつが 1 か所だけを選んでいる様子と、エージェントの答え：26 個のマスクから 26 本の方程式が得られ、それを解くとフラグになる。" width="800" /></a>
 
 DownUnderCTF の masked squares 問題にあるチェックを見つけて方程式にし、元のプログラムでフラグを確認します。
 [事例を読む](https://rea.tools/ja/showcase/ctf/)
 
 ### TH04：DOS ゲームの弾の輪を取り戻す
 
-<a href="https://rea.tools/ja/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="16 発の弾でできた 2 つの輪。ひとつは向きが固定され、もうひとつはプレイヤーを狙っていて、弾は 16 角度単位ずつ離れている。" width="800" /></a>
 
 PC-98 のゲームが弾の輪をどう並べ、プレイヤーに向けて狙うのかを突き止めます。
 [事例を読む](https://rea.tools/ja/showcase/th04/) ·
@@ -153,7 +145,6 @@ REA への貢献を歓迎します！[issue を作成](https://github.com/morlut
 REA を使い、バグを報告し、ビルドをテストし、修正に貢献してくださるすべての方に感謝します。
 
 <a href="https://rea.tools/ja/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="REA のコントリビューター" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -174,7 +165,7 @@ REA は、法令に従った研究、教育、相互運用性の確保、ソフ�
 
 ## ライセンス
 
-[MIT](../../LICENSE)
+MIT
 
 REA が作成したコードは MIT ライセンスの下で提供されます。サードパーティの素材には、それぞれのライセンスと著作権表示が引き続き適用されます。依存関係の一覧、保存されたライセンス本文、および外部ツールの利用条件については、[サードパーティ通知](../../THIRD_PARTY_NOTICES.md)を参照してください。
 

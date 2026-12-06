@@ -13,4 +13,4 @@ Use a wide reading column and a narrower media or control column. Align chapter 
 
 Check left-edge alignment across a light, dark and landscape section. Inspect at 320px and with enlarged text. A guide should disappear into scenery before it competes with a label.
 
-Open [the interactive study](demo/index.html) to inspect the technique.
+Open the interactive study to inspect the technique.

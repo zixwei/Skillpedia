@@ -1,6 +1,5 @@
 # Chromatic Gesture Characters — Part 4
 
-![Chromatic Gesture Characters — Part 4 preview](../../styles/chromatic-gesture-characters-part-04/preview-16x9.jpg)
 
 Part 4 of Chromatic Gesture Characters: continues the large geometric bodies, hot-pink clashes, minimal black faces and grainy print feel with pottery throwing, kite flying, accordion playing and a stretching cat.
 

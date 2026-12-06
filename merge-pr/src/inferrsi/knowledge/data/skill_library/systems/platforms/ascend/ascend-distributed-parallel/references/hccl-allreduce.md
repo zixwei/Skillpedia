@@ -1,7 +1,7 @@
 # HCCL multi-rank AllReduce: selection, scratch and completion
 
 Status: **candidate**; empirical validation: **not_run**. The
-[source readset](hccl-allreduce-readset.json) records official `cann/hccl` commit
+source readset records official `cann/hccl` commit
 `96fab0a2acb761e7f8ab0f94aeb5138f200a345b`, its tree, exact inspected ranges,
 Git blobs and full-file SHA-256/byte counts. Acquisition was a direct shallow
 clone from [the official GitCode repository](https://gitcode.com/cann/hccl).

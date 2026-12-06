@@ -1,6 +1,5 @@
 # Neon Strip Low Angle Campaign
 
-![Neon Strip Low Angle Campaign preview](../../styles/neon-strip-low-angle-campaign/preview-16x9.jpg)
 
 Product-led oblique photography, muted grey environments and precise highlighter editorial typography; each product generates a distinct composition.
 

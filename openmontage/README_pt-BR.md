@@ -5,7 +5,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/monty-dark.svg">
-    <img src="assets/monty-light.svg" alt="Monty the Clapper — o mascote oficial do OpenMontage" width="200">
   </picture>
 </p>
 
@@ -38,7 +37,6 @@
   <a href="https://github.com/trending">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/assets/repo-of-the-day-dark.svg">
-      <img alt="🏆 Repositório do Dia nº 1 no GitHub Trending" src=".github/assets/repo-of-the-day-light.svg" height="60">
     </picture>
   </a>
 </p>
@@ -149,19 +147,19 @@ O chat conta o que o agente *disse*. **O Backlot mostra o que a produção está
 
 Quando uma produção começa, o agente o abre para você automaticamente. Sem configuração, sem relatório — o quadro deriva tudo dos arquivos de projeto que a pipeline já escreve.
 
-<p align="center"><img src="docs/images/backlot/board-live.png" alt="Quadro ao vivo do Backlot — assets sendo gerados" width="920"></p>
+<p align="center"></p>
 
 **O storyboard agora é um portão de aprovação de verdade.** A geração de assets faz uma pausa em uma folha de contato cena a cena — takes, prompts, custo por asset, notas de qualidade — para que você aprove os visuais *antes* da renderização, e não quando já é tarde demais:
 
-<p align="center"><img src="docs/images/backlot/storyboard.png" alt="Storyboard do Backlot — filmstrip com takes e renderizações" width="920"></p>
+<p align="center"></p>
 
 Os portões criativos seguram até você responder. O quadro mostra o que está esperando e por quê; você responde no chat:
 
-<p align="center"><img src="docs/images/backlot/script-gate.png" alt="Portão de roteiro do Backlot — aguardando aprovação" width="920"></p>
+<p align="center"></p>
 
 Cada produção na sua máquina, priorizando o que está ao vivo, na biblioteca:
 
-<p align="center"><img src="docs/images/backlot/library.png" alt="Biblioteca do Backlot" width="920"></p>
+<p align="center"></p>
 
 ```bash
 python -m backlot open                  # a biblioteca — todos os projetos em disco

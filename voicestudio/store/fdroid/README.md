@@ -27,7 +27,7 @@ unreleased commits on `main`. Prereleases are an explicit client choice.
 
 ## Publishing
 
-[`android-repository.yml`](../../.github/workflows/android-repository.yml) tests
+`android-repository.yml` tests
 the publisher on pull requests using a fresh, temporary index key. Production
 deployments run from `main` after relevant merges, stable release publication,
 or a manual dispatch. Human-published release events dispatch trusted `main`;

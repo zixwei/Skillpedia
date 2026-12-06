@@ -1,6 +1,5 @@
 # Cream Smoke City Manga Poster Style
 
-![Cream Smoke City Manga Poster Style preview](../../styles/cream-smoke-city-manga-poster-style/preview-16x9.jpg)
 
 A vertical and horizontal illustration system built from fine manga ink contour lines, huge cream-toned organic cloud masses, sparse teal framing shapes, peach skin or object accents, and precise miniature urban architecture rendered with clean paper space.
 

@@ -1,6 +1,6 @@
 # Source and asset license boundaries
 
-The [retained root MIT license](../LICENSE) is copied byte-for-byte from Project
+The retained root MIT license is copied byte-for-byte from Project
 Maya's root LICENSE at249f9a87d1a9d72bec2b684d704b0aa9296b1c9c. It retains
 Project Maya and Strata attribution for the source-derived procedures/helpers.
 It does not declare every model, draft, external implementation or UI asset MIT.

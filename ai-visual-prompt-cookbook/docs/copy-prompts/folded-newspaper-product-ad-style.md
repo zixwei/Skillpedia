@@ -1,6 +1,5 @@
 # Folded Newspaper Product Ad Style
 
-![Folded Newspaper Product Ad Style preview](../../styles/folded-newspaper-product-ad-style/preview-16x9.jpg)
 
 A folded broadsheet product advertisement style built from dense bilingual newspaper typography, worn off-white paper, black and antique-gold display headlines, stamped label graphics, one red editorial sidebar tab, and a huge photorealistic hero product overlapping the page foreground.
 

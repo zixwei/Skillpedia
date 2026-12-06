@@ -1,6 +1,5 @@
 # Ice Cyan Megatype Action Poster Style
 
-![Ice Cyan Megatype Action Poster Style preview](../../styles/ice-cyan-megatype-action-poster-style/preview-16x9.jpg)
 
 A kinetic editorial action poster style built from an ice-white canvas, oversized deep-cyan condensed typography, pale gray ghost text layers, a central cutout action photograph, neon chartreuse motion blurs, small barcode and registration marks, and sparse magazine-style microcopy.
 

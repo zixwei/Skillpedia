@@ -2,12 +2,12 @@
 
 Repository: [antirez/h3.c](https://github.com/antirez/h3.c/tree/8974cc055ea9c02fcd14cc27dfda3e1027c05153).
 Revision: `8974cc055ea9c02fcd14cc27dfda3e1027c05153`, inspected 2026-10-23
-from a detached Git checkout. [Source identity](source-identity.json) records
+from a detached Git checkout. Source identity records
 Git blob IDs, byte counts and SHA-256 values for the bounded readset. Those are
 source-byte checks, not executed model or kernel checks. Unlisted code and
 dependencies are outside this audit.
 
-The root [MIT license](../LICENSE) attributes Salvatore Sanfilippo. The retained
+The root MIT license attributes Salvatore Sanfilippo. The retained
 [third-party notice](THIRD_PARTY_NOTICES.md) covers ccv-derived Morton/int8
 TensorOps design under BSD-3-Clause. No upstream implementation code is bundled.
 Engine licenses do not establish licenses for model weights, FFmpeg builds or
@@ -45,7 +45,7 @@ and their verification recipes live in the linked owner-local resources.
 | [h3_shaders.metal](https://github.com/antirez/h3.c/blob/8974cc055ea9c02fcd14cc27dfda3e1027c05153/h3_shaders.metal#L11-L58) | BF16 rounding, quantizer structs; selected symmetric quantizers at 1366–1682, QKV layout at 1685–1705 and fused gate/AdaLN/quantize at 3319–3515 | Preserve rounded materialized intermediates; symmetric row/group quantization and checkpoint head order are numerical contracts |
 | `main.c`, `h3_cli.c` | Selected flag assignments/guards and interactive cache enable/clear call sites | CLI flags must match library behavior; interactive mode enables retention |
 | `Makefile`, [README.md](https://github.com/antirez/h3.c/blob/8974cc055ea9c02fcd14cc27dfda3e1027c05153/README.md#L406-L425) | Build/test targets and fixture guards; selected residency/precision/diagnostic and approximation sections | [Native verification map](validation.md); fixture-dependent skips and author-reported results remain separate |
-| Native test sources listed in [identity record](source-identity.json) | Selected assertions, fixture paths and argument/default handling; not full test-suite execution | Schedule row/submission assertions, BF16-fusion byte checks, preview parity, component/semantic error gates and benchmark control wiring |
+| Native test sources listed in identity record | Selected assertions, fixture paths and argument/default handling; not full test-suite execution | Schedule row/submission assertions, BF16-fusion byte checks, preview parity, component/semantic error gates and benchmark control wiring |
 
 The request path is metadata/probe → selected media input encoders → Qwen
 vision/language conditioning → text refinement/AdaLN preparation → joint DiT
@@ -57,7 +57,7 @@ their allocations; host outputs and interactive caches cross stage boundaries.
 
 [MiniMax-H3 Apple comparison](minimax-h3-apple.md) is adapted from InferRSI
 `f804ec1503e977787c572d5d27d1f3258017b01f`, originally under the research
-workflow. Its [inventory](minimax-h3-weight-inventory.json) is retained
+workflow. Its inventory is retained
 byte-for-byte: 29 official and four selected app-export safetensors JSON-header
 digests, pinned model revisions, dtype/packing rules and totals. Header requests
 and comparison-source collection were performed by the prior author; they were

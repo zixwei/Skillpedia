@@ -4,7 +4,7 @@ OpenMotion runs as a container-first, stateless cloud stack backed by **PostgreS
 
 ## Container Architecture
 
-A single multi-target [Dockerfile](Dockerfile) (`node:26.11.1-bookworm-slim`, matching CI) produces four role-specific images from a shared build cache:
+A single multi-target Dockerfile (`node:26.11.1-bookworm-slim`, matching CI) produces four role-specific images from a shared build cache:
 
 | Target | Contents | Responsibility |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ In production (`AUTH_MODE=oidc`), remote MCP clients authenticate via **OAuth 2.
 
 ## Key Environment Variables
 
-All runtime variables are validated strictly by [`src/infra/config.ts`](../src/infra/config.ts):
+All runtime variables are validated strictly by `src/infra/config.ts`:
 
 | Variable | Default (Compose) | Purpose |
 | --- | --- | --- |
@@ -129,12 +129,12 @@ See the full configuration, privacy, metrics, and troubleshooting guide in [`doc
 
 ## Kubernetes + KEDA Deployment (`deploy/k8s/`)
 
-Production manifests live under [`deploy/k8s/`](k8s/kustomization.yaml) and target Kubernetes with an Ingress controller (such as NGINX) and **KEDA v2** installed.
+Production manifests live under `deploy/k8s/` and target Kubernetes with an Ingress controller (such as NGINX) and **KEDA v2** installed.
 
 ### 1. Provision Secrets & Config
 
-1. Review [`deploy/k8s/configmap.yaml`](k8s/configmap.yaml) and update `APP_PUBLIC_ORIGIN`, `PREVIEW_PUBLIC_ORIGIN`, `OIDC_ISSUER` (OpenMotion supports both asymmetric JWKS IdPs and HS256 ID tokens issued by OpenDesign / Vela Better Auth with `disableJwtPlugin: true`; pair with `MCP_OAUTH_MODE=proxy`), `OIDC_CLIENT_ID`, `OIDC_CALLBACK_URL`, `MCP_OAUTH_ISSUER`, `S3_ENDPOINT`, `S3_PUBLIC_ENDPOINT`, and `S3_BUCKET` for your cluster.
-2. Provision both `openmotion-secrets` and `openmotion-keda-redis-auth` in namespace `openmotion` using [`deploy/k8s/secret.example.yaml`](k8s/secret.example.yaml) as a template (via External Secrets Operator, Sealed Secrets, or SOPS — never commit live credentials).
+1. Review `deploy/k8s/configmap.yaml` and update `APP_PUBLIC_ORIGIN`, `PREVIEW_PUBLIC_ORIGIN`, `OIDC_ISSUER` (OpenMotion supports both asymmetric JWKS IdPs and HS256 ID tokens issued by OpenDesign / Vela Better Auth with `disableJwtPlugin: true`; pair with `MCP_OAUTH_MODE=proxy`), `OIDC_CLIENT_ID`, `OIDC_CALLBACK_URL`, `MCP_OAUTH_ISSUER`, `S3_ENDPOINT`, `S3_PUBLIC_ENDPOINT`, and `S3_BUCKET` for your cluster.
+2. Provision both `openmotion-secrets` and `openmotion-keda-redis-auth` in namespace `openmotion` using `deploy/k8s/secret.example.yaml` as a template (via External Secrets Operator, Sealed Secrets, or SOPS — never commit live credentials).
 3. Ensure your S3/R2 bucket has the canonical CORS policy applied for both `APP_PUBLIC_ORIGIN` and `PREVIEW_PUBLIC_ORIGIN` (run `scripts/init-s3.ts` with both origin settings or configure the same `GET`/`HEAD`/`PUT` + `Range`/`ETag`/`Content-Range` rules via Terraform).
 4. Update `deploy/k8s/ingress.yaml` with both your main Studio domain (`motion.example.com`) and dedicated cookie-less preview domain (`preview.openmotion.example.com`) plus TLS certificate secret, and update `deploy/k8s/networkpolicy.yaml` if PostgreSQL, Redis, or S3 run outside the cluster (pin exact PrivateLink / VPC endpoint CIDRs rather than opening `0.0.0.0/0` to `worker-render`).
 

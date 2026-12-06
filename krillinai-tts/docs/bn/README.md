@@ -3,7 +3,6 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/OpenCreator_logo_vector_dark.svg" />
-    <img src="../images/OpenCreator_logo_vector.svg" alt="OpenCreator" width="380" />
   </picture>
   <br />
   নির্মাতাদের জন্য ওপেন-সোর্স AI কর্মক্ষেত্র ও Skills
@@ -27,7 +26,6 @@
 
 </div>
 
-![OpenCreator Agent কর্মক্ষেত্র](../images/opencreator-home-en.png)
 
 <a id="project-overview"></a>
 
@@ -78,7 +76,6 @@ Web-ই একমাত্র ফ্রন্টএন্ড। Desktop এক�
 
 Dashboard-এ নিবন্ধ, Xiaohongshu পোস্ট বা ছোট ভিডিওর স্ক্রিপ্ট লিখুন; স্টিক-ফিগার অ্যানিমেশন তৈরি করুন; ভিডিও অনুবাদ বা ডাউনলোড করুন; থাম্বনেইল, ছবি বা ভিডিও তৈরি করুন; Text to Speech দিয়ে ভয়েসওভার বানান।
 
-![OpenCreator নির্মাণ Dashboard](../images/product/opencreator-dashboard-en.png)
 
 > নতুন নির্মাণ টুল নিয়মিত যোগ হচ্ছে।
 
@@ -126,7 +123,6 @@ Dashboard-এ নিবন্ধ, Xiaohongshu পোস্ট বা ছোট �
 
 টেমপ্লেট খুলে নমুনা ফলাফল, প্রম্পট, সেটিংস, ট্যাগ, লেখক ও মূল উৎস দেখুন। **Use this template** বেছে নিজের কাজের জন্য ইনপুট বদলান।
 
-![উদাহরণ, সেটিংস ও প্রম্পটসহ ছবি তৈরির টেমপ্লেট](../images/product/creation-templates-detail-apex-summit-en.png)
 
 <a id="skills"></a>
 
@@ -158,7 +154,6 @@ OpenCreator-এ `SKILL.md` দিয়ে সংজ্ঞায়িত স্
 
 স্বাভাবিকভাবে কাজের বর্ণনা দিন; সুনির্দিষ্ট নিয়ন্ত্রণ চাইলে ভিজ্যুয়াল টুল খুলুন।
 
-![OpenCreator কথোপকথন ও ভিজ্যুয়াল কর্মক্ষেত্রের সমন্বয়](../images/examples/opencreator-auto-clips-en.png)
 
 <a id="fine-grained-workspace-controls"></a>
 
@@ -198,16 +193,16 @@ Agent-কে পরিবর্তন বলুন এবং স্বাভা�
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT</strong></td>
-<td align="center" width="20%"><img src="../images/models/deepseek.png" alt="DeepSeek" width="40" height="40" /><br /><strong>DeepSeek</strong></td>
+<td align="center" width="20%"><br /><strong>GPT</strong></td>
+<td align="center" width="20%"><br /><strong>DeepSeek</strong></td>
 <td align="center" width="20%"><img src="https://github.com/QwenLM.png?size=80" alt="Qwen" width="40" height="40" /><br /><strong>Qwen</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MoonshotAI.png?size=80" alt="Kimi" width="40" height="40" /><br /><strong>Kimi</strong></td>
 <td align="center" width="20%"><img src="https://github.com/zai-org.png?size=80" alt="Z.ai" width="40" height="40" /><br /><strong>GLM</strong></td>
 </tr>
 <tr>
 <td align="center" width="20%"><img src="https://github.com/xai-org.png?size=80" alt="xAI" width="40" height="40" /><br /><strong>Grok</strong></td>
-<td align="center" width="20%"><img src="../images/models/doubao.svg" alt="Doubao" width="40" height="40" /><br /><strong>Doubao</strong></td>
-<td align="center" width="20%"><img src="../images/models/ernie.png" alt="ERNIE" width="40" height="40" /><br /><strong>ERNIE</strong></td>
+<td align="center" width="20%"><br /><strong>Doubao</strong></td>
+<td align="center" width="20%"><br /><strong>ERNIE</strong></td>
 <td align="center" width="20%"><img src="https://github.com/Tencent-Hunyuan.png?size=80" alt="Tencent Hunyuan" width="40" height="40" /><br /><strong>Hunyuan</strong></td>
 <td align="center" width="20%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 </tr>
@@ -219,10 +214,10 @@ Agent-কে পরিবর্তন বলুন এবং স্বাভা�
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>GPT Image</strong></td>
-<td align="center" width="25%"><img src="../images/models/jimeng.png" alt="Jimeng" width="40" height="40" /><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
-<td align="center" width="25%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1</strong><br />Kling Image</td>
-<td align="center" width="25%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
+<td align="center" width="25%"><br /><strong>GPT Image</strong></td>
+<td align="center" width="25%"><br /><strong>Seedream 4.0</strong><br />Jimeng</td>
+<td align="center" width="25%"><br /><strong>Kling v2.1</strong><br />Kling Image</td>
+<td align="center" width="25%"><br /><strong>Nano Banana</strong><br />Gemini 2.5 Flash Image</td>
 </tr>
 </table>
 
@@ -232,9 +227,9 @@ Agent-কে পরিবর্তন বলুন এবং স্বাভা�
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="../images/models/seedance.png" alt="Seedance" width="40" height="40" /><br /><strong>Seedance 2.5</strong></td>
-<td align="center" width="33%"><img src="../images/models/kling.png" alt="Kling" width="40" height="40" /><br /><strong>Kling v2.1 Master</strong></td>
-<td align="center" width="33%"><img src="../images/models/gemini.png" alt="Gemini" width="40" height="40" /><br /><strong>Veo 3.1</strong></td>
+<td align="center" width="33%"><br /><strong>Seedance 2.5</strong></td>
+<td align="center" width="33%"><br /><strong>Kling v2.1 Master</strong></td>
+<td align="center" width="33%"><br /><strong>Veo 3.1</strong></td>
 </tr>
 </table>
 
@@ -244,8 +239,8 @@ Agent-কে পরিবর্তন বলুন এবং স্বাভা�
 
 <table>
 <tr>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>Whisper</strong></td>
-<td align="center" width="16%"><img src="../images/models/openai.png" alt="OpenAI" width="40" height="40" /><br /><strong>OpenAI TTS</strong></td>
+<td align="center" width="16%"><br /><strong>Whisper</strong></td>
+<td align="center" width="16%"><br /><strong>OpenAI TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/MiniMax-AI.png?size=80" alt="MiniMax" width="40" height="40" /><br /><strong>MiniMax</strong></td>
 <td align="center" width="16%"><img src="https://github.com/microsoft.png?size=80" alt="Microsoft" width="40" height="40" /><br /><strong>Edge TTS</strong></td>
 <td align="center" width="16%"><img src="https://github.com/aliyun.png?size=80" alt="Alibaba Cloud" width="40" height="40" /><br /><strong>Aliyun Speech</strong></td>
@@ -267,7 +262,6 @@ Agent-কে পরিবর্তন বলুন এবং স্বাভা�
 
 ৪৬ মিনিটের স্থানীয় ভিডিও থেকে এক Run-এ নিচের সাবটাইটেল ফাইল তৈরি হয়, কোনো হাতে সংশোধন ছাড়া। প্রকাশিত ফলাফলে সম্পূর্ণ বিষয়বস্তু, ওভারল্যাপহীন লাইন, স্বাভাবিক বিভাজন ও উন্নত অনুবাদ দেখা যায়।
 
-![OpenCreator সাবটাইটেল সারিবিন্যাসের উদাহরণ](../images/examples/krillinai-subtitle-alignment.png)
 
 <table width="100%">
 <tr>
@@ -307,7 +301,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 বিল্ট-ইন সাবটাইটেল এডিটরে মূল লেখা ও অনুবাদ পাশাপাশি সম্পাদনা, সিঙ্ক্রোনাইজড ভিডিও প্রিভিউ, প্লেব্যাকের সঙ্গে যুক্ত ওয়েভফর্ম ও টাইমলাইন এবং কাস্টমাইজযোগ্য সাবটাইটেল স্টাইল ব্যবহার করা যায়।
 
-![OpenCreator subtitle editor](../images/examples/video-translation-subtitle-editor-en.png)
 
 <a id="video-downloader"></a>
 
@@ -319,22 +312,21 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 <table align="center">
   <tr>
-    <td align="center" width="48"><img src="../images/platforms/youtube.png" alt="YouTube" width="24" height="24" /><br /><small><small>YouTube</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/bilibili.png" alt="Bilibili" width="24" height="24" /><br /><small><small>Bilibili</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/x.png" alt="X" width="24" height="24" /><br /><small><small>X</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/tiktok.png" alt="TikTok" width="24" height="24" /><br /><small><small>TikTok</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/instagram.png" alt="Instagram" width="24" height="24" /><br /><small><small>Instagram</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/douyin.png" alt="Douyin" width="24" height="24" /><br /><small><small>Douyin</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/facebook.png" alt="Facebook" width="24" height="24" /><br /><small><small>Facebook</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/xiaohongshu.png" alt="Xiaohongshu" width="24" height="24" /><br /><small><small>Xiaohongshu</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/pinterest.png" alt="Pinterest" width="24" height="24" /><br /><small><small>Pinterest</small></small></td>
-    <td align="center" width="48"><img src="../images/platforms/reddit.png" alt="Reddit" width="24" height="24" /><br /><small><small>Reddit</small></small></td>
+    <td align="center" width="48"><br /><small><small>YouTube</small></small></td>
+    <td align="center" width="48"><br /><small><small>Bilibili</small></small></td>
+    <td align="center" width="48"><br /><small><small>X</small></small></td>
+    <td align="center" width="48"><br /><small><small>TikTok</small></small></td>
+    <td align="center" width="48"><br /><small><small>Instagram</small></small></td>
+    <td align="center" width="48"><br /><small><small>Douyin</small></small></td>
+    <td align="center" width="48"><br /><small><small>Facebook</small></small></td>
+    <td align="center" width="48"><br /><small><small>Xiaohongshu</small></small></td>
+    <td align="center" width="48"><br /><small><small>Pinterest</small></small></td>
+    <td align="center" width="48"><br /><small><small>Reddit</small></small></td>
   </tr>
 </table>
 
 ভিডিও ও অঞ্চল অনুযায়ী প্রাপ্যতা বদলায়; কিছু উৎসে প্ল্যাটফর্ম কুকি লাগে।
 
-![OpenCreator ভিডিও ডাউনলোডের ফরম্যাট নির্বাচন](../images/examples/video-downloader-formats-and-subtitles-en.png)
 
 <a id="video-generation"></a>
 
@@ -342,7 +334,6 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 Seedance-এ টেক্সট প্রম্পট বা রেফারেন্স ছবি থেকে AI ভিডিও তৈরি করুন। মডেল, অনুপাত, রেজল্যুশন ও সময় নির্ধারণ করে প্রকল্পে প্রতিটি সংস্করণ দেখুন, আবার তৈরি বা ডাউনলোড করুন।
 
-![Seedance দিয়ে OpenCreator ভিডিও তৈরি](../images/examples/video-generation-seedance-en.png)
 
 <a id="stick-figure-animation"></a>
 
@@ -350,11 +341,9 @@ Seedance-এ টেক্সট প্রম্পট বা রেফারে�
 
 এই মৌলিক চরিত্রসমষ্টি OpenCreator শিল্পী [Harbor Hsia](https://www.behance.net/xiaheyuan1)-এর সঙ্গে তৈরি করেছে, যিনি [Behance-এর Stickman](https://www.behance.net/gallery/254715463/Stickman)-এর স্রষ্টা। অন্তর্ভুক্ত চরিত্রগুলোর পরিচয় পুরো অ্যানিমেশন কর্মপ্রবাহে একই থাকে।
 
-![শিল্পীর সহযোগিতায় OpenCreator স্টিক-ফিগার চরিত্র](../images/examples/stick-figure-characters.webp)
 
 স্ক্রিপ্ট পর্যালোচনা, বর্ণনা, সময়, স্টোরিবোর্ড, সাবটাইটেল ও রেন্ডারিংয়ের নির্দেশিত ধাপ দিয়ে লেখা বা YouTube কনটেন্টকে পূর্ণ ডাউনলোডযোগ্য অ্যানিমেশনে রূপ দিন।
 
-![OpenCreator স্টিক-ফিগার অ্যানিমেশনের ফ্রেম](../images/examples/stick-figure-animation-frame.jpg)
 
 <a id="quick-start"></a>
 
@@ -368,7 +357,6 @@ Seedance-এ টেক্সট প্রম্পট বা রেফারে�
 
 প্রথমবার Desktop স্থানীয় Runtime চালায়, ডিফল্ট প্রকল্প তৈরি করে এবং Codex কনফিগারেশন দেখে। কার্যকর সাইন-ইন বা API key ও মডেল সেটিংস পেলে **Use local Codex and continue** বেছে নিন। একই ধাপে অন্য প্রদানকারীও সেট করা যায়:
 
-![প্রথমবার Desktop-এর মডেল প্রদানকারী সেটআপ](../images/product/opencreator-codex-setup.png)
 
 সেটআপের পরে ইনপুট বক্সে অনুরোধ লিখুন। সমস্যা হলে [ব্যবহার নির্দেশিকা ও সমস্যা সমাধান](../opencreator-user-guide-and-troubleshooting.md) দেখুন।
 
@@ -558,7 +546,6 @@ OpenCreator/
 
 **Settings → AI Services**-এ বর্তমান কর্মক্ষেত্রের মডেল, প্রতিলিপি, কণ্ঠ ও ছবি প্রদানকারী সেট করুন। আসন্ন টুলের জন্য অতিরিক্ত বিভাগ থাকতে পারে। প্রতি বিভাগ নির্বাচিত প্রদানকারীর প্রয়োজনীয় ক্ষেত্রই দেখায়: Base URL, API Key, মডেল, প্রক্সি বা বিশেষ শংসাপত্র।
 
-![OpenCreator AI পরিষেবার API key সেটিংস](../images/product/opencreator-ai-services-en.png)
 
 শংসাপত্র স্থানীয় Runtime-এর সিস্টেম ভান্ডারে থাকে; কখনো রিপোজিটরিতে commit করবেন না। Edge TTS-এর মতো কিছু স্থানীয় বা সিস্টেম-ভিত্তিক প্রদানকারীর API Key লাগে না।
 
@@ -584,7 +571,6 @@ OpenCreator-এ পরিকল্পনা বাছুন। কিনতে S
 
 **Settings → Third-party Components**-এ সক্রিয় yt-dlp nightly, অন্তর্ভুক্ত সংস্করণ, উৎস ও সর্বশেষ রিলিজ দেখুন। প্রতি সাত দিনে যাচাই হয়, স্বয়ংক্রিয় ইনস্টল নয়। ব্যবহারকারীর স্পষ্ট নির্দেশে আপডেট হয়; ডাউনলোড, যাচাই বা ইনস্টল ব্যর্থ হলে কার্যকর সংস্করণ থাকে।
 
-![OpenCreator তৃতীয় পক্ষের উপাদানের সেটিংস](../images/product/opencreator-third-party-components-en.png)
 
 <a id="runtime-environment-variables"></a>
 
@@ -686,7 +672,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <p><strong>অন্তত 109 দেশ ও অঞ্চলের</strong> GitHub ব্যবহারকারী OpenCreator-কে স্টার দিয়েছেন।</p>
 
-<img src="../images/star-coverage-map.svg" alt="OpenCreator-কে GitHub স্টার দেওয়া দেশ ও অঞ্চলের মানচিত্র" width="760" />
 
 <a id="the-crew"></a>
 
@@ -696,10 +681,10 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 
 <table border="1" cellpadding="12">
   <tr>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/wulien.svg" width="64" height="64" alt="wulien avatar" /><br /><a href="https://github.com/wulien">wulien</a><br />কোড ও ত্রুটি সংশোধন</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/xiaheyuan.svg" width="64" height="64" alt="xiaheyuan avatar" /><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ডিজাইন ও রিসোর্স</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/krillinai.svg" width="64" height="64" alt="krillinai avatar" /><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills ও নথি</td>
-    <td align="center" valign="middle" width="160" height="160"><img src="../images/contributors/hbxugang.svg" width="64" height="64" alt="hbxugang avatar" /><br /><a href="https://github.com/hbxugang">hbxugang</a><br />এন্টারপ্রাইজ স্থাপন</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/wulien">wulien</a><br />কোড ও ত্রুটি সংশোধন</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/xiaheyuan">xiaheyuan</a><br />ডিজাইন ও রিসোর্স</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/krillinai">krillinai</a><br />Skills ও নথি</td>
+    <td align="center" valign="middle" width="160" height="160"><br /><a href="https://github.com/hbxugang">hbxugang</a><br />এন্টারপ্রাইজ স্থাপন</td>
   </tr>
 </table>
 
@@ -711,29 +696,6 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 এই README তালিকা GitHub-এর স্বয়ংক্রিয় Contributors গ্রাফ থেকে আলাদাভাবে রাখা হয়।
 
 <div>
-  <a href="https://github.com/maranello-o"><img src="../images/contributors/maranello-o.svg" width="48" height="48" alt="maranello-o" /></a>
-  <a href="https://github.com/wulien"><img src="../images/contributors/wulien.svg" width="48" height="48" alt="wulien" /></a>
-  <a href="https://github.com/puji4810"><img src="../images/contributors/puji4810.svg" width="48" height="48" alt="puji4810" /></a>
-  <a href="https://github.com/krillinai"><img src="../images/contributors/krillinai.svg" width="48" height="48" alt="krillinai" /></a>
-  <a href="https://github.com/PairZhu"><img src="../images/contributors/pairzhu.svg" width="48" height="48" alt="PairZhu" /></a>
-  <a href="https://github.com/Mijaelx"><img src="../images/contributors/mijaelx.svg" width="48" height="48" alt="Mijaelx" /></a>
-  <a href="https://github.com/OutisLi"><img src="../images/contributors/outisli.svg" width="48" height="48" alt="OutisLi" /></a>
-  <a href="https://github.com/yeager"><img src="../images/contributors/yeager.svg" width="48" height="48" alt="yeager" /></a>
-  <a href="https://github.com/catwithtudou"><img src="../images/contributors/catwithtudou.svg" width="48" height="48" alt="catwithtudou" /></a>
-  <a href="https://github.com/newdee"><img src="../images/contributors/newdee.svg" width="48" height="48" alt="newdee" /></a>
-  <a href="https://github.com/scwf"><img src="../images/contributors/scwf.svg" width="48" height="48" alt="scwf" /></a>
-  <a href="https://github.com/xiaheyuan"><img src="../images/contributors/xiaheyuan.svg" width="48" height="48" alt="xiaheyuan" /></a>
-  <a href="https://github.com/hbxugang"><img src="../images/contributors/hbxugang.svg" width="48" height="48" alt="hbxugang" /></a>
-  <a href="https://github.com/kapil971390"><img src="../images/contributors/kapil971390.svg" width="48" height="48" alt="kapil971390" /></a>
-  <a href="https://github.com/octo-patch"><img src="../images/contributors/octo-patch.svg" width="48" height="48" alt="octo-patch" /></a>
-  <a href="https://github.com/yuanjinghh"><img src="../images/contributors/yuanjinghh.svg" width="48" height="48" alt="yuanjinghh" /></a>
-  <a href="https://github.com/DLe-kb"><img src="../images/contributors/dle-kb.svg" width="48" height="48" alt="DLe-kb" /></a>
-  <a href="https://github.com/liupig"><img src="../images/contributors/liupig.svg" width="48" height="48" alt="liupig" /></a>
-  <a href="https://github.com/alextavares" title="alextavares"><img src="../images/contributors/alextavares.svg" width="48" height="48" alt="alextavares" /></a>
-  <a href="https://github.com/krillinai/OpenCreator/commit/a89cff0ac5d91540f03e361af50b286ee57691ae" title="卡皮巴拉"><img src="../images/contributors/kapibala.svg" width="48" height="48" alt="卡皮巴拉" /></a>
-  <a href="https://github.com/mifan100g" title="mifan100g (米饭二两)"><img src="../images/contributors/mifan100g.svg" width="48" height="48" alt="mifan100g (米饭二两)" /></a>
-  <a href="https://github.com/askalf"><img src="../images/contributors/askalf.svg" width="48" height="48" alt="askalf" /></a>
-  <a href="https://github.com/Yi-111-a"><img src="../images/contributors/yi-111-a.svg" width="48" height="48" alt="Yi-111-a" /></a>
 </div>
 
 <a id="contributing"></a>
@@ -746,7 +708,7 @@ pnpm --filter @opencreator/daemon test -- test/smoke/real-codex-smoke.test.ts
 | --- | --- | --- | --- |
 | কোড | ত্রুটি সংশোধন, নির্মাণ কর্মপ্রবাহ, অভিন্ন সুবিধা | `apps/web/`, `apps/daemon/` | পরীক্ষাসহ একটি নির্দিষ্ট PR |
 | Skills | পুনর্ব্যবহারযোগ্য Agent কর্মপ্রবাহ | [`skills/`](../../skills/) | `SKILL.md` ও ঐচ্ছিক রেফারেন্সসহ একটি ফোল্ডার → [নির্দেশিকা](../contributing/skills-contributing.md) |
-| সৃজনশীল টেমপ্লেট | পুনর্ব্যবহারযোগ্য ছবি, ভিডিও বা কভার প্রিসেট | [`template/`](../../template/) | `template.json` ও রিসোর্সসহ ফোল্ডার → [নির্দেশিকা](../contributing/templates-contributing.md) |
+| সৃজনশীল টেমপ্লেট | পুনর্ব্যবহারযোগ্য ছবি, ভিডিও বা কভার প্রিসেট | `template/` | `template.json` ও রিসোর্সসহ ফোল্ডার → [নির্দেশিকা](../contributing/templates-contributing.md) |
 | চিত্র ও ডিজাইন | মৌলিক চিত্র, আইকন বা UI ডিজাইন | সম্মত রিসোর্স অবস্থান | প্রিভিউ, সোর্স ও লাইসেন্সসহ PR |
 | তৃতীয় পক্ষের সংযোগ | AI বা মিডিয়া প্রদানকারী সমর্থন | সংশ্লিষ্ট Web বা Daemon মডিউল | ত্রুটি ব্যবস্থাপনা, শংসাপত্র সুরক্ষা ও পরীক্ষাসহ PR |
 | নথি ও অনুবাদ | নথির উন্নতি বা নতুন ভাষা | `README.md`, `docs/`, `docs/<locale>/` | একটি PR |

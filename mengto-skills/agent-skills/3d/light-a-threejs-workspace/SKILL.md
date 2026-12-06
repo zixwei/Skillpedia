@@ -33,4 +33,4 @@ Add the attenuated surface radiance after the march. Keep extinction positive or
 
 Move the blind slowly while looking at a beam and its landing on the desk. Both should change from the same aperture. Slide the camera sideways and check that air stays behind the monitor. Compare a low and high sample count at fixed density; beam energy should stay close. Freeze wind and time when comparing images. Check a 2× frame for wood shimmer and stair-stepped blind shadows.
 
-The [desk study](demo/index.html) isolates the depth-clipped shaft integration, procedural wood, and adjustable blinds in a small room.
+The desk study isolates the depth-clipped shaft integration, procedural wood, and adjustable blinds in a small room.

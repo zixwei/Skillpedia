@@ -8,7 +8,7 @@ Transactional email delivery service with fast delivery, templates, bounce manag
 |-------------|-----------|-------|
 | API | ✓ | REST API for email sending, templates, bounces, stats |
 | MCP | - | Not available |
-| CLI | ✓ | [postmark.js](../../../scripts/clis/postmark.js) |
+| CLI | ✓ | postmark.js |
 | SDK | ✓ | Node.js, Ruby, Python, PHP, Java, .NET, Go |
 
 ## Authentication

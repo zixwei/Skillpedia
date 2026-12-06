@@ -16,8 +16,8 @@ This file is the design overview: D001–D019, the boundary and port model, and 
 | [`function-owners.md`](function-owners.md) | D008 function ownership for the audited mixed modules |
 | [`acceptance-criteria.md`](acceptance-criteria.md) | T01–T40 unique outcomes |
 | [`figures.md`](figures.md) | the eight figures |
-| [`schemas/contract-v1.schema.json`](schemas/contract-v1.schema.json) | Draft 2020-12 definition library, 106 named `$defs` |
-| [`schemas/INDEX.json`](schemas/INDEX.json), [`dto-field-index.md`](dto-field-index.md) | machine-derived indexes; the schema wins on conflict |
+| `schemas/contract-v1.schema.json` | Draft 2020-12 definition library, 106 named `$defs` |
+| `schemas/INDEX.json`, [`dto-field-index.md`](dto-field-index.md) | machine-derived indexes; the schema wins on conflict |
 | [`fixtures/README.md`](fixtures/README.md) | historic baseline bytes vs current D023 vectors |
 | [`README.md`](README.md) | index and status |
 
@@ -192,7 +192,7 @@ Decision: [`gate-policy-runstore-and-first-prs.md`](gate-policy-runstore-and-fir
 
 Current status after R1 (#412):
 
-- The seven root leaves are deleted, so `compatibility_pairs` in [`../legacy-knowledge-manifest.json`](../legacy-knowledge-manifest.json) is empty. The nine pair records stay in its `revision_history`, unchanged, as the record of this decision.
+- The seven root leaves are deleted, so `compatibility_pairs` in `../legacy-knowledge-manifest.json` is empty. The nine pair records stay in its `revision_history`, unchanged, as the record of this decision.
 - The former ninth pair, `infra.inspection` → `inferrsi.resources.repository_packs`, is a live import that no root deletion removes. It is now a permanent exact rule outside the allowlist: that one module binds the one name `repository_pack` with one plain module-level import. The leaf's bytes, SHA-256, allowed imports, shape and import-free parent initializer stay locked, and no `resources.` or `contracts.` prefix is allowed.
 - Root `arguments.py` → the same leaf, for `REPO_TYPES`, was a separate temporary entry with its own blocker. A1 (#408) removed both with the root file, and no Apps importer of the leaf replaced them.
 - `overall isolation_complete` is true since R3 (#412). A1 (#408) cleared that temporary entry, R2 cleared the twelve `harness` → `inferrsi.infra` hits in six Harness modules and R3 cleared the five runtime resource loaders (a child-process protocol, two folded sibling modules and a permanent two-evaluator rule). The package root holds the two tracked files `__init__.py` and `__main__.py`.

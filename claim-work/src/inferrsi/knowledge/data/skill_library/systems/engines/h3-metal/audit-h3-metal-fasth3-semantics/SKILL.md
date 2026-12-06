@@ -166,7 +166,7 @@ Finish with the smallest discriminating check, not an inferred speed/quality cla
    H3 and not a reason to add coarse twice. Unknown pipeline availability stays
    unknown. Check the [failure table](references/troubleshooting.md).
 6. **Run only the authorized layer.** The bundled
-   [offline audit](scripts/audit_fasth3.py) accepts a caller-declared JSON object
+   offline audit accepts a caller-declared JSON object
    and performs selected configuration/tile arithmetic, without probing this
    machine, loading weights or running source scripts. Its
    [input/output contract](references/preflight.md) includes executable examples

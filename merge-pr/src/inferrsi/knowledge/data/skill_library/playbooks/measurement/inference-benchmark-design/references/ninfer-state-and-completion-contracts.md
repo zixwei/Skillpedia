@@ -1,6 +1,6 @@
 # NInfer state-restoration and completion contracts
 
-Use this reference to freeze a validation plan or audit a supplied hybrid speculative-decoding report. It identifies the state, counts and completion observations a comparison needs. The [source record](ninfer-source.json) fixes NInfer's identity, exact readset and rights. This is candidate knowledge; native correctness, model quality, performance and agent efficacy are unverified.
+Use this reference to freeze a validation plan or audit a supplied hybrid speculative-decoding report. It identifies the state, counts and completion observations a comparison needs. The source record fixes NInfer's identity, exact readset and rights. This is candidate knowledge; native correctness, model quality, performance and agent efficacy are unverified.
 
 The inspected implementation slice is Qwen3.5 GDN/MTP, with an eager producer-to-fold path and the source's public checkpoint and execution contracts. KDA/GLM, DFlash probability math, distributed/Spark behavior and current Graph/kernel qualification are outside this slice. A historical CUDA Graph campaign is a separate author-reported measurement, not evidence that this current implementation was run.
 

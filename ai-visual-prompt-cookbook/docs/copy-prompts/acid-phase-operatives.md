@@ -1,6 +1,5 @@
 # Acid Phase Operatives
 
-![Acid Phase Operatives preview](../../styles/acid-phase-operatives/preview-16x9.jpg)
 
 Sci-fi character key visuals fusing acid fluorescent fields, cool-grey synthetic humans, local coarse halftone dots and diagonally sliced title tracks.
 

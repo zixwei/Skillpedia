@@ -3,7 +3,7 @@
 **Date:** 2026-06-21
 **Model:** Composer 2.5 Fast — `composer-2.5-fast` (executors). No separate grader — correctness scored against live ClickHouse server output (same fixture procedure as `skill-bench`).
 **Harness:** Cursor Task subagents (isolated work dirs under `/tmp/rb-skill-bench/orders/`)
-**Method:** The `skill-bench` orders contract — one fixed schema (`UInt8`, `UUID`, `Decimal64(2)`, `Enum8`) — run as a 2×1 matrix (Composer with-skill vs no-skill). Fixture bytes and expected fields built from a live ClickHouse server (64 rows); throughput measured on a 64×400 = 25,600-row concatenated buffer (equivalence-checked, best of 5 rounds). 1 run per cell. This is **server-truth** scoring, not the 24 LLM-graded evals in [`evals/evals.json`](evals/evals.json) (see [Sonnet](eval_result_sonnet.md) / [Opus](eval_result.md) for those).
+**Method:** The `skill-bench` orders contract — one fixed schema (`UInt8`, `UUID`, `Decimal64(2)`, `Enum8`) — run as a 2×1 matrix (Composer with-skill vs no-skill). Fixture bytes and expected fields built from a live ClickHouse server (64 rows); throughput measured on a 64×400 = 25,600-row concatenated buffer (equivalence-checked, best of 5 rounds). 1 run per cell. This is **server-truth** scoring, not the 24 LLM-graded evals in `evals/evals.json` (see [Sonnet](eval_result_sonnet.md) / [Opus](eval_result.md) for those).
 
 ## Headline
 
@@ -30,7 +30,7 @@ The orders skill-bench task exercises the same gotchas several evals target indi
 
 ## Composer vs Sonnet (skill-bench orders, same fixture shape)
 
-Cross-run comparison uses the same orders contract and scoring rules; Sonnet numbers are from the prior claude-CLI skill-bench cell in [`.claude/skills/skill-bench/results/orders/`](.claude/skills/skill-bench/results/orders/).
+Cross-run comparison uses the same orders contract and scoring rules; Sonnet numbers are from the prior claude-CLI skill-bench cell in `.claude/skills/skill-bench/results/orders/`.
 
 |                                         | With skill     | Without skill | Skill throughput lift |
 | --------------------------------------- | -------------- | ------------- | --------------------- |
@@ -70,4 +70,4 @@ These skill-bench observations are consistent with themes from the 24-eval A/B r
 - **Agent cost metrics unavailable** in the Cursor Task harness (wall time, turns, tokens, USD all N/A).
 - **Cross-model throughput comparison is provisional** — Sonnet-no-skill is from a different fixture build (fresh INSERT each run); row bytes differ, but schema and scoring rules match.
 
-_Raw parsers, fixture, and machine-readable scores: [`.claude/skills/skill-bench/results/orders/`](.claude/skills/skill-bench/results/orders/) (`composer-{noskill,skill}.parser.mjs`, `fixture.json`, `results.json`, `report.md`). Work dirs: `/tmp/rb-skill-bench/orders/composer-{noskill,skill}/`._
+_Raw parsers, fixture, and machine-readable scores: `.claude/skills/skill-bench/results/orders/` (`composer-{noskill,skill}.parser.mjs`, `fixture.json`, `results.json`, `report.md`). Work dirs: `/tmp/rb-skill-bench/orders/composer-{noskill,skill}/`._

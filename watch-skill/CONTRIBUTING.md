@@ -6,7 +6,7 @@ the rules that actually keep the codebase healthy.
 ## How review works
 
 Every pull request gets a review request automatically through
-[CODEOWNERS](.github/CODEOWNERS). The aim is a first response within a week —
+CODEOWNERS. The aim is a first response within a week —
 not necessarily a merge, but a human reply saying what happens next. If a PR
 of yours has gone quiet past that, a nudge in the thread is welcome and not
 considered rude.

@@ -1,6 +1,5 @@
 # Signal Red Petal Profile Editorial Cover
 
-![Signal Red Petal Profile Editorial Cover preview](../../styles/signal-red-petal-profile-editorial-cover/preview-16x9.jpg)
 
 A maximal independent-magazine cover system built from a fragmented signal-red masthead, one monumental flat-color side-profile portrait, a sparse off-white editorial rail, and a huge right-heavy mantle of overlapping cobalt, coral, and hot-pink petal lobes. Multiple typographic voices, a single black burst, tiny drawn ephemera, and restrained uncoated-paper texture create a cheeky fashion-editorial rhythm without copying any real publication or person.
 

@@ -10,7 +10,7 @@
   `ac3fe1afa80fb9a09775ecfb2b6cc3ba850a2db6`, actual portable compatible-agent
   create/prepare/manual-workflow/verify adaptation. No DisCo CLI/model call or
   managed importer was used. Destination is the authorized InferRSI repository.
-- Source identity: [whole-byte ledger and inspected spans](source-identity.json).
+- Source identity: whole-byte ledger and inspected spans.
   Whole-file SHA-256 identifies bytes; it is not exhaustive analysis of every
   line or the complete model/server/dependency surface.
 

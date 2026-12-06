@@ -1,6 +1,5 @@
 # Red Yellow Product Trophy Collage Style
 
-![Red Yellow Product Trophy Collage Style preview](../../styles/red-yellow-product-trophy-collage-style/preview-16x9.jpg)
 
 A fast-food billboard inspired product collage system with saturated red and yellow poster blocks, oversized condensed typography, glossy cutout products, and a central world-champion trophy silhouette assembled from representative unbranded product objects.
 

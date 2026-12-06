@@ -1,6 +1,5 @@
 # Sunlit Supermodel Nameplate Editorial
 
-![Sunlit Supermodel Nameplate Editorial preview](../../styles/sunlit-supermodel-nameplate-editorial/preview-16x9.jpg)
 
 A warm analog fashion editorial poster style combining an outdoor supermodel photograph, lush foreground texture, a small material nameplate detail, and clean white lower-third title/caption typography.
 

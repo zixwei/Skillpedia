@@ -85,7 +85,7 @@ establishes no AREX/DisCo execution or empirical skill efficacy.
 
 ## Count all selected weights
 
-The [header inventory](minimax-h3-weight-inventory.json) records exact source
+The header inventory records exact source
 revisions, selected paths, header SHA-256 values, dtype/packing accounting and
 aggregate file bytes. HTTP ranges read only safetensors lengths and JSON headers;
 payload integrity and trained-parameter counts were not verified. The values

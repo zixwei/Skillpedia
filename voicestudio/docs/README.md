@@ -24,7 +24,7 @@
 | Planned work | [Live roadmap](ROADMAP.md) |
 | Release and distribution | [Release checklist](RELEASING.md) · [Store publishing](STORE-PUBLISHING.md) |
 | Model licensing | [Inventory](licensing/model-inventory.md) · [Review workflow](licensing/model-review-workflow.md) |
-| Designs and decisions | [Design references](specs/README.md) · [Architecture decisions](adr/) |
+| Designs and decisions | [Design references](specs/README.md) · Architecture decisions |
 
 ## Documentation maintenance
 

@@ -2,7 +2,7 @@
 
 [中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Português**
 
-[![Uma Skill que poupa 30 minutos de diagramação — tutorial completo para criar uma Skill que funciona de verdade](assets/post-cover.jpg)](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
+[Uma Skill que poupa 30 minutos de diagramação — tutorial completo para criar uma Skill que funciona de verdade](https://x.com/MinLiBuilds/status/2055980925452968351?s=20)
 
 **Tutorial que acompanha**: [Tutorial completo para criar uma Skill que funciona de verdade — desmontando a diagramação de artigos do WeChat](https://x.com/MinLiBuilds/status/2055980925452968351?s=20) · [@MinLiBuilds](https://x.com/MinLiBuilds)
 
@@ -65,7 +65,7 @@ A skill só gera este estilo — uma restrição proposital, para o Claude não 
 | Parágrafo com as palavras-chave "结论 / 重点" (conclusão / ponto-chave) | `callout-key` (cartão de destaque) |
 | Bloco de código ` ``` ` | `code` (números de linha + tema escuro) |
 | Lista numerada de 1-3 passos | `steps` (cartões em três colunas) |
-| `![alt](url)` | `figure` (marcador de posição; reenvie à mão) |
+|  | `figure` (marcador de posição; reenvie à mão) |
 | Lista de tarefas `- [x]` | `checklist` (marcações em duas colunas) |
 | "## 总结" (Resumo) no fim do texto | `summary` |
 | Convite para seguir no fim do texto | `cta-follow` (CTA em fundo preto) |

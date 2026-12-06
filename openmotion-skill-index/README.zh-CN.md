@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/readme/openmotion-logo.svg" width="420" alt="OpenMotion"></p>
+<p align="center"></p>
 
 <p align="center"><strong>Claude Motion 与 CapCut 的开源替代方案</strong></p>
 
@@ -11,20 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nexu-io/openmotion"><img src="docs/readme/badges/stars.zh-CN.svg" alt="GitHub 星标 · 9.5k（2026-11-09）"></a>
-  <a href="package.json"><img src="docs/readme/badges/node.svg" alt="Node.js 22.18+"></a>
-  <a href="LICENSE"><img src="docs/readme/badges/license.zh-CN.svg" alt="Apache 2.0 许可证"></a>
-  <a href="https://github.com/nexu-io/open-design"><img src="docs/readme/badges/built-by-opendesign.zh-CN.svg" alt="OpenDesign 出品"></a>
 </p>
 
 <p align="center">
-  <a href="https://open-design.ai/zh/motion/"><img src="docs/readme/badges/website.zh-CN.svg" alt="OpenMotion 官网" /></a>
-  <a href="https://go.open-design.ai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=openmotion&amp;utm_content=readme_zh"><img src="docs/readme/badges/opendesign-go.svg" alt="OpenDesign Go 模型订阅" /></a>
-  <a href="https://discord.com/invite/M7NnHS9gNa"><img src="docs/readme/badges/discord.svg" alt="加入 OpenMotion Discord 社区" /></a>
-  <a href="https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=b6cs46dc-acb2-48ed-941d-c45642ead841"><img src="docs/readme/badges/feishu.zh-CN.svg" alt="加入 OpenMotion 飞书群" /></a>
-  <a href="https://x.com/OpenDesignHQ"><img src="docs/readme/badges/x-opendesignhq.svg" alt="OpenDesign 官方 X 账号 @OpenDesignHQ" /></a>
-  <a href="https://x.com/OpenDesignDevs"><img src="docs/readme/badges/x-opendesigndevs.svg" alt="OpenDesign 开发者 X 账号 @OpenDesignDevs" /></a>
-  <a href="https://www.youtube.com/channel/UChtshixMhvtgBWzoD9R_Qfg"><img src="docs/readme/badges/youtube.svg" alt="OpenDesign 的 YouTube 频道" /></a>
 </p>
 
 <p align="center"><a href="#quick-start">立即安装</a> · <a href="#agent-wall">支持的 Agent</a> · <a href="#showcase">使用场景与复刻效果示例</a> · <a href="#features">为什么选择 OpenMotion</a> · <a href="#technical-guide">安装与技术文档</a> · <a href="#community">社区与贡献</a></p>
@@ -99,7 +88,7 @@ npm start
 
 **22 个本地 Agent** · [选择你的 Agent](#choose-agent)
 
-<p align="center"><a href="#choose-agent"><picture><source media="(max-width: 600px)" srcset="docs/readme/agents/local-agents.mobile.png"><img src="docs/readme/agents/local-agents.png" width="100%" alt="WorkBuddy, Codex CLI, Claude Code, OpenCode, Hermes, Antigravity, Gemini CLI, Grok Build, Kimi CLI, Cursor Agent, Qwen Code, Qoder CLI, GitHub Copilot, Pi, Kiro CLI, Kilo, Mistral Vibe, DeepSeek TUI, Reasonix, Aider, Devin, Trae CLI"></picture></a></p>
+<p align="center"><a href="#choose-agent"><picture><source media="(max-width: 600px)" srcset="docs/readme/agents/local-agents.mobile.png"></picture></a></p>
 
 <a id="showcase"></a> <a id="brand-before-after"></a> <a id="用-openmotion-可以做什么"></a>
 <a id="使用场景与复刻效果示例"></a>
@@ -307,13 +296,11 @@ npm start
 
 **用 HTML 写视频。** OpenMotion 用 HTML、CSS、JavaScript 描述场景、字体、布局、转场和时间。实拍、生成片段、图片、音乐和旁白作为合成素材，同一工程可在 Studio 打开并渲染为 MP4。
 
-![本地 Agent、可选媒体模型账号和创作资源共同支持参考理解、场景编码、素材生成、剪辑及 MP4 渲染，并保留可复用源码。](docs/readme/diagrams/creation-stack.zh-CN.svg)
 
-**编写、观看、修改、渲染。** 让 Agent 替换产品、精简开头、加入真人、修改字幕或尝试新结尾。它修改工程源码，你在可视化编辑器中审阅。本地 MCP 客户端使用工程工具，具备 shell 的 Agent 还可遵循 Skills 和固定版本 CLI 工作流。[Agent 配置](#agent-setup) · [原生合成指南](skills/openmotion-production/references/native.md) · [HTML 示例工程](template-library/product-promo/index.html)
+**编写、观看、修改、渲染。** 让 Agent 替换产品、精简开头、加入真人、修改字幕或尝试新结尾。它修改工程源码，你在可视化编辑器中审阅。本地 MCP 客户端使用工程工具，具备 shell 的 Agent 还可遵循 Skills 和固定版本 CLI 工作流。[Agent 配置](#agent-setup) · [原生合成指南](skills/openmotion-production/references/native.md) · HTML 示例工程
 
 <a id="studio-in-use"></a>
 
-<img src="docs/readme/live-product/editor.zh-CN.jpg" width="100%" alt="Studio 示例工程：左侧是片段列表，中间是视频预览，下方是场景时间线和音频波形。">
 
 在同一个 Studio 工作区中预览视频、排列片段并导出成片。
 
@@ -350,28 +337,6 @@ npm start
 **选择你的 Agent。** WorkBuddy、Codex、Claude Code 和 DeepSeek Harness 可直接查看安装步骤。其他按钮打开通用的 MCP 和 CLI 接入说明。
 
 <p>
-  <a href="#workbuddy-setup"><img src="docs/readme/agents/workbuddy-badge.svg" width="144" height="34" alt="WorkBuddy" /></a>
-  <a href="#agent-setup"><img src="docs/readme/agents/codex-badge.svg" width="144" height="34" alt="Codex CLI" /></a>
-  <a href="#claude-setup"><img src="docs/readme/agents/claude-code-badge.svg" width="144" height="34" alt="Claude Code" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/opencode-badge.svg" width="144" height="34" alt="OpenCode" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/hermes-badge.svg" width="144" height="34" alt="Hermes" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/antigravity-badge.svg" width="144" height="34" alt="Antigravity" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/gemini-badge.svg" width="144" height="34" alt="Gemini CLI" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/grok-build-badge.svg" width="144" height="34" alt="Grok Build" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/kimi-badge.svg" width="144" height="34" alt="Kimi CLI" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/cursor-badge.svg" width="144" height="34" alt="Cursor Agent" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/qwen-badge.svg" width="144" height="34" alt="Qwen Code" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/qoder-badge.svg" width="144" height="34" alt="Qoder CLI" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/copilot-badge.svg" width="144" height="34" alt="GitHub Copilot" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/pi-badge.svg" width="144" height="34" alt="Pi" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/kiro-badge.svg" width="144" height="34" alt="Kiro CLI" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/kilo-badge.svg" width="144" height="34" alt="Kilo" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/vibe-badge.svg" width="144" height="34" alt="Mistral Vibe" /></a>
-  <a href="#deepseek-setup"><img src="docs/readme/agents/deepseek-badge.svg" width="144" height="34" alt="DeepSeek TUI / Harness" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/reasonix-badge.svg" width="144" height="34" alt="Reasonix" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/aider-badge.svg" width="144" height="34" alt="Aider" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/devin-badge.svg" width="144" height="34" alt="Devin" /></a>
-  <a href="#local-agent-connection"><img src="docs/readme/agents/trae-badge.svg" width="144" height="34" alt="Trae CLI" /></a>
 </p>
 
 | 自带什么 | 如何用于视频 |
@@ -395,7 +360,6 @@ Brand Kit 章节记录品牌身份、语气和已确认的产品信息；Design 
 
 分享行业或品牌体系时，可使用 [Motion Package v0.2 草案](docs/motion-package-spec.md)和[编写工具](packages/motion-package/README.md)，把设计与动效文档、素材、依赖声明和可选的 `SKILL.md` 打包。随附配方演示两个主题输入；包校验不等于 Studio 自动导入或成片还原度验收。
 
-![Motion.md and brand context](docs/readme/diagrams/creative-context.svg)
 
 <a id="resources-to-start-from"></a> <a id="motion-gallery"></a>
 
@@ -405,7 +369,6 @@ Brand Kit 章节记录品牌身份、语气和已确认的产品信息；Design 
 
 仅有参考视频的条目会进入复刻流程；提供可编辑源码的条目可以直接交给 Agent 改编。
 
-![选好模板，再换成自己的内容](docs/readme/live-product/library.zh-CN.jpg)
 
 [浏览全部线上模板](https://open-design.ai/templates/)
 
@@ -419,13 +382,8 @@ Brand Kit 章节记录品牌身份、语气和已确认的产品信息；Design 
 
 在**模型设置**中连接 fal.ai 并刷新目录，即可查找 GPT Image 2.6、Nano Banana 2.1、FLUX.3、Seedance 2.5、Kling 4.0、Wan 3.0 和 Eleven v4。下方列出的预设在刷新前也可查看。
 
-<p><img src="docs/readme/models/codex.svg" width="133" alt="Codex Image">
-<img src="docs/readme/models/nano-banana.svg" width="133" alt="Nano Banana 2">
-<img src="docs/readme/models/flux.svg" width="133" alt="FLUX Schnell">
-<img src="docs/readme/models/seedance.svg" width="133" alt="Seedance 2.0">
-<img src="docs/readme/models/wan.svg" width="133" alt="Wan 2.2">
-<img src="docs/readme/models/suno.svg" width="133" alt="Suno v4">
-<img src="docs/readme/models/kokoro.svg" width="133" alt="Kokoro"></p>
+<p>
+</p>
 
 | 视频所需素材 | 内置模型目录示例 | 如何用于影片 |
 | --- | --- | --- |
@@ -436,7 +394,7 @@ Brand Kit 章节记录品牌身份、语气和已确认的产品信息；Design 
 
 > “使用 Motion.md 中的 Brand Kit 和已确认脚本，生成开场美术、插入视频、背景音乐和 TTS。把选中的结果加入重建工程，对齐声画，再展示完整剪辑。”
 
-[内置模型目录](gateway/catalog.ts) · [供应商配置与端点注册](docs/model-gateway.md)
+内置模型目录 · [供应商配置与端点注册](docs/model-gateway.md)
 
 <a id="technical-guide"></a>
 <a id="安装与技术文档"></a>
@@ -579,7 +537,6 @@ npx skills add ./skills --skill openmotion-director openmotion-production openmo
 2. 点击「查看完整指令」，再点「复刻模板」复制指令。把指令粘贴到 Agent，附上品牌素材和创作要求。
 3. 在 Studio 打开 Agent 生成的工程，继续剪辑并导出。
 
-![Studio 模板详情全屏：左侧预览参考视频，右侧显示完整指令和「复刻模板」按钮，顶部提示指令已复制。](docs/readme/live-product/remix.zh-CN.jpg)
 
 <a id="open-projects-reusable-knowledge"></a> <a id="developer-architecture"></a>
 
@@ -589,7 +546,6 @@ npx skills add ./skills --skill openmotion-director openmotion-production openmo
 
 #### 各模块如何协同
 
-![本地 Agent 通过九个 MCP 工程工具连接，Studio 通过本地 HTTP 接入。应用管理版本、素材与导出任务，Model Gateway 向工程提供媒体，渲染器导出并校验选定的工程版本。](docs/readme/diagrams/runtime-architecture.zh-CN.svg)
 
 Agent 通过工程工具写入时会核对版本，避免旧请求覆盖刚完成的修改。生成的素材由你选定后加入工程。每次导出都使用发起导出时的版本，之后的编辑留给下一版。导出器检查文件规格，画面、声音和节奏可以通过播放成片确认。
 
@@ -645,27 +601,27 @@ BYOA 连接已有 Agent 客户端；素材工作区支持直接用模型生成�
 
 | 层次 | 技术 | 阅读入口 |
 | --- | --- | --- |
-| **Studio 与编辑器界面** | React 19、TypeScript 5.9、Vite 6、Tailwind CSS 4、Zustand、CodeMirror、Dockview | [Studio 源码](studio/src) · [Motion 应用](studio/src/motion/MotionApp.tsx) · [编辑器开发](docs/editor-fork.md) |
-| **应用运行时** | CI 固定 Node.js 26.11.1，原生 HTTP、TypeScript 执行和本地文件/JSON | [server.ts](server.ts) · [workspace.ts](workspace.ts) · [会话架构](docs/session-architecture.md) |
-| **Agent 接入** | 本地 stdio MCP、五个核心 Skills 和生成的宿主适配器 | [mcp.ts](mcp.ts) · [phase1.ts](phase1.ts) · [适配器生成](scripts/export-adapters.ts) |
-| **多模态生成** | Codex 媒体适配器、Atlas Cloud predictions、fal.ai 队列集成与持久化生成任务 | [Gateway 服务](gateway/service.ts) · [供应商适配器](gateway/providers.ts) · [模型目录](gateway/catalog.ts) |
-| **合成与动效** | HTML/CSS/JS、GSAP、固定版本合成引擎与原生时间轴/历史 | [引擎集成](hyperframes.ts) · [模板源码](template-library) · [版本适配器](phase1-versions.ts) |
-| **渲染与媒体** | Chromium、Puppeteer Core、FFmpeg、FFprobe | [渲染服务](server.ts) · [导出校验器](scripts/verify-export.ts) · [原生运行时锁定](scripts/runtime-lock.json) |
+| **Studio 与编辑器界面** | React 19、TypeScript 5.9、Vite 6、Tailwind CSS 4、Zustand、CodeMirror、Dockview | Studio 源码 · Motion 应用 · [编辑器开发](docs/editor-fork.md) |
+| **应用运行时** | CI 固定 Node.js 26.11.1，原生 HTTP、TypeScript 执行和本地文件/JSON | server.ts · workspace.ts · [会话架构](docs/session-architecture.md) |
+| **Agent 接入** | 本地 stdio MCP、五个核心 Skills 和生成的宿主适配器 | mcp.ts · phase1.ts · 适配器生成 |
+| **多模态生成** | Codex 媒体适配器、Atlas Cloud predictions、fal.ai 队列集成与持久化生成任务 | Gateway 服务 · 供应商适配器 · 模型目录 |
+| **合成与动效** | HTML/CSS/JS、GSAP、固定版本合成引擎与原生时间轴/历史 | 引擎集成 · [模板源码](template-library) · 版本适配器 |
+| **渲染与媒体** | Chromium、Puppeteer Core、FFmpeg、FFprobe | 渲染服务 · 导出校验器 · 原生运行时锁定 |
 | **创作知识** | Markdown、源码包、预设和对比证据 | [Motion.md](docs/motion-md.zh-CN.md) · [核心 Skills](skills) · [社区资源库](library/README.zh-CN.md) |
-| **验证与打包** | Node 测试运行器、Vitest、Studio 检查、npm 锁文件和显式分发清单 | [测试](tests) · [Studio 测试](studio/tests) · [CI](.github/workflows/ci.yml) · [分发](scripts/distribution.ts) |
+| **验证与打包** | Node 测试运行器、Vitest、Studio 检查、npm 锁文件和显式分发清单 | 测试 · Studio 测试 · CI · 分发 |
 | **发布与学习 — 规划中** | 平台适配器、排期、版本关联反馈与检索，实现仍待设计 | [Studio 蓝图](docs/product/studio-vision.md) |
 
-依赖锁定在 [package.json](package.json)、[package-lock.json](package-lock.json) 和[运行时锁文件](scripts/runtime-lock.json)中。模型和第三方库保留各自条款；应用采用 Apache-2.0。
+依赖锁定在 package.json、package-lock.json 和运行时锁文件中。模型和第三方库保留各自条款；应用采用 Apache-2.0。
 
 #### 选择一层，一起建设
 
 | 你的方向 | 可贡献的内容 | 入口 |
 | --- | --- | --- |
-| **前端与交互** | 改进时间轴、媒体生成控件、无障碍或预览行为 | [Studio](studio/src) · [媒体生成器](studio/src/motion/MediaGenerator.tsx) |
-| **AI 与模型基础设施** | 沿用共享任务与媒体流程，新增供应商适配器或模型预设 | [Gateway 设计](docs/product/media-generation-design.md) · [供应商适配器](gateway/providers.ts) |
+| **前端与交互** | 改进时间轴、媒体生成控件、无障碍或预览行为 | Studio · 媒体生成器 |
+| **AI 与模型基础设施** | 沿用共享任务与媒体流程，新增供应商适配器或模型预设 | [Gateway 设计](docs/product/media-generation-design.md) · 供应商适配器 |
 | **Agent 与开发工具** | 改进宿主适配器、Skill、资源指引或工程工具流程 | [Agent 适配器](docs/agent-adapters.md) · [MCP 契约](docs/mcp-phase1-tools.md) |
 | **动效与创意编程** | 分享组件、原生模板或带真实改编的 Motion.md 包 | [组件](library/components/README.md) · [条目清单](library/ENTRY_TEMPLATE.md) |
-| **视频与渲染** | 改进导出可靠性、媒体处理或可复现验证 | [引擎说明](docs/hyperframes.md) · [导出校验器](scripts/verify-export.ts) |
+| **视频与渲染** | 改进导出可靠性、媒体处理或可复现验证 | [引擎说明](docs/hyperframes.md) · 导出校验器 |
 | **社交发布** | 设计规划中的连接器层：账号访问、发布审阅、排期和版本映射 | [发布方向](docs/product/studio-vision.md) · [讨论提案](https://github.com/nexu-io/openmotion/issues) |
 
 从[本地安装](#quick-start)开始，选择一层，遵循 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [AGENTS.md](AGENTS.md)。工程与凭据放在 checkout 外，保留依赖锁定与上游许可。
@@ -748,9 +704,9 @@ OpenMotion 采用 [Apache-2.0](LICENSE)许可。第三方代码、模板、媒�
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) / [Super-agent 原型](https://github.com/deepseek-ai/dsh-superagent-prototype) | Agent 可扩展性与持续任务的参考；该原型独立于 OpenMotion 当前运行时 |
 | Claude Motion / CapCut / [ChatCut](https://chatcut.io/docs/what-is-chatcut) / [OpenChatCut](https://github.com/0xsline/OpenChatCut) | Agent 创作、易用 AI 剪辑与持续改稿的产品参考 |
 | [OpusClip](https://www.opus.pro/calendar) | 分发与[外部排期](https://www.opus.pro/tools/instagram-reels-scheduler)的产品参考；无内置连接器 |
-| [GSAP](https://github.com/greensock/GSAP) / [FFmpeg](https://ffmpeg.org/) | 动画与媒体依赖，版本保留在 [package.json](package.json) 和[运行时锁文件](scripts/runtime-lock.json) |
+| [GSAP](https://github.com/greensock/GSAP) / [FFmpeg](https://ffmpeg.org/) | 动画与媒体依赖，版本保留在 package.json 和运行时锁文件 |
 
-[素材来源](docs/readme/ASSETS.md) · [其他展示素材来源](docs/readme/brand-showcase/README.md) · [字体声明](web/design-system/fonts/NOTICES.txt) · [Studio 许可证](studio/LICENSE)
+[素材来源](docs/readme/ASSETS.md) · [其他展示素材来源](docs/readme/brand-showcase/README.md) · 字体声明 · Studio 许可证
 
 原 HTML Anything 应用保留在 [`legacy` 分支](https://github.com/nexu-io/openmotion/tree/legacy)。当前分支与分发边界参见[仓库迁移指南](docs/repository-migration.md) 。
 
@@ -759,8 +715,7 @@ OpenMotion 采用 [Apache-2.0](LICENSE)许可。第三方代码、模板、媒�
 <a href="https://www.star-history.com/?repos=nexu-io%2Fopenmotion&amp;type=date">
   <picture>
     <source media="screen" srcset="https://raw.githubusercontent.com/nexu-io/openmotion/readme-charts/star-history.svg">
-    <img alt="OpenMotion 的 GitHub Star 历史趋势，每日更新" src="docs/readme/star-history.svg">
   </picture>
 </a>
 
-[离线快照](docs/readme/star-history.svg)
+离线快照

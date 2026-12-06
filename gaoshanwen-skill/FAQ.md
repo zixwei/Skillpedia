@@ -263,7 +263,7 @@
 
 ### Q20: 在学术论文中如何引用？
 
-**A**: 使用 [`CITATION.cff`](CITATION.cff) 文件：
+**A**: 使用 `CITATION.cff` 文件：
 
 ```bibtex
 @software{mavis2026gaoshanwen,

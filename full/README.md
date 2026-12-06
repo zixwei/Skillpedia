@@ -2,7 +2,6 @@
 
 <div align="center">
 
-<img src="assets/exam-panic.png" width="200" alt="Exam Cram Coach" />
 
 # Exam Cram Coach
 
@@ -243,7 +242,7 @@ The skill's value is **grounding**: connecting what is in your materials but not
 
 **① Material-specific retrieval improved on these runs.** Details mined from course transcripts—such as the professor's examples, obscure studies, and exact numbers—are difficult to answer from general knowledge alone:
 
-<div align="center"><img src="benchmark/docs/img/hard_psyc_correct_en.svg" width="600" alt="materials-specific: closed-book vs with the skill" /></div>
+<div align="center"></div>
 
 | Course · Model | Closed-book | Raw files + generic agent | With the skill |
 |---|:---:|:---:|:---:|
@@ -254,7 +253,7 @@ The skill's value is **grounding**: connecting what is in your materials but not
 
 **② Out-of-scope abstention reached 100% in this benchmark slice.** Across the tested probes, three models and two courses abstained on every out-of-scope item with the skill and with raw files; closed-book measured 60%–90%. See the report for sample design and limitations.
 
-<div align="center"><img src="benchmark/docs/img/oos_psyc_abst_en.svg" width="560" alt="out-of-scope probes: honest abstention rate" /></div>
+<div align="center"></div>
 
 In these runs, chapter retrieval had similar accuracy to the raw-files arm with the per-question costs shown below. The mechanism retrieves relevant chapter slices instead of rescanning the whole pile:
 
@@ -330,7 +329,7 @@ Read the [contribution guide](CONTRIBUTING.md) before opening a PR. Debugging an
 
 ## License
 
-[MIT](LICENSE). Contributions of subject templates, parser adapters, and real-course regression samples are welcome. Good luck with your exam. 🎓
+MIT. Contributions of subject templates, parser adapters, and real-course regression samples are welcome. Good luck with your exam. 🎓
 
 <div align="center">
 

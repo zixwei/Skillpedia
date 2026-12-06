@@ -1,6 +1,5 @@
 # Dusk Cyan Layered Type Poster Style
 
-![Dusk Cyan Layered Type Poster Style preview](../../styles/dusk-cyan-layered-type-poster-style/preview-16x9.jpg)
 
 A full-bleed dusk-photo poster system with dark navy silhouettes, oversized cyan and white typography, a huge cropped bottom word, script-like swashes, tiny editorial microcopy, and clean vector icon overlays.
 

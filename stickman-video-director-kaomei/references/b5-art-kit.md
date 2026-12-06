@@ -1,10 +1,10 @@
 # B5 executable artwork and relay kit
 
-Normal `init` copies [the implementation](../scripts/b5-art-kit.cjs) into `scene/runtime/b5-art-kit.cjs`. Import that project-local file from the stage. This is production code, not another approval or review stage. The neutral starter imports it but leaves the current story unauthored.
+Normal `init` copies the implementation into `scene/runtime/b5-art-kit.cjs`. Import that project-local file from the stage. This is production code, not another approval or review stage. The neutral starter imports it but leaves the current story unauthored.
 
 ## Choose recognizable whole drawings
 
-The phone, cup, large eye pair and hand retain the contours in the [approved relay source](../examples/b5-mei-event-relay/stage.cjs). The normal figure uses the same head/trunk/limb proportions. Reusable seated/reading poses, whole cartoon dog states, coupled lap and paw/forearm illustrations cover recurring contact situations. Newly supplied poses are implementation resources; their presence does not claim user approval of a new film.
+The phone, cup, large eye pair and hand retain the contours in the approved relay source. The normal figure uses the same head/trunk/limb proportions. Reusable seated/reading poses, whole cartoon dog states, coupled lap and paw/forearm illustrations cover recurring contact situations. Newly supplied poses are implementation resources; their presence does not claim user approval of a new film.
 
 Use a whole drawing when it communicates the action. A dog may shoot in as a complete silhouette, rotate, compress briefly at landing and recover. A large eye pair or paw can take over as its own graphic event. Cartoon explanation does not require animal joint simulation. Maintain the subject's recognizable silhouette and any relationship the words need. Add a story-specific element if none fits; do not force the library's nouns into every script.
 

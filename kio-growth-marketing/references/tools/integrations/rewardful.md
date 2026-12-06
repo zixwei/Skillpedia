@@ -8,7 +8,7 @@ Affiliate and referral tracking for Stripe-based SaaS businesses.
 |-------------|-----------|-------|
 | API | ✓ | REST API for affiliates, referrals, commissions |
 | MCP | - | Not available |
-| CLI | ✓ | [rewardful.js](../../../scripts/clis/rewardful.js) |
+| CLI | ✓ | rewardful.js |
 | SDK | - | API-only, JavaScript snippet for tracking |
 
 ## Authentication

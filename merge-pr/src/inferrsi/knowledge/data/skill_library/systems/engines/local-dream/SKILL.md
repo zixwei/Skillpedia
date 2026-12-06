@@ -137,7 +137,7 @@ compatibility certification or a managed DisCo import.
 | CPU/MNN versus QNN versus Anima versus dynamically loaded DiT; SSE disconnect or upscaler contention | [Native dispatch, cancellation and cache](references/native-contracts.md) |
 | Missing engine/entry point/ABI/skel, QNN runtime mixing, APK versus DSP packaging | [Packaging and native prerequisites](references/packaging-and-abi.md) |
 | Same prompt gives suspicious reuse after export/model/textual-inversion changes | [Cache identity and caller guards](references/native-contracts.md); shape/header acceptance is not model-revision invalidation |
-| Only declarations are available | [Offline declaration screen](scripts/screen_declarations.py), whose explicit non-native limits are below |
+| Only declarations are available | Offline declaration screen, whose explicit non-native limits are below |
 
 ## Establish identities before suggesting a change
 

@@ -8,7 +8,7 @@ Webinar platform for hosting live, automated, and on-demand webinars with built-
 |-------------|-----------|-------|
 | API | ✓ | Events, Registration, Participants, Sessions |
 | MCP | - | Not available |
-| CLI | ✓ | [demio.js](../../../scripts/clis/demio.js) |
+| CLI | ✓ | demio.js |
 | SDK | ✓ | PHP (official), Ruby (community) |
 
 ## Authentication

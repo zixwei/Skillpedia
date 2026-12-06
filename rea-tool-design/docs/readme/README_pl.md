@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="../assets/rea-logo.png" alt="Logo REA: Reverse Engineer Anything" width="200">
 
 # REA: Reverse Engineer Anything
 
@@ -20,7 +19,6 @@ wyjaśnić, jak działa dana funkcja, pokazać dowody i stworzyć jej wersję dl
 
 <br />
 
-<img src="../assets/readme/hero.jpg" alt="Twój agent programistyczny pyta REA, co robi /usr/bin/true. REA otwiera program w Hopperze, znajduje punkt wejścia pod adresem 0x100000368 i pokazuje dwie instrukcje: mov w0, #0x0 oraz ret. Program zgłasza powodzenie i kończy działanie." width="1000" />
 
 <sub>REA otwiera prawdziwy program w Hopperze na prośbę agenta. Odpowiedź zawiera instrukcje, na których się opiera.</sub>
 
@@ -82,28 +80,24 @@ wyniku.
 
 ### Gra z dinozaurem: zmień szybkość gry
 
-<a href="https://rea.tools/pl/examples/dino-lab/"><img src="../assets/readme/dino.jpg" alt="Odtworzona gra z dinozaurem w trakcie skoku, z suwakiem szybkości, obok odpowiedzi agenta: szybkość zaczyna się od 6 i rośnie o 0,001 przy każdej aktualizacji, dopóki jest poniżej 13." width="800" /></a>
 
 Znajdź regułę, która przyspiesza grę, a potem odtwórz ją z suwakiem szybkości.
 [Zagraj w odtworzoną grę](https://rea.tools/pl/examples/dino-lab/)
 
 ### Notion: prześledź kopiowanie od strony do schowka
 
-<a href="https://rea.tools/pl/showcase/notion/"><img src="../assets/readme/notion.jpg" alt="Droga akcji kopiowania w Notion: od strony przez preload i proces główny aż do schowka Electron, połączona kanałem notion:clipboard:write." width="800" /></a>
 
 Prześledź krok po kroku, jak aplikacja Notion na komputer kopiuje tekst i HTML,
 z kodem na każdym etapie. [Przeczytaj studium przypadku](https://rea.tools/pl/showcase/notion/)
 
 ### Aegis: odtwórz kody logowania aplikacji na Androida
 
-<a href="https://rea.tools/pl/showcase/aegis/"><img src="../assets/readme/aegis.jpg" alt="Demo, które zamienia godzinę na 30-sekundowy przedział i sześciocyfrowy kod, obok odpowiedzi agenta: aplikacja łączy numer przedziału z kluczem konta." width="800" /></a>
 
 Dowiedz się, jak uwierzytelniacz Aegis tworzy sześciocyfrowe kody logowania, a
 potem odtwórz te obliczenia z zegarem, który możesz przestawiać. [Przeczytaj studium przypadku](https://rea.tools/pl/showcase/aegis/)
 
 ### DX-Ball: odtwórz panoramowanie dźwięku w grze
 
-<a href="https://rea.tools/pl/showcase/dx-ball/"><img src="../assets/readme/dx-ball.jpg" alt="Obliczanie panoramy dźwięku w DX-Ball: od funkcji pod adresem 0x00406400 do utrzymywanego kodu C sprawdzonego na 3 205 przypadkach z oryginału." width="800" /></a>
 
 Odtwórz, jak pozycja cegiełki decyduje o tym, z której strony słychać
 uderzenie, i porównaj odtworzony kod C z oryginałem w 3 205 przypadkach.
@@ -112,7 +106,6 @@ uderzenie, i porównaj odtworzony kod C z oryginałem w 3 205 przypadkach.
 
 ### CTF: rozwiąż program sprawdzający flagę
 
-<a href="https://rea.tools/pl/showcase/ctf/"><img src="../assets/readme/ctf.jpg" alt="Jedna z masek programu sprawdzającego flagę, wybierająca pojedynczą pozycję, obok odpowiedzi agenta: 26 masek daje 26 równań, a ich rozwiązanie daje flagę." width="800" /></a>
 
 Znajdź warunki w zadaniu masked squares z DownUnderCTF, zamień je na równania
 i potwierdź flagę w oryginalnym programie.
@@ -120,7 +113,6 @@ i potwierdź flagę w oryginalnym programie.
 
 ### TH04: odtwórz pierścienie pocisków w grze na DOS
 
-<a href="https://rea.tools/pl/showcase/th04/"><img src="../assets/readme/th04.jpg" alt="Dwa pierścienie po 16 pocisków, jeden stały i jeden wycelowany w gracza, rozstawione co 16 jednostek kąta." width="800" /></a>
 
 Dowiedz się, jak gra na PC-98 rozmieszcza pierścień pocisków i celuje nim w
 gracza. [Przeczytaj studium przypadku](https://rea.tools/pl/showcase/th04/) ·
@@ -214,7 +206,6 @@ Dziękujemy wszystkim, którzy używają REA, zgłaszają błędy, testują komp
 przesyłają poprawki.
 
 <a href="https://rea.tools/pl/contributors/">
-  <img src="../../website/public/contributors/avatars.png" alt="Współtwórcy REA" />
 </a>
 
 <a href="https://www.star-history.com/?repos=morluto%2Frea&amp;type=date">
@@ -240,7 +231,7 @@ masz prawo badać.
 
 ## Licencja
 
-[MIT](../../LICENSE)
+MIT
 
 Kod napisany przez twórców REA jest objęty licencją MIT. Materiały stron
 trzecich zachowują własne licencje i informacje o prawach autorskich; zobacz

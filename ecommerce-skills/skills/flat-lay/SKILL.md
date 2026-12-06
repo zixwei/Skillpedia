@@ -15,7 +15,6 @@ description: 服装平铺图一键上身试穿。服装平铺图 + 姿势参考�
 
 | 输入：服装平铺图 | 输入：参考图 |
 | --- | --- |
-| <img src="../../docs/flat-lay/garment-flatlay.jpg" width="300"> | <img src="../../docs/flat-lay/pose-reference.jpg" width="300"> |
 | `garment-flatlay.jpg` — 军绿色麻花针织圆领毛衣，800×800 | `pose-reference.jpg` — 男青年正面站姿、浅灰墙棚拍，768×1024 |
 
 实际执行的命令：
@@ -30,7 +29,6 @@ dlazy gpt-image-2 \
 
 **输出**
 
-<img src="../../docs/flat-lay/example-output.jpg" width="320">
 
 `example-output.jpg` — 1024×1536，60 credits，约 60s。
 

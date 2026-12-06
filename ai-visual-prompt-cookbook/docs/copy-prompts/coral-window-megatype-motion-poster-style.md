@@ -1,6 +1,5 @@
 # Coral Window Megatype Motion Poster
 
-![Coral Window Megatype Motion Poster preview](../../styles/coral-window-megatype-motion-poster-style/preview-16x9.jpg)
 
 A tactile editorial motion-poster system built from a coral-red paper field, one cool pale-blue photographic window, colossal black condensed typography that crosses the image boundary, a single isolated action subject, sparse micro-editorial labels, and a bold geometric direction symbol.
 

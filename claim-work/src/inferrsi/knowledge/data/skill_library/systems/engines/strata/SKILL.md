@@ -30,4 +30,4 @@ Separate fixed model semantics from runtime parameters, replaceable algorithms a
 3. Verify numerical and state correctness before ranking performance. Report static, CPU-only and GPU-native evidence separately.
 4. Compare identical experiment conditions, retain raw logs and counterexamples, and report uncertainty and remaining backend gaps.
 
-For measured trial summaries, use the bundled [CSV contract](references/trial-format.md) and [summarizer](scripts/summarize_trials.py). The helper filters supplied validity/quality labels and computes descriptive medians; it does not establish those labels or statistical significance.
+For measured trial summaries, use the bundled [CSV contract](references/trial-format.md) and summarizer. The helper filters supplied validity/quality labels and computes descriptive medians; it does not establish those labels or statistical significance.

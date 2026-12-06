@@ -205,7 +205,7 @@ and unresolved claims. Empirical validation is **not_run**.
 
 Read [source qualification and coverage](references/sources.md) first when using
 KernelWiki material: its SM90 tags do not establish Hopper compatibility. The
-[inventory](references/source-inventory.json) accounts for every synthesis page
+inventory accounts for every synthesis page
 and every source-page header advertising SM90 at the pinned snapshot. Read the
 [retained notices](references/notices.md) before reusing source material.
 

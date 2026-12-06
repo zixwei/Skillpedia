@@ -47,7 +47,7 @@ The seven primaries and the compatibility router declare the task-entry discover
 The [legacy router](../src/inferrsi/knowledge/data/skill_library/tasks/inference-task-router/SKILL.md)
 still supports explicit reads of historical route resources. Default Find excludes these
 eight entries before computing IDF and ranks the technical evidence owners.
-Use [the migration manifest](skill-layout-migration.csv) to resolve raw paths.
+Use the migration manifest to resolve raw paths.
 Retained material can be replayed from its saved bytes or matching source
 snapshot. A digest-only reference requires its original package, checkout or
 retained store revision. Never resolve an old digest to the new bundle.

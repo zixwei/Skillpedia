@@ -8,7 +8,7 @@ Agent-friendly SEO data API for backlinks, domain authority, tech stack, and on-
 |-------------|-----------|-------|
 | API | ✓ | REST API at `api.rankparse.com` |
 | MCP | ✓ | Hosted MCP server for agent use |
-| CLI | [✓](../../../scripts/clis/rankparse.js) | Node CLI wrapper |
+| CLI | ✓ | Node CLI wrapper |
 | SDK | - | API-only (SDKs in progress) |
 
 ## Authentication

@@ -8,7 +8,7 @@ AI-powered web search API built for LLMs and agents. Returns high-quality search
 |-------------|-----------|-------|
 | API | ✓ | Search, Find Similar, Contents |
 | MCP | ✓ | Official hosted server at `https://mcp.exa.ai/mcp`; works anonymously with rate limits, OAuth or API key for higher limits ([docs](https://exa.ai/docs/get-started/exa-mcp)) |
-| CLI | ✓ | [exa.js](../../../scripts/clis/exa.js) |
+| CLI | ✓ | exa.js |
 | SDK | ✓ | `exa-py` (Python), `exa-js` (TypeScript) |
 
 ## Authentication

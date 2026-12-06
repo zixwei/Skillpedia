@@ -1,6 +1,5 @@
 # Rough Marker Monster Poster Style
 
-![Rough Marker Monster Poster Style preview](../../styles/rough-marker-monster-poster-style/preview-16x9.jpg)
 
 A naive children's poster system built from thick black marker outlines, rough crayon-pastel color fills, cream paper grain, oversized goofy creature forms, and chunky hand-lettered black text.
 

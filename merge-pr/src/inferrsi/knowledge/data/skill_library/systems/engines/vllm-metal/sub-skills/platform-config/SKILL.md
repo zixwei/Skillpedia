@@ -24,7 +24,7 @@ text/multimodal/backend path. Source-derived candidate; not a runnable engine.
    An explicit runner override is not silently repaired; MLX implements the V1
    runner while MPS defaults to the upstream V2/hardware-agnostic route.
 3. Before changing host software, use the offline
-   [selected-knob checker](scripts/check_environment_plan.py) with an explicit
+   selected-knob checker with an explicit
    JSON plan. It reads no ambient environment and has no optional dependencies.
    It checks syntax only, not cross-feature compatibility or platform health.
 4. Follow the [configuration reference](references/configuration.md) to separate

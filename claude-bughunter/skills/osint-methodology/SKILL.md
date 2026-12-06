@@ -794,7 +794,7 @@ For every alive webapp, scrape its JS — it's where modern frontends leak.
 
 ### 13.1 Script discovery
 
-- Parse HTML for `<script src="...">` and `<link rel="modulepreload" href="...">`.
+- Parse HTML for `<script>` and `<link rel="modulepreload">`.
 - Probe a guess-path list (companion skill §16.9) for common bundlers.
 
 ### 13.2 Sourcemap detection (HIGH info disclosure)

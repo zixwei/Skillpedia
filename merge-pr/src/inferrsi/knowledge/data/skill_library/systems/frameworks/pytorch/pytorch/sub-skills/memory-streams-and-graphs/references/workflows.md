@@ -68,7 +68,7 @@ some event queries are illegal while capturing.
    until the transfer completes. Avoid returning device tensors from loader
    workers. Use the host-memory owner for residency/NUMA pressure decisions.
 
-The bundled [CUDA lifetime diagnostic](../scripts/cuda_lifetimes.py) has
+The bundled CUDA lifetime diagnostic has
 `--mode streams` and `--mode graph`. It exits with a backend-block status when
 CUDA is absent; it never silently changes to CPU. Execute only in a selected
 CUDA environment. It allocates tiny tensors, not a model or benchmark dataset.
@@ -102,7 +102,7 @@ stream and graph contracts; do not transplant CUDA-specific lifetime code by
 renaming the device. Their source inventory is breadth, not native verification.
 
 
-Source support at the pinned revision (exact inspected spans and byte digests are in the root [readset](../../../references/source-readset.json)):
+Source support at the pinned revision (exact inspected spans and byte digests are in the root readset):
 
 - [`docs/source/notes/cuda.md`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/docs/source/notes/cuda.md)
 - [`c10/cuda/CUDACachingAllocator.cpp`](https://github.com/pytorch/pytorch/blob/9a90a4fefcaafa63ac984621963a6fcc66aee68c/c10/cuda/CUDACachingAllocator.cpp)

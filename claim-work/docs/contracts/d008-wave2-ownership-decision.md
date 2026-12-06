@@ -15,7 +15,7 @@ Architecture adoption is **not** reviewer `APPROVE`, implementation acceptance, 
 **Adopted:** `collect_samples` belongs to **Benchmark sampling**. Benchmark owns sampling order, timing records and artifact hashes. Request transport remains the caller-injected `request(item, path)` callback; it does not become a Harness or model dependency of Benchmark.
 
 Issue #414 explicitly assigns this sampling to Benchmark. The implementation is `benchmark/sampling.py`. The current
-[legacy-run tests](../../tests/apps/test_legacy_run_split.py) pin artifact
+legacy-run tests pin artifact
 hasher equivalence in `test_sampling_sha256_matches_the_apps_hasher`. Retaining existing protocol output does not confer ownership of UI presentation or of a caller-owned record's lifecycle.
 
 ## Snapshot port
@@ -23,7 +23,7 @@ hasher equivalence in `test_sampling_sha256_matches_the_apps_hasher`. Retaining 
 **Adopted:** **Harness** owns the required keyword-only `snapshot(repo, exclude) -> dict` port contract; **Apps legacy** owns the binding; **infra/targets** owns the Git identity implementation. Harness has **no concrete default** for this port and does not hold a copy of the target implementation.
 
 The Git identity implementation now lives in
-[Apps host targets](../../src/inferrsi/apps/host/targets/git.py). Issue #414
+Apps host targets. Issue #414
 assigns execution facts to H and composition to Apps. Harness depends on the
 injected port. Existing compatibility disclosure for out-of-tree direct H
 callers remains applicable.

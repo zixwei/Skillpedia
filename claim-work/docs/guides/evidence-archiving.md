@@ -30,10 +30,10 @@ local artifact path. Do not copy URL/hash/bytes/owner into inventory entries.
 The offline inventory rejects such duplicate `external_assets` metadata.
 
 New documents use **schema_version 2**, illustrated by
-[artifacts.example.json](../../evidence/_template/results/artifacts.example.json).
+artifacts.example.json.
 Replace placeholders with measured values, including integer byte/file counts.
 The executable format contract is `normalize_manifest` in
-[tools/evidence_archives.py](../../tools/evidence_archives.py).
+tools/evidence_archives.py.
 
 | Field | Contract |
 | --- | --- |

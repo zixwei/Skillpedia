@@ -1,6 +1,5 @@
 # Electric Blue Silhouette Product Launch Style
 
-![Electric Blue Silhouette Product Launch Style preview](../../styles/electric-blue-silhouette-product-launch-style/preview-16x9.jpg)
 
 A sparse premium consumer-tech launch poster style built from black negative space, a centered product silhouette, electric-blue rim lighting, a glowing horizontal platform, soft reflection, giant cropped blue background typography, and clean white announcement copy.
 

@@ -1,6 +1,5 @@
 # Cyan Grain Macro Megatype Poster
 
-![Cyan Grain Macro Megatype Poster preview](../../styles/cyan-grain-macro-megatype-poster-style/preview-16x9.jpg)
 
 A sparse experimental editorial poster system built from one radically enlarged macro photograph, a saturated cyan field, monumental white geometric letterforms that interlock with the subject, wide white margins, compact technical metadata, and tactile analog print grain.
 

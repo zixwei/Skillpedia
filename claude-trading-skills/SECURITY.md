@@ -32,7 +32,7 @@ copied skill packages have no separate maintained security-fix branch commitment
 update and revalidate before use. No GitHub Releases were listed at the above
 check; do not infer a maintained version line from that observation.
 
-The canonical [Python support configuration](config/python-support.json) defines
+The canonical Python support configuration defines
 root development/CI as Python `>=3.11.5,<3.14` and standalone skill compatibility
 with a Python 3.9 minimum. Compatibility is not a promise
 of upstream security maintenance for every Python version. Choose a runtime still

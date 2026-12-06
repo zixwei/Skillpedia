@@ -1,6 +1,5 @@
 # Color Pop Interlocked Marker Type
 
-![Color Pop Interlocked Marker Type preview](../../styles/color-pop-interlocked-marker-type/preview-16x9.jpg)
 
 Dense playful hand-drawn megatype: irregular interlocking colored letters, bold black contours, sparse doodles and neutral paper.
 

@@ -15,7 +15,7 @@
 
 ## 可追溯信息
 
-脱敏机器摘要：[live-verification.json](live-verification.json)。其中包含具体来源、依赖版本、检查时间、字节数和完整产物 SHA-256。`human_verified: false` 表示没有把 Agent 抽查冒充为人工验收。
+脱敏机器摘要：live-verification.json。其中包含具体来源、依赖版本、检查时间、字节数和完整产物 SHA-256。`human_verified: false` 表示没有把 Agent 抽查冒充为人工验收。
 
 - X Markdown SHA-256：`a05795d060200d27d2bc1158f0363b787b2dab90e2885db0e1f2500ea2fc12ae`
 - YouTube Markdown SHA-256：`bd4baa22c51aff3037cd421a0792d7b5ca7232228ae88df86a6a7ce1d7802546`

@@ -163,7 +163,7 @@ distributed backend qualification must use the actual target stack.
 Start by identifying source commit or distribution version, wheel backend tag,
 Python/OS, device and driver/runtime, workload shapes/dtypes/layouts, grad mode,
 state/seed and the smallest failing example. Run the bundled
-[environment inspector](scripts/inspect_environment.py) in the chosen environment:
+environment inspector in the chosen environment:
 
 ```bash
 python <SKILL_DIR>/scripts/inspect_environment.py
@@ -184,7 +184,7 @@ represents the same semantics; preserve a missing device check separately.
 Cross-cutting failures are in [troubleshooting](references/troubleshooting.md).
 [Repository coverage](references/source-directory-coverage.md) explicitly maps
 all top-level source directories and public module families to their owners or
-exclusions. [Readset](references/source-readset.json) distinguishes exact inspected
+exclusions. Readset distinguishes exact inspected
 spans from tree inventory. [Script disposition](references/source-script-map.md)
 explains bundled helpers and excluded source tooling.
 

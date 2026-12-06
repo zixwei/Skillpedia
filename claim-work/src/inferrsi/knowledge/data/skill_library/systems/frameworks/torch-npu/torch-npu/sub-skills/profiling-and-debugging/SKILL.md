@@ -60,7 +60,7 @@ one source-grounded hypothesis.
 2. Select CPU/NPU activities and minimal trace options.
 3. Advance the schedule with `prof.step()` and verify actual artifacts.
 4. For memory timelines include the required shape/memory/stack-or-module options.
-5. Use [the bundled profile case](../../scripts/runtime_smoke.py) with
+5. Use the bundled profile case with
    `--case profile --run --output <NEW_TRACE_DIRECTORY>` on a qualified host.
 
 For async error location use a fresh bounded run with the documented launch

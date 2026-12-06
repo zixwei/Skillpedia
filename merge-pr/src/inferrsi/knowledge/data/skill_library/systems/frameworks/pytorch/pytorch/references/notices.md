@@ -6,7 +6,7 @@ subskills rather than replacing it with an inferred SPDX identifier.
 
 The upstream project metadata describes its main license as BSD-3-Clause and
 declares a compound distribution expression for bundled components. Read the
-retained [upstream LICENSE](../LICENSE) and [NOTICE](upstream-NOTICE) before
+retained upstream LICENSE and NOTICE before
 redistribution. Submodule/vendor licenses remain their owners' responsibility;
 their unpopulated implementations are not copied into this graph. License
 resolution is provenance, not a legal conclusion or verification result.

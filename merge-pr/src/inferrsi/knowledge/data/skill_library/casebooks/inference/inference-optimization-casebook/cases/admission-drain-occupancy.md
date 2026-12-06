@@ -2,7 +2,7 @@
 
 Campaign INCONCLUSIVE. This extraction adds no performance validation. Kind,
 origin, state and source identities belong to the
-[typed source and scope record](admission-drain-occupancy.json).
+typed source and scope record.
 
 ## Observation
 
@@ -47,7 +47,7 @@ plan; another engine or device needs its own evidence.
 - [Original diagnostic section at the inspected repository snapshot](https://github.com/InferMatrixLab/InferRSI/blob/c13027983b853fee3700de6aabde52b72e61885a/evidence/drama3-b300-scale150/results/diagnostic-lessons.md#continuous-admission-profile-and-mixed-backbone-2026-10-16).
 - [Frozen plan](https://github.com/InferMatrixLab/InferRSI/blob/c13027983b853fee3700de6aabde52b72e61885a/evidence/drama3-b300-scale150/plan/plan.json).
 - Original artifact identity, recorded raw trace and request metadata SHA256:
-  the [typed source and scope record](admission-drain-occupancy.json).
+  the typed source and scope record.
   Raw bytes were not independently retrieved or rehashed for this extraction.
 
 The local frozen evidence remains untouched. Observation is carried from its
