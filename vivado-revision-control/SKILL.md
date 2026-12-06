@@ -403,4 +403,4 @@ Relevant Vivado User Guides:
 ## References
 
 - [helper-procedures/REFERENCE.md](helper-procedures/REFERENCE.md) — Full API reference for all Tcl procedures
-- [helper-procedures/helper_scripts.tcl](helper-procedures/helper_scripts.tcl) — The Tcl implementation (single source of truth)
+- helper-procedures/helper_scripts.tcl — The Tcl implementation (single source of truth)

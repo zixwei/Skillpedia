@@ -145,7 +145,7 @@ For each of the rule ids found in the methodology report:
 
 List of supported IDs are [./references/SUPPORTED_IDS.md](./references/SUPPORTED_IDS.md)
 General guildelines [./references/GENERAL_GUIDELINES.md](./references/GENERAL_GUIDELINES.md)
-Reference docs are in [./references/<ID>.md](./references/<ID>.md)
+Reference docs are in ./references/<ID>.md
 
 # Example: Find support level for TIMING-16 (supported) and TIMING-99 (not supported)
 ```sh

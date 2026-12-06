@@ -16,7 +16,7 @@ Supply the observed identities as the second JSON input:
 ["active-a", "template"]
 ```
 
-Run [compare-discovery.mjs](../scripts/compare-discovery.mjs) as described in the skill. It returns exit code 1 with:
+Run compare-discovery.mjs as described in the skill. It returns exit code 1 with:
 
 ```json
 {

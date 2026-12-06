@@ -121,7 +121,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/vpe-advisor/scripts/eng_team
 ## Related
 
 - Agent: [`cs-vpe-advisor`](references/cs-vpe-advisor.md)
-- Skill: [`vpe-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/vpe-advisor/SKILL.md)
+- Skill: `vpe-advisor`
 - Adjacent: `../../../engineering/slo-architect/`, `../../../engineering/feature-flags-architect/`, `../../../engineering/chaos-engineering/`
 
 ---

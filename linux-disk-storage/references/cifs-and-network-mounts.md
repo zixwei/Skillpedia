@@ -35,7 +35,7 @@ files, fstab format, and autofs maps are **identical** on both families.
 In `sk-*` scripts use the `common.sh` package primitives
 (`pkg_install`, `pkg_is_installed`) rather than hardcoding apt/dnf, so
 the same helper installs `cifs-utils` on either family. See
-[`linux-bash-scripting`](../../../10-automation-and-scripting/linux-bash-scripting/SKILL.md).
+`linux-bash-scripting`.
 
 ## Table of contents
 
@@ -367,7 +367,7 @@ sudo restorecon -Rv /sambashare
 Full Samba server hardening, per-user/per-group ACLs, and integration
 with a web/file-sharing stack are out of scope here — treat this section
 as a pointer. For the broader web/services stack on these hosts see
-[`linux-webstack`](../../../04-web-and-mail-services/linux-webstack/SKILL.md).
+`linux-webstack`.
 
 ---
 

@@ -3,7 +3,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/sonlovinbot/Muse-animated-short-film?style=social)](https://github.com/sonlovinbot/Muse-animated-short-film/stargazers)
 &nbsp;🌐 **Trang giới thiệu: https://app.danghuuson.com/Muse-animated-short-film/**
 
-![The Last Lantern — phim mẫu làm bằng skill này](docs/assets/poster.jpg)
 
 **Tác giả:** Đặng Hữu Sơn ([sonlovinbot](https://github.com/sonlovinbot)) — CEO & Co-Founder LovinBot AI
 
@@ -16,7 +15,7 @@ Skill dựng phim hoạt hình ngắn **từ đầu đến cuối trên Muse AI*
 
 ## 🎥 Video giới thiệu
 
-[![Video giới thiệu Muse AI](docs/assets/video-thumbnail.jpg)](https://youtu.be/kysOeBo5Qtw)
+[](https://youtu.be/kysOeBo5Qtw)
 
 Muse AI — tạo ảnh, video, audio — có cảnh từ phim mẫu "The Last Lantern". Xem trên YouTube: https://youtu.be/kysOeBo5Qtw
 
@@ -45,11 +44,11 @@ Bộ file thật của dự án — mở ra là thấy mỗi giai đoạn trông
 
 | Milo | Lyra | Ember |
 |---|---|---|
-| ![Milo](docs/assets/characters/milo-sheet.jpg) | ![Lyra](docs/assets/characters/lyra-sheet.jpg) | ![Ember](docs/assets/characters/ember-sheet.jpg) |
+|  |  |  |
 
 | K1 · mở đầu | K2 | K3 | K7 |
 |---|---|---|---|
-| ![K1](docs/assets/keyframes/k1-city-dusk.jpg) | ![K2](docs/assets/keyframes/k2-spark-falls.jpg) | ![K3](docs/assets/keyframes/k3-ember-sneeze.jpg) | ![K7](docs/assets/keyframes/k7-door-light.jpg) |
+|  |  |  |  |
 
 | File | Nội dung |
 |---|---|
@@ -94,4 +93,4 @@ Nếu skill giúp bạn làm được bộ phim đầu tiên, hãy **[star repo]
 
 ## Giấy phép
 
-MIT — dùng tự do, ghi credit tác giả khi chia sẻ lại. Xem [LICENSE](LICENSE).
+MIT — dùng tự do, ghi credit tác giả khi chia sẻ lại. Xem LICENSE.

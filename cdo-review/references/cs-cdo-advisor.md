@@ -143,18 +143,18 @@ echo "Kill criteria + checkpoint dates in each output."
 
 ## Related Agents
 
-- [cs-cto-advisor](../../agents/c-level/cs-cto-advisor.md) — architecture capacity
-- [cs-ciso-advisor](cs-ciso-advisor.md) — data security, threat modeling for productized data
-- [cs-cpo-advisor](cs-cpo-advisor.md) — product strategy (when data becomes product)
-- [cs-general-counsel-advisor](cs-general-counsel-advisor.md) — contractual constraints, DPA, training-rights
-- [cs-cfo-advisor](cs-cfo-advisor.md) — build-vs-buy TCO, M&A valuation math
-- [cs-chro-advisor](cs-chro-advisor.md) — data team hiring, leveling, comp
+- cs-cto-advisor — architecture capacity
+- cs-ciso-advisor — data security, threat modeling for productized data
+- cs-cpo-advisor — product strategy (when data becomes product)
+- cs-general-counsel-advisor — contractual constraints, DPA, training-rights
+- cs-cfo-advisor — build-vs-buy TCO, M&A valuation math
+- cs-chro-advisor — data team hiring, leveling, comp
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md)
-- Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
-- Sibling command: [`/c-level-agents:cdo-review`](../skills/cdo-review/SKILL.md)
+- Skill: ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md
+- Voice spec: ../references/persona-voices.md
+- Sibling command: `/c-level-agents:cdo-review`
 
 ---
 

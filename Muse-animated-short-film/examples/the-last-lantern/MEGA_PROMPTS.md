@@ -2,7 +2,7 @@
 
 Copy-paste prompts for image-to-video generation (first frame → last frame). Attach refs **in the listed order**.
 
-> Đây là file `MEGA_PROMPTS.md` thật của dự án mẫu (Giai đoạn 4 trong `SKILL.md`). Đường dẫn `workspace/…` là đường dẫn trong workspace Muse AI khi làm phim; một số ảnh tương ứng có trong repo: [character sheets](../../docs/assets/characters/) · [keyframes K1, K2, K3, K7](../../docs/assets/keyframes/).
+> Đây là file `MEGA_PROMPTS.md` thật của dự án mẫu (Giai đoạn 4 trong `SKILL.md`). Đường dẫn `workspace/…` là đường dẫn trong workspace Muse AI khi làm phim; một số ảnh tương ứng có trong repo: character sheets · keyframes K1, K2, K3, K7.
 
 ## Global locks (prepend to every prompt)
 
@@ -14,16 +14,16 @@ Copy-paste prompts for image-to-video generation (first frame → last frame). A
 
 | Ref | Path (Muse workspace) | Trong repo |
 |---|---|---|
-| MILO_SHEET | `workspace/last-lantern/character_sheets/media-generation-milo-sheet-16x9-0-8a4016e3-aa9a-4bbd-90dd-e0a89e45dac6.webp` | [milo-sheet.jpg](../../docs/assets/characters/milo-sheet.jpg) |
-| LYRA_SHEET | `workspace/last-lantern/character_sheets/media-generation-lyra-sheet-16x9-0-8c6526dc-f849-44ba-aee6-1f85357c0d33.webp` | [lyra-sheet.jpg](../../docs/assets/characters/lyra-sheet.jpg) |
-| EMBER_SHEET | `workspace/last-lantern/character_sheets/media-generation-ember-sheet-16x9-0-b5dd3bb4-5bf1-45da-bedd-963ea0208899.webp` | [ember-sheet.jpg](../../docs/assets/characters/ember-sheet.jpg) |
-| K1 | `workspace/last-lantern/keyframes/media-generation-k1-city-dusk-0-ffa273a7-6b90-4ae8-a5e5-627c79067e8b.webp` | [k1-city-dusk.jpg](../../docs/assets/keyframes/k1-city-dusk.jpg) |
-| K2 | `workspace/last-lantern/keyframes/media-generation-k2-spark-falls-0-ea899593-0175-483f-9c28-7a78aadca775.webp` | [k2-spark-falls.jpg](../../docs/assets/keyframes/k2-spark-falls.jpg) |
-| K3 | `workspace/last-lantern/keyframes/media-generation-k3-ember-sneeze-0-ada7f24f-7b89-4b62-8b04-446d01ee2f80.webp` | [k3-ember-sneeze.jpg](../../docs/assets/keyframes/k3-ember-sneeze.jpg) |
+| MILO_SHEET | `workspace/last-lantern/character_sheets/media-generation-milo-sheet-16x9-0-8a4016e3-aa9a-4bbd-90dd-e0a89e45dac6.webp` | milo-sheet.jpg |
+| LYRA_SHEET | `workspace/last-lantern/character_sheets/media-generation-lyra-sheet-16x9-0-8c6526dc-f849-44ba-aee6-1f85357c0d33.webp` | lyra-sheet.jpg |
+| EMBER_SHEET | `workspace/last-lantern/character_sheets/media-generation-ember-sheet-16x9-0-b5dd3bb4-5bf1-45da-bedd-963ea0208899.webp` | ember-sheet.jpg |
+| K1 | `workspace/last-lantern/keyframes/media-generation-k1-city-dusk-0-ffa273a7-6b90-4ae8-a5e5-627c79067e8b.webp` | k1-city-dusk.jpg |
+| K2 | `workspace/last-lantern/keyframes/media-generation-k2-spark-falls-0-ea899593-0175-483f-9c28-7a78aadca775.webp` | k2-spark-falls.jpg |
+| K3 | `workspace/last-lantern/keyframes/media-generation-k3-ember-sneeze-0-ada7f24f-7b89-4b62-8b04-446d01ee2f80.webp` | k3-ember-sneeze.jpg |
 | K4 | `workspace/last-lantern/keyframes/media-generation-k4-hill-run-0-5c89a674-3701-425a-be5f-0c27169890dc.webp` | — |
 | K5 | `workspace/last-lantern/keyframes/media-generation-k5-pinky-promise-0-e0980840-9698-49c5-8161-4e7290d4f742.webp` | — |
 | K6 | `workspace/last-lantern/keyframes/media-generation-k6-jacket-dark-0-95789e8a-2732-482f-9305-2da7a25a7724.webp` | — |
-| K7 | `workspace/last-lantern/keyframes/media-generation-k7-door-light-0-3f68c1f1-34bd-4ac7-baf4-87c513e3bdb5.webp` | [k7-door-light.jpg](../../docs/assets/keyframes/k7-door-light.jpg) |
+| K7 | `workspace/last-lantern/keyframes/media-generation-k7-door-light-0-3f68c1f1-34bd-4ac7-baf4-87c513e3bdb5.webp` | k7-door-light.jpg |
 | K8 | `workspace/last-lantern/keyframes/media-generation-k8-lantern-rises-0-f546f024-d7d2-4473-bf98-674c74eb292c.webp` | — |
 | K9 | `workspace/last-lantern/keyframes/media-generation-k9-dawn-finale-0-4cfc339b-50c8-4ed0-8c54-f66b60696e45.webp` | — |
 

@@ -113,6 +113,6 @@ python3 "$OIL_MOTION/scripts/motion_pipeline.py" atlas frames/final \
 
 ## 4. 网页实现
 
-从 [assets/interactive-motion.ts](../assets/interactive-motion.ts) 的对应控制器开始，
+从 assets/interactive-motion.ts 的对应控制器开始，
 映射、阻尼、预加载和降级按 [runtime.md](runtime.md) 执行，验收和故障定位按
 [qa.md](qa.md) 执行。出现闪帧时按“母版 → 帧 → 图集 → 映射 → 解码”的顺序定位。

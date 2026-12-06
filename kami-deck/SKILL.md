@@ -87,7 +87,7 @@ swipe, ESC for the overview grid. The aesthetic stays kami: parchment
 content slides, ink-blue cover and chapter slides, serif everywhere.
 
 > **Design system source of truth:**
-> [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md).
+> `design-systems/kami/DESIGN.md`.
 > Read it before shipping. Tokens, type rules, and forbidden colors
 > all live there. Slide-specific scale ratios (macro × 1.6,
 > letter-spacing × 0.6 vs. print) are documented in §3 "Hierarchy"
@@ -157,12 +157,12 @@ strokes are thinner.
 ### 3. Write `index.html`
 
 Output a single file with all CSS inline. Mirror the structure of
-[`example.html`](./example.html). Use only the tokens from
+`example.html`. Use only the tokens from
 `design-systems/kami/DESIGN.md`.
 
 The runtime script (keyboard / wheel / touch nav, dot indicator,
 progress bar, ESC overview) should match the model documented in
-[`open-design-landing-deck/scripts/compose.ts`](../open-design-landing-deck/scripts/compose.ts).
+`open-design-landing-deck/scripts/compose.ts`.
 Do **not** reuse the open-design-landing-deck CSS; the visual
 language is different.
 
@@ -199,7 +199,7 @@ language is different.
 ## See also
 
 - [`kami-landing`](../kami-landing/) — long-form one-pager sister skill.
-- [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md) — token spec.
+- `design-systems/kami/DESIGN.md` — token spec.
 - [`open-design-landing-deck`](../open-design-landing-deck/) — same
   horizontal swipe nav model, different visual language (Atelier Zero).
 - Upstream: [`tw93/kami`](https://github.com/tw93/kami) — original

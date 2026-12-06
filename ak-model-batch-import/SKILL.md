@@ -34,4 +34,4 @@ description: 将本地明日方舟模型批次导入 Playground：匹配干员�
 
 ## 许可与署名
 
-[许可范围](LICENSING.md) · [LICENSE](LICENSE) · [NOTICE](NOTICE) · [署名模板](CREDITS.md)。后续交付复制本包代码/模板时，保留适用许可与来源通知、第三方原声明，并注明修改；角色/图片/模型权利单独判断。独立生成结果的工具 credit 为自愿。
+[许可范围](LICENSING.md) · LICENSE · NOTICE · [署名模板](CREDITS.md)。后续交付复制本包代码/模板时，保留适用许可与来源通知、第三方原声明，并注明修改；角色/图片/模型权利单独判断。独立生成结果的工具 credit 为自愿。

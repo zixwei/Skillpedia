@@ -104,7 +104,7 @@ implementation or execution authorization.
   says nothing about SSD support in current Mooncake implementations.
 - Earlier extraction history positively lists `evaluate-kv-cache-transfer-gates`
   for remote prefix reuse, phase-pool transfer and projected decode-load
-  admission; see the [retained B integration notes](../../../../systems/engines/vllm/diagnose-vllm-admission-pressure/references/papers-20261015/INTEGRATION_NOTES.md).
+  admission; see the retained B integration notes.
   Its original synthesis/archive remains unavailable. This separate public-paper
   reference does not recover it; novelty against its unseen text is `UNKNOWN`.
 - The paper's historical capacity, transfer and GPU-time results are author

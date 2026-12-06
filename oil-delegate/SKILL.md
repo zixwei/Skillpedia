@@ -143,5 +143,5 @@ DELEGATE run --runner <原 runner> \
 ## 资源导航
 
 - [references/runners.md](references/runners.md)：只在首次配置、显式只读、排查特定 CLI 或维护适配器时阅读相关 Runner 小节；日常最高权限委托不需要读取。
-- [scripts/delegate.py](scripts/delegate.py)：扫描、配置、调用、解析与运行产物的确定性工具；使用 Skill 时不需要阅读源码。
-- [tests/test_delegate.py](tests/test_delegate.py)：九种 Runner 的回归测试；只在开发或整改时读取相关部分。
+- scripts/delegate.py：扫描、配置、调用、解析与运行产物的确定性工具；使用 Skill 时不需要阅读源码。
+- tests/test_delegate.py：九种 Runner 的回归测试；只在开发或整改时读取相关部分。

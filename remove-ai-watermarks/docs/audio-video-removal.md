@@ -567,7 +567,7 @@ generations; `LONG05` marked Perth confidence dropped from `0.988-0.999` to
 `0.056-0.130`, with exact `whisper-large-v3` transcript preservation).
 
 To prevent regressions across schemes, durations, and container muxes,
-[`scripts/media_removal_benchmark.py`](../scripts/media_removal_benchmark.py)
+`scripts/media_removal_benchmark.py`
 (Schema v2) synthesizes deterministic clean and watermarked fixtures including
 stereo 48 kHz polyphonic music (or reads an external JSONL manifest / scores
 out-of-process competitor outputs via `--external-outputs-dir`), executes the

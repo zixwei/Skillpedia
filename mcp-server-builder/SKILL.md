@@ -97,4 +97,4 @@ Full hardening guidance: [references/production-hardening-guide.md](references/p
 - [references/python-server-template.md](references/python-server-template.md)
 - [references/typescript-server-template.md](references/typescript-server-template.md)
 - [references/validation-checklist.md](references/validation-checklist.md)
-- [README.md](README.md)
+- README.md

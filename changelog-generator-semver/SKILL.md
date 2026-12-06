@@ -162,7 +162,7 @@ Prefer feature-flag disable over code rollback; database rollbacks only for non-
 - [references/changelog-formatting-guide.md](references/changelog-formatting-guide.md)
 - [references/monorepo-strategy.md](references/monorepo-strategy.md)
 - [references/hotfix-procedures.md](references/hotfix-procedures.md)
-- [README.md](README.md)
+- README.md
 
 ## Release Governance
 

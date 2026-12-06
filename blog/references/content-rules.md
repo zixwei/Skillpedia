@@ -305,7 +305,7 @@ Rules:
 
 ## Citation Format
 
-Inline: `[Number]% [claim] ([Source](url), [Year])`. Always name the source.
+Inline: `[Number]% [claim] (Source, [Year])`. Always name the source.
 Study: Name the paper, institution, and year. Quote: Use quotation marks with speaker name and date.
 
 ## Citation Tiers

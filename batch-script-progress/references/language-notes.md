@@ -9,7 +9,7 @@ Reuse an existing logger or reporting utility first. These notes describe standa
 - Handle ordinary item exceptions according to the existing policy. Keep `KeyboardInterrupt` and other control-flow exceptions out of a broad item-error catch.
 - Return the agreed code from `main` and use `raise SystemExit(main())` only at the executable entry point.
 
-The [Python probe](../examples/batch.py) uses the standard library and never accesses external data.
+The Python probe uses the standard library and never accesses external data.
 
 ## PowerShell
 
@@ -21,7 +21,7 @@ The [Python probe](../examples/batch.py) uses the standard library and never acc
 - Capture native `$LASTEXITCODE` immediately after the native command. On Windows PowerShell 5.1, do not assume a nonzero native exit is a catchable terminating exception.
 - Use `exit` only in a standalone entry point. A function/module should return its agreed result or raise its agreed error without terminating the host.
 
-The [PowerShell probe](../examples/batch.ps1) is a standalone script compatible with Windows PowerShell 5.1 and PowerShell 7. Its cancellation case is simulated, not an OS-signal test.
+The PowerShell probe is a standalone script compatible with Windows PowerShell 5.1 and PowerShell 7. Its cancellation case is simulated, not an OS-signal test.
 
 ## Node.js
 
@@ -31,7 +31,7 @@ The [PowerShell probe](../examples/batch.ps1) is a standalone script compatible 
 - A timer heartbeat requires an available event loop. Synchronous CPU-bound processing blocks timers; do not add worker threads merely to decorate output.
 - Integrate SIGINT/SIGTERM with existing cancellation and cleanup. Do not turn cancellation into a retriable item failure.
 
-The [Node.js probe](../examples/batch.mjs) has no dependencies and uses an async output emitter.
+The Node.js probe has no dependencies and uses an async output emitter.
 
 ## Executable Overrides
 

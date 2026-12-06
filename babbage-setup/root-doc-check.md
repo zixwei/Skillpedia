@@ -49,7 +49,7 @@ linked extensions. Use the user's language. Keep the audit read-only until its c
   only in `CLAUDE.md`, broken or conflicting pointers, and invalid formats as hard conflicts. Check Track prefixes,
   `Visual Workflow: yes | no` flags (accepting existing
   `Visual Car` declarations per
-  [Custom Track Declarations](../babbage/docs/dispatch-reference.md#custom-track-declarations)) and screenshot
+  Custom Track Declarations) and screenshot
   requirements for Visual Tracks. Report
   a hard conflict for a Custom Track whose slug is missing, invalid, or a case-insensitive duplicate of a built-in
   Track label or another Custom Track's slug under [Tracks](../babbage/SKILL.md#1-tracks).
@@ -66,8 +66,8 @@ linked extensions. Use the user's language. Keep the audit read-only until its c
 
 On an initial repository onboarding audit with no Custom Track declared and no Track declaration conflict, include a
 non-blocking note in the report. Point to
-[Custom Track Declarations](../babbage/docs/dispatch-reference.md#custom-track-declarations) for project-specific
-Tracks and [Code Slot Lookup](../babbage/docs/routing.md#code-slot-lookup) for the optional `Runner` slot. The user
+Custom Track Declarations for project-specific
+Tracks and Code Slot Lookup for the optional `Runner` slot. The user
 can skip both and continue with defaults. If they opt in, preview the declaration, root pointer and any override
 changes together and obtain explicit repository approval before applying them, independently of any local preview.
 

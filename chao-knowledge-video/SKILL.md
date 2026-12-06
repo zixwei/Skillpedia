@@ -5,7 +5,7 @@ description: 把现成的中文 Markdown 知识稿件做成小超风格 Remotion
 
 # 小超知识类视频 Skill
 
-把用户提供的 Markdown 知识稿件做成 1920×1080、30 fps 的小超风格技术讲解视频。画面以暖米色 `#f7f2e8` 为底，蓝色 `#2150b4` 标出当前对象，铁锈橙 `#b8532a` 点出变化、风险或对比项，绿色 `#2f7d4f` 仅用于验证通过；顶部固定主题名与章节导航，底部固定单行字幕与分段进度条。详见[视觉规范](docs/style.md)。
+把用户提供的 Markdown 知识稿件做成 1920×1080、30 fps 的小超风格技术讲解视频。画面以暖米色 `#f7f2e8` 为底，蓝色 `#2150b4` 标出当前对象，铁锈橙 `#b8532a` 点出变化、风险或对比项，绿色 `#2f7d4f` 仅用于验证通过；顶部固定主题名与章节导航，底部固定单行字幕与分段进度条。详见视觉规范。
 
 本 Skill 仅针对知识原理、架构机制与工程概念类题材，以用户现成的 Markdown 稿件为起点：
 
@@ -27,14 +27,14 @@ description: 把现成的中文 Markdown 知识稿件做成小超风格 Remotion
    随后在新项目目录运行 `npm ci`。源稿副本保存在 `<新项目目录>/source.md`，保留原稿不被修改。核对生成的 `src/film.json` 章节与意群划分，尤其是代码块、表格、公式读法和专有名词；初始化填入的 90 帧时长只作排版占位。
 
 2. **生成或导入配音，锁定真实时间轴。**
-   按[配音与音效说明](docs/audio.md)在新项目目录执行 `audio.py`：
+   按配音与音效说明在新项目目录执行 `audio.py`：
    - 使用火山 TTS 时，用户自行在环境中配置 `VOLC_TTS_API_KEY`，传入自己的 `--volc-speaker`、`--volc-resource` 和 `--volc-model`。
    - 导入逐句录音时，按全片 beat 序号整理 `001.wav`、`002.mp3` 等文件并传入 `--recordings`。
 
    `audio.py` 会将每段语音转为 48 kHz 单声道 WAV，按实际解码时长向上取整到 30 fps，拼出帧精确的主音轨 `public/audio/voiceover.wav`，并同步回写 `src/film.json`。需要修正专名或符号读音时，只改对应 beat 的 `ttsText`（字幕 `text` 保留原稿字词），用 `--only <id...>` 局部重配。
 
 3. **逐章设计分镜并编写机制动画。**
-   每次只推进当前一章。写代码前先列出每一拍的触发词、画面对象、变化动作和落定状态，参照[视觉规范](docs/style.md)和[机制镜头参考](references/mechanism-patterns.md)编写本章 TSX：
+   每次只推进当前一章。写代码前先列出每一拍的触发词、画面对象、变化动作和落定状态，参照视觉规范和[机制镜头参考](references/mechanism-patterns.md)编写本章 TSX：
    - 优先让同一个对象在同一空间里完成触发、传递、绕过、拦截或状态变更，不要把字幕整句塞进静态文字卡片。
    - 复用模板内 `ChapterShell`、`SceneChain`、`MotionSceneChain`、`Card`/`SegmentBar`/`RankTable`/`NoteCard`、`FigureFocus`/`FocusRing`、`Icons` 和 `Figures`。
    - 若稿件本身包含问答或常见误区引入，可选用脱敏版 `DialogueStage`（见[对话开场台说明](references/dialogue-opening.md)）；普通科普稿件不要强加对话剧情。

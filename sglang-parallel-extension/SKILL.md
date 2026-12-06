@@ -8,7 +8,7 @@ metadata:
 
 # Parallelism and extension
 
-Read [parallelism and extension reference](../../references/parallelism-and-extension.md); use [native candidates](../../references/native-candidates.md) only for the component being changed. [Root routing](../../SKILL.md).
+Read parallelism and extension reference; use native candidates only for the component being changed. Root routing.
 
 For topology, record ranks, group sizes, model dimensions, expert layout, accelerator memory, interconnect, and workload. Distinguish replica DP from attention DP. Confirm divisibility and model/backend gates in the pinned checkout. For PD, trace routing, bootstrap identity, destination allocation, transfer completion, and timeout/cancellation on both roles before adjusting capacity.
 
@@ -22,4 +22,4 @@ Runtime configuration is published into namespace bags; the raw ServerArgs recor
 
 Expected result: topology/ownership diagram or precise patch boundary plus baseline comparisons. Validate one rank first when appropriate, then the intended groups and PD peers. Include idle ranks, uneven loads, cancellation, and error propagation in distributed checks.
 
-A distributed hang requires rank-specific evidence and collective-order inspection. A numerically wrong kernel requires a reduced input and reference comparison. Revert the affected backend/feature to the baseline; do not infer correctness from a successful import, launch, or faster microbenchmark. Plan the [validation gates](../../references/tuning-and-validation.md) before accepting the extension.
+A distributed hang requires rank-specific evidence and collective-order inspection. A numerically wrong kernel requires a reduced input and reference comparison. Revert the affected backend/feature to the baseline; do not infer correctness from a successful import, launch, or faster microbenchmark. Plan the validation gates before accepting the extension.

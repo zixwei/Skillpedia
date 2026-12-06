@@ -2,7 +2,7 @@
 
 This is an attributed, source-derived candidate decision example, not an
 observed InferRSI incident. Its edition, source digest, readset and limitations
-are in the [case record](sarathi-chunk-budget.json). The source is Agrawal et al.,
+are in the case record. The source is Agrawal et al.,
 *Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve*,
 [OSDI 2024 proceedings](https://www.usenix.org/system/files/osdi24-agrawal.pdf),
 with the [publisher entry](https://www.usenix.org/conference/osdi24/presentation/agrawal).

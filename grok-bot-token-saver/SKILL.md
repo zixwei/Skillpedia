@@ -26,7 +26,6 @@ Token-thrifty chief/worker org. Remaster long chats. Revive bots from a short ro
 
 Long assistant chats get expensive because **dragged context**, not because the model is clever. A new chat with no handoff is amnesia. This repo is the mold: always a chief, workers with shared rules, remaster on a timer, revive from a short fiche plus five lines of state.
 
-![Understanding grok-bot-token-saver: long chat to chief to 5-line handoff to new chat](docs/understanding-grok-bot-token-saver.png)
 
 > Long chat to chief to 5-line handoff to new chat.
 
@@ -36,15 +35,12 @@ Long assistant chats get expensive because **dragged context**, not because the 
 2. **Remaster** at the first long summary or 20 confirmed batches: new chat, same role, 5-line handoff, no transcript paste.
 3. **Revive** a deleted worker from a fiche (name + description + skills) so work continues.
 
-![Chief routes one lane](docs/benefit-chief-routes.png)
 
 > Chief routes one lane.
 
-![Remaster on time](docs/benefit-remaster-on-time.png)
 
 > Remaster on time.
 
-![Revive from a short role card](docs/benefit-revive-role-card.png)
 
 > Revive from a short role card.
 

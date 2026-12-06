@@ -310,6 +310,6 @@ trigger_downstream:
 
 ## Related Skills
 
-- [github-actions](../github-actions/) - GitHub CI/CD alternative
-- [argocd-gitops](../../orchestration/argocd-gitops/) - GitOps deployments
-- [container-registries](../../containers/container-registries/) - Registry management
+- github-actions - GitHub CI/CD alternative
+- argocd-gitops - GitOps deployments
+- container-registries - Registry management

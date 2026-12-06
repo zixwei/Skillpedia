@@ -78,4 +78,4 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/major_incident_reporting.md`](references/major_incident_reporting.md) — classification criteria, thresholds, deadlines, report content, client notice (6 sources)
 - [`references/third_party_register_and_contracts.md`](references/third_party_register_and_contracts.md) — register of information, Art 30 terms, exit plans, concentration risk (6 sources)
 - [`assets/major_incident_runbook.md`](assets/major_incident_runbook.md) — classification record and reporting timeline
-- [`assets/entities.example.csv`](assets/entities.example.csv), [`assets/incidents.example.csv`](assets/incidents.example.csv), [`assets/register.example.csv`](assets/register.example.csv) — input formats
+- `assets/entities.example.csv`, `assets/incidents.example.csv`, `assets/register.example.csv` — input formats

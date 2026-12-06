@@ -171,7 +171,7 @@ This skill went through 3 review cycles before v1.0:
 2. **Live API verification** — fixed translation v2 endpoint silently ignoring `mode` parameter (users paying 2x for "quality" got "speed")
 3. **8-agent cybersecurity audit** (78/100 → post-fix) — fixed SSRF via `file://`, batch financial safety gates ($20K spend prevention), file permissions, ID sanitization, negative cost loophole
 
-See [SECURITY.md](SECURITY.md) for the threat model and how to report vulnerabilities.
+See SECURITY.md for the threat model and how to report vulnerabilities.
 
 ## Uninstall
 
@@ -184,7 +184,7 @@ Removes the skill symlink. Your generated videos, API key, and cost ledger are u
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Bug fixes, additional reference docs, and Windows installer improvements are most welcome.
+See CONTRIBUTING.md. Bug fixes, additional reference docs, and Windows installer improvements are most welcome.
 
 ## License
 

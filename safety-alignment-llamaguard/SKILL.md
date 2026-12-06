@@ -302,11 +302,11 @@ model = AutoModelForCausalLM.from_pretrained(
 
 ## Advanced topics
 
-**Custom categories**: See [references/custom-categories.md](references/custom-categories.md) for fine-tuning LlamaGuard with domain-specific safety categories.
+**Custom categories**: See references/custom-categories.md for fine-tuning LlamaGuard with domain-specific safety categories.
 
-**Performance benchmarks**: See [references/benchmarks.md](references/benchmarks.md) for accuracy comparison with other moderation APIs and latency optimization.
+**Performance benchmarks**: See references/benchmarks.md for accuracy comparison with other moderation APIs and latency optimization.
 
-**Deployment guide**: See [references/deployment.md](references/deployment.md) for Sagemaker, Kubernetes, and scaling strategies.
+**Deployment guide**: See references/deployment.md for Sagemaker, Kubernetes, and scaling strategies.
 
 ## Hardware requirements
 

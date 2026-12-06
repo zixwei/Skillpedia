@@ -115,7 +115,7 @@ What *is* scripted is the **count**, so the gate's trigger is
 deterministic instead of a fallible mental tally. A **round** is **one
 execution of [step 1](01-request-review.md)** — one Copilot-review
 trigger at the top of the loop — which produces exactly one Copilot
-review submission. [`09-review-round.ps1`](../scripts/09-review-round.ps1)
+review submission. `09-review-round.ps1`
 counts those submissions straight from the PR's API history and reports
 whether the cadence is hit:
 
@@ -168,7 +168,7 @@ early, every 10 rounds, instead of once at the end.
 | **HAND-OFF** | Drift is entangled with in-scope work, the right fix is a redesign, or the change belongs in a separate PR. | Stop the loop, reply on the relevant threads, and escalate to the user with the recap and a recommendation (separate PR / redesign). Do **not** keep looping. |
 
 The **trigger** is scripted but the **verdict** is agent reasoning —
-deliberately. [`09-review-round.ps1`](../scripts/09-review-round.ps1)
+deliberately. `09-review-round.ps1`
 makes the *count* deterministic (so the gate can't be missed), but
 *which verdict to pick* stays a judgment call: no number can tell a
 productive round from a drifting one. The recap is cheap (read the

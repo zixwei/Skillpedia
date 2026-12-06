@@ -275,7 +275,7 @@ for non-Google tools, not a ranking, indexing, or citation requirement.
 ### Key Rules
 
 - Do not exceed 10KB (LLMs may truncate or ignore larger files)
-- Use markdown-style links: `[Title](URL): Description`
+- Use markdown-style links: `Title: Description`
 - Include only your most important and highest-quality pages
 - Update when you publish significant new content
 - This is NOT a sitemap replacement: it supplements sitemap.xml

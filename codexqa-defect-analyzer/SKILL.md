@@ -250,7 +250,7 @@ Add rule: new unused id YAML + manifest + bump version + audit. Details in polic
 
 ## CI (advisory smoke)
 
-Monorepo hygiene runs `npm test` (pipeline + policy fixtures). Live agent/API scans are **not** required. An optional advisory workflow template lives at [references/ci-advisory-workflow.yml](references/ci-advisory-workflow.yml) (`CODEXQA_FORCE_MOCK=1` + `--dry-run`); treat its artifacts as smoke only.
+Monorepo hygiene runs `npm test` (pipeline + policy fixtures). Live agent/API scans are **not** required. An optional advisory workflow template lives at references/ci-advisory-workflow.yml (`CODEXQA_FORCE_MOCK=1` + `--dry-run`); treat its artifacts as smoke only.
 
 ## Policy fixture check
 

@@ -37,7 +37,7 @@ the static scan never has. Say so before the first launch:
   a secret the user did not intend to expose.
 
 **It never builds.** No `xcodebuild`, `flutter build`, `gradle` — ever. The `.app` must already
-exist. [`scripts/app-discover.sh`](../scripts/app-discover.sh) lists the simulator apps the user
+exist. `scripts/app-discover.sh` lists the simulator apps the user
 already built (DerivedData, `build/ios/iphonesimulator`), with their **build time**, their
 **configuration read from the directory name** (`Debug-iphonesimulator` → `debug`,
 `Release-iphonesimulator` → `release`, anything else → `unknown`) and their bundle id, and
@@ -47,7 +47,7 @@ record and the discovery output prints the build command **for the user to run**
 not run it.
 
 **Machine-readable:** every observation line carries a **rule id** (`[dyn-…]`, table below) so
-[`scripts/dynamic.sh`](../scripts/dynamic.sh) can turn the transcript into the same JSONL records
+`scripts/dynamic.sh` can turn the transcript into the same JSONL records
 the static scan writes (`evidence: runtime`, plus `runtime_target` and `build_config`) and
 reconcile them with the static findings. A runtime observation of a **Debug or unknown build never
 clears `needs build verification`** (simulator ≠ archive). See "Feeding the transcript to
@@ -86,7 +86,7 @@ reporter, or real-device QA.
 ## The checks (D0 setup + observations)
 
 Two kinds. **Observation-based** checks need no UI selector and are produced by
-[`scripts/dynamic-run.sh`](../scripts/dynamic-run.sh) (D0, D1, D2, D7–D11). **Selector-based**
+`scripts/dynamic-run.sh` (D0, D1, D2, D7–D11). **Selector-based**
 checks need Maestro to find and tap controls and stay with the agent (D3, D3b, D4, D5, D6).
 
 | # | rule id | Guideline | Kind | Dynamic question |
@@ -118,7 +118,7 @@ team can acknowledge it by id in `.precheck-ignore` (signing for a gap never clo
 
 ### Framework awareness
 
-[`scripts/framework-detect.sh`](../scripts/framework-detect.sh) decides `rn` / `flutter` / `kmp` /
+`scripts/framework-detect.sh` decides `rn` / `flutter` / `kmp` /
 `native` from file presence alone (`package.json` with a `react-native` dependency; `pubspec.yaml`
 + `ios/Runner.xcodeproj`; a Gradle build or `.kt` sources + `iosApp/`). The static scan uses it to
 publish the `framework-not-audited` gap record (its code-level greps read Swift/ObjC only, so they
@@ -189,7 +189,7 @@ not be read is written into the line as such — never assumed healthy, never as
 - **process alive:** `kill -0` on the PID `simctl launch` printed (simulator apps are host
   processes);
 - **screenshot not uniform:** `xcrun simctl io <udid> screenshot` decoded by
-  [`lib/png-uniform.py`](../scripts/lib/png-uniform.py): a single flat colour calls for first-screen inspection, and cannot alone establish a crash;
+  `lib/png-uniform.py`: a single flat colour calls for first-screen inspection, and cannot alone establish a crash;
 - **no crash in the log stream:** no `SIGABRT` / `EXC_BAD_ACCESS` / `Terminating app` / `Fatal
   error` line for the app in the window, and no new `<Executable>-*.ips` in
   `~/Library/Logs/DiagnosticReports`;
@@ -275,7 +275,7 @@ After the last healthy repeat, `dynamic-run.sh` switches `xcrun simctl ui <udid>
 (D7), then `content_size accessibility-extra-extra-extra-large` (D8), takes a screenshot and one
 hierarchy read each (one retry only when the read is `unread`, never for a readable
 but degenerate tree), and applies three heuristics
-([`lib/dyn-geometry.sh`](../scripts/lib/dyn-geometry.sh)) over the labelled nodes:
+(`lib/dyn-geometry.sh`) over the labelled nodes:
 
 - **clipped** — a labelled frame that leaves the screen rectangle;
 - **zero-size** — a labelled frame with an empty rectangle (text that cannot be seen);
@@ -291,7 +291,7 @@ creates (and deletes); an app whose `UIDeviceFamily` has no iPad entry is `not a
 
 `xcrun simctl get_app_container <udid> <bundle-id> app` gives the installed `.app`. Reading it
 executes nothing and establishes what the repository could only promise
-([`lib/dyn-bundle.sh`](../scripts/lib/dyn-bundle.sh)):
+(`lib/dyn-bundle.sh`):
 
 - one `DYNAMIC-PASS: 5.1.1 [dyn-shipped-bundle:<KEY>]` per `NS*UsageDescription` the installed
   `Info.plist` declares (a **complete** per-key test of the static purpose-string claim), a
@@ -308,7 +308,7 @@ on a Debug/unknown build every one of these can only confirm or downgrade, never
 ### D11 — Hosts contacted (`dyn-hosts-contacted`)
 
 Hosts are read from the CFNetwork diagnostics in the log stream across all repeats
-([`lib/dyn-hosts.sh`](../scripts/lib/dyn-hosts.sh)) and compared with `NSPrivacyTrackingDomains` in
+(`lib/dyn-hosts.sh`) and compared with `NSPrivacyTrackingDomains` in
 the installed `PrivacyInfo.xcprivacy`: a host that matches a known ad / attribution vendor and is
 not declared → `DYNAMIC-FINDING: 5.1.2`; all declared → PASS; no vendor host → PASS listing the
 hosts; nothing seen → SKIP. **Limit:** Flutter's Dart `HttpClient` (and some Go / Rust stacks)

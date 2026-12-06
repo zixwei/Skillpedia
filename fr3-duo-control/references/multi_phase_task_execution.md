@@ -2,7 +2,7 @@
 
 # Multi-Phase Task Execution (`Fr3Session`)
 
-Use [`Fr3Session`](../scripts/fr3_session.py) to run multi-phase tasks inside
+Use `Fr3Session` to run multi-phase tasks inside
 one persistent robot and planner session, avoiding per-stage `Fr3DuoRobot`
 reconnects and MJCF rebuilds while recording unified phase history and optional
 2x2 MP4s.

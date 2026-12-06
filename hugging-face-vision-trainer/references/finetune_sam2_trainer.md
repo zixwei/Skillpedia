@@ -1,6 +1,6 @@
 # Binary SAM/SAM2 segmentation pilot
 
-AAS-reviewed adaptation of the upstream SAM notebook. Use [the guarded segmentation script](../scripts/sam_segmentation_training.py) with the [pilot guide](detailed-guide.md). This example thresholds binary masks; it does not train continuous alpha matting, despite earlier matting terminology.
+AAS-reviewed adaptation of the upstream SAM notebook. Use the guarded segmentation script with the [pilot guide](detailed-guide.md). This example thresholds binary masks; it does not train continuous alpha matting, despite earlier matting terminology.
 
 Require an image, a two-dimensional aligned binary mask and an explicit bbox or foreground-point prompt. Validate finite coordinates in the image's pixel frame, positive bbox geometry and the chosen prompt type. Do not silently take one channel of an RGB mask or discard alpha levels. The example supports binary mask values 0/1/255; multiclass/soft masks need a separate reviewed formulation. Multiple point counts must be compatible within the batch or deliberately padded by a reviewed collator.
 

@@ -69,10 +69,10 @@ HTTP/1.1 200 OK
 If `X-Forwarded-Host` is not in the cache key but is reflected in the response → poison stores `evil.com` JavaScript for all users requesting `/`.
 
 **Common reflection points**:
-- `<script src="...">` and `<link href="...">`
+- `` and ``
 - Open Graph meta tags: `<meta property="og:url" content="...">`
-- Canonical links: `<link rel="canonical" href="...">`
-- Resource prefetch: `<link rel="dns-prefetch" href="...">`
+- Canonical links: ``
+- Resource prefetch: ``
 - Dynamic import maps
 
 ### 2.3 X-Forwarded-Scheme / X-Forwarded-Proto

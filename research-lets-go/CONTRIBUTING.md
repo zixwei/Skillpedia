@@ -11,8 +11,8 @@
 
 ## 一、贡献底线（PR 合并前必过）
 
-1. **全员角色代号，严禁真实人名**：文档、Prompt 和示例中涉及协作角色时，只允许使用 [agents-roster.md](./references/agents-roster.md) 约定的 8 个带图标代号，绝不出现任何现实艺人姓名。
-2. **严格遵守平实严谨学术写作约束**：参考 [humanizer-style.md](./references/humanizer-style.md)，章节标题不加装饰性 Emoji，禁用公关套话与口水俚语。
+1. **全员角色代号，严禁真实人名**：文档、Prompt 和示例中涉及协作角色时，只允许使用 agents-roster.md 约定的 8 个带图标代号，绝不出现任何现实艺人姓名。
+2. **严格遵守平实严谨学术写作约束**：参考 humanizer-style.md，章节标题不加装饰性 Emoji，禁用公关套话与口水俚语。
 3. **绝不提交个人路径或本地配置**：不要提交 `obsidian.config.local.json`，不要在跟踪文件中写死 `/Users/<name>/...` 或 `C:\Users\<name>\...` 等本机绝对路径。
 4. **同步 ChatGPT 打包产物**：凡修改了 `SKILL.md`、`references/` 或 `scripts/build_chatgpt_pack.py`，提交前必须运行：
    ```bash

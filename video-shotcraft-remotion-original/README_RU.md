@@ -3,7 +3,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/logo-mark-reverse.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/brand/logo-mark.svg">
-  <img alt="Логотип video-shotcraft" src="./assets/brand/logo-mark.svg" width="96" height="96">
 </picture>
 
 # video-shotcraft
@@ -21,7 +20,6 @@
 
 <a href="https://trendshift.io/repositories/88911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88911" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88911" alt="Vincentwei1021%2Fvideo-shotcraft | Trendshift" width="250" height="55"/></a>
 
-<img src="./assets/readme/cover.webp" width="100%" alt="Шесть планов из галереи, слева направо, сверху вниз: graze-face-tour, logo-shrink-wordmark-lockup, panel-grid-moves, product-card-progressive-assemble, space-camera-moves · exploded-view, spotlight-hero-card">
 
 [**▶ Все 150 планов в галерее**](https://vincentwei1021.github.io/video-shotcraft/) · [**🎬 Смотреть витрину работ**](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
@@ -39,7 +37,6 @@
 
 **Как это работает**
 
-![Восьмисекундный цикл работы: продукт → съёмка реальных страниц → раскадровка с карточками планов → анимация в Remotion → синхронизация с музыкой и звуковое оформление → рендер и покадровая проверка → MP4, Motion Workbench и черновик JianYing](assets/readme/workflow.gif)
 
 ## Что нового
 
@@ -61,7 +58,7 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="Логотип APINEBULA"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -71,7 +68,7 @@
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://aws.amazon.com/"><img src="./assets/readme/sponsors/aws.svg" width="200" alt="Логотип AWS"></a><br>
+  <a href="https://aws.amazon.com/"></a><br>
   <a href="https://aws.amazon.com/"><b>AWS</b></a>
 </td>
 <td>
@@ -125,24 +122,24 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 
 <table>
 <tr>
-<td align="center" width="50%"><b>Заставка и бренд</b> · 11 планов<br><img src="./assets/readme/examples/opening.webp" width="100%" alt="text-as-mask: панель управления видна сквозь огромные буквы"><br><sub>text-as-mask: продукт виден сквозь заголовок</sub></td>
-<td align="center" width="50%"><b>Камера</b> · 13 планов<br><img src="./assets/readme/examples/camera.webp" width="100%" alt="exploded-view: страница наклоняется в 3D, и её части разлетаются"><br><sub>exploded-view: страница наклоняется и разбирается на части</sub></td>
+<td align="center" width="50%"><b>Заставка и бренд</b> · 11 планов<br><br><sub>text-as-mask: продукт виден сквозь заголовок</sub></td>
+<td align="center" width="50%"><b>Камера</b> · 13 планов<br><br><sub>exploded-view: страница наклоняется и разбирается на части</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Переходы</b> · 19 планов<br><img src="./assets/readme/examples/transition.webp" width="100%" alt="card-flock-tumble: карточки кувыркаются и складываются в огромное слово"><br><sub>card-flock-tumble: стая карточек превращается в заголовок</sub></td>
-<td align="center" width="50%"><b>Типографика</b> · 25 планов<br><img src="./assets/readme/examples/typography.webp" width="100%" alt="flying-words: слова о функциях пролетают через туннель"><br><sub>flying-words: туннель слов складывается в слоган</sub></td>
+<td align="center" width="50%"><b>Переходы</b> · 19 планов<br><br><sub>card-flock-tumble: стая карточек превращается в заголовок</sub></td>
+<td align="center" width="50%"><b>Типографика</b> · 25 планов<br><br><sub>flying-words: туннель слов складывается в слоган</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Появление интерфейса</b> · 22 плана<br><img src="./assets/readme/examples/ui-entrance.webp" width="100%" alt="card-stack: карточки с приёмами раздаются из веера"><br><sub>card-stack: карточки из веера занимают свои места</sub></td>
-<td align="center" width="50%"><b>Интерактив</b> · 13 планов<br><img src="./assets/readme/examples/interaction.webp" width="100%" alt="palette-theme-ripple: смена темы волной проходит по приложению"><br><sub>palette-theme-ripple: новая тема волной проходит по интерфейсу</sub></td>
+<td align="center" width="50%"><b>Появление интерфейса</b> · 22 плана<br><br><sub>card-stack: карточки из веера занимают свои места</sub></td>
+<td align="center" width="50%"><b>Интерактив</b> · 13 планов<br><br><sub>palette-theme-ripple: новая тема волной проходит по интерфейсу</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Данные</b> · 9 планов<br><img src="./assets/readme/examples/data.webp" width="100%" alt="axis-rescale-shock: скачок на графике вызывает пересчёт масштаба оси"><br><sub>axis-rescale-shock: скачок ломает ось</sub></td>
-<td align="center" width="50%"><b>Свет и акценты</b> · 23 плана<br><img src="./assets/readme/examples/effects.webp" width="100%" alt="spotlight-sweep: луч прожектора проявляет заголовок"><br><sub>spotlight-sweep: сценический свет находит заголовок</sub></td>
+<td align="center" width="50%"><b>Данные</b> · 9 планов<br><br><sub>axis-rescale-shock: скачок ломает ось</sub></td>
+<td align="center" width="50%"><b>Свет и акценты</b> · 23 плана<br><br><sub>spotlight-sweep: сценический свет находит заголовок</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Ритм</b> · 8 планов<br><img src="./assets/readme/examples/rhythm.webp" width="100%" alt="paparazzi-flash: три вспышки переключают кадрирование"><br><sub>paparazzi-flash: три вспышки, три кадрирования, одно число</sub></td>
-<td align="center" width="50%"><b>Финал</b> · 7 планов<br><img src="./assets/readme/examples/outro.webp" width="100%" alt="input-morph-assemble: поле ввода превращается в логотип"><br><sub>input-morph-assemble: поле чата собирает логотип</sub></td>
+<td align="center" width="50%"><b>Ритм</b> · 8 планов<br><br><sub>paparazzi-flash: три вспышки, три кадрирования, одно число</sub></td>
+<td align="center" width="50%"><b>Финал</b> · 7 планов<br><br><sub>input-morph-assemble: поле чата собирает логотип</sub></td>
 </tr>
 </table>
 
@@ -156,7 +153,6 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 точно по исходному монтажу. Выберите план, чтобы изменить текст, размеры шрифтов и цвета, перемещайте, обрезайте клипы и плавно меняйте скорость,
 добавляйте любой из 150 планов библиотеки и экспортируйте через Remotion. Превью и рендер совпадают покадрово. Языки интерфейса: English / 中文 / Русский.
 
-![Монтажный стол Motion Workbench](workbench/docs/overview.png)
 
 [Руководство по монтажному столу: все панели со скриншотами](workbench/GUIDE.md) (на китайском) ·
 [Контракт интеграции](references/workbench.md)
@@ -307,7 +303,6 @@ CLI поиска и загрузки Video Shotcraft реализован нез
 
 Присоединяйтесь к «Vincent 的 AI 交流群 3», чтобы обсуждать приложения ИИ, программирование и создание видео.
 
-<a href="assets/wechat-group.jpg?v=3"><img src="assets/wechat-group.jpg?v=3" alt="QR-код AI-сообщества Vincent в WeChat" width="400"></a>
 
 Отсканируйте QR-код в WeChat. На телефоне сохраните изображение и выберите его из альбома в функции сканирования WeChat.
 

@@ -15,7 +15,6 @@
 
 **默认交付 `staging-report.html` HTML 工具报告**：双击打开，拖动调整人物位置、坐站和朝向，在页面内导出修改后的 JSON。`staging.json` 同时作为工作数据保存，Markdown 仅在需要文本版时通过 `--md` 导出。报告界面默认中文；render 加 `--lang en` 输出英文界面（走位句改用认图时写的英文名字）。
 
-![staging-report.html](assets/report.webp)
 
 ## 质量门：8 道，全是代码
 

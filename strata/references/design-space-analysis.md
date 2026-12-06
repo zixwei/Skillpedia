@@ -4,7 +4,7 @@
 
 Here, AI generation means proposing configurations or code candidates, filtering them through an explicit evaluator, and retaining a reproducible baseline. Fix the model, hardware, workload and quality contract first. If model or hardware selection is allowed, put it in a separate outer search and redefine comparability.
 
-The [English skill](../SKILL.md) contains design, tuning and validation branches. See the [verification record](../../../../workflows/research/inference-engine-research/references/import.md) for construction and checks.
+The [English skill](../SKILL.md) contains design, tuning and validation branches. See the verification record for construction and checks.
 
 ## Separate three search levels
 

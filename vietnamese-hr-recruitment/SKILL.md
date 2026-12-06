@@ -118,7 +118,7 @@ Review the accompanying reference guides for deep domain knowledge:
 - [references/okr-kpi-and-performance-review.md](references/okr-kpi-and-performance-review.md): SBI feedback model and OKR/KPI appraisal structures.
 - [references/qa-checklist.md](references/qa-checklist.md): Comprehensive pre-publication inspection checklist.
 - [references/examples.md](references/examples.md): 32 verified diagnostic pairs with before/after diffs.
-- [assets/thu-moi-nhan-viec-offer.md.template](assets/thu-moi-nhan-viec-offer.md.template): Production-grade compliant job offer letter template.
+- assets/thu-moi-nhan-viec-offer.md.template: Production-grade compliant job offer letter template.
 
 ---
 

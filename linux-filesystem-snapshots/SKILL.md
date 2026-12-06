@@ -37,8 +37,8 @@ portable, always-available snapshot layer on the RHEL family.
 
 In `sk-*` scripts use the `common.sh` package primitives rather than hardcoding
 apt/dnf. See
-[`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md)
-and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`
+and `../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use When
@@ -57,9 +57,9 @@ and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
   [`../linux-archive-integrity/SKILL.md`](../linux-archive-integrity/SKILL.md)
   to get the data off the host.
 - You are restoring an existing backup in an incident; use
-  [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md).
+  `../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`.
 - Day-to-day LVM volume/VG/fstab management; that lives in
-  [`../../06-storage-and-filesystems/linux-disk-storage/SKILL.md`](../../06-storage-and-filesystems/linux-disk-storage/SKILL.md).
+  `../../06-storage-and-filesystems/linux-disk-storage/SKILL.md`.
 
 ## Required Inputs
 
@@ -212,7 +212,7 @@ Rules of thumb:
 - LVM snapshots are for short-lived backup windows, not long-term storage.
 
 Full LVM snapshot detail (and a note that day-to-day LVM volume management lives
-in [`linux-disk-storage`](../../06-storage-and-filesystems/linux-disk-storage/SKILL.md)):
+in `linux-disk-storage`):
 [`references/lvm-snapshots.md`](references/lvm-snapshots.md).
 
 ---

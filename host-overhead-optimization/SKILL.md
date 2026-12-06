@@ -79,8 +79,8 @@ locally measured uncertainty; the paper's noise percentage is not a universal
 law. Invariant reuse, views/shared buffers and preallocation require explicit
 immutability, lifetime and ordering guarantees. They are not automatically safe.
 
-The [cross-layer procedure](../../../../playbooks/measurement/performance-ceiling-analysis/references/papers-20261015/redirect-cross-layer-optimization/procedure.md)
-and [FlashVector audit](../../../../playbooks/measurement/performance-ceiling-analysis/references/papers-20261015/references/flashvector.md)
+The cross-layer procedure
+and FlashVector audit
 retain the resource trade-offs and SLO counterexample. A component-level gain
 needs matched full-stack measurement before a service claim. Re-profile and
 reconsider batching/instance configuration after a change, under the same budget

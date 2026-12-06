@@ -16,7 +16,7 @@
 
 例如胸卡保留“衣物缝合区—短带—连接环—卡套—卡面”的连接链；斜跨带记录肩部、胸前调节扣和腰包等经过点。带尾来自已有带子穿扣后的余段，不是凭空新增一根装饰。部件父级描述承载者，多个 attachments 描述实际连接，不能只写 parent: chest。
 
-可选组合范例为 [technical-kit.mjs](../assets/accessory-examples/technical-kit.mjs)，配合当前母版重建用户认可的 technical-kit-eyes-v5：4,026 三角面、8,480 顶点、46 骨骼、55 网格、1 材质、0 纹理。它演示连接和部件分工，服装/头发/虹膜明暗沿用母版；不成为第二造型母版，也不要求给每个角色附加整套装备。新角色按参考选取和重新定位。
+可选组合范例为 technical-kit.mjs，配合当前母版重建用户认可的 technical-kit-eyes-v5：4,026 三角面、8,480 顶点、46 骨骼、55 网格、1 材质、0 纹理。它演示连接和部件分工，服装/头发/虹膜明暗沿用母版；不成为第二造型母版，也不要求给每个角色附加整套装备。新角色按参考选取和重新定位。
 
 ## 形变与运动分开
 
@@ -27,7 +27,7 @@
 
 ## 当前构件包接口
 
-[accessory-kit.mjs](../assets/accessory-kit/accessory-kit.mjs) 提供 `applyAccessories(root, spec)`；[accessory-dynamics.mjs](../assets/accessory-kit/accessory-dynamics.mjs) 提供运行时附加运动。脚手架会复制构件包，build 读取**工程根** `character-spec.json` 的 `accessories`；没有此可选对象时沿用原角色。直接运行旧模型脚本或编辑另一处 spec 不会自动接入此输入。
+accessory-kit.mjs 提供 `applyAccessories(root, spec)`；accessory-dynamics.mjs 提供运行时附加运动。脚手架会复制构件包，build 读取**工程根** `character-spec.json` 的 `accessories`；没有此可选对象时沿用原角色。直接运行旧模型脚本或编辑另一处 spec 不会自动接入此输入。
 
 实现对象的字段如下；它与设定图的描述性 parts 不是同一个格式：
 

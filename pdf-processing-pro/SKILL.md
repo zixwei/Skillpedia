@@ -71,7 +71,7 @@ For complete form workflows including:
 - Multi-page forms
 - Checkbox and radio button handling
 
-See [FORMS.md](FORMS.md)
+See FORMS.md
 
 ### Table Extraction
 
@@ -82,7 +82,7 @@ For complex table extraction:
 - Custom table detection
 - Export to CSV/Excel
 
-See [TABLES.md](TABLES.md)
+See TABLES.md
 
 ### OCR Processing
 
@@ -93,7 +93,7 @@ For scanned PDFs and image-based documents:
 - Confidence scoring
 - Batch OCR
 
-See [OCR.md](OCR.md)
+See OCR.md
 
 ## Included scripts
 
@@ -291,6 +291,6 @@ python scripts/extract_tables.py --help
 ```
 
 For detailed documentation on specific topics, see:
-- [FORMS.md](FORMS.md) - Complete form processing guide
-- [TABLES.md](TABLES.md) - Advanced table extraction
-- [OCR.md](OCR.md) - Scanned PDF processing
+- FORMS.md - Complete form processing guide
+- TABLES.md - Advanced table extraction
+- OCR.md - Scanned PDF processing

@@ -440,6 +440,6 @@ spec:
 
 ## Related Skills
 
-- [kubernetes-ops](../kubernetes-ops/) - K8s fundamentals
-- [helm-charts](../helm-charts/) - Helm deployments
-- [kustomize](../kustomize/) - Kustomize overlays
+- kubernetes-ops - K8s fundamentals
+- helm-charts - Helm deployments
+- kustomize - Kustomize overlays

@@ -130,7 +130,7 @@ PIL autocrop 白边(ImageChops.difference vs 白底,留 --pad px),报告 natural
    `.poster` 的 radial tint(alpha≤0.06)保留。
 3. **token block**:按 §A 注释包围;加 --fs-1..9;所有 font-size 改 var(--fs-N)。
 4. **消灭 inline style**:模板正文里所有 `style="…"` 换成 §B utility classes(在 CSS 段新增)。
-5. **图组件**:`.figure img` 的 TODO 注释里写明契约:`<img src="assets/paper_figures/x.png" data-source="paper" data-asset-id="x" class="w-95">`。
+5. **图组件**:`.figure img` 的 TODO 注释里写明契约:``。
 6. logo 槽注释写明 `data-color-exempt="logo"`。
 7. `data-measure-role` 一律保留。
 8. @page 默认值保留(60×36in / 24×36in),在头注释加"画布重定位:同步改 @page 与 .poster 的

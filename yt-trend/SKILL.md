@@ -18,7 +18,7 @@ how a good idea dies early. This times the calendar: which weeks reward a timely
 evergreen instead.
 
 It does not have a live trends feed. It reasons from the niche's known calendar and pairs with
-[$yt-viral](../yt-viral/SKILL.md), which reads what is actually spiking right now. Use both: this plans the shape of the
+$yt-viral, which reads what is actually spiking right now. Use both: this plans the shape of the
 year, $yt-viral confirms the week.
 
 ## Before you plan

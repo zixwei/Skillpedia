@@ -7,9 +7,9 @@ description: Help a developer submit the redacted trace of one selected InferRSI
 
 Use from the InferRSI checkout when a developer chooses to submit feedback
 about one completed, failed, or interrupted run. Use the
-[record format](../../../evidence/records/README.md), the
-[privacy rules](../../../docs/privacy-security.md), and the
-[contribution guide](../../../docs/contributing.md).
+record format, the
+privacy rules, and the
+contribution guide.
 
 ## Prepare a local record
 

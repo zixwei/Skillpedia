@@ -28,7 +28,7 @@ GPT holds the keyboard. You hold the bar. GPT in Codex is fast, tireless at typi
 
 **The AGENTS.md block is GPT's half of the arrangement.** Codex reads it at the start of every session, so it holds across fresh threads and restarts without you repeating it in briefs. It tells GPT that a supervisor holds the contract, sets the build agreements (full scope, research before craft, evidence from this turn, keep going until the milestone passes), and carries the goal-and-writing principles from [fishtrap](https://github.com/shoal-rat/fishtrap): work out who will judge the result and hold every instruction against that outcome, apply each rule as far as its reason reaches, carry the task through instead of asking, and report plainly without hedging. In fishtrap's evaluation (240 Codex runs on job-application tasks) those principles raised the share of runs that met every check from 63% to 85%, without making GPT more timid. If the user's global Codex `AGENTS.md` already has fishtrap, setup leaves the principles out of the project block so GPT does not read them twice. Read the block: [templates/AGENTS.whetstone.md](templates/AGENTS.whetstone.md). When the task ends, `setup.py DIR --remove` takes the block out unless the user wants it kept.
 
-All GPT turns go through [scripts/gpt_turn.py](scripts/gpt_turn.py), which runs `codex exec`, keeps the thread id, saves every turn under `.whetstone/turns/NNN/`, and prints a compact digest (final report, commands with exit codes, files changed, web searches, tokens). Read the digest, not the raw event log.
+All GPT turns go through scripts/gpt_turn.py, which runs `codex exec`, keeps the thread id, saves every turn under `.whetstone/turns/NNN/`, and prints a compact digest (final report, commands with exit codes, files changed, web searches, tokens). Read the digest, not the raw event log.
 
 ```bash
 python3 SKILL_DIR/scripts/gpt_turn.py --workspace DIR --brief kickoff.md --new           # first turn, new thread
@@ -130,12 +130,12 @@ Let GPT do the reading and writing; keep your own context for judgment. Read the
 
 - [templates/CONTRACT.md](templates/CONTRACT.md), [templates/LEDGER.md](templates/LEDGER.md): copied into `.whetstone/` by setup.
 - [templates/AGENTS.whetstone.md](templates/AGENTS.whetstone.md): the block GPT reads every session (supervisor arrangement, build agreements, fishtrap principles).
-- [scripts/setup.py](scripts/setup.py): prepare a workspace, check it, or remove the block afterwards.
+- scripts/setup.py: prepare a workspace, check it, or remove the block afterwards.
 - [references/briefs.md](references/briefs.md): kickoff, research, milestone, fix and final briefs to send GPT.
 - [references/laziness.md](references/laziness.md): corner-cutting patterns, detection, responses.
 - [references/research-first.md](references/research-first.md): where the best sources live per domain, and how to check research.
 - [references/aesthetics.md](references/aesthetics.md): review method, rubrics, feedback template.
-- [scripts/gpt_turn.py](scripts/gpt_turn.py): run one Codex turn and digest it.
-- [scripts/lazy_scan.py](scripts/lazy_scan.py): scan a tree or a diff for corner-cutting.
-- [scripts/look.py](scripts/look.py): contact sheet and image statistics for aesthetic review (needs Pillow).
-- [scripts/report.schema.json](scripts/report.schema.json): the report shape GPT must return each turn.
+- scripts/gpt_turn.py: run one Codex turn and digest it.
+- scripts/lazy_scan.py: scan a tree or a diff for corner-cutting.
+- scripts/look.py: contact sheet and image statistics for aesthetic review (needs Pillow).
+- scripts/report.schema.json: the report shape GPT must return each turn.

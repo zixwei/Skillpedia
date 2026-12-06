@@ -116,7 +116,7 @@ Want to be part of the PixiJS project? Great! All are welcome! We will get there
 together :) Whether you find a bug, have a great feature request, or you fancy owning a task
 from the road map above, feel free to get in touch.
 
-Make sure to read the [Contributing Guide](.github/CONTRIBUTING.md)
+Make sure to read the Contributing Guide
 before submitting changes.
 
 ### License

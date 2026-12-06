@@ -13,7 +13,7 @@ A fixed pool of road sections moves past a stationary vehicle mount. The near la
 ## Build
 
 1. Choose a fresh Spline 3D file for a new road. The stage recipe owns the world origin, sun, fog and Play camera. Bind every call to the intended file ID. Inspect its object tree and existing HTML before editing. When adding the technique to an existing design, adapt the stage to its lighting, camera and units.
-2. Copy [road.json](road.json) to a working config. Set `setting` to `garden-city` for planted terraces, glasshouses and towers, or `road-only` for a three-lane road with sidewalks, lights and bollards. Set `bendAmplitude` in metres. The example uses 14 for alternating bends; zero or an omitted value builds a straight road. Rebuild the section geometry and ride together when changing the bend or pool dimensions. Adjust lane width and scale to the intended vehicle. Geometry measures are in metres, speed is in km/h and colours are hex.
+2. Copy road.json to a working config. Set `setting` to `garden-city` for planted terraces, glasshouses and towers, or `road-only` for a three-lane road with sidewalks, lights and bollards. Set `bendAmplitude` in metres. The example uses 14 for alternating bends; zero or an omitted value builds a straight road. Rebuild the section geometry and ride together when changing the bend or pool dimensions. Adjust lane width and scale to the intended vehicle. Geometry measures are in metres, speed is in km/h and colours are hex.
 3. From this skill folder, run the following commands with Node.js. Use an empty output directory.
 
    ```sh

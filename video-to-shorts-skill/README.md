@@ -6,7 +6,6 @@
 npx skills add social-media-skills/video-to-shorts-skill -g -a claude-code -y
 ```
 
-![A 9-minute NASA interview turned into three vertical shorts, each with a hook line on a white box and word-by-word captions with the spoken word in yellow](skills/video-to-shorts-skill/examples/nasa-interview/showcase.png)
 
 *One long video in, three shorts out: the first second of each clip in [`examples/nasa-interview/`](skills/video-to-shorts-skill/examples/nasa-interview/), cut from the public-domain NASA video "Bob Behnken discusses training and development in SpaceX Crew Dragon" (jsc2020m000132). Footage courtesy of NASA. This project is not endorsed by NASA.*
 

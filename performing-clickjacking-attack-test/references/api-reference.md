@@ -19,7 +19,7 @@
 
 | Element | Purpose |
 |---------|---------|
-| `<iframe src="target" style="opacity:0">` | Invisible target frame overlay |
+| `` | Invisible target frame overlay |
 | `<div class="decoy">` | Visible decoy content beneath frame |
 | `sandbox` attribute | Bypass JS frame-busting on iframe |
 

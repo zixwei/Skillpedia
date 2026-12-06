@@ -24,7 +24,6 @@
 
 产出 `art.json` + Markdown + 一个双击就能开的 `art-report.html`。报告界面默认中文；render 加 `--lang en` 输出全英文界面（或在 art.json 顶层写 `"lang": "en"`，`--lang` 优先）： 英文界面下质量门标签同样翻译（阈值原样），门的失败详情与数据内容保持原文。
 
-![art-report.html](assets/report.webp)
 
 ## 质量门：10 道，全是代码
 

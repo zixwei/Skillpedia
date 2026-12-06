@@ -54,7 +54,7 @@ Use an emulator/device owned by the assessment team. Verify app identity and tes
 
 ### 4. API and backend boundary
 
-Map API calls and compare them with the [API security testing](../api-security-testing/SKILL.md) workflow. Use test identities and synthetic objects. Verify authorization, input validation, rate/resource controls and sensitive-data minimization. Do not enumerate real users or retrieve unrelated records.
+Map API calls and compare them with the API security testing workflow. Use test identities and synthetic objects. Verify authorization, input validation, rate/resource controls and sensitive-data minimization. Do not enumerate real users or retrieve unrelated records.
 
 ### 5. Platform and resilience checks
 

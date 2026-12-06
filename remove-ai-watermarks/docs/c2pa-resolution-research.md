@@ -13,7 +13,7 @@ given **a soft binding value, a manifest identifier, or an asset** - three
 input modes that are exactly three privacy exposure levels. The algorithm
 registry (`c2pa-org/softbinding-algorithm-list`) carries the endpoint URIs in
 `softBindingResolutionApis`. The current declarations and endpoint URIs live
-in the [packaged registry snapshot](../src/remove_ai_watermarks/_internal/_generated_c2pa_soft_bindings.py).
+in the packaged registry snapshot.
 The measured contracts below are a historical research snapshot, not an
 exhaustive live endpoint inventory. Registry membership does not verify an
 endpoint contract or supply a compatible waveform/pixel decoder.

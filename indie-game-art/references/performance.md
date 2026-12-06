@@ -13,7 +13,7 @@ Watch normal play first. Identify the event's owner and the part carrying the fo
 
 Test two genuinely different performances on the same timing rules. Try a clean cut on contact with a long held result, then a delayed response traveling across two parts. One might fit an abrupt mechanical action, the other an animal noticing a sound. Tune in the normal scene with ordinary competing motion. If a subject, background and HUD all pulse together, choose the one that owns the accent. Deliberate overload can work when losing composure is part of the brief and orientation returns before the next required read.
 
-Watch the two herons together. Both reach the same waterline in a 3.2-second loop. The left bird takes 800 ms to reach. The right waits, reaches in 120 ms and spends much of the loop back on its feet. Cover the labels, watch the planted toes and choose which bird seems to be hunting. Uniform timing could suit a mechanical decoy. Those numbers belong to these drawings. [Play the timing study](../plates/heron-timing.webp) · [Still poses for reduced motion](../plates/bird-study.svg)
+Watch the two herons together. Both reach the same waterline in a 3.2-second loop. The left bird takes 800 ms to reach. The right waits, reaches in 120 ms and spends much of the loop back on its feet. Cover the labels, watch the planted toes and choose which bird seems to be hunting. Uniform timing could suit a mechanical decoy. Those numbers belong to these drawings. Play the timing study · Still poses for reduced motion
 
 ## Make the unusual event feel different
 
@@ -23,7 +23,7 @@ In the two original cloth captures below, the peg and the lower hem agree on the
 
 | Secured | Slipped |
 | --- | --- |
-| ![The stitching arrives at the closed wooden peg.](../plates/cloth-held.webp) | ![The hillside appears between the peg and the released hem.](../plates/cloth-slipped.webp) |
+|  |  |
 
 ## Timing, audio and interruption
 

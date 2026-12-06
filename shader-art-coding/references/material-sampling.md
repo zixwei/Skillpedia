@@ -1,6 +1,6 @@
 # Stochastic material sampling and local masks
 
-Use the [patinated brass template](../templates/patinated-brass.glsl) for surfaces that combine repeating stock material with placed details. Timber, plaster and glazed ceramic can use the same separation. The example uses an analytic tile so the standalone shader needs no textures.
+Use the patinated brass template for surfaces that combine repeating stock material with placed details. Timber, plaster and glazed ceramic can use the same separation. The example uses an analytic tile so the standalone shader needs no textures.
 
 ## Inspect the panel
 

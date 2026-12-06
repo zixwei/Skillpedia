@@ -37,7 +37,7 @@ Marks from other vendors are not detected automatically. Use `erase --region`
 when you can select the affected area yourself.
 
 Synthetic canonical examples for every registered image and video mark live in
-the [visible-mark gallery](../data/fixtures/visible/README.md), alongside
+the visible-mark gallery, alongside
 documented real provider originals where redistribution is cleared. The
 canonical examples demonstrate detector geometry and house style; provider
 originals exercise vendor raster fidelity.
@@ -116,7 +116,7 @@ The inspection and stripping code handles signals in these groups:
   Honor YOYO RSA/content signatures and Tencent Yuanbao raw-hex SM2 signatures
   without an embedded public key are reported as unsupported, with no integrity
   or signer-trust claim. Registered producer codes attribute images and videos
-  to their respective vendors in [`_internal/tc260_producers.py`](../src/remove_ai_watermarks/_internal/tc260_producers.py);
+  to their respective vendors in `_internal/tc260_producers.py`;
 - xAI and Grok signature-plus-UUID pairs in ordinary EXIF, ImageMagick PNG raw
   EXIF profiles, XMP description/creator fields, PNG Description/Author text,
   and IPTC Caption-Abstract/By-line fields;
@@ -129,7 +129,7 @@ The inspection and stripping code handles signals in these groups:
   3 is deliberately rejected because it produced persistent false positives on
   unrelated generators;
 - Text and HTML provenance and character steganography via `text identify` and
-  `text metadata` ([`text.py`](../src/remove_ai_watermarks/text.py)): C2PA
+  `text metadata` (`text.py`): C2PA
   2.3/2.4 Appendix A.8 `C2PATextManifestWrapper` (`C2PATXT\0` in Variation
   Selectors), Appendix A.9 structured-text ASCII armor
   (`-----BEGIN C2PA MANIFEST-----`), Appendix A.7 HTML `<script type="application/c2pa">`

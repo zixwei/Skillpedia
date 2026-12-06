@@ -207,7 +207,7 @@ restore did not rebuild.
   `timer.update(time)` can precede the visibility reset and give a negative delta. Call
   `update()` with no argument and clamp as in Pattern 3.
 - **`THREE.Clock: This module has been deprecated`** → since r183; use `THREE.Timer`.
-- **Old tutorials use `<script src="three.min.js">` or `examples/js/...`** → `examples/js` was
+- **Old tutorials use `` or `examples/js/...`** → `examples/js` was
   removed in r148 and `build/three.min.js` in r161. Use modules and an import map.
 - **OrbitControls feel dead** → with `enableDamping` on, `controls.update()` must run every
   frame.

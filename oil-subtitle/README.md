@@ -1,7 +1,6 @@
 # oil-subtitle
 
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="oil-subtitle 将本地视频转换为可校对并烧录的中文字幕">
 </p>
 
 为本地视频转录、校对、预览并烧录中文字幕，支持章节进度和同时间轴英文字幕。
@@ -13,7 +12,6 @@
 ## 效果预览
 
 <p align="center">
-  <img src="./assets/readme/subtitle-editor.png" width="100%" alt="oil-subtitle 本地字幕编辑器：左侧预览字幕与章节进度，右侧逐句校对">
 </p>
 
 左侧实时预览字幕和章节进度，右侧逐句修改、删除或批量查找替换，确认后点击「保存并关闭」即可继续烧录。中文与英文或数字之间默认补一个半角空格，预览、SRT/ASS 和最终成片使用同一规则。

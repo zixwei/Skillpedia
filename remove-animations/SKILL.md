@@ -9,7 +9,7 @@ A subtraction skill. It puts existing motion on trial and removes or reduces wha
 
 Premise: agents and templates add motion by default (fade on every line, bounce on every title, shake on every cut). Each is defensible alone; together they tire the viewer and hide what matters. The burden of proof is reversed: motion stays only if it passes the gate. "It is already there" is not a defense. Deleting everything is also wrong: motion that bridges a jarring change earns its place.
 
-Shared values: [../references/video-motion-values.md](../references/video-motion-values.md).
+Shared values: ../references/video-motion-values.md.
 
 ## Hard rules
 

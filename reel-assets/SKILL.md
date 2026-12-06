@@ -7,7 +7,7 @@ description: "Find, capture and index genuine reel B-roll: original posts, GitHu
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [asset playbook](../../references/asset-playbook.md), [visual evidence](../../references/visual-evidence.md), and the relevant [shot recipe](../../references/shot-recipes.md). This is the default before generating visuals.
+Read asset playbook, visual evidence, and the relevant shot recipe. This is the default before generating visuals.
 
 For each beat, state what the viewer needs to see and why. Search Eden/original sources and the user's existing assets first. Prefer a real repo/README/release crop for documented software claims, an original post for a statement, a genuine input/action/result recording for behavior, and the real resource for a giveaway.
 
@@ -17,7 +17,7 @@ Source music and SFX with the visual assets. Samin's default requires a playable
 
 Apply the playbook's **noun-match rejection gate** before selection: identify the exact focal detail, how it shows the spoken action/relationship, a stronger alternative considered, and the actual phone-size crop check. A Wikipedia definition of “judge” does not explain an AI judging arguments. A whole page with unreadable text is not evidence merely because its URL is real. Reject generic text cards that just restate the line when a useful action, object or mechanism can be shown.
 
-Use the [asset-request template](../../templates/asset-request.json) to record a missing shot. The [public capture example](../../examples/public-source-capture.json) demonstrates the real helper input; replace its source with one relevant to the current claim.
+Use the asset-request template to record a missing shot. The public capture example demonstrates the real helper input; replace its source with one relevant to the current claim.
 
 Capture public sources with the existing `capture_evidence.cjs` helper through `reel.py run capture -- ...`. Authenticated content needs the actual connected browser/appropriate CLI. Inspect every captured image; a login wall, irrelevant page or URL without a file is not B-roll. Preserve the unaltered master and source identity, then crop/highlight separately.
 

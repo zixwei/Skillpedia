@@ -181,7 +181,7 @@ All three profiles regenerated fine newspaper body copy as pseudotext, so the re
 selects a relative Google default rather than promising exact face or text
 preservation. Both models are large, slow, and may still alter small text or difficult
 faces. The general fidelity corpus and its OCR caveats are tracked in
-[`data/evaluations/fidelity/`](../data/evaluations/fidelity/README.md), while the
+`data/evaluations/fidelity/`, while the
 current-floor Google replication is recorded in
 [`module-internals.md`](module-internals.md#google-boundary-replication-2026-09-15).
 A global Z-Image Turbo prototype preserved text substantially better on the
@@ -219,7 +219,7 @@ selected by `--pipeline auto`
 ([engine research](chroma1-engine-research.md#qwen-image-21-as-a-global-stage-2026-10-29)).
 Exact experiments, controls, and pass rates are kept in
 [`text-protection-research.md`](text-protection-research.md) and the
-[`fidelity` evaluation record](../data/evaluations/fidelity/README.md).
+`fidelity` evaluation record.
 
 ### There is no local SynthID pixel detector in the package
 
@@ -482,7 +482,7 @@ An explicit `--strength` overrides all named models. The defaults are operating 
 not universal guarantees. Near a removal threshold, different content or a
 different random seed may change the verifier result, which is why the profiles
 are certified at a fixed seed. The live resolver is
-[`watermark_profiles.py`](../src/remove_ai_watermarks/_internal/watermark_profiles.py).
+`watermark_profiles.py`.
 
 ### Pipelines have different quality tradeoffs
 

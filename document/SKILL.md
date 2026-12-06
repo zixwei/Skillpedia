@@ -123,8 +123,8 @@ _This analysis was performed using the [Balanced Coupling](https://coupling.dev)
 - Every coupling concept in the document MUST be linked at least once. If in doubt, link it.
 - In the coupling overview table: the headers are always linked (see template above). Strength values in the table cells (Contract, Model, Functional, Intrusive) MUST also be linked.
 - In issue sections: link the first occurrence of each concept.
-- In Markdown: `[concept text](url)`
-- In HTML: `<a href="url">concept text</a>`
+- In Markdown: `concept text`
+- In HTML: `concept text`
 
 ## Output
 
@@ -142,7 +142,7 @@ Write both files to `docs/modularity-review/!`date +%Y-%m-%d`/`:
 
 Do NOT generate your own HTML structure, styles, or boilerplate. The template provides all styling, theme switching (light/dark based on time of day), and layout. Use the template exactly as-is, only replacing the two placeholders above.
 
-**The HTML MUST contain the same coupling.dev links as the Markdown version.** Convert every `[text](url)` from the Markdown into `<a href="url">text</a>` in the HTML. Do not drop links during conversion.
+**The HTML MUST contain the same coupling.dev links as the Markdown version.** Convert every `text` from the Markdown into `text` in the HTML. Do not drop links during conversion.
 
 Use these CSS classes from the template:
 

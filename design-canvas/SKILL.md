@@ -238,7 +238,7 @@ return { accent: this.props.accent ?? '#666666' };
 
 Rules that bite (each fails silently):
 
-- Keep the `<script src="./support.js"></script>` head line EXACTLY (the editor puts its runtime in that line's
+- Keep the `</script>` head line EXACTLY (the editor puts its runtime in that line's
   place; never write a `support.js`).
 - Close every non-void element and quote every attribute.
 - Root FIXED at `w`×`h` for a device mockup, poster, social post or print; fluid for a PAGE (web page, landing page,

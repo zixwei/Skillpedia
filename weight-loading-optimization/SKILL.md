@@ -242,8 +242,8 @@ Sharded downloads (modelscope/HF-style) — operational rules:
   a readable header show that the files arrived, not that their tensors match
   the model an analysis counts. For the per-tensor checkpoint join and the
   per-rank weight ledger, use
-  [performance-ceiling-analysis](../../measurement/performance-ceiling-analysis/SKILL.md)
-  ([checkpoint anchoring](../../measurement/performance-ceiling-analysis/references/huggingarch-checkpoint-anchor.md)).
+  performance-ceiling-analysis
+  (checkpoint anchoring).
   This skill keeps only the loading mechanics. Neither header acquisition nor
   a completed load establishes the placement a framework uses at run time.
 - Measure aggregate rate by `du -sh` differencing on a stable segment (not
@@ -304,7 +304,7 @@ When weights/activations do not fit device memory:
 ## 6. Loading modes: mmap / mlock / direct I/O / lazy (llama.cpp pattern)
 
 For the division between loading, NUMA/thread placement and runtime-state diagnosis,
-use the [llama.cpp owner map](../../../systems/engines/llama-cpp/audit-llama-runtime-state/SKILL.md#choose-the-scope).
+use the llama.cpp owner map.
 Source pins and static-inspection dates stay with their respective owners.
 
 At the pinned revision (3e390af) loading is one unified flag,

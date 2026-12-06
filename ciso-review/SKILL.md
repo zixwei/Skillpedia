@@ -105,7 +105,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/scripts/complia
 ## Related
 
 - Agent: [`cs-ciso-advisor`](references/cs-ciso-advisor.md)
-- Skill: [`ciso-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/SKILL.md)
+- Skill: `ciso-advisor`
 - Compliance: `../../../ra-qm-team/`
 
 ---

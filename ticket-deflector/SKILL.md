@@ -59,7 +59,7 @@ User: "answer this customer" [forwards email]
    - **When the policy is silent or contradicts itself, that goes to the owner**, not into a draft. Say which line is unclear and ask what they want to offer.
    - If the owner has no written policy at all, say so and ask what they want to offer this customer before drafting.
 
-5. **Draft the reply.** Write in the owner's writing voice. Read [the shared voice profile](../../shared/voice-profile.md) first; if it holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with, and if they decline, write plainly and say the draft is un-voiced. Adjust tone to fit the issue type:
+5. **Draft the reply.** Write in the owner's writing voice. Read [the shared voice profile](../shared/voice-profile.md) first; if it holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with, and if they decline, write plainly and say the draft is un-voiced. Adjust tone to fit the issue type:
    - Refund request → empathetic, clear, action-oriented
    - Order status question → factual, reassuring
    - General complaint → acknowledge, explain, offer resolution

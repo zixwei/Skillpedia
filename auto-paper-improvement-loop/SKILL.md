@@ -7,7 +7,7 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, Skill, mcp__codex__codex,
 
 # Auto Paper Improvement Loop: Review → Fix → Recompile
 
-> **Before each reviewer slot**, follow [Selectable Reviewers](../shared-references/reviewer-backends.md):
+> **Before each reviewer slot**, follow Selectable Reviewers:
 > resolve invocation → `.aris/reviewer.json` → Claude Code default (Codex MCP)
 > with `reviewer_route.py` through the canonical helper resolver, preserving this
 > slot's tier, fresh contexts, source/image inputs and deterministic gates.
@@ -28,7 +28,7 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, Skill, mcp__codex__codex,
 > own output to decide when to stop crosses into self-acquittal
 > (`acceptance-gate.md`). Schedule the *external wait that precedes it*, not the
 > improvement loop. See
-> [`shared-references/external-cadence.md`](../shared-references/external-cadence.md).
+> `shared-references/external-cadence.md`.
 
 Autonomously improve the paper at: **$ARGUMENTS**
 

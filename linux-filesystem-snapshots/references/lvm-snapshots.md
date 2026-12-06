@@ -5,7 +5,7 @@
 LVM block-level copy-on-write snapshots — the portable, always-available
 point-in-time mechanism that works under **any** filesystem (ext4, xfs) on both
 families. Day-to-day LVM volume/VG management (PV→VG→LV, resize, fstab) lives in
-[`linux-disk-storage`](../../../06-storage-and-filesystems/linux-disk-storage/SKILL.md);
+`linux-disk-storage`;
 this file is the snapshot-specific deep dive.
 
 ## Table of contents

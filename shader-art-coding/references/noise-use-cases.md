@@ -16,8 +16,8 @@ are different layers. Start with a scalar field, inspect it, then compose it for
 
 ## Find the code
 
-All local implementations are in [`../glsl/noise.glsl`](../glsl/noise.glsl). Hashes come from
-[`../glsl/hash.glsl`](../glsl/hash.glsl). The snippets below call the tested library; bundle them before use.
+All local implementations are in `../glsl/noise.glsl`. Hashes come from
+`../glsl/hash.glsl`. The snippets below call the tested library; bundle them before use.
 
 | Image entry | Local GLSL | Dimensions shipped | Practical use cases |
 |---|---|---|---|
@@ -230,11 +230,11 @@ game level, connected cave system or physically valid river network without addi
 
 ## Complete shaders and previews
 
-- [`../templates/noise-progression.glsl`](../templates/noise-progression.glsl): ten grayscale tiles, matching
+- `../templates/noise-progression.glsl`: ten grayscale tiles, matching
   the table's order. Top row: gradient, Voronoi borders, simplex, fBm, marble warp. Bottom: smooth value, F2−F1
   cellular, ridged, billow, hybrid height. White ticks identify columns 1–5. These are representative studies, not
   reconstructions of the image's exact random seeds or artistic treatment.
-- [`../templates/noise-terrain-map.glsl`](../templates/noise-terrain-map.glsl): a colored relief map with rocky
+- `../templates/noise-terrain-map.glsl`: a colored relief map with rocky
   elevations, slope-dependent material, a sandy bank and a carved turquoise river. Debug modes expose height,
   normals and the water mask.
 - Existing templates `terrain.glsl`, `volumetric-clouds.glsl`, `pattern-swatches.glsl` show full terrain, cloud and

@@ -39,7 +39,7 @@ Run it deliberately. This is a human-triggered gate, not an automatic background
 ## Configuration (optional)
 
 The scanner auto-detects a standard fastlane + Xcode layout, so most projects need **zero
-configuration**. To override detection, copy [`config.example.json`](config.example.json) to
+configuration**. To override detection, copy `config.example.json` to
 `.appstore-precheck.json` at the repo root. Keys: `bundleId` (required for Phase 2),
 `iosSourceDir`, `metadataDir`, `screenshotsDir`, `xcstringsPath`, `paywallGlobs`, `locales`,
 `disclosureKeys.{subscription,trial}`, `optionalChecks.familyControls`, `reviewPrepNotes`.
@@ -332,7 +332,7 @@ Use this prompt after Phase 3:
 ### Phase 5: Consolidation + token
 
 The GREEN/YELLOW/RED decision and token action are **deterministic**, derived purely from the
-FAIL/WARN counts from Phases 0–2. [`scripts/verdict.sh`](scripts/verdict.sh) computes them so the
+FAIL/WARN counts from Phases 0–2. `scripts/verdict.sh` computes them so the
 verdict is machine-testable, not just an agent judgement; pipe the scan into it:
 
 ```bash
@@ -435,7 +435,7 @@ parity) with the Maestro MCP tools — **one flow per `mcp__maestro__run` call**
 
 Follow [`references/simulator-dynamic-review.md`](references/simulator-dynamic-review.md) for the
 setup step (D0), the full checklist (D1–D17 incl. D3b) and the output format.
-Afterwards feed the transcript to [`scripts/dynamic.sh`](scripts/dynamic.sh) with the static
+Afterwards feed the transcript to `scripts/dynamic.sh` with the static
 `--format json` output: it records every observation as `evidence: runtime` with the run's
 `runtime_target` and `build_config`, and reconciles them with the static findings (a runtime
 confirmation upgrades the evidence; a complete runtime contradiction marks the static finding

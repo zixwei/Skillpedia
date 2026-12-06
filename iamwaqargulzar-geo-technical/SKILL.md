@@ -90,7 +90,7 @@ Check robots.txt for directives targeting these AI crawlers:
 ## Category 2: Indexability (12 points)
 
 ### 2.1 Canonical Tags
-- Every indexable page must have a `<link rel="canonical" href="...">` tag
+- Every indexable page must have a `` tag
 - Canonical must point to itself (self-referencing) for the authoritative version
 - Check for conflicting canonicals (canonical in HTML vs. HTTP header)
 - Check for canonical chains (A canonicals to B, B canonicals to C — should be A to C)

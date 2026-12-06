@@ -49,8 +49,8 @@ Official docs:
 
 ## Common Chains
 
-- Contact Center app and engagement context: [../../zoom-apps-sdk/SKILL.md](../../zoom-apps-sdk/SKILL.md)
-- Contact Center API automation: [../../rest-api/SKILL.md](../../rest-api/SKILL.md)
+- Contact Center app and engagement context: [../../zoom-apps-sdk/SKILL.md](../zoom-apps-sdk/SKILL.md)
+- Contact Center API automation: [../../rest-api/SKILL.md](../rest-api/SKILL.md)
 
 ## Operations
 

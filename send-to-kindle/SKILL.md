@@ -30,7 +30,7 @@ Deliver a local `.epub` file to a Kindle using pluggable, zero-dependency, ToS-c
 ## Procedure
 
 1. **Check current delivery configuration**
-   Run [scripts/send_to_kindle.py](./scripts/send_to_kindle.py):
+   Run scripts/send_to_kindle.py:
    ```bash
    python3 scripts/send_to_kindle.py status
    ```

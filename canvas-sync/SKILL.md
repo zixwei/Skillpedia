@@ -105,10 +105,10 @@ When this happens, update the table at the top of this skill and the parity rule
 
 ## See also
 
-- [`mcp/CANVAS_PROTOCOL.md`](../../../mcp/CANVAS_PROTOCOL.md) — the postMessage contract between host and canvas iframes.
-- [`mcp/starters/DesignCanvas.jsx`](../../../mcp/starters/DesignCanvas.jsx) — canonical canvas source.
-- [`web/projects/demo/design-canvas.jsx`](../../../web/projects/demo/design-canvas.jsx) — demo project's mirror.
-- [`web/src/lib/tweakBridge.ts`](../../../web/src/lib/tweakBridge.ts) — host bridge owning `__page_is_canvas` receive + `__dc_set_theme` send.
-- [`api/src/routes/projects.ts`](../../../api/src/routes/projects.ts) — `POST /api/projects/create` reads `mcp/starters/DesignCanvas.jsx` at create time and writes it into the new project.
-- [`.claude/skills/frontend-design/SKILL.md`](../frontend-design/SKILL.md) — the chrome-aesthetic skill that fires for `web/src/` changes, including any `tweakBridge.ts` edit that's user-visible.
+- `mcp/CANVAS_PROTOCOL.md` — the postMessage contract between host and canvas iframes.
+- `mcp/starters/DesignCanvas.jsx` — canonical canvas source.
+- `web/projects/demo/design-canvas.jsx` — demo project's mirror.
+- `web/src/lib/tweakBridge.ts` — host bridge owning `__page_is_canvas` receive + `__dc_set_theme` send.
+- `api/src/routes/projects.ts` — `POST /api/projects/create` reads `mcp/starters/DesignCanvas.jsx` at create time and writes it into the new project.
+- `.claude/skills/frontend-design/SKILL.md` — the chrome-aesthetic skill that fires for `web/src/` changes, including any `tweakBridge.ts` edit that's user-visible.
 - [`.claude/skills/verify-with-playwright/SKILL.md`](../verify-with-playwright/SKILL.md) — capture canvas evidence after a change.

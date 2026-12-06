@@ -295,8 +295,8 @@ wechat-original-hot/
 
 ### 资源索引
 
-- 脚本: 见 [scripts/fetch_articles.py](scripts/fetch_articles.py)（用途: 获取原创爆款文章数据，支持分类查询和日期查询）
-- 脚本: 见 [scripts/generate_hot_html.py](scripts/generate_hot_html.py)（用途: 从临时JSON文件读取数据，生成公众号风格HTML页面）
+- 脚本: 见 scripts/fetch_articles.py（用途: 获取原创爆款文章数据，支持分类查询和日期查询）
+- 脚本: 见 scripts/generate_hot_html.py（用途: 从临时JSON文件读取数据，生成公众号风格HTML页面）
 - 参考: 见 [references/category_mapping.md](references/category_mapping.md)（用途: 分类映射表，包含22个标准分类和泛化关键词）
 
 ## 7. 常见问答

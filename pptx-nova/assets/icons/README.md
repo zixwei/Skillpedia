@@ -12,7 +12,7 @@ loader parses plain-text records; it does not evaluate them, import them as code
 from them.
 
 The current package contains 6,563 icons (5,509 outline and 1,054 filled) from Tabler 3.53.0.
-The MIT license is retained in [icon-license](icon-license).
+The MIT license is retained in icon-license.
 
 ## Inspect and verify
 

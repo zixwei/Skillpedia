@@ -30,7 +30,7 @@ Compare the intended public set against the manifest and against observed discov
 
 Equal totals can conceal different identities. For example, an intended set of two active skills and an observed set containing one active skill plus one template both have length two, yet contain one omission and one leak.
 
-For deterministic comparisons, use the bundled [compare-discovery.mjs](scripts/compare-discovery.mjs) with Node.js 20 or later; it needs no third-party packages. It accepts two JSON arrays of exact identity strings. Create those inputs from the evidence above; it does not discover skills or infer release policy.
+For deterministic comparisons, use the bundled compare-discovery.mjs with Node.js 20 or later; it needs no third-party packages. It accepts two JSON arrays of exact identity strings. Create those inputs from the evidence above; it does not discover skills or infer release policy.
 
 ```sh
 node <skill-directory>/scripts/compare-discovery.mjs <expected.json> <observed.json>

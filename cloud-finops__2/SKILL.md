@@ -73,5 +73,5 @@ All support `--help`, `--sample` and `--output json`. `scripts/focus_common.py` 
 - [`references/focus_and_allocation.md`](references/focus_and_allocation.md): FOCUS columns, EffectiveCost vs BilledCost, allocation and shared costs (7 sources)
 - [`references/commitments_and_esr.md`](references/commitments_and_esr.md): coverage, utilization, ESR formulas and the decisions they drive (6 sources)
 - [`references/anomalies_and_unit_economics.md`](references/anomalies_and_unit_economics.md): the detector, its defaults, unit cost (7 sources)
-- [`assets/focus_export.example.csv`](assets/focus_export.example.csv): 14-day FOCUS sample
+- `assets/focus_export.example.csv`: 14-day FOCUS sample
 - [`assets/finops_review_template.md`](assets/finops_review_template.md): monthly review write-up

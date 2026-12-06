@@ -453,6 +453,6 @@ groups:
 
 ## Related Skills
 
-- [ai-agent-security](../ai-agent-security/) - Agent threat model and controls
-- [llm-app-security](../llm-app-security/) - End-to-end LLM app hardening
-- [security-automation](../../operations/security-automation/) - Automated policy response workflows
+- ai-agent-security - Agent threat model and controls
+- llm-app-security - End-to-end LLM app hardening
+- security-automation - Automated policy response workflows

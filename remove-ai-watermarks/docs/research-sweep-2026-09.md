@@ -258,7 +258,7 @@ provider exports. No third-party photograph was added to tracked fixtures.
   that company code with a different product suffix; attribution names Honor,
   because the USCC alone does not establish the application. A publication-safe
   structural fixture and lossless metadata-removal test are documented in
-  [the fixture catalog](../data/fixtures/README.md#honor-yoyo-metadata-reconstruction).
+  the fixture catalog.
 - **vivo and Huawei: UI/source evidence, not original gallery exports.**
   [vivo technical support](https://bbs.vivo.com.cn/newbbs/thread/39038829)
   enumerates image/video AI operations that add the label, while a
@@ -288,7 +288,7 @@ provider exports. No third-party photograph was added to tracked fixtures.
   Conformance certificates alone still do not justify fabricating that shape.
 - **Visible-image/video provider-original gaps remain.** Every registered mark
   already has a publication-safe synthetic detector fixture in the
-  [visible-mark gallery](../data/fixtures/visible/README.md); the sample ledgers
+  visible-mark gallery; the sample ledgers
   now point to those fixtures and distinguish them from provider evidence. The
   downloaded RunningHub workflow
   illustrations are explanatory/branding assets, not verified output examples;

@@ -8,7 +8,7 @@ Adapted from `last30days-skill` v3.2.1 (Matt Van Horn, MIT). The upstream has 8 
 
 ## LAW 1: No duplicate trailing "Sources" block when citations are already inline
 
-If your research synthesis has inline citations as `[name](url)`, do NOT add a
+If your research synthesis has inline citations as `name`, do NOT add a
 trailing `## Sources` or `## References` block that repeats the same URLs. The
 inline citations are the reader-facing source list. A duplicate trailing block is
 unsynthesized and reads as filler.
@@ -29,11 +29,11 @@ source dump.
 
 ## LAW 2: No invented titles for unverified sources
 
-Never cite a source with a title you did not see in the source itself. If the SERP snippet says "BrightEdge: AI Overviews appear on 47% of queries (2026 study)," do not cite it as `[BrightEdge Q3 AI Search Report](url)`. Use the actual visible title.
+Never cite a source with a title you did not see in the source itself. If the SERP snippet says "BrightEdge: AI Overviews appear on 47% of queries (2026 study)," do not cite it as `BrightEdge Q3 AI Search Report`. Use the actual visible title.
 
 **Why**: invented titles are the most common synthesis hallucination. They look plausible and are usually wrong. A reader who clicks through finds a different title and loses trust in the entire piece.
 
-**Verify** every `[title](url)` citation in your synthesis by asking: did I see this title in the source data? If no, replace with what was actually visible, or rephrase to not require the title.
+**Verify** every `title` citation in your synthesis by asking: did I see this title in the source data? If no, replace with what was actually visible, or rephrase to not require the title.
 
 ---
 
@@ -64,9 +64,9 @@ is a raw-dump, not synthesis. Stop and regenerate.
 
 ---
 
-## LAW 5: Every citation is an inline markdown link `[name](url)`
+## LAW 5: Every citation is an inline markdown link `name`
 
-In synthesis prose, every cited @handle, subreddit, publication, YouTube channel, person, or organization is wrapped as `[name](url)` at first mention. Never:
+In synthesis prose, every cited @handle, subreddit, publication, YouTube channel, person, or organization is wrapped as `name` at first mention. Never:
 - A raw URL string: `per https://www.example.com/path/...`
 - A plain name when a URL is available: `per Rolling Stone`
 - A broken empty link: `per [Rolling Stone]()`
@@ -80,7 +80,7 @@ In synthesis prose, every cited @handle, subreddit, publication, YouTube channel
 
 **Why this matters**: inline links are the citation. They satisfy LAW 1's "no duplicate trailing Sources block" rule while still providing every reader with a clickable verification path. Markdown renderers (Claude Code, GitHub, most CMS exports) show only the link text and hide the URL, which keeps the prose clean.
 
-**Count check**: count `[name](url)` patterns in your synthesis. If zero, and the source data has URLs, regenerate with inline links added.
+**Count check**: count `name` patterns in your synthesis. If zero, and the source data has URLs, regenerate with inline links added.
 
 ---
 
@@ -92,7 +92,7 @@ A synthesis paragraph should make a specific, citable claim and ground it in a s
 > Many practitioners are discussing Docker workflows. Various sources mention container orchestration, image size optimization, and development loops. Multiple opinions exist on the best approach.
 
 **Good (discrete claim)**:
-> The dominant Docker-workflow complaint in the last 30 days is image bloat. [@nginx-tip on X](url) reports 4.2 GB images shipping to production in 31% of audited registries. [r/docker](url) thread X-discussion lays out a 4-line Dockerfile fix that cuts that to 187 MB; the fix is moving from `node:18` to `node:18-alpine` plus a multi-stage build.
+> The dominant Docker-workflow complaint in the last 30 days is image bloat. @nginx-tip on X reports 4.2 GB images shipping to production in 31% of audited registries. r/docker thread X-discussion lays out a 4-line Dockerfile fix that cuts that to 187 MB; the fix is moving from `node:18` to `node:18-alpine` plus a multi-stage build.
 
 The difference: the good version names a number, names a source, says what the source said, and gives the reader something to do. The bad version is hedge stack.
 

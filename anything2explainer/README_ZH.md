@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/5c213990-cbba-439e-8371-fbb3aa348e05
 
 https://github.com/user-attachments/assets/e2771c68-a28c-4459-ac5a-a5b685181eeb
 
-两版共用一套分镜和 44 个镜头，英文版按英文配音逐镜头重排帧号。中文原版（4′35″，星点幕底，8 个构建 agent 并行 40 分钟 + 两轮 QC）的全套过程文件在 [`examples/rag/`](examples/rag/)（调研 → 解说词 → 分镜表 → 镜头源码 → QC 报告 → 交付说明），成片帧在 [`examples/rag/frames/`](examples/rag/frames/)。
+两版共用一套分镜和 44 个镜头，英文版按英文配音逐镜头重排帧号。中文原版（4′35″，星点幕底，8 个构建 agent 并行 40 分钟 + 两轮 QC）的全套过程文件在 [`examples/rag/`](examples/rag/)（调研 → 解说词 → 分镜表 → 镜头源码 → QC 报告 → 交付说明），成片帧在 `examples/rag/frames/`。
 
 ## 它做什么
 
@@ -214,7 +214,7 @@ examples/contrast/        6 组正例/反例帧对照（构图与光的标尺）
 
 ## 许可
 
-工具包本身：[PolyForm Noncommercial 1.0.0](LICENSE)——非商业使用免费，商业使用需事先获得作者授权。**用它做出来的视频归你自己**。
+工具包本身：PolyForm Noncommercial 1.0.0——非商业使用免费，商业使用需事先获得作者授权。**用它做出来的视频归你自己**。
 模板内四款字体（Noto Sans SC / Orbitron / Exo 2 / Audiowide）按 SIL OFL 1.1 单独授权，版权与许可全文见 [`template/public/fonts/LICENSE.md`](template/public/fonts/LICENSE.md)。
 Remotion 自身对公司用户另有授权要求，见 [remotion.dev/license](https://remotion.dev/license)。
 
@@ -235,7 +235,6 @@ Remotion 自身对公司用户另有授权要求，见 [remotion.dev/license](ht
 
 海外用户可通过 Ko-fi 用银行卡或 PayPal 一次性支持；国内用户可用下方微信：
 
-<img src="assets/wechat-sponsor.jpg" alt="微信赞助收款码" width="280">
 
 微信扫一扫，金额随意。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 
@@ -257,7 +256,6 @@ Remotion 自身对公司用户另有授权要求，见 [remotion.dev/license](ht
 
 欢迎加入「Vincent 的 AI 交流群 4」，一起交流 AI 应用、编程和视频创作。
 
-<a href="assets/wechat-group.jpg?v=4"><img src="assets/wechat-group.jpg?v=4" alt="Vincent 的 AI 交流群 4 微信入群二维码" width="400"></a>
 
 用微信扫一扫加入。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 

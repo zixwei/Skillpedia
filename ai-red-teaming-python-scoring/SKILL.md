@@ -379,6 +379,6 @@ jobs:
 
 ## Related Skills
 
-- [agent-evals](../../../devops/ai/agent-evals/) - Convert findings into regression tests
-- [prompt-injection-defense](../prompt-injection-defense/) - Implement injection countermeasures
-- [penetration-testing](../../operations/penetration-testing/) - Broader offensive security process
+- agent-evals - Convert findings into regression tests
+- prompt-injection-defense - Implement injection countermeasures
+- penetration-testing - Broader offensive security process

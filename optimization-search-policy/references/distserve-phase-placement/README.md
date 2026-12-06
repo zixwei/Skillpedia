@@ -5,7 +5,7 @@ optimization-search-policy owner. It records one distinction from Zhong et al.,
 [DistServe, OSDI 24](https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin)
 ([official paper](https://www.usenix.org/system/files/osdi24-zhong-yinmin.pdf)),
 especially Sections 3.3 and 4.1-4.2, Algorithms 1-2. Edition, readset, source
-identity, rights and evidence status are in the [source record](source-record.json).
+identity, rights and evidence status are in the source record.
 
 ## The placement assumption determines the feasible plans
 

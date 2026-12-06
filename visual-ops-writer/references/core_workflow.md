@@ -179,7 +179,7 @@ python scripts/generate_image.py --batch prompts.json --style redfox --api-key "
 
 ### Step 11: 组装输出
 
-1. 图片 URL 以 `![描述](URL)` 插入对应章节末尾
+1. 图片 URL 以 `` 插入对应章节末尾
 2. 完整文章保存为 `{outputDir}/article.md`
 3. 对话中输出文章全文
 4. 追加反馈节点

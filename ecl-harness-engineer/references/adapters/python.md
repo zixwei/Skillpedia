@@ -73,17 +73,17 @@ adapter:
     patterns:
       # FastAPI
       - type: route
-        regex: '@(?:app|router)\.(get|post|put|delete|patch)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: '@(?:app|router)\.(get|post|put|delete|patch)\s*\(\s*"\x27["\x27]'
         groups: [method, path]
         frameworks: ["fastapi", "starlette", "litestar"]
       # Flask
       - type: route
-        regex: '@(?:app|bp|blueprint)\.(route)\s*\(\s*["\x27]([^"\x27]+)["\x27](?:.*methods\s*=\s*\[([^\]]+)\])?'
+        regex: '@(?:app|bp|blueprint)\.(route)\s*\(\s*"\x27["\x27](?:.*methods\s*=\s*\[([^\]]+)\])?'
         groups: [_, path, method]
         frameworks: ["flask"]
       # Django URLs
       - type: route
-        regex: 'path\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: 'path\s*\(\s*"\x27["\x27]'
         groups: [path]
         frameworks: ["django"]
       # Click
@@ -150,9 +150,9 @@ adapter:
         type: "elasticsearch"
         default_port: 9200
     env_var_patterns:
-      - pattern: 'os\.environ\.get\(\s*["\x27]([^"\x27]+)["\x27]'
-      - pattern: 'os\.environ\[["\x27]([^"\x27]+)["\x27]\]'
-      - pattern: 'os\.getenv\(\s*["\x27]([^"\x27]+)["\x27]'
+      - pattern: 'os\.environ\.get\(\s*"\x27["\x27]'
+      - pattern: 'os\.environ\["\x27["\x27]\]'
+      - pattern: 'os\.getenv\(\s*"\x27["\x27]'
 
   linter:
     template_section: "python-linter"

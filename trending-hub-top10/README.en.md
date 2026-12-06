@@ -87,8 +87,8 @@ Rather than simply listing each platform's hot searches separately, it aggregate
 
 **Related topics**:
 
-- 「[China U20 women 0:2 Japan, miss final](url)」
-- 「[U20 women's football China vs Japan highlights](url)」
+- 「China U20 women 0:2 Japan, miss final」
+- 「U20 women's football China vs Japan highlights」
 
 **Overall forecast**: 🔥🔥🔥 Sports viral topic; expected to last until finals day; peak heat passed but ongoing attention
 

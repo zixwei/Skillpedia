@@ -92,8 +92,8 @@ Ground factual web claims with inline citations. Use only URLs returned by the c
 
 For academic sources, use author-year citation style where metadata is available:
 
-- Academic: [Smith et al., 2025](url) or [Smith & Jones, 2024](url)
-- Non-academic: [Source Title](url)
+- Academic: Smith et al., 2025 or Smith & Jones, 2024
+- Non-academic: Source Title
 
 Synthesize a response that:
 

@@ -97,7 +97,7 @@ all proposed runtime checks and benefits remain HYPOTHESIS until tested.
 
 ## Select the matching SGLang entry
 
-Use the [three-pin responsibility comparison](../SKILL.md#choose-among-source-pins)
+Use the three-pin responsibility comparison
 for LLM engine or HiCache questions. The CUDA HiCache peer's stable catalog ID is
 `sglang.cuda.llm.hierarchical_prefix_cache`; read it separately at its own pin.
 Its prefix-KV host/storage policy does not establish this diffusion path's stage,

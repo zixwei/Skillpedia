@@ -53,7 +53,7 @@ opposite.
 ## Measured facts from the repository
 
 - **The fidelity metric is blind to the expensive steps.** `_iter_sampled_frames`
-  applies `cv2.resize` at [`video_invisible.py:236`](../src/remove_ai_watermarks/video_invisible.py);
+  applies `cv2.resize` at `video_invisible.py:236`;
   the same generator feeds the loop at `:401-407`; the accumulator at `:429-435`
   zips those already-resized frames against `regenerated` captured at `:423`, which
   is before `frame_pipe.write` at `:430`. `psnr_db` therefore excludes the
@@ -75,12 +75,12 @@ opposite.
   frames, so activation VRAM is set by one frame and does not scale with
   `--batch-size`.
 - **crf asymmetry:** 18 on the invisible path (`:321`, `:386`) against 14 on the
-  visible path ([`video_visible.py:1343`](../src/remove_ai_watermarks/video_visible.py))
+  visible path (`video_visible.py:1343`)
   through the same encoder.
 - **No HDR guard on the invisible path.** `_HDR_TRANSFERS` (`video_visible.py:97`)
   and the `component_depth > 8` rejection (`:1322`) exist only for visible removal.
 - **Audio is byte-copied.** `-map 0:v:0`, `-map 1:a?`, `-c copy` at
-  [`video_encoding.py:413`](../src/remove_ai_watermarks/video_encoding.py).
+  `video_encoding.py:413`.
 - **Only `noise_std` is pinned.** `tests/test_video_invisible.py:285` asserts
   `DEFAULT_VIDEO_SYNTHID_NOISE_STD == 0.15`. Neither `long_side` nor `fps` is
   pinned anywhere, so changing either breaks no test.
@@ -498,7 +498,7 @@ fine" is currently an unfalsified claim.
   metric sees. Maximum prize under 1 dB by its own fit.
 - **Post-processing with unsharp plus grain, as a shipped stage.** The
   carrier-reimport argument is sound and was verified line by line: `unsharp_mask`
-  reads only its own argument ([`humanizer.py:79`](../src/remove_ai_watermarks/humanizer.py)),
+  reads only its own argument (`humanizer.py:79`),
   and `adaptive_polish` touches the source only through one float. But reimport was
   never the binding risk:
   `cv2.addWeighted(img_f, 1.0 + amount, blurred, -amount, 0.0)` at

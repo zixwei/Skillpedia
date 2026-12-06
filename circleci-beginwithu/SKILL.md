@@ -445,6 +445,6 @@ jobs:
 
 ## Related Skills
 
-- [github-actions](../github-actions/) - GitHub CI/CD
-- [docker-management](../../containers/docker-management/) - Container builds
-- [aws-ecs-fargate](../../../infrastructure/cloud-aws/aws-ecs-fargate/) - ECS deployments
+- github-actions - GitHub CI/CD
+- docker-management - Container builds
+- aws-ecs-fargate - ECS deployments

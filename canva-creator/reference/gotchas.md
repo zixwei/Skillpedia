@@ -245,7 +245,7 @@ field. Verify every image field has a confirmed `asset.id` before calling
 
 **Why it matters:** Canva's autofill response returns short-lived,
 authenticated CDN URLs from `design.canva.ai`. These expire within minutes.
-If Muse AI embeds them as markdown images (`![](design.canva.ai/...)`), they
+If Muse AI embeds them as markdown images (``), they
 render as broken "Show Image" placeholders by the time the message is shown.
 
 ### ✗ Bad

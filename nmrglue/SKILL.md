@@ -35,7 +35,7 @@ for conversion boundaries, axis calibration, and quantitative limits.
    in MHz, carrier in ppm, observed nucleus, and the sign convention from the acquisition
    or a known reference. Determine whether digital-filter/group-delay removal has already
    occurred. Do not infer these from array length or typical instrument defaults.
-2. Copy [assets/processing.json](assets/processing.json) and replace its synthetic example
+2. Copy assets/processing.json and replace its synthetic example
    values with the measured parameters and explicit processing choices. Its sign `-i`
    means a resonance at offset `f = (ppm - carrier_ppm) * observation_mhz` has time
    dependence `exp(-2*pi*i*f*t)`. Select `+i` only for the opposite convention; the helper

@@ -97,7 +97,7 @@ Draft from the past submissions and the organization's actual program data. Meth
 
 When a number or a reference is missing, leave a clearly marked gap with the exact question the owner needs to answer. A gap the owner fills in five minutes beats an invented figure that survives into three future proposals because it was already written down.
 
-Cover letters and any correspondence to the funder read [the shared voice profile](../../shared/voice-profile.md) so they sound like the organization.
+Cover letters and any correspondence to the funder read [the shared voice profile](../shared/voice-profile.md) so they sound like the organization.
 
 ## Step 6 — Review and submit, with approval
 

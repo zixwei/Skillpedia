@@ -28,13 +28,13 @@ These are ARM frontend / network blips, not configuration problems — they almo
 
 Both shells have a ready-to-call wrapper that implements the loop, the transient-error filter, and the backoff. Prefer these over inlining the loop:
 
-- Bash / zsh (Linux, macOS): [`scripts/retry-az-create.sh`](../scripts/retry-az-create.sh)
+- Bash / zsh (Linux, macOS): `scripts/retry-az-create.sh`
   ```bash
   ./scripts/retry-az-create.sh \
       "az group show -n my-rg --only-show-errors" \
       "az group create -n my-rg -l eastus2"
   ```
-- PowerShell (Windows): [`scripts/retry-az-create.ps1`](../scripts/retry-az-create.ps1)
+- PowerShell (Windows): `scripts/retry-az-create.ps1`
   ```powershell
   .\scripts\retry-az-create.ps1 `
       -ShowCommand "az group show -n my-rg --only-show-errors" `

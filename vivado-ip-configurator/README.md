@@ -30,7 +30,7 @@ flags are on, and reports coverage per phrase of your prompt.
 - **Vivado** with a project open and a **block design open** (the skill operates on
   `get_bd_cells`; there is a standalone `create_ip` fallback for parameters that only exist
   outside IPI).
-- **Vivado MCP Server** — see [docs/reference/vivado-mcp-tools.md](../../docs/reference/vivado-mcp-tools.md).
+- **Vivado MCP Server** — see docs/reference/vivado-mcp-tools.md.
   The skill uses exactly three tools: `vivado_doc_search`, `vivado_execute`, and
   `vivado_log_messages`.
 - An agent that supports skills (Claude Code, Cursor, or the Copilot/VS Code integration).

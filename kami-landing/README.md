@@ -30,7 +30,7 @@ A single self-contained HTML file with:
 The skill is "agent-driven, no script": there's no `compose.ts`. The
 agent reads `SKILL.md`, gathers the brief, then writes
 `out/index.html` directly using the tokens and components catalogued
-in [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md).
+in `design-systems/kami/DESIGN.md`.
 
 To preview the canonical OpenDesign instance:
 
@@ -62,7 +62,7 @@ design-templates/kami-landing/
 
 ## See also
 
-- [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md) — the full token spec.
+- `design-systems/kami/DESIGN.md` — the full token spec.
 - [`design-templates/kami-deck/`](../kami-deck/) — sibling skill that produces a
   slide deck in the same kami language.
 - Upstream: [`tw93/kami`](https://github.com/tw93/kami) — original

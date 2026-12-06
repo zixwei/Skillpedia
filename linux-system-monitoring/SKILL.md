@@ -30,8 +30,8 @@ Alma, Oracle) equivalents are in the matrix.
 
 In `sk-*` scripts use the `common.sh` primitives (`pkg_install`, `svc_name`,
 `firewall_allow`) instead of hardcoding the family. See
-[`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`linux-bash-scripting` and
+`docs/multi-distro/plan.md`.
 
 ## Use when
 
@@ -190,4 +190,4 @@ Full command reference with output interpretation: `references/monitoring-comman
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

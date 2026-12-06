@@ -1,8 +1,8 @@
 # Third-party licences — `coco-diagram`
 
-This skill is adapted from [diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery, MIT, upstream v2.3.2. That upstream MIT notice is reproduced verbatim in [`LICENSE`](LICENSE) beside this file.
+This skill is adapted from [diagram-design](https://github.com/cathrynlavery/diagram-design) by Cathryn Lavery, MIT, upstream v2.3.2. That upstream MIT notice is reproduced verbatim in `LICENSE` beside this file.
 
-Upstream in turn bundles icon artwork from the third-party sources below, and that artwork ships here too — the icon path data lives inline in [`references/primitive-icons.md`](references/primitive-icons.md) and [`assets/icons.html`](assets/icons.html). Each source is redistributed under its own licence, reproduced by reference below. This file exists so those obligations travel with the copy rather than resting on inline mentions alone.
+Upstream in turn bundles icon artwork from the third-party sources below, and that artwork ships here too — the icon path data lives inline in [`references/primitive-icons.md`](references/primitive-icons.md) and `assets/icons.html`. Each source is redistributed under its own licence, reproduced by reference below. This file exists so those obligations travel with the copy rather than resting on inline mentions alone.
 
 ## Tabler Icons
 

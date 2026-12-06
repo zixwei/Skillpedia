@@ -103,4 +103,4 @@ python3 <plugin_dir>/scripts/vault_lint.py "${OBSIDIAN_VAULT_PATH:-$HOME/Obsidia
 ## 📚 Reference Documentation
 - **OKF v0.2 Specification**: [references/okf_spec.md](references/okf_spec.md)
 - **Compiler Ingestion Protocol**: [references/compiler_protocol.md](references/compiler_protocol.md)
-- **Extraction Helper**: [scripts/extract_source.py](scripts/extract_source.py)
+- **Extraction Helper**: scripts/extract_source.py

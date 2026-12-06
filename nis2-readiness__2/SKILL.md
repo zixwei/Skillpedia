@@ -72,4 +72,4 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/incident_reporting_article23.md`](references/incident_reporting_article23.md) — significance, the three reports, 2024/2690 thresholds, overlap with DORA, CRA and GDPR (7 sources)
 - [`references/article21_measures.md`](references/article21_measures.md) — each measure with typical evidence and the 2024/2690 Annex section (6 sources)
 - [`assets/incident_runbook.md`](assets/incident_runbook.md) — standing set-up and per-incident record
-- [`assets/entities.example.csv`](assets/entities.example.csv), [`assets/incidents.example.csv`](assets/incidents.example.csv), [`assets/assessment.example.csv`](assets/assessment.example.csv), [`assets/profile.example.json`](assets/profile.example.json) — input formats
+- `assets/entities.example.csv`, `assets/incidents.example.csv`, `assets/assessment.example.csv`, `assets/profile.example.json` — input formats

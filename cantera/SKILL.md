@@ -34,7 +34,7 @@ comparing experiments, or interpreting unresolved/two-stage ignition.
 2. Choose constant volume or constant pressure from the physical experiment. Supply K,
    Pa, seconds, and mole amounts explicitly. `mole_amounts` is normalized to mole fractions;
    it is not a mass-fraction mapping. The report includes the normalized initial composition.
-3. Copy [assets/hydrogen-ignition.json](assets/hydrogen-ignition.json) and change its conditions.
+3. Copy assets/hydrogen-ignition.json and change its conditions.
    The supplied H2/O2/Ar case uses Cantera's bundled `h2o2.yaml` for an executable numerical
    example; it is not a recommendation for every hydrogen experiment.
 4. Set a time horizon long enough to observe the temperature rise and the decline of the

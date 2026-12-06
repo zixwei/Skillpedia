@@ -93,7 +93,7 @@ Only when the creator asks: `list_render_queue`, then `export_video` (1080p MP4)
 
 ## Reference
 
-[How a card payment travels in 2 seconds](examples/card-payment-2-seconds.mp4) is a 32.5 second Motion-mode film made with this skill in Subclip at zero credits: local voice, three HyperFrames layers sharing one camera rig and route map, word-anchored dings and whooshes, a CC0 music loop and default captions. [One frame per second](examples/card-payment-2-seconds-contact.jpg). [Silent preview](preview.mp4).
+How a card payment travels in 2 seconds is a 32.5 second Motion-mode film made with this skill in Subclip at zero credits: local voice, three HyperFrames layers sharing one camera rig and route map, word-anchored dings and whooshes, a CC0 music loop and default captions. One frame per second. Silent preview.
 
 ## References
 

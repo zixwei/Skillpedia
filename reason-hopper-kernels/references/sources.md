@@ -16,7 +16,7 @@ result or GPU qualification. The operational procedure is proposed guidance.
 | PTX87 | [PTX ISA 8.7 in CUDA 12.8.0 archive](https://docs.nvidia.com/cuda/archive/12.8.0/parallel-thread-execution/index.html) | Direct section inspection: mbarrier phase/transaction semantics; asynchronous proxies; WGMMA operands/fence/commit/wait and target notes; shared descriptor layouts; ordinary load vector forms; setmaxnreg. Versioned URL plus observed HTML digest is retained, not a fabricated Git SHA. |
 | HTG128 | [Hopper Tuning Guide, CUDA 12.8.0](https://docs.nvidia.com/cuda/archive/12.8.0/hopper-tuning-guide/index.html) | Direct sections 1.4.1.1–1.4.1.3 (occupancy, TMA, clusters). Hardware limits are source facts, not launch defaults or measured occupancy. |
 
-[The inventory](source-inventory.json) retains byte counts, Git blob identities
+The inventory retains byte counts, Git blob identities
 where available, SHA-256, inspection scopes and underlying URLs. Hashing a file
 identifies the inspected snapshot; it does not mean every line was semantically
 reviewed. External original bytes are not retained in this package and remain

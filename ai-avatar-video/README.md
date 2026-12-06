@@ -78,38 +78,38 @@ Browse apps: `belt app list`
 
 | Skill | Description |
 |-------|-------------|
-| [ai-image-generation](tools/image/) | 50+ image models (FLUX, Gemini, Reve, etc.) |
-| [ai-video-generation](tools/video/) | 40+ video models (Veo, Seedance, Wan, etc.) |
-| [llm-models](tools/llm/) | Claude, Gemini, Kimi, GLM |
-| [web-search](tools/llm/) | Tavily, Exa search |
-| [twitter-automation](tools/social/) | X/Twitter API |
+| ai-image-generation | 50+ image models (FLUX, Gemini, Reve, etc.) |
+| ai-video-generation | 40+ video models (Veo, Seedance, Wan, etc.) |
+| llm-models | Claude, Gemini, Kimi, GLM |
+| web-search | Tavily, Exa search |
+| twitter-automation | X/Twitter API |
 
 ### SDKs
 
 | Skill | Description |
 |-------|-------------|
-| [javascript-sdk](sdk/javascript-sdk/) | JS/TS SDK with streaming, tools, React |
-| [python-sdk](sdk/python-sdk/) | Python SDK with async, streaming |
+| javascript-sdk | JS/TS SDK with streaming, tools, React |
+| python-sdk | Python SDK with async, streaming |
 
 ### UI Components
 
 | Skill | Description |
 |-------|-------------|
-| [agent-ui](ui/agent-ui/) | Full agent interface |
-| [chat-ui](ui/chat-ui/) | Chat components |
-| [tools-ui](ui/tools-ui/) | Tool call/result rendering |
+| agent-ui | Full agent interface |
+| chat-ui | Chat components |
+| tools-ui | Tool call/result rendering |
 
 ### Guides
 
 | Category | Topics |
 |----------|--------|
-| [prompting](guides/prompting/) | Prompt engineering, video prompts |
-| [design](guides/design/) | Landing pages, thumbnails, logos |
-| [video](guides/video/) | Storyboards, explainers, ads |
-| [writing](guides/writing/) | Blogs, case studies, newsletters |
-| [social](guides/social/) | LinkedIn, Twitter threads, carousels |
-| [product](guides/product/) | Competitor analysis, personas, launches |
-| [agent](guides/agent/) | Agent self-regulation when stuck or looping |
+| prompting | Prompt engineering, video prompts |
+| design | Landing pages, thumbnails, logos |
+| video | Storyboards, explainers, ads |
+| writing | Blogs, case studies, newsletters |
+| social | LinkedIn, Twitter threads, carousels |
+| product | Competitor analysis, personas, launches |
+| agent | Agent self-regulation when stuck or looping |
 
 ---
 

@@ -293,6 +293,6 @@ Please see [position-figjam-nodes](position-figjam-nodes.md) - "Positioning Node
 
 - **Use top-level `await` and `return`.** `use_figma` supplies the async context; do not wrap the script in an async IIFE or call `figma.closePlugin()`.
 - **Return created or mutated node IDs.** `console.log()` output is not returned to the agent.
-- **Follow the [canonical text-edit recipe](../../figma-use/references/gotchas.md#canonical-text-edit-recipe-font-load--await--mutate--return-ids)** for `sticky.text.characters` — load `sticky.text.fontName` (FigJam sticky default is `Inter Medium`, not Inter Regular), `await`, mutate, return IDs.
+- **Follow the canonical text-edit recipe** for `sticky.text.characters` — load `sticky.text.fontName` (FigJam sticky default is `Inter Medium`, not Inter Regular), `await`, mutate, return IDs.
 - **Use node IDs** from the user message, not `figma.currentPage.selection`.
 - **Verify changes** by returning relevant values with the affected node IDs; use a screenshot when visual verification is needed.

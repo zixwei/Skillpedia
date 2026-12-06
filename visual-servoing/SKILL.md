@@ -11,9 +11,9 @@ metadata:
   publisher: google
 ---
 
-# Eye-in-Hand Visual Servoing ([`Ibvs`](scripts/ibvs.py))
+# Eye-in-Hand Visual Servoing (`Ibvs`)
 
-Use bundled [`Ibvs`](scripts/ibvs.py) (`opencv-python numpy`, CPU only, no GPU
+Use bundled `Ibvs` (`opencv-python numpy`, CPU only, no GPU
 or `torch`) with calibrated camera intrinsics `(fx_px, fy_px, cx_px, cy_px)` and
 hand-eye extrinsics `T_ee_cam` (`T_ee_cam` and `T_world_cam` use OpenCV pinhole
 axes `+X` right, `+Y` down, `+Z` forward; from MJCF use

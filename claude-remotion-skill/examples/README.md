@@ -11,7 +11,7 @@ Four videos built with the remotion-motion-graphics skill, in one Remotion proje
 
 Preview of `FocusCatPromo`. Click it for the MP4 with sound:
 
-[![Focus Cat promo](videos/focus-cat.gif)](https://github.com/haidrrrry/claude-remotion-skill/raw/main/examples/videos/focus-cat-promo.mp4)
+[](https://github.com/haidrrrry/claude-remotion-skill/raw/main/examples/videos/focus-cat-promo.mp4)
 
 ## Run
 

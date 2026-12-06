@@ -13,7 +13,7 @@ metadata:
 
 # Serving and tuning
 
-Use for an SGLang-Omni launch, model recipe, effective configuration, overload or measured optimization. Read [recipes and experiment contract](references/recipes-and-tuning.md) and the root [snapshot](../../references/snapshot.md).
+Use for an SGLang-Omni launch, model recipe, effective configuration, overload or measured optimization. Read [recipes and experiment contract](references/recipes-and-tuning.md) and the root snapshot.
 
 1. Select the model-specific recipe and endpoint; preserve its platform package pins and reference-audio requirements. Match cached checkpoint and config class before starting workers.
 2. Inspect `sgl-omni config resolve` and `config explain` with the same arguments as the proposed launch. Record config, diff and provenance. Resolution is not a no-dependency guarantee: model registry/config imports or model metadata lookup may need optional packages or cached/network metadata.

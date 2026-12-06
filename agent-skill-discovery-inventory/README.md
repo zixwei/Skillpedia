@@ -262,12 +262,12 @@ ls ~/.copilot/skills/agent-skill-discovery
 Found a bug or want to improve discovery?
 
 1. Open an issue: [GitHub Issues](https://github.com/yourusername/claude-superskills/issues)
-2. Submit a PR: [Contributing Guide](../../CONTRIBUTING.md)
+2. Submit a PR: Contributing Guide
 3. Check validation: `./scripts/validate-skill-yaml.sh skills/agent-skill-discovery`
 
 ## License
 
-MIT License - See [LICENSE](../../LICENSE) for details.
+MIT License - See LICENSE for details.
 
 ## What's New in v2.0
 

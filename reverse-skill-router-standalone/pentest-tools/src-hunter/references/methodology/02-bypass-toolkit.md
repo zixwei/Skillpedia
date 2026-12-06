@@ -125,7 +125,7 @@ location='javascript:alert(1)'
 |---------|------|---------|
 | `<div>HERE</div>` | 标签 | `<svg onload=alert(1)>` |
 | `<input value="HERE">` | 引号 | `" autofocus onfocus=alert(1) "` |
-| `<a href="HERE">` | 协议 | `javascript:alert(1)` |
+| `` | 协议 | `javascript:alert(1)` |
 | `<script>var x="HERE"</script>` | 引号 | `";alert(1);//` |
 | `<script>var x={"k":"HERE"}</script>` | JSON | `'-alert(1)-'` 或 `"};alert(1);//` |
 

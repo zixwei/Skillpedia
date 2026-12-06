@@ -64,7 +64,7 @@ alias drive="node .claude/skills/electron-drive-skill/scripts/drive.mjs"
 
 With no configuration, `start` runs `electron .` on whatever is already built.
 For anything else, add `drive.config.json` at your project root (copy
-[`drive.config.json.example`](drive.config.json.example) as a starting point).
+`drive.config.json.example` as a starting point).
 Every field is optional:
 
 ```json

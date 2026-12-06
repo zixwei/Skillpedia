@@ -34,7 +34,7 @@ Distinctive is not automatically beautiful, and beautiful is not automatically r
 
 ## Decide what deserves a drawing
 
-When a new identity is genuinely open, make two credible treatments of **the same actor, verb or relationship** in the same playable situation. Vary something expensive to fake with a skin. A watchful animal can be a long, precarious line broken by a sudden jab, or a compact mass that stores force before releasing it. Both may read clearly. Which belongs in this game, and what pleasure does the other drawing lose? [Original silhouette and timing plate](plates/bird-study.svg)
+When a new identity is genuinely open, make two credible treatments of **the same actor, verb or relationship** in the same playable situation. Vary something expensive to fake with a skin. A watchful animal can be a long, precarious line broken by a sudden jab, or a compact mass that stores force before releasing it. Both may read clearly. Which belongs in this game, and what pleasure does the other drawing lose? Original silhouette and timing plate
 
 For that identity exploration, bring one specific observation from life or an art practice, and one relevant moment from a game maker's work. An approved direction or a small repair does not require reopening the style search. Identify the artistic decision, the condition that made it work there and what you will change here. Draw the result at normal scale in the busiest ordinary frame. Judge the edges, values and motion the player actually sees. For a screen where waiting, reading or looking around is the reward, give the quiet space as much attention as the object. [Source decisions and their costs](references/field-notes.md) · [Composition, characters and materials](references/picture.md)
 

@@ -12,7 +12,6 @@ Art bibles for **AI short-drama production**: scenes + narrative props. The prem
 
 Outputs `art.json`, a Markdown report, and a self-contained `art-report.html`. Reports render with a Chinese UI by default; pass `--lang en` for a fully English report (or set a top-level `"lang": "en"` in art.json — `--lang` wins). Image prompts are always English either way: In English mode the quality-gate labels are translated too (thresholds kept as computed); failing-gate details and all data stay as authored.
 
-![art-report.html](assets/report.webp)
 
 ## The quality gates are code
 

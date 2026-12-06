@@ -47,8 +47,8 @@ python3 "$OIL_MOTION/scripts/compile_scroll_video.py" \
 
 使用两个共享实现：
 
-- [assets/interactive-motion.ts](../assets/interactive-motion.ts)：按 `runtime.controller` 控制帧或视频时间。
-- [assets/chroma-video-renderer.ts](../assets/chroma-video-renderer.ts)：读取 `compile.json.runtime.keying` 并绘制透明 Canvas。
+- assets/interactive-motion.ts：按 `runtime.controller` 控制帧或视频时间。
+- assets/chroma-video-renderer.ts：读取 `compile.json.runtime.keying` 并绘制透明 Canvas。
 
 `frame-scrub` 调用 renderer 的 `render(frame)`。`segment-playback` 或 `autonomous-playback` 在视频按时间播放期间调用 `startLive()`，停止或销毁时调用 `stopLive()`。不要在页面复制 Shader 参数或另写抠色算法。
 

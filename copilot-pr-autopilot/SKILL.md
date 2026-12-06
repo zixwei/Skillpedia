@@ -56,7 +56,7 @@ The full multi-round autopilot (steps 1 → 9 → 1) needs **Triage or Write** p
 
 In single-iteration mode the loop's convergence boolean is `Converged: true` iff `OpenThreadsAwaitingReply == 0` (the agent's side is done). The maintainer-side re-trigger then drives any additional rounds.
 
-Every script dot-sources [scripts/_lib.ps1](scripts/_lib.ps1) which
+Every script dot-sources scripts/_lib.ps1 which
 runs `Assert-GhReady` on load: if `gh` is missing OR `gh auth status`
 fails, the script halts **before any work** with a single actionable
 error message naming the install command and `gh auth login`. The
@@ -83,7 +83,7 @@ Each round runs steps 1–9; step 10 is a one-time cleanup after convergence. Th
    - **Every 10th round (10, 20, 30…) → run the [round-cap recap gate](references/09-convergence.md#round-cap--recap-gate-circuit-breaker) before looping back.** Recap ALL prior rounds against the PR's original scope and pick a verdict: **CONTINUE**, **REVERT-AND-SHIP** (drop drifted commits, ship the in-scope ones), or **HAND-OFF** (escalate to the user). This is the circuit breaker that stops a runaway bot-review loop.
 10. **Cleanup outdated** _(parent, post-convergence, once)_ — see [10-cleanup.md](references/10-cleanup.md)
 
-Convergence is computed by [scripts/02-check-review-status.ps1](scripts/02-check-review-status.ps1) as a single `Converged: true` boolean. Do **not** call `task_complete` until it returns true; print the proof (`HeadOid`, `LatestCopilotReview.commitOid`, `submittedAt`) in the completion message.
+Convergence is computed by scripts/02-check-review-status.ps1 as a single `Converged: true` boolean. Do **not** call `task_complete` until it returns true; print the proof (`HeadOid`, `LatestCopilotReview.commitOid`, `submittedAt`) in the completion message.
 
 ## Gotchas
 
@@ -140,19 +140,19 @@ The bundled scripts enforce the hard correctness invariants (trigger landing via
   partial fix with deferred follow-up. Cross-cutting reply guidance
   and anti-patterns live in
   [references/08-reply-resolve.md](references/08-reply-resolve.md#reply-guidance).
-- [scripts/_lib.ps1](scripts/_lib.ps1) — shared helpers (`Invoke-Gh`,
+- scripts/_lib.ps1 — shared helpers (`Invoke-Gh`,
   `Invoke-GhGraphQL`, `Resolve-RepoCoords`); dot-sourced by every
   script.
-- [scripts/01-request-review.ps1](scripts/01-request-review.ps1) —
+- scripts/01-request-review.ps1 —
   trigger Copilot review and verify pickup via the
   `copilot_work_started` event.
-- [scripts/02-check-review-status.ps1](scripts/02-check-review-status.ps1) —
+- scripts/02-check-review-status.ps1 —
   single-shot snapshot of the PR's Copilot review state; emits
   `Converged: true` only when all three conditions hold.
-- [scripts/03-list-open-threads.ps1](scripts/03-list-open-threads.ps1) —
+- scripts/03-list-open-threads.ps1 —
   every unresolved PR review thread from **all reviewers** (Copilot,
   humans, github-advanced-security, etc.).
-- [scripts/08-reply-and-resolve.ps1](scripts/08-reply-and-resolve.ps1) —
+- scripts/08-reply-and-resolve.ps1 —
   post a reply and resolve in one call.
-- [scripts/10-cleanup-outdated.ps1](scripts/10-cleanup-outdated.ps1) —
+- scripts/10-cleanup-outdated.ps1 —
   safety net for outdated Copilot threads.

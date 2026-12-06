@@ -1,7 +1,7 @@
 # Text watermark validation
 
 This work does not establish market leadership or removal of a private provider's
-production watermark. Read the [coverage catalog](../data/evaluations/text-watermark/catalog.json)
+production watermark. Read the coverage catalog
 for the reviewed provider/model cases, independent reference schemes, source URLs
 and explicit access gaps. It is a source-backed inventory, not an exhaustive list
 of every watermark paper or an assertion that every entry passed a live test.
@@ -116,7 +116,7 @@ meaning changes and rejected valid paraphrases. It was not adopted as the defaul
 Tests cover strict boolean verdicts, retries, visible protected content, literal
 placeholder collisions, empty-output refusal and unchanged destination files.
 
-The [synthetic fidelity pairs](../data/evaluations/text-watermark/fidelity-cases.json)
+The synthetic fidelity pairs
 exercise quantities and bounds, modality, exclusivity, actor roles, causal evidence,
 metrics, service scope and residency versus citizenship, including English,
 Russian and selected Bulgarian cases.
@@ -397,7 +397,7 @@ uv run python scripts/benchmark_alimark_reference.py --help
   hashes and runtime versions are retained. `--alpha` is a local diagnostic
   setting, not an empirically calibrated production FPR.
 
-  The [submission inventory](../data/evaluations/text-watermark/automark-variants.json)
+  The submission inventory
   lists the pinned published candidate source states and baselines. Every source
   object and configuration digest was checked. These are research submissions,
   not provider model versions. Inventory entries remain unexecuted until that

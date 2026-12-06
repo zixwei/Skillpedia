@@ -49,4 +49,4 @@ PowerPoint pixel parity or real projection-distance readability. No reference bu
 
 See the maintained [intent and editing boundaries](intent.md), the
 [golden benchmark review](../../../benchmarks/visual/cases/consulting-dark/golden-roadshow/review.md)
-and the [editable demonstration](../../examples/deckkits/consulting-dark/deck.pptx).
+and the editable demonstration.

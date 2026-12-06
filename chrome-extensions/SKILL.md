@@ -372,7 +372,7 @@ Never generate Manifest V2 code.
 - `chrome.action` not `chrome.browserAction`
 - `chrome.scripting.executeScript` not `chrome.tabs.executeScript`
 - `host_permissions` is separate from `permissions`
-- No inline scripts in HTML — use `<script src="file.js">`
+- No inline scripts in HTML — use ``
 - No inline event handlers — use `addEventListener`
 
 ---

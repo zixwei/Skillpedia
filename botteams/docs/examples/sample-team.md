@@ -37,4 +37,4 @@ suggest:
     on: true
 ---
 
-Copy this file to `teams/<slug>.md`, rename the slug, run it in Grok Bot, then open a pull request. See [CONTRIBUTING.md](../../CONTRIBUTING.md).
+Copy this file to `teams/<slug>.md`, rename the slug, run it in Grok Bot, then open a pull request. See CONTRIBUTING.md.

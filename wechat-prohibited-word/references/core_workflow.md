@@ -183,7 +183,7 @@
 ---
 
 ## 资源索引
-- 脚本：见 [scripts/check_sensitive_words.py](../scripts/check_sensitive_words.py)（用途与参数：一站式公众号违禁词检测，支持三种输入方式——--content 直接传入文案文本，--file 传入TXT/DOC/DOCX等文本类型文件路径自动提取，--url 传入网页地址自动提取（使用Playwright无头浏览器渲染JS动态页面，回退到 requests 静态提取）；--extract-only 仅提取文本不检测，返回 content 和 length；API 使用 POST+JSON 方式调用 https://redfox.hk/story/api/cozeSkill/sensitiveWordSearch，请求头含 X-API-KEY，平台已硬编码为公众号）
+- 脚本：见 scripts/check_sensitive_words.py（用途与参数：一站式公众号违禁词检测，支持三种输入方式——--content 直接传入文案文本，--file 传入TXT/DOC/DOCX等文本类型文件路径自动提取，--url 传入网页地址自动提取（使用Playwright无头浏览器渲染JS动态页面，回退到 requests 静态提取）；--extract-only 仅提取文本不检测，返回 content 和 length；API 使用 POST+JSON 方式调用 https://redfox.hk/story/api/cozeSkill/sensitiveWordSearch，请求头含 X-API-KEY，平台已硬编码为公众号）
 
 ## 注意事项
 - API单次查询支持3000字符；内容总字数上限10000字符。**所有输入类型（文本/文件/网页/图片）超过3000字符且不超过10000字符时均必须暂停并询问用户**：

@@ -181,16 +181,16 @@ Re-grill trigger: [language drift signal, ADR supersession, new bounded context]
 
 ## Related Agents
 
-- [cs-grill-master](../../grill-me/agents/cs-grill-master.md) — plan-only grill (sibling skill, no docs anchor)
-- [cs-skill-author](../../write-a-skill/agents/cs-skill-author.md) — different domain (skill authoring)
-- [cs-caveman-mode](../../caveman/agents/cs-caveman-mode.md) — different mode (compression)
-- [cs-handoff-author](../../handoff/agents/cs-handoff-author.md) — uses grill output for session handoff
+- cs-grill-master — plan-only grill (sibling skill, no docs anchor)
+- cs-skill-author — different domain (skill authoring)
+- cs-caveman-mode — different mode (compression)
+- cs-handoff-author — uses grill output for session handoff
 
 ## References
 
-- Skill: [../skills/grill-with-docs/SKILL.md](../skills/grill-with-docs/SKILL.md)
-- Format specs: [ADR-FORMAT.md](../skills/grill-with-docs/ADR-FORMAT.md), [CONTEXT-FORMAT.md](../skills/grill-with-docs/CONTEXT-FORMAT.md)
-- Sibling command: [`/cs-grill-with-docs`](../commands/cs-grill-with-docs.md)
+- Skill: ../skills/grill-with-docs/SKILL.md
+- Format specs: ADR-FORMAT.md, CONTEXT-FORMAT.md
+- Sibling command: `/cs-grill-with-docs`
 
 ---
 

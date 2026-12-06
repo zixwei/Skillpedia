@@ -427,6 +427,6 @@ jobs:
 
 ## Related Skills
 
-- [sast-scanning](../sast-scanning/) - Code vulnerabilities
-- [container-scanning](../container-scanning/) - Container dependencies
-- [github-actions](../../../devops/ci-cd/github-actions/) - CI integration
+- sast-scanning - Code vulnerabilities
+- container-scanning - Container dependencies
+- github-actions - CI integration

@@ -50,7 +50,7 @@ curl -sL "https://r.jina.ai/https://www.springfieldspringfield.co.uk/view_episod
 
 **判断成功（两条必须同时满足）**：
 1. 页面标题含剧名（找不到该剧时网站返回的错误页标题只有集数没有剧名，且正文只剩导航链接，长度也可能上万字符——不要只看长度）
-2. 正文含大量对话行（连续的口语句子），而非以 `[链接](url)` 为主的导航内容
+2. 正文含大量对话行（连续的口语句子），而非以 `链接` 为主的导航内容
 
 **注意**：Springfield 已基本停更，2023 年后的新剧（如 The Pitt、Severance、White Lotus S3）都没有收录。方法 A 失败一次就果断转方法 B，不要反复试。
 

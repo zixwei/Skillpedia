@@ -7,7 +7,7 @@ description: Use when asked to review, critique, refine or polish a design or sc
 
 ## Overview
 
-Critique the screen people will **see**, not the source you can read: render it first. Run the [rules](references/rules.md) as a checklist, rank what you find by how much it hurts the person using the screen, and **report before you change anything**, unless you were asked to refine. When you refine, fix only what the findings name, then look again.
+Critique the screen people will **see**, not the source you can read: render it first. Run the rules as a checklist, rank what you find by how much it hurts the person using the screen, and **report before you change anything**, unless you were asked to refine. When you refine, fix only what the findings name, then look again.
 
 ## When to use
 
@@ -37,7 +37,7 @@ Critique the screen people will **see**, not the source you can read: render it 
    - What is the one next action?
 
    If you cannot render, say so at the top of your answer, and mark the findings that need a render to confirm.
-2. **Run every rule group** in [the rules](references/rules.md): hierarchy, space, stability, interaction feel, contrast and colour, text, consistency, motion. Check each state the screen shows, not only the default.
+2. **Run every rule group** in the rules: hierarchy, space, stability, interaction feel, contrast and colour, text, consistency, motion. Check each state the screen shows, not only the default.
 3. **Rank the findings by impact** on the person:
    - blocks or misleads;
    - slows down;

@@ -12,13 +12,12 @@ Give it a **screen recording of handwriting** (or a photo of handwriting) and it
 
 > The skill's own instructions and reference docs (`SKILL.md`, `references/`) are written in Chinese. Claude follows them whatever language you talk to it in.
 
-![preview](examples/opus5/preview.jpg)
 
-See the finished piece at [`examples/opus5/opus5.html`](examples/opus5/opus5.html) (download it and open it in a browser): the handwritten "Opus5" stands up, and two medieval little men, Dario and Altman, fight three rounds over this sheet of paper.
+See the finished piece at `examples/opus5/opus5.html` (download it and open it in a browser): the handwritten "Opus5" stands up, and two medieval little men, Dario and Altman, fight three rounds over this sheet of paper.
 
 ## Usage
 
-Once installed (see the [root README](../../README.en.md#installation)), hand the video or photo to Claude Code and just say:
+Once installed (see the root README), hand the video or photo to Claude Code and just say:
 
 > Make the handwriting in this video stand up and tell a story about XX
 

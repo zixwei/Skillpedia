@@ -1,6 +1,6 @@
 # Assembled productions are one video
 
-Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow [video-studio](../../video-studio/SKILL.md) and do not acquire extra approvals from this reference.
+Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow video-studio and do not acquire extra approvals from this reference.
 
 The parent plan authorizes its child compositions. Children use assembler audio ownership and never ask for individual plan or preview approvals.
 

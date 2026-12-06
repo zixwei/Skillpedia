@@ -15,9 +15,9 @@ notes into production-grade `.ttf` / `.otf` fonts and natural multi-page handwri
 
 ## Bundled Helpers & References
 
-- **Component & Flow Analyzer:** [analyze_sheet.py](./scripts/analyze_sheet.py)
-- **Font Compilation Engine:** [font_core.py](./scripts/font_core.py)
-- **Handwritten PDF Composer:** [pdf_composer.py](./scripts/pdf_composer.py)
+- **Component & Flow Analyzer:** analyze_sheet.py
+- **Font Compilation Engine:** font_core.py
+- **Handwritten PDF Composer:** pdf_composer.py
 - **Copy-Paste Prompt Playbook:** [prompts.md](./references/prompts.md)
 - **Tuning & Troubleshooting Guide:** [tuning_guide.md](./references/tuning_guide.md)
 
@@ -26,7 +26,7 @@ notes into production-grade `.ttf` / `.otf` fonts and natural multi-page handwri
 ## Workflow
 
 ### Phase 1 — Inspect Samples & Segment Glyphs
-1. Run [analyze_sheet.py](./scripts/analyze_sheet.py) on every character/symbol photo:
+1. Run analyze_sheet.py on every character/symbol photo:
    ```bash
    python scripts/analyze_sheet.py "<sheet_image>" --out-dir ./analysis --thresh 65 --min-area 12
    ```
@@ -40,7 +40,7 @@ notes into production-grade `.ttf` / `.otf` fonts and natural multi-page handwri
    - Visually inspect whether the reference uses plain paper or 4-side pen margins, what ink colors are used, and whether underline flourishes exist (omit underlines unless requested).
 
 ### Phase 2 — Build & Verify Smooth `.ttf` and `.otf` Fonts
-1. Use [font_core.py](./scripts/font_core.py) (`load_ink_and_components`, `collect_region_ink`, `crop_to_harmonized_mask`, `compile_ttf_and_otf`, `render_font_previews`):
+1. Use font_core.py (`load_ink_and_components`, `collect_region_ink`, `crop_to_harmonized_mask`, `compile_ttf_and_otf`, `render_font_previews`):
    - **Preserve inner holes:** Never flood-fill holes on closed loops (`0, 4, 6, 8, 9, a, b, d, e, g, o, p, q, A, B, D, O, P, Q, R, α, δ, θ, ρ, σ, φ, ∇, &, %, @`).
    - **Uniform slim stroke:** Use Euclidean SDF normalization (`STROKE_RADIUS_PX = 27.0`, `STROKE_MIN_PX = 22.0`, `SMOOTH_SIGMA_PX = 4.5`) so thin hairlines strengthen without collapsing tight loops and thick strokes slim evenly.
    - **Zero black boxes:** Provide a hollow rectangle `.notdef` (`make_notdef_glyph`) and ensure all printable ASCII (`32..126`), Greek letters, and math operators (`± × ÷ ≠ ≈ ≤ ≥ ∑ ∏ √ ∂ ∫ → ⇒ ⊗`) present in target text are mapped via `draw_polyline_mask` if missing from the sheet.
@@ -52,7 +52,7 @@ notes into production-grade `.ttf` / `.otf` fonts and natural multi-page handwri
 - When the user asks for a **second person's handwriting**, work inside a dedicated isolated folder (e.g., `./<person_name>/`) and never edit the original profile's scripts or outputs.
 
 ### Phase 4 — Compose Natural Handwritten PDFs
-Use [pdf_composer.py](./scripts/pdf_composer.py) (`HandwrittenPDFComposer` primitives):
+Use pdf_composer.py (`HandwrittenPDFComposer` primitives):
 1. **Extract target PDF faithfully** (`pymupdf`) so every heading, question, bullet, equation, matrix, boxed table, and diagram block matches the source document. Keep Cover Pages clean (title & subtitle only unless requested otherwise).
 2. **Match flow & realism:**
    - **Dual ink & font pairing:** Use `.otf` with light `bold_pass=True` in dark ink (`INK_BLACK`) for headings/questions/page numbers, and `.ttf` in pen blue (`INK_BLUE`) for answers, equations, matrices, and diagrams.

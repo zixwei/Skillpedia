@@ -43,7 +43,7 @@ a rigged model, code; prompts; Spline's generators), [references/layers.md](refe
 3. **Settle the hero with the user** ([references/hero.md](references/hero.md)): sprites from a generated sheet, an
    image or a 3D model generated in Spline, their own rigged model, or code. Recommend one for the camera and the
    style, give them the prompt to run, and never start a paid generation without their yes.
-4. **Write `scene.json`** (start from [scripts/example-scene.json](scripts/example-scene.json)): the shared `clock`,
+4. **Write `scene.json`** (start from scripts/example-scene.json): the shared `clock`,
    `camera`, `fog`, then a block per part (`ride`, `horizon`, `sprites`, `speedFx`). Then
    `node scripts/compose.mjs scene.json out/` checks every number and writes numbered `run_code` recipes and one
    `scene.html`. The road and the vehicle have their own emitters; add the other parts to a road scene with

@@ -2,7 +2,7 @@
 
 Optional story guidance for a template adaptation that needs an editorial outline; do not load for unchanged template opening/export or a scoped text edit. These examples do not replace reference reconstruction or dictate a template's accepted motion.
 
-For a requested starter draft, selected template defaults and graphics are usable without optional media. For an actual product film, adapt copy, sample brands and data to verified facts; apply the [shared material policy](../../openmotion-production/references/materials.md) when selecting, obtaining or replacing assets.
+For a requested starter draft, selected template defaults and graphics are usable without optional media. For an actual product film, adapt copy, sample brands and data to verified facts; apply the shared material policy when selecting, obtaining or replacing assets.
 
 The three recipes below help adapt the story. They do not identify installed presets or impose a fixed scene count. Implement the chosen outline as native compositions with source files or Studio, following the pinned authoring guide.
 

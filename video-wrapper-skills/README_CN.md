@@ -466,7 +466,7 @@ fc-list :lang=zh
 
 ## 📄 许可证
 
-[MIT License](./LICENSE)
+MIT License
 
 ---
 

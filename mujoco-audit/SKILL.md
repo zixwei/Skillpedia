@@ -29,7 +29,7 @@ materials), consult [`rules/mujoco_asset_standards.md`][asset-standards].
 >
 > **Protect Your Context Window**:
 > * Read **only this `mujoco-audit/SKILL.md` upfront** (`1` `read_file` call). Do **NOT** read all of [`rules/mujoco_asset_standards.md`][asset-standards] upfront—first run `audit_scenarios.py` (§2) and consult [`rules/mujoco_asset_standards.md`][asset-standards] **only on demand** for the specific section(s) that fail.
-> * Do **NOT** read the `.py` implementation source of [`scripts/audit_scenarios.py`](scripts/audit_scenarios.py) or [`../mujoco-showcase-shot/scripts/render_showcase_shot.py`](../mujoco-showcase-shot/scripts/render_showcase_shot.py)—all CLI flags and Python return schemas are documented below.
+> * Do **NOT** read the `.py` implementation source of `scripts/audit_scenarios.py` or `../mujoco-showcase-shot/scripts/render_showcase_shot.py`—all CLI flags and Python return schemas are documented below.
 
 --------------------------------------------------------------------------------
 
@@ -132,7 +132,7 @@ prompt options (or natural-language instructions) directly to your execution:
         first.
 
 > **CRITICAL — Two-Tier Telemetry (`FAIL` vs. `INFO`) & Engineering Judgment**:
-> [`scripts/audit_scenarios.py`](scripts/audit_scenarios.py) uses a strict
+> `scripts/audit_scenarios.py` uses a strict
 > two-tier design:
 >
 > *   **Tier 1 — Genuine Unconditional `FAIL`s**: Only emit `FAIL` (or
@@ -182,7 +182,7 @@ prompt options (or natural-language instructions) directly to your execution:
 ## 2. Running the Static & Dynamic Audit Suite (`audit_scenarios.py`)
 
 Resolve `SKILL_DIR` to the directory containing this `SKILL.md` file. Bundled
-[`scripts/audit_scenarios.py`](scripts/audit_scenarios.py) declares its Python
+`scripts/audit_scenarios.py` declares its Python
 dependencies (`mujoco`, `trimesh`, `scipy`, `numpy`, `Pillow`, `absl-py`) via a
 PEP 723 `# /// script` header, so `uv run` automatically provisions and caches
 an isolated environment on first use:
@@ -684,7 +684,7 @@ When asked to **remediate / fix** an asset (not just detect):
         `<asset_name>/` and create `<asset_name>_mechanical/` per
         [`rules/mujoco_asset_standards.md`][asset-standards] §7.2.
 3.  **Verify After Remediation**:
-    *   Re-run [`scripts/audit_scenarios.py`](scripts/audit_scenarios.py) via
+    *   Re-run `scripts/audit_scenarios.py` via
         `uv run` on the remediated `model.xml` (plus any custom `MjSpec`
         mechanism experiment via `uv run`) to confirm all physical defects are
         resolved.

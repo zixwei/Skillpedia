@@ -20,7 +20,7 @@ Official docs:
 ## Quick Links
 
 1. [concepts/lifecycle-and-events.md](concepts/lifecycle-and-events.md)
-2. [examples/app-context-and-state.md](examples/app-context-and-state.md)
+2. examples/app-context-and-state.md
 3. [references/web-reference-map.md](references/web-reference-map.md)
 4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 
@@ -45,9 +45,9 @@ Official docs:
 
 ## Chaining
 
-- For in-client app APIs and auth flows: [../../zoom-apps-sdk/SKILL.md](../../zoom-apps-sdk/SKILL.md)
-- For identity and OAuth: [../../oauth/SKILL.md](../../oauth/SKILL.md)
-- For cobrowse workflow: [../../cobrowse-sdk/SKILL.md](../../cobrowse-sdk/SKILL.md)
+- For in-client app APIs and auth flows: [../../zoom-apps-sdk/SKILL.md](../zoom-apps-sdk/SKILL.md)
+- For identity and OAuth: [../../oauth/SKILL.md](../oauth/SKILL.md)
+- For cobrowse workflow: [../../cobrowse-sdk/SKILL.md](../cobrowse-sdk/SKILL.md)
 
 ## Operations
 

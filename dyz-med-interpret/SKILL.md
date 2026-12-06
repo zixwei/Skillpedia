@@ -112,5 +112,5 @@ description: >-
 ## 参考材料
 
 - [统计显著性与临床重要性对照表](templates/significance-vs-clinical-importance.md)
-- [虚构教学示例](examples/worked-example.md)
+- 虚构教学示例
 - [方法学与报告规范](references/methodology-references.md)

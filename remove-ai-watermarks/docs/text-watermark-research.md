@@ -45,7 +45,7 @@ flowchart TD
 Both C2PA 2.3/2.4 Appendix A.8 (`C2PATextManifestWrapper`) and `VSRMark`
 (`com.cognitive-proof.vsrmark.1`, entry 39 in the C2PA Soft Binding Algorithm
 Registry synced into
-[`_generated_c2pa_soft_bindings.py`](../src/remove_ai_watermarks/_internal/_generated_c2pa_soft_bindings.py))
+`_generated_c2pa_soft_bindings.py`)
 map each byte $b \in \{0, \dots, 255\}$ bijectively onto the 256 Unicode
 Variation Selectors:
 
@@ -189,7 +189,7 @@ removes those confirmed frame bytes before classifying the remaining selector.
   - A naive strip of `U+E0000`..`U+E007F` breaks ISO 3166-2 regional subdivision
     flags (England `🏴󠁧󠁢󠁥󠁮󠁧󠁿`, Scotland `🏴󠁧󠁢󠁳󠁣󠁴󠁿`, Wales `🏴󠁧󠁢󠁷󠁬󠁳󠁿`), which are encoded as
     `U+1F3F4` (`WAVING BLACK FLAG`) followed by `U+E0020..U+E007E` tag characters
-    and terminated by `U+E007F` (`CANCEL TAG`). [`text.py`](../src/remove_ai_watermarks/text.py)
+    and terminated by `U+E007F` (`CANCEL TAG`). `text.py`
     identifies and preserves valid `U+1F3F4..U+E007F` subdivision flag sequences
     (`_subdivision_flag_tag_indices`) using the CLDR validity criteria in
     [UTS #51 Annex C](https://www.unicode.org/reports/tr51/#Valid_Emoji_Tag_Sequences).
@@ -199,7 +199,7 @@ removes those confirmed frame bytes before classifying the remaining selector.
     (such as `❤️` = `U+2764 U+FE0F` or skin-tone/profession ZWJ sequences
     `👨🏻❤️👨🏻` = `U+1F468 U+1F3FB U+200D U+2764 U+FE0F U+200D U+1F468 U+1F3FB`),
     while unconditionally keeping `U+200D` fails to strip `U+200D` delimiters in
-    zero-width encoders (`zengkan0703/text-watermark`). [`text.py`](../src/remove_ai_watermarks/text.py)
+    zero-width encoders (`zengkan0703/text-watermark`). `text.py`
     preserves single `U+FE0E`/`U+FE0F` presentation selectors in registered
     Unicode emoji variation pairs, preserves `U+200D` when joining two emoji pictographs
     (skipping intermediate skin-tone/VS16 modifiers via `_neighbor_skipping_modifiers`)
@@ -215,7 +215,7 @@ removes those confirmed frame bytes before classifying the remaining selector.
 
 ### Provider and reference boundaries
 
-The [coverage catalog](../data/evaluations/text-watermark/catalog.json) is the
+The coverage catalog is the
 source of truth for reviewed provider/model entries and source URLs. Anthropic,
 OpenAI and Google production text-detector access is not configured in this
 study. Windows AI uses a published character sequence, tested separately as a
@@ -295,7 +295,7 @@ the specific generator/detector configuration saved with a run.
      3. Picks keyed column $J(c_t) \in \{0, \dots, m-1\}$ under `SUB_COL` and
         samples $y_t$ from the distortion-free reweighted law
         $Q(v \mid J) \propto P(v \mid y_{<t}) \frac{m \, \pi_{b(c_t, v), J}}{p_{\text{blk}}(b(c_t, v))}$.
-     4. At detection time ([`score_textgrain_text`](../src/remove_ai_watermarks/text.py)),
+     4. At detection time (`score_textgrain_text`),
         each unique $(h+1)$-gram $(c_t, y_t)$ is scored once via
         $Y_t = -\ln(1 - U_{b(c_t, y_t), J(c_t)}) \sim \operatorname{Exp}(1)$ under $H_0$:
 
@@ -312,10 +312,10 @@ the specific generator/detector configuration saved with a run.
    $z(v) = \rho G^*(v) + \sqrt{1 - \rho^2}\eta(v)$ ($\rho = 0.9$), and runs a
    memoryless unit-exponential race $E(v) = -\ln \Phi(z(v)) \sim \operatorname{Exp}(1)$,
    selecting $y_t = \arg\min_v E(v) / P(v \mid y_{<t})$. Because $E(v)$ is
-   marginally $\operatorname{Exp}(1)$ for every $\rho \in [0, 1)$, each step is
+   marginally $\operatorname{Exp}(1)$ for every $\rho \in 0, 1)$, each step is
    strictly distortion-free and leftover clocks $E'(v) = E(v) - \tau P(v)$ remain
    i.i.d. $\operatorname{Exp}(1)$ under speculative decoding (`verify_block_j`).
-   At detection time ([`score_textseal2_text`](../src/remove_ai_watermarks/text.py)),
+   At detection time ([`score_textseal2_text`),
    each unique $(c_t, y_t)$ pair is scored via
    $s_t = -\ln \Phi(-G^*(y_t)) \sim \operatorname{Exp}(1)$ under $H_0$.
 
@@ -432,13 +432,13 @@ exponent $s = 1.05$).
 ## Two-stage text watermark removal architecture
 
 `remove-ai-watermarks` implements text support in
-[`src/remove_ai_watermarks/text.py`](../src/remove_ai_watermarks/text.py) as two
+`src/remove_ai_watermarks/text.py` as two
 composable stages exposed through both the Python API and the
 `remove-ai-watermarks text` CLI group:
 
 1. **Deterministic metadata & steganography inspection and removal (`identify_text`, `remove_text_metadata`, `remove-ai-watermarks text identify`, `remove-ai-watermarks text metadata`)**:
    - Runs with **zero ML or pixel dependencies** (pure Python standard library +
-     [`_internal/c2pa.py`](../src/remove_ai_watermarks/_internal/c2pa.py)), so
+     `_internal/c2pa.py`), so
      it works in the bare package, Homebrew installs, and the MCP server.
    - Detects, decodes, and strips:
      - C2PA 2.3/2.4 Appendix A.8 `C2PATXT\0` trailing Variation Selector
@@ -546,7 +546,7 @@ repositories across four domains:
      - Repetition separator (`SEPARATOR_CHAR`): `U+2004` (`THREE-PER-EM SPACE`) prepended before each repeated copy of the transcoded payload across the document's inter-word spaces.
    - **`InnamarkTag` wire framing (`InnamarkTag.kt`)**:
      - Begins with a 1-byte `TYPE_TAG`: bit 7 (`0x80`) = Custom, bit 6 (`0x40`) = RFC 1951 raw `Deflate`, bit 5 (`0x20`) = Sized (followed by a 4-byte little-endian `uint32` total tag byte length), bits 4-3 (`0x18`) = checksum mode (`0x00` none, `0x10` 4-byte little-endian CRC32 computed with `0x00000000` placeholder, `0x08` 32-byte SHA3-256 computed with `0xFF`×32 placeholder), bits 2-0 (`0x07`) = reserved `000`.
-   - **Our support**: [`text.py`](../src/remove_ai_watermarks/text.py) implements both `encode_innamark` and `_detect_innamark_payload` (verifying CRC32/SHA3-256, decompressing raw Deflate, majority-voting across `U+2004`-delimited repetitions, reporting `innamark_whitespace` in `identify_text`, and normalizing all Innamark spaces back to `U+0020` in `remove_text_metadata`).
+   - **Our support**: `text.py` implements both `encode_innamark` and `_detect_innamark_payload` (verifying CRC32/SHA3-256, decompressing raw Deflate, majority-voting across `U+2004`-delimited repetitions, reporting `innamark_whitespace` in `identify_text`, and normalizing all Innamark spaces back to `U+0020` in `remove_text_metadata`).
 
 2. **`KuroLabs/stegcloak` (`stegcloak.js`, `components/{compact.js,encrypt.js,message.js}`)**:
    - **Exact 6-character alphabet (`zwc`)**: `["\u200c", "\u200d", "\u2061", "\u2062", "\u2063", "\u2064"]` (`ZWNJ`, `ZWJ`, and the 4 Invisible Math Operators `U+2061..U+2064`).
@@ -554,14 +554,14 @@ repositories across four domains:
    - **Optional encryption (`encrypt.js`)**: PBKDF2-SHA512 (10,000 iterations, 8-byte random salt) -> AES-256-CTR + optional 32-byte HMAC-SHA256.
    - **Mode flag & base-4 dibit encoding (`message.js`)**: Maps dibits `"00" -> U+200C`, `"01" -> U+200D`, `"10" -> U+2061`, `"11" -> U+2062`, prepending mode flag `U+200C` (`encrypt+hmac`), `U+200D` (`encrypt`), or `U+2061` (`unencrypted`).
    - **Pair-compression ("Huffman") table (`zwcHuffMan`)**: Finds the top 2 doubled characters among `zwc[0..3]`, encodes their ordered pair index `0..5` as the leading character `secret[0] = zwc[flagIdx]`, and replaces `zwcA+zwcA` with `U+2063` and `zwcB+zwcB` with `U+2064`.
-   - **Our support**: `_detect_stegcloak_stream` in [`text.py`](../src/remove_ai_watermarks/text.py) reverses the pair-compression table, validates the mode flag and dibit alignment, XORs `0xFF`, and reports the StegCloak mode and payload before `_extract_and_strip_stego_codepoints` strips the stream.
+   - **Our support**: `_detect_stegcloak_stream` in `text.py` reverses the pair-compression table, validates the mode flag and dibit alignment, XORs `0xFF`, and reports the StegCloak mode and payload before `_extract_and_strip_stego_codepoints` strips the stream.
 
 3. **Variation Selector steganography suites (`paulgb/emoji-encoder`, `prospectorlabs/subtext-spec`, `chinmay29hub/stegmoji`, `cfoudysec/phantomoji_2.0`, `norandom/watermarks-remover`)**:
    - **`paulgb/emoji-encoder` (`app/encoding.ts`)**: 1-byte-per-VS bijection (`0..15 -> U+FE00..U+FE0F`, `16..255 -> U+E0100..U+E01EF`).
    - **`prospectorlabs/subtext-spec` (`spec.md` v0.3)**: Uses the same 256-VS bijection with a `0xAB 0xCD` + 4B big-endian length + `version=1` + `flags` + `type_tag` wire header, and inserts `U+200A` (`HAIR SPACE`) every 30 VS codepoints to prevent LINE Messenger's word-wrap engine from replacing the 31st consecutive invisible character with `U+202F`.
    - **`chinmay29hub/stegmoji` (`lib/steganography.js`)**: Binary 1-bit-per-VS channel using only `U+FE0E` (`0`) and `U+FE0F` (`1`) with a 1-byte flags header (`0x00` raw UTF-8, `0x01` zlib DEFLATE, `0x02` AES-GCM).
    - **`cfoudysec/phantomoji_2.0` (`phantomoji.js`)**: Supports `vs` (256-VS), `tag` (`U+E0020..U+E007E`), and `zw` (base-4 dibit `200B=00, 200C=01, 200D=10, 2060=11`).
-   - **Our support**: `_detect_variation_selector_stego_payload` and `_detect_zero_width_binary_payload` in [`text.py`](../src/remove_ai_watermarks/text.py) decode all four formats (including `U+200A`-split Subtext streams and `VS15`/`VS16` StegMoji frames).
+   - **Our support**: `_detect_variation_selector_stego_payload` and `_detect_zero_width_binary_payload` in `text.py` decode all four formats (including `U+200A`-split Subtext streams and `VS15`/`VS16` StegMoji frames).
 
 4. **`rm-rf-prod/GroundTruth-MCP`, `zengkan0703/text-watermark`, `jaceddd/text_watermark`, `BitJacker/no-watermark`, and `mattkwan-zz/snow`**:
    - **`GroundTruth-MCP` (`src/utils/watermark.ts`)**: Embeds a 64-bit binary watermark (`32-bit installId` + `32-bit nonce`) right after the first `\n` using `U+2061` (`0`) and `U+2062` (`1`).
@@ -582,13 +582,13 @@ repositories across four domains:
 
 2. **`dimitar-grigorov/clean-ai-watermarks` (`clean-ai-watermarks.js`) & `mishan/no-ai-marks` (`no_ai_marks/chars.py`)**:
    - `clean-ai-watermarks` calibrates against Unicode 16.0.0 `DerivedCoreProperties.txt` (`Default_Ignorable_Code_Point`), adding Shorthand format controls (`U+1BCA0..U+1BCA3`), Musical format controls (`U+1D173..U+1D17A`), and all 66 Unicode noncharacters (`U+FDD0..U+FDEF`, `(cp & 0xFFFE) == 0xFFFE`).
-   - `mishan/no-ai-marks` introduces the **right-non-joining Arabic ZWNJ rule**: even inside Arabic script, `U+200C` (`ZWNJ`) placed after a right-non-joining Arabic letter (`{0x0622, 0x0623, 0x0624, 0x0625, 0x0627, 0x062F, 0x0630, 0x0631, 0x0632, 0x0648, 0x0698}` - Alef variants, Dal, Thal, Reh, Zain, Waw, Jeh) has zero calligraphic shaping effect and is a hidden watermark. We adopted this exact rule (`_NON_JOINING_ARABIC_CPS`) in [`text.py`](../src/remove_ai_watermarks/text.py).
+   - `mishan/no-ai-marks` introduces the **right-non-joining Arabic ZWNJ rule**: even inside Arabic script, `U+200C` (`ZWNJ`) placed after a right-non-joining Arabic letter (`{0x0622, 0x0623, 0x0624, 0x0625, 0x0627, 0x062F, 0x0630, 0x0631, 0x0632, 0x0648, 0x0698}` - Alef variants, Dal, Thal, Reh, Zain, Waw, Jeh) has zero calligraphic shaping effect and is a hidden watermark. We adopted this exact rule (`_NON_JOINING_ARABIC_CPS`) in `text.py`.
 
 3. **`norandom/watermarks-remover` (`src/wm_hook/`) & `obrenoalvim/no-watermark` (`src/nowatermark/`)**:
    - Both enforce **forward-bounded subdivision flag validation**: `U+1F3F4` followed by `2..6` alphanumeric tag characters (`0xE0030..0xE0039`, `0xE0061..0xE007A`) terminated by `U+E007F`, preventing an attacker from smuggling arbitrary tag payloads after a valid flag's cancel tag. The library now checks CLDR validity for the enclosed subdivision or numeric region code.
 
 4. **`pixelstrunk/watermark-cleaner` (`python/watermark_cleaner/layers/`, `rules/*.json`) & `BitJacker/no-watermark` (`crates/nowm-core/src/homoglyph.rs`)**:
-   - `pixelstrunk/watermark-cleaner` decodes invisible HTML entities (`&ZeroWidthSpace;`, `&zwnj;`, `&zwj;`, `&shy;`, `&#8203;`, `&#x200B;`) before character scrubbing, strips ChatGPT PUA citation blocks (`\ue200cite\ue202turn0search0\ue201`), Gemini `[cite_start]`/`[span_0](start_span)` markers, and Grok `grok_render_citation_card_json`, and preserves typographic NBSP (`00A0, 202F, 2007, 2009`) next to digits or French guillemets (`« » : ; ! ?`).
+   - `pixelstrunk/watermark-cleaner` decodes invisible HTML entities (`&ZeroWidthSpace;`, `&zwnj;`, `&zwj;`, `&shy;`, `&#8203;`, `&#x200B;`) before character scrubbing, strips ChatGPT PUA citation blocks (`\ue200cite\ue202turn0search0\ue201`), Gemini `[cite_start]`/`span_0` markers, and Grok `grok_render_citation_card_json`, and preserves typographic NBSP (`00A0, 202F, 2007, 2009`) next to digits or French guillemets (`« » : ; ! ?`).
    - `BitJacker/no-watermark` treats invisible characters inside a word token as **transparent** during mixed-script homoglyph detection so `passw\u200b\u043erd` is caught and normalized to `password`. We adopted all four mechanisms in `_preprocess_unlocked_prose_segments`.
 
 5. **Minimal regex/JS cleaners (`amanghuman/remove-ai-watermark`, `aabrole/content-cleanup-kit`, `revienta32/chatgpt-watermark-c2pa-remover`, `sageuntethered/chatgpt-watermark-remover`, `LeonardSEO/chatgpt-watermark-remover`, `e3xler/anti-ai-writer`, `zenzired/UnicodeWatermarkCleaner`)**:

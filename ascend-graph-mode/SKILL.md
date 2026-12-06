@@ -88,7 +88,7 @@ Status: **candidate**; empirical validation: **not_run**. This owner combines a
 historical imported skill with a bounded implementation read of official
 `Ascend/torchair` at `e1118e8b0fc1b95190ab53b732c0872989550e20`.
 The [source map](references/torchair-graph-path.md) and
-[readset](references/torchair-graph-readset.json) distinguish inspected code,
+readset distinguish inspected code,
 documentation and test definitions. The read stops at TorchNPU/CANN calls;
 it does not qualify their native implementation, a deployment stack or a speedup.
 The historical `awesome-ascend-skills @ 75ec89ce` import and its UNKNOWN

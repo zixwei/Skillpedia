@@ -10,7 +10,7 @@ A skill for AI agents working in [Subclip](https://subclip.app) that turns a pro
 
 **Product in, 9:16 ad out, as an editable Subclip timeline. No outside API keys, no scripts.**
 
-[Watch the silent preview](preview.mp4). The full capability reference video is `examples/capability-ugc-ad.mp4`.
+Watch the silent preview. The full capability reference video is `examples/capability-ugc-ad.mp4`.
 
 ```
 product + avatar -> angles -> YOU PICK -> script -> prompt sheet -> quote -> speech -> avatar image -> clips -> captions -> QA
@@ -52,17 +52,17 @@ Fictional avatars or your own likeness with your consent only. No health, medica
 
 <p align="center"><sub>Source video: <a href="https://www.youtube.com/watch?v=UplOo693FMg">How To Create Ultra Real AI Avatar</a>, Website Learners, Standard YouTube License</sub></p>
 
-<p align="center"><a href="examples/capability-ugc-ad.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ugc-ad-engine/capability-ugc-ad.gif" alt="Capability reference: a 16 s UGC ad for a fictional mug, three avatar clips, captions, hook, AI label, call to action" width="480"></a><br><sub>Capability reference: a 16 s UGC ad for a fictional mug, three avatar clips, captions, hook, AI label, call to action <a href="examples/capability-ugc-ad.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/ugc-ad-engine/capability-ugc-ad.gif" alt="Capability reference: a 16 s UGC ad for a fictional mug, three avatar clips, captions, hook, AI label, call to action" width="480"><br><sub>Capability reference: a 16 s UGC ad for a fictional mug, three avatar clips, captions, hook, AI label, call to action Play with sound</sub></p>
 
-<p align="center"><img src="examples/angles.jpg" alt="Phase 1 output: the angle table the creator picks from (the single gate)" width="720"><br><sub>Phase 1 output: the angle table the creator picks from (the single gate)</sub></p>
+<p align="center"><br><sub>Phase 1 output: the angle table the creator picks from (the single gate)</sub></p>
 
-<p align="center"><img src="examples/prompt-sheet.jpg" alt="Phase 3 output: one finished block for one clip" width="720"><br><sub>Phase 3 output: one finished block for one clip</sub></p>
+<p align="center"><br><sub>Phase 3 output: one finished block for one clip</sub></p>
 
-<p align="center"><img src="examples/fictional-avatar.jpg" alt="Fictional avatar image made with the 6C method for the example run. Image: gpt-image-2." width="720"><br><sub>Fictional avatar image made with the 6C method for the example run. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Fictional avatar image made with the 6C method for the example run. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/reference-avatar.jpg" alt="Reference avatar image the run starts from" width="720"><br><sub>Reference avatar image the run starts from</sub></p>
+<p align="center"><br><sub>Reference avatar image the run starts from</sub></p>
 
-<p align="center"><img src="examples/reference-generated.jpg" alt="Image generated from that reference" width="720"><br><sub>Image generated from that reference</sub></p>
+<p align="center"><br><sub>Image generated from that reference</sub></p>
 
 <p align="center"><sub>Example ad made for this repository with a fictional product and avatar. Avatar image: gpt-image-2 (Codex CLI image generation). Avatar clips: p-video-avatar. Voice: elevenlabs-flash-v2.5. Reference images supplied by the Subclip owner (generation model not recorded).</sub></p>
 

@@ -81,7 +81,7 @@ example_prompt: |
 
 # open-design-landing-deck
 
-Sister skill to [`open-design-landing`](../open-design-landing/). Same
+Sister skill to `open-design-landing`. Same
 Atelier Zero visual system (warm paper, Inter Tight + Playfair Display,
 italic-serif emphasis, coral dots), but paginated as a **horizontal
 magazine-style swipe deck** instead of a long scrolling page.
@@ -150,13 +150,13 @@ A typical 11-slide pitch:
 
 ### 1. Author `inputs.json`
 
-Start from [`inputs.example.json`](./inputs.example.json) (the Open
+Start from `inputs.example.json` (the Open
 Design pitch deck). The brand block, image strategy, and assets path
 mirror the sister skill — if you already filled out an
 `open-design-landing` brief, copy `brand` and `imagery` over verbatim.
 
 For each slide, pick a `kind` and fill the typed fields from
-[`schema.ts`](./schema.ts). `MixedText` (sans-serif baseline +
+`schema.ts`. `MixedText` (sans-serif baseline +
 italic-serif emphasis spans + coral terminating dot) is the same
 encoding used by the sister skill — see its `inputs.example.json`.
 
@@ -226,7 +226,7 @@ writes one self-contained HTML file.
 
 ## See also
 
-- [`open-design-landing`](../open-design-landing/) — landing page sister skill.
+- `open-design-landing` — landing page sister skill.
 - [`guizang-ppt`](../guizang-ppt/) — the magazine-deck navigation
   pattern this skill borrows.
-- [`design-systems/atelier-zero/DESIGN.md`](../../design-systems/atelier-zero/DESIGN.md) — token spec.
+- `design-systems/atelier-zero/DESIGN.md` — token spec.

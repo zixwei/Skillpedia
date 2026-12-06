@@ -3,7 +3,7 @@
 ## Rendering rules (these broke before — don't change them)
 
 - Each diagram's source lives in its own `<script type="text/plain" id="src-…">`, pointed at by a
-  `<div class="out" data-src="src-…">`. Never `<pre class="mermaid">`: in HTML, `<<page>>`
+  ``. Never `<pre class="mermaid">`: in HTML, `<<page>>`
   starts a tag and the source breaks.
 - The page renders Mermaid itself (cdnjs `mermaid/10.9.1`, `theme: 'base'`, colors from the CSS
   tokens) and re-renders on theme change. Don't rely on a host's built-in Mermaid.

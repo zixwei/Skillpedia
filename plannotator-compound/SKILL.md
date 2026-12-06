@@ -49,7 +49,7 @@ Before starting the analysis, determine which data source is available.
    contains no denied plans, check `~/.claude/projects/`. If present, read
    [references/claude-code-fallback.md](references/claude-code-fallback.md)
    before continuing. That reference explains how to use the bundled parser at
-   [scripts/extract_exit_plan_mode_outcomes.py](scripts/extract_exit_plan_mode_outcomes.py)
+   scripts/extract_exit_plan_mode_outcomes.py
    to extract denial reasons from Claude Code JSONL transcripts. Every phase
    below has a short note explaining what changes in fallback mode — the
    reference file has the details.

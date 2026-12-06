@@ -20,7 +20,6 @@
 
 产出 `storyboard.json` + Markdown + 一个双击就能开的 `storyboard-report.html`：
 
-![storyboard-report.html](assets/report.webp)
 
 ## 质量门：18 道，全是代码
 

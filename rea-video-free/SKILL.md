@@ -106,7 +106,7 @@ Fourier epicycles, convolution integrals, sampling/aliasing):
 1. Generate a cross-platform `hypit.runtime.json` with **only** `@hypit/media-local`
    and `@hypit/provider-html-local` (using `examples/hypit_minimal/init_runtime.mjs`
    or OS-appropriate paths for `chromePath`, `ffmpegPath`, and `ffprobePath`; see
-   [pitfalls-and-templates.md](./references/pitfalls-and-templates.md)). Verify zero
+   pitfalls-and-templates.md). Verify zero
    cloud requests with:
    ```bash
    npx hypit runtime use ./hypit.runtime.json
@@ -169,6 +169,6 @@ Fourier epicycles, convolution integrals, sampling/aliasing):
    label overlays using `Pillow` (see `scripts/qa_compare_grid.py --mode overlay`)
    and composite via `-filter_complex overlay`.
 
-See [pitfalls-and-templates.md](./references/pitfalls-and-templates.md) for
+See pitfalls-and-templates.md for
 cross-platform runtime initialization, `.svs`/`.svml` starter templates, and
 verified pitfall fixes.

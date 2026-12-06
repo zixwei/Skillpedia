@@ -88,17 +88,17 @@ adapter:
     patterns:
       # Express / Koa style
       - type: route
-        regex: '(app|router)\.(get|post|put|delete|patch|all)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: '(app|router)\.(get|post|put|delete|patch|all)\s*\(\s*"\x27["\x27]'
         groups: [_, method, path]
         frameworks: ["express", "koa", "hono"]
       # Fastify
       - type: route
-        regex: '(fastify|server|app)\.(get|post|put|delete|patch)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: '(fastify|server|app)\.(get|post|put|delete|patch)\s*\(\s*"\x27["\x27]'
         groups: [_, method, path]
         frameworks: ["fastify"]
       # NestJS decorators
       - type: route
-        regex: '@(Get|Post|Put|Delete|Patch)\s*\(\s*["\x27]([^"\x27]*)["\x27]?\s*\)'
+        regex: '@(Get|Post|Put|Delete|Patch)\s*\(\s*"\x27["\x27]?\s*\)'
         groups: [method, path]
         frameworks: ["nestjs"]
       # Next.js app router (file-based)
@@ -108,18 +108,18 @@ adapter:
         frameworks: ["next"]
       # Commander CLI
       - type: command
-        regex: '\.command\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: '\.command\s*\(\s*"\x27["\x27]'
         groups: [command_name]
         frameworks: ["commander"]
       # Yargs
       - type: command
-        regex: '\.command\s*\(\s*["\x27]([^"\x27\s]+)'
+        regex: '\.command\s*\(\s*"\x27'
         groups: [command_name]
         frameworks: ["yargs"]
 
   import_analysis:
     list_packages: null  # TS doesn't have a native package lister
-    import_pattern: "from ['\"]([^'\"]+)['\"]|require\\(['\"]([^'\"]+)['\"]\\)"
+    import_pattern: "from '\"['\"]|require\\('\"['\"]\\)"
     source_extensions: [".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs"]
     module_root_file: "package.json"
 
@@ -171,7 +171,7 @@ adapter:
         default_port: 9200
     env_var_patterns:
       - pattern: 'process\.env\.([A-Z_][A-Z0-9_]*)'
-      - pattern: 'process\.env\[[\x27"]([A-Z_][A-Z0-9_]*)[\x27"]\]'
+      - pattern: 'process\.env\[\x27"[\x27"]\]'
 
   linter:
     template_section: "typescript-linter"

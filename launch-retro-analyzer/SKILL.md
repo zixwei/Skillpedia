@@ -84,7 +84,7 @@ On user confirmation, save to `memory/launch/launch-retro-analyzer/YYYY-MM-DD-<l
 
 - **Primary**: [momentum-planner](../momentum-planner/SKILL.md) — turn the keep decisions into the T+1→T+30 momentum plan and identify the next launch moment.
 - **If stakeholders need a formatted writeup**: [report-generator](../report-generator/SKILL.md) — package the retro into a stakeholder-facing report.
-- **If the launch memory should be closed out**: [memory-management](../memory-management/SKILL.md) — archive the campaign records once the registry has attached the outcome snapshot.
+- **If the launch memory should be closed out**: memory-management — archive the campaign records once the registry has attached the outcome snapshot.
 
 **Termination**: inherits the global rules in [skill-contract.md §Termination rules](references/shared/skill-contract.md) — visited-set check (skip any target already run this chain), `max-depth: 3`, and an ambiguity stop (present the options instead of auto-following). Stop when the retro table, decisions, and learnings are delivered and the outcome snapshot is submitted.
 

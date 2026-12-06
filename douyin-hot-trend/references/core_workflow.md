@@ -42,7 +42,7 @@ cd "C:/Users/马祯/.workbuddy/skills/douyin-hot-trend" && python scripts/hotspo
 ```
 
 **日期范围规则**：
-- 日期范围是 **[start_date, end_date)** 左闭右开区间
+- 日期范围是 **start_date, end_date)** 左闭右开区间
 - 例如：`start-date 2026-04-01 --end-date 2026-04-02` 查询的是4月1日当天的数据
 - 例如：`start-date 2026-04-09 --end-date 2026-04-16` 查询的是4月9日至4月15日共7天的数据
 
@@ -82,7 +82,7 @@ cd "C:/Users/马祯/.workbuddy/skills/douyin-hot-trend" && python scripts/hotspo
 **表格绘制规则**：
 1. 排名：默认 `TOP01` 到 `TOP20`（双数字符）；加载更多 `TOP21` 到 `TOP50`
 2. 热度值：保留一位小数，单位统一为 `w`（小写），示例 `1109.6w`
-3. 话题：使用 Markdown 链接格式 `[标题](URL)`
+3. 话题：使用 Markdown 链接格式 `[标题`
 4. 核心内容：30-80字，概括话题主要内容
 
 **加载更多**：

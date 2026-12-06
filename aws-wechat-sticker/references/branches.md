@@ -12,7 +12,7 @@ SKILL.md 只写主路径：定选题 → 定风格 → 排图序 → 生图 → 
 
 **A. 拼成一篇图文发（本套件能全自动走完）**
 
-1. 把 `outline.md` 的配文与图片写成一份 `article.md`：每张图一段 `![形态：画面](imgs/0N.png "配文")`，配文写在 title 参数里才会出图注。
+1. 把 `outline.md` 的配文与图片写成一份 `article.md`：每张图一段 ``，配文写在 title 参数里才会出图注。
 2. 定标题、摘要、作者，跑 `article_init.py` 落 `article.yaml`。
 3. 把第一张（或专门做的一张）复制/生成为文章目录下的 `cover.*`。
 4. 跑 [formatting](../../aws-wechat-article-formatting/SKILL.md) 出 `article.html`，再走 [publish](../../aws-wechat-article-publish/SKILL.md) 的 `full`。

@@ -89,7 +89,7 @@ For **edits**, be specific about what to change:
 After any tool call, always surface the `outputComponents` (Text Description and
 Suggestions) to the user.
 
-See [examples/enhanced-prompt.md](examples/enhanced-prompt.md) for a full
+See examples/enhanced-prompt.md for a full
 before/after prompt enhancement example.
 
 --------------------------------------------------------------------------------
@@ -335,5 +335,5 @@ Download the variant HTML and screenshot urls from `outputComponents` to the
   atmosphere descriptors.
 - [Prompting Keywords](references/prompt-keywords.md) — Technical terms Stitch
   understands best.
-- [Enhanced Prompt Example](examples/enhanced-prompt.md) — Before/after prompt
+- Enhanced Prompt Example — Before/after prompt
   enhancement.

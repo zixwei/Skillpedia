@@ -2,7 +2,7 @@
 
 ## Scope and evidence
 
-This source-derived candidate covers the normal descriptor-pool path in vllm-project/vllm-ascend at `8a8e1e05ecb64a30804c99c8f362909f9a0cb5bf`, tree `5ca8fb3b2c6b9a64d74a3b9a74403ce44014e4a5`. Use the [seven-file ledger](vllm-ascend-native-offload-readset.json) for exact bytes, line bounds and source identities. `F` denotes observed source; `P` denotes a proposed diagnosis or check. Status remains candidate; empirical validation is not_run.
+This source-derived candidate covers the normal descriptor-pool path in vllm-project/vllm-ascend at `8a8e1e05ecb64a30804c99c8f362909f9a0cb5bf`, tree `5ca8fb3b2c6b9a64d74a3b9a74403ce44014e4a5`. Use the seven-file ledger for exact bytes, line bounds and source identities. `F` denotes observed source; `P` denotes a proposed diagnosis or check. Status remains candidate; empirical validation is not_run.
 
 Use this case when the native single CPU-tier offload worker retains host memory after a transfer submission or tracked-job wait, or a proposed change would reuse its CPU pointer/size arrays earlier. These arrays describe copies; they are different from the CPU KV payload mirrors. The case does not establish TorchNPU allocator behavior, physical RAM return, model correctness or a performance improvement.
 

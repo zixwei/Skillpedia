@@ -67,8 +67,8 @@ WeChat original article recommendations update daily at 19:30 with yesterday's d
 
 | #   | Author           | Title                 | Reads |
 | --- | ---------------- | --------------------- | ----- |
-| 1   | [Author A](link) | [Article title](link) | 10w+  |
-| 2   | [Author B](link) | [Article title](link) | 10w+  |
+| 1   | Author A | Article title | 10w+  |
+| 2   | Author B | Article title | 10w+  |
 | …   | …                | …                     | …     |
 
 50 viral original hot articles found; showing first 20.

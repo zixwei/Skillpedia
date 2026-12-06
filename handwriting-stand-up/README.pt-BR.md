@@ -12,13 +12,12 @@ Entregue uma **gravação de tela de algo escrito à mão** (ou uma foto de text
 
 > As instruções e os documentos de referência da skill (`SKILL.md`, `references/`) estão em chinês. O Claude os segue em qualquer idioma que você usar para falar com ele.
 
-![preview](examples/opus5/preview.jpg)
 
-Veja o resultado em [`examples/opus5/opus5.html`](examples/opus5/opus5.html) (baixe e abra direto no navegador): o "Opus5" manuscrito fica de pé, e dois bonequinhos medievais, Dario e Altman, disputam esta folha de papel em três rounds.
+Veja o resultado em `examples/opus5/opus5.html` (baixe e abra direto no navegador): o "Opus5" manuscrito fica de pé, e dois bonequinhos medievais, Dario e Altman, disputam esta folha de papel em três rounds.
 
 ## Uso
 
-Depois de instalar (veja o [README da raiz do repositório](../../README.pt-BR.md#instalação)), entregue o vídeo ou a foto ao Claude Code e diga:
+Depois de instalar (veja o README da raiz do repositório), entregue o vídeo ou a foto ao Claude Code e diga:
 
 > Faça a letra manuscrita deste vídeo ficar de pé e conte uma história sobre XX
 

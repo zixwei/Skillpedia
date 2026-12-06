@@ -1013,5 +1013,5 @@ Use this as a pre-launch gate. Every item should be verified before production.
 
 ## Related Skills
 
-- [ai-agent-security](../ai-agent-security/) -- Agent-specific controls for autonomous tool-using systems.
-- [sast-scanning](../../scanning/sast-scanning/) -- Static analysis to catch insecure coding patterns.
+- ai-agent-security -- Agent-specific controls for autonomous tool-using systems.
+- sast-scanning -- Static analysis to catch insecure coding patterns.

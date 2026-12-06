@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="docs/media/hero.gif" alt="motionmaxxing hero banner, a looksmaxxing face analysis applied to motion: on a dark glitchy ground the default grey serif word motion is measured with blue guide lines marked ?, dashed symmetry lines, a straight linear ease at 45.0 degrees and red, amber and green arrows reading default serif, tracking 0.0 and ease 0.0, with a tiny verdict: mid. A glitch cut, and the same overlays re-snap onto the brand type motionmaxxing, with maxxing in orange, and read measured values: weight 640, softLand 65.0 degrees, snapSettle, tracking minus 0.045 em, and the verdict maxxed, above the line looksmaxxing for motion graphics." width="100%">
 
-<sub>Your keyframes get a face rating: first the default (mid), then the measured version (maxxed). Typography and vector only, no photo of anyone, made with the skill's own runtime. <a href="docs/media/hero.mp4">Watch the MP4</a> &middot; <a href="docs/hero/NOTE.md">how it was made and checked</a></sub>
+<sub>Your keyframes get a face rating: first the default (mid), then the measured version (maxxed). Typography and vector only, no photo of anyone, made with the skill's own runtime. Watch the MP4 &middot; <a href="docs/hero/NOTE.md">how it was made and checked</a></sub>
 
 <br>
 
@@ -52,27 +51,24 @@ The skill's job is to move a film one notch right and to say honestly which notc
 
 Three before / after comparisons. In each, the same brand is filmed twice: once without the skill (mid) and once with it (maxxed). The brands belong to their owners and are used only to show the difference (see [Ethics and credits](#ethics-and-credits)).
 
-**Cluely, mid to maxxed. Same model, same brief: both films were generated with GPT-6.1.** Left: without the skill. Right: with it. You don't need the most expensive model to get motion that looks designed. The difference is the skill, not the price tag. [Watch the MP4](docs/media/cluely-comparison.mp4) (30 s with sound, 1920x600).
+**Cluely, mid to maxxed. Same model, same brief: both films were generated with GPT-6.1.** Left: without the skill. Right: with it. You don't need the most expensive model to get motion that looks designed. The difference is the skill, not the price tag. Watch the MP4 (30 s with sound, 1920x600).
 
-[![Cluely, without the skill on the left and with it on the right, both generated with GPT-6.1](docs/media/cluely-comparison.gif)](docs/media/cluely-comparison.mp4)
 
 The left film is a slide deck: a brand label top-left, a "REAL-TIME ASSISTANCE" tag top-right, a held left headline in two colours, two cards, and a "02 / 05" counter. The right film is the product: the real assist overlay on a lit desktop, the ⌘ + ↵ shortcut as physical keys, then the overlay sitting on a live call.
 
 <br>
 
-**Spotify, mid to maxxed.** Left: without the skill. Right: with it. The without arm is a left headline beside a phone mock-up in every frame. The with arm carries one idea (the green full stop becomes a switch, floods the frame, and becomes the icon) through type, a wall of lines that collapses, and a full-bleed ending. [Watch the MP4](docs/media/spotify-comparison.mp4) (15 s, 2560x720).
+**Spotify, mid to maxxed.** Left: without the skill. Right: with it. The without arm is a left headline beside a phone mock-up in every frame. The with arm carries one idea (the green full stop becomes a switch, floods the frame, and becomes the icon) through type, a wall of lines that collapses, and a full-bleed ending. Watch the MP4 (15 s, 2560x720).
 
-[![Spotify, without the skill on the left and with it on the right](docs/media/spotify-comparison.gif)](docs/media/spotify-comparison.mp4)
 
 <br>
 
-**Wispr Flow, mid to maxxed.** Top: without the skill. Bottom: with it. [Watch the MP4](docs/media/wispr-comparison.mp4) (24 s with sound, 1080x1440).
+**Wispr Flow, mid to maxxed.** Top: without the skill. Bottom: with it. Watch the MP4 (24 s with sound, 1080x1440).
 
 <table>
 <tr>
 <td width="360" valign="top">
 
-[![Wispr Flow, without the skill above and with it below](docs/media/wispr-comparison.gif)](docs/media/wispr-comparison.mp4)
 
 </td>
 <td valign="top">
@@ -188,7 +184,6 @@ A gate that fails is fixed, not argued. Scripts print the numbers and the agent 
 | **G5** no page chrome | No corner labels, tracked-caps labels, counters, timecodes, header or footer bars, kicker over a headline, left headline block beside right-side media, progress bars, letter-typed headlines, or vibe-coded UI cards | `lint.mjs` | take the lanyard off |
 
 <p align="center">
-  <img src="docs/media/gates.png" alt="The page-chrome lint catching a synthetic frame: a tracked-caps brand label, a counter, a timecode, a progress bar and a kicker over a left-aligned headline all fail gate G5." width="100%">
 </p>
 
 ## Install

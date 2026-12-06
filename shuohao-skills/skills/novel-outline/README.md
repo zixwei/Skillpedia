@@ -14,7 +14,6 @@
 
 产出 `outline.json` + Markdown + 一个双击就能开的 `outline-report.html`：
 
-![outline-report.html](assets/report.webp)
 
 ## 质量门：14 道，全部是代码
 

@@ -46,4 +46,4 @@ export ZOOM_WHITEBOARD_MCP_ACCESS_TOKEN="your_zoom_user_oauth_access_token"
 ## Notes
 
 - If a command or skill mentions connectors and you are not connected, continue in standalone mode using the reference docs.
-- If you are unsure which connector is relevant, start with [`/setup-zoom-mcp`](./skills/setup-zoom-mcp/SKILL.md).
+- If you are unsure which connector is relevant, start with `/setup-zoom-mcp`.

@@ -91,7 +91,6 @@ Codex 会自动拉取仓库并配置好全部风格与排版资源。
 - **实测出图效果**：将生成的提示词直接输入生图模型（如 GPT Image 2/2.5），AI 模型将自主完成绝妙的排版构图与字画融合——大字书法标题、诗意对联、印章、日夜均分同辉意象与松弛水墨人物浑然一体：
 
 <p align="center">
-  <img src="images/poster-demo-autumn-equinox.webp" width="360" alt="秋分节气海报实测生成效果">
   <br>
   <em>实测出图案例：#FE-053 (#268) 当代人文水墨漫画 + 主色 C-26 柿子橙 / 点缀色 C-03 普鲁士蓝</em>
 </p>
@@ -175,7 +174,6 @@ editorial风格：Contemporary Literati Ink Cartoon Editorial 风格
 
 下图展示了文字与插图共同构图的效果；它仅作为图文模式演示，不绑定任何编号风格。
 
-![图文模式演示：鸭子与手写文字](images/graphic-text-mode-demo.webp)
 
 ### 模型适配机制说明
 
@@ -197,7 +195,6 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 这里展示了手绘风格的精选预览拼图（FA-001–FA-016，原 001–016）：
 
-![风格精选预览（FA-001–FA-016）](images/A_001-016.webp)
 
 - 🖼️ **[👉 查看更多手绘与写实风格图片（371 种完整风格拼图大表，支持 FA~FI / 001–371 检索）](STYLES.md)**
 - 📄 **[查看风格详细参数表（371 种风格 Markdown 详细表格与特征描述）](styles_200_reorganized.md)**
@@ -211,7 +208,6 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 适合小红书、朋友圈、公众号配图及观点金句卡片，结构包含上下图文、文案主导、双格对照、签名展示等。
 
-![社媒卡分类视口预览](images/layouts/preview-social-cards.webp)
 
 👉 **[查看更多社媒卡图型（21 种完整图鉴与排版提示词）](LAYOUTS.md#social-cards)**
 
@@ -221,7 +217,6 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 适合知识科普、对比清单、流程步骤及数据展示，结构包含金字塔层级、中心主图标注、多行多列对比等。
 
-![信息图分类视口预览](images/layouts/preview-infographics.webp)
 
 👉 **[查看更多信息图图型（35 种完整图鉴与排版提示词）](LAYOUTS.md#infographics)**
 
@@ -231,7 +226,6 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 适合多格叙事、条漫剧情、情绪递进及动态视觉，包含规则四格、起承转合、大格冲击、对角切割等专业分镜。
 
-![漫画分镜分类视口预览](images/layouts/preview-comic-storyboards.webp)
 
 👉 **[查看更多漫画分镜图型（68 种完整图鉴与排版提示词）](LAYOUTS.md#comic-storyboards)**
 
@@ -263,7 +257,6 @@ FH-039 (193)号风格，主题：大唐夜宴
 本项目精选并提炼了 **36 种经典单色主题色**（编号 `C-01` ~ `C-36`，涵盖经典蓝系、清新绿系、古典红绿、浪漫粉紫、暖阳大地、中性色系 6 大色系）。
 无论搭配何种手绘风格与排版结构，只需指定主题色编号，即可统领整张画面的色彩基调；也可在画廊中直接一键复制单色提示词。
 
-![经典单色库预览](images/colors/sheet_01.webp)
 
 - 🎨 **[👉 进入经典单色主题色完整图鉴，浏览全部 36 种单色与提示词 ↗](COLORS.md)**
 - 💻 *（本地离线使用：可在本地浏览器打开 `skills/handdraw-style-prompter/gallery/colors.html` 一键复制中英提示词与交互预览）*
@@ -277,7 +270,7 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 | ① 优先加入群聊（手绘13群） | ② 个人微信（备用） |
 | :---: | :---: |
-| <img src="images/wechat_group.png" alt="微信群聊二维码" width="240"> | <img src="images/wechat_personal.png" alt="个人微信二维码" width="240"> |
+|  |  |
 
 - X：[@yang02010](https://x.com/yang02010)
 
@@ -289,4 +282,4 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 唯一的小请求：如果这个项目对你有帮助，或者你的项目基于它进行了二次开发，请保留作者 **yang0** 和原仓库地址：[https://github.com/yang0/handraw-style](https://github.com/yang0/handraw-style)。
 
-完整许可协议详见 [LICENSE](LICENSE)。
+完整许可协议详见 LICENSE。

@@ -12,7 +12,7 @@ description: >-
 
 Before going deep, consider loading:
 
-- [linux-privilege-escalation](../linux-privilege-escalation/SKILL.md) once you've broken out of restrictions and need to escalate
+- linux-privilege-escalation once you've broken out of restrictions and need to escalate
 - [container-escape-techniques](../container-escape-techniques/SKILL.md) when security mechanisms are container-specific (seccomp profiles, AppArmor docker-default)
 - [linux-lateral-movement](../linux-lateral-movement/SKILL.md) after bypassing restrictions for pivoting
 - [cmdi-command-injection](../cmdi-command-injection/SKILL.md) when the restriction is on command execution from a web application context

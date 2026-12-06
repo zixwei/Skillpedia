@@ -2,7 +2,7 @@
 
 Source-derived candidate; empirical validation **not_run**. This adds one
 preparation-contract example to the existing loading owner, not another generic
-loading skill. The [pinned source map](../../../../systems/engines/flare-local-inference/audit-flare-session-lifecycle/references/source-notes.md#preparation-readset)
+loading skill. The pinned source map
 defines the immutable files and symbols. No Flare installation or preparation
 was performed.
 
@@ -57,7 +57,7 @@ conditions before attributing a startup change. "No Python in serving" describes
 the process boundary; it alone supplies no performance-causation evidence.
 
 For request-time prefix reuse, continue with the
-[Flare session owner](../../../../systems/engines/flare-local-inference/audit-flare-session-lifecycle/SKILL.md).
+Flare session owner.
 Its KV chain must accompany recurrent/convolution/partial-tail continuation
 state. A prepared package is different from a per-session persisted checkpoint.
 
@@ -69,7 +69,7 @@ qualification follows from these contracts. Its GDS transport remains deferred;
 preparation serialization is unrelated to a claim of direct-storage execution.
 
 The selected repository files are under the root Apache-2.0
-[license retained by the Flare owner](../../../../systems/engines/flare-local-inference/audit-flare-session-lifecycle/LICENSE).
+license retained by the Flare owner.
 This notice covers source attribution, not a grant over model weights,
 tokenizer/assets or separate dependencies. Their own licenses and access
 conditions remain separate; none was imported or independently cleared here.

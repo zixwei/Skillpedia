@@ -326,7 +326,7 @@ rule instead of hiding it.
 > there is no single incumbent id to carry forward — which is exactly why
 > `promoted_from_projects` exists to preserve the link back.
 
-Full JSON Schema: [`assets/memory_schema.json`](skills/agent-memory/assets/memory_schema.json).
+Full JSON Schema: `assets/memory_schema.json`.
 
 **Why the schema carries three fixtures, one per tier:** the `examples` array is
 not illustration — it is the only thing that exercises the `allOf` branches.
@@ -827,7 +827,7 @@ tier by construction.
 store is one append-oriented JSONL file per project rather than per-session
 files, and it must be settled before `session_end.py` is written.
 
-Contract file: [`hooks/hooks.json`](hooks/hooks.json).
+Contract file: `hooks/hooks.json`.
 
 ---
 
@@ -1182,7 +1182,7 @@ order, a `confidence` value that contradicted its own lifecycle narrative. Every
 one was caught by a check, and hand-checking does not scale as the schema moves
 toward implementation.
 
-The validator is written and tested: **[`assets/validate_examples.py.txt`](skills/agent-memory/scripts/validate_examples.py)**
+The validator is written and tested: **`assets/validate_examples.py.txt`**
 — stdlib-only, **69 checks in seven families** (schema conformance · the
 tier-dependent back-pointer · id reproduction from the doc's own published
 `normalize()` · confidence monotonicity · document structure and links · prose
@@ -1280,7 +1280,7 @@ than one blocked by a naming workaround.
 
 | Reference | Now | After the move |
 |---|---|---|
-| `DESIGN.md`'s link (§3.1) | `[…](skills/agent-memory/assets/memory_schema.json)` | `[…](skills/agent-memory/assets/memory_schema.json)` |
+| `DESIGN.md`'s link (§3.1) | `…` | `…` |
 | The schema's own `$id` | `…/engineering/agent-memory/assets/…` | `…/engineering/agent-memory/skills/agent-memory/assets/…` |
 
 `DESIGN.md` stays at the plugin root (it documents the plugin, not the skill), so

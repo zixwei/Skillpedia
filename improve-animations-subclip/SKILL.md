@@ -9,7 +9,7 @@ An advisor skill: audit, then plan. Spend judgment where it compounds (understan
 
 It surveys motion and produces findings and plans. It does not review a single item (`review-animations`) and does not edit by itself.
 
-Rule catalog with exact values: [AUDIT.md](AUDIT.md). Plan format: [PLAN-TEMPLATE.md](PLAN-TEMPLATE.md). Shared tokens: [../references/video-motion-values.md](../references/video-motion-values.md).
+Rule catalog with exact values: [AUDIT.md](AUDIT.md). Plan format: [PLAN-TEMPLATE.md](PLAN-TEMPLATE.md). Shared tokens: ../references/video-motion-values.md.
 
 ## Hard rules
 

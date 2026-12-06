@@ -278,7 +278,7 @@ Deep dive: [references/tables/troubleshooting.md](references/tables/troubleshoot
 
 ## Reference
 
-[examples/motion-principles-reference.mp4](examples/motion-principles-reference.mp4) is a 25.7 s test made with this skill in Subclip: six principles side by side, each "Without" on the left and "With" on the right, in three HyperFrames layers with a CC0 music bed. [examples/one-second-contact-sheet.jpg](examples/one-second-contact-sheet.jpg) shows one frame per second.
+examples/motion-principles-reference.mp4 is a 25.7 s test made with this skill in Subclip: six principles side by side, each "Without" on the left and "With" on the right, in three HyperFrames layers with a CC0 music bed. examples/one-second-contact-sheet.jpg shows one frame per second.
 
 | Time | Principle | Without | With |
 | --- | --- | --- | --- |

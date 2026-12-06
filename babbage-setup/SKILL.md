@@ -15,10 +15,10 @@ Local table: `${XDG_CONFIG_HOME:-$HOME/.config}/babbage/routing.md`.
 
 1. Locate the Git worktree root (`t3_worktree_status` / `t3_worktree_list` may assist optional discovery under the
    `git worktree list --porcelain` truth boundary in
-   [Environment Cleanup](../babbage/docs/pr-closeout.md#environment-cleanup)). Outside Git or in a Babbage source
+   Environment Cleanup). Outside Git or in a Babbage source
    worktree, configure only the local table.
-2. Read [Routing Rules](../babbage/docs/routing.md), the
-   [Routing Table Example](../babbage/docs/routing.example.md) and the optional local table. Query local
+2. Read Routing Rules, the
+   Routing Table Example and the optional local table. Query local
    capabilities once without `search`. Search by short name only when `omittedModels > 0` hides a configured or
    user-requested model.
 3. Validate the local table: six bundled columns, standalone review-mode line, 13 built-in slots, unique non-empty
@@ -35,10 +35,10 @@ Local table: `${XDG_CONFIG_HOME:-$HOME/.config}/babbage/routing.md`.
 
 1. In the local preview, proactively offer project-specific `Code: <TrackName>` slots and an optional `Runner` slot
    for long runs. For custom Tracks, use
-   [Custom Track Declarations](../babbage/docs/dispatch-reference.md#custom-track-declarations)
+   Custom Track Declarations
    to explain the required declaration file and its link from the target repo's root docs. Either option can be
-   skipped to continue with [routing defaults](../babbage/docs/routing.md#code-slot-lookup).
-   Read the [Routing Guide](../babbage/docs/routing-guide.md) for role profiles, leaderboards, preferred benchmarks
+   skipped to continue with routing defaults.
+   Read the Routing Guide for role profiles, leaderboards, preferred benchmarks
    and subscription constraints. Use known information and flag unverified benchmarks or private aliases.
 2. Draft the six-column table with 13 built-in roles, existing and requested custom Tracks, `Runner` (if present or
    requested), review mode and open decisions. Localize mode, headers and roles, appending exact English slots to

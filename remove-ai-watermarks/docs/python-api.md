@@ -1178,7 +1178,7 @@ controls. It takes no model id, step count or guidance scale, and neither does t
 constructor: each profile pins its model stack, its per-stage schedule and CFG
 1.0, so passing one raises `TypeError` at the call rather than being accepted and
 refused several layers down. Read the method signature in
-[`invisible_engine.py`](../src/remove_ai_watermarks/invisible_engine.py) or use
+`invisible_engine.py` or use
 the CLI guide for the concepts.
 Defaults can differ between the Python method and CLI profile resolution, so
 pass values explicitly when reproducibility matters.
@@ -1228,7 +1228,7 @@ Install `video-detect`, plus `diffusion` for VAE profiles. Imports remain lazy.
 
 ## Identify and clean text provenance and token watermarks
 
-The high-level text API in [`text.py`](../src/remove_ai_watermarks/text.py) is
+The high-level text API in `text.py` is
 re-exported on the top-level `remove_ai_watermarks` package:
 
 ```python
@@ -1332,7 +1332,7 @@ Protocol: [Chat Completions reference](https://developers.openai.com/api/referen
 ### Text verification and acceptance
 
 For local calibration or testing when the deployment's watermark key is known,
-[`remove_ai_watermarks.text`](../src/remove_ai_watermarks/text.py) also provides
+`remove_ai_watermarks.text` also provides
 keyed statistical scorers (`score_synthid_text`, `score_synthid_threefry_text`, `score_gumbel_text`,
 `score_textgrain_text`, `score_textseal2_text`, `score_kgw_text`,
 `score_unigram_text`), selected numeral/entity/polarity/season/frequency and

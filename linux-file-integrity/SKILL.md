@@ -36,7 +36,7 @@ good?"** It hashes watched paths into a baseline database, then reports drift
 on each check. It is the *drift* layer of compliance auditing; pair it with
 attribution (`linux-auditd-rules`, auditd) and benchmark scoring
 (`linux-benchmark-scanning`, OpenSCAP/Lynis). See
-[`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use When
@@ -233,4 +233,4 @@ against that copy before trusting a check. Detail in
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

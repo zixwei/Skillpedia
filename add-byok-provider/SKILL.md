@@ -7,7 +7,7 @@ description: Add or maintain a built-in BYOK media provider in the OpenMotion re
 
 Use this repository-local contributor Skill to implement a provider through the existing `openmotion_media_use` Tool and Model Gateway. Read the checkout's `AGENTS.md` and follow its current development/PR rules. Paths below are relative to the repository root. This Skill stays in `.agents/skills/`; product guidance ships from root `skills/`.
 
-Start with [gateway behavior](../../../docs/model-gateway.md), then inspect the current callers and the closest existing adapter. Use Atlas for a shared image/video/audio prediction API, fal for returned queue URLs, WaveSpeed for authenticated discovery, and OpenDesign for a custom HTTPS gateway. Check current code instead of copying an entire provider or its assumptions.
+Start with gateway behavior, then inspect the current callers and the closest existing adapter. Use Atlas for a shared image/video/audio prediction API, fal for returned queue URLs, WaveSpeed for authenticated discovery, and OpenDesign for a custom HTTPS gateway. Check current code instead of copying an entire provider or its assumptions.
 
 ## Establish the provider contract
 
@@ -47,7 +47,7 @@ The public Tool already covers inspect/reference/models/generate/status/cancel. 
 
 ## Write the provider reference
 
-Create `skills/openmotion-media/references/providers/<provider-id>.md` and register it as described above. Read one existing document, such as [Atlas](../../../skills/openmotion-media/references/providers/atlascloud.md), for the maintained shape; do not duplicate its supplier-specific facts.
+Create `skills/openmotion-media/references/providers/<provider-id>.md` and register it as described above. Read one existing document, such as Atlas, for the maintained shape; do not duplicate its supplier-specific facts.
 
 Include key setup, authentication and model-list queries; `openmotion_assets_use` JSON templates for each supported modality; their exact HTTP endpoint/body mapping; polling/result retrieval; representative error codes with meaning, next action and retry boundaries; official source/model links and known integration limits. Distinguish Tool arguments from wire JSON, local job IDs from remote task IDs, and HTTP status from application/task codes. Mark unspecified behavior as unknown.
 

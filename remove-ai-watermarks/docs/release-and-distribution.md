@@ -158,11 +158,11 @@ The Agent Skill and Claude plugin live in this repository:
 - [`skills/.claude-plugin/plugin.json`](../skills/.claude-plugin/plugin.json)
   is the Claude plugin manifest, with source `./skills` so an install copies
   only the skill tree;
-- [`.claude-plugin/marketplace.json`](../.claude-plugin/marketplace.json)
+- `.claude-plugin/marketplace.json`
   makes the repository a Claude Code marketplace;
-- [`.codex-plugin/plugin.json`](../.codex-plugin/plugin.json) is the Codex
+- `.codex-plugin/plugin.json` is the Codex
   plugin manifest, pointing at the same `./skills/` tree, with its icon in
-  [`assets/icon.svg`](../assets/icon.svg).
+  `assets/icon.svg`.
 
 They are not a fifth required release surface. A CLI change that affects
 command routing, extras, exit codes, mark keys, or the intended-use boundary
@@ -228,14 +228,14 @@ release whose description, the README, carries the `mcp-name:` marker, and
 `tests/test_mcp_server.py` pins `server.json` to the package version. The listing
 is not a release surface that blocks a release.
 
-[`publish-mcp-registry.yml`](../.github/workflows/publish-mcp-registry.yml)
+`publish-mcp-registry.yml`
 runs via `workflow_run` once `Publish to PyPI` succeeds and lists that release
 from `server.json` at the release tag.
 GitHub OIDC proves ownership of the `io.github.wiltodelta` namespace, so no login
 or secret is stored. To list a version already on PyPI, dispatch the workflow
 with that version; a version the registry already lists is skipped.
 
-[`glama.json`](../glama.json) names the maintainer for Glama's claim flow.
+`glama.json` names the maintainer for Glama's claim flow.
 Client setup and the tool contract are in [the MCP server guide](mcp-server.md).
 
 ## Release verification

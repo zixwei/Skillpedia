@@ -12,7 +12,7 @@ something?** If yes, it is a region plot and this document applies. If no — if
 the interesting thing is the shape of the cloud, the slope, the outliers — then
 the two lines are clutter and you want a plain scatter with a smoother.
 
-Code: [`assets/nature_quadrant.py`](../assets/nature_quadrant.py). Every rule
+Code: `assets/nature_quadrant.py`. Every rule
 below has a function behind it.
 
 ---

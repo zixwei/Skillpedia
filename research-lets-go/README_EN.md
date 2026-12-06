@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md">简体中文</a> | English
+  简体中文 | English
 </p>
 
 <p align="center">
@@ -45,7 +45,7 @@ The project name and its 8 internal role code-names take light inspiration from 
 > [!note] Open-Source &amp; Non-Commercial Disclaimer
 > Role code-names are purely functional abstractions for academic workflows (with zero real celebrity names anywhere in the repository). Released freely under the MIT License for scholarly exchange with zero commercial intent.
 
-**Documentation (Chinese)**: [Full User Guide](./docs/USER_GUIDE.md) | [Obsidian Vault Setup &amp; Migration Guide](./docs/OBSIDIAN_SETUP.md)
+**Documentation (Chinese)**: Full User Guide | Obsidian Vault Setup &amp; Migration Guide
 
 ---
 

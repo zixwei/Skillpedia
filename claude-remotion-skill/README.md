@@ -11,7 +11,7 @@
 
 ## 🎥 Demo — made with this skill
 
-[![Demo — motion graphics made with this skill](demo.gif)](https://github.com/haidrrrry/claude-remotion-skill/raw/main/demo.mp4)
+[](https://github.com/haidrrrry/claude-remotion-skill/raw/main/demo.mp4)
 
 > A motion-graphics clip produced by Claude Code using this skill. ▶️ [Watch/download the full-quality MP4 (with audio)](https://github.com/haidrrrry/claude-remotion-skill/raw/main/demo.mp4)
 
@@ -115,7 +115,7 @@ Claude reads the skill, applies the motion rules, renders with Remotion, extract
 
 Here is the Focus Cat promo, 15.5 seconds, with a pixel-art mascot drawn in code. Click it for the MP4 with sound:
 
-[![Focus Cat promo, made with this skill](examples/videos/focus-cat.gif)](https://github.com/haidrrrry/claude-remotion-skill/raw/main/examples/videos/focus-cat-promo.mp4)
+[](https://github.com/haidrrrry/claude-remotion-skill/raw/main/examples/videos/focus-cat-promo.mp4)
 
 The other three render from source in a few minutes:
 

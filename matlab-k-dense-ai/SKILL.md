@@ -276,9 +276,9 @@ does not perform package installation.
 - [MATLAB and Python interoperability](references/python-integration.md)
 - [GNU Octave 11.3.0 compatibility differences](references/octave-compatibility.md)
 
-Bundled JSON assets are the [project manifest](assets/project_manifest_template.json),
-[reproducibility manifest](assets/reproducibility_manifest_template.json), and
-[R2026a Python table](assets/python_compatibility_r2026a.json). There is no
+Bundled JSON assets are the project manifest,
+reproducibility manifest, and
+R2026a Python table. There is no
 `templates/` directory and no Markdown file is loaded from `assets/`;
 local-link tests enforce this package contract.
 

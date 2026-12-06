@@ -50,7 +50,7 @@ Rules beyond SKILL.md's "Rules that bite":
   when the design's text is not English.
 - `<title>` names the screen for accessibility; give each artboard its own, in a few words. It is also the
   artboard's name when `canvas.json` gives no `title`.
-- The `<head>` holds `<script src="./support.js"></script>` exactly (one `../` in front for each folder the
+- The `<head>` holds `</script>` exactly (one `../` in front for each folder the
   artboard is in). Never write `support.js`: the page serves it. An installed design system's `<link>` and
   `<script>` tags go right after it (`design-systems.md`).
 - One `<x-dc>` … `</x-dc>` holds the template; one `<script type="text/x-dc" data-dc-script>` holds the logic.
@@ -168,7 +168,7 @@ Rules beyond SKILL.md's "Rules that bite":
   `<sc-for list="{{ items }}" as="item" hint-placeholder-count="3">`
   repeats with `{{ item.x }}` and `{{ $index }}` in scope. Always set
   the `hint-*` attrs (they render while values stream in).
-- **Links between artboards**: `<a href="Cart.dc.html">View cart</a>`
+- **Links between artboards**: `View cart`
   moves Play to that artboard, in place or full window (not while
   editing). The href is the target's path relative to this
   artboard's; a leading `/` means the canvas root (`/sub/Cart.dc.html`).

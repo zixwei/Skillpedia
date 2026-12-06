@@ -98,7 +98,7 @@ The numerate skeptic stress-tests anything that touches money. Six questions bef
 ## Related
 
 - Agent: [`cs-cfo-advisor`](references/cs-cfo-advisor.md)
-- Skill: [`cfo-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cfo-advisor/SKILL.md)
+- Skill: `cfo-advisor`
 
 ---
 

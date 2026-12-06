@@ -3,7 +3,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/logo-mark-reverse.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/brand/logo-mark.svg">
-  <img alt="video-shotcraft logo" src="./assets/brand/logo-mark.svg" width="96" height="96">
 </picture>
 
 # video-shotcraft
@@ -23,7 +22,6 @@
 
 <a href="https://trendshift.io/repositories/88911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88911" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88911" alt="Vincentwei1021%2Fvideo-shotcraft | Trendshift" width="250" height="55"/></a>
 
-<img src="./assets/readme/cover.webp" width="100%" alt="六个 Gallery 镜头，从左到右、从上到下：graze-face-tour、logo-shrink-wordmark-lockup、panel-grid-moves、product-card-progressive-assemble、space-camera-moves · exploded-view、spotlight-hero-card">
 
 [**▶ 在 Gallery 浏览全部 150 个镜头**](https://vincentwei1021.github.io/video-shotcraft/) · [**🎬 看 Showcase 成片**](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
@@ -39,7 +37,6 @@
 
 **流程**
 
-![8 秒循环流程动图：你的产品 → 抓取真实页面 → 镜头配方卡排分镜 → Remotion 动画 → 踩点剪辑与声音设计 → 渲染与逐帧验收 → MP4、动效工作台与剪映工程](assets/readme/workflow.gif)
 
 ## 最近更新
 
@@ -59,7 +56,7 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA 标志"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -69,7 +66,7 @@
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://aws.amazon.com/"><img src="./assets/readme/sponsors/aws.svg" width="200" alt="AWS 标志"></a><br>
+  <a href="https://aws.amazon.com/"></a><br>
   <a href="https://aws.amazon.com/"><b>AWS</b></a>
 </td>
 <td>
@@ -123,24 +120,24 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 
 <table>
 <tr>
-<td align="center" width="50%"><b>开场与品牌</b> · 11 个<br><img src="./assets/readme/examples/opening.webp" width="100%" alt="text-as-mask：透过巨型标题字看到产品界面"><br><sub>text-as-mask：产品从标题字里透出来</sub></td>
-<td align="center" width="50%"><b>运镜与空间</b> · 13 个<br><img src="./assets/readme/examples/camera.webp" width="100%" alt="exploded-view：页面 3D 倾斜后构件炸开"><br><sub>exploded-view：页面倾斜、构件拆开</sub></td>
+<td align="center" width="50%"><b>开场与品牌</b> · 11 个<br><br><sub>text-as-mask：产品从标题字里透出来</sub></td>
+<td align="center" width="50%"><b>运镜与空间</b> · 13 个<br><br><sub>exploded-view：页面倾斜、构件拆开</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>转场</b> · 19 个<br><img src="./assets/readme/examples/transition.webp" width="100%" alt="card-flock-tumble：一群卡片翻滚成大标题"><br><sub>card-flock-tumble：卡片群翻滚成标题</sub></td>
-<td align="center" width="50%"><b>文字与字卡</b> · 25 个<br><img src="./assets/readme/examples/typography.webp" width="100%" alt="flying-words：功能词穿过文字隧道"><br><sub>flying-words：文字隧道收成品牌短句</sub></td>
+<td align="center" width="50%"><b>转场</b> · 19 个<br><br><sub>card-flock-tumble：卡片群翻滚成标题</sub></td>
+<td align="center" width="50%"><b>文字与字卡</b> · 25 个<br><br><sub>flying-words：文字隧道收成品牌短句</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>界面登场</b> · 22 个<br><img src="./assets/readme/examples/ui-entrance.webp" width="100%" alt="card-stack：一叠配方卡扇形发牌"><br><sub>card-stack：一叠卡片扇形发牌落位</sub></td>
-<td align="center" width="50%"><b>交互演示</b> · 13 个<br><img src="./assets/readme/examples/interaction.webp" width="100%" alt="palette-theme-ripple：换主题时颜色波纹扫过界面"><br><sub>palette-theme-ripple：新主题像波纹扫过界面</sub></td>
+<td align="center" width="50%"><b>界面登场</b> · 22 个<br><br><sub>card-stack：一叠卡片扇形发牌落位</sub></td>
+<td align="center" width="50%"><b>交互演示</b> · 13 个<br><br><sub>palette-theme-ripple：新主题像波纹扫过界面</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>数据与指标</b> · 9 个<br><img src="./assets/readme/examples/data.webp" width="100%" alt="axis-rescale-shock：数据冲高，坐标轴重新缩放"><br><sub>axis-rescale-shock：数据冲破坐标轴</sub></td>
-<td align="center" width="50%"><b>光效与强调</b> · 23 个<br><img src="./assets/readme/examples/effects.webp" width="100%" alt="spotlight-sweep：聚光灯扫出标题"><br><sub>spotlight-sweep：舞台追光找到标题</sub></td>
+<td align="center" width="50%"><b>数据与指标</b> · 9 个<br><br><sub>axis-rescale-shock：数据冲破坐标轴</sub></td>
+<td align="center" width="50%"><b>光效与强调</b> · 23 个<br><br><sub>spotlight-sweep：舞台追光找到标题</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>节奏与蒙太奇</b> · 8 个<br><img src="./assets/readme/examples/rhythm.webp" width="100%" alt="paparazzi-flash：三次闪光切换不同裁切"><br><sub>paparazzi-flash：三次闪光、三种裁切、落在一个数字上</sub></td>
-<td align="center" width="50%"><b>收尾</b> · 7 个<br><img src="./assets/readme/examples/outro.webp" width="100%" alt="input-morph-assemble：输入框变成 logo"><br><sub>input-morph-assemble：聊天输入框拼成标志</sub></td>
+<td align="center" width="50%"><b>节奏与蒙太奇</b> · 8 个<br><br><sub>paparazzi-flash：三次闪光、三种裁切、落在一个数字上</sub></td>
+<td align="center" width="50%"><b>收尾</b> · 7 个<br><br><sub>input-morph-assemble：聊天输入框拼成标志</sub></td>
 </tr>
 </table>
 
@@ -153,7 +150,6 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 拆成镜头 / 转场 / 字幕 / 音效多轨；选中任意镜头可以改文案、字号和颜色，镜头可挪、可裁、可变速，镜头库里的
 150 个镜头都能直接拖上轨，改完用 Remotion 导出。预览与渲染逐帧一致。
 
-![动效工作台](workbench/docs/overview.png)
 
 [工作台图文指南：各区域与功能](workbench/GUIDE.md) · [成片接入契约](references/workbench.md)
 
@@ -283,7 +279,6 @@ Video Shotcraft 的搜索与下载 CLI 为独立实现。
 
 海外用户可通过 Ko-fi 用银行卡或 PayPal 一次性支持；国内用户可用下方微信：
 
-<img src="assets/wechat-sponsor.jpg" alt="微信赞助收款码" width="280">
 
 微信扫一扫，金额随意。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 
@@ -313,7 +308,6 @@ Video Shotcraft 的搜索与下载 CLI 为独立实现。
 
 欢迎加入「Vincent 的 AI 交流群 3」，一起交流 AI 应用、编程和视频创作。
 
-<a href="assets/wechat-group.jpg?v=3"><img src="assets/wechat-group.jpg?v=3" alt="Vincent 的 AI 交流群 3 微信入群二维码" width="400"></a>
 
 用微信扫一扫加入。手机查看时，可保存图片，再在微信「扫一扫」中从相册选择。
 

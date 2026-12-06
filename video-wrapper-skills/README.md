@@ -466,7 +466,7 @@ Before submitting a PR, please ensure:
 
 ## 📄 License
 
-[MIT License](./LICENSE)
+MIT License
 
 ---
 

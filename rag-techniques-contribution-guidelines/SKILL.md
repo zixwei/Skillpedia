@@ -91,7 +91,7 @@ These apply when the PR adds a new `.ipynb` that presents a RAG technique.
 
 7. **A diagram of the technique (Low).** CONTRIBUTING.md asks for one, made in
    Mermaid, exported as SVG, stored in `images/` with a descriptive file name,
-   and shown from the notebook with `![Technique Name](../images/<file>.svg)`.
+   and shown from the notebook with ``.
    Flag a missing diagram as a recommendation. If the PR adds a diagram, check
    that the SVG is in `images/` and that the notebook references it with a
    relative path, not an external URL.

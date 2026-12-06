@@ -6,7 +6,6 @@ An agent skill that lets **Claude Code** and **Codex** enhance local videos with
 
 The agent always shows you a short preview and a before/after comparison first. It exports the full video only after you confirm, and writes the result next to the source together with a reproducible recipe.
 
-![Topaz Video Skill overview](assets/overview.png)
 
 > The illustrations use Traditional Chinese labels. Everything they show is described in English below.
 
@@ -67,13 +66,11 @@ The agent follows [SKILL.md](SKILL.md):
 5. **Compare and tune**: `compare` produces a before/after crop plus an estimate for the full export. Feedback such as "too plasticky" is translated into parameters and previewed again.
 6. **Export after confirmation**: `export --confirmed` runs only after you agree, and writes next to the source.
 
-![Preview comparison](assets/compare.jpg)
 
 > This is real output of `compare`: a synthetic 320×180 fractal upscaled 4× with Rhea. Fractals are not natural footage, so the image only illustrates the comparison layout, not real-world quality.
 
 ## Interactive panels
 
-![Interactive panels](assets/panels.png)
 
 Both hosts show the same panels:
 
@@ -174,7 +171,6 @@ Common overrides:
 
 ## Architecture
 
-![Architecture](assets/architecture.png)
 
 The skill runs Topaz's bundled `ffmpeg` and `tvai_*` filters in place. `TVAI_MODEL_DIR` points at the directory that holds `license.lic`, and `TVAI_MODEL_DATA_DIR` points at the app's model download folder (read from the `veaiDataFolder` preference).
 

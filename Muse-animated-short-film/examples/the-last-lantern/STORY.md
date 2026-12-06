@@ -29,7 +29,7 @@
 | **Lyra** | girl 9, silver-blonde side braid, golden star hairpin, silver tiara, moon-white dress, pale-blue starry cape | ngọt ngào, nhút nhát, can đảm; hát ru của mẹ |
 | **Ember** | tiny baby fox of living golden ember-light, flame tail, big amber eyes | tinh nghịch, hay hắt xì ra tia lửa |
 
-Model sheet: [Milo](../../docs/assets/characters/milo-sheet.jpg) · [Lyra](../../docs/assets/characters/lyra-sheet.jpg) · [Ember](../../docs/assets/characters/ember-sheet.jpg)
+Model sheet: Milo · Lyra · Ember
 
 ## Style lock
 

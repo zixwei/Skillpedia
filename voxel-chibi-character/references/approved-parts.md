@@ -6,11 +6,11 @@
 
 | 部件 | 参考与判断重点 |
 |---|---|
-| 螺旋卷发 | [正面](../assets/approved-parts/spiral-front-posed.png)、[侧面](../assets/approved-parts/spiral-side-posed.png)、[斜视](../assets/approved-parts/spiral-three-posed.png)：渐细发芯承托宽厚卷片，轮廓连续收束，不能变成薄带、珠串或叠盘。 |
-| 帽子 | [局部成形](../assets/approved-parts/beret-three-local.png)、[整体倾斜](../assets/approved-parts/beret-three-posed.png)：帽冠、帽带、心形扣使用同一姿态，保留可见层次。 |
-| 光环 | [局部成形](../assets/approved-parts/halo-three-local.png)、[整体倾斜](../assets/approved-parts/halo-three-posed.png)：局部 XZ 平面内的像素环，倾斜不产生新的世界轴台阶。 |
+| 螺旋卷发 | 正面、侧面、斜视：渐细发芯承托宽厚卷片，轮廓连续收束，不能变成薄带、珠串或叠盘。 |
+| 帽子 | 局部成形、整体倾斜：帽冠、帽带、心形扣使用同一姿态，保留可见层次。 |
+| 光环 | 局部成形、整体倾斜：局部 XZ 平面内的像素环，倾斜不产生新的世界轴台阶。 |
 
-与角色整体的关系见 [认可版正面](../assets/approved-parts/approved-context-front.png)、[侧面](../assets/approved-parts/approved-context-side.png)、[斜视](../assets/approved-parts/approved-context-three.png)。它们说明根部、发量与帽子的关系，不授权复制本角色脸、衣装或配色到其他人物。截图是实际模型渲染，不是生成设定图。
+与角色整体的关系见 认可版正面、侧面、斜视。它们说明根部、发量与帽子的关系，不授权复制本角色脸、衣装或配色到其他人物。截图是实际模型渲染，不是生成设定图。
 
 ## 可直接复用的实现
 
@@ -56,4 +56,4 @@ attachApprovedPart(root,halo);
 
 先看实际模型上部件是否接入、比例和参考方向是否一致；一次局部近景加必要侧/斜视即可。倾斜部件检查其平面保持平直、像素块整体一起转动；卷发检查发芯、卷层、收束。不追加数据库或其他角色扫描。
 
-[provenance.json](../assets/approved-parts/provenance.json) 记录 V4 来源与提取范围；[component-validation.json](../assets/approved-parts/component-validation.json) 只证明提取重现、姿态变换和镜像面朝向，不代表任意新角色外观或动态通过。角色形象权利与 Skill 代码许可分开，保留原有来源说明。
+provenance.json 记录 V4 来源与提取范围；component-validation.json 只证明提取重现、姿态变换和镜像面朝向，不代表任意新角色外观或动态通过。角色形象权利与 Skill 代码许可分开，保留原有来源说明。

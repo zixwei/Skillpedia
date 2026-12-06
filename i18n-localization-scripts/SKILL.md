@@ -75,5 +75,5 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/plurals_and_messages.md`](references/plurals_and_messages.md): CLDR categories per locale, ICU rules, library key shapes, placeholders (8 sources)
 - [`references/string_routing_and_formatting.md`](references/string_routing_and_formatting.md): what to route through `t()`, Intl formatting, BCP 47 and fallback (7)
 - [`references/layout_rtl_pseudo.md`](references/layout_rtl_pseudo.md): text expansion, pseudo-locales, RTL, release checklist (7)
-- [`assets/i18n-gate.yml`](assets/i18n-gate.yml): CI job example
-- [`assets/i18n-allow.example`](assets/i18n-allow.example): allowlist format
+- `assets/i18n-gate.yml`: CI job example
+- `assets/i18n-allow.example`: allowlist format

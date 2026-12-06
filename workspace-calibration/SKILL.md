@@ -11,11 +11,11 @@ metadata:
   publisher: google
 ---
 
-# Lazy Workspace Calibration ([`calibration.py`](scripts/calibration.py))
+# Lazy Workspace Calibration (`calibration.py`)
 
-Use bundled [`calibration.py`](scripts/calibration.py) (`numpy opencv-python`)
+Use bundled `calibration.py` (`numpy opencv-python`)
 for lazy, capability-keyed memoization in `.robot_calibration.json` (following
-[`physical_robot_safety.md`](../../rules/physical_robot_safety.md)). **Probe
+`physical_robot_safety.md`). **Probe
 only what the current task actually needs:** in simulation, read exact model
 parameters directly (never share `.robot_calibration.json` between sim and
 real); skip fixed-camera calibration whenever a wrist camera alone sees the

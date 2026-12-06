@@ -14,4 +14,4 @@ Check the opposite failure too. A meticulous crowd can be the pleasure of a sear
 
 ## Give a subject its performance
 
-Cover the surroundings and play two actions. Can the subject alone convey what receives the force, resists, changes or survives? Restore the surroundings. A passing shadow, reflection or neighbor's glance may be the most eloquent part of the shot. Decide which of those two areas should carry the accent and settle the other one. [Original example with two stances and a planted foot](../plates/bird-study.svg)
+Cover the surroundings and play two actions. Can the subject alone convey what receives the force, resists, changes or survives? Restore the surroundings. A passing shadow, reflection or neighbor's glance may be the most eloquent part of the shot. Decide which of those two areas should carry the accent and settle the other one. Original example with two stances and a planted foot

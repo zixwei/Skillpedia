@@ -45,13 +45,9 @@ python3 -m pip install Pillow
 
 四张白底九宫格展示了 36 种视觉方向。编号对应的风格名称见 [风格目录](references/styles.md)；它们是 AI 生成的红包模拟预览，不是 36 张独立封面原图。
 
-![传统艺术，01–09](assets/style-gallery/01-09-传统艺术.png)
 
-![趣味角色，10–18](assets/style-gallery/10-18-趣味角色.png)
 
-![现代设计，19–27](assets/style-gallery/19-27-现代设计.png)
 
-![自然艺术，28–36](assets/style-gallery/28-36-自然艺术.png)
 
 ## 本地命令
 
@@ -74,4 +70,4 @@ wechat-red-packet-cover/
 
 ## 许可证
 
-MIT，详见 [LICENSE](LICENSE)。
+MIT，详见 LICENSE。

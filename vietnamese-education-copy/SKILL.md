@@ -163,6 +163,6 @@ python skills/vietnamese-education-copy/scripts/validate_copy.py consent.md --do
 - [references/doc-registers.md](references/doc-registers.md) — Ma trận xưng hô và phong cách giao tiếp sư phạm.
 - [references/edtech-pedagogy.md](references/edtech-pedagogy.md) — Khoa học học tập: 3PL IRT, ZPD, GOP 6 thanh điệu, SDT và bảo vệ dữ liệu trẻ em.
 - [references/qa-checklist.md](references/qa-checklist.md) — Danh sách kiểm tra chất lượng trước khi ban hành nội dung giáo dục.
-- [assets/phieu-nhan-xet-hoc-ba.md.template](assets/phieu-nhan-xet-hoc-ba.md.template) — Mẫu học bạ điện tử THCS/THPT chuẩn Thông tư 22/2021.
-- [assets/so-theo-doi-mam-non.md.template](assets/so-theo-doi-mam-non.md.template) — Mẫu sổ theo dõi phát triển mầm non chuẩn VBHN 01/VBHN-BGDĐT.
-- [assets/de-cuong-luan-an-tien-si.md.template](assets/de-cuong-luan-an-tien-si.md.template) — Mẫu đề cương luận án tiến sĩ chuẩn Thông tư 18/2021.
+- assets/phieu-nhan-xet-hoc-ba.md.template — Mẫu học bạ điện tử THCS/THPT chuẩn Thông tư 22/2021.
+- assets/so-theo-doi-mam-non.md.template — Mẫu sổ theo dõi phát triển mầm non chuẩn VBHN 01/VBHN-BGDĐT.
+- assets/de-cuong-luan-an-tien-si.md.template — Mẫu đề cương luận án tiến sĩ chuẩn Thông tư 18/2021.

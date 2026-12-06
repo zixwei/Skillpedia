@@ -14,7 +14,7 @@ Flutter apps do **not** use the host OS TLS stack (`Conscrypt` on Android / `Sec
 
 Follow this decision tree strictly instead of telling the user to "install a user CA certificate and set Wi-Fi HTTP proxy" (which always fails on standard Flutter apps).
 
-- **Bundled Frida 17 Script**: [frida17_flutter_boringssl_bypass.js](./scripts/frida17_flutter_boringssl_bypass.js)
+- **Bundled Frida 17 Script**: frida17_flutter_boringssl_bypass.js
 
 ---
 

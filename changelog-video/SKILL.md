@@ -87,7 +87,7 @@ Follow `references/subclip-build.md`: one HyperFrames layer per scene with `add_
 
 ## Reference
 
-[Release recap of the Subclip AI Editor 1.0.50 changelog with sound](examples/changelog-1050-reference.mp4) and its [one-frame-per-second sheet](examples/changelog-1050-contact.jpg), made with this skill in Subclip for 0 credits from the real 1.0.50 entry of subclip.app/changelog. Title, four themes routed through the registry (a new Home as a ui-recreate of the Home window: sidebar, scrolling page, docking assistant box, previews that play; Skills in one click as a ui-recreate of the Skills window with an oversized cursor, a press and Installed; Exports as a render-queue analog with three renders running at once; Fixes as the checklist), and an outro with the changelog URL. Six HyperFrames layers on white, six local voice clips, native captions, a CC0 music bed. The [silent preview](preview.mp4) is the hero.
+Release recap of the Subclip AI Editor 1.0.50 changelog with sound and its one-frame-per-second sheet, made with this skill in Subclip for 0 credits from the real 1.0.50 entry of subclip.app/changelog. Title, four themes routed through the registry (a new Home as a ui-recreate of the Home window: sidebar, scrolling page, docking assistant box, previews that play; Skills in one click as a ui-recreate of the Skills window with an oversized cursor, a press and Installed; Exports as a render-queue analog with three renders running at once; Fixes as the checklist), and an outro with the changelog URL. Six HyperFrames layers on white, six local voice clips, native captions, a CC0 music bed. The silent preview is the hero.
 
 ## Files
 

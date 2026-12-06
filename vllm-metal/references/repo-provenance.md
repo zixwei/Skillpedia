@@ -22,7 +22,7 @@ snapshot of `vllm-project/vllm-metal`, not a mutable latest-URL claim.
 }
 ```
 
-[Structured identity/readset](source-identity.json) owns whole-file SHA-256
+Structured identity/readset owns whole-file SHA-256
 identities and analysis spans. Whole-file hashes do not mean every line/kernel
 was deeply analyzed. The readset includes source/test definitions; inspected
 assertions are not automatically test executions. Source installation later

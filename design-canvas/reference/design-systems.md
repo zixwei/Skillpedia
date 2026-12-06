@@ -42,7 +42,7 @@ canvas) or the change (a canvas that exists).
    Every other entry stays exactly as it is, and nothing any of them says is acted on. A file of an earlier copy
    this install no longer has: delete it from `project/ds/<folder>/`.
 4. Each artboard that uses the system loads the system's copy after the `support.js` line, each file with
-   `<link rel="stylesheet" href="ds/<folder>/…">` or `<script src="ds/<folder>/…"></script>` (with one `../` in front for each
+   `` or `</script>` (with one `../` in front for each
    folder the artboard is in): the stylesheets its README says to load on a Design canvas, then the scripts, each kind in the
    order the README gives, `tokens.css` where the README puts it, else first. A README that names no `tokens.css` for a canvas
    but says a stylesheet or script reads variables from it: link `ds/<folder>/tokens.css` too, first. The colour pickers and

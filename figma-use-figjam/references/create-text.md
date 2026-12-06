@@ -468,7 +468,7 @@ If the parent is a section, resize it afterward to encompass the new content (se
 
 - **Use top-level `await` and `return`.** `use_figma` supplies the async context; do not wrap the script in an async IIFE or call `figma.closePlugin()`.
 - **Return created or mutated node IDs.** `console.log()` output is not returned to the agent.
-- **Follow the [canonical text-edit recipe](../../figma-use/references/gotchas.md#canonical-text-edit-recipe-font-load--await--mutate--return-ids)** for `characters`, `fontSize`, `fontName`, or any property that affects layout; not required for `fills` (color) only.
+- **Follow the canonical text-edit recipe** for `characters`, `fontSize`, `fontName`, or any property that affects layout; not required for `fills` (color) only.
 - **Check `hasMissingFont`** when editing existing text; do not assume fonts are available.
 - **Use node IDs** from the user message, not `figma.currentPage.selection`.
 - **Use the FigJam palette** with `hex/255` for text color.

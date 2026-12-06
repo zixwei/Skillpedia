@@ -1,6 +1,6 @@
 # Object detection pilot
 
-AAS-reviewed adaptation of the upstream detection notebook. Use [the guarded detector script](../scripts/object_detection_training.py) and [pilot guide](detailed-guide.md). Earlier copied tutorial metrics are not reproduced evidence for this catalog.
+AAS-reviewed adaptation of the upstream detection notebook. Use the guarded detector script and [pilot guide](detailed-guide.md). Earlier copied tutorial metrics are not reproduced evidence for this catalog.
 
 ## Annotation contract
 

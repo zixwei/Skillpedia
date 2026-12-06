@@ -38,7 +38,7 @@ servos) and any optional workspace cameras:
         shipping at factory `ID 1`), assign IDs `1–6` first with
         `lerobot-setup-motors --robot.type=so101_follower --robot.port=<port>`.
     -   **Read-only check & calibration reuse**: Run bundled
-        [`calibrate.py`](scripts/calibrate.py) `--check` (cross-platform USB
+        `calibrate.py` `--check` (cross-platform USB
         port detection, direct Feetech bus check with `Torque_Enable = 0`) to
         verify all 6 STS3215 servos (`IDs 1–6`, `1,000,000` baud) respond with
         healthy supply voltage, validate onboard EEPROM calibration, sync it
@@ -76,8 +76,8 @@ servos) and any optional workspace cameras:
     -   Save the discovered port, calibration path, `rest_pose`, and any camera
         indices in a simple workspace config (e.g., `config/robot_config.json`).
 
-4.  **Stage 3 — "Hello World" Wave Smoke Test ([`wave.py`](scripts/wave.py))**:
-    -   Run bundled [`wave.py`](scripts/wave.py) (`--dry-run` offline, or
+4.  **Stage 3 — "Hello World" Wave Smoke Test (`wave.py`)**:
+    -   Run bundled `wave.py` (`--dry-run` offline, or
         `--port auto` / `--port <port>` on hardware; uses LeRobot
         `SO101Follower` when available and falls back seamlessly to
         `feetech-servo-sdk`, `1.00 rad/s` cap) to unfold safely via a cleared

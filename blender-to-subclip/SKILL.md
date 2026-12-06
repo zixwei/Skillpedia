@@ -35,6 +35,6 @@ If the creator requests a finished Subclip export, read `get_export_configuratio
 
 ## Reference
 
-A [mug turntable reference with sound](examples/mug-turntable-reference.mp4) and its [one-frame-per-second sheet](examples/mug-turntable-contact.jpg) were made with this skill in Subclip for 0 credits. Blender 5.3 was driven through the Blender MCP in a new scene: blockout, four area lights and ceramic materials, a tracked camera with a 360 degree linear turntable, then a 96 frame EEVEE render to MP4. Each step was a short muted window recording. The render was imported with `import_external_media`, placed twice as a seamless loop and titled on the left, where the shot left room. The [silent preview](preview.mp4) shows the render and the Blender viewport.
+A mug turntable reference with sound and its one-frame-per-second sheet were made with this skill in Subclip for 0 credits. Blender 5.3 was driven through the Blender MCP in a new scene: blockout, four area lights and ceramic materials, a tracked camera with a 360 degree linear turntable, then a 96 frame EEVEE render to MP4. Each step was a short muted window recording. The render was imported with `import_external_media`, placed twice as a seamless loop and titled on the left, where the shot left room. The silent preview shows the render and the Blender viewport.
 
 Adapted for Subclip from [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) by Siddharth Ahuja, MIT.

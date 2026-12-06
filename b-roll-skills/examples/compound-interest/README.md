@@ -4,7 +4,6 @@
 
 Recording: `curl -o talk.mp4 https://cdn.iart.ai/video-asset/ai-b-roll/compound-original-a.mp4` (43 s, 1920×1080, 25 fps; the presenter is an AI avatar).
 
-![Contact sheet of the finished film](./sheet.jpg)
 
 | Time (s) | What she says | Treatment | On screen |
 |---|---|---|---|

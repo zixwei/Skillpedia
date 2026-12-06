@@ -195,6 +195,6 @@ cases do not become passing evidence. No quality, performance, service or
 behavioral skill-efficacy qualification is claimed. Final partial-candidate
 admission is a separate informed decision, not automatic import.
 
-Source [Apache-2.0 license](LICENSE) and [NOTICE](NOTICE.md) are retained.
+Source Apache-2.0 license and [NOTICE](NOTICE.md) are retained.
 `NO_LICENSE` is the actual AREX unauthenticated-CLI fallback, not a legal finding;
 model weights and third-party material retain their own obligations.

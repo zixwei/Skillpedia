@@ -32,4 +32,4 @@ Replicate).
 ## Pairs with
 
 [charles-polish](../charles-polish/) for a pass on a screen that's already built, and
-[charles-hero-mockups](../../drops/charles-hero-mockups/) to try art directions as images before building.
+charles-hero-mockups to try art directions as images before building.

@@ -3,7 +3,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/logo-mark-reverse.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/brand/logo-mark.svg">
-  <img alt="video-shotcraft logo" src="./assets/brand/logo-mark.svg" width="96" height="96">
 </picture>
 
 # video-shotcraft
@@ -21,7 +20,6 @@
 
 <a href="https://trendshift.io/repositories/88911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88911" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88911" alt="Vincentwei1021%2Fvideo-shotcraft | Trendshift" width="250" height="55"/></a>
 
-<img src="./assets/readme/cover.webp" width="100%" alt="Gallery の 6 ショット、左から右・上から下：graze-face-tour、logo-shrink-wordmark-lockup、panel-grid-moves、product-card-progressive-assemble、space-camera-moves · exploded-view、spotlight-hero-card">
 
 [**▶ Gallery で 150 ショットをすべて見る**](https://vincentwei1021.github.io/video-shotcraft/) · [**🎬 Showcase の作品を見る**](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
@@ -39,7 +37,6 @@ Claude Code や Codex に「プロダクトのプロモーション動画を作�
 
 **仕組み**
 
-![8 秒ループの制作フロー：プロダクト → 実ページをキャプチャ → レシピカードで絵コンテ → Remotion でアニメーション → ビート同期とサウンドデザイン → レンダリングとフレーム QA → MP4・ワークベンチ・剪映ドラフト](assets/readme/workflow.gif)
 
 ## 最新情報
 
@@ -60,7 +57,7 @@ Claude Code や Codex に「プロダクトのプロモーション動画を作�
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA ロゴ"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -70,7 +67,7 @@ Claude Code や Codex に「プロダクトのプロモーション動画を作�
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://aws.amazon.com/"><img src="./assets/readme/sponsors/aws.svg" width="200" alt="AWS ロゴ"></a><br>
+  <a href="https://aws.amazon.com/"></a><br>
   <a href="https://aws.amazon.com/"><b>AWS</b></a>
 </td>
 <td>
@@ -121,24 +118,24 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 
 <table>
 <tr>
-<td align="center" width="50%"><b>オープニングとブランド</b> · 11 本<br><img src="./assets/readme/examples/opening.webp" width="100%" alt="text-as-mask：巨大な文字の向こうにダッシュボードが見える"><br><sub>text-as-mask：タイトルの文字からプロダクトが見える</sub></td>
-<td align="center" width="50%"><b>カメラ</b> · 13 本<br><img src="./assets/readme/examples/camera.webp" width="100%" alt="exploded-view：ページが 3D に傾き、パーツが分解する"><br><sub>exploded-view：ページが傾き、分解する</sub></td>
+<td align="center" width="50%"><b>オープニングとブランド</b> · 11 本<br><br><sub>text-as-mask：タイトルの文字からプロダクトが見える</sub></td>
+<td align="center" width="50%"><b>カメラ</b> · 13 本<br><br><sub>exploded-view：ページが傾き、分解する</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>トランジション</b> · 19 本<br><img src="./assets/readme/examples/transition.webp" width="100%" alt="card-flock-tumble：カードの群れが転がって大見出しになる"><br><sub>card-flock-tumble：カードの群れが見出しになる</sub></td>
-<td align="center" width="50%"><b>タイポグラフィ</b> · 25 本<br><img src="./assets/readme/examples/typography.webp" width="100%" alt="flying-words：機能名が文字のトンネルを飛ぶ"><br><sub>flying-words：文字のトンネルがモットーに収束</sub></td>
+<td align="center" width="50%"><b>トランジション</b> · 19 本<br><br><sub>card-flock-tumble：カードの群れが見出しになる</sub></td>
+<td align="center" width="50%"><b>タイポグラフィ</b> · 25 本<br><br><sub>flying-words：文字のトンネルがモットーに収束</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>UI 登場</b> · 22 本<br><img src="./assets/readme/examples/ui-entrance.webp" width="100%" alt="card-stack：レシピカードが扇状に配られる"><br><sub>card-stack：カードの束が扇状に配られて着地</sub></td>
-<td align="center" width="50%"><b>インタラクション</b> · 13 本<br><img src="./assets/readme/examples/interaction.webp" width="100%" alt="palette-theme-ripple：テーマ変更が波紋のように UI に広がる"><br><sub>palette-theme-ripple：新テーマが波紋のように広がる</sub></td>
+<td align="center" width="50%"><b>UI 登場</b> · 22 本<br><br><sub>card-stack：カードの束が扇状に配られて着地</sub></td>
+<td align="center" width="50%"><b>インタラクション</b> · 13 本<br><br><sub>palette-theme-ripple：新テーマが波紋のように広がる</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>データ</b> · 9 本<br><img src="./assets/readme/examples/data.webp" width="100%" alt="axis-rescale-shock：グラフが急上昇し軸が再スケール"><br><sub>axis-rescale-shock：急上昇が軸を突き破る</sub></td>
-<td align="center" width="50%"><b>光と強調</b> · 23 本<br><img src="./assets/readme/examples/effects.webp" width="100%" alt="spotlight-sweep：スポットライトがタイトルを照らす"><br><sub>spotlight-sweep：舞台の光がタイトルを見つける</sub></td>
+<td align="center" width="50%"><b>データ</b> · 9 本<br><br><sub>axis-rescale-shock：急上昇が軸を突き破る</sub></td>
+<td align="center" width="50%"><b>光と強調</b> · 23 本<br><br><sub>spotlight-sweep：舞台の光がタイトルを見つける</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>リズム</b> · 8 本<br><img src="./assets/readme/examples/rhythm.webp" width="100%" alt="paparazzi-flash：3 回のフラッシュで別の構図に切り替わる"><br><sub>paparazzi-flash：3 回のフラッシュ、3 つの構図、ひとつの数字</sub></td>
-<td align="center" width="50%"><b>アウトロ</b> · 7 本<br><img src="./assets/readme/examples/outro.webp" width="100%" alt="input-morph-assemble：入力欄がロゴになる"><br><sub>input-morph-assemble：チャット入力欄がロゴを組み立てる</sub></td>
+<td align="center" width="50%"><b>リズム</b> · 8 本<br><br><sub>paparazzi-flash：3 回のフラッシュ、3 つの構図、ひとつの数字</sub></td>
+<td align="center" width="50%"><b>アウトロ</b> · 7 本<br><br><sub>input-morph-assemble：チャット入力欄がロゴを組み立てる</sub></td>
 </tr>
 </table>
 
@@ -152,7 +149,6 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 文言・フォントサイズ・色を編集、クリップの移動・トリム・速度変更、ライブラリの 150 ショットのドラッグ追加、
 Remotion での書き出しができます。プレビューとレンダリングはフレーム単位で一致します。
 
-![モーションワークベンチ](workbench/docs/overview.png)
 
 [ワークベンチガイド（各パネルをスクリーンショット付きで）](workbench/GUIDE.md)（中国語）·
 [連携コントラクト](references/workbench.md)
@@ -302,7 +298,6 @@ BGM と既存テンプレート音声の提供元
 
 「Vincent 的 AI 交流群 3」で、AI アプリ、プログラミング、動画制作について交流しましょう。
 
-<a href="assets/wechat-group.jpg?v=3"><img src="assets/wechat-group.jpg?v=3" alt="Vincent の AI WeChat グループ参加用 QR コード" width="400"></a>
 
 WeChat で QR コードを読み取って参加できます。スマートフォンでは画像を保存し、WeChat のスキャン機能でアルバムから選んでください。
 

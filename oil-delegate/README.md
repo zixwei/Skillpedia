@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="oil-delegate：一句话把任务交给合适的 Agent，并在原会话中继续。">
 </p>
 
 ## 有什么用
@@ -108,4 +107,4 @@ python3.10 -m unittest discover -s tests -p "test_*.py" -v
 
 ## License
 
-[MIT License](LICENSE)。图标与配图来源见[素材说明](assets/readme/NOTICE.md)。
+MIT License。图标与配图来源见[素材说明](assets/readme/NOTICE.md)。

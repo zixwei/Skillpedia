@@ -59,32 +59,32 @@ adapter:
     patterns:
       # Chi router
       - type: route
-        regex: 'r\.(Get|Post|Put|Delete|Patch|Head|Options)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: 'r\.(Get|Post|Put|Delete|Patch|Head|Options)\s*\(\s*"\x27["\x27]'
         groups: [method, path]
         frameworks: ["chi"]
       # Gin
       - type: route
-        regex: '\.(GET|POST|PUT|DELETE|PATCH)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: '\.(GET|POST|PUT|DELETE|PATCH)\s*\(\s*"\x27["\x27]'
         groups: [method, path]
         frameworks: ["gin"]
       # Echo
       - type: route
-        regex: 'e\.(GET|POST|PUT|DELETE|PATCH)\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: 'e\.(GET|POST|PUT|DELETE|PATCH)\s*\(\s*"\x27["\x27]'
         groups: [method, path]
         frameworks: ["echo"]
       # Gorilla Mux
       - type: route
-        regex: '\.HandleFunc\s*\(\s*["\x27]([^"\x27]+)["\x27].*\)\.(Methods)\s*\(\s*["\x27]([^"\x27]+)["\x27]\)'
+        regex: '\.HandleFunc\s*\(\s*"\x27["\x27].*\)\.(Methods)\s*\(\s*"\x27["\x27]\)'
         groups: [path, _, method]
         frameworks: ["gorilla/mux"]
       # net/http
       - type: route
-        regex: 'http\.HandleFunc\s*\(\s*["\x27]([^"\x27]+)["\x27]'
+        regex: 'http\.HandleFunc\s*\(\s*"\x27["\x27]'
         groups: [path]
         frameworks: ["net/http"]
       # Cobra CLI
       - type: command
-        regex: '&cobra\.Command\s*\{\s*Use:\s*["\x27]([^"\x27\s]+)'
+        regex: '&cobra\.Command\s*\{\s*Use:\s*"\x27'
         groups: [command_name]
         frameworks: ["cobra"]
 

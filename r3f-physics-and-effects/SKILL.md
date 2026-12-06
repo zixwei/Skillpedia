@@ -17,7 +17,7 @@ Read [runtime and recipes](references/runtime-and-recipes.md) for the supported 
 
 ## Reference
 
-A finished example: [physics-impact-reference.mp4](examples/physics-impact-reference.mp4). One 12.5 s Remotion layer with `@remotion/three`: a cyan sphere drops and bounces with restitution 0.42, 34 spheres burst into a walled arena, then a heavy sphere lands and scatters them. A fixed 1/120 s simulation is baked once and sampled per frame, so every frame is seekable. Contact rings, halo pulses and a two-frame color split fire on the computed contacts. Light is a key with soft shadows, a fill and two rim lights over a gradient backdrop, with a slow camera orbit and push. Sound clips sit on native audio lanes at the contact times. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second.
+A finished example: physics-impact-reference.mp4. One 12.5 s Remotion layer with `@remotion/three`: a cyan sphere drops and bounces with restitution 0.42, 34 spheres burst into a walled arena, then a heavy sphere lands and scatters them. A fixed 1/120 s simulation is baked once and sampled per frame, so every frame is seekable. Contact rings, halo pulses and a two-frame color split fire on the computed contacts. Light is a key with soft shadows, a fill and two rim lights over a gradient backdrop, with a slow camera orbit and push. Sound clips sit on native audio lanes at the contact times. The contact sheet shows one frame per second.
 
 Adapted for Subclip from [pmndrs/react-three-rapier](https://github.com/pmndrs/react-three-rapier) by Poimandres, MIT.
 

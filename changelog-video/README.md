@@ -28,7 +28,7 @@ Code layers, local voice and CC0 music cost 0 credits. Paid voice or music is qu
 
 ## Reference
 
-The [release recap of the Subclip AI Editor 1.0.50 changelog](examples/changelog-1050-reference.mp4) and its [one-frame-per-second sheet](examples/changelog-1050-contact.jpg) were made by following the skill in Subclip for 0 credits. The [silent preview](preview.mp4) is the hero.
+The release recap of the Subclip AI Editor 1.0.50 changelog and its one-frame-per-second sheet were made by following the skill in Subclip for 0 credits. The silent preview is the hero.
 
 ## Changes and what is not included
 
@@ -40,9 +40,9 @@ Backup fork of the source: [subclip-app/hyperframes](https://github.com/subclip-
 
 ## Examples
 
-<p align="center"><a href="examples/changelog-1050-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/changelog-video/changelog-1050-reference.gif" alt="1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP." width="480"></a><br><sub>1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP. <a href="examples/changelog-1050-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/changelog-video/changelog-1050-reference.gif" alt="1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP." width="480"><br><sub>1. Subclip AI Editor 1.0.50 recap: Home, Skills, Exports, Fixes as UI mocks. Edited by Claude Opus 5.5 over MCP. Play with sound</sub></p>
 
-<p align="center"><img src="examples/changelog-1050-contact.jpg" alt="2. One frame per second of the 1.0.50 recap. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS." width="720"><br><sub>2. One frame per second of the 1.0.50 recap. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the 1.0.50 recap. Edited by Claude Opus 5.5 (claude-opus-5-5), voice: local Pocket TTS.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP. Six HyperFrames layers, voice: Subclip local Pocket TTS (Alba), no cloud AI model. Music: Ambient Lofi Melody Loop by holizna (CC0).</sub></p>
 

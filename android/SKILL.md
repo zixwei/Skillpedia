@@ -21,7 +21,7 @@ Official docs:
 ## Quick Links
 
 1. [concepts/sdk-lifecycle.md](concepts/sdk-lifecycle.md)
-2. [examples/service-patterns.md](examples/service-patterns.md)
+2. examples/service-patterns.md
 3. [references/android-reference-map.md](references/android-reference-map.md)
 4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 
@@ -45,8 +45,8 @@ Official docs:
 
 ## Common Chains
 
-- Contact Center app and engagement context: [../../zoom-apps-sdk/SKILL.md](../../zoom-apps-sdk/SKILL.md)
-- Contact Center API automation: [../../rest-api/SKILL.md](../../rest-api/SKILL.md)
+- Contact Center app and engagement context: [../../zoom-apps-sdk/SKILL.md](../zoom-apps-sdk/SKILL.md)
+- Contact Center API automation: [../../rest-api/SKILL.md](../rest-api/SKILL.md)
 
 ## Operations
 

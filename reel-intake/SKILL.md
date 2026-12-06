@@ -7,7 +7,7 @@ description: "Turn a supplied Drive filming batch into verified local media, tim
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read the Intake and command sections of [operator runbook](../../references/operator-runbook.md), then `<project>/production/intake/README.md`. Check the existing intake manifest before downloading/transcribing anything again.
+Read the Intake and command sections of operator runbook, then `<project>/production/intake/README.md`. Check the existing intake manifest before downloading/transcribing anything again.
 
 List the actual supplied Drive folder, choose the intended recording, preserve Drive ID/expected bytes and use its authorized download. Verify complete size, hash, duration and decode. Keep original and audio-polished versions distinct. Never change sharing to bypass access.
 

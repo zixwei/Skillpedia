@@ -694,7 +694,7 @@ in Photos only for Reimagine
 and a Photos manifest (signer common name `Google Photos`) records actions such
 as `c2pa.deleted` or `c2pa.edited` with no description naming the tool and no
 SynthID action. Yet Google's own checker in Gemini, given the four Photos AI
-edits in [`data/captures/2026-09/google-photos/`](../data/captures/2026-09/google-photos/)
+edits in `data/captures/2026-09/google-photos/`
 with their metadata stripped, found SynthID in all four on 2026-09-25: an Ask
 edit, an eraser edit and two other AI edits. The tool therefore reports SynthID
 as present for a Photos-signed AI edit and adds a caveat that the claim rests on
@@ -744,7 +744,7 @@ Private files and hash-bound oracle records remain outside the public repository
 The Google Photos web editor is outside that rule: it has no generative tool and
 writes no Content Credentials, and Enhance, Sky and crop edits made there carried
 no SynthID in the same checker (2026-09-26,
-[`data/captures/2026-09/google-photos-web/`](../data/captures/2026-09/google-photos-web/)).
+`data/captures/2026-09/google-photos-web/`).
 
 What Google states, checked against each page on 2026-09-26; the step from these
 statements to "every Photos AI edit" is this project's inference, not Google's:
@@ -945,7 +945,7 @@ neutral-studio photographs. Adding source-detail restoration above 1/8 cycle
 per pixel qualified on 12/12 fresh simple product photographs across four
 materials, with minima of 36.13 dB grayscale PSNR, 0.9712 grayscale SSIM, and
 0.8368 tolerant edge F1. The offline implementation is
-[`scripts/restore_source_detail.py`](../scripts/restore_source_detail.py).
+`scripts/restore_source_detail.py`.
 It does not cover people, text, or arbitrary natural scenes: the same split
 failed the quality gates on the next 16-source scene expansion, while all
 16 outputs from the more faithful 1/32 split remained officially detected.
@@ -958,7 +958,7 @@ largest RGB RMS change. All 16 source controls were officially detected;
 all selected outputs were officially not detected and passed numeric and
 native visual review, with minima of 30.02 dB PSNR, 0.9000 SSIM, and 0.8280
 edge F1. The offline implementation is
-[`scripts/restore_source_band.py`](../scripts/restore_source_band.py).
+`scripts/restore_source_band.py`.
 The unchanged selector passed quality and visual checks on 16 adjacent
 non-brothy food photographs, but only one output was oracle-negative.
 Subsequent whole- and partial-source-luminance restoration did not meet the

@@ -9,7 +9,7 @@ Review motion in a Subclip project against a strict bar. This skill reviews; it 
 
 Posture: a brutal eye for craft. Motion that merely runs is not good enough: a move that is sluggish, comes from nowhere, repeats too often or breaks the export is a regression. Default to flagging. Approval is earned.
 
-The rule catalog with exact values: [STANDARDS.md](STANDARDS.md). Read it before the verdict and take every recommended value from it. Shared tokens: [../references/video-motion-values.md](../references/video-motion-values.md).
+The rule catalog with exact values: [STANDARDS.md](STANDARDS.md). Read it before the verdict and take every recommended value from it. Shared tokens: ../references/video-motion-values.md.
 
 ## How to review
 

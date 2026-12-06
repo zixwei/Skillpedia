@@ -50,7 +50,7 @@ No supported contract was verified for the former `/api/gene?gene_id=...` or
 `/api/data/gene_dependency` examples. Use local release matrices for gene slices.
 Do not assume a Python package named `depmap` is an official portal client.
 
-From the skill root, use the bundled [helpers](scripts/depmap_data.py):
+From the skill root, use the bundled helpers:
 
 ```python
 from scripts.depmap_data import fetch_catalogue, select_file, verify_md5

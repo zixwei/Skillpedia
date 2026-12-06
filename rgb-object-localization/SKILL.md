@@ -11,9 +11,9 @@ metadata:
   publisher: google
 ---
 
-# RGB-Only 3D Object Localization ([`rgb_localization.py`](scripts/rgb_localization.py))
+# RGB-Only 3D Object Localization (`rgb_localization.py`)
 
-Localize metric 3D coordinates and principal axes from RGB-only cameras using bundled [`rgb_localization.py`](scripts/rgb_localization.py) (`opencv-python numpy`, plus `google-genai` and `kornia torch` when applicable):
+Localize metric 3D coordinates and principal axes from RGB-only cameras using bundled `rgb_localization.py` (`opencv-python numpy`, plus `google-genai` and `kornia torch` when applicable):
 
 1. **Camera Verification & 2D Target Detection (`gemini-4-hydrogen` or Agent VLM + Local Mask Fallback)**:
    - Flush stale OS buffer frames before static captures and visually verify camera stream roles once on startup (never assume OS device index order).

@@ -77,7 +77,7 @@ metadata:
 
 ### 第2步：解析配图标记
 
-提取所有 `![类型：描述](placeholder)`。写手只用四个类型，它们定的是**图位**不是形态：
+提取所有 ``。写手只用四个类型，它们定的是**图位**不是形态：
 
 | 类型 | 含义 | 本 skill 做什么 |
 |---|---|---|
@@ -126,7 +126,7 @@ metadata:
 
 单张用 `generate <prompt.md> -o <out.png>`；重跑批量时加 `--skip-existing`，已生成合格的不重复付费。图片规格见 [specs.md](references/specs.md)。
 
-**先检查返回比例与文字完整性。** 脚本默认 `fit: preserve`，保留 API 返回的完整图；比例不符会告警，不再自动裁掉文字。目标比例仍须发布前验收。只有确认边缘可舍弃时，才在 frontmatter 写 `fit: crop` 或使用 `--fit crop` 恢复居中裁切。`generate`、`batch` 都支持，命令行优先。出现文字缺失先判断原图已有缺字还是裁切造成；保留图已完整时不要盲目重生成。详见 [比例异常处理](references/branches.md#六之前比例不符先保留原图) 和 [可复查的使用示例](../../examples/image-fit/README.md)。
+**先检查返回比例与文字完整性。** 脚本默认 `fit: preserve`，保留 API 返回的完整图；比例不符会告警，不再自动裁掉文字。目标比例仍须发布前验收。只有确认边缘可舍弃时，才在 frontmatter 写 `fit: crop` 或使用 `--fit crop` 恢复居中裁切。`generate`、`batch` 都支持，命令行优先。出现文字缺失先判断原图已有缺字还是裁切造成；保留图已完整时不要盲目重生成。详见 [比例异常处理](references/branches.md#六之前比例不符先保留原图) 和 [可复查的使用示例](../examples/image-fit/README.md)。
 
 **⛔ 出字问题先改 prompt，不要换工具。** 不许因为「API 出来的字有裁切」就改用 matplotlib / PIL 重画——那样媒介和形态整套方法论被绕开，钱还付两遍。理由见 [prompt-construction.md](references/image-styles/prompt-construction.md)。
 

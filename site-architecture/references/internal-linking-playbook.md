@@ -112,13 +112,13 @@ Homepage (authority source)
 ### Writing Good Anchor Text
 
 **Good:** Uses the target keyword naturally in a sentence.
-> "For tactical patterns, see our [cold email frameworks](link)."
+> "For tactical patterns, see our cold email frameworks."
 
 **Bad:** Forces exact match where it sounds unnatural.
 > "Click here to read our cold email templates cold email cold outreach guide."
 
 **Bad:** Generic — signals nothing.
-> "For more information, [click here](link)."
+> "For more information, click here."
 
 ### Anchor Text Diversification
 

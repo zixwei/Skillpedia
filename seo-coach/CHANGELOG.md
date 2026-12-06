@@ -103,7 +103,7 @@ The GSC panel follows the same principle. It does not turn a ranking bucket into
 
 SEO Coach does not guarantee rankings, traffic, indexing, or a particular business outcome. GSC average position is a period aggregate, not a live SERP rank. A rewrite candidate is a prompt for human review—not permission to rewrite a page without checking the current SERP, the existing page, first-party evidence, and the result after the change.
 
-For the complete feature and data contract, see [`references/59-gsc-dashboard.md`](references/59-gsc-dashboard.md). For the full coaching model, see [`README.md`](README.md).
+For the complete feature and data contract, see `references/59-gsc-dashboard.md`. For the full coaching model, see `README.md`.
 
 ## 2.2.0 — Title formulas and article maintenance
 

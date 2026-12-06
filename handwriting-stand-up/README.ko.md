@@ -12,13 +12,12 @@
 
 > 이 Skill의 지침과 참고 문서(`SKILL.md`, `references/`)는 중국어로 작성되어 있습니다. Claude에게는 어떤 언어로 말해도 그 내용대로 동작합니다.
 
-![preview](examples/opus5/preview.jpg)
 
-완성본은 [`examples/opus5/opus5.html`](examples/opus5/opus5.html)에 있습니다(내려받아 브라우저로 바로 열면 됩니다). 손으로 쓴 "Opus5"가 일어서고, 다리오와 올트먼이라는 두 중세 꼬마가 이 종이 한 장을 두고 세 라운드를 싸웁니다.
+완성본은 `examples/opus5/opus5.html`에 있습니다(내려받아 브라우저로 바로 열면 됩니다). 손으로 쓴 "Opus5"가 일어서고, 다리오와 올트먼이라는 두 중세 꼬마가 이 종이 한 장을 두고 세 라운드를 싸웁니다.
 
 ## 사용법
 
-설치한 뒤([저장소 루트 README](../../README.ko.md#설치) 참고) 영상이나 사진을 Claude Code에 넘기고 바로 말합니다:
+설치한 뒤(저장소 루트 README 참고) 영상이나 사진을 Claude Code에 넘기고 바로 말합니다:
 
 > 이 영상 속 손글씨를 일으켜 세우고 XX 이야기를 들려줘
 

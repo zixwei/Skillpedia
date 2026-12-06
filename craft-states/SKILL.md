@@ -29,7 +29,7 @@ A screen is not designed until every state it can be in is designed. The happy p
 
 ## Steps
 
-1. **Write the state list.** Walk every group in [the state catalogue](references/state-catalog.md): Data, System, Activity, People, Interaction. Mark each item in one of three ways:
+1. **Write the state list.** Walk every group in the state catalogue: Data, System, Activity, People, Interaction. Mark each item in one of three ways:
    - **applies**, with a one-line description of what the screen shows;
    - **doesn't apply**, with a reason;
    - **open question** for the person.
@@ -42,7 +42,7 @@ A screen is not designed until every state it can be in is designed. The happy p
 4. **Check every state:**
    - Does it offer the action that resolves it, and say who does it?
    - Does moving between states keep the layout still (same widths and heights, no jumping)?
-5. **Name and order the boards** as described in [naming and sheets](references/naming-and-sheets.md): `<number> · <screen> · <state>`, the main state first, the other states next, sheets last, and a cover note at the start of each row.
+5. **Name and order the boards** as described in naming and sheets: `<number> · <screen> · <state>`, the main state first, the other states next, sheets last, and a cover note at the start of each row.
 6. **Look at what you made.** Screenshot or render every board and compare it with the list. If you cannot render, say so plainly, and name what wasn't checked.
 
 ## Rules

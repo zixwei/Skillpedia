@@ -41,7 +41,7 @@ metadata:
 
 任何操作前先按 **[首次引导 · 检测顺序](../aws-wechat-article-main/references/first-time-setup.md)** 执行，通过后才继续（或用户明确书面确认「本次不检查」）。
 
-**写作模型**：`writing_model`（`provider`、`base_url`、`model`）在 `.aws-article/config.yaml`；`WRITING_MODEL_API_KEY` 在仓库根 `aws.env`。键名对照 [env.example.yaml](../aws-wechat-article-main/references/env.example.yaml)。
+**写作模型**：`writing_model`（`provider`、`base_url`、`model`）在 `.aws-article/config.yaml`；`WRITING_MODEL_API_KEY` 在仓库根 `aws.env`。键名对照 env.example.yaml。
 
 环境检查未通过时，只按首次引导处理配置选项，**不要**在同一条回复里混入写稿、草稿路径或多草稿选择。须遵守 main 的**智能体行为约束**：未通过校验且未获用户明确「本次例外」时，不得默认改由当前 Agent 代写并假装流程完整。
 
@@ -127,7 +127,7 @@ metadata:
 | 加粗 | `**加粗**` | 正文最主要的强调手段，规则见下 |
 | 斜体 | `*斜体*` | 中文里慎用，斜体的中文字形不好看 |
 | 链接 | `[文字](https://…)` | 必须有可点的锚文本 |
-| 配图 | `![类型名：画面内容](路径 "图注")` | 图注写在引号里；不写引号就没有图注 |
+| 配图 | `` | 图注写在引号里；不写引号就没有图注 |
 | 无序列表 | `- 一项` | 减号后必须有空格 |
 | 有序列表 | `1. 一项` | 只在**真有先后**时用；并列的几项用 `-` |
 | 待办清单 | `- [ ]` `- [x]` | **少用**——只有真正的检查项才用 |
@@ -155,7 +155,7 @@ metadata:
 
 #### 配图占位
 
-`image_source` 不为 `user` 时，按 `image_density` 生成占位，格式 `![类型名：画面内容](placeholder)`，每个占位**独占一行**，**封面占位放在标题之前**。类型名与细则见 [structure-template.md](references/structure-template.md)「配图标记」。
+`image_source` 不为 `user` 时，按 `image_density` 生成占位，格式 ``，每个占位**独占一行**，**封面占位放在标题之前**。类型名与细则见 [structure-template.md](references/structure-template.md)「配图标记」。
 
 密度词是本套件自造的，不能只把词丢给模型让它猜（实测五篇真稿，标记数每篇都少于 `##` 小节数）：
 

@@ -2,7 +2,7 @@
 
 # Scene Understanding (`fr3_vqa.py`)
 
-Use [`fr3_vqa.py`](../scripts/fr3_vqa.py) to query Gemini over
+Use `fr3_vqa.py` to query Gemini over
 `Fr3DuoRobot.observe_scene()` frames (`head_camera_left`, `head_camera_right`,
 `wrist_camera_left`, `wrist_camera_right`) and robot state when onboard sensing
 alone is insufficient.

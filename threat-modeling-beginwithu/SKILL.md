@@ -456,6 +456,6 @@ jobs:
 
 ## Related Skills
 
-- [sast-scanning](../../scanning/sast-scanning/) - Code analysis
-- [penetration-testing](../penetration-testing/) - Validation of threat model findings
-- [incident-response](../incident-response/) - Response when threats materialize
+- sast-scanning - Code analysis
+- penetration-testing - Validation of threat model findings
+- incident-response - Response when threats materialize

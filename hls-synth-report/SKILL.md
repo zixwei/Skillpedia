@@ -58,4 +58,4 @@ cd ./hls-scripts
 ./run.sh <component_location>
 ```
 
-Script source: [run.sh](./hls-scripts/run.sh)
+Script source: run.sh

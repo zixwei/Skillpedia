@@ -8,7 +8,7 @@ metadata:
 
 # 🛡️ Static Analysis (Semgrep + CodeQL)
 
-> Adapted from Trail of Bits `skills` (static-analysis). This whole folder is licensed **CC BY-SA 4.0**; see [LICENSE](LICENSE). Kio changes are listed there.
+> Adapted from Trail of Bits `skills` (static-analysis). This whole folder is licensed **CC BY-SA 4.0**; see LICENSE. Kio changes are listed there.
 
 `{baseDir}` below is this folder: `<kio-qa-security install dir>/references/codeql` (for example `~/.claude/skills/kio-qa-security/references/codeql`). Substitute it literally in every command.
 

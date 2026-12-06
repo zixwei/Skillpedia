@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://guanmo-ai.github.io/ui-moments/"><img src="assets/icon.svg" width="52" height="52" alt="UI Moments"></a>
+<a href="https://guanmo-ai.github.io/ui-moments/"></a>
 
 # UI Moments
 
@@ -15,7 +15,6 @@
 <a href="https://guanmo-ai.github.io/ui-moments/">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="docs/assets/preview-light.jpg">
-    <img src="docs/assets/preview-dark.jpg" alt="The UI Moments gallery with live cards for the day/night toggle, ink switch, detent dial and more" width="100%">
   </picture>
 </a>
 

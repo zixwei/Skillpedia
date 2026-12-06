@@ -1,12 +1,6 @@
 # charles-create-posters
 
 <p align="center">
-<img src="examples/visa.jpg" width="32%" alt="Visa: blue sky over a sea of white cloud and golden grass, the old blue, white and gold Visa card as a landscape">
-<img src="examples/lvmh.jpg" width="32%" alt="LVMH: an X-ray of a Louis Vuitton trunk holding a bottle of champagne and a decanter of cognac">
-<img src="examples/disney.jpg" width="32%" alt="Disney: a real mouse under one lamp casting a huge Mickey-shaped shadow on red paper">
-<img src="examples/wm.jpg" width="32%" alt="WM (Waste Management): kitchen rubbish fitted into a mechanic's foam tool-drawer insert in WM green and gold">
-<img src="examples/netflix.jpg" width="32%" alt="Netflix: “Are you still watching?” cross-stitched in red on linen">
-<img src="examples/duolingo.jpg" width="32%" alt="Duolingo: a green owl staring out from an unmade bed at night, lit by flash">
 </p>
 
 Posters with the art direction of Quartr's viral posters on X: one witty picture that could only be that company,
@@ -49,7 +43,7 @@ calls.
 ## Pairs with
 
 [charles-hero-mockups](../charles-hero-mockups/) for landing-page heroes in the same poster spirit, and
-[charles-color-analysis](../../design/charles-color-analysis/) to check a palette.
+charles-color-analysis to check a palette.
 
 ## Credits
 

@@ -24,10 +24,10 @@ any remux, audio extraction, visible-label cleanup or metadata strip.
 ### Start with the existing cleared corpus
 
 The repository already contains own-account product exports. Use
-[the capture manifest](../data/captures/2026-09/manifest.csv) and its
-[permission/export record](../data/captures/2026-09/README.md), the
-[fixture source records](../data/fixtures/README.md), and
-[real video carrier index](../data/video-watermark-examples.csv) before
+the capture manifest and its
+permission/export record, the
+fixture source records, and
+real video carrier index before
 requesting new generations. Point at canonical binaries rather than copying
 them into another tracked corpus.
 

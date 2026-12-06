@@ -8,9 +8,8 @@ Adapted for Subclip from https://github.com/alchaincyf/huashu-motion by alchainc
 
 A director method for commercial launch films and explainers made as code. Tell your agent "make a 30 second launch film for my product". It reads the product, gathers its real material, offers three directions and waits for your pick, writes a treatment, builds the hardest shot first, scores the film, and then changes exactly the frame you point at.
 
-![Huashu motion cover](cover.svg)
 
-[Watch the silent preview](preview.mp4).
+Watch the silent preview.
 
 ## What it keeps from the original
 
@@ -42,7 +41,7 @@ The "Made with" signature the original adds to every film is off by default here
 
 ## How it differs from related skills
 
-- **[huashu-art-motion](../huashu-art-motion/)** is by the same author, from a different repository: living paintings, art-history journeys and painterly explainer grammars. Use it when the film's look is an art style.
+- **huashu-art-motion** is by the same author, from a different repository: living paintings, art-history journeys and painterly explainer grammars. Use it when the film's look is an art style.
 - **[product-launch-motion](../product-launch-motion/)** (AbubakrChan) is a catalogue: one shape that never cuts, 68 scene types, recipes and easings, each with its own clip. Use it when you want a ready-made scene vocabulary.
 - **Huashu motion** is the director: it decides what this one film should be (material, direction, treatment, energy shape, sound) and checks it before you see it. It can use scenes from either of the others.
 
@@ -60,9 +59,9 @@ The reference film below was made by following the skill for Subclip itself: rea
 
 ## Examples
 
-<p align="center"><a href="examples/huashu-motion-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/huashu-motion/huashu-motion-reference.gif" alt="A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model." width="480"></a><br><sub>A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model. <a href="examples/huashu-motion-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/huashu-motion/huashu-motion-reference.gif" alt="A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model." width="480"><br><sub>A 25 s launch film for Subclip: real homepage, prompt, six template cuts on the beat, a stop, a wall of tools, the logo. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/huashu-motion-contact-sheet.jpg" alt="The same film at one frame per second: hook, burst, stop, peak and landing on one sheet. No AI model." width="720"><br><sub>The same film at one frame per second: hook, burst, stop, peak and landing on one sheet. No AI model.</sub></p>
+<p align="center"><br><sub>The same film at one frame per second: hook, burst, stop, peak and landing on one sheet. No AI model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip from real subclip.app material, HyperFrames scenes and a CC0 loop by josefpres (freesound.org/s/621770). No AI model, 0 credits.</sub></p>
 
@@ -82,4 +81,4 @@ The reference film below was made by following the skill for Subclip itself: rea
 
 ## License
 
-The original [LICENSE](LICENSE) (MIT) is kept byte for byte. The upstream repository also bundles GSAP under its own standard license, three.js, fonts under the SIL Open Font License, an AI-generated music library under its own dedication, and the author's cartoon likeness, which is not licensed under MIT. None of those files and none of the upstream demo media are copied here; the cover and all examples are original to this adaptation.
+The original LICENSE (MIT) is kept byte for byte. The upstream repository also bundles GSAP under its own standard license, three.js, fonts under the SIL Open Font License, an AI-generated music library under its own dedication, and the author's cartoon likeness, which is not licensed under MIT. None of those files and none of the upstream demo media are copied here; the cover and all examples are original to this adaptation.

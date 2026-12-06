@@ -1,6 +1,5 @@
 # charles-claude-editing
 
-![Frames from two of my reels edited with it: the Day 4 title, short captions, screens over the shot, and a popup over a blurred background](examples/reels.jpg)
 
 Edits raw talking-head footage into Reels and TikToks, for news and education videos.
 

@@ -61,8 +61,8 @@ metadata:
 Use for continuation drift, wrong tokens after a rejected proposal, recurrent
 state mismatch, context/ring errors, unexpected stop or cancellation latency.
 Source-derived candidate; empirical validation **not_run**. Read the
-[root](../../SKILL.md), [state mechanism](references/state-machine.md) and
-[source readset](../../references/source-notes.md).
+root, [state mechanism](references/state-machine.md) and
+source readset.
 
 Record target/draft identities, tokenizer, model/DSpark configuration, taps,
 formats/precision, context capacities, layout bounds, verification and sampling

@@ -135,9 +135,9 @@ Every actionable fix includes, **in addition to** the diff, a **Corrected code
 The CSV `File` column contains paths **relative to the report directory** (the
 parser computes this automatically). Use them directly as the link target:
 
-`[filename.v](CSV_File_value#L42)`
+`filename.v`
 
-Example: CSV has `../../../memstream.sv` → link: `[memstream.sv](../../../memstream.sv#L73)`
+Example: CSV has `../../../memstream.sv` → link: `memstream.sv`
 
 - Use the CSV path as-is — no extra computation needed
 - Never use absolute paths in links

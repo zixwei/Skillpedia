@@ -94,7 +94,6 @@ Need to design festival campaign visuals, key art, or editorial social media pos
 - **Real Generation Showcase**: Passing the prompt directly to an image generation model (e.g., GPT Image 2/2.5) yields seamless native typographic layout and artistic metaphor fusion—large-character calligraphy title, poetic couplet inscriptions, seal stamps, balanced day-and-night imagery, and relaxed literati ink brushwork:
 
 <p align="center">
-  <img src="images/poster-demo-autumn-equinox.webp" width="360" alt="Autumn Equinox Poster Generation Showcase">
   <br>
   <em>Real Generation Case: Style #FE-053 (#268) Contemporary Literati Ink Cartoon + C-26 Persimmon Orange (Dominant) / C-03 Prussian Blue (Accent)</em>
 </p>
@@ -182,7 +181,6 @@ Switch modes anytime by typing *"switch to pure-image mode"* or *"switch to grap
 
 The illustration below shows text integrated harmoniously with the visual composition (this is a conceptual demonstration and not tied to any single number):
 
-![Graphic-Text Mode Demo: Duck with hand-drawn lettering](images/graphic-text-mode-demo.webp)
 
 ---
 
@@ -210,7 +208,6 @@ Style: FH-039 (193), Theme: Tang Dynasty Night Banquet
 
 Here is a contact sheet preview of featured hand-drawn illustration styles (FA-001–FA-016, formerly 001–371):
 
-![Featured Styles Preview (FA-001–FA-016)](images/A_001-016.webp)
 
 - 🖼️ **[👉 Browse All Style Sheets (371 Styles Visual Contact Sheets, indexed by FA~FI / 001–371)](STYLES_en.md)**
 - 📄 **[View Detailed Style Metadata (371 Styles Table & Core Traits)](styles_200_reorganized.md)**
@@ -226,7 +223,6 @@ In addition to 365 illustration and realistic visual styles, this library includ
 
 Ideal for Xiaohongshu, Instagram, quote cards, signature showcases, and social media carousels. Includes top-bottom split, text-driven cards, two-column contrasts, signature showcase grids, and sticky notes.
 
-![Social Cards Category Preview](images/layouts/preview-social-cards.webp)
 
 👉 **[View All Social Card Layouts (21 Visuals & Prompts)](LAYOUTS_en.md#social-cards)**
 
@@ -236,7 +232,6 @@ Ideal for Xiaohongshu, Instagram, quote cards, signature showcases, and social m
 
 Ideal for knowledge breakdowns, comparison checklists, step-by-step processes, and structured data visuals. Includes hierarchy pyramids, central icons, matrices, and multi-column comparison tables.
 
-![Infographics Category Preview](images/layouts/preview-infographics.webp)
 
 👉 **[View All Infographic Layouts (35 Visuals & Prompts)](LAYOUTS_en.md#infographics)**
 
@@ -246,7 +241,6 @@ Ideal for knowledge breakdowns, comparison checklists, step-by-step processes, a
 
 Ideal for multi-panel narratives, webtoons, emotional storylines, and cinematic pacing. Includes standard 4-panel grids, dramatic wide-angle focus, diagonal cuts, and manga storyboards.
 
-![Comic Storyboards Category Preview](images/layouts/preview-comic-storyboards.webp)
 
 👉 **[View All Comic Storyboard Layouts (68 Visuals & Prompts)](LAYOUTS_en.md#comic-storyboards)**
 
@@ -278,7 +272,6 @@ Ideal for e-commerce single product hero shots, multi-angle views, detail closeu
 This library curates **36 classic monochrome theme colors** (numbered `C-01` ~ `C-36`, covering Classic Blue, Fresh Green, Vintage Red & Classical, Romantic Pink & Purple, Warm Sun & Earth, and Classic Neutral Tones).
 No matter what illustration style or layout composition you choose, specifying a theme color instantly establishes a cohesive visual tone. You can also copy individual color prompts with one click in the offline gallery.
 
-![Classic Monochrome Library Preview](images/colors/sheet_01.webp)
 
 - 🎨 **[👉 Enter Classic Monochrome Colors Visual Sheet to Browse All 36 Colors & Prompts ↗](COLORS_en.md)**
 - 💻 *(For offline interactive search and one-click copy, open `skills/handdraw-style-prompter/gallery/colors.html` in your local browser)*
@@ -292,7 +285,7 @@ No matter what illustration style or layout composition you choose, specifying a
 
 | ① Join Group Chat (Priority) | ② Personal WeChat (Fallback) |
 | :---: | :---: |
-| <img src="images/wechat_group.png" alt="WeChat Group QR Code" width="240"> | <img src="images/wechat_personal.png" alt="Personal WeChat QR Code" width="240"> |
+|  |  |
 
 - **X (Twitter)**: [@yang02010](https://x.com/yang02010)
 - **GitHub**: [yang0/handraw-style](https://github.com/yang0/handraw-style)
@@ -305,4 +298,4 @@ This project is licensed under the MIT License with an explicit attribution requ
 
 The only request: if this project is helpful to you, or if your project is based on secondary development of this work, please retain credit to author **yang0** and the original repository link: [https://github.com/yang0/handraw-style](https://github.com/yang0/handraw-style).
 
-See [LICENSE](LICENSE) for full terms.
+See LICENSE for full terms.

@@ -31,9 +31,9 @@ The helper's bands suggest what to inspect first, not a proven single cause:
 - **Limited impressions:** compare video age, topic demand, traffic source, and the channel's prior
   comparable uploads. [$yt-idea](../yt-idea/SKILL.md) can help test a topic hypothesis.
 - **Low CTR for the same surface:** examine the title/thumbnail promise together through
-  [$yt-package](../yt-package/SKILL.md) and [$yt-thumbnail](../yt-thumbnail/SKILL.md).
+  $yt-package and [$yt-thumbnail](../yt-thumbnail/SKILL.md).
 - **Weak retention for comparable videos:** examine the curve and footage using
-  [$yt-retention](../yt-retention/SKILL.md), rather than assuming a title rewrite fixes it.
+  $yt-retention, rather than assuming a title rewrite fixes it.
 
 ## Shorts-feed analysis
 

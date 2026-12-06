@@ -16,21 +16,21 @@ Use this skill for storyboards, coverage, styling and motion direction. Use [Vox
 - [Themes and prompt recipes](references/prompt-guide.md)
 - [Presenter, photo and layered motion recipes](references/production.md)
 
-The original MIT notice is in [LICENSE](LICENSE). The cover is original artwork.
+The original MIT notice is in LICENSE. The cover is original artwork.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/early-football.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/early-football.gif" alt="An excerpt on early football told with animated paper cutouts" width="480"></a><br><sub>An excerpt on early football told with animated paper cutouts <a href="examples/early-football.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/early-football.gif" alt="An excerpt on early football told with animated paper cutouts" width="480"><br><sub>An excerpt on early football told with animated paper cutouts Play with sound</sub></p>
 
-<p align="center"><a href="examples/early-money.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/early-money.gif" alt="A vertical collage excerpt about barter and early coins" width="480"></a><br><sub>A vertical collage excerpt about barter and early coins <a href="examples/early-money.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/early-money.gif" alt="A vertical collage excerpt about barter and early coins" width="480"><br><sub>A vertical collage excerpt about barter and early coins Play with sound</sub></p>
 
-<p align="center"><a href="examples/silk-road.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/silk-road.gif" alt="An illustrated Tang dynasty excerpt with a Silk Road caravan" width="480"></a><br><sub>An illustrated Tang dynasty excerpt with a Silk Road caravan <a href="examples/silk-road.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/vox-director/silk-road.gif" alt="An illustrated Tang dynasty excerpt with a Silk Road caravan" width="480"><br><sub>An illustrated Tang dynasty excerpt with a Silk Road caravan Play with sound</sub></p>
 
-<p align="center"><img src="examples/football-collage.jpg" alt="A football and a bold date layered over old paper" width="720"><br><sub>A football and a bold date layered over old paper</sub></p>
+<p align="center"><br><sub>A football and a bold date layered over old paper</sub></p>
 
-<p align="center"><img src="examples/street-food-collage.jpg" alt="A Mexican street food collage with hand-cut illustrations" width="720"><br><sub>A Mexican street food collage with hand-cut illustrations</sub></p>
+<p align="center"><br><sub>A Mexican street food collage with hand-cut illustrations</sub></p>
 
 <p align="center"><sub>Examples by Alisa0808, MIT, from github.com/Alisa0808/vox-director. The hero preview is our own cut of those examples with text from Subclip's own text templates, no image, video or audio model.</sub></p>
 

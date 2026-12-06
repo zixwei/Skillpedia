@@ -55,7 +55,7 @@ segments:
 ## frame-scrub
 
 适用于“输入停在哪里，画面就停在哪里”的交互。使用
-[assets/interactive-motion.ts](../assets/interactive-motion.ts) 的
+assets/interactive-motion.ts 的
 `createFrameAnimator` 管理目标帧、阻尼和反向。
 
 一维映射：
@@ -72,7 +72,7 @@ targetFrame = progress * (frameCount - 1)
 ## segment-playback
 
 适用于“输入选择下一状态，动作随后自行完成”的交互。使用
-[assets/interactive-motion.ts](../assets/interactive-motion.ts) 的
+assets/interactive-motion.ts 的
 `createSegmentPlayer`，不要在页面重新实现播放状态机。
 
 必须满足：
@@ -100,7 +100,7 @@ targetFrame = progress * (frameCount - 1)
 - `programmatic_navigation=ignore`：页面自身的平滑滚动和位置校正不得再次触发媒体状态变化。
 - 页面元素的状态 ID 必须直接匹配 `timeline.json.states[].id`；找不到、重复或顺序不一致时在初始化阶段失败。
 
-从 [assets/step-gesture.ts](../assets/step-gesture.ts) 的 `createStepGestureAdapter` 开始实现。滚轮、触控板或触摸层只把方向增量送入该适配器；手势阈值、惯性结束判定和程序化导航锁不得在页面监听、媒体控制器和分页组件中各写一份。
+从 assets/step-gesture.ts 的 `createStepGestureAdapter` 开始实现。滚轮、触控板或触摸层只把方向增量送入该适配器；手势阈值、惯性结束判定和程序化导航锁不得在页面监听、媒体控制器和分页组件中各写一份。
 
 ## autonomous-playback
 

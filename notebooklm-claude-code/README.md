@@ -226,7 +226,6 @@ Uses realistic typing speeds and interaction patterns to avoid detection.
 - Follows up when prompted "Is that ALL you need to know?"
 - Provides accurate specifications: DOT 4 brake fluid, SAE 10W-40 oil, 100 N·m rear axle torque
 
-![NotebookLM Chat Example](images/example_notebookchat.png)
 
 ### Example 2: Building Without Hallucinations
 

@@ -444,7 +444,7 @@ surfaces as separate strata because their export and metadata paths differ.
 The research harness remains outside the public API until the gates pass.
 
 1. **Implemented:** use the research corpus schema and auditor documented in
-   [`data/synthid/research-manifest.md`](../data/synthid/research-manifest.md) to
+   `data/synthid/research-manifest.md` to
    record provider, surface, model epoch, session, content stratum, parent hash,
    transform lineage, separate C2PA and SynthID outcomes, oracle session, and
    artifact hashes.
@@ -5613,7 +5613,7 @@ turning repeated hypothesis search into an invisible false-positive generator.
 ### 2026-08-14: split-confirm lattice synchronization result
 
 The first H1/H3 prototype is implemented in
-[`synthid_affine_lattice_probe.py`](../scripts/synthid_affine_lattice_probe.py).
+`synthid_affine_lattice_probe.py`.
 It samples strong complex harmonics from 16 nonoverlapping checkerboard patches,
 selects period candidates on eight patches, and confirms the chosen lattice on
 the other eight after correcting every patch for its global origin. Five

@@ -32,7 +32,7 @@ No API keys. The original Node scripts (theme dealer, linter, capture tool) and 
 
 ## How it differs from taste-skill and impeccable
 
-Three anti-slop design skills sit side by side in UI and SaaS. [Impeccable](../impeccable/) is a vocabulary of design commands (critique, audit, polish, typeset, quieter and more) you call on one screen at a time. [Taste skill](../taste-skill/) is art direction: plain copy, one system, real photographs and product UI, one hero entrance and a couple of dealt moments. Hallmark adds what neither has: a numbered gate list with tiers (Floor never ships, Reflex is waived only on the record with a reason, Finish is answered), a 50 theme catalog with a manual deal against your last builds so promos for different products do not converge, page anatomy by the job a viewer comes to do, and fresh-context hero and finish reviews. In video mode that becomes a gate-by-gate frame checklist and a design system block in the director brief.
+Three anti-slop design skills sit side by side in UI and SaaS. Impeccable is a vocabulary of design commands (critique, audit, polish, typeset, quieter and more) you call on one screen at a time. Taste skill is art direction: plain copy, one system, real photographs and product UI, one hero entrance and a couple of dealt moments. Hallmark adds what neither has: a numbered gate list with tiers (Floor never ships, Reflex is waived only on the record with a reason, Finish is answered), a 50 theme catalog with a manual deal against your last builds so promos for different products do not converge, page anatomy by the job a viewer comes to do, and fresh-context hero and finish reviews. In video mode that becomes a gate-by-gate frame checklist and a design system block in the director brief.
 
 ## Reference
 
@@ -42,9 +42,9 @@ Three anti-slop design skills sit side by side in UI and SaaS. [Impeccable](../i
 
 ## Examples
 
-<p align="center"><a href="examples/hallmark-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/hallmark/hallmark-reference.gif" alt="1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model." width="480"></a><br><sub>1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model. <a href="examples/hallmark-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/hallmark/hallmark-reference.gif" alt="1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model." width="480"><br><sub>1. The same 26 s SaaS promo twice: nine AI slop tells labelled, then rebuilt with hallmark rules. Music CC0. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/hallmark-reference-sheet.jpg" alt="2. Contact sheet: one frame per second of the reference, the frame review the agent ran. No AI model." width="720"><br><sub>2. Contact sheet: one frame per second of the reference, the frame review the agent ran. No AI model.</sub></p>
+<p align="center"><br><sub>2. Contact sheet: one frame per second of the reference, the frame review the agent ran. No AI model.</sub></p>
 
 <p align="center"><sub>Made for Subclip in the AI Editor from HyperFrames code scenes, no AI model. Music: ElectronicPerk1, 3 and 4 by aikighost (Freesound, CC0); Whoosh from the Subclip SFX library.</sub></p>
 

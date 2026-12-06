@@ -5,7 +5,7 @@ version: 4.0.547
 ---
 
 This is guidance for writing Remotion React Markup.
-If this is not relevant, load [Remotion Best Practices](../remotion-best-practices/SKILL.md) instead.
+If this is not relevant, load Remotion Best Practices instead.
 
 `MUST` marks requirements, `SHOULD` recommendations, `MAY` optional actions, and `CAN` capabilities. Apply them to the requested task.
 
@@ -141,7 +141,7 @@ Use [sequencing](sequencing.md) to choose the timing boundary and
 
 ## Maps
 
-See [Remotion Maps](./remotion-maps/SKILL.md) if wanting to include maps in the video.
+See Remotion Maps if wanting to include maps in the video.
 
 ## Text highlights and annotations
 
@@ -246,7 +246,7 @@ When needing to visualize audio (spectrum bars, waveforms, bass-reactive effects
 
 ## Maps
 
-For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load [Remotion Maps](./remotion-maps/SKILL.md).
+For static maps, animated routes and markers, geographic explainers, Mapbox, MapLibre, MapTiler, GeoJSON, or 3D geographic flyovers, load Remotion Maps.
 
 ## Captions
 

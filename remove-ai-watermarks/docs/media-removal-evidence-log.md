@@ -5,7 +5,7 @@ tranches behind the [real video and audio removal roadmap](media-removal-roadmap
 Current shipped behavior, certified operating points, and active engineering
 priorities live in [the roadmap](media-removal-roadmap.md),
 [module internals](module-internals.md), [audio/video coverage](audio-video-removal.md),
-and the tracked oracle manifests under [`data/evaluations/`](../data/evaluations/).
+and the tracked oracle manifests under `data/evaluations/`.
 
 ## Experiment cards
 
@@ -110,7 +110,7 @@ remained `detected` (`0:00-0:10`) on the held-out 10-second
 Mid/Side (`--method dac`, `descript/dac_44khz`) returned `4/4` `not_detected`
 verdicts across all source-positive native Google audio tracks (including
 `google-gemini-omni-flash-api`, certified in
-[`data/evaluations/audio-synthid-oracle.csv`](../data/evaluations/audio-synthid-oracle.csv))
+`data/evaluations/audio-synthid-oracle.csv`)
 and cleared `elevenlabs-api` across multi-window native MP3 exports while
 preserving `22.05 kHz` stereo bandwidth. A follow-up 48 kHz stereo music
 comparison across `AudioSeal` and `WavMark` carriers measured `DAC` (`44.1 kHz`,
@@ -149,7 +149,7 @@ streaming `chunk_frames=193` / `overlap_frames=17`) returned `not_detected`
 across all tested silent `1280x720 @ 24 fps` deliveries and combined
 full-audiovisual (`Wan 2.1` + `DAC` AAC-192k) MP4 deliveries, certified on
 publication-cleared carriers in
-[`data/evaluations/video-wan-oracle.csv`](../data/evaluations/video-wan-oracle.csv).
+`data/evaluations/video-wan-oracle.csv`.
 
 Subsequent Stage 2/3 provider-oracle runs wired `elevenlabs-api`,
 `cartesia-api`, `cartesia-web`, `resemble-api`, and `kling-web` into

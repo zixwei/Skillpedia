@@ -20,8 +20,8 @@ Ask the user **once**:
 
 If empty / "any" / "you choose", call the generator script — it implements the slug rules (lowercase, hyphen-collapse, ≤ 40 chars, `^[a-z][a-z0-9-]{1,38}[a-z0-9]$`) and an 8-hex-char GUID suffix:
 
-- Bash / zsh: [`scripts/generate-app-name.sh`](../scripts/generate-app-name.sh) → `APP_NAME=$(./scripts/generate-app-name.sh [folder])`
-- PowerShell: [`scripts/generate-app-name.ps1`](../scripts/generate-app-name.ps1) → `$appName = & .\scripts\generate-app-name.ps1 [-FolderName <folder>]`
+- Bash / zsh: `scripts/generate-app-name.sh` → `APP_NAME=$(./scripts/generate-app-name.sh [folder])`
+- PowerShell: `scripts/generate-app-name.ps1` → `$appName = & .\scripts\generate-app-name.ps1 [-FolderName <folder>]`
 
 Example: folder `my-flask-app/` → `my-flask-app-a3f9c1d2`.
 

@@ -76,7 +76,7 @@ Three things people get wrong: generating one version instead of four, writing t
 
 ## Reference output
 
-A finished test of this method: [After Hours](examples/after-hours-commercial.mp4), a concept ad for a mustard desk lamp. It opens at blue hour, the lamp switches on with a click, then an enamel detail, a lit hero shot and a packshot with native end-card text. The [contact sheet](examples/after-hours-contact-sheet.jpg) shows it one frame per second, and the [product reference on white](examples/lamp-product-lock.jpg) is the locked Stage 1 asset. Stills: gpt-image-2. Video: Seedance 2 at 720p, started from the reviewed stills. Music: Lyria 3 Pro, with a CC0 switch click.
+A finished test of this method: After Hours, a concept ad for a mustard desk lamp. It opens at blue hour, the lamp switches on with a click, then an enamel detail, a lit hero shot and a packshot with native end-card text. The contact sheet shows it one frame per second, and the product reference on white is the locked Stage 1 asset. Stills: gpt-image-2. Video: Seedance 2 at 720p, started from the reviewed stills. Music: Lyria 3 Pro, with a CC0 switch click.
 
 ---
 

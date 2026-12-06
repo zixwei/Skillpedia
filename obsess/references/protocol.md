@@ -30,7 +30,7 @@ Before editing, increment `experiments_started`. Save a candidate ID and parent 
 
 Run cheap validity checks before the costly evaluator. All fixed constraints must pass and the primary improvement must be positive and meet the agreed threshold. A tie or an inconclusive result leaves the incumbent unchanged. Reject regressions even if another metric improves.
 
-The [scalar gate](../scripts/gate.py) compares supplied receipts. It checks matching contract/evaluator identifiers and mandatory results, then a scalar delta. It doesn't execute tests, read evidence files or authenticate measurements. Only a subset of the contract is machine-checked. Never invent favourable receipts and describe the helper as verification.
+The scalar gate compares supplied receipts. It checks matching contract/evaluator identifiers and mandatory results, then a scalar delta. It doesn't execute tests, read evidence files or authenticate measurements. Only a subset of the contract is machine-checked. Never invent favourable receipts and describe the helper as verification.
 
 A fresh-context review is optional when supported and worth the cost; it isn't required for lite. Give a reviewer the contract and evidence rather than the author's sales pitch. The same model in another role isn't an independent truth source.
 

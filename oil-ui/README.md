@@ -11,11 +11,10 @@ npx skills add oil-oil/oil-ui
 **Compatible with:** Claude Code, Cursor, Codex, Windsurf, Cline, Antigravity, OpenCode, GitHub Copilot, Roo Code, DeepSeek Harness ([dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)), Kimi Code, Trae, and any `SKILL.md`-compatible agent.
 
 <p align="center">
-  <img src="./assets/readme/hero.en.webp" width="100%" alt="oil-ui: push AI UI design to its limits. A person pins a yellow pushpin to the middle of three previews in different styles">
 </p>
 
 <p align="center">
-  <a href="https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=showcase-banner"><img src="./assets/readme/showcase.en.webp" width="100%" alt="Gallery highlights: an English learning app, a music year in review, hardware and component library websites, a project management tool, a ride-hailing app, a voice assistant, a checkout flow, and a film camera"></a>
+  <a href="https://ui.oiloil.org/en/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=showcase-banner"></a>
 </p>
 
 ### Art-Directed Landing Pages (Included Free with Oil UI Pro: `oil-art-landing`)
@@ -23,7 +22,7 @@ npx skills add oil-oil/oil-ui
 Beyond dashboards and product UI, **Oil UI Pro** includes the companion skill **`oil-art-landing`** at no extra cost: a **rich library of desktop & mobile app visual anchors** (infrared film, polar glacier, X-ray darkroom, sunlit conservatory, wet forest moss, fluted glass, cotton letterpress, terracotta dunes, optical ice, indigo shibori, and more) plus an open derivation grammar—compare 3 directions first, adapt or derive to fit your product, and ship live animated pages with real foreground occlusion. [Explore 20 interactive live examples →](https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=art-landing-banner)
 
 <p align="center">
-  <a href="https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=art-landing-banner"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing highlights: Kova, Aperture, Cairn, Helixa, Riso, and Aquarelle desktop landing pages paired with Duna, Kryo, and Aizome mobile app visual worlds"></a>
+  <a href="https://ui.oiloil.org/en/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-en&utm_content=art-landing-banner"></a>
 </p>
 
 ## Installation
@@ -79,7 +78,6 @@ For existing-codebase UI renovations, `DESIGN.md` consolidation, optional multi-
 ## Built-in style comparison page
 
 <p align="center">
-  <img src="./assets/readme/proof-mona-lisa.webp" width="100%" alt="Style comparison page: three directions for the same Mona Lisa exhibition page, titled Thirty Centimeters, Extra! 1911, and Sfumato">
 </p>
 
 When you want to compare designs, it puts them side by side on one page. Candidates can be HTML files, images, or running local dev servers, with the current version placed first as a baseline. Switch between desktop and mobile viewports, open each candidate at actual size, browse with arrow keys, click “Select” on your favorite, and paste the copied prompt back into your agent.
@@ -89,7 +87,6 @@ When you want to compare designs, it puts them side by side on one page. Candida
 ## Open source and Pro
 
 <p align="center">
-  <img src="./assets/readme/proof-van-gogh.webp" width="100%" alt="Full version style comparison page: three directions for a Van Gogh exhibition page, titled To Theo, Brushstrokes, and East Window">
 </p>
 
 The open-source version takes a new page from a blank start to a distinctive design. Pro builds on that: it makes interfaces easier to use, renovates existing projects without breaking logic, and raises the bar with deeper review and polishing.
@@ -129,4 +126,4 @@ Each time it is used, the Skill checks for a newer version at most once every 10
 
 ## License
 
-[MIT](LICENSE)
+MIT

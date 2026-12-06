@@ -4,7 +4,7 @@
 
 ## 适用的软件许可 / Covered software
 
-本项目贡献者拥有且有权许可的通用代码、技能指令及软件文档采用标准 **Apache-2.0**，完整未改写英文文本见 [LICENSE](LICENSE)，来源声明见 [NOTICE](NOTICE)。该软件许可允许商业使用；没有非商业限制、强制宣传、水印或全输出署名附加条款。它不承诺所有内容均可排他主张版权。除下表例外，SKILL.md、软件说明类 Markdown、agents 配置和通用脚本属于此软件范围。
+本项目贡献者拥有且有权许可的通用代码、技能指令及软件文档采用标准 **Apache-2.0**，完整未改写英文文本见 LICENSE，来源声明见 NOTICE。该软件许可允许商业使用；没有非商业限制、强制宣传、水印或全输出署名附加条款。它不承诺所有内容均可排他主张版权。除下表例外，SKILL.md、软件说明类 Markdown、agents 配置和通用脚本属于此软件范围。
 
 The contributors' licensable general-purpose code, skill instructions and software documentation are offered under the unmodified Apache License 2.0 in LICENSE. Commercial use of that software is permitted; no noncommercial, advertising, watermark or blanket-output-attribution condition is added. This does not assert exclusive copyright in every item. Except for the exceptions below, SKILL.md, software-documentation Markdown, agent configuration and general-purpose scripts are in this software scope.
 

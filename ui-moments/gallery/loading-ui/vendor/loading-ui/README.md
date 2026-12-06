@@ -1,4 +1,3 @@
-<img alt="Loading UI" src="public/images/banner.png" width="100%">
 <h3 align="center">Loading UI</h3>
 <p align="center">
     Spinners, loaders and loading animations for modern web apps.

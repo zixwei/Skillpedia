@@ -17,7 +17,7 @@ only turns with the heading and drifts a bounded amount sideways, so it stays le
    tops and sides, a low long-lens eye-level view, the scene's sun direction, aerial perspective baked in (cooler
    and flatter than the near world), lower masses where the road's vanishing point falls. No sky pixels, ground,
    road, haze, people, text or logos. Sky: evenly lit, no stars, moon or vignette baked in (separate sprites).
-   [assets/skyline-example.png](assets/skyline-example.png) is a worked example (1.5:1, so it needs a tall card).
+   assets/skyline-example.png is a worked example (1.5:1, so it needs a tall card).
 2. **Plan the cards** in `scene.json` (`horizon.maxYaw`, `horizon.cards`): `name`, `kind` (`silhouette` or `sky`),
    `distance`, `top` and `sink` (degrees above and below the eye line), `image` (the PNG on disk sets the aspect),
    `arc`, `margin`, `fade`, and for a camera that turns, `follow` (fraction of the heading) and `drift` / `maxDrift`.

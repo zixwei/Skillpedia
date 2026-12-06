@@ -34,11 +34,11 @@ This writes `index.html` (the root composition), `hyperframes.json`, `meta.json`
 - Every timed element has `data-start` and `data-duration` (seconds) and the class `clip`.
 - Register exactly one **paused** root timeline per composition in `window.__timelines["<composition-id>"]`. Child timelines you nest into it must not be paused, or they will not move when the root is seeked.
 - Timeline positions are seconds from the start of the composition. Keep a comment block at the top of the script that lists the beat sheet times; it makes fixes fast.
-- **Vendor GSAP into the project; no CDN at render time.** Run `bash <skill>/scripts/vendor_libs.sh . [--three] [--fonts inter,space-grotesk]` in the project: it writes pinned copies to `vendor/` (GSAP 3.15.0, three 0.170.0, font files with their licences and a `fonts.css`). Load GSAP with `<script src="vendor/gsap.min.js">`. The `init` template points at a CDN; replace that line. A render that fetches from the network can differ between runs and fails offline.
+- **Vendor GSAP into the project; no CDN at render time.** Run `bash <skill>/scripts/vendor_libs.sh . [--three] [--fonts inter,space-grotesk]` in the project: it writes pinned copies to `vendor/` (GSAP 3.15.0, three 0.170.0, font files with their licences and a `fonts.css`). Load GSAP with ``. The `init` template points at a CDN; replace that line. A render that fetches from the network can differ between runs and fails offline.
 
 ## Sound
 
-- Music or voiceover: an `<audio>` element with `data-start`, `data-duration` and a local file path, for example `<audio src="assets/bed.wav" data-start="0" data-duration="12"></audio>`.
+- Music or voiceover: an `<audio>` element with `data-start`, `data-duration` and a local file path, for example `</audio>`.
 - Video with its own sound: keep it on the `<video>` element with `data-has-audio="true"` and no `muted`. Silent footage: `muted`.
 - Or render silent and add sound in the finish step: `scripts/finish.sh --audio bed.wav`. This is the simplest path and also sets loudness.
 

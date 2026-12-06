@@ -16,7 +16,7 @@ The fastest borrowed audience on YouTube is a collab with a channel one size ban
 viewer but not your exact topic. This finds those channels and writes the pitch that does not get
 ignored.
 
-It reads public listings, the same as [$yt-viral](../yt-viral/SKILL.md) - it never logs in as anyone and never touches
+It reads public listings, the same as $yt-viral - it never logs in as anyone and never touches
 credentials. Pair the two: $yt-viral finds who is working, this decides who is reachable and why.
 
 ## Before you reach out

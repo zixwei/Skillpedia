@@ -7,7 +7,7 @@ description: Keep motion smooth in the Subclip preview and correct in the export
 
 The original skill tuned web animation to the browser's frame budget: composite-only properties, main thread versus compositor, will-change, CSS variables. A video is rendered frame by frame, so the budget is different. The question here is: does each frame render quickly in preview, and is every frame in the export exactly what the preview shows. Hover, scroll, gesture and React state advice from the original was dropped.
 
-Shared values: [../references/video-motion-values.md](../references/video-motion-values.md).
+Shared values: ../references/video-motion-values.md.
 
 ## Rules that always apply
 

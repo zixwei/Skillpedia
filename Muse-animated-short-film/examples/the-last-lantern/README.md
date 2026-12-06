@@ -1,6 +1,5 @@
 # 🏮 Tác phẩm mẫu: "The Last Lantern" · Ngọn Đèn Cuối Cùng
 
-![The Last Lantern](../../docs/assets/poster.jpg)
 
 Phim hoạt hình ngắn **8 cảnh, ~85–90 giây, 16:9**, phong cách 2D Disney/Pixar, thuyết minh Việt – Anh — làm từ đầu đến cuối trên Muse AI bằng skill này. Đây là dự án đã dùng để kiểm chứng pipeline.
 
@@ -19,21 +18,21 @@ Phim hoạt hình ngắn **8 cảnh, ~85–90 giây, 16:9**, phong cách 2D Disn
 
 | Milo | Lyra | Ember |
 |---|---|---|
-| ![Milo](../../docs/assets/characters/milo-sheet.jpg) | ![Lyra](../../docs/assets/characters/lyra-sheet.jpg) | ![Ember](../../docs/assets/characters/ember-sheet.jpg) |
+|  |  |  |
 | Cậu bé 10 tuổi, áo khoác người giữ đèn | Công chúa 9 tuổi, áo choàng sao | Cáo con làm từ ánh lửa |
 
 ## Keyframes (Giai đoạn 3)
 
 | K1 · Cảnh 1 bắt đầu | K2 · Cảnh 1 → 2 |
 |---|---|
-| ![K1](../../docs/assets/keyframes/k1-city-dusk.jpg) | ![K2](../../docs/assets/keyframes/k2-spark-falls.jpg) |
+|  |  |
 | **K3 · Cảnh 2 → 3** | **K7 · Cảnh 6 → 7** |
-| ![K3](../../docs/assets/keyframes/k3-ember-sneeze.jpg) | ![K7](../../docs/assets/keyframes/k7-door-light.jpg) |
+|  |  |
 
 Mỗi keyframe vừa là khung cuối của cảnh trước, vừa là khung đầu của cảnh sau — xem [`FLOW.md`](FLOW.md).
 
 ## Xem trong video
 
-[![Video giới thiệu Muse AI](../../docs/assets/video-thumbnail.jpg)](https://youtu.be/kysOeBo5Qtw)
+[](https://youtu.be/kysOeBo5Qtw)
 
 Video giới thiệu Muse AI (tạo ảnh, video, audio) — có cảnh từ "The Last Lantern".

@@ -34,7 +34,7 @@ After declined, unavailable or exhausted generation, continue only if existing m
 
 ## Make
 
-Use [stage-decide](../stage-decide/SKILL.md) for selecting what to keep. For the page route read [timeline and page](references/timeline.md), with [frontend-design](../frontend-design/SKILL.md) for the look. Put editable words in `data-slot` elements and keep scene motion independent.
+Use [stage-decide](../stage-decide/SKILL.md) for selecting what to keep. For the page route read [timeline and page](references/timeline.md), with frontend-design for the look. Put editable words in `data-slot` elements and keep scene motion independent.
 
 For sound load [audio](references/audio.md). An ad needs sound unless the user chose silence; use available licensed music or authorized narration. Caption text alone is not recorded speech. Never synthesize music from test tones.
 

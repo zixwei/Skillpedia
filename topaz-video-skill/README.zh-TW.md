@@ -6,7 +6,6 @@
 
 流程是「先預覽、看對照圖、確認後才匯出」。結果放在原片旁邊，附上可重現的配方檔。
 
-![Topaz Video Skill 總覽](assets/overview.png)
 
 ## 目錄
 
@@ -88,13 +87,11 @@ Agent 會依照 [SKILL.md](SKILL.md) 的流程進行：
 5. **對照與微調**：`compare` 產生前後對照圖，並附上全片的預估時間。不滿意就用口語說，Agent 會把它轉成參數後重新預覽。
 6. **確認後匯出**：你同意後才執行 `export --confirmed`，輸出到原片旁邊。
 
-![預覽對照圖](assets/compare.jpg)
 
 > 上圖是 `compare` 指令的實際輸出：320×180 的合成碎形素材，經 Rhea 4× 放大。碎形不是自然影像，所以這張圖只用來說明對照圖的格式，不代表真實畫質。
 
 ## 互動面板
 
-![互動面板](assets/panels.png)
 
 兩個宿主顯示相同的面板內容，只是呼叫的工具不同：
 
@@ -197,7 +194,6 @@ Codex 的 `request_user_input` 預設只在 Plan 模式提供，但 Plan 模式�
 
 ## 架構
 
-![架構](assets/architecture.png)
 
 ```
 topaz-video-skill/

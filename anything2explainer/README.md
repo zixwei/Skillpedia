@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/e2771c68-a28c-4459-ac5a-a5b685181eeb
 
 https://github.com/user-attachments/assets/5c213990-cbba-439e-8371-fbb3aa348e05
 
-Both cuts share one storyboard and 44 shots; the English cut re-times every shot to the English voiceover. The full paper trail of the original Chinese cut (4′35″, star-field backdrop, 8 build agents in parallel for 40 minutes, two QC rounds) lives in [`examples/rag/`](examples/rag/) (research → narration → storyboard → shot source → QC reports → delivery notes); rendered frames are in [`examples/rag/frames/`](examples/rag/frames/).
+Both cuts share one storyboard and 44 shots; the English cut re-times every shot to the English voiceover. The full paper trail of the original Chinese cut (4′35″, star-field backdrop, 8 build agents in parallel for 40 minutes, two QC rounds) lives in [`examples/rag/`](examples/rag/) (research → narration → storyboard → shot source → QC reports → delivery notes); rendered frames are in `examples/rag/frames/`.
 
 ## What it does
 
@@ -214,7 +214,7 @@ The visual language and the quality bar are inspired by the Douyin creator **@�
 
 ## License
 
-The toolkit: [PolyForm Noncommercial 1.0.0](LICENSE) — free for noncommercial use; commercial use requires prior authorization from the author. **Videos you make with it are yours.**
+The toolkit: PolyForm Noncommercial 1.0.0 — free for noncommercial use; commercial use requires prior authorization from the author. **Videos you make with it are yours.**
 The four bundled fonts (Noto Sans SC / Orbitron / Exo 2 / Audiowide) are licensed separately under SIL OFL 1.1; see [`template/public/fonts/LICENSE.md`](template/public/fonts/LICENSE.md).
 Remotion itself has its own license terms for companies — see [remotion.dev/license](https://remotion.dev/license).
 
@@ -235,7 +235,6 @@ If this project helped you, you're welcome to buy me a coffee and support its co
 
 One-time tip on Ko-fi with a card or PayPal. In mainland China? Use WeChat below:
 
-<img src="assets/wechat-sponsor.jpg" alt="WeChat sponsorship QR code" width="280">
 
 Scan with WeChat; any amount is appreciated. On a phone, save the image and select it from your album in WeChat's Scan feature.
 
@@ -257,7 +256,6 @@ Sponsorship is entirely optional. Stars, feedback, and sharing are just as welco
 
 Join “Vincent 的 AI 交流群 4” to chat about AI applications, coding, and video creation.
 
-<a href="assets/wechat-group.jpg?v=4"><img src="assets/wechat-group.jpg?v=4" alt="Vincent’s AI WeChat community QR code" width="400"></a>
 
 Scan with WeChat to join. On a phone, save the image, then open WeChat’s Scan feature and select it from your album.
 

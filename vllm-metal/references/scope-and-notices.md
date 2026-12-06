@@ -19,9 +19,9 @@ must be researched, not inferred from generic vLLM/MLX knowledge.
 
 ## License boundaries
 
-The retained [LICENSE](../LICENSE) is the upstream Apache-2.0 source license,
+The retained LICENSE is the upstream Apache-2.0 source license,
 copied byte-for-byte from this source revision. Selected source/helper lineage
-and attribution remain in the [readset](source-identity.json). New support code
+and attribution remain in the readset. New support code
 is Apache-2.0; adaptations retain source attribution and SPDX headers. External
 dependency and model/checkpoint/tokenizer/draft licenses are separate; no model
 assets or upstream vendor source is copied into this graph.

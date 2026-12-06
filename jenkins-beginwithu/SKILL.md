@@ -432,6 +432,6 @@ pipeline {
 
 ## Related Skills
 
-- [github-actions](../github-actions/) - GitHub native CI/CD
-- [kubernetes-ops](../../orchestration/kubernetes-ops/) - K8s deployment target
-- [docker-management](../../containers/docker-management/) - Container builds
+- github-actions - GitHub native CI/CD
+- kubernetes-ops - K8s deployment target
+- docker-management - Container builds

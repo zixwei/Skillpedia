@@ -93,7 +93,7 @@ Founders have authority. Without an explicit lock + log, every wobble produces a
 
 ## Related
 
-- Skill: [`decision-logger`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/decision-logger/SKILL.md)
+- Skill: `decision-logger`
 - Agent: [`cs-chief-of-staff`](references/cs-chief-of-staff.md) — enforces freezes in routing
 
 ---

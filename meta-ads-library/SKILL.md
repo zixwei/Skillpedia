@@ -17,7 +17,7 @@ The skill's job is to turn raw scraped ads into useful summaries: top advertiser
 
 | Request | Send them to |
 | --- | --- |
-| Multi-source competitor research (site, social, search rank, etc., not just ads) | [`competitor-intel`](../competitor-intel) |
+| Multi-source competitor research (site, social, search rank, etc., not just ads) | `competitor-intel` |
 | Generating *new* ad creative based on what you found | [`ad-creative-generation`](../ad-creative-generation) |
 
 ## Requirements
@@ -157,7 +157,7 @@ If the user wants ongoing tracking:
 2. Re-run weekly with `period="last7d"`.
 3. Brief becomes a delta report — *new* ads since the last run, advertisers that changed posting cadence, CTA / offer shifts.
 
-This is when [`competitor-intel`](../competitor-intel) becomes the better skill — it handles multi-source diffing across many surfaces, not just Meta ads.
+This is when `competitor-intel` becomes the better skill — it handles multi-source diffing across many surfaces, not just Meta ads.
 
 ## Output standards
 

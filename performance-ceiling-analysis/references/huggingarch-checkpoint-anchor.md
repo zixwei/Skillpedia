@@ -2,7 +2,7 @@
 
 Source: [HuggingArch](https://github.com/shenh10/HuggingArch) at
 `facbbbc96856e558b9084a94a5070b2e2c86cf0b` (MIT). The
-[source identity record](huggingarch-source-identity.json) gives each file's git
+source identity record gives each file's git
 blob, sha256, size and the part that was read.
 
 Status: candidate guidance. `locally_verified: false`,
@@ -97,7 +97,7 @@ Every marker carries a locator. Line numbers refer to the files at the pin.
 
 1. Read every shard's safetensors header: tensor names, dtypes, shapes and data
    offsets. One header read per shard is enough. Loading mechanics stay with
-   [weight-loading-optimization](../../../optimization/weight-loading-optimization/SKILL.md).
+   weight-loading-optimization.
 2. List every tensor the L1 count includes: weights, biases, quantization scale
    siblings, separately stored tied copies and split parts. Give each a name
    pattern (`X` at indexed positions), stored dtype, stored shape and number of

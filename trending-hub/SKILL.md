@@ -302,7 +302,7 @@ trending-hub/
 
 ### 资源索引
 
-- 脚本: 见 [scripts/fetch_hotspot.py](scripts/fetch_hotspot.py)（用途与参数：从API获取热点数据，支持平台筛选）
+- 脚本: 见 scripts/fetch_hotspot.py（用途与参数：从API获取热点数据，支持平台筛选）
 - 参考: 见 [references/output-templates.md](references/output-templates.md)（何时读取：对话输出时参考格式模板）
 
 ## 7. 常见问答
@@ -327,7 +327,7 @@ A: 最长查询范围为30天。
 A: 回复「查看{平台名}完整榜单」即可，系统会使用 `--platforms` 参数筛选该平台并输出完整50条数据。
 
 **Q: 热点标题无法点击？**
-A: 标题以 Markdown 超链接格式 `[标题](url)` 输出，无URL的热点仅显示文本。
+A: 标题以 Markdown 超链接格式 `标题` 输出，无URL的热点仅显示文本。
 
 ### 故障排除
 

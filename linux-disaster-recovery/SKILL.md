@@ -34,7 +34,7 @@ matrix.
 **GRUB regeneration** (`grub2-mkconfig`, not `update-grub`) and **initramfs
 rebuild** (`dracut -f`, not `update-initramfs`). Root is usually XFS — use
 `xfs_repair`, and remember XFS cannot be shrunk. See
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md). In `sk-*` scripts
+`docs/multi-distro/plan.md`. In `sk-*` scripts
 use the `common.sh` package primitives.
 
 ## Use when
@@ -140,8 +140,8 @@ evidence preservation, staged restoration, integrity checks, and credential rota
 
 - [`references/backup-strategy.md`](references/backup-strategy.md)
 - [`references/restore-procedures.md`](references/restore-procedures.md)
-- [`../../docs/continuous-improvement/two-family-validation-and-recovery.md`](../../docs/continuous-improvement/two-family-validation-and-recovery.md)
-- [`../../docs/continuous-improvement/incident-learning-standard.md`](../../docs/continuous-improvement/incident-learning-standard.md)
+- `../../docs/continuous-improvement/two-family-validation-and-recovery.md`
+- `../../docs/continuous-improvement/incident-learning-standard.md`
 
 **This skill is self-contained.** Every command below works on a stock
 Debian/Ubuntu or RHEL-family server (substitute per the **Distro support**
@@ -242,7 +242,7 @@ ls /var/backups/<app>/              # safety backup always created first
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.
 
 ## Demo/Dev Reset (Git-Tracked SQL Dump Pattern)
 

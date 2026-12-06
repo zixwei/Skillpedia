@@ -10,8 +10,8 @@ Studio** before running physical hardware via `Fr3DuoRobot(cfg, mode="hardware")
 
 | Mode | When to use | Entry point |
 | :--- | :--- | :--- |
-| **Control & Bring-up Dry-Run** | Offline collision/tabletop checks, `bringup.py --dry-run`, camera math, or `Fr3DuoRobot` tasks | `Fr3DuoRobot(cfg, mode="sim")` in [fr3_duo_robot.py](../scripts/fr3_duo_robot.py) |
-| **Interactive 3D Studio / Scene Builder** | Custom objects/tasks built with `MjSpec`, live UI sliders, frame scrubbing (`mujoco-studio-sidecar` + `mujoco-spec-editing`) | `build_fr3_duo_spec()` / `build_fr3_duo_mjcf()` in [fr3_mjcf.py](../scripts/fr3_mjcf.py) |
+| **Control & Bring-up Dry-Run** | Offline collision/tabletop checks, `bringup.py --dry-run`, camera math, or `Fr3DuoRobot` tasks | `Fr3DuoRobot(cfg, mode="sim")` in fr3_duo_robot.py |
+| **Interactive 3D Studio / Scene Builder** | Custom objects/tasks built with `MjSpec`, live UI sliders, frame scrubbing (`mujoco-studio-sidecar` + `mujoco-spec-editing`) | `build_fr3_duo_spec()` / `build_fr3_duo_mjcf()` in fr3_mjcf.py |
 
 Both use the same canonical `fr3_duo_with_spine` + dual Robotiq 2F-85 model,
 16-DoF `state_16d` order `[left_q1..q7, left_grip, right_q1..q7, right_grip]`,
@@ -79,8 +79,8 @@ with Fr3DuoRobot(cfg, mode="sim") as robot:
    `load_recorded_episode(out_dir)` (`RecordedEpisode`) and step logged
    `state_16d` / `arms` poses back through MuJoCo with
    `replay_episode_in_sim(out_dir, output_mp4="replay.mp4")` (`ReplayResult`)
-   from [fr3_recording.py](../scripts/fr3_recording.py) (re-exported by
-   [fr3_duo_robot.py](../scripts/fr3_duo_robot.py)).
+   from fr3_recording.py (re-exported by
+   fr3_duo_robot.py).
 
 ---
 

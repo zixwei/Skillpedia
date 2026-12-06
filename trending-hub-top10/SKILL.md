@@ -322,11 +322,11 @@ trending-hub-top10/
 
 ### 资源索引
 
-- 脚本: 见 [scripts/fetch_hotspot.py](scripts/fetch_hotspot.py)（用途与参数：从API获取热点数据）
-- 脚本: 见 [scripts/generate_html_report.py](scripts/generate_html_report.py)（用途与参数：读取structured_report.json生成HTML报告，参数--input JSON路径 --output输出路径）
+- 脚本: 见 scripts/fetch_hotspot.py（用途与参数：从API获取热点数据）
+- 脚本: 见 scripts/generate_html_report.py（用途与参数：读取structured_report.json生成HTML报告，参数--input JSON路径 --output输出路径）
 - 参考: 见 [references/output-templates.md](references/output-templates.md)（何时读取：HTML报告格式参考）
 - 参考: 见 [references/prediction-logic.md](references/prediction-logic.md)（何时读取：生成热度趋势预测时参考预测规则）
-- 资产: 见 [assets/report-template.html](assets/report-template.html)（直接用于生成：HTML报告模板）
+- 资产: 见 assets/report-template.html（直接用于生成：HTML报告模板）
 
 ## 7. 常见问答
 

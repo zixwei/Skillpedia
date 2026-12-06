@@ -395,5 +395,5 @@ gam user compromised@company.com show forwarding     # check attacker persistenc
 
 ## Related Skills
 
-- [incident-management](../../../compliance/continuity/incident-management/) -- Structured incident handling
-- [runbook-creation](../../../compliance/continuity/runbook-creation/) -- Documentation standards
+- incident-management -- Structured incident handling
+- runbook-creation -- Documentation standards

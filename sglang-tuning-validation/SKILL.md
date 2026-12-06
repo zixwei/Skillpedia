@@ -8,7 +8,7 @@ metadata:
 
 # Tuning and validation
 
-Read [tuning and validation](../../references/tuning-and-validation.md) for commands, measurement design, recovery, and local/GPU gates. [Root routing](../../SKILL.md).
+Read tuning and validation for commands, measurement design, recovery, and local/GPU gates. Root routing.
 
 State the objective and hard constraints before searching: for example, completed-request throughput subject to p99 TTFT/ITL, an error budget, accuracy tolerance, and memory capacity. Specify workload distribution and a finite trial/time budget. A single random-input throughput score is not a production conclusion.
 

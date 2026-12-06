@@ -31,7 +31,7 @@ The tested environment used Python 3.12.10, NumPy 2.5.3 and SciPy 1.18.1. IDAKLU
 recommended solver; `CasadiSolver` and `ScipySolver` are deprecated in this release. Refer to
 the **26.9.0.0** manual below, since `latest` can describe unreleased APIs.
 
-The included [assets/chen2020-protocol.json](assets/chen2020-protocol.json) is a synthetic
+The included assets/chen2020-protocol.json is a synthetic
 isothermal 298.15-K SPM case: 80% initial SOC, discharge at 0.5C for 600 s, rest for 120 s,
 charge at 0.5C for 600 s. Chen2020 supplies an LG M50 parameterization with 5-Ah nominal capacity;
 here 0.5C means 2.5 A. This is an executable reference example, not a claim that an arbitrary

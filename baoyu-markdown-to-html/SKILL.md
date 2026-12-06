@@ -172,7 +172,7 @@ Standard GFM (headings, emphasis, lists, tables, images, links, blockquotes, inl
 | Feature | Syntax |
 |---------|--------|
 | Code blocks | ` ```lang ` with syntax highlighting |
-| Links | `[text](url)`; add `--cite` to move ordinary external links into bottom references |
+| Links | `text`; add `--cite` to move ordinary external links into bottom references |
 | Alerts | `> [!NOTE]`, `> [!WARNING]`, etc. |
 | Footnotes | `[^1]` references |
 | Ruby text | `{base|annotation}` |

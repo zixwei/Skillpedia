@@ -491,7 +491,7 @@ resource "azurerm_role_assignment" "app_secrets_user" {
 
 ## Related Skills
 
-- [hashicorp-vault](../hashicorp-vault/) - Multi-cloud secrets
-- [azure-networking](../../../infrastructure/cloud-azure/azure-networking/) - Network security
-- [aws-secrets-manager](../aws-secrets-manager/) - AWS secret management
-- [gcp-secret-manager](../gcp-secret-manager/) - GCP secret management
+- hashicorp-vault - Multi-cloud secrets
+- azure-networking - Network security
+- aws-secrets-manager - AWS secret management
+- gcp-secret-manager - GCP secret management

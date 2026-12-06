@@ -34,8 +34,8 @@ are in the matrix.
 Fedora. Encryption/decryption commands and key formats are identical.
 
 In `sk-*` scripts use the `common.sh` primitives (`pkg_install`, `ensure_epel`)
-rather than hardcoding the family. See [`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+rather than hardcoding the family. See `linux-bash-scripting`
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -418,4 +418,4 @@ sudo find /etc/mysql /root/.ssh /etc/ssl/private -type f \
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

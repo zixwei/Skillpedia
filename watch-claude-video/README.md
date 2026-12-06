@@ -22,11 +22,9 @@ Choose **one installation method** for your agent. If Watch is already installed
 1. Open **Claude Desktop** and click **Customize** in the sidebar.
 2. Select **Plugins**, open **Add**, then choose **Add marketplace**.
 
-![Claude Desktop Customize page with Plugins selected and the Add button at the top right](docs/images/install/claude-customize-plugins.png)
 
 3. Choose **Add from a repository**.
 
-![Add marketplace dialog with the Add from a repository option](docs/images/install/claude-add-repository.png)
 
 4. In **URL**, paste the address below. If a picker opens, paste into its search field and select **Use** for that URL. Click **Sync**.
 
@@ -34,7 +32,6 @@ Choose **one installation method** for your agent. If Watch is already installed
 https://github.com/bradautomates/claude-video
 ```
 
-![Marketplace URL form filled with the public claude-video GitHub address and a Sync button](docs/images/install/claude-marketplace-url.png)
 
 5. Find **Watch** in the added marketplace and install it. Adding the marketplace alone does not install Watch.
 6. Start a **Code** session and ask it to use the watch skill. Watch does not work in Cowork tasks ([why](#chat-cowork-and-browser-apps)). Continue with [your first video](#try-your-first-video).

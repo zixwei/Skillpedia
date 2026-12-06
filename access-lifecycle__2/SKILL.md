@@ -78,5 +78,5 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/joiner_mover_leaver_standards.md`](references/joiner_mover_leaver_standards.md) — what each framework requires for provisioning, change and removal (7 sources)
 - [`references/access_review_campaigns.md`](references/access_review_campaigns.md) — population, reviewers, cadence, remediation, what auditors reject (6 sources)
 - [`references/control_crosswalk.md`](references/control_crosswalk.md) — finding codes to controls across six frameworks, with the caveats (7 sources)
-- [`assets/hr_roster.example.csv`](assets/hr_roster.example.csv), [`assets/accounts.example.csv`](assets/accounts.example.csv), [`assets/campaign.example.csv`](assets/campaign.example.csv) — input formats
+- `assets/hr_roster.example.csv`, `assets/accounts.example.csv`, `assets/campaign.example.csv` — input formats
 - [`assets/access_review_signoff.md`](assets/access_review_signoff.md) — campaign sign-off with the evidence fields a reviewer fills in

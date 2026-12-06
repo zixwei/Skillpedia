@@ -3,7 +3,7 @@
 Pointer reference. The data lives in one shared file and is never
 copied into skills, so it can grow without going stale in prose:
 
-- Dataset: [../../../data/dead-ends.jsonl](../../../data/dead-ends.jsonl)
+- Dataset: ../../../data/dead-ends.jsonl
 - One JSON object per line. Append-only; entries are dated, not
   edited away.
 
@@ -63,7 +63,7 @@ sufficient — the schema is one object per line by design.
 When triage or build work hits a genuine dead end:
 
 1. Append one line to
-   [../../../data/dead-ends.jsonl](../../../data/dead-ends.jsonl)
+   ../../../data/dead-ends.jsonl
    with all six schema fields — no more, no fewer.
 2. State the blocker in `observed` as a measurable fact (a quota
    number, a gate type, an error observed), not an impression.

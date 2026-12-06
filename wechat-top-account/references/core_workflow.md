@@ -285,10 +285,10 @@ python scripts/gen_gzh_html.py --input_json_file {预取数据文件路径} --to
 - **预期产出**：使用月榜(month)，输出热门账号推荐榜 + 询问文案 → 用户订阅月榜后回复"月榜每月3号23:00更新，将在对应时间为您推送~"
 
 ## 资源索引
-- **脚本**：见 [scripts/gzh_growth_fetcher.py](../scripts/gzh_growth_fetcher.py)
+- **脚本**：见 scripts/gzh_growth_fetcher.py
   - 用途：获取公众号热门账号推荐榜单数据
   - 参数：--rank_type day/week/month / --category 分类名 / --keyword 关键词 / --rank_date 日期 / --top_n 条数 / --start 起始排名 / --input_json_file 预取数据文件路径
-- **脚本**：见 [scripts/gen_gzh_html.py](../scripts/gen_gzh_html.py)
+- **脚本**：见 scripts/gen_gzh_html.py
   - 用途：生成可视化HTML页面
   - 参数：--rank_type day/week/month / --category 分类名 / --keyword 关键词 / --rank_date 日期 / --top 条数 / --output 输出路径 / --input_json_file 预取数据文件路径
 

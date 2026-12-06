@@ -21,16 +21,16 @@ prefix them with the full path: `python3 <skill-dir>/scripts/aimeter.py FILE`.
 
 Read these when the step you are on needs them. Each is one level deep and self-contained.
 
-- [references/patterns.md](references/patterns.md): the 33 structural patterns in full,
+- references/patterns.md: the 33 structural patterns in full,
   with the measured rate and fix for each, and the checks for video scripts. Read the
   entry when `audit.py` flags it.
-- [references/word-choice.md](references/word-choice.md): the lexicons, the plain words
+- references/word-choice.md: the lexicons, the plain words
   models leave out, and the Claude-specific words.
-- [references/spanish.md](references/spanish.md): bands, checks and word lists for Spanish.
-- [references/fiction.md](references/fiction.md): the story-shape rules for fiction.
-- [references/numbers.md](references/numbers.md): every band, what the apparatus does on
+- references/spanish.md: bands, checks and word lists for Spanish.
+- references/fiction.md: the story-shape rules for fiction.
+- references/numbers.md: every band, what the apparatus does on
   held-out texts, how to calibrate a new register, and what the skill cannot do.
-- [references/sources.md](references/sources.md): the studies behind every number.
+- references/sources.md: the studies behind every number.
 
 ## The one mistake this skill exists to prevent
 
@@ -59,7 +59,7 @@ sentences than human ones, while assistant fiction has choppier ones (both run s
 
 - `scripts/bands.json` (default): technical and personal blog posts, articles, essays.
 - `scripts/bands-fiction.json`: short stories and narrative prose. **For a story, read
-  [references/fiction.md](references/fiction.md) before rewriting**: in fiction the
+  references/fiction.md before rewriting**: in fiction the
   story's shape, not its sentences, is what readers catch.
 - `scripts/bands-es.json`: blog posts and articles in Spanish (see `references/spanish.md`).
 - `scripts/bands-pr.json`, `bands-commit.json`, `bands-readme.json`, `bands-email.json`:

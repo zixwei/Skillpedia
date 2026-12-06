@@ -45,4 +45,4 @@ python3 ~/workspace/custom-connectors/custom.instagram_media/bin/instagram_media
 
 ## Available connectors
 
-- [Instagram Collection Media (embed, no login)](../../custom-connectors/custom.instagram_media/CONNECTOR.md) for the helper's commands, output format and limits.
+- Instagram Collection Media (embed, no login) for the helper's commands, output format and limits.

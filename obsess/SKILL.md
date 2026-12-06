@@ -105,7 +105,7 @@ Run cheap validity checks, then the relevant behaviour checks. Compare against t
 
 For polish, tie the improvement to a concrete observation or a labelled A/B preference. A screenshot can support a layout judgement, not prove animation smoothness. Source inspection isn't rendered validation. With no suitable feedback, keep at most one provisional patch and stop rather than iterate on imagined results.
 
-For optimise, require a meaningful measured gain with all frozen constraints passing. [The scalar helper](scripts/gate.py) compares supplied receipts only; it doesn't run tests or authenticate evidence.
+For optimise, require a meaningful measured gain with all frozen constraints passing. The scalar helper compares supplied receipts only; it doesn't run tests or authenticate evidence.
 
 Reject regressions. A tie doesn't replace the best version. Keep unverified proposals separate from accepted work. Save evidence and a short lesson after each attempt, not private chain-of-thought.
 

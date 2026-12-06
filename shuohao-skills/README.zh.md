@@ -19,15 +19,15 @@
 
 <table>
 <tr>
-<td width="180"><a href="https://go.apimart.ai/tw-shuohao-skills"><img src="assets/apimart-logo.png" alt="APIMart" width="150"></a></td>
+<td width="180"><a href="https://go.apimart.ai/tw-shuohao-skills"></a></td>
 <td>感谢 <a href="https://go.apimart.ai/tw-shuohao-skills">APIMart</a> 赞助了本项目！APIMart 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过<a href="https://go.apimart.ai/tw-shuohao-skills">此注册链接</a>注册即可开用。</td>
 </tr>
 <tr>
-<td width="180"><a href="https://studio.reelbenchai.com"><img src="assets/reelbench-first-screen.png" alt="Reelbench Studio" width="150"></a></td>
+<td width="180"><a href="https://studio.reelbenchai.com"></a></td>
 <td><a href="https://studio.reelbenchai.com">Reelbench Studio</a> 是本 skill 项目作者开发的付费 AI 影视工作台，交付的是能离线运行的源码。本地 Codex 负责理解、拆解与编排，自部署 ComfyUI 负责图像与视频生成，素材和项目都留在你自己的设备里。</td>
 </tr>
 <tr>
-<td width="180"><img src="assets/reelref-miniapp-qr.png" alt="赛博班底小程序码" width="150"></td>
+<td width="180"></td>
 <td>「赛博班底」是本 skill 项目作者做的微信小程序，收集 AI 短视频用得上的角色、服装、表情等参考图，按类别和标签交叉筛选。每张参考图都配中文提示词，一键复制；点开大图长按就能保存。微信扫左边的小程序码就能打开。</td>
 </tr>
 </table>
@@ -75,7 +75,6 @@ flowchart TD
 
 有兴趣的加我：**微信 `hao_dev`**，添加时备注 **`github`**。
 
-<img src="assets/wechat.png" alt="烁皓微信二维码" width="180">
 
 ## 开场站位：输入、输出与分镜交接
 
@@ -126,33 +125,26 @@ node scripts/report-selftest.mjs   # 92 项断言，不起浏览器
 
 **novel-outline · 短剧改编大纲**
 
-![短剧改编大纲报告](skills/novel-outline/assets/report.webp)
 
 **novel-characters · 角色设定集**
 
-![角色设定集报告](skills/novel-characters/assets/report.webp)
 
 **novel-art · 美术设定集（场景 + 道具，设定图为 skill 实际生成）**
 
-![美术设定集报告](skills/novel-art/assets/report.webp)
 
 **novel-script · 剧本（时长仪表 + 分集剧本 + 台词本）**
 
-![剧本报告](skills/novel-script/assets/report.webp)
 
 **novel-staging · 开场站位（俯视平面能拖动调整，改完导出）**
 
-![站位报告](skills/novel-staging/assets/report.webp)
 
 **novel-storyboard · 分镜（分镜节奏带 + 主/子分镜图为 skill 实际生成 + H3 提示词）**
 
-![分镜报告](skills/novel-storyboard/assets/report.webp)
 
 不从小说出发也行，给任何一个角色真出参考图：
 
 **character-refs · 角色参考图（锚点 GPT 出、其余 Qwen 出，全部为 skill 实际生成）**
 
-![角色参考图报告](skills/character-refs/assets/report.webp)
 
 ## 安装
 

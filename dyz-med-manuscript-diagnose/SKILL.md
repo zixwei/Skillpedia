@@ -102,5 +102,5 @@ description: >-
 ## 配套资源
 
 - [诊断报告模板](templates/diagnostic-report-template.md)
-- [虚构拒稿示例](examples/worked-example-rejected-manuscript.md)
+- 虚构拒稿示例
 - [参考规范](references/references.md)

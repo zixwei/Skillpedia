@@ -443,7 +443,7 @@ immediately    Yes─┴─No
 
 | Tool | Purpose | Usage |
 |------|---------|-------|
-| [management_review_tracker.py](scripts/management_review_tracker.py) | Track review inputs, actions, metrics | `python management_review_tracker.py --help` |
+| management_review_tracker.py | Track review inputs, actions, metrics | `python management_review_tracker.py --help` |
 
 **Management Review Tracker Features:**
 - Track input collection status from process owners
@@ -485,7 +485,7 @@ immediately    Yes─┴─No
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS process management |
-| [capa-officer](../capa-officer/) | CAPA system oversight |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audit program |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control oversight |
+| quality-manager-qms-iso13485 | QMS process management |
+| capa-officer | CAPA system oversight |
+| qms-audit-expert | Internal audit program |
+| quality-documentation-manager | Document control oversight |

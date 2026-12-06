@@ -1,6 +1,6 @@
 # Image classification pilot
 
-AAS-reviewed adaptation of the upstream classification notebook. Use the guarded [classification script](../scripts/image_classification_training.py) with [pilot arguments](detailed-guide.md); it is not a ready-to-run notebook or medical screening system.
+AAS-reviewed adaptation of the upstream classification notebook. Use the guarded classification script with [pilot arguments](detailed-guide.md); it is not a ready-to-run notebook or medical screening system.
 
 Confirm the image column and explicit class mapping. ClassLabel metadata can supply names; plain numeric labels must be contiguous zero-based IDs, and string labels are mapped consistently. Missing, mixed, unseen or sparse labels require deliberate preprocessing, not an invented class count. Inspect every split and ensure label mapping is defined by the approved schema/training data without consuming test targets for tuning.
 

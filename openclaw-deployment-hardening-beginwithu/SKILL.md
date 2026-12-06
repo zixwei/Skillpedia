@@ -101,6 +101,6 @@ Maintain a hardened rollback workflow:
 
 ## Related Skills
 
-- [container-hardening](../container-hardening/) - Container security baseline controls
-- [kubernetes-hardening](../kubernetes-hardening/) - Pod and cluster hardening patterns
-- [sbom-supply-chain](../../scanning/sbom-supply-chain/) - SBOM, signing, and provenance controls
+- container-hardening - Container security baseline controls
+- kubernetes-hardening - Pod and cluster hardening patterns
+- sbom-supply-chain - SBOM, signing, and provenance controls

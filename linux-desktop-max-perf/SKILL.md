@@ -20,7 +20,7 @@ Systematic runbook for squeezing maximum speed, lowest latency, and minimal memo
    - Time representative commands in-process using Bash `$EPOCHREALTIME` loops (works even when `/usr/bin/time` is absent).
 
 2. **Run the Hotspot Scanner**
-   - Execute [audit-hotspots.sh](./scripts/audit-hotspots.sh) against the target workspace:
+   - Execute audit-hotspots.sh against the target workspace:
      ```bash
      bash ~/.gemini/config/skills/linux-desktop-max-perf/scripts/audit-hotspots.sh /path/to/repo
      ```

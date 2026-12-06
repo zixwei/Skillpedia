@@ -80,7 +80,7 @@ Standalone one-folder installs may prepare proposals only; they cannot append/pr
 - **New fit decision:** [fit-scorer](../fit-scorer/SKILL.md)
 - **Terms/rights:** [contract-helper](../contract-helper/SKILL.md)
 - **Re-engagement:** [outreach-manager](../outreach-manager/SKILL.md)
-- **Archive/erase:** [memory-management](../memory-management/SKILL.md)
+- **Archive/erase:** memory-management
 
 ## Helper notes
 

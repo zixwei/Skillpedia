@@ -47,7 +47,7 @@ metadata:
 
 任何操作前先按 **[首次引导 · 检测顺序](../aws-wechat-article-main/references/first-time-setup.md)** 执行，通过后才继续（或用户明确书面确认「本次不检查」）。
 
-**图片模型**：`image_model`（`provider`、`base_url`、`model`）在 `.aws-article/config.yaml`；`IMAGE_MODEL_API_KEY` 在仓库根 `aws.env`。键名对照 [env.example.yaml](../aws-wechat-article-main/references/env.example.yaml)。
+**图片模型**：`image_model`（`provider`、`base_url`、`model`）在 `.aws-article/config.yaml`；`IMAGE_MODEL_API_KEY` 在仓库根 `aws.env`。键名对照 env.example.yaml。
 
 须遵守 main 的**智能体行为约束**：未通过环境校验且未获用户明确「本次例外」时，**不得假装已走专用生图 API**。
 

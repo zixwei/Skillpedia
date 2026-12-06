@@ -57,7 +57,7 @@ gates, validators and authorized stop condition before experimentation.
    separate checks. Neither alone qualifies the HTTP API, cache isolation or
    concurrency. Send those to [serving-cache](../serving-cache/SKILL.md).
 5. **Audit supplied records before interpreting speed.** The bundled
-   [record auditor](scripts/audit_benchmark_record.py) checks a saved Lily report's
+   record auditor checks a saved Lily report's
    selected source/mode/count/finite-value/digest consistency without importing
    MLX, launching a process or reading a model. Its success means only internally
    consistent supplied metadata; it authenticates no execution or binary bytes.

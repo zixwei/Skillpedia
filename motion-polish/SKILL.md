@@ -31,7 +31,7 @@ Start with `animate` for new work, `review-animations` for existing work.
 
 ## Reference output
 
-[examples/aero-one-before-after.mp4](examples/aero-one-before-after.mp4) shows the pack at work on one product callout scene (stills: [after](examples/aero-one-after.jpg), [review](examples/aero-one-review.jpg)):
+examples/aero-one-before-after.mp4 shows the pack at work on one product callout scene (stills: after, review):
 
 | Part | What happens |
 | --- | --- |

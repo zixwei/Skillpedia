@@ -16,7 +16,7 @@ The user chose this tip. The steps above are written for a person; do them for t
 - Fill each bracket or placeholder from what the user said, or ask.
 - Step 3 is what the user should end up with.
 
-The six numbered rules in the first block quote George Orwell’s 1946 essay *Politics and the English Language*. Copybook’s licenses exclude this quotation. See the [third-party license notice](../../../LICENSE-NOTICES.md).
+The six numbered rules in the first block quote George Orwell’s 1946 essay *Politics and the English Language*. Copybook’s licenses exclude this quotation. See the third-party license notice.
 
 ## Global CLAUDE.md / AGENTS.md rules
 

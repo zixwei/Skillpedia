@@ -6,18 +6,16 @@ normalization, random forest diagrams, SHAP calibration and a GAM panel.
 
 ## Original reference
 
-![Original SOC reference](reference.png)
 
 The reference PNG is 3180 × 2184 pixels and 1,028,017 bytes. It is copied
 byte-for-byte from the source supplied by the project owner. The file checksum
-is recorded below. [Download the original-resolution PNG](reference.png?raw=true)
+is recorded below. Download the original-resolution PNG
 
 The source filename is `SOC定量（图表摘要）-v8.png`. Its SHA-256 checksum is
 `06fa5a54016a4d0ce0c2c306f51adb2aebd8271c8f077e1c9e840e4f11acca4e`.
 
 ## Editable reconstruction
 
-![SOC vector reconstruction](preview.png)
 
 `scene.json` contains 553 primitives, including 60 text blocks, 11 native
 Illustrator gradient fills and 19 native endpoint arrows. Each connecting ribbon

@@ -1,6 +1,5 @@
 # Drawn eyes
 
-<img src="poster.jpg" width="200" align="left" alt="A man in a grey captain's coat with drawn eyes and a drawn smirk">
 
 A true story as a vertical Short. The people look real. The eyes and mouths are drawn, and they do all the acting. The narrator never
 jokes. The face does.

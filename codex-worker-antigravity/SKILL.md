@@ -46,8 +46,8 @@ When this skill is active, operate strictly in an **Architect + Worker + Reviewe
 
 ### Stage 3: SPAWN (Dispatch to Local Codex CLI)
 Resolve `<skill-dir>` as the directory containing this `SKILL.md` file, then invoke the launcher matching the host OS:
-- **Windows (`pwsh`)**: [run-codex.ps1](./scripts/run-codex.ps1)
-- **macOS / Linux (`bash`)**: [run-codex.sh](./scripts/run-codex.sh)
+- **Windows (`pwsh`)**: run-codex.ps1
+- **macOS / Linux (`bash`)**: run-codex.sh
 
 - **Execution Rule**: Because `codex` reads authentication from `~/.codex` and connects to the OpenAI API over the network, set `WaitMsBeforeAsync: 10000` when calling `run_command` (and if your `run_command` tool schema exposes a `BypassSandbox` parameter, set `BypassSandbox: true` ONLY on this dispatch command while keeping your own inspection/review commands sandboxed).
 - **Async Handling**: Coding tasks often take 30–180 seconds. If the command moves to background after 10 seconds, **stop calling tools and wait** — the system automatically wakes you when the background task finishes. Never poll in a loop.

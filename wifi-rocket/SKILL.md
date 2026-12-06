@@ -53,7 +53,7 @@ digraph wifi_decision {
 
 ## Quick Reference: 4 Sequential Diagnostic Stages
 
-You can run the bundled zero-dependency runner (`python3 scripts/wifi_rocket.py --stage all --out /tmp/wifi-before.json`) or run each stage sequentially via shell commands. For Linux and Windows command equivalents and ISP ONT/FWA signal thresholds, read [references/router-tuning-and-platforms.md](references/router-tuning-and-platforms.md).
+You can run the bundled zero-dependency runner (`python3 scripts/wifi_rocket.py --stage all --out /tmp/wifi-before.json`) or run each stage sequentially via shell commands. For Linux and Windows command equivalents and ISP ONT/FWA signal thresholds, read references/router-tuning-and-platforms.md.
 
 | Stage | Goal | Key Metrics Required | Critical Platform Rule (macOS 14.4 / 15 / 26+) |
 | :--- | :--- | :--- | :--- |

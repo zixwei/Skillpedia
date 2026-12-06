@@ -33,8 +33,8 @@ Debian/Ubuntu; substitute per this matrix. **auditd and AIDE moved to
 the right `logpath`/journal match) because `/var/log/auth.log` does not exist —
 auth events go to `/var/log/secure` and journald. Treat new SELinux AVC denials
 as a triage signal. See
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 
@@ -124,9 +124,9 @@ When `/usr/bin/ssh` changes after an approved OpenSSH update, preserve the warni
 
 - [`references/fail2ban-jails.md`](references/fail2ban-jails.md)
 - [`references/rootkit-scanning.md`](references/rootkit-scanning.md) — rkhunter + chkrootkit on both families (install, baseline, scheduling, false positives, triage)
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux AVC denials as an IDS signal (RHEL family)
-- **auditd (system-call auditing)** moved to [`../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md`](../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md).
-- **AIDE (file integrity)** moved to [`../../15-compliance-and-auditing/linux-file-integrity/SKILL.md`](../../15-compliance-and-auditing/linux-file-integrity/SKILL.md).
+- `../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md` — SELinux AVC denials as an IDS signal (RHEL family)
+- **auditd (system-call auditing)** moved to `../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md`.
+- **AIDE (file integrity)** moved to `../../15-compliance-and-auditing/linux-file-integrity/SKILL.md`.
 
 **This skill is self-contained.** Every command below is a standard
 Debian/Ubuntu or RHEL-family tool (see **Distro support** for the install and
@@ -159,11 +159,11 @@ These two **compliance / forensic** layers now live in their own skills under
 
 - **`linux-file-integrity`** — AIDE: build the baseline, run `aide --check`,
   accept changes, schedule, tune `aide.conf`, store the DB off-box. See
-  [`../../15-compliance-and-auditing/linux-file-integrity/SKILL.md`](../../15-compliance-and-auditing/linux-file-integrity/SKILL.md).
+  `../../15-compliance-and-auditing/linux-file-integrity/SKILL.md`.
 - **`linux-auditd-rules`** — auditd: `auditctl`, persistent
   `/etc/audit/rules.d/*.rules`, file/syscall watches, key tagging,
   `ausearch`/`aureport`, immutable mode (`-e 2`), rotation. See
-  [`../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md`](../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md).
+  `../../15-compliance-and-auditing/linux-auditd-rules/SKILL.md`.
 
 This skill stays focused on **active** intrusion detection: blocking abusive
 hosts (fail2ban) and rootkit signature scanning (rkhunter/chkrootkit). The

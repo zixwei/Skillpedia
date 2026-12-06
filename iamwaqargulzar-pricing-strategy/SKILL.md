@@ -10,6 +10,6 @@ metadata:
 
 # Pricing Strategy
 
-This name moved. Load [`pricing`](../pricing/SKILL.md) and follow it, keeping the user's pricing strategy scope.
+This name moved. Load `pricing` and follow it, keeping the user's pricing strategy scope.
 
 If `pricing` is not installed, say so and suggest installing it.

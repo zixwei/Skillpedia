@@ -91,9 +91,9 @@ Reference: [references/tools.md](references/tools.md)
 
 ## Chaining
 
-- Parent connector skill: [../SKILL.md](../SKILL.md)
+- Parent connector skill: [../SKILL.md](../zoom-mcp/SKILL.md)
 - OAuth guidance: [../concepts/oauth-setup.md](../concepts/oauth-setup.md)
-- General routing: [../../general/SKILL.md](../../general/SKILL.md)
+- General routing: [../../general/SKILL.md](../general/SKILL.md)
 
 ## References
 

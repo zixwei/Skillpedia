@@ -37,8 +37,8 @@ usually ext4 (shrinkable). Plan partition resizes accordingly. LVM operations
 are identical on both.
 
 In `sk-*` scripts use the `common.sh` package primitives (`pkg_update`, etc.)
-rather than hardcoding apt/dnf. See [`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+rather than hardcoding apt/dnf. See `linux-bash-scripting`
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 

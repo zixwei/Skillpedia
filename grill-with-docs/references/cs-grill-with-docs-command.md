@@ -89,9 +89,9 @@ Recommended: [position] because [rationale grounded in the anchor]
 
 ## Related
 
-- Agent: [`cs-grill-with-docs`](../agents/cs-grill-with-docs.md)
-- Skill: [`grill-with-docs`](../skills/grill-with-docs/SKILL.md)
-- Format specs: [ADR-FORMAT](../skills/grill-with-docs/ADR-FORMAT.md), [CONTEXT-FORMAT](../skills/grill-with-docs/CONTEXT-FORMAT.md)
+- Agent: `cs-grill-with-docs`
+- Skill: `grill-with-docs`
+- Format specs: ADR-FORMAT, CONTEXT-FORMAT
 - Sibling skill: `/cs-grill-me` (plan-only grill)
 - Adjacent: `/cs-caveman`, `/cs-handoff`, `/cs-write-a-skill`
 

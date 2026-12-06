@@ -29,7 +29,7 @@ Browsing docs (developer.chrome.com/docs/lighthouse/agentic-browsing).
 | Pass | Fail |
 |---|---|
 | `<button>` for actions | `<div onclick="...">` |
-| `<a href="...">` for navigation | `<div onclick="window.location...">` |
+| `` for navigation | `<div onclick="window.location...">` |
 | `<input>` / `<select>` / `<textarea>` | Custom `contenteditable` widgets |
 
 If a real element is impossible, supply `role`, `tabindex="0"`, an accessible

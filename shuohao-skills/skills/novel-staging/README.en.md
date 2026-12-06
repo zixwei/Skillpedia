@@ -15,7 +15,6 @@ Opening staging for every scene of an AI short drama: when the scene opens, whic
 
 **The default deliverable is the interactive `staging-report.html` tool report.** Open it in a browser, drag people, adjust posture and facing, and export the edited JSON. `staging.json` is also saved as working data; Markdown is an optional `--md` export. The report UI defaults to Chinese; `render --lang en` gives an English UI (the blocking sentences then use the English names given when reading the picture).
 
-![staging-report.html with English UI](assets/report-en.jpg)
 
 ## Quality gates: 8, all code
 

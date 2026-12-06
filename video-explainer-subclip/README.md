@@ -14,13 +14,13 @@ A skill for AI agents working in [Subclip](https://subclip.app) that turns any t
 2. **Illustrated:** a gouache and pastel picture book with 10 fps line boil and characters that talk with the narration.
 3. **3D:** single-take Three.js camera flythroughs with studio lighting and camera-facing labels.
 
-[Watch the silent preview](preview.mp4). [Watch the reference film with sound](examples/card-payment-2-seconds.mp4): "How a card payment travels in 2 seconds", 32.5 seconds, Motion mode, made with this skill at zero credits.
+Watch the silent preview. Watch the reference film with sound: "How a card payment travels in 2 seconds", 32.5 seconds, Motion mode, made with this skill at zero credits.
 
 ## How it differs from the other explainer skills
 
 - **video-explainer (this one)** is the fast general explainer. Graphics are drawn in code, so a full film costs 0 credits with a local voice, and you choose Motion, Illustrated or 3D.
 - **[vox-explainer](../vox-explainer)** makes the Vox documentary look (paper collage, archival cutouts) from AI keyframes and AI animation, on Subclip credits.
-- **[website-to-video](../website-to-video)** turns one website or product page into a promo that shows that site.
+- **website-to-video** turns one website or product page into a promo that shows that site.
 
 ## Install
 
@@ -53,9 +53,9 @@ The agent asks for a mode and captions unless you already said, verifies the fac
 
 ## Examples
 
-<p align="center"><a href="examples/card-payment-2-seconds.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-explainer/card-payment-2-seconds.gif" alt="1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model." width="480"></a><br><sub>1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model. <a href="examples/card-payment-2-seconds.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/video-explainer/card-payment-2-seconds.gif" alt="1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model." width="480"><br><sub>1. How a card payment travels in 2 seconds: 32.5 s Motion mode, three HyperFrames scenes. Voice: local jean. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/card-payment-2-seconds-contact.jpg" alt="2. One frame per second: card tap hook, encrypted packet, card network, three checks, YES returns, money settles at night. No AI model." width="720"><br><sub>2. One frame per second: card tap hook, encrypted packet, card network, three checks, YES returns, money settles at night. No AI model.</sub></p>
+<p align="center"><br><sub>2. One frame per second: card tap hook, encrypted packet, card network, three checks, YES returns, money settles at night. No AI model.</sub></p>
 
 <p align="center"><sub>Test output made with this skill in Subclip at zero credits. Scenes drawn in code (HyperFrames HTML and SVG), no image or video model. Voice: local jean voice. Captions: local Whisper Small. Music: ElectronicPerk1 by aikighost on Freesound (CC0). Whoosh, whip and ding from the Remotion library.</sub></p>
 

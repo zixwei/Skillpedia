@@ -76,5 +76,5 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/ios_submission_rules.md`](references/ios_submission_rules.md): privacy manifests, reason codes, purpose strings, SDK and Xcode minimums (7 sources)
 - [`references/play_release_rules.md`](references/play_release_rules.md): target API levels, exported, declarations, Data safety, 16 KB pages (7 sources)
 - [`references/staged_rollout_gates.md`](references/staged_rollout_gates.md): phased vs staged rollout, vitals thresholds, the regression test (6 sources)
-- [`assets/rollout.example.csv`](assets/rollout.example.csv): input format for the gate
+- `assets/rollout.example.csv`: input format for the gate
 - [`assets/release_checklist.md`](assets/release_checklist.md): submission and rollout sign-off

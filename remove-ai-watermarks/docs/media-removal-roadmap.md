@@ -34,7 +34,7 @@ Promotion of any default or `auto`-routed audio/video mechanism requires:
 1. **Hash-bound provenance**: Source and delivered bytes, model/checkpoint
    revisions, and parameters are bound in reproducible manifests; certified
    provider-oracle operating points are enforced by tests against
-   [`data/evaluations/`](../data/evaluations/) (`video-synthid-oracle.csv`,
+   `data/evaluations/` (`video-synthid-oracle.csv`,
    `video-wan-oracle.csv`, `audio-synthid-oracle.csv`).
 2. **Matched controls & independent generations**: Every positive removal claim
    requires a positive untouched source and a positive matched codec/resampling

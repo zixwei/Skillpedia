@@ -33,7 +33,6 @@ Capsule Cinema 是安装到 Coding Agent 中的短视频生产系统。它把栏
   <a href="#社群">社群</a>
 </p>
 
-<img src="docs/assets/readme-hero.svg" width="100%" alt="Capsule Cinema：把一次跑通的视频流程变成可复用配方">
 
 </div>
 
@@ -234,7 +233,6 @@ https://github.com/JuneYaooo/capsule-cinema
 | 成功经验留在聊天记录里 | 回写到配方，经过校验后再用于下一期 |
 | 流程只能留在当前机器 | 打包配方，在另一台机器或团队环境中安装 |
 
-<img src="docs/assets/readme-workflow.svg" width="100%" alt="Capsule Cinema 从需求到经验回写的生产闭环">
 
 视频配方保存可复用的制作方法，也可以打包安装到另一台机器。一个配方通常包含：
 
@@ -375,7 +373,7 @@ https://github.com/JuneYaooo/capsule-cinema
 
 | 配方 | 适合做什么 | 主要保留内容 |
 | --- | --- | --- |
-| [`industry_workflow_explainer`](capsules/industry_workflow_explainer.capsule/CARD.md) | 行业岗位如何用 AI 完成一项重复任务 | 真实工作细节、材料到产物的因果链、作者自改、人工判断与下次复用 |
+| `industry_workflow_explainer` | 行业岗位如何用 AI 完成一项重复任务 | 真实工作细节、材料到产物的因果链、作者自改、人工判断与下次复用 |
 | `plush_diorama_science` | 看不见的过程科普：某样东西是怎么来的、怎么变的 | 毛绒手办布景画风、关键词驱动分镜与动效、逐句配音与 ASR 字幕验收、Blender 本地渲染和质量门 |
 | `life_sim` | 第二人称人生模拟、动漫剧情口播 | 钩子、情绪推进、角色规则、快切节奏 |
 | `ecommerce_product_showcase` | 商品展示、种草和带货短视频 | 商品身份、卖点结构、平台语气和合规规则 |
@@ -462,7 +460,6 @@ Capsule Cinema 把「能播放」和「能交付」分开处理。完成媒体�
 | 微信群 | 视频制作经验交流，分享自己的视频配方 |
 
 <p align="center">
-  <img src="docs/assets/wechat-group.jpg" alt="capsule-cinema 微信交流群二维码" width="320">
   <br>
   <sub>微信扫码，加入 capsule-cinema 交流群</sub>
 </p>

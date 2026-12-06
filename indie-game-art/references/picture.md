@@ -8,7 +8,6 @@ Sketch the same action with the same character size twice. In one drawing give t
 
 These three original color keys keep the harbor recognizable across different conditions. Cover the sky in each. How much of the weather survives in the water, the distant shore and the nearest figure? A color pass that lives only in an overlay will be costly to sustain when the camera goes indoors.
 
-![Three original harbor color keys showing changes of light, weather and depth.](../plates/harbor-color-script.webp)
 
 ## Direct shape, light and color as a group
 

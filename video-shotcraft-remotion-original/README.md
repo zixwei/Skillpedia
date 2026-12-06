@@ -3,7 +3,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/logo-mark-reverse.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/brand/logo-mark.svg">
-  <img alt="video-shotcraft logo" src="./assets/brand/logo-mark.svg" width="96" height="96">
 </picture>
 
 # video-shotcraft
@@ -23,7 +22,6 @@
 
 <a href="https://trendshift.io/repositories/88911?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-88911" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/88911" alt="Vincentwei1021%2Fvideo-shotcraft | Trendshift" width="250" height="55"/></a>
 
-<img src="./assets/readme/cover.webp" width="100%" alt="Six Gallery shots, left to right, top to bottom: graze-face-tour, logo-shrink-wordmark-lockup, panel-grid-moves, product-card-progressive-assemble, space-camera-moves · exploded-view, spotlight-hero-card">
 
 [**▶ Browse all 150 shots in the Gallery**](https://vincentwei1021.github.io/video-shotcraft/) · [**🎬 Watch the Showcase**](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
@@ -41,7 +39,6 @@ sharp, on-brand and fully editable.
 
 **How it works**
 
-![Eight-second workflow loop: product → capture real pages → storyboard with shot recipe cards → animate in Remotion → beat sync and sound design → render and frame QA → MP4, Motion Workbench and JianYing draft](assets/readme/workflow.gif)
 
 ## What's new
 
@@ -63,7 +60,7 @@ sharp, on-brand and fully editable.
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA logo"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"></a><br>
   <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
@@ -73,7 +70,7 @@ sharp, on-brand and fully editable.
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://aws.amazon.com/"><img src="./assets/readme/sponsors/aws.svg" width="200" alt="AWS logo"></a><br>
+  <a href="https://aws.amazon.com/"></a><br>
   <a href="https://aws.amazon.com/"><b>AWS</b></a>
 </td>
 <td>
@@ -127,24 +124,24 @@ Just describe the film. No command needed.
 
 <table>
 <tr>
-<td align="center" width="50%"><b>Opening & Brand</b> · 11 shots<br><img src="./assets/readme/examples/opening.webp" width="100%" alt="text-as-mask: a dashboard seen through giant letters"><br><sub>text-as-mask: the product shows through the title</sub></td>
-<td align="center" width="50%"><b>Camera</b> · 13 shots<br><img src="./assets/readme/examples/camera.webp" width="100%" alt="exploded-view: a page tilts in 3D and its parts fly apart"><br><sub>exploded-view: the page tilts and comes apart</sub></td>
+<td align="center" width="50%"><b>Opening & Brand</b> · 11 shots<br><br><sub>text-as-mask: the product shows through the title</sub></td>
+<td align="center" width="50%"><b>Camera</b> · 13 shots<br><br><sub>exploded-view: the page tilts and comes apart</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Transitions</b> · 19 shots<br><img src="./assets/readme/examples/transition.webp" width="100%" alt="card-flock-tumble: cards tumble into a giant word"><br><sub>card-flock-tumble: a flock of cards becomes the headline</sub></td>
-<td align="center" width="50%"><b>Typography</b> · 25 shots<br><img src="./assets/readme/examples/typography.webp" width="100%" alt="flying-words: feature words fly through a tunnel"><br><sub>flying-words: a word tunnel resolves into the motto</sub></td>
+<td align="center" width="50%"><b>Transitions</b> · 19 shots<br><br><sub>card-flock-tumble: a flock of cards becomes the headline</sub></td>
+<td align="center" width="50%"><b>Typography</b> · 25 shots<br><br><sub>flying-words: a word tunnel resolves into the motto</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>UI Entrance</b> · 22 shots<br><img src="./assets/readme/examples/ui-entrance.webp" width="100%" alt="card-stack: a fan of recipe cards deals out"><br><sub>card-stack: a fan of cards deals into place</sub></td>
-<td align="center" width="50%"><b>Interaction</b> · 13 shots<br><img src="./assets/readme/examples/interaction.webp" width="100%" alt="palette-theme-ripple: a theme change ripples across the app"><br><sub>palette-theme-ripple: a new theme ripples across the UI</sub></td>
+<td align="center" width="50%"><b>UI Entrance</b> · 22 shots<br><br><sub>card-stack: a fan of cards deals into place</sub></td>
+<td align="center" width="50%"><b>Interaction</b> · 13 shots<br><br><sub>palette-theme-ripple: a new theme ripples across the UI</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Data</b> · 9 shots<br><img src="./assets/readme/examples/data.webp" width="100%" alt="axis-rescale-shock: a chart spikes and its axis rescales"><br><sub>axis-rescale-shock: the spike breaks the axis</sub></td>
-<td align="center" width="50%"><b>Light & Emphasis</b> · 23 shots<br><img src="./assets/readme/examples/effects.webp" width="100%" alt="spotlight-sweep: a spotlight reveals the title"><br><sub>spotlight-sweep: a stage light finds the title</sub></td>
+<td align="center" width="50%"><b>Data</b> · 9 shots<br><br><sub>axis-rescale-shock: the spike breaks the axis</sub></td>
+<td align="center" width="50%"><b>Light & Emphasis</b> · 23 shots<br><br><sub>spotlight-sweep: a stage light finds the title</sub></td>
 </tr>
 <tr>
-<td align="center" width="50%"><b>Rhythm</b> · 8 shots<br><img src="./assets/readme/examples/rhythm.webp" width="100%" alt="paparazzi-flash: three flashes cut between crops"><br><sub>paparazzi-flash: three flashes, three crops, one number</sub></td>
-<td align="center" width="50%"><b>Outro</b> · 7 shots<br><img src="./assets/readme/examples/outro.webp" width="100%" alt="input-morph-assemble: an input box becomes the logo"><br><sub>input-morph-assemble: the chat box builds the logo</sub></td>
+<td align="center" width="50%"><b>Rhythm</b> · 8 shots<br><br><sub>paparazzi-flash: three flashes, three crops, one number</sub></td>
+<td align="center" width="50%"><b>Outro</b> · 7 shots<br><br><sub>input-morph-assemble: the chat box builds the logo</sub></td>
 </tr>
 </table>
 
@@ -158,7 +155,6 @@ After delivery the skill opens a CapCut-style editor in your browser
 exactly as authored. Select any shot to edit its copy, font sizes and colours, move, trim or speed-ramp clips,
 drag in any of the 150 library shots, then export with Remotion. Preview and render are frame-identical.
 
-![Motion Workbench](workbench/docs/overview.png)
 
 [Workbench guide, every panel with screenshots](workbench/GUIDE.md) (Chinese) ·
 [Integration contract](references/workbench.md)
@@ -296,7 +292,6 @@ If this project helped you, you're welcome to buy me a coffee and support its co
 
 One-time tip on Ko-fi with a card or PayPal. In mainland China? Use WeChat below:
 
-<img src="assets/wechat-sponsor.jpg" alt="WeChat sponsorship QR code" width="280">
 
 Scan with WeChat; any amount is appreciated. On a phone, save the image and select it from your album in WeChat's Scan feature.
 
@@ -326,7 +321,6 @@ Sponsorship is entirely optional. Stars, feedback, and sharing are just as welco
 
 Join “Vincent 的 AI 交流群 3” to chat about AI applications, coding, and video creation.
 
-<a href="assets/wechat-group.jpg?v=3"><img src="assets/wechat-group.jpg?v=3" alt="Vincent’s AI WeChat community QR code" width="400"></a>
 
 Scan with WeChat to join. On a phone, save the image, then open WeChat’s Scan feature and select it from your album.
 

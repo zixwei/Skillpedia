@@ -1,6 +1,6 @@
 # open-design-landing-deck
 
-Sister design template to [`open-design-landing`](../open-design-landing/).
+Sister design template to `open-design-landing`.
 Produces a single-file slide deck in the **Atelier Zero** design
 language — warm-paper background, italic-serif emphasis, coral
 terminating dots, surreal collage plates — paginated as a horizontal
@@ -57,7 +57,7 @@ design-templates/open-design-landing-deck/
 2. Edit `brand` (or copy it from an `inputs.json` for the sister template).
 3. Set `deck_title` (the kicker shown in the chrome strip).
 4. Build the `slides` array. Each entry is one of seven kinds — see
-   [`schema.ts`](./schema.ts) for the full type. A typical pitch:
+   `schema.ts` for the full type. A typical pitch:
 
    ```text
    1.  cover     — title plate
@@ -107,11 +107,11 @@ are mechanical:
 | TS type `EditorialCollageDeckInputs` | `OpenDesignLandingDeckInputs` |
 
 The deprecated `EditorialCollageDeckInputs` alias is still re-exported from
-[`schema.ts`](./schema.ts) for backwards compatibility. New code should use
+`schema.ts` for backwards compatibility. New code should use
 `OpenDesignLandingDeckInputs`.
 
 ## See also
 
-- [`open-design-landing`](../open-design-landing/) — landing-page sister template.
+- `open-design-landing` — landing-page sister template.
 - [`guizang-ppt`](../guizang-ppt/) — the magazine-deck navigation pattern this template borrows.
-- [`design-systems/atelier-zero/DESIGN.md`](../../design-systems/atelier-zero/DESIGN.md) — design tokens.
+- `design-systems/atelier-zero/DESIGN.md` — design tokens.

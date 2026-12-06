@@ -215,7 +215,7 @@ nvidia-smi topo -m
 
 ## Related Skills
 
-- [vllm-server](../../local-ai/vllm-server/) - LLM inference on GPUs
-- [llm-fine-tuning](../../local-ai/llm-fine-tuning/) - GPU training setup
-- [linux-hardening](../../../security/hardening/linux-hardening/) - Secure the host OS
-- [prometheus-grafana](../../../devops/observability/prometheus-grafana/) - Metrics dashboards
+- vllm-server - LLM inference on GPUs
+- llm-fine-tuning - GPU training setup
+- linux-hardening - Secure the host OS
+- prometheus-grafana - Metrics dashboards

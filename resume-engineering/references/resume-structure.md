@@ -41,6 +41,6 @@
 
 参考学术论文的单栏和清晰标题层级。正文以黑色为主，统一日期格式，给栏目之间留出空白。LaTeX 模板用黑白，HTML 模板用蓝色区分栏目和项目标题。姓名和栏目名足够醒目。直接使用可复制的文本和链接，省去照片、图标、技能进度条、彩色背景、侧栏和论文式双栏。默认优先用一页呈现高相关经历，材料较多时可用两页保持可读字号。
 
-用户明确要 LaTeX 或 PDF 时，使用 [LaTeX 模板](../templates/resume.tex)。写入完整的可编译源文件，按正文或链接所在语境正确处理 LaTeX 特殊字符。用 XeLaTeX 编译，检查分页、溢出、中文字体、链接和文本复制。缺少编译环境时，交付源文件并说明 PDF 尚未生成。英文简历可将文档类改为 `article` 并翻译栏目名。
+用户明确要 LaTeX 或 PDF 时，使用 LaTeX 模板。写入完整的可编译源文件，按正文或链接所在语境正确处理 LaTeX 特殊字符。用 XeLaTeX 编译，检查分页、溢出、中文字体、链接和文本复制。缺少编译环境时，交付源文件并说明 PDF 尚未生成。英文简历可将文档类改为 `article` 并翻译栏目名。
 
 For English resumes, use the same structure with **Work Experience**, **Internships**, **Project Experience**, and optionally **Open Source, Research & Awards**. For each project, write four separate lines in this order: **Background**, **My responsibilities**, **Action**, and **Result**.

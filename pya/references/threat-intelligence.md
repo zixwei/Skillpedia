@@ -248,7 +248,7 @@ exec(base64.b64decode(bytes.fromhex(xor_decrypt(payload))))
 
 - Single-character or meaningless variable names (`_0x4a3b`, `_$`, `__`) in non-minified code
 - Variables named to look like standard library members but holding different values
-- Array-based string lookup: `var _0x3c = ['eval','exec',...]; _0x3c[0](...)`
+- Array-based string lookup: `var _0x3c = ['eval','exec',...]; _0x3c0`
 
 #### Split Strings Concatenated at Runtime
 

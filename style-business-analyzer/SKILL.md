@@ -22,7 +22,7 @@ description: 专门为手绘与写实视觉风格库（FA-001~FI-034 / #001~#365
 ## 🏛️ 权威数据源与协同机制
 
 本 Skill 深度协同底层 3 大元数据库：
-1. **风格元数据**：[`styles_200_reorganized.md`](../../styles_200_reorganized.md) 与 [`references/styles.json`](../handdraw-style-prompter/references/styles.json)（提供风格编号、原参考作者、生图英文名、核心特征与视觉语言）；
+1. **风格元数据**：[`styles_200_reorganized.md`](../styles_200_reorganized.md) 与 [`references/styles.json`](../handdraw-style-prompter/references/styles.json)（提供风格编号、原参考作者、生图英文名、核心特征与视觉语言）；
 2. **排版版式库**：[`references/layouts.json`](../handdraw-style-prompter/references/layouts.json)（全库 167 种社媒卡 `SC-*`、信息图 `IG-*`、分镜 `SB-*`、IP卡 `IP-*`、电商 `EC-*`）；
 3. **经典色彩库**：[`references/colors.json`](../handdraw-style-prompter/references/colors.json)（全库 36 种经典主题单色 `C-01` ~ `C-36`）；
 4. **输出归档目录**：`business/{number}.md`（如 `business/FI-001.md`，每个风格对应唯一同名 Markdown 文件）。

@@ -208,5 +208,5 @@ paper/evidence/review-events.csv
 ## 参考材料
 
 - [PRISMA 筛选跟踪表](templates/prisma-screening-tracking-table.md)
-- [虚构教学示例](examples/worked-example.md)
+- 虚构教学示例
 - [规范与文献](references/规范与文献清单.md)

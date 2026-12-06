@@ -14,9 +14,9 @@ FILM ONE TAKE -> FRAME 0 -> RELIT STILL -> VIDEO RELIGHT -> CHECK -> EDIT / STAC
 
 ## Watch the reference
 
-[Ceramic studio lighting study](examples/ceramicist-lighting-study.mp4) plays the same spoken take in daylight and amber window light, with the original voice and native captions carried through both shots. When the video model declined the synthetic portrait, editable Subclip effects supplied the amber look. The closing shot shows the light on the pottery bench, animated from a separate still with Seedance 2.
+Ceramic studio lighting study plays the same spoken take in daylight and amber window light, with the original voice and native captions carried through both shots. When the video model declined the synthetic portrait, editable Subclip effects supplied the amber look. The closing shot shows the light on the pottery bench, animated from a separate still with Seedance 2.
 
-See the [silent hero](preview.mp4) for the short comparison and the [window lighting plate](examples/window-light.jpg) for the sunset reference.
+See the silent hero for the short comparison and the window lighting plate for the sunset reference.
 
 ## Step 0: Choose generators and quote
 

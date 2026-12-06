@@ -21,8 +21,8 @@ CSS固定小圆角采用有界原生路径，避免预设roundRect随高度放�
 
 ## 最终样例与逐页结论
 
-发布示例：[PPTX](../../../../../assets/examples/deckkits/monochrome/deck.pptx)、
-[预览](../../../../../assets/examples/deckkits/monochrome/contact-sheet.webp)、
+发布示例：PPTX、
+预览、
 [内容](../../../../../assets/deckkits/monochrome/examples/content.json)。
 最终PPTX SHA256：`14770af5fac3528078f825c225752a46fb50493b5c0306783fb55bbfe7c9a46e`。
 canonical Create审查、benchmark及发布showcase为同一PPTX字节；冻结field date为2026-11-13。

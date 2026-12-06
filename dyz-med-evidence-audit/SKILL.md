@@ -132,5 +132,5 @@ description: >-
 ## 配套资源
 
 - [论断—证据矩阵骨架](templates/claim-evidence-matrix-skeleton.md)
-- [虚构核查示例](examples/worked-example.md)
+- 虚构核查示例
 - [参考规范](references/规范与文献清单.md)

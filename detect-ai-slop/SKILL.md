@@ -10,7 +10,7 @@ author knows exactly what to fix. This lens never rewrites and never emits a sin
 headline score — a number invites gaming, a located finding invites editing.
 
 Rules, categories, severity, and the override-merge order are defined once in
-[`../../shared/spec.md`](../../shared/spec.md). Read it before reporting. The countable
+`../../shared/spec.md`. Read it before reporting. The countable
 tells are scored by a deterministic script; the meaning-dependent ones are yours to judge.
 
 ## Two tiers

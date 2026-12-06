@@ -19,7 +19,7 @@ that is not a city street. **Status**: the method comes from a verified demo (a 
 
 ## Build
 
-1. Write `scene.json` (start from [../../scripts/example-scene.json](../../scripts/example-scene.json)): the shared
+1. Write `scene.json` (start from ../../scripts/example-scene.json): the shared
    `clock` (speed table), `camera` (read the Play camera's vertical `fov`, and the delivery `aspect`), `fog`, and
    `ride`: `piece`, `pieces`, `rear`, `roadWidth`, `bankWidth`, `bankRise`, `heroZ`, `wander`, `dressing`, `palette`.
 2. `node scripts/compose.mjs scene.json out/` (from the skill folder) checks the numbers and writes the recipes:

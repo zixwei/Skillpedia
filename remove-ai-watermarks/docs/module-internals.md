@@ -37,7 +37,7 @@ metadata stripping in that order.
 
 ## Command line interface
 
-[`cli.py`](../src/remove_ai_watermarks/cli.py) owns command parsing and
+`cli.py` owns command parsing and
 user-facing exit behavior.
 
 Important contracts:
@@ -132,13 +132,13 @@ envvar default or a wrapper calling `main()` with a defaulted list is classified
 
 Regression coverage:
 
-- [`test_cli.py`](../tests/test_cli.py)
-- [`test_cli_robustness.py`](../tests/test_cli_robustness.py)
-- [`test_optional_deps.py`](../tests/test_optional_deps.py)
+- `test_cli.py`
+- `test_cli_robustness.py`
+- `test_optional_deps.py`
 
 ## High-level Python API
 
-[`api.py`](../src/remove_ai_watermarks/api.py) provides the visible-mark entry
+`api.py` provides the visible-mark entry
 points:
 
 - `remove_visible`
@@ -188,7 +188,7 @@ and keeps the original alpha aligned if diffusion bakes EXIF orientation
 into the RGB raster.
 
 The package root exposes all of them lazily through
-[`__getattr__`](../src/remove_ai_watermarks/__init__.py), keeping a plain package
+`__getattr__`, keeping a plain package
 import free of the heavier image and model imports.
 
 For path inputs, both visible-removal entry points read provenance metadata,
@@ -200,12 +200,12 @@ bytes. `write_noop=False` leaves the requested output path untouched instead.
 
 Regression coverage:
 
-- [`test_api.py`](../tests/test_api.py)
-- [`test_image_io.py`](../tests/test_image_io.py)
+- `test_api.py`
+- `test_image_io.py`
 
 ## Audio
 
-[`audio.py`](../src/remove_ai_watermarks/audio.py) exposes `identify_audio`, `inspect_audio_metadata`, `remove_audio_metadata`, `remove_audio_invisible`, `remove_audio_all`, and `remove_audio_batch`. Inspection binds reports to a source hash, checks each
+`audio.py` exposes `identify_audio`, `inspect_audio_metadata`, `remove_audio_metadata`, `remove_audio_invisible`, `remove_audio_all`, and `remove_audio_batch`. Inspection binds reports to a source hash, checks each
 channel and a multichannel downmix with whole-clip (`<= 30 s` bounded
 `whole_segments` passes on tracks exceeding 30 seconds) and sliding-window reads,
 attaches install hints when explicitly requested optional decoders are missing (`scheme="auto"` scans only installed compatible decoders and leaves status `unverified` only when zero decoders are installed), and keeps
@@ -439,7 +439,7 @@ FFmpeg's [per-packet hash muxer](https://ffmpeg.org/ffmpeg-formats.html#framemd5
 
 ## Video
 
-[`video.py`](../src/remove_ai_watermarks/video.py) provides the high-level
+`video.py` provides the high-level
 video entry point:
 
 - `identify_video`
@@ -503,7 +503,7 @@ visible no-op or failed batch item with no published output reports
 
 Native MP4/MOV TC260 labels follow TC260-PG-20257A:
 `moov.udta.meta.keys` maps an `AIGC` key to a raw JSON value in `ilst`.
-[`_internal/isobmff.py`](../src/remove_ai_watermarks/_internal/isobmff.py) walks those
+`_internal/isobmff.py` walks those
 nested boxes by seeking, so detection reaches a tail `moov` without reading the
 preceding `mdat`. The metadata record stores each such value behind its `AIGC`
 key: the bare JSON gave the record's scan parser no anchor, so three Higgsfield
@@ -593,7 +593,7 @@ The same structural walk also collects `ai_sei_spans`: a non-x264
 through emulation-prevention bytes and skipped when that mapping would change
 the span length (`test_h264_ai_sei_payload_scrubbed_in_place`).
 
-[`_internal/av1_obu.py`](../src/remove_ai_watermarks/_internal/av1_obu.py) extends
+`_internal/av1_obu.py` extends
 bitstream-level AI metadata detection and lossless scrubbing to AV1 (`av01` `av1C`
 and `mdat` samples in `_internal/isobmff.py`, plus Matroska/WebM `V_AV1`
 `CodecPrivate` and laced `SimpleBlock`/`Block` frames in `_internal/ebml.py`).
@@ -606,7 +606,7 @@ in-place into same-length `OBU_PADDING` (`obu_type == 15`) with valid AV1 traili
 bits (`0x80`), and `ebml.scrub_ebml_av1_ai_obus` recomputes any parent `Tracks` or
 `Cluster` EBML `CRC-32` (`0xBF`) element in-place.
 
-[`_internal/ebml.py`](../src/remove_ai_watermarks/_internal/ebml.py) provides the
+`_internal/ebml.py` provides the
 corresponding bounded Matroska/WebM reader. It seeks over clusters and accepts
 only a `Segment.Tags.Tag.SimpleTag` pairing `TagName=AIGC` with a JSON
 `TagString` carrying a TC260 field. The existing ffmpeg stream-copy path removes
@@ -618,14 +618,14 @@ and `_strip_with_ffmpeg` drops exactly those attachment streams by the ordinals
 `attachment_ordinals` returns, keeping other attachments and their tags
 (`test_mkv_c2pa_attachment_detected_and_stripped`).
 
-[`_internal/riff.py`](../src/remove_ai_watermarks/_internal/riff.py) and
-[`_internal/flv.py`](../src/remove_ai_watermarks/_internal/flv.py) implement the remaining
+`_internal/riff.py` and
+`_internal/flv.py` implement the remaining
 normative TC260 video placements. The RIFF walker reads only AVI
 `LIST/INFO/AIGC` children. The FLV walker skips media tags and parses the AMF0
 `script.onMetaData.AIGC` string. Both require a recognized TC260 JSON field and
 use the verified ffmpeg stream-copy path for removal.
 
-[`video_tools.py`](../src/remove_ai_watermarks/video_tools.py) resolves a complete
+`video_tools.py` resolves a complete
 system FFmpeg/ffprobe pair first, then the offline payload installed by `[video]`.
 Base-only installs retain single-system-tool support. Resolution is lazy and
 never mutates `PATH`. Bundle extraction runs in a captured child interpreter so
@@ -637,7 +637,7 @@ installed before the upstream loader can run; base installs never download tools
 Encoding, probing, Seedance retiming/delivery, and non-ISOBMFF metadata stripping
 all use this resolver. `test_video_tools.py` exercises them with an empty `PATH`.
 
-[`video_encoding.py`](../src/remove_ai_watermarks/video_encoding.py) owns the
+`video_encoding.py` owns the
 ffmpeg command and pipe lifecycle shared by visible removal and invisible
 regeneration. It centralizes container codecs, optional audio stream copying,
 metadata/chapter policy, encode-failure reporting, and atomic same-directory
@@ -695,7 +695,7 @@ in-memory NUT stream with explicit PTS. The resolved FFmpeg reads that stream wi
 and the corresponding copied-audio offset. No temporary frame sequence or
 second video encoder is introduced.
 
-[`video_temporal.py`](../src/remove_ai_watermarks/video_temporal.py) owns the
+`video_temporal.py` owns the
 shared optical-flow maps and temporal residual metric. For a box anchored at
 `IoU >= 0.85` on at least 12 frames, `_precalibrate_stationary_mattes` samples
 up to 36 of them and `estimate_clip_alpha_matte` fits a per-pixel YCrCb alpha
@@ -725,7 +725,7 @@ blends forward- and backward-warped neighbor frames (`neighbor_weight=0.25`) gat
 on cycle-consistent Farnebäck flow and source motion-compensated residual before
 the single FFmpeg encode when `temporal_stabilize=True`.
 
-[`video_invisible.py`](../src/remove_ai_watermarks/video_invisible.py)
+`video_invisible.py`
 implements the calibrated video-pixel SynthID-removal engine. It samples frames
 uniformly, resizes to a VAE-aligned geometry, encodes each frame to latent
 space, applies one seeded spatial-noise field across the entire sequence, and
@@ -772,7 +772,7 @@ a watermark-family verdict.
 It does not introduce a certified Seedance profile. See
 [Seedance video study](seedance-video-study.md) for the experiment and evidence contracts.
 
-[`video_seedance.py`](../src/remove_ai_watermarks/video_seedance.py) packages
+`video_seedance.py` packages
 the `remove_video_seedance_experimental` recipe, also dispatched by
 `remove_video_invisible(profile="seedance-experimental")` and the all/batch
 pipeline's `invisible_profile` selector. All/batch requires explicit invisible
@@ -802,7 +802,7 @@ guides and masters are task-owned temporary files, with bounded pixel batches.
 The profile accepts SDR 8-bit MP4 with even dimensions and handles visible
 labels as a separate input-preparation concern.
 
-[`video_wan.py`](../src/remove_ai_watermarks/video_wan.py) packages the optional
+`video_wan.py` packages the optional
 3D causal video diffusion profiles (`wan21-synthid-experimental` at
 `strength=0.38` and `wan21-seedance-experimental` at `strength=0.12` on BF16 NVIDIA CUDA and explicit Apple Silicon `mps`), exposed
 through `remove_video_wan_experimental` and the shared `profile` /
@@ -858,7 +858,7 @@ than becoming perfect scores. These estimates do not establish semantic object
 tracking or watermark suppression. The protocol and pose-conditioned research
 limits are in [`non-synthid-video.md`](non-synthid-video.md); synthetic translation,
 frozen-motion, and blank-frame regressions are in
-[`test_video_structure_probe.py`](../tests/test_video_structure_probe.py).
+`test_video_structure_probe.py`.
 
 `load_video_vae_runtime` pins the default model to
 `DEFAULT_VIDEO_SYNTHID_VAE_REVISION` and requires its safetensors artifact, so a
@@ -879,7 +879,7 @@ from the gate. The full-clip oracle floor is
 `noise_std=0.15`: on the public eight-second Veo carrier, `0.10` remained
 detected while `0.15` did not.
 
-[`video_decode.py`](../src/remove_ai_watermarks/video_decode.py) supplies the
+`video_decode.py` supplies the
 shared capture interface for visible scanning/removal, VAE sampling, and Seedance
 texture reconstruction. OpenCV remains the first choice; when it cannot open a
 stream, PyAV decodes 8-bit BGR frames and retains source geometry, rate, and frame
@@ -888,7 +888,7 @@ Mac OpenCV wheels. PyAV comes with the `video` extra. Scanners close the capture
 even when a detector fails. Real FFV1 and complete marked-video regressions cover
 pixels, variable timestamps, source preservation, and copied audio.
 
-[`video_visible.py`](../src/remove_ai_watermarks/video_visible.py) implements
+`video_visible.py` implements
 the first pixel stages for Sora, Veo, Dreamina, Seedance, Doubao, Dola, Hailuo AI, Vidu, Wan, and Kling AI. The
 Sora detector searches a normalized frame with fully synthetic
 mascot-and-text and mascot-only silhouettes at several scales. The mascot-only
@@ -1003,7 +1003,7 @@ texture matches drift, so the Kling policy tightens `anchor_iou` from 0.80 to
 0.95.
 
 TC260 producer identities live in
-[`_internal/tc260_producers.py`](../src/remove_ai_watermarks/_internal/tc260_producers.py).
+`_internal/tc260_producers.py`.
 Each `TC260_PRODUCERS` row records measured bare names/USCCs, the normalized
 vendor, image/video mark keys, established image/video platforms, and any pinned
 signing identity/key. Whole-code lookup is casefolded and strips surrounding
@@ -1062,7 +1062,7 @@ decoded metrics, H100 cost, and frame review are in the
 
 Regression coverage:
 
-- [`test_video.py`](../tests/test_video.py), including a real ffmpeg full-clip
+- `test_video.py`, including a real ffmpeg full-clip
   Sora/OpenCV path that generates a synthetic marked MP4 with AAC audio and
   C2PA provenance, runs both `remove_video_visible` and the composed
   `remove_video_all` API without mocks, and verifies complete removal, frame
@@ -1071,7 +1071,7 @@ Regression coverage:
   properties, metadata stripping, and a large-`mdat` metadata case that rejects
   any full-source `read_bytes()` call. CI installs ffmpeg explicitly for this
   test so the integration gate cannot silently skip.
-- [`test_video_fidelity_probe.py`](../tests/test_video_fidelity_probe.py), which
+- `test_video_fidelity_probe.py`, which
   builds its clips from solid-color frames whose index is recoverable from the
   pixels, so a decimation that keeps the frame count but shifts the phase scores
   far worse instead of passing unnoticed. It also asserts that the probe binds the
@@ -1083,7 +1083,7 @@ Regression coverage:
 
 ### C2PA
 
-[`_internal/c2pa.py`](../src/remove_ai_watermarks/_internal/c2pa.py) reads C2PA with the
+`_internal/c2pa.py` reads C2PA with the
 official `c2pa-python` reader first. Its byte-level PNG parser remains a fallback
 for partial and synthetic fixtures that the official reader rejects.
 
@@ -1267,7 +1267,7 @@ requires a separate update, provenance, and availability policy; do not silently
 convert `signingCredential.untrusted` into trusted based on a vendor-name match.
 
 Vendor attribution comes from the registry in
-[`_internal/constants.py`](../src/remove_ai_watermarks/_internal/constants.py). Derived
+`_internal/constants.py`. Derived
 issuer and platform maps should not be maintained separately.
 A recognized product in `claim_generator` takes precedence over the certificate
 issuer: an application can sign through an upstream model provider without
@@ -1280,7 +1280,7 @@ vendor row was added on 2026-08-27.
 
 ### Metadata scanning and stripping
 
-[`metadata.py`](../src/remove_ai_watermarks/metadata.py) contains the shared
+`metadata.py` contains the shared
 metadata scanners and `remove_ai_metadata`.
 
 Key contracts:
@@ -1328,13 +1328,13 @@ Key contracts:
   the existing stream-copy stripper. This removes declarations, not waveform
   watermarks or recoverable external fingerprints.
 - ISOBMFF containers use
-  [`_internal/isobmff.py`](../src/remove_ai_watermarks/_internal/isobmff.py).
+  `_internal/isobmff.py`.
 - Native MP4/MOV TC260 `AIGC` entries are read from
   `moov.udta.meta.keys/ilst` and blanked without changing box sizes.
 - TC260 `SecurityData` signatures are checked by
-  [`_internal/tc260_signature.py`](../src/remove_ai_watermarks/_internal/tc260_signature.py)
+  `_internal/tc260_signature.py`
   on top of a verification-only SM3/SM2 in
-  [`_internal/sm2.py`](../src/remove_ai_watermarks/_internal/sm2.py), because no
+  `_internal/sm2.py`, because no
   dependency provides the SM2 curve. The label message is the guide's appendix
   A.1 string (`"Label":"1","ContentProducer":"...","ProduceID":"..."`) under the
   default SM2 user ID, and MiniMax's `LabelMataData` spelling is accepted beside
@@ -1385,13 +1385,13 @@ test proves that it no longer appears in the output.
 
 Regression coverage:
 
-- [`test_metadata.py`](../tests/test_metadata.py)
-- [`test_metadata_internals.py`](../tests/test_metadata_internals.py)
-- [`test_security_clamp.py`](../tests/test_security_clamp.py)
+- `test_metadata.py`
+- `test_metadata_internals.py`
+- `test_security_clamp.py`
 
 ### Provenance report
 
-[`identify.py`](../src/remove_ai_watermarks/identify.py) separates file-backed
+`identify.py` separates file-backed
 metadata extraction from verdict logic:
 
 - `extract_provenance_evidence` reads the supported metadata signals into
@@ -1464,11 +1464,11 @@ metadata extraction from verdict logic:
 ### SynthID periodic carrier detector (research only)
 
 The local lattice expert is not part of the public package. Runtime code lives
-in [`scripts/synthid_runtime/`](../scripts/synthid_runtime/) and the campaign
+in `scripts/synthid_runtime/` and the campaign
 log is [`synthid-detector-research.md`](synthid-detector-research.md). The
 notes below are the calibration history of that research expert.
 
-[`synthid_detector.py`](../scripts/synthid_runtime/synthid_detector.py) is the
+`synthid_detector.py` is the
 runtime form of the frozen 2048x2048 periodic-tile experiment. It folds a
 Gaussian high-pass residual modulo 16x16 within a calibrated pixel-count range
 and compares the normalized RGB tile with the bundled float64 template
@@ -1557,7 +1557,7 @@ also accepted two. That baseline was rejected rather than shipped at its
 discovery threshold.
 
 The research-only
-[`synthid_affine_lattice_probe.py`](../scripts/synthid_affine_lattice_probe.py)
+`synthid_affine_lattice_probe.py`
 adds split-confirm synchronization. It estimates complex harmonic coherence on
 one checkerboard of patches, confirms the selected period on the other, and
 reports amplitude-aware confirmation, a locally content-whitened multichannel
@@ -1595,7 +1595,7 @@ because these tests supplied the period, reuse one negative source family, and
 contain only 12 independent positive parents.
 
 The separate research-only
-[`synthid_cyclostationary_probe.py`](../scripts/synthid_cyclostationary_probe.py)
+`synthid_cyclostationary_probe.py`
 measures full complex cross-channel spectral correlation at carrier shifts
 against neighboring-shift same-image nulls. It recognizes synthetic amplitude
 modulation and rejects both independent noise and a purely additive carrier.
@@ -1818,7 +1818,7 @@ or an explicit independent `evidence_reference`.
 
 ### Development OpenAI SynthID oracle
 
-[`openai_provenance.py`](../src/remove_ai_watermarks/openai_provenance.py)
+`openai_provenance.py`
 provides a development-only remote oracle. It is absent from the installed CLI
 and top-level Python API, and `identify` never imports it. Development
 dependencies include the optional OpenAI SDK.
@@ -1855,7 +1855,7 @@ as an adaptive training or removal oracle.
 
 ### Portable metadata record
 
-[`metadata_record.py`](../src/remove_ai_watermarks/metadata_record.py) produces the
+`metadata_record.py` produces the
 record `evidence_from_metadata_record` consumes, so collection and verdict can run
 on different machines. Its contract is equality with the file path, and the three
 defects found while establishing that equality are the reason each rule exists:
@@ -1888,7 +1888,7 @@ corpus.
 
 ### Broad forensic metadata
 
-[`forensic_metadata.py`](../src/remove_ai_watermarks/forensic_metadata.py) owns the
+`forensic_metadata.py` owns the
 wide metadata-only inspection record: hashes and timestamps, full EXIF/IPTC, C2PA,
 container inventories, bounded binary metadata, and embedded-thumbnail forensics.
 It is a separate `forensic_metadata` record type and is deliberately rejected by the
@@ -1898,7 +1898,7 @@ derived results influence detection.
 
 ### Source-pipeline classifier
 
-[`source_classify.py`](../src/remove_ai_watermarks/source_classify.py) provides
+`source_classify.py` provides
 the opt-in 10-provider source-pipeline and synthetic-image classifier
 (`classify_source`, `resolve_weights_path`, and CLI command `classify-source`).
 By default it downloads `config.json` (for Hub download telemetry) and
@@ -1960,7 +1960,7 @@ runtime loading across five `.npz` bundle schemas:
 - `multi-provider-source-v5` (`512-d`, legacy schema used by `multi-provider-source-v6.npz` and `multi-provider-source-v5.npz`, `_SourceModelV5`): reuses
   the 512-dimensional
   physics-grounded descriptor in
-  [`_internal/source_features_v4.py`](../src/remove_ai_watermarks/_internal/source_features_v4.py)
+  `_internal/source_features_v4.py`
   and decouples supported-AI acceptance from 10-way provider attribution in pure
   NumPy: 12-output Regime-FiLM residual MLP trunks (`10` provider logits +
   `unknown` + dedicated `b_accept` head) paired with packed binary
@@ -1976,7 +1976,7 @@ runtime loading across five `.npz` bundle schemas:
 - `multi-provider-source-v4` (`512-d`, legacy schema supported via explicit
   `weights_path` / `RAIW_SOURCE_CLASSIFY_WEIGHTS`): extracts the 512-dimensional
   physics-grounded descriptor in
-  [`_internal/source_features_v4.py`](../src/remove_ai_watermarks/_internal/source_features_v4.py)
+  `_internal/source_features_v4.py`
   (multi-scale SRM residuals, phase-invariant modulo-8/16 sublattice & DCT grid
   physics, phase-free radial/azimuthal/resampling spectra, CFA/PRNU/kurtosis
   sensor physics, and a 32-dimensional codec/geometry regime block) and scores a
@@ -1988,9 +1988,9 @@ runtime loading across five `.npz` bundle schemas:
 - `multi-provider-source-v3` (`956-d`, legacy schema supported via explicit
   `weights_path` / `RAIW_SOURCE_CLASSIFY_WEIGHTS`): combines the 124-dimensional
   patch descriptor in
-  [`_internal/forensic_124d.py`](../src/remove_ai_watermarks/_internal/forensic_124d.py)
+  `_internal/forensic_124d.py`
   with the 768-dimensional phase-free spectrum in
-  [`_internal/source_spectral.py`](../src/remove_ai_watermarks/_internal/source_spectral.py),
+  `_internal/source_spectral.py`,
   expands the 892-d vector to 956-d with 64 cross-channel chroma, radial-slope,
   Nyquist-grid, and azimuthal-anisotropy features, and scores 10 global provider
   units and their subfamily sub-units with positive-part zero-inflation sub-unit
@@ -2011,7 +2011,7 @@ mutation tests live in `tests/test_source_classify.py` and
 
 ### Pixel forensics
 
-[`pixel_evidence.py`](../src/remove_ai_watermarks/pixel_evidence.py) measures six
+`pixel_evidence.py` measures six
 families of scale-robust pixel statistics (block-DCT histograms and Benford
 deviation, FFT band energies and CFA peaks, high-pass residual, error level,
 gradient, color) in a single decode, sharing the intermediate maps between them.
@@ -2070,7 +2070,7 @@ the function it replaces does — no provenance means no relaxation, and an unkn
 invisible target means scrub rather than skip.
 
 The `detect` extra composes the shared `pixels` runtime with PyWavelets. Its
-in-tree [`dwt_dct.py`](../src/remove_ai_watermarks/dwt_dct.py) decoder reproduces
+in-tree `dwt_dct.py` decoder reproduces
 the upstream algorithm's output bit for bit without installing Torch or
 non-headless OpenCV; the block scan is vectorized rather than transcribed, so
 the file no longer reads line by line against `maxDct.py`. The upstream MIT
@@ -2153,9 +2153,9 @@ record is byte-identical, as are seven degenerate shapes (`1x65536` through
 
 Regression coverage:
 
-- [`test_identify.py`](../tests/test_identify.py)
-- [`test_trustmark_detector.py`](../tests/test_trustmark_detector.py)
-- [`test_invisible_watermark.py`](../tests/test_invisible_watermark.py) --
+- `test_identify.py`
+- `test_trustmark_detector.py`
+- `test_invisible_watermark.py` --
   note `test_in_tree_decoder_matches_upstream` is the parity guard against
   upstream's own decoder, and the whole module is `skipif(not is_available())`.
   A green run without the `detect` extra installed has not checked parity at
@@ -2165,7 +2165,7 @@ Regression coverage:
 
 ### Registry and decision flow
 
-[`watermark_registry.py`](../src/remove_ai_watermarks/watermark_registry.py) is
+`watermark_registry.py` is
 the only visible-mark registry. `mark_keys()` supplies the CLI choices, so the
 CLI must not maintain a separate mark list.
 
@@ -2243,12 +2243,12 @@ fixtures.
 
 Regression coverage:
 
-- [`test_watermark_registry.py`](../tests/test_watermark_registry.py)
-- [`test_api.py`](../tests/test_api.py)
+- `test_watermark_registry.py`
+- `test_api.py`
 
 ### Gemini sparkle
 
-[`gemini_engine.py`](../src/remove_ai_watermarks/gemini_engine.py) uses a
+`gemini_engine.py` uses a
 multi-scale shape search and a false-positive gate. Its captured sparkle assets
 serve detection and mask geometry only. Pixel recovery is performed by the
 shared fill backend.
@@ -2307,19 +2307,19 @@ uncorroborated corner sparkles.
 
 Regression coverage:
 
-- [`test_gemini_engine.py`](../tests/test_gemini_engine.py), including
+- `test_gemini_engine.py`, including
   `TestDecorativeGlyphFalsePositive` pinning the confirmed false positive and its
   blocking counter-example.
-- [`test_identify.py`](../tests/test_identify.py)
+- `test_identify.py`
   `test_non_google_provenance_vetoes_a_sparkle_on_texture` and
   `test_google_provenance_keeps_the_sparkle`.
 
 ### Text mark engines
 
-[`_text_mark_engine.py`](../src/remove_ai_watermarks/_text_mark_engine.py)
+`_text_mark_engine.py`
 provides common localization, detection front ends, template caching, rival
 comparison, and footprint construction.
-[`_text_mark_variants.py`](../src/remove_ai_watermarks/_text_mark_variants.py)
+`_text_mark_variants.py`
 combines independently gated layouts under one registry key while retaining the
 winning layout's template and mask geometry. Its bottom-right variant searches
 only anchor-valid placements, so an unrelated stronger match elsewhere in the
@@ -2328,19 +2328,19 @@ corner ROI cannot hide the real edge-hugging mark.
 Each vendor module supplies a `TextMarkConfig` and only the behavior that cannot
 be represented by the shared base:
 
-- [`doubao_engine.py`](../src/remove_ai_watermarks/doubao_engine.py)
-- [`jimeng_engine.py`](../src/remove_ai_watermarks/jimeng_engine.py)
-- [`qwen_engine.py`](../src/remove_ai_watermarks/qwen_engine.py)
-- [`kling_engine.py`](../src/remove_ai_watermarks/kling_engine.py)
-- [`yuanbao_engine.py`](../src/remove_ai_watermarks/yuanbao_engine.py)
-- [`dola_engine.py`](../src/remove_ai_watermarks/dola_engine.py)
-- [`workbuddy_engine.py`](../src/remove_ai_watermarks/workbuddy_engine.py)
-- [`samsung_engine.py`](../src/remove_ai_watermarks/samsung_engine.py)
-- [`runninghub_engine.py`](../src/remove_ai_watermarks/runninghub_engine.py)
-- [`baidu_engine.py`](../src/remove_ai_watermarks/baidu_engine.py)
-- [`liblib_engine.py`](../src/remove_ai_watermarks/liblib_engine.py)
-- [`microsoft_engine.py`](../src/remove_ai_watermarks/microsoft_engine.py)
-- [`generic_ai_label_engine.py`](../src/remove_ai_watermarks/generic_ai_label_engine.py)
+- `doubao_engine.py`
+- `jimeng_engine.py`
+- `qwen_engine.py`
+- `kling_engine.py`
+- `yuanbao_engine.py`
+- `dola_engine.py`
+- `workbuddy_engine.py`
+- `samsung_engine.py`
+- `runninghub_engine.py`
+- `baidu_engine.py`
+- `liblib_engine.py`
+- `microsoft_engine.py`
+- `generic_ai_label_engine.py`
 
 Qwen is the one image registry row that currently covers two layout families.
 The shared text engine handles `千问AI生成`; `QwenEngine` also scans a square
@@ -2410,7 +2410,7 @@ confirmed carriers fired (min 0.249, p50 0.519, p90 0.578, max 0.579), while
 the provider, not the presence of this visible layout. That cohort was later
 labeled by an OCR badge census (2026-08-28: 86 badge carriers, 257 badge-less,
 badge-less max 0.251 / p99 0.213), which is what enabled the shipped provenance
-relaxation 0.7: the relaxed band [0.251, 0.38) holds three faint badges and
+relaxation 0.7: the relaxed band 0.251, 0.38) holds three faint badges and
 zero false fills, re-verified as 3 band detections with 0/257 badge-less fires
 on the provenance path.
 
@@ -2516,7 +2516,7 @@ two-line mark (`元宝` over `AI生成`) can be light on dark scenes or dark on 
 scenes. Its detector and footprint both use the same best-match box, keeping
 `provenance_ncc_factor=1.0` so `_footprint_rect`'s strict re-detection agrees with
 perception. Base `DETECT_NCC_THRESHOLD` sits at 0.395 inside the verified empty
-`[0.38, 0.3975)` cohort band (lowest 2026-07-25 positive 0.3975; lowest retained
+`0.38, 0.3975)` cohort band (lowest 2026-07-25 positive 0.3975; lowest retained
 on-disk positive 0.424). Because genuine positives overlap the 0.403-0.439 band
 reached by dark corner shadows, saturated-sky railings, and hoodie folds on
 `WildAIGC-Bench` and clean controls, `YuanbaoEngine._post_gate` calls
@@ -2668,7 +2668,7 @@ measurement, not by gate tuning. The local calibration harness is not tracked.
 (cohorts A/B/C over the no-signal pool).
 
 The Jimeng pill detector lives in
-[`pill_engine.py`](../src/remove_ai_watermarks/pill_engine.py). It combines the
+[`pill_engine.py`. It combines the
 existing weak synthetic-outline path with a high-confidence contrast template
 for the measured solid `AI生成` label. A Jimeng provenance match can corroborate
 that verified label without the flat-background guard; the weak outline keeps
@@ -2678,12 +2678,12 @@ public, published real-world regression carrier is
 `data/fixtures/visible/jimeng_pill/provider-published-example.jpg`; the direct
 detector scores the pill at 0.28 and the same image's Jimeng wordmark at 0.61.
 
-Each engine has a corresponding test module under [`tests/`](../tests/).
+Each engine has a corresponding test module under [`tests/`.
 Shared behavior is covered by:
 
-- [`test_text_mark_engine.py`](../tests/test_text_mark_engine.py)
-- [`test_text_mark_faint_mask.py`](../tests/test_text_mark_faint_mask.py)
-- [`test_text_mark_memory.py`](../tests/test_text_mark_memory.py)
+- `test_text_mark_engine.py`
+- `test_text_mark_faint_mask.py`
+- `test_text_mark_memory.py`
 
 #### Doubao video mark (2026-08-28 registration)
 
@@ -2713,7 +2713,7 @@ recurrence arbiter cannot screen it.
 
 ### Fill backends and region erasing
 
-[`region_eraser.py`](../src/remove_ai_watermarks/region_eraser.py) implements the
+`region_eraser.py` implements the
 same backends used by visible removal and the user-directed `erase` command:
 
 - `cv2`
@@ -2743,8 +2743,8 @@ now refused by name rather than reaching a backend that cannot take it.
 
 Regression coverage:
 
-- [`test_region_eraser.py`](../tests/test_region_eraser.py)
-- [`test_inpaint_fallback.py`](../tests/test_inpaint_fallback.py)
+- `test_region_eraser.py`
+- `test_inpaint_fallback.py`
 
 `_get_session` prefers `CUDAExecutionProvider` when onnxruntime offers it and
 falls back to a CPU-only session if creating the CUDA session raises.
@@ -2763,7 +2763,7 @@ exits `1` when it is non-empty
 
 ### Profiles and strength
 
-[`_internal/watermark_profiles.py`](../src/remove_ai_watermarks/_internal/watermark_profiles.py)
+`_internal/watermark_profiles.py`
 is the source of truth for:
 
 - profile names and their underscore spellings;
@@ -2820,10 +2820,10 @@ hardware wants), and any other value raises at construction. It is not a CLI
 option, because the only useful value a user could type is the one detection
 already returns.
 
-[`invisible_engine.py`](../src/remove_ai_watermarks/invisible_engine.py) handles
+`invisible_engine.py` handles
 image sizing, postprocessing, and the public engine
 interface. It delegates model execution to
-[`_internal/watermark_remover.py`](../src/remove_ai_watermarks/_internal/watermark_remover.py).
+`_internal/watermark_remover.py`.
 
 The engine preserves source transparency for alpha-capable outputs. It captures
 alpha after EXIF orientation is applied and before resizing, then rejoins the
@@ -2855,9 +2855,9 @@ edge-map regression guards are
 
 Regression coverage:
 
-- [`test_invisible_engine.py`](../tests/test_invisible_engine.py)
-- [`test_qwen_zimage_pipeline.py`](../tests/test_qwen_zimage_pipeline.py)
-- [`test_platform.py`](../tests/test_platform.py)
+- `test_invisible_engine.py`
+- `test_qwen_zimage_pipeline.py`
+- `test_platform.py`
 
 ### CPU offload
 
@@ -2937,13 +2937,13 @@ sees the difference.
 
 Regression coverage:
 
-- [`test_cpu_offload.py`](../tests/test_cpu_offload.py)
-- [`test_qwen_zimage_pipeline.py`](../tests/test_qwen_zimage_pipeline.py)
+- `test_cpu_offload.py`
+- `test_qwen_zimage_pipeline.py`
 
 ### Qwen plus Z-Image
 
 The profiles are siblings of one shared recipe rather than a chain:
-[`_internal/two_stage_pipeline.py`](../src/remove_ai_watermarks/_internal/two_stage_pipeline.py)
+`_internal/two_stage_pipeline.py`
 holds `TwoStageZImagePipeline`, the base that owns everything profile-independent
 (the Z-Image face stage with YuNet detection and SAM masks, sizing, compositing,
 the prompt cache, and the `run`/`preload` orchestration). A profile subclass
@@ -2996,7 +2996,7 @@ one Lanczos resampling. The gradient bound is reapplied after weighting. The
 helpers do not promise improvement at every pixel or region, nor any watermark
 verdict. Exact output bytes need independent provider verification.
 
-[`_internal/qwen_zimage_pipeline.py`](../src/remove_ai_watermarks/_internal/qwen_zimage_pipeline.py)
+`_internal/qwen_zimage_pipeline.py`
 implements both fixed CUDA-only Qwen two-stage profiles (`QwenZImagePipeline` for
 `qwen-zimage` and `Qwen21ZImagePipeline` for `qwen21-zimage`) directly on
 `TwoStageZImagePipeline`:
@@ -3063,7 +3063,7 @@ requires the same provider-oracle and identity evaluation as a model change.
 
 #### Verified text restoration
 
-[`_internal/text_restoration.py`](../src/remove_ai_watermarks/_internal/text_restoration.py)
+`_internal/text_restoration.py`
 implements the opt-in `vae-glyphs` stage. A versioned manifest carries manually
 reviewed strings and source-space line boxes in schema 1, or verified source-space
 geometry alone in schema 2, plus a SHA-256 over decoded RGB width, height, and pixels.
@@ -3137,7 +3137,7 @@ Qwen-then-Z-Image output were both clean. The face stage raised identity cosine 
 detectable whole-image signal. Thus Z-Image is a masked fidelity repair stage here,
 not the watermark-removal stage. Exact hashes, metrics, strengths, and the one-fixture,
 one-seed caveat are recorded in
-[`data/evaluations/fidelity/face-stage-isolation-2026-08-13.csv`](../data/evaluations/fidelity/face-stage-isolation-2026-08-13.csv).
+`data/evaluations/fidelity/face-stage-isolation-2026-08-13.csv`.
 
 The public Synthid-Bypass v2 graph was subsequently audited at upstream commit
 `3007d035`. Its saved-output path confirms the same division: Qwen-Image-2512
@@ -3155,11 +3155,11 @@ The published upstream pair 12 was also independently checked positive before an
 clean after, with 0.975 identity. Exact workflow provenance, hashes, metrics,
 oracle outcomes, and the DiffSynth/GGUF, scheduler, detector, and seed caveats are
 recorded in
-[`data/evaluations/fidelity/upstream-v2-reproduction-2026-08-13.csv`](../data/evaluations/fidelity/upstream-v2-reproduction-2026-08-13.csv).
+`data/evaluations/fidelity/upstream-v2-reproduction-2026-08-13.csv`.
 
 ### Chroma1 plus Z-Image
 
-[`_internal/chroma_zimage_pipeline.py`](../src/remove_ai_watermarks/_internal/chroma_zimage_pipeline.py)
+`_internal/chroma_zimage_pipeline.py`
 runs the same two-stage recipe on a Chroma1-HD (`lodestones/Chroma1-HD`,
 Apache-2.0) global pass through diffusers' `ChromaImg2ImgPipeline`. It is the
 answer to issue #88's FLUX.2 request through the model that actually exposes
@@ -3376,7 +3376,7 @@ with attempts 28 and 29, it closes the source-restoration coefficient loop on
 this consumed corpus; another scalar interpolation is not the next research
 step.
 
-[`scripts/restore_source_band.py`](../scripts/restore_source_band.py) now
+`scripts/restore_source_band.py` now
 implements that model-independent selector. It requires the source plus the
 seed-0 and seed-1 Chroma candidates, refuses dimensions outside the qualified
 1024 x 1024 scope or sample-type drift, writes a new metadata-free PNG, and
@@ -3402,7 +3402,7 @@ worse perceptual and edge preservation at the higher required floor. Exact
 two-sided sign-test p-values were 3.8e-6 for the OpenAI SSIM and PSNR directions
 and 7.6e-5 for the Meta LPIPS and edge-F1 directions. The tracked discovery
 inputs and manifests are in
-[`data/evaluations/engine-selection/`](../data/evaluations/engine-selection/),
+`data/evaluations/engine-selection/`,
 the run is reproduced by the `engine_selection_study.py` harness (kept outside
 this repository), and paired analysis
 by `scripts/analyze_engine_selection_study.py`. These content files were locally
@@ -3412,7 +3412,7 @@ is supported by this pass, so `auto` keeps the measured provenance-cohort table.
 
 ### SDXL plus Z-Image
 
-[`_internal/sdxl_zimage_pipeline.py`](../src/remove_ai_watermarks/_internal/sdxl_zimage_pipeline.py)
+`_internal/sdxl_zimage_pipeline.py`
 runs the same two-stage recipe on an SDXL global pass. `SdxlZImagePipeline`
 subclasses `TwoStageZImagePipeline` and implements the global stage
 (`_load_global`, `_run_global`) plus the deterministic verified-text VAE donor, so
@@ -3735,7 +3735,7 @@ review. The immutable final report is
 This qualifies a narrow detail-preserving route for these simple product-photo
 strata. It does not cover people, text, natural scenes, arbitrary resolutions,
 or other seeds, and it does not lower the flat OpenAI production floor.
-[`scripts/restore_source_detail.py`](../scripts/restore_source_detail.py) is the
+`scripts/restore_source_detail.py` is the
 tracked offline implementation of the qualified compositor. It has no tunable
 cutoff: it reproduces the frozen 1/8 cycle-per-pixel YCrCb split and 20% cosine
 transition, refuses shape or sample-type drift, writes a new metadata-free PNG,
@@ -3872,12 +3872,12 @@ request. The YuNet download follows the same root.
 
 Regression coverage:
 
-- [`test_qwen_zimage_pipeline.py`](../tests/test_qwen_zimage_pipeline.py)
-- [`test_cpu_offload.py`](../tests/test_cpu_offload.py)
+- `test_qwen_zimage_pipeline.py`
+- `test_cpu_offload.py`
 
 ### Tiling
 
-[`_internal/tiling.py`](../src/remove_ai_watermarks/_internal/tiling.py) contains pure
+`_internal/tiling.py` contains pure
 tile planning, feather weights, and tile orchestration.
 
 Tiling engages only when requested and the long side exceeds the tile size.
@@ -3891,11 +3891,11 @@ reachable from a module-level convenience wrapper with no callers. Both went.
 
 Regression coverage:
 
-- [`test_tiling.py`](../tests/test_tiling.py)
+- `test_tiling.py`
 
 ### Postprocessing
 
-[`humanizer.py`](../src/remove_ai_watermarks/humanizer.py) contains explicit
+`humanizer.py` contains explicit
 grain, unsharp masking, and adaptive polish helpers.
 
 Unsharp masking rounds its floating-point output before clipping to uint8.
@@ -3932,11 +3932,11 @@ Tiled removal bypasses that cap and processes the native image geometry;
 
 Regression coverage:
 
-- [`test_humanizer.py`](../tests/test_humanizer.py)
+- `test_humanizer.py`
 
 ## Image input and output
 
-[`image_io.py`](../src/remove_ai_watermarks/image_io.py) is the shared image
+`image_io.py` is the shared image
 codec boundary.
 
 Contracts:
@@ -3999,12 +3999,12 @@ ordinary PNGs keep the shipped path.
 
 Regression coverage:
 
-- [`test_image_io.py`](../tests/test_image_io.py)
-- [`test_cli_robustness.py`](../tests/test_cli_robustness.py)
+- `test_image_io.py`
+- `test_cli_robustness.py`
 
 ## Text provenance and token-watermark pipeline (`text.py`)
 
-[`src/remove_ai_watermarks/text.py`](../src/remove_ai_watermarks/text.py) keeps
+`src/remove_ai_watermarks/text.py` keeps
 deterministic character/container provenance inspection (`identify_text`,
 `remove_text_metadata`) free of ML and pixel dependencies so it runs in the
 default package, Homebrew installs, and `remove-ai-watermarks mcp`:
@@ -4013,7 +4013,7 @@ default package, Homebrew installs, and `remove-ai-watermarks mcp`:
   `U+FE00..U+FE0F` and `16..255` map to `U+E0100..U+E01EF`.
 - **C2PA 2.3/2.4 Appendix A.8 (`C2PATXT\0`)**: trailing `U+FEFF` + Variation
   Selectors unpacking `!8sBI` (`b"C2PATXT\x00"`, `version=1`, `manifestLength`),
-  inspected through `parse_c2pa_chunk` in [`_internal/c2pa.py`](../src/remove_ai_watermarks/_internal/c2pa.py).
+  inspected through `parse_c2pa_chunk` in `_internal/c2pa.py`.
 - **C2PA 2.3/2.4 Appendix A.9 (`-----BEGIN C2PA MANIFEST-----`)** and **Appendix
   A.7 (`text/html` `<head>`)**: inline `data:application/c2pa;base64,...` JUMBF
   manifests are decoded and inspected; multiple C2PA elements in HTML `<head>`
@@ -4404,9 +4404,9 @@ default package, Homebrew installs, and `remove-ai-watermarks mcp`:
 
 Regression coverage:
 
-- [`test_text_watermarks.py`](../tests/test_text_watermarks.py)
-- [`test_text_watermark_runtime.py`](../tests/test_text_watermark_runtime.py)
-- [`test_text_synthid_threefry.py`](../tests/test_text_synthid_threefry.py)
+- `test_text_watermarks.py`
+- `test_text_watermark_runtime.py`
+- `test_text_synthid_threefry.py`
 
 ## Bounded image audit workers
 

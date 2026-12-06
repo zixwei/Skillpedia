@@ -11,7 +11,7 @@ scene for this subject.
 
 The presets are adapted from the HyperFrames frame presets (heygen-com/hyperframes
 @279d40dc, Apache License 2.0); each file states what changed, and the license
-text is in [design-presets/LICENSE-hyperframes.txt](design-presets/LICENSE-hyperframes.txt).
+text is in design-presets/LICENSE-hyperframes.txt.
 
 | Preset | Look | Temperament and fit |
 | --- | --- | --- |

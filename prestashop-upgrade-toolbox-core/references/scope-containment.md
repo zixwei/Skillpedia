@@ -57,7 +57,7 @@ on (`containment-reference.tsv`, restore step `never: …`); the clone, the stag
 share `containment.tsv`, written for the target's modules. Each line holds: a **probe** that reads
 the real state (a SQL query or a shell command), the value it returns when **contained**, the value
 it returns when **live**, and the **restore step** that switches it back. Template:
-[containment-registry.example.tsv](containment-registry.example.tsv). Then:
+containment-registry.example.tsv. Then:
 
 ```bash
 containment_check.py lint   --registry containment.tsv                       # before anything

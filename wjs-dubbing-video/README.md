@@ -82,56 +82,56 @@ cp -r wjs-transcribing-audio ./.claude/skills/
 
 | Skill | 一句话作用 | 输入 → 输出 |
 |---|---|---|
-| [`wjs-publishing-wechat`](./wjs-publishing-wechat/) | 写 / 润色 / 发微信公众号 | 草稿文本 → 排版好的 HTML + 题图 + 解释图 + 上传草稿 |
-| [`wjs-mining-articles`](./wjs-mining-articles/) | 从视频字幕里挖公众号文章（独白或对谈） | SRT → N 篇独立公众号文章 + 微信草稿 |
-| [`wjs-mining-voicedrop`](./wjs-mining-voicedrop/) | VoiceDrop 语音备忘 → 转写 → 公众号文章草稿 | R2 收件箱 VoiceDrop-*.m4a → SRT → N 篇微信草稿 |
-| [`wjs-voicedrop`](./wjs-voicedrop/) | VoiceDrop MCP 的入口：完成 6+4 手机配对登录，把你接上 voicedrop.cn/mcp 的 44 个工具（文章读写与版本、文风与蒸馏、挖矿与重写、社区与投币、书架读书与写书修书等） | `voicedrop` / `voicedrop 登录` / `接 voicedrop mcp` / `/wjs-voicedrop` |
-| [`wjs-evaling-voicedrop-prompts`](./wjs-evaling-voicedrop-prompts/) | 评估 VoiceDrop 挖矿 prompt 改版：用金标集对冠军和候选做盲评对决，输出胜率报告，人工确认后才晋级生产 | `评估 prompt` / `挖矿 prompt 改好了吗` / `eval prompt` / `/wjs-evaling-voicedrop-prompts` |
-| [`wjs-voicedrop-choosing-cover`](./wjs-voicedrop-choosing-cover/) | 判断 VoiceDrop 文章是否需要 AI 题图，并选定风格与生成可直接用的 prompt（比例 2.45:1 / 1568×640） | `这篇要不要配题图` / `选个题图风格` / `给这篇出个题图 prompt` / `/wjs-voicedrop-choosing-cover` |
-| [`wjs-voicedrop-post-processing`](./wjs-voicedrop-post-processing/) | 新挖 VoiceDrop 文章后处理守护进程（launchd 每 5 分钟触发，无人值守） | `/wjs-voicedrop-post-processing <stem>` |
-| [`wjs-voicedrop-reading-aloud`](./wjs-voicedrop-reading-aloud/) | 文字转有声书 mp3（豆包 seed-tts-2.0 多声色编排朗读，先写脚本再合成） | `做成有声书` / `朗读出来` / `读给我听` / `/wjs-voicedrop-reading-aloud` |
-| [`wjs-converting-text-to-video`](./wjs-converting-text-to-video/) | 把公众号文章做成竖屏解说短视频 | `article.md` → 1080×1920 MP4（TTS + 水彩背景 + GSAP 动画） |
-| [`wjs-creating-video-book`](./wjs-creating-video-book/) | 把一本书做成按章节的 YouTube 横屏视频：VoiceDrop 有声书 mp3 作音轨，GPT Image 2 生成配图，Ken Burns 缓推 + 中心思想大字叠加 | `书名/书架章节` → 每章一支 1920×1080 YouTube 视频 |
-| [`wjs-voicedrop-creating-motion-book`](./wjs-voicedrop-creating-motion-book/) | 把 VoiceDrop 书架整本书做成分章解说动画（口播＝书架听书 mp3，无需重新 TTS），竖屏 9:16 默认，画风自动选型，交付 HTML 播放器 + 可选 MP4；支持 Tokyo VPS mb 账号无人值守一命令出书 | `把这本书做成动画` / `做成艺术动画片` / `motion book` / `/wjs-voicedrop-creating-motion-book <书名>` |
-| [`wjs-transcribing-audio`](./wjs-transcribing-audio/) | 音视频转字幕（原语言） | 视频/音频 → 同语言 SRT |
-| [`wjs-translating-subtitles`](./wjs-translating-subtitles/) | 字幕翻译 + 标点重切 | A 语言 SRT → B 语言 SRT（或双语 SRT） |
+| `wjs-publishing-wechat` | 写 / 润色 / 发微信公众号 | 草稿文本 → 排版好的 HTML + 题图 + 解释图 + 上传草稿 |
+| `wjs-mining-articles` | 从视频字幕里挖公众号文章（独白或对谈） | SRT → N 篇独立公众号文章 + 微信草稿 |
+| `wjs-mining-voicedrop` | VoiceDrop 语音备忘 → 转写 → 公众号文章草稿 | R2 收件箱 VoiceDrop-*.m4a → SRT → N 篇微信草稿 |
+| `wjs-voicedrop` | VoiceDrop MCP 的入口：完成 6+4 手机配对登录，把你接上 voicedrop.cn/mcp 的 44 个工具（文章读写与版本、文风与蒸馏、挖矿与重写、社区与投币、书架读书与写书修书等） | `voicedrop` / `voicedrop 登录` / `接 voicedrop mcp` / `/wjs-voicedrop` |
+| `wjs-evaling-voicedrop-prompts` | 评估 VoiceDrop 挖矿 prompt 改版：用金标集对冠军和候选做盲评对决，输出胜率报告，人工确认后才晋级生产 | `评估 prompt` / `挖矿 prompt 改好了吗` / `eval prompt` / `/wjs-evaling-voicedrop-prompts` |
+| `wjs-voicedrop-choosing-cover` | 判断 VoiceDrop 文章是否需要 AI 题图，并选定风格与生成可直接用的 prompt（比例 2.45:1 / 1568×640） | `这篇要不要配题图` / `选个题图风格` / `给这篇出个题图 prompt` / `/wjs-voicedrop-choosing-cover` |
+| `wjs-voicedrop-post-processing` | 新挖 VoiceDrop 文章后处理守护进程（launchd 每 5 分钟触发，无人值守） | `/wjs-voicedrop-post-processing <stem>` |
+| `wjs-voicedrop-reading-aloud` | 文字转有声书 mp3（豆包 seed-tts-2.0 多声色编排朗读，先写脚本再合成） | `做成有声书` / `朗读出来` / `读给我听` / `/wjs-voicedrop-reading-aloud` |
+| `wjs-converting-text-to-video` | 把公众号文章做成竖屏解说短视频 | `article.md` → 1080×1920 MP4（TTS + 水彩背景 + GSAP 动画） |
+| `wjs-creating-video-book` | 把一本书做成按章节的 YouTube 横屏视频：VoiceDrop 有声书 mp3 作音轨，GPT Image 2 生成配图，Ken Burns 缓推 + 中心思想大字叠加 | `书名/书架章节` → 每章一支 1920×1080 YouTube 视频 |
+| `wjs-voicedrop-creating-motion-book` | 把 VoiceDrop 书架整本书做成分章解说动画（口播＝书架听书 mp3，无需重新 TTS），竖屏 9:16 默认，画风自动选型，交付 HTML 播放器 + 可选 MP4；支持 Tokyo VPS mb 账号无人值守一命令出书 | `把这本书做成动画` / `做成艺术动画片` / `motion book` / `/wjs-voicedrop-creating-motion-book <书名>` |
+| `wjs-transcribing-audio` | 音视频转字幕（原语言） | 视频/音频 → 同语言 SRT |
+| `wjs-translating-subtitles` | 字幕翻译 + 标点重切 | A 语言 SRT → B 语言 SRT（或双语 SRT） |
 | [`wjs-dubbing-video`](./wjs-dubbing-video/) | 文本时间对齐 TTS 配音 | 视频 + 目标语 SRT → 配好音的视频 |
-| [`wjs-burning-subtitles`](./wjs-burning-subtitles/) | 烧字幕 + 混音 + 终合成 | 视频 + SRT + (可选)dub → 上传就绪 MP4 |
-| [`wjs-localizing-video`](./wjs-localizing-video/) | 上面四步的总编排器 | 视频 + 目标语言 → 字幕 + 配音的本地化视频 |
-| [`wjs-syncing-multicam`](./wjs-syncing-multicam/) | 多机位音频互相关对齐 | N 个机位 → 每个机位一份 `.sync.json` |
-| [`wjs-editing-multicam`](./wjs-editing-multicam/) | 多机位自动剪辑（音量切机位） | 同步过的 N 个机位 → 单条 MP4 |
-| [`wjs-segmenting-video`](./wjs-segmenting-video/) | 长视频按话题切片 + 裁剪 | 长视频 + SRT → 3–6 个独立短片 + 各自 SRT |
-| [`wjs-overlaying-video`](./wjs-overlaying-video/) | 后期：封面 / 字幕 / 动画 / CTA | 短片 + SRT → 带后期的成片 |
-| [`wjs-reframing-video`](./wjs-reframing-video/) | 横竖屏互转 + 说话人跟踪裁切 | 16:9 ↔ 9:16，4:3 ↔ 3:4 |
-| [`wjs-uploading-video`](./wjs-uploading-video/) | 批量上传 YouTube | MP4 (+ `UPLOAD_META.md`) → YouTube |
-| [`wjs-tweeting-from-articles`](./wjs-tweeting-from-articles/) | 从最近公众号文章萃取每日 X tweet，人工挑角度后真发 | article.md → X / Twitter |
-| [`wjs-syndicating-articles`](./wjs-syndicating-articles/) | 把最新公众号文章一键扇出到 X / Bluesky / Threads / LinkedIn + 手动平台待发件箱 | article.md → API 平台直发 + outbox |
-| [`wjs-publishing-books-to-x`](./wjs-publishing-books-to-x/) | 把 VoiceDrop 书架上「我写的书」逐本拆成 6–10 条 X thread 发出（首条带封面、末条讲这本书是怎么写的），launchd 每天 10:10 挑一本没发过的自动起草并发出 | `voicedrop.cn/books` → X thread（真发 + `history.jsonl` 去重） |
-| [`wjs-promoting-skills`](./wjs-promoting-skills/) | 每日自动推广 skill → X 帖 + 社区草稿 | `wjs-*` skills → X tweet + outbox drafts |
-| [`wjs-x-increasing-follower`](./wjs-x-increasing-follower/) | X 涨粉实验框架：带编号的 A/B 实验，以新增关注 ÷ 主页访问转化率为北极星 | X Analytics CSV → SCOREBOARD.md |
-| [`wjs-x-improving-content`](./wjs-x-improving-content/) | 迭代改 `prompt.md` 提升每条推的 impression：每版 prompt 是带假设的 git SHA 版本实验 | Content CSV → 版本对比 + 内容特征 |
-| [`wjs-polishing-x-engagement`](./wjs-polishing-x-engagement/) | 把平淡中文 tweet 改写成"真事实 + 钩子"的高互动版本，每次给 2–3 个不同钩子的候选 | 一条中文推文 → 2–3 个改写版本 + 事实来源 |
-| [`wjs-cleaning-spam`](./wjs-cleaning-spam/) | 清理 X 推文下的同城引流 spam 回复：dry-run 预览 → 人工审 borderline → 隐藏 + 静音 | spam 回复列表 → 隐藏条数 + 静音账号数（7 天窗口内） |
-| [`wjs-auditing-project`](./wjs-auditing-project/) | 项目状态体检 | 一句"看看哪里出问题了" → grouped checklist |
-| [`wjs-eating-and-growing`](./wjs-eating-and-growing/) | 5 步反思框架：把"吃堑"变成 L3 权重的真实改变 | 吃亏的经历 → 堑 + 自动输出 + 旧参数 + 新参数 + 替代动作 |
-| [`wjs-trading-diary`](./wjs-trading-diary/) | 投资交易日记：下单前念教训、下单后记账、吃亏变规则——三本只追加不改历史的账本 | `记一笔投资` / `交易日记` / `下单前` / `/wjs-trading-diary` |
-| [`wjs-researching-company`](./wjs-researching-company/) | 把一家上市公司研究清楚并做成 VoiceDrop 书：Unusual Whales + ZeroHedge + 基本面 → 多空辩论 → 裁决预测 → 6 章科普书直接上架 | `研究一下 INTC` / `多空辩论` / `做一本公司研究书` / `/wjs-researching-company <ticker>` |
-| [`wjs-teaching-english`](./wjs-teaching-english/) | 把一个英语单词做成 HLS 视频超剪（word + IPA + 中文解释 + 真实片段） | `teach love` / `学英语 <word>` / `/wjs-teaching-english <word>` |
-| [`wjs-explaining-tv-slang`](./wjs-explaining-tv-slang/) | 解释美剧/英剧台词、口头语、俚语和梗：给出实际用途、语气分量、中文对应说法、使用场景，并追加记录到个人生词本 | `美剧口头语` / `台词什么意思` / `这是什么梗` / `/wjs-explaining-tv-slang` |
-| [`wjs-fetching-movie`](./wjs-fetching-movie/) | 把电影清单变成 Relisten 可直接导入的 HEVC mp4（含英/中内封字幕），只用合法片源（Internet Archive 公版片、官方免费放映等） | `找电影` / `给 relisten 准备片子` / `电影列表` / `/wjs-fetching-movie` |
-| [`wjs-converting-wp-to-hugo`](./wjs-converting-wp-to-hugo/) | WordPress → Hugo 静态站迁移，老链接不断 | WXR .xml + uploads/ → Hugo + GitHub Pages |
-| [`wjs-publishing-hugo`](./wjs-publishing-hugo/) | Hugo 博客的对话式后台：说一句就发文/改文件/管类目，无需 CMS 或服务器 | `发一篇博客` / `博客后台` / `/wjs-publishing-hugo` |
-| [`wjs-looping-feedback`](./wjs-looping-feedback/) | 给任意网站装「提个建议→Issue→Claude 自动改代码→部署」反馈闭环 | `给网站加个反馈对话框` / `feedback loop` / `/wjs-looping-feedback` |
-| [`wjs-publishing-testflight`](./wjs-publishing-testflight/) | 配置 fastlane + GitHub Actions，推 main 自动构建上传 TestFlight，每第 10 个 build 自动提审 App Store | iOS 项目 → Fastfile + build.yml + 自动 TestFlight / App Store |
-| [`wjs-publishing-appstore`](./wjs-publishing-appstore/) | iOS TestFlight build → App Store：截图 + 元数据文案 + 提审（fastlane deliver + release lane） | `提交 App Store` / `准备截图和文案` / `/wjs-publishing-appstore` |
-| [`wangjianshuo-perspective`](./wangjianshuo-perspective/) | 切换到王建硕视角写作与思考 | "用王建硕的角度" → 以他的声音回应，直到用户说"退出" |
-| [`wjs-distilling-style`](./wjs-distilling-style/) | 从少量样文提炼任意作者写作指纹，再把目标文本改写成那种味道；日常用一次性 prompt 一把过，深验时开完整判官盲测闭环 | `蒸馏文风` / `把这篇改成XX的味儿` / `/wjs-distilling-style` |
+| `wjs-burning-subtitles` | 烧字幕 + 混音 + 终合成 | 视频 + SRT + (可选)dub → 上传就绪 MP4 |
+| `wjs-localizing-video` | 上面四步的总编排器 | 视频 + 目标语言 → 字幕 + 配音的本地化视频 |
+| `wjs-syncing-multicam` | 多机位音频互相关对齐 | N 个机位 → 每个机位一份 `.sync.json` |
+| `wjs-editing-multicam` | 多机位自动剪辑（音量切机位） | 同步过的 N 个机位 → 单条 MP4 |
+| `wjs-segmenting-video` | 长视频按话题切片 + 裁剪 | 长视频 + SRT → 3–6 个独立短片 + 各自 SRT |
+| `wjs-overlaying-video` | 后期：封面 / 字幕 / 动画 / CTA | 短片 + SRT → 带后期的成片 |
+| `wjs-reframing-video` | 横竖屏互转 + 说话人跟踪裁切 | 16:9 ↔ 9:16，4:3 ↔ 3:4 |
+| `wjs-uploading-video` | 批量上传 YouTube | MP4 (+ `UPLOAD_META.md`) → YouTube |
+| `wjs-tweeting-from-articles` | 从最近公众号文章萃取每日 X tweet，人工挑角度后真发 | article.md → X / Twitter |
+| `wjs-syndicating-articles` | 把最新公众号文章一键扇出到 X / Bluesky / Threads / LinkedIn + 手动平台待发件箱 | article.md → API 平台直发 + outbox |
+| `wjs-publishing-books-to-x` | 把 VoiceDrop 书架上「我写的书」逐本拆成 6–10 条 X thread 发出（首条带封面、末条讲这本书是怎么写的），launchd 每天 10:10 挑一本没发过的自动起草并发出 | `voicedrop.cn/books` → X thread（真发 + `history.jsonl` 去重） |
+| `wjs-promoting-skills` | 每日自动推广 skill → X 帖 + 社区草稿 | `wjs-*` skills → X tweet + outbox drafts |
+| `wjs-x-increasing-follower` | X 涨粉实验框架：带编号的 A/B 实验，以新增关注 ÷ 主页访问转化率为北极星 | X Analytics CSV → SCOREBOARD.md |
+| `wjs-x-improving-content` | 迭代改 `prompt.md` 提升每条推的 impression：每版 prompt 是带假设的 git SHA 版本实验 | Content CSV → 版本对比 + 内容特征 |
+| `wjs-polishing-x-engagement` | 把平淡中文 tweet 改写成"真事实 + 钩子"的高互动版本，每次给 2–3 个不同钩子的候选 | 一条中文推文 → 2–3 个改写版本 + 事实来源 |
+| `wjs-cleaning-spam` | 清理 X 推文下的同城引流 spam 回复：dry-run 预览 → 人工审 borderline → 隐藏 + 静音 | spam 回复列表 → 隐藏条数 + 静音账号数（7 天窗口内） |
+| `wjs-auditing-project` | 项目状态体检 | 一句"看看哪里出问题了" → grouped checklist |
+| `wjs-eating-and-growing` | 5 步反思框架：把"吃堑"变成 L3 权重的真实改变 | 吃亏的经历 → 堑 + 自动输出 + 旧参数 + 新参数 + 替代动作 |
+| `wjs-trading-diary` | 投资交易日记：下单前念教训、下单后记账、吃亏变规则——三本只追加不改历史的账本 | `记一笔投资` / `交易日记` / `下单前` / `/wjs-trading-diary` |
+| `wjs-researching-company` | 把一家上市公司研究清楚并做成 VoiceDrop 书：Unusual Whales + ZeroHedge + 基本面 → 多空辩论 → 裁决预测 → 6 章科普书直接上架 | `研究一下 INTC` / `多空辩论` / `做一本公司研究书` / `/wjs-researching-company <ticker>` |
+| `wjs-teaching-english` | 把一个英语单词做成 HLS 视频超剪（word + IPA + 中文解释 + 真实片段） | `teach love` / `学英语 <word>` / `/wjs-teaching-english <word>` |
+| `wjs-explaining-tv-slang` | 解释美剧/英剧台词、口头语、俚语和梗：给出实际用途、语气分量、中文对应说法、使用场景，并追加记录到个人生词本 | `美剧口头语` / `台词什么意思` / `这是什么梗` / `/wjs-explaining-tv-slang` |
+| `wjs-fetching-movie` | 把电影清单变成 Relisten 可直接导入的 HEVC mp4（含英/中内封字幕），只用合法片源（Internet Archive 公版片、官方免费放映等） | `找电影` / `给 relisten 准备片子` / `电影列表` / `/wjs-fetching-movie` |
+| `wjs-converting-wp-to-hugo` | WordPress → Hugo 静态站迁移，老链接不断 | WXR .xml + uploads/ → Hugo + GitHub Pages |
+| `wjs-publishing-hugo` | Hugo 博客的对话式后台：说一句就发文/改文件/管类目，无需 CMS 或服务器 | `发一篇博客` / `博客后台` / `/wjs-publishing-hugo` |
+| `wjs-looping-feedback` | 给任意网站装「提个建议→Issue→Claude 自动改代码→部署」反馈闭环 | `给网站加个反馈对话框` / `feedback loop` / `/wjs-looping-feedback` |
+| `wjs-publishing-testflight` | 配置 fastlane + GitHub Actions，推 main 自动构建上传 TestFlight，每第 10 个 build 自动提审 App Store | iOS 项目 → Fastfile + build.yml + 自动 TestFlight / App Store |
+| `wjs-publishing-appstore` | iOS TestFlight build → App Store：截图 + 元数据文案 + 提审（fastlane deliver + release lane） | `提交 App Store` / `准备截图和文案` / `/wjs-publishing-appstore` |
+| `wangjianshuo-perspective` | 切换到王建硕视角写作与思考 | "用王建硕的角度" → 以他的声音回应，直到用户说"退出" |
+| `wjs-distilling-style` | 从少量样文提炼任意作者写作指纹，再把目标文本改写成那种味道；日常用一次性 prompt 一把过，深验时开完整判官盲测闭环 | `蒸馏文风` / `把这篇改成XX的味儿` / `/wjs-distilling-style` |
 
 ---
 
 ## 1. 公众号 / WeChat
 
-### [`wjs-publishing-wechat`](./wjs-publishing-wechat/)
+### `wjs-publishing-wechat`
 
 帮我写 / 润色微信公众号文章，并自动生成配套素材。
 
@@ -143,7 +143,7 @@ cp -r wjs-transcribing-audio ./.claude/skills/
 
 > 触发词：`写一篇微信文章` / `公众号` / `润色` / `题图` / `发公众号`
 
-### [`wjs-mining-articles`](./wjs-mining-articles/)
+### `wjs-mining-articles`
 
 把一个视频的 SRT（独白或对谈）挖掘成多篇独立的微信公众号文章。
 
@@ -153,7 +153,7 @@ cp -r wjs-transcribing-audio ./.claude/skills/
 
 > 触发词：`把这个视频写成文章` / `从字幕里挖文章` / `这个 SRT 能写几篇` / `把对谈写成文章` / `/wjs-mining-articles <srt>`
 
-### [`wjs-mining-voicedrop`](./wjs-mining-voicedrop/)
+### `wjs-mining-voicedrop`
 
 把 VoiceDrop iOS app 上传到 R2 收件箱（`jianshuo.dev/files`）的语音备忘，自动转写并挖掘成公众号文章草稿。这是 VoiceDrop 的 Mac 端闭环：开口即录、停即上传，回到桌面就有草稿等着。
 
@@ -163,7 +163,7 @@ cp -r wjs-transcribing-audio ./.claude/skills/
 
 > 触发词：`处理 VoiceDrop 录音` / `把新录音挖成文章` / `口述备忘变文章` / `处理一下我的录音` / `/wjs-mining-voicedrop`
 
-### [`wjs-voicedrop`](./wjs-voicedrop/)
+### `wjs-voicedrop`
 
 VoiceDrop 的 MCP 接入入口。所有实际功能（文章、文风、挖矿、社区……）都在 voicedrop.cn/mcp 的 44 个 MCP 工具里；本 skill 唯一的工作是把你接上去。
 
@@ -173,7 +173,7 @@ VoiceDrop 的 MCP 接入入口。所有实际功能（文章、文风、挖矿�
 
 > 触发词：`voicedrop` / `voicedrop 登录` / `接 voicedrop mcp` / `voicedrop token` / `/wjs-voicedrop`
 
-### [`wjs-evaling-voicedrop-prompts`](./wjs-evaling-voicedrop-prompts/)
+### `wjs-evaling-voicedrop-prompts`
 
 评估 VoiceDrop 挖矿 prompt 的改版是否真的更好。用一组金标集对「冠军 prompt」（当前生产版）和「候选 prompt」（改版）跑相同输入，派盲评裁判 agent 做成对比较，汇总胜率报告——胜率 ≥ 70% 且无确定性回退，才在用户确认后晋级生产。
 
@@ -184,7 +184,7 @@ VoiceDrop 的 MCP 接入入口。所有实际功能（文章、文风、挖矿�
 
 > 触发词：`评估 prompt` / `挖矿 prompt 改好了吗` / `eval prompt` / `比一比两版 prompt` / `/wjs-evaling-voicedrop-prompts`
 
-### [`wjs-voicedrop-choosing-cover`](./wjs-voicedrop-choosing-cover/)
+### `wjs-voicedrop-choosing-cover`
 
 给一篇 VoiceDrop 文章做两个决定：**配不配题图**，以及**用哪种风格的 prompt 生成**。
 
@@ -195,7 +195,7 @@ VoiceDrop 的 MCP 接入入口。所有实际功能（文章、文风、挖矿�
 
 > 触发词：`这篇要不要配题图` / `选个题图风格` / `给这篇出个题图 prompt` / `choosing cover` / `/wjs-voicedrop-choosing-cover`
 
-### [`wjs-voicedrop-post-processing`](./wjs-voicedrop-post-processing/)
+### `wjs-voicedrop-post-processing`
 
 VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-postprocess` 每 5 分钟轮询触发，以文章 stem 为参数无人值守地运行。
 
@@ -206,7 +206,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`/wjs-voicedrop-post-processing <stem>`（守护进程直接调用，不走自然语言触发）
 
-### [`wjs-voicedrop-reading-aloud`](./wjs-voicedrop-reading-aloud/)
+### `wjs-voicedrop-reading-aloud`
 
 把文字（段落、文件、URL 或 VoiceDrop 文章）重写成有声书朗读脚本，再用火山引擎豆包 seed-tts-2.0 合成 mp3。核心不是照字念，而是**编排**：不同性质的内容（正文叙述、引用、大白话吐槽）分配不同音色，关键转折处加表演指令，合成后 SendUserFile 发回。
 
@@ -220,7 +220,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 2. 文章转视频 / Article to Video
 
-### [`wjs-converting-text-to-video`](./wjs-converting-text-to-video/)
+### `wjs-converting-text-to-video`
 
 把一篇公众号 `article.md` 做成 **1080×1920 竖屏、30–90 秒** 的中文解说短视频，直接发视频号 / 抖音 / 小红书 / YouTube Shorts。
 
@@ -233,7 +233,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`把这篇文章做成视频` / `做一个解说视频` / `讲解视频` / `/wjs-converting-text-to-video`
 
-### [`wjs-creating-video-book`](./wjs-creating-video-book/)
+### `wjs-creating-video-book`
 
 把一本书做成 **按章节的 1920×1080 横屏 YouTube 视频**，给"听书"的观众。
 
@@ -245,7 +245,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`把这本书做成视频` / `有声书做成视频` / `讲书视频` / `book video` / `/wjs-creating-video-book <书名>`
 
-### [`wjs-voicedrop-creating-motion-book`](./wjs-voicedrop-creating-motion-book/)
+### `wjs-voicedrop-creating-motion-book`
 
 把 VoiceDrop 书架上的整本书做成**分章解说动画**。口播直接用书架「听本章」那份完整朗读 mp3（不另写稿、不新花 TTS 钱），画面由 Canvas 逐帧动画引擎生成，画风按书的内容气质自动选型（套件库 37 款：`kurzgesagt` / `banknote` / `flat2026` / `8bit` / `constructivism` / `ink` / `kusama` / `rickmorty` / `bauhaus` / `kirby` / `haring` / `raytrace` / `ghibli` / `shadowpuppet` / `vangogh` / `shinkai` / `impression` / `cubism` / `roman` / `klimt` / `renaissance` / `nouveau` / `picasso_blue` / `cave` / `rubberhose` / `seurat` / `dunhuang` / `dali` / `monet` / `munch` / `vaporwave` / `egypt` / `gothic` / `greek` / `hopper` / `matisse` / `pop`，用量流水自动记录）。
 
@@ -261,35 +261,35 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 3. 视频本地化 — 字幕 + 翻译 + 配音
 
-一条 **「转写 → 翻译 → 配音 → 烧字幕」** 的四步流水线。每一步都是独立 skill，可以单独跑，也可以让 [`wjs-localizing-video`](./wjs-localizing-video/) 这个 orchestrator 串起来跑完整流程。
+一条 **「转写 → 翻译 → 配音 → 烧字幕」** 的四步流水线。每一步都是独立 skill，可以单独跑，也可以让 `wjs-localizing-video` 这个 orchestrator 串起来跑完整流程。
 
 | 步骤 | Skill | IN | OUT |
 |---|---|---|---|
-| ① 转写 | [`wjs-transcribing-audio`](./wjs-transcribing-audio/) | 音/视频 + 源语言 | 源语言 SRT |
-| ② 翻译 | [`wjs-translating-subtitles`](./wjs-translating-subtitles/) | 源语言 SRT + 目标语言 | 目标语言 SRT（标点重切） |
+| ① 转写 | `wjs-transcribing-audio` | 音/视频 + 源语言 | 源语言 SRT |
+| ② 翻译 | `wjs-translating-subtitles` | 源语言 SRT + 目标语言 | 目标语言 SRT（标点重切） |
 | ③ 配音（可选） | [`wjs-dubbing-video`](./wjs-dubbing-video/) | 视频 + 目标语 SRT + 音色 | 替换音轨的视频 |
-| ④ 烧字幕 / 终混（可选） | [`wjs-burning-subtitles`](./wjs-burning-subtitles/) | 视频 + SRT (+ 可选 dub) | 一次编码完成的最终 MP4 |
+| ④ 烧字幕 / 终混（可选） | `wjs-burning-subtitles` | 视频 + SRT (+ 可选 dub) | 一次编码完成的最终 MP4 |
 
-### [`wjs-transcribing-audio`](./wjs-transcribing-audio/)
+### `wjs-transcribing-audio`
 中文走豆包（Volcano）ASR，其它语言走 OpenAI Whisper word-level timestamps + 自己重新组装 cue。所有 cue 都按标点切，避免句子被切到一半。
 
-### [`wjs-translating-subtitles`](./wjs-translating-subtitles/)
+### `wjs-translating-subtitles`
 纯文本，不碰音视频。简体中文 / 英文是 first-class targets。重切逻辑保证每条字幕都在真正的句号 / 问号 / 感叹号处结束。可输出单语 SRT 或双语 SRT。
 
 ### [`wjs-dubbing-video`](./wjs-dubbing-video/)
 按 voice ID 路由：中文 → 豆包 TTS，其它语言 → edge-tts neural。默认单说话人，opt-in 视觉 diarization 做多说话人多音色。**只产出 dub 音轨**，不做最终合成。
 
-### [`wjs-burning-subtitles`](./wjs-burning-subtitles/)
+### `wjs-burning-subtitles`
 本地化流水线的终点。一次 ffmpeg 编码同时做：烧字幕（libass）、把 dub 混进来、把原音降低音量作为底噪保留。**不走级联**——避免多次重编码掉画质。当 Homebrew 的 ffmpeg 不带 libass 时，会自动下载 evermeet 的静态构建。
 
-### [`wjs-localizing-video`](./wjs-localizing-video/)（orchestrator）
+### `wjs-localizing-video`（orchestrator）
 当用户说 **「完整本地化」** 时用这个总编排器。单步需求请直接用上面四个之一 —— boundary 更清楚也更快。
 
 ---
 
 ## 4. 多机位拍摄 → 自动剪辑
 
-### [`wjs-syncing-multicam`](./wjs-syncing-multicam/)
+### `wjs-syncing-multicam`
 
 同一事件、不同设备拍的 N 路素材，用 **音频互相关** 算出每个文件相对共同时间轴的偏移。实现由开源的 **[`polysync`](https://pypi.org/project/polysync/)** pip 包承载（`pip install polysync`），通过 `polysync sync` 命令驱动。
 
@@ -299,20 +299,20 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 - 自动选最响音频轨（处理 Sony FX6 MXF 等多轨文件中 `a:0`/`a:1` 静音的边界情况）。
 - 下游用 `ffmpeg -itsoffset` 在消费侧应用偏移；`polysync verify` 做独立残差校验。
 
-### [`wjs-editing-multicam`](./wjs-editing-multicam/)
+### `wjs-editing-multicam`
 
 读 sidecar，自动剪辑成单条 MP4。决策完全由 **每秒音频能量** 驱动 —— 哪个机位的麦最响，就切到哪个。实现由 **[`polysync`](https://pypi.org/project/polysync/)** 驱动（`polysync edit` 生成 EDL，`polysync render-cuts` / `render-pip` 渲染）。
 
 - 硬切（无 crossfade）+ 可选的 picture-in-picture 小窗（`render-pip`）。
 - 音频可选单机位麦（默认）或 `--duck-audio` 说话人门控混音——每秒保留当前说话人的领夹麦、压低其余麦，消除串音和底噪。`--audio-cams` 限定门控范围，排除宽景/空间感声道。
 - 原生支持 Sony S-Log3 → Rec.709 套 LUT（`--log slog3`）、逐机位旋转（`--rotate 1:90`）、竖屏输出（`--width 1080 --height 1920 --fill`）。
-- 不做人脸 / 取景识别 —— 那是 [`wjs-overlaying-video`](./wjs-overlaying-video/) 或 HyperFrames 的事。
+- 不做人脸 / 取景识别 —— 那是 `wjs-overlaying-video` 或 HyperFrames 的事。
 
 ---
 
 ## 5. 长视频拆条 + 后期 + 横竖屏
 
-### [`wjs-segmenting-video`](./wjs-segmenting-video/)
+### `wjs-segmenting-video`
 
 长访谈 / 讲座 / 播客 → 3–6 段独立可看的短片。
 
@@ -325,7 +325,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 **只做切 + 裁 —— 封面 / 字幕 / 动画 / CTA 交给下游 `wjs-overlaying-video`。**
 
-### [`wjs-overlaying-video`](./wjs-overlaying-video/)
+### `wjs-overlaying-video`
 
 视频后期。基于 **HyperFrames** —— 一个 HTML/CSS 的视频合成框架。在同一份 HyperFrames 工程里加：
 
@@ -336,7 +336,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 **所有元素在一次最终编码里渲染**，不做级联。
 
-### [`wjs-reframing-video`](./wjs-reframing-video/)
+### `wjs-reframing-video`
 
 横竖屏互转 —— **裁切** 而不是缩放或加黑边。
 
@@ -351,7 +351,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 6. 分发 / 上传 / 推广
 
-### [`wjs-uploading-video`](./wjs-uploading-video/)
+### `wjs-uploading-video`
 
 批量上传成片到 YouTube（王建硕频道）。
 
@@ -359,7 +359,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 - 在 SOCKS/HTTP 代理后能用 —— 直接走 `requests` 做 resumable upload，避开 `google-api-python-client` 的 `MediaFileUpload` 在该代理下卡死的问题
 - 不支持微信视频号（无公开 API）/ 抖音 / 小红书 / B 站
 
-### [`wjs-tweeting-from-articles`](./wjs-tweeting-from-articles/)
+### `wjs-tweeting-from-articles`
 
 每天一条 X tweet，**灵感直接从最近发布的公众号文章里萃取**。
 
@@ -372,7 +372,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`今天的 tweet` / `从文章里发推` / `每天发一个 tweet` / `/wjs-tweeting-from-articles`
 
-### [`wjs-syndicating-articles`](./wjs-syndicating-articles/)
+### `wjs-syndicating-articles`
 
 把最新一篇还没分发过的公众号文章，**一套文案扇出到所有平台**。
 
@@ -384,7 +384,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`分发文章到各平台` / `同步到社交平台` / `今天的文章发各平台` / `/wjs-syndicating-articles`
 
-### [`wjs-publishing-books-to-x`](./wjs-publishing-books-to-x/)
+### `wjs-publishing-books-to-x`
 
 把 VoiceDrop 书架（`voicedrop.cn/books`）上**王建硕自己写的书**逐本发成 X thread。一本一 thread，首条带封面 + 钩子，中间按书的脉络抠 6–10 条硬内容，最后一条讲「这本书是怎么用 VoiceDrop 写出来的」——不写营销词，讲真实过程。
 
@@ -398,7 +398,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ---
 
-### [`wjs-promoting-skills`](./wjs-promoting-skills/)
+### `wjs-promoting-skills`
 
 每天 04:00 自动推广 skill：挑一个 `wjs-*` skill → 生成今日推广角度 → 发到 X（Twitter）→ 把 Reddit / HN / Discord 草稿落到 `outbox/` 等人工 review。
 
@@ -413,7 +413,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 7. 英语教学 / English Teaching
 
-### [`wjs-teaching-english`](./wjs-teaching-english/)
+### `wjs-teaching-english`
 
 把一个英语单词做成 HLS "超剪" 课程，从 mira 视频库里找出所有含该单词的 season2 片段，拼成一个完整的 `.m3u8` 播放列表。
 
@@ -424,7 +424,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`teach <word>` / `讲讲 <word>` / `学英语 <word>` / `把 <word> 做成视频` / `/wjs-teaching-english <word>`
 
-### [`wjs-explaining-tv-slang`](./wjs-explaining-tv-slang/)
+### `wjs-explaining-tv-slang`
 
 解释美剧/英剧台词、口头语、俚语和梗，让用户真正懂「这句话在那一刻干了什么」——而不只是字面意思。
 
@@ -435,7 +435,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`美剧口头语` / `台词什么意思` / `这是什么梗` / `这个口头语怎么用` / `/wjs-explaining-tv-slang`
 
-### [`wjs-fetching-movie`](./wjs-fetching-movie/)
+### `wjs-fetching-movie`
 
 把一份电影清单变成 Relisten 可直接导入的 HEVC mp4 文件，每部归档到 `~/Movies/Relisten/<片名> (<年份>)/`，内封英文（默认）+ 中文字幕轨。
 
@@ -451,7 +451,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 8. 项目体检 / 反思 / 自我维护
 
-### [`wjs-auditing-project`](./wjs-auditing-project/)
+### `wjs-auditing-project`
 
 当我说 "看看项目出了什么问题" / "为什么用户的需求还没上线" / "为什么没提交 App Store"，跑这个 skill。
 
@@ -459,7 +459,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 - 覆盖：未合并分支、停滞的 PR、失败的 GitHub Actions、过期的 build、TODOS.md / ROADMAP 漂移、未发布的 commit、日志里的 error。
 - 知道我的 Cathier iOS app 工作流（Xcode + fastlane + @claude PR auto-merge）。
 
-### [`wjs-eating-and-growing`](./wjs-eating-and-growing/)（吃一堑长一智）
+### `wjs-eating-and-growing`（吃一堑长一智）
 
 当我反思一个失误、反复犯的错，或者"知道道理但做不到"，走这五步。
 
@@ -470,7 +470,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`反思` / `复盘` / `吃一堑` / `这次又栽了` / `为什么我总是…` / `知道道理但做不到`
 
-### [`wjs-trading-diary`](./wjs-trading-diary/)（交易日记）
+### `wjs-trading-diary`（交易日记）
 
 每一次**下单前 / 下单后 / 吃一堑**都跑一遍，把投资决策追加到两本只增不改的账本里。
 
@@ -480,7 +480,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`下单前` / `下单后` / `成交了` / `账户体检` / `亏了` / `赚了` / `投资复盘` / `记一笔投资` / `交易日记` / `/wjs-trading-diary`
 
-### [`wjs-researching-company`](./wjs-researching-company/)（公司研究书）
+### `wjs-researching-company`（公司研究书）
 
 当王建硕想深入研究一家上市公司——不只看价格，而是从多角度做多空辩论、写成可分享的科普书——走这个 skill。
 
@@ -495,7 +495,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 9. 思维框架 / Perspective
 
-### [`wangjianshuo-perspective`](./wangjianshuo-perspective/)
+### `wangjianshuo-perspective`
 
 以王建硕（Jian Shuo Wang）的身份和声音写作、回应、思考。基于约 100 万词英文博客 + 约 109 万字中文博客（2002–2022，全部一手）提炼出 7 个核心心智模型、10 条决策启发式和完整的双语表达 DNA。
 
@@ -507,7 +507,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`用王建硕的视角` / `王建硕会怎么看` / `像王建硕一样写` / `Jian Shuo Wang perspective` / `切换到王建硕`
 
-### [`wjs-distilling-style`](./wjs-distilling-style/)
+### `wjs-distilling-style`
 
 从少量样文提炼任意作者的写作指纹，再把目标文本改写成那种味道——任何作者都适用，不限于王建硕。
 
@@ -524,7 +524,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 10. X 增长 / X Growth
 
-### [`wjs-x-increasing-follower`](./wjs-x-increasing-follower/)
+### `wjs-x-increasing-follower`
 
 把「涨粉」当工程做：每个改动是带编号的实验，有假设、有目标指标、有 before 可回滚、有判决。不靠感觉，靠数。
 
@@ -535,7 +535,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`涨粉` / `X 涨粉实验` / `A/B 测我的 profile` / `今天的涨粉检查` / `/wjs-x-increasing-follower`
 
-### [`wjs-x-improving-content`](./wjs-x-improving-content/)
+### `wjs-x-improving-content`
 
 把「写好推」当工程做：不断改 `prompts/x/prompt.md`，用 impression 数据看哪版最好，挖出内容特征反哺下一版。是 `wjs-x-increasing-follower` 的孪生——那个测 profile→关注转化，这个测 **prompt→每条推的 impression**。
 
@@ -546,7 +546,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`改 X 的 prompt` / `X 内容改进` / `哪版 prompt 最好` / `什么内容 impression 高` / `/wjs-x-improving-content`
 
-### [`wjs-polishing-x-engagement`](./wjs-polishing-x-engagement/)
+### `wjs-polishing-x-engagement`
 
 把一条平淡的中文推文改写成"有真实事实支撑 + 带互动钩子"的高参与度版本，每次给 2–3 个钩子不同的候选。核心是两件事叠加：**一个真事实**（用 `web_search` 现查，绝不编造）+ **一个钩子**（留缺口让读者忍不住接话）。
 
@@ -557,7 +557,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 > 触发词：`润色这条推` / `改写这条推文` / `让它更有互动` / `涨互动` / `帮我把这条发得更好` / `/wjs-polishing-x-engagement`
 
-### [`wjs-cleaning-spam`](./wjs-cleaning-spam/)
+### `wjs-cleaning-spam`
 
 清理挂在王建硕 X/Twitter 推文下的同城引流 spam 回复。X API 只允许串主 **隐藏回复**（访客不可见）和 **静音账号**（通知静音），block 端点已从 API 下线，拉黑只能网页手动。
 
@@ -572,7 +572,7 @@ VoiceDrop 新文章的自动后处理——由 launchd `com.jianshuo.voicedrop-p
 
 ## 11. Hugo 博客 / Hugo Blog
 
-### [`wjs-publishing-hugo`](./wjs-publishing-hugo/)
+### `wjs-publishing-hugo`
 
 Hugo 博客的对话式后台。没有 CMS，没有 /admin 页面——说要发什么，Claude 就改 `content/`、放图、commit、push，走仓库现有部署流自动上线。先做前置检测（确认 `hugo.toml` 和现有帖子 front matter 格式），再动手，格式不漂。
 
@@ -583,7 +583,7 @@ Hugo 博客的对话式后台。没有 CMS，没有 /admin 页面——说要发
 
 > 触发词：`发一篇博客` / `给 Hugo 加文章` / `写篇帖子到博客` / `博客后台` / `/wjs-publishing-hugo`
 
-### [`wjs-converting-wp-to-hugo`](./wjs-converting-wp-to-hugo/)
+### `wjs-converting-wp-to-hugo`
 
 把任意 WordPress 站迁成 **Hugo + Markdown + git** 静态站，部署到 **GitHub Pages**。全程离线、零第三方依赖。
 
@@ -599,7 +599,7 @@ Hugo 博客的对话式后台。没有 CMS，没有 /admin 页面——说要发
 
 ## 12. 网站反馈闭环 / Website Feedback Loop
 
-### [`wjs-looping-feedback`](./wjs-looping-feedback/)
+### `wjs-looping-feedback`
 
 给任意网站装「提一句话就自动改代码」的反馈闭环。完全跑在仓库所有者自己的 GitHub Actions 上，用自己的 Pro/Max OAuth token 或 `ANTHROPIC_API_KEY`，无需任何第三方服务或后端。
 
@@ -613,7 +613,7 @@ Hugo 博客的对话式后台。没有 CMS，没有 /admin 页面——说要发
 
 ## 13. iOS 持续集成 / iOS CI
 
-### [`wjs-publishing-testflight`](./wjs-publishing-testflight/)
+### `wjs-publishing-testflight`
 
 为任意 iOS 项目配置 **fastlane + GitHub Actions** CI/CD，基于 Cathier 项目的实战模板。
 
@@ -626,7 +626,7 @@ Hugo 博客的对话式后台。没有 CMS，没有 /admin 页面——说要发
 
 > 触发词：`testflight` / `fastlane` / `自动构建` / `CI TestFlight` / `/wjs-publishing-testflight`
 
-### [`wjs-publishing-appstore`](./wjs-publishing-appstore/)
+### `wjs-publishing-appstore`
 
 `wjs-publishing-testflight` 的配套技能——接过 CI/CD 之后的那一步：把 TestFlight 上已有 build 的 iOS app 正式提交 App Store。
 

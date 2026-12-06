@@ -14,7 +14,7 @@ Every value below is a *starting point* to be justified against a measured
 bottleneck, not a blind "ultimate tuning" blob. Tune one axis at a time and
 re-measure. For SECURITY sysctl (rp_filter, tcp_syncookies, kptr_restrict,
 ICMP/redirect hardening) see the `linux-server-hardening` skill at
-[`../../../07-security-and-hardening/linux-server-hardening/references/sysctl-reference.md`](../../../07-security-and-hardening/linux-server-hardening/references/sysctl-reference.md);
+`../../../07-security-and-hardening/linux-server-hardening/references/sysctl-reference.md`;
 keep the two sets in separate drop-in files.
 
 ## Table of contents

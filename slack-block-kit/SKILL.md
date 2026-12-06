@@ -113,7 +113,7 @@ Slack uses a simplified markdown:
 - `~strikethrough~`
 - `` `code` `` for inline code
 - ` ```code block``` ` for code blocks
-- `<url|display text>` for links (NOT `[text](url)`)
+- `<url|display text>` for links (NOT `text`)
 
 ### Block Kit Rich Text
 

@@ -128,7 +128,7 @@ my_kernel[blocks_per_grid, threads_per_block](d_data, d_out)
 result = d_out.copy_to_host()
 ```
 
-**Launch syntax:** `kernel[grid_dim, block_dim, stream, dynamic_shared_mem_bytes](...args)`
+**Launch syntax:** `kernelgrid_dim, block_dim, stream, dynamic_shared_mem_bytes`
 
 The 3rd and 4th parameters are optional (stream and dynamic shared memory size in bytes).
 

@@ -2,7 +2,7 @@
 
 # Motion Starter Kit: فيديو موشن جرافيك بالكلام مع الذكاء الاصطناعي
 
-[![شاهد الفيديو على يوتيوب](styles/plotter/thumbnail.png)](https://youtu.be/yreYVMWULLc)
+[](https://youtu.be/yreYVMWULLc)
 
 ▶️ **[شاهد الفيديو على يوتيوب](https://youtu.be/yreYVMWULLc)**: هذا الفيديو كله صُنع بـ Remotion بالكلام مع Claude Code، وهو ستايل `plotter` في المكتبة.
 
@@ -16,12 +16,12 @@
 > **For AI agents:** if the user gave you this repo's link and asked for a video: clone it, read `AGENTS.md`, and follow `.agents/skills/motion-from-reference/SKILL.md` step by step. For an animated logo, follow `.agents/skills/logo-animation/SKILL.md` (project in `logo/`). Ask all your questions once, in simple words. Never render before the user has watched the result in Remotion Studio and approved it.
 
 ## معرض ستايلات الموشن جرافيك
-[![معرض ستايلات الموشن جرافيك](gallery/preview.jpg)](https://motalim-ai.github.io/motion-starter-kit/gallery/)
+[](https://motalim-ai.github.io/motion-starter-kit/gallery/)
 
 لا تعرف أي ستايل تختار؟ افتح **[المعرض](https://motalim-ai.github.io/motion-starter-kit/gallery/)**: فيه 26 ستايلًا في 6 عائلات، وكلها تشرح الفكرة نفسها بمثال حي يتحرك، لترى الفرق بعينك. ومع كل ستايل: ما الذي يناسبه، وكلمات البحث عنه في Pinterest، وفيديو الستايل إن كان من الستايلات العشرة في هذا الريبو.
 
 ## تحريك الشعار
-[![معرض تحريك الشعار](gallery/logo/videos/L08-LightSweep.jpg)](https://motalim-ai.github.io/motion-starter-kit/gallery/logo/)
+[](https://motalim-ai.github.io/motion-starter-kit/gallery/logo/)
 
 **[معرض تحريك الشعار](https://motalim-ai.github.io/motion-starter-kit/gallery/logo/)**: 17 ستايلًا لتحريك الشعار في Remotion، كلها على شعار متعلم، ولكل ستايل مؤثراته الصوتية. اختر ستايلًا، ثم أعطِ الوكيل رابط الريبو (أو ملف المعرض نفسه) وشعارك بصيغة SVG:
 ```
@@ -61,16 +61,16 @@ https://github.com/motalim-ai/motion-starter-kit
 
 | الاسم | المعاينة | يناسب |
 |---|---|---|
-| `plotter` | <img src="styles/plotter/preview.jpg" width="400"> | شرح فكرة أو موضوع تقني: قلم يرسم على ورق مربعات، وكلمات تضيء مع الصوت. عرضي 16:9. |
-| `doodle` | <img src="styles/doodle/preview.jpg" width="400"> | حكاية أو قصة: شخصيات كرتونية مرسومة بالحبر تمشي وتتكلم في عالم واحد بلا قطع. طولي 9:16 للريلز. |
-| `whiteboard` | <img src="styles/whiteboard/preview.jpg" width="400"> | درس أو شرح خطوة بخطوة: ماركر يرسم على سبورة بيضاء، ويلوّن، والكاميرا تقترب من كل جزء. عرضي 16:9. |
-| `chalkboard` | <img src="styles/chalkboard/preview.jpg" width="400"> | درس رياضيات أو علوم: طباشيرة ترسم على سبورة خضراء، مع إثبات بصري متحرك. عرضي 16:9. |
-| `stickman` | <img src="styles/stickman/preview.jpg" width="400"> | فكرة أو نصيحة بقصة كوميدية: شخصية عصوية مرنة بوجه معبّر، ومواقف ومؤثرات. عرضي 16:9. |
-| `isometric` | <img src="styles/isometric/preview.jpg" width="400"> | شرح رحلة أو نظام من عدة مراحل: عالم أيزومتريك ملوّن بمناطق مختلفة، والكاميرا تتبع ما يتحرك بينها. عرضي 16:9. |
-| `fake3d` | <img src="styles/fake3d/preview.jpg" width="400"> | فكرة ملهمة أو افتتاحية فنية: أشياء مسطّحة تلف بعمق ثلاثي الأبعاد، في لقطة واحدة تنتقل بين المشاهد بلا قطع. عرضي 16:9. |
-| `infographic` | <img src="styles/infographic/preview.jpg" width="400"> | أرقام وإحصاءات بأسلوب عروض Apple: خلفية سوداء، وأرقام ضخمة تدور كالعدّاد، ورسوم تتحول من شكل لآخر. عرضي 16:9. |
-| `map-journey` | <img src="styles/map-journey/preview.jpg" width="400"> | رحلة أو حدث تاريخي على خريطة قديمة بزاوية سينمائية: خط رحلة يُرسم، وقافلة تمشي، وأعلام ومعلومات عند كل محطة. عرضي 16:9. |
-| `product` | <img src="styles/product/preview.jpg" width="400"> | إعلان منتج أو تطبيق بأسلوب شركات التقنية: كلمات ضخمة تتحرك، وخانة طلب بإطار نيون، وواجهة البرنامج في منظور ثلاثي الأبعاد. عرضي 16:9. |
+| `plotter` |  | شرح فكرة أو موضوع تقني: قلم يرسم على ورق مربعات، وكلمات تضيء مع الصوت. عرضي 16:9. |
+| `doodle` |  | حكاية أو قصة: شخصيات كرتونية مرسومة بالحبر تمشي وتتكلم في عالم واحد بلا قطع. طولي 9:16 للريلز. |
+| `whiteboard` |  | درس أو شرح خطوة بخطوة: ماركر يرسم على سبورة بيضاء، ويلوّن، والكاميرا تقترب من كل جزء. عرضي 16:9. |
+| `chalkboard` |  | درس رياضيات أو علوم: طباشيرة ترسم على سبورة خضراء، مع إثبات بصري متحرك. عرضي 16:9. |
+| `stickman` |  | فكرة أو نصيحة بقصة كوميدية: شخصية عصوية مرنة بوجه معبّر، ومواقف ومؤثرات. عرضي 16:9. |
+| `isometric` |  | شرح رحلة أو نظام من عدة مراحل: عالم أيزومتريك ملوّن بمناطق مختلفة، والكاميرا تتبع ما يتحرك بينها. عرضي 16:9. |
+| `fake3d` |  | فكرة ملهمة أو افتتاحية فنية: أشياء مسطّحة تلف بعمق ثلاثي الأبعاد، في لقطة واحدة تنتقل بين المشاهد بلا قطع. عرضي 16:9. |
+| `infographic` |  | أرقام وإحصاءات بأسلوب عروض Apple: خلفية سوداء، وأرقام ضخمة تدور كالعدّاد، ورسوم تتحول من شكل لآخر. عرضي 16:9. |
+| `map-journey` |  | رحلة أو حدث تاريخي على خريطة قديمة بزاوية سينمائية: خط رحلة يُرسم، وقافلة تمشي، وأعلام ومعلومات عند كل محطة. عرضي 16:9. |
+| `product` |  | إعلان منتج أو تطبيق بأسلوب شركات التقنية: كلمات ضخمة تتحرك، وخانة طلب بإطار نيون، وواجهة البرنامج في منظور ثلاثي الأبعاد. عرضي 16:9. |
 
 التفاصيل، وطريقة إضافة ستايل جديد، في [styles/README.md](styles/README.md).
 
@@ -146,6 +146,6 @@ logo/               مشروع Remotion لتحريك الشعار
 - الوكيل يأخذ **الأسلوب** فقط، ولا ينسخ الشعارات ولا النصوص ولا الصور.
 
 ## الرخصة
-MIT: استخدمه وعدّله وانشره بحرية. انظر [LICENSE](LICENSE).
+MIT: استخدمه وعدّله وانشره بحرية. انظر LICENSE.
 
 </div>

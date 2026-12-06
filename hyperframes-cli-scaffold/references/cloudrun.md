@@ -36,7 +36,7 @@ npx hyperframes cloudrun render ./template \
   --wait
 ```
 
-Use exactly one of `--variables` and `--variables-file`. Read [Variables](../../hyperframes/references/format.md#variables) for the composition-side contract.
+Use exactly one of `--variables` and `--variables-file`. Read Variables for the composition-side contract.
 
 ## JSONL batches
 

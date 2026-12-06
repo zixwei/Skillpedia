@@ -1104,7 +1104,7 @@ support for AI citation, not a Google rich result:
   JSON-LD is acceptable when present in the rendered DOM, consistent with
   visible content, and validated.
 - Generate sitemap.xml manually or with a build script
-- Use `<link rel="canonical" href="...">` to prevent duplicate content
+- Use `` to prevent duplicate content
 - Place CSS in `<head>` (inline critical CSS for fast TTFB)
 
 ---

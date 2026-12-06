@@ -18,7 +18,7 @@ flow-transported-noise arm tests a temporal constraint. Shared seeds alone are
 not evidence of temporal consistency, and flow-transported noise is not a
 trained video diffusion model.
 
-[`scripts/video_structure_probe.py`](../scripts/video_structure_probe.py)
+`scripts/video_structure_probe.py`
 provides research-only native-pixel diagnostics:
 
 - Bidirectional edge distances, with missing edges reported explicitly.

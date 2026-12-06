@@ -112,10 +112,10 @@ Before delivering, look at the real output: frames for craft, the contact sheet 
 
 ## Reference
 
-[A 25 s launch film for Subclip](examples/huashu-motion-reference.mp4) made by following this skill: real homepage capture and logo from `inspect_public_website`, three HyperFrames scenes (hook, stop and peak, landing), six real template previews cut on the beat, a CC0 loop and seven hits. No AI model, 0 credits. The same film at one frame per second: [contact sheet](examples/huashu-motion-contact-sheet.jpg). Test notes are in [source and verification](references/source-and-verification.md).
+A 25 s launch film for Subclip made by following this skill: real homepage capture and logo from `inspect_public_website`, three HyperFrames scenes (hook, stop and peak, landing), six real template previews cut on the beat, a CC0 loop and seven hits. No AI model, 0 credits. The same film at one frame per second: contact sheet. Test notes are in [source and verification](references/source-and-verification.md).
 
 ## Credits
 
-Huashu motion is the director method for launch films. It differs from [huashu-art-motion](../huashu-art-motion/SKILL.md) (same author, living paintings and art history) and from [product-launch-motion](../product-launch-motion/SKILL.md) (a library of 68 launch scene types): this skill is about choosing and shaping one film, not about a catalogue of scenes or an art style.
+Huashu motion is the director method for launch films. It differs from huashu-art-motion (same author, living paintings and art history) and from [product-launch-motion](../product-launch-motion/SKILL.md) (a library of 68 launch scene types): this skill is about choosing and shaping one film, not about a catalogue of scenes or an art style.
 
 Adapted for Subclip from https://github.com/alchaincyf/huashu-motion by alchaincyf (Huashu), MIT.

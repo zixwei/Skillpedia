@@ -81,7 +81,7 @@ Common fixes:
 
 Use [`references/report-template.md`](references/report-template.md). Keep it under one screen per section.
 End with 5–10 episode ideas, each tied to the outlier it builds on (for example "builds on #2, 2.9M").
-A full worked example is [`examples/sample-report.md`](examples/sample-report.md).
+A full worked example is `examples/sample-report.md`.
 
 ## Rules
 

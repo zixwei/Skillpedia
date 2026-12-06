@@ -32,7 +32,6 @@ Capsule Cinema is a short-video production system that runs inside coding agents
   <a href="#community">Community</a>
 </p>
 
-<img src="docs/assets/readme-hero-en.svg" width="100%" alt="Capsule Cinema turns a proven short-video workflow into a reusable recipe">
 
 </div>
 
@@ -242,7 +241,6 @@ A one-off prompt can produce a video, but it rarely gives the next episode a dep
 | Leave successful decisions in chat history | Write stable lessons back to the recipe after validation |
 | Keep the workflow on one machine | Pack the recipe and install it in another machine or team environment |
 
-<img src="docs/assets/readme-workflow-en.svg" width="100%" alt="Capsule Cinema production loop from brief to validated learning">
 
 A video recipe stores the reusable production method and can be packed for another machine. A recipe typically contains:
 
@@ -414,7 +412,6 @@ If a tool is unavailable, the runtime explains the available alternatives. It pa
 | WeChat group | Production experience and sharing your own video recipes |
 
 <p align="center">
-  <img src="docs/assets/wechat-group.jpg" alt="QR code for the capsule-cinema WeChat group" width="320">
   <br>
   <sub>Scan with WeChat to join the capsule-cinema community group</sub>
 </p>

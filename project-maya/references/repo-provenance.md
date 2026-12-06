@@ -9,7 +9,7 @@
 - `CMakeLists.txt` still declares project0.1.27 and contains historical architecture
   comments. Preserve the full SHA and active branch/guard, not an inferred version
   or compatibility guarantee from a comment.
-- The [bounded source inventory](source-identity.json) records retained evidence
+- The bounded source inventory records retained evidence
   paths and SHA-256. A mined file does not imply every line/kernel was analyzed.
 
 This refresh replaces the earlier read-only1.1.30 research snapshot, not an
@@ -41,7 +41,7 @@ folder and do not become dependencies of the installed skill.
 The repository-license resolver actually ran for the exact source revision but
 GitHub CLI was not authenticated: its result is `NO_LICENSE`, status unavailable.
 Every root/sub-skill uses that same value. It is a warning, not a legal finding.
-The independently inspected root [MIT notice](../LICENSE) preserves both Maya and
+The independently inspected root MIT notice preserves both Maya and
 Strata contributors. [Asset/third-party boundaries](license-boundaries.md) remain
 separate. No model payload, codebook, UI/font or vendored engine is bundled.
 

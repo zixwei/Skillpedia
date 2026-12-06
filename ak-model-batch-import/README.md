@@ -18,4 +18,4 @@
 
 ## 许可与来源
 
-本包有权许可的通用软件/指令采用 [Apache-2.0](LICENSE)，允许商用；角色资产及第三方材料另论。作者 [@Douglath](https://space.bilibili.com/15438401)。详见 [许可范围](LICENSING.md)、[NOTICE](NOTICE) 与 [中英署名模板](CREDITS.md)。独立输出工具 credit 为自愿。
+本包有权许可的通用软件/指令采用 Apache-2.0，允许商用；角色资产及第三方材料另论。作者 [@Douglath](https://space.bilibili.com/15438401)。详见 [许可范围](LICENSING.md)、NOTICE 与 [中英署名模板](CREDITS.md)。独立输出工具 credit 为自愿。

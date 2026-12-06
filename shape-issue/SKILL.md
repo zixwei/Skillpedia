@@ -5,13 +5,13 @@ description: Turn an InferRSI Issue into an accepted direction and bounded work.
 
 # Shape an InferRSI Issue
 
-Read the [collaboration guide](../../../docs/agent-collaboration.md#identity-and-authority),
-including [where agents may act](../../../docs/agent-collaboration.md#where-agents-may-act)
-and the [working rules](../../../docs/agent-collaboration.md#working-rules).
+Read the collaboration guide,
+including where agents may act
+and the working rules.
 
 ## Check authority
 
-1. Run the [stop check](../../../docs/agent-collaboration.md#human-stop) on the
+1. Run the stop check on the
    Issue, governing and delegating Issues, and their real ancestors. On a
    stop or an unverifiable chain, report the state to the invoking operator
    and exit with zero GitHub writes.
@@ -38,7 +38,7 @@ and the [working rules](../../../docs/agent-collaboration.md#working-rules).
    accepted decision link, completion condition and the evidence needed for
    acceptance. Record any real source prerequisite separately from completion.
    For open tasks, acceptance Issues, trackers and RFCs, use the five
-   [progress words and their evidence](../../../docs/agent-collaboration.md#issue-progress-and-decisions)
+   progress words and their evidence
    in the three-line block. Select the Issue kind by purpose and areas by
    responsibility. A missing owner decision stays visible in the block.
 3. Immediately before rewriting, changing a status label, creating a child, or
@@ -59,7 +59,7 @@ condition expressed as a merged deliverable or a named check.
 Attach it as a native sub-issue with exactly one parent. Before attaching,
 check the child's stop chain as well as the parent's. Keep the child list and
 shared acceptance evidence in the parent. Prevent dependency cycles and use
-the [parent rule](../../../docs/agent-collaboration.md#working-rules) for any
+the parent rule for any
 real ordering constraints.
 
 Keep the child number as soon as creation returns. If creation has an uncertain
@@ -76,5 +76,5 @@ with the known child number.
 
 Hand bounded work to [claim-work](../claim-work/SKILL.md). The deciding agent
 retains integration responsibility. Use the guide's
-[closure authorization](../../../docs/agent-collaboration.md#closure-authorization)
+closure authorization
 when assessing the Issue's eventual completion.

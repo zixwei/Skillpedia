@@ -1,6 +1,6 @@
 # 第三方通知 / Third-party notices
 
-本包随附 Three.js 0.180.0，包括 `assets/dependencies/three/` 和 `assets/playground/vendor/exporters/GLTFExporter.js`，按原 MIT 许可提供；本项目 Apache 不替换该许可。来源：https://github.com/mrdoob/three.js/tree/r180 。原通知与源码保留，原 LICENSE 位于 [assets/dependencies/three/LICENSE](assets/dependencies/three/LICENSE)。内嵌/复制依赖仍保留适用通知。
+本包随附 Three.js 0.180.0，包括 `assets/dependencies/three/` 和 `assets/playground/vendor/exporters/GLTFExporter.js`，按原 MIT 许可提供；本项目 Apache 不替换该许可。来源：https://github.com/mrdoob/three.js/tree/r180 。原通知与源码保留，原 LICENSE 位于 assets/dependencies/three/LICENSE。内嵌/复制依赖仍保留适用通知。
 
 This package includes Three.js 0.180.0 under its MIT license, including the vendored GLTFExporter. Existing source notices remain in place. The full original license follows.
 

@@ -167,8 +167,8 @@ Use when `exam-cram` routes the current phase to teaching, or the student asks t
 
 Load before student-visible output:
 
-- `中文` → [`../../locales/zh/skills/exam-tutor.md`](../../locales/zh/skills/exam-tutor.md)
-- `English` → [`../../locales/en/skills/exam-tutor.md`](../../locales/en/skills/exam-tutor.md)
+- `中文` → `../../locales/zh/skills/exam-tutor.md`
+- `English` → `../../locales/en/skills/exam-tutor.md`
 - `双语` → compose both blockwise, zh then `> EN:`, under [`docs/language-policy.md`](../docs/language-policy.md)
 
 Display aliases are normalized to `zh`, `en`, or `bilingual`; unset language defaults to English unless the opening is Chinese.

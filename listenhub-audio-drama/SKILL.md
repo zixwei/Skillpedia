@@ -50,7 +50,7 @@ export LISTENHUB_API_KEY="lh_sk_your_key_here"
 
 ## Step 1: Choose Style & Initialize Project
 
-Pick one of the 7 built-in presets in `assets/styles.json` (default `copperplate`; see [references/styles.md](./references/styles.md)):
+Pick one of the 7 built-in presets in `assets/styles.json` (default `copperplate`; see references/styles.md):
 `copperplate` | `ink-shadow` | `papercut` | `storybook-cel` | `noir-manga` | `woodcut` | `oil-storybook`.
 
 ```bash
@@ -69,7 +69,7 @@ python3 scripts/script_builder.py fill source.txt my-drama/prompts/part1.tpl.txt
 python3 scripts/script_builder.py check source.txt my-drama/prompts/part1.txt
 ```
 
-If using **Route 1 (SeedAudio 1.5)**, export and lint before calling the API (enforces 1400-char limit, timeline continuity, and 6–8 Chinese chars / 3s pacing; see [references/seedaudio-prompting.md](./references/seedaudio-prompting.md)):
+If using **Route 1 (SeedAudio 1.5)**, export and lint before calling the API (enforces 1400-char limit, timeline continuity, and 6–8 Chinese chars / 3s pacing; see references/seedaudio-prompting.md):
 
 ```bash
 python3 scripts/script_builder.py to-seedaudio my-drama/prompts/part1.txt -o my-drama/prompts/seedaudio-part1.txt
@@ -105,7 +105,7 @@ python3 scripts/align_audio.py \
   --report my-drama/timing-report.md
 ```
 
-If a voice task fails with `retryableOutput: true`, recover it free via `scripts/listenhub_voice.py retry <taskId> --out ...`. See [references/listenhub-api.md](./references/listenhub-api.md) for `reference_video`, 30-language `dubbing`, `separate`, and error codes `33001`–`33026`.
+If a voice task fails with `retryableOutput: true`, recover it free via `scripts/listenhub_voice.py retry <taskId> --out ...`. See references/listenhub-api.md for `reference_video`, 30-language `dubbing`, `separate`, and error codes `33001`–`33026`.
 
 ### Route 2 — Host Built-In TTS & Music (No ListenHub API Key Required)
 
@@ -157,7 +157,7 @@ Prefer declarative scenes in `my-drama/drama.json` over hand-writing `stage/scen
 - `inserts`: `{ "start": 4.0, "end": 9.0, "src": "...", "mode": "card"|"fullscreen" }`
 - `flashes`: `[{"at": 12.4, "duration": 0.25, "color": "#d94b38", "peakOpacity": 0.55}]`
 
-Copy `examples/starter-ink-shadow/drama.json` as your starting point. Only write custom `window.CUSTOM_SCENES[sceneId]` JS (see [references/stage-and-effects.md](./references/stage-and-effects.md)) when you need bespoke geometric diagrams or split-screen effects beyond the declarative primitives.
+Copy `examples/starter-ink-shadow/drama.json` as your starting point. Only write custom `window.CUSTOM_SCENES[sceneId]` JS (see references/stage-and-effects.md) when you need bespoke geometric diagrams or split-screen effects beyond the declarative primitives.
 
 ## Step 6: Stage & Audit Placement (Before Preview or Render)
 
@@ -180,7 +180,7 @@ Then run the audit and actually look at what it renders:
 python3 scripts/stage_audit.py audit --project my-drama
 ```
 
-It fails on oversized actors, off-frame placement, missing ground contact, insert cards covering the actor they support, figures standing inside each other, and a shared plate used at two different scales — and writes gridded contact sheets to `my-drama/review/audit/sheet_*.png` for the proportion judgement no check can make. Read [references/staging.md](./references/staging.md) before placing actors in a new kind of set; it lists the four traps and the landmarks worth measuring.
+It fails on oversized actors, off-frame placement, missing ground contact, insert cards covering the actor they support, figures standing inside each other, and a shared plate used at two different scales — and writes gridded contact sheets to `my-drama/review/audit/sheet_*.png` for the proportion judgement no check can make. Read references/staging.md before placing actors in a new kind of set; it lists the four traps and the landmarks worth measuring.
 
 ## Step 7: Preview Live in the Browser (Do This Before Rendering)
 
@@ -231,9 +231,9 @@ Verify the final MP4 with `ffprobe` (both H.264 video and AAC audio streams pres
 ## Bundled Resources
 
 - `examples/starter-ink-shadow/` — Complete 30-second declarative golden template (script, `prep.json`, `drama.json`).
-- [references/staging.md](./references/staging.md) — Scale, ground contact and the compositing traps that pass every automated guard but look wrong on screen.
-- [references/listenhub-api.md](./references/listenhub-api.md) — ListenHub SeedAudio 1.5, Cloud ASR, and Seedream 5.5 OpenAPI reference & error codes.
-- [references/seedaudio-prompting.md](./references/seedaudio-prompting.md) — High-craft SeedAudio 1.5 timeline prompt rules.
-- [references/art-and-assets.md](./references/art-and-assets.md) — Layered still design, character sheets, and cutout/puppet prep.
-- [references/stage-and-effects.md](./references/stage-and-effects.md) — Declarative `drama.json` schema + optional `CUSTOM_SCENES` cookbook.
-- [references/styles.md](./references/styles.md) — Seven built-in visual theater presets.
+- references/staging.md — Scale, ground contact and the compositing traps that pass every automated guard but look wrong on screen.
+- references/listenhub-api.md — ListenHub SeedAudio 1.5, Cloud ASR, and Seedream 5.5 OpenAPI reference & error codes.
+- references/seedaudio-prompting.md — High-craft SeedAudio 1.5 timeline prompt rules.
+- references/art-and-assets.md — Layered still design, character sheets, and cutout/puppet prep.
+- references/stage-and-effects.md — Declarative `drama.json` schema + optional `CUSTOM_SCENES` cookbook.
+- references/styles.md — Seven built-in visual theater presets.

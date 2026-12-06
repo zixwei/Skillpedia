@@ -6,7 +6,7 @@
 
 - 打开 [index.html](index.html)：空格切换，← → 换场景，H 隐藏界面，F 全屏。
 - 直接打开某个场景：`index.html#dimmer`、`#horizon`、`#garden`、`#neon`、`#lamp`。
-- 预览片段在 [clips/](clips/)。仓库根目录运行 `npm run record:light-scenes` 可录制完整的 2880×1800 视频。
+- 预览片段在 clips/。仓库根目录运行 `npm run record:light-scenes` 可录制完整的 2880×1800 视频。
 
 ## 灵感来源
 

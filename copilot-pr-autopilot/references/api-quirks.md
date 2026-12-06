@@ -189,7 +189,7 @@ Additional trap: `gh api graphql` can exit 0 for an HTTP 200 whose
 JSON body carries a top-level `errors` array. Treat that as a failed
 call too.
 
-The shared helpers in [scripts/_lib.ps1](../scripts/_lib.ps1)
+The shared helpers in scripts/_lib.ps1
 (`Invoke-Gh` and `Invoke-GhGraphQL`) run `gh` via `& gh @args`
 with stderr redirected to a temp file (`2>$errFile`), then read
 `$LASTEXITCODE` and return `{ExitCode, Stdout, Stderr}`.

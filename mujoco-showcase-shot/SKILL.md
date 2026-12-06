@@ -58,7 +58,7 @@ turntable showcase video (`.mp4`)** for a MuJoCo MJCF asset (`model.xml`) using
 ## Command-Line Usage
 
 Resolve `SKILL_DIR` to the directory containing this `SKILL.md` file. Bundled
-[`scripts/render_showcase_shot.py`](scripts/render_showcase_shot.py) includes a
+`scripts/render_showcase_shot.py` includes a
 PEP 723 `# /// script` header (`mujoco`, `av`, `numpy`, `Pillow`, `absl-py`), so
 `uv run` automatically resolves and caches an isolated environment on first use
 (ensure `ffmpeg` is also installed when passing `--before_xml`). Always write

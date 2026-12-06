@@ -126,17 +126,17 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/scripts/audit_sc
 
 ## Related Agents
 
-- [cs-compliance-officer](cs-compliance-officer.md) — Multi-framework orchestrator (routes here for ISO 13485 audit)
-- [cs-fda-qsr-auditor](cs-fda-qsr-auditor.md) — FDA QSR auditor (substantially harmonized post-Feb 2026)
-- [cs-aims-iso42001](cs-aims-iso42001.md) — ISO 42001 AIMS (for AI-enabled medical devices, layer on top of 13485)
-- [cs-cpo-advisor](../../c-level-agents/agents/cs-cpo-advisor.md) — Executive product strategy
-- [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — Medical-device orchestrator (routes here for audit work)
+- cs-compliance-officer — Multi-framework orchestrator (routes here for ISO 13485 audit)
+- cs-fda-qsr-auditor — FDA QSR auditor (substantially harmonized post-Feb 2026)
+- cs-aims-iso42001 — ISO 42001 AIMS (for AI-enabled medical devices, layer on top of 13485)
+- cs-cpo-advisor — Executive product strategy
+- cs-quality-regulatory — Medical-device orchestrator (routes here for audit work)
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/SKILL.md)
-- Playbook: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/references/iso13485_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/references/iso13485_audit_playbook.md)
-- Sibling command: [`/compliance-os:iso13485-audit-prep`](../skills/iso13485-audit-prep/SKILL.md)
+- Skill: ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/SKILL.md
+- Playbook: ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/qms-audit-expert/references/iso13485_audit_playbook.md
+- Sibling command: `/compliance-os:iso13485-audit-prep`
 
 ---
 

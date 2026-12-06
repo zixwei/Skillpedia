@@ -34,7 +34,7 @@ costs 30 minutes.
 - A verdict for this target already exists and nothing material
   changed — act on that verdict instead.
 - A bridge is already built — use
-  [bridge-verification](../../skills/bridge-verification/SKILL.md) to test it.
+  bridge-verification to test it.
 - The task is operating a live lane (rotation, monitoring, repair),
   not classifying a target.
 
@@ -101,13 +101,13 @@ incomplete; an incomplete verdict is PARK, not more recon.
 - Re-trying a class listed in the shared dead-end dataset under
   unchanged conditions.
 - Full dataset and query rules: [dead-ends.md](references/dead-ends.md)
-  and [../../data/dead-ends.jsonl](../../data/dead-ends.jsonl).
+  and ../../data/dead-ends.jsonl.
 
 ## Verification gate
 
 - Triage verifies classification, not a bridge. No bridge built
   from a GO verdict may be called done until it passes
-  [bridge-verification](../../skills/bridge-verification/SKILL.md) — tool
+  bridge-verification — tool
   PASS plus its release checklist.
 - IF verification later contradicts the auth hypothesis, THEN the
   verdict reverts to PARK and triage is re-run on the new evidence.

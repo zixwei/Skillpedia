@@ -87,5 +87,5 @@ AUDIT_REPO --workspace "<项目路径>" --scope all
 - [references/governance-guide.md](references/governance-guide.md)：包含常驻文档分层保鲜、快慢测试分层控频、Worktree 热缓存复用与项目内静态检查落地。
 - [references/branch-board.md](references/branch-board.md)：生成分支看板时阅读，含字段说明、建议的判断依据、提醒的说法，以及界面和 Markdown 两种版式。
 - [references/dev-profile.md](references/dev-profile.md)：建立或校准 `AGENTS.md` 中 `oil-dev` 开发约定时阅读，含格式、各 Skill 的用法与生成步骤。
-- [scripts/audit_repo.py](scripts/audit_repo.py)：零第三方依赖、零生硬语义正则的文档死链与新鲜度、Git 演进温差、大文件、CI 命令、Worktree 合入状态与分支看板采集脚本。
-- [tests/test_audit_repo.py](tests/test_audit_repo.py)：`audit_repo.py` 的回归测试，仅在修改脚本时运行。
+- scripts/audit_repo.py：零第三方依赖、零生硬语义正则的文档死链与新鲜度、Git 演进温差、大文件、CI 命令、Worktree 合入状态与分支看板采集脚本。
+- tests/test_audit_repo.py：`audit_repo.py` 的回归测试，仅在修改脚本时运行。

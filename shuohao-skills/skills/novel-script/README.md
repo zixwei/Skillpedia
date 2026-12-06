@@ -15,7 +15,6 @@
 
 产出 `script.json` + Markdown + 一个双击就能开的 `script-report.html`：
 
-![script-report.html](assets/report.webp)
 
 ## 质量门：10 道，全是代码
 

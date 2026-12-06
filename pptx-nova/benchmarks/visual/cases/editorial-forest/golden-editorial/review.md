@@ -32,7 +32,7 @@ imagery remains an editable placeholder shell, without a bundled image or image-
 All **54 accepted canonical pages were individually viewed**. Contact sheets were used for rhythm
 only. Stamp, coloured labels, numeral suffixes, chart values and table/footer boundaries were also
 enlarged from the same PNGs. Current-source patches match all five accepted corpora. The final golden
-and committed [showcase PPTX](../../../../../assets/examples/deckkits/editorial-forest/deck.pptx) have
+and committed showcase PPTX have
 SHA-256 `790d22853566aa99df95120190615c373aaf0cb687c08d43c571f68cf218cb47`.
 
 | Golden page | Individual canonical and PowerPoint PDF observation                      |

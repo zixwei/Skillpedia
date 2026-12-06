@@ -86,7 +86,7 @@ The aesthetic borrows from editorial print, technical white papers,
 and old typewritten correspondence — the goal is *good content on
 good paper*, not *modern app UI*.
 
-> **Design system source of truth:** [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md).
+> **Design system source of truth:** `design-systems/kami/DESIGN.md`.
 > Read it before shipping. Tokens, type rules, the "ten invariants",
 > and forbidden colors all live there.
 
@@ -160,7 +160,7 @@ chain handles it. Do **not** chain all three families inside one
 ### 3. Write `index.html`
 
 Output a single file with all CSS inline. Mirror the structure of
-[`example.html`](./example.html) and use only the tokens from
+`example.html` and use only the tokens from
 `design-systems/kami/DESIGN.md`. Do **not** invent new colors,
 weights, or font families.
 
@@ -226,7 +226,7 @@ design-templates/kami-landing/
 
 ## See also
 
-- [`design-systems/kami/DESIGN.md`](../../design-systems/kami/DESIGN.md) — the full token spec.
+- `design-systems/kami/DESIGN.md` — the full token spec.
 - [`design-templates/kami-deck/`](../kami-deck/) — sister skill that produces a
   slide deck in the same kami language.
 - Upstream: [`tw93/kami`](https://github.com/tw93/kami) — original

@@ -15,7 +15,7 @@ The goal is the same as the main skill:
 
 Use the bundled parser at:
 
-- [scripts/extract_exit_plan_mode_outcomes.py](../scripts/extract_exit_plan_mode_outcomes.py)
+- scripts/extract_exit_plan_mode_outcomes.py
 
 Resolve that script path relative to this skill directory before running it.
 

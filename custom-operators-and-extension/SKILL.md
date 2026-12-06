@@ -60,7 +60,7 @@ metadata:
 
 Use this route for the task named in the description. Produce a schema, metadata and gradient contract with separate registration, numerical and backend checks.
 This is a source-derived **candidate**, with native backend checks separate from
-source support. Read the root [provenance](../../references/repo-provenance.md)
+source support. Read the root provenance
 when package, API or platform identity differs.
 
 ## Operating sequence

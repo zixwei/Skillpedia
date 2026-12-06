@@ -155,7 +155,7 @@ When reading the Markdown, apply these rules to determine component mapping:
 | Bullet list where each item has `**Title**: description` | List Card | `.list-card` |
 | Sequential `Name: "dialogue content"` patterns | Chat Bubbles | `.chat` + `.chat-item` |
 | Final short emotional/inspirational sentence | Center Quote | `.center-quote` |
-| `![alt](url)` image | Image Card | `.img-card` |
+| `` image | Image Card | `.img-card` |
 | Multiple consecutive images of the same category (2-4 images) | Scroll Gallery | `.img-scroll`（仅 tatalab / noir-gold；orange-editorial 禁用） |
 | `---` horizontal rule | Divider | `hr` |
 | Regular paragraph text | Body text | `p` |

@@ -2,7 +2,7 @@
 
 Original parts of this repository are under [MIT](LICENSE). The borrowings listed below
 remain under their own licences; the Apache 2.0 text is in
-[LICENSE-APACHE-2.0.txt](LICENSE-APACHE-2.0.txt).
+LICENSE-APACHE-2.0.txt.
 
 This skill is assembled from four open projects. Below: what came from where, under which
 licence, and what was changed. Ordered by volume borrowed.
@@ -13,7 +13,7 @@ licence, and what was changed. Ordered by volume borrowed.
 
 **Source:** https://github.com/Vincentwei1021/video-shotcraft
 **Author:** Vincent Wei ([@VincentWei93](https://x.com/VincentWei93))
-**Licence:** Apache License 2.0 — full text in [LICENSE-APACHE-2.0.txt](LICENSE-APACHE-2.0.txt)
+**Licence:** Apache License 2.0 — full text in LICENSE-APACHE-2.0.txt
 
 **What was taken.** The case law — the most valuable part of that project. Its aesthetic
 rules are derived from real video redos rather than from general principle.

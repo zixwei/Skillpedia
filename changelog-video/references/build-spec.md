@@ -117,7 +117,7 @@ otherwise) and must stay flat 2D (no 3D ancestors).
 - Audio: every `<audio>` carries an `id`. BGM: the house track ships at
   `<SKILL_DIR>/assets/bgm.mp3` (159s instrumental), copy it to the project
   as `bgm.mp3` and mount on its own track:
-  `<audio id="bgm" src="bgm.mp3" data-start="0" data-duration="<TOTAL>" data-track-index="2" data-volume="0.14" data-media-start="0">`
+  `" data-track-index="2" data-volume="0.14" data-media-start="0">`
   (0.14 sits under the VO; use a user-supplied track only when given one).
 - Preview server caches the bundle, RESTART after edits, then verify on the
   raw comp page (`/api/projects/<id>/preview/comp/index.html`) via

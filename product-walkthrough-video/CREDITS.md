@@ -2,7 +2,7 @@
 
 ## launch-video-kit
 
-This skill uses work from [launch-video-kit](https://github.com/borjaperfra/launch-video-kit) by Borja Pérez Francés, MIT licence (the full text is in [`scripts/LICENSE-launch-video-kit`](scripts/LICENSE-launch-video-kit)).
+This skill uses work from [launch-video-kit](https://github.com/borjaperfra/launch-video-kit) by Borja Pérez Francés, MIT licence (the full text is in `scripts/LICENSE-launch-video-kit`).
 
 - `scripts/loop-music.mjs` and `scripts/analyze-music.mjs` are copied unchanged from its `scripts/` folder:
   - `loop-music.mjs` lengthens a track by looping it at its own periodic micro-silences, and measures every seam;

@@ -24,4 +24,4 @@ The full-frame `#pipeline` paints its own charcoal background so transparent
 export formats cannot drop the page background.
 
 Keep preview caches, snapshots and intermediate renders out of Git. The shipped
-asset is [`workflow.gif`](../../assets/readme/workflow.gif).
+asset is `workflow.gif`.

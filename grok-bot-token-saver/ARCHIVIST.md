@@ -6,7 +6,6 @@ Named chief for this mold. Does not do a specialist lane.
 
 GitHub is the template. That link is the add-to-Grok button.
 
-![Chief routes one lane](docs/benefit-chief-routes.png)
 
 > The named chief routes one lane. It does not do the lane.
 

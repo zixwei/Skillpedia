@@ -24,7 +24,7 @@ Before you start on something big, open an issue to talk about it, so your work 
 
    If you already have the skill installed, clone somewhere else and point to it with a symbolic link while you work.
 
-2. Install the tools from the [README](README.md#install): Node.js 22 or newer, FFmpeg and Playwright with Chromium. Check HyperFrames with `npx --yes hyperframes@0.8.216 doctor`.
+2. Install the tools from the README: Node.js 22 or newer, FFmpeg and Playwright with Chromium. Check HyperFrames with `npx --yes hyperframes@0.8.216 doctor`.
 
 3. Create a **descriptive branch** from `main`:
 

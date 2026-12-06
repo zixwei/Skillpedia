@@ -33,7 +33,7 @@ or metrics.
 | Layer claims are accurate | Cross-reference imports | No false claims |
 | DEVELOPMENT.md commands work | Spot-check 2-3 commands | Commands succeed |
 | Design docs exist (not just index) | `find docs/design-docs -name "*.md" ! -name "index.md"` | ≥ 2 files |
-| All doc links are valid | Check `[text](path)` references | No broken links |
+| All doc links are valid | Check `text` references | No broken links |
 | ECL doc exists | `test -f docs/ECL.md` | File exists |
 | ECL doc defines lifecycle | Read docs/ECL.md | active/parking/archive and update protocol documented |
 | STATUS handoff exists | `test -f docs/STATUS.md` | File exists when ECL is enabled |

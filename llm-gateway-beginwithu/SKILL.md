@@ -260,7 +260,7 @@ curl http://localhost:4000/key/list \
 
 ## Related Skills
 
-- [vllm-server](../../local-ai/vllm-server/) - Backend inference server
-- [llm-inference-scaling](../../local-ai/llm-inference-scaling/) - Auto-scaling backends
-- [llm-caching](../../../devops/ai/llm-caching/) - Semantic cache patterns
-- [llm-cost-optimization](../../../devops/ai/llm-cost-optimization/) - Cost management
+- vllm-server - Backend inference server
+- llm-inference-scaling - Auto-scaling backends
+- llm-caching - Semantic cache patterns
+- llm-cost-optimization - Cost management

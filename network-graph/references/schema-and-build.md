@@ -1,6 +1,6 @@
 # Input schema and build
 
-The input is a UTF-8 JSON object. See [the synthetic fixture](../assets/demo.json) for a complete working example.
+The input is a UTF-8 JSON object. See the synthetic fixture for a complete working example.
 
 | Field | Meaning |
 |---|---|
@@ -31,7 +31,7 @@ lowercase and removal of combining marks (also matching German sharp s to `ss`);
 not equate transliterations or establish identity. The inspector automatically directs right-to-left text; canvas
 labels and PNG use system fonts, so install suitable fonts if a script appears as missing-glyph boxes. Long canvas
 labels shorten at grapheme boundaries on browsers with `Intl.Segmenter`; the inspector retains the full label.
-The fallback uses Unicode code points. See [the multilingual fixture](../assets/multilingual.json).
+The fallback uses Unicode code points. See the multilingual fixture.
 
 ## Commands
 
@@ -45,7 +45,7 @@ python3 -m unittest discover -s tests
 Only Python 3.9+ and the standard library are needed to build. The skill is portable: its `assets/vendor` directory
 contains vis-network 9.1.6, including its standalone dependencies and upstream MIT/Apache licence notices. The
 `assets/library.json` pin is checked even when `--vis-js path/to/library.js` selects a different local file. See
-[third-party notices](../assets/vendor/NOTICE.md). Updating the version requires updating the pin, licences and browser
+third-party notices. Updating the version requires updating the pin, licences and browser
 checks. The builder never fetches a missing library.
 
 The optional browser review needs Playwright and Chromium:

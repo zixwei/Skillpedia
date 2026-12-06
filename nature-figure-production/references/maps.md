@@ -9,7 +9,7 @@ produces something both ugly and un-submittable, because the failure is
 structural: the basemap is a large amount of ink encoding no variable, and it
 will dominate the marks unless it is actively suppressed.
 
-Code: [`assets/nature_map.py`](../assets/nature_map.py). Compact version of this
+Code: `assets/nature_map.py`. Compact version of this
 document: Step 3b of SKILL.md.
 
 ---

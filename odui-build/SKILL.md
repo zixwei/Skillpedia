@@ -5,7 +5,7 @@ description: Create or evolve an Open Design UI component and its catalogue entr
 
 # Build an Open Design UI component
 
-Read [AGENTS.md](../../../AGENTS.md), the [component guide](../../../packages/open-design-ui/README.md), the [shared design system](../../../packages/design-system/README.md) and the registry before editing.
+Read AGENTS.md, the component guide, the shared design system and the registry before editing.
 
 1. Start with the real use case. Define the states, keyboard behavior, accessible contract, responsive behavior and token roles before writing the recipe.
 2. Change the control source in `packages/open-design-ui`. Add the component source, registry item, interactive example, API notes and a real Studio consumer in the same change. Use the `open-design-ui/*` alias from the registry.

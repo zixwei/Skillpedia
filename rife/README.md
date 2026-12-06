@@ -18,8 +18,6 @@ From 2020 to 2022, we submitted RIFE for five submissions（rejected by CVPR21 I
 
 16X interpolation results from two input images: 
 
-![Demo](./demo/I2_slomo_clipped.gif)
-![Demo](./demo/D2_slomo_clipped.gif)
 
 ## Software
 [Flowframes](https://nmkd.itch.io/flowframes) | [SVFI(中文)](https://github.com/YiWeiHuang-stack/Squirrel-Video-Frame-Interpolation) | [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) | [Autodesk Flame](https://vimeo.com/505942142) | [SVP](https://www.svp-team.com/wiki/RIFE_AI_interpolation) | [mpv_PlayKit](https://github.com/hooke007/mpv_PlayKit) | [enhancr](https://github.com/mafiosnik777/enhancr)

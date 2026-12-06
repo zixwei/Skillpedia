@@ -15,7 +15,7 @@ For a new task, load the core and matching resources below. Reuse already loaded
 
 ### 1. Load the manifest and the core layer
 
-Read [manifest.yaml](manifest.yaml). Then read every file listed under `always_load`:
+Read manifest.yaml. Then read every file listed under `always_load`:
 
 - `static/core/stance.md` — what the data-availability package is, the default stance, and the source hierarchy.
 - `static/core/workflow.md` — the eight-step workflow and the output format.

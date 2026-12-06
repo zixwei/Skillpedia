@@ -11,11 +11,10 @@ npx skills add oil-oil/oil-ui
 **対応エージェント：** Claude Code, Cursor, Codex, Windsurf, Cline, Antigravity, OpenCode, GitHub Copilot, Roo Code, DeepSeek Harness（[dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)）, Kimi Code, Trae ほか `SKILL.md` 対応エージェント。
 
 <p align="center">
-  <img src="./assets/readme/hero.en.webp" width="100%" alt="oil-ui：AI による UI デザインを限界まで引き上げます。異なるスタイルの 3 つのプレビューのうち、真ん中のものに黄色い画鋲を刺している人">
 </p>
 
 <p align="center">
-  <a href="https://ui.oiloil.org/ja/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=showcase-banner"><img src="./assets/readme/showcase.en.webp" width="100%" alt="ギャラリーのハイライト：英語学習アプリ、音楽の年間まとめ、ハードウェアとコンポーネントライブラリの Web サイト、プロジェクト管理ツール、配車アプリ、音声アシスタント、チェックアウトのフロー、フィルムカメラ"></a>
+  <a href="https://ui.oiloil.org/ja/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=showcase-banner"></a>
 </p>
 
 ### アートディレクション型ランディングページ（Oil UI Pro に無料同梱 `oil-art-landing`）
@@ -23,7 +22,7 @@ npx skills add oil-oil/oil-ui
 通常のプロダクト UI や管理画面に加え、**Oil UI Pro** には専用コンパニオンスキル **`oil-art-landing`** が無料同梱されます。**デスクトップ＆モバイルアプリ向けの多彩なビジュアルアンカー**（赤外線フィルム、極地氷河、X 線暗室、温室モンステラ、苔とスレート、長虹ガラス、活版空押し、テラコッタ砂丘、光学氷塊、藍染絞りなど）とプロダクトに合わせた派生ルールを備え、3 方向の比較から前景レイヤー付きのリアルな Web ページ実装まで一貫対応します。[20 件のライブ事例を見る →](https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=art-landing-banner)
 
 <p align="center">
-  <a href="https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=art-landing-banner"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing 事例ハイライト：Kova、Aperture、Cairn、Helixa、Riso、Aquarelle のデスクトップ事例と Duna、Kryo、Aizome のモバイルアプリ事例"></a>
+  <a href="https://ui.oiloil.org/ja/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-ja&utm_content=art-landing-banner"></a>
 </p>
 
 ## インストール
@@ -72,7 +71,6 @@ DeepSeek Harness をお使いの場合はネイティブプラグイン [dsh-oil
 ## 組み込みのスタイル比較ページ
 
 <p align="center">
-  <img src="./assets/readme/proof-mona-lisa.webp" width="100%" alt="スタイル比較ページ：同じモナ・リザの展覧会のページに対する 3 つの方向性。タイトルは Thirty Centimeters、Extra! 1911、Sfumato">
 </p>
 
 デザインを比較したいときは、HTML ファイル、画像、開発サーバー上のページを 1 つの比較ページに並べます。デスクトップとモバイルの切り替え、実寸表示、矢印キーでの移動に対応し、「Select」でコピーした文をエージェントに貼るだけで続行できます。
@@ -80,7 +78,6 @@ DeepSeek Harness をお使いの場合はネイティブプラグイン [dsh-oil
 ## オープンソース版と Pro
 
 <p align="center">
-  <img src="./assets/readme/proof-van-gogh.webp" width="100%" alt="完全版のスタイル比較ページ：ゴッホの展覧会のページに対する 3 つの方向性。タイトルは To Theo、Brushstrokes、East Window">
 </p>
 
 オープンソース版は、新しいページを白紙の状態から見栄えのよいデザインに仕上げます。Pro はその上に、使いやすさの徹底、既存プロジェクトの安全な改善、より厳格なレビューと磨き上げを追加します。
@@ -120,4 +117,4 @@ Oil UI Pro は $19.99（買い切り・生涯アップデート、画像生成 1
 
 ## ライセンス
 
-[MIT](LICENSE)
+MIT

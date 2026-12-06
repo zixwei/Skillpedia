@@ -341,7 +341,7 @@ return { createdNodeIds: [clone.id] }
 - **Use top-level `await` and `return`.** `use_figma` supplies the async context; do not wrap the script in an async IIFE or call `figma.closePlugin()`.
 - **Return created or mutated node IDs.** `console.log()` output is not returned to the agent.
 - **Initial table content:** Prefer empty tables unless the user provides data; then include all of it (no placeholders) and do not delete source data when converting. Use a dark header row and default fill elsewhere.
-- **Follow the [canonical text-edit recipe](../../figma-use/references/gotchas.md#canonical-text-edit-recipe-font-load--await--mutate--return-ids)** for `cell.text.characters` and `cell.text.fills` — load `cell.text.fontName` (use the first cell’s, or each cell’s if they differ).
+- **Follow the canonical text-edit recipe** for `cell.text.characters` and `cell.text.fills` — load `cell.text.fontName` (use the first cell’s, or each cell’s if they differ).
 - **Set fill and text color together** when styling cells — use the color presets so light fills get dark text and dark fills get white text.
 - **Use `hex/255` notation** for palette colors (e.g. `h(0xC2, 0xE5, 0xFF)`) so FigJam treats them as palette colors, not custom.
 - **Table API is FigJam-only** — `figma.createTable()` is not available in Figma Design or other editor types.

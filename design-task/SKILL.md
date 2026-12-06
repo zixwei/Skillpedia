@@ -66,7 +66,7 @@ It reads the project's code and changes none. It changes the task file and the s
 
    Make a change in the draft, show what changed, and ask again. On the yes, and only then, write the final marks:
    - what [the change](../method/references/change.md) writes for each change the design took;
-   - in the task's header, below Takes, the row `| Design | [the design](../../plans/<ID>-<slug>-design.md) |`;
+   - in the task's header, below Takes, the row `| Design | the design |`;
    - each criterion that the design adds or changes, in the task's criteria, opening with `*New, by the design of YYYY-MM-DD:*` or `*Changed by the design of YYYY-MM-DD:*`;
    - a log row in the task file, and one in the sprint's README;
    - where the estimate moved, the task's Days on the board, and the sprint's Capacity with it;

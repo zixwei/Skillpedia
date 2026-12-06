@@ -1,6 +1,5 @@
 <p align="center">
   <a href="https://botteams.io">
-    <img src="docs/readme-hero.jpg" alt="botteams.io: Grok Bot teams directory" width="800" />
   </a>
 </p>
 
@@ -37,7 +36,7 @@ semantic checks. `kind: team` or `kind: bot` defines the shape.
 
 To add one, copy [`docs/examples/sample-team.md`](./docs/examples/sample-team.md)
 or [`docs/examples/sample-bot.md`](./docs/examples/sample-bot.md) and read
-[CONTRIBUTING.md](./CONTRIBUTING.md). The bar is that you ran it end to end.
+CONTRIBUTING.md. The bar is that you ran it end to end.
 
 ## Pages
 
@@ -91,7 +90,7 @@ real switch is Grok Bot Settings, then Plugins, which is account-wide too.
 The UI says so rather than drawing a lock the product does not have.
 
 Per team, in the team file: `connector_modes` and `suggest`. See
-[CONTRIBUTING.md](./CONTRIBUTING.md).
+CONTRIBUTING.md.
 
 ## API
 
@@ -133,9 +132,9 @@ Canonical domain: botteams.io.
 ## Open source
 
 Contributions are welcome through pull requests. Read
-[CONTRIBUTING.md](./CONTRIBUTING.md), the [Code of Conduct](./CODE_OF_CONDUCT.md),
-and [GOVERNANCE.md](./GOVERNANCE.md) before you start. Report security issues
-privately as described in [SECURITY.md](./SECURITY.md).
+CONTRIBUTING.md, the Code of Conduct,
+and GOVERNANCE.md before you start. Report security issues
+privately as described in SECURITY.md.
 
 `main` is protected. Contributors must use a pull request, pass every required
 check, and receive approval from the `@skillselion` brand code owner. That

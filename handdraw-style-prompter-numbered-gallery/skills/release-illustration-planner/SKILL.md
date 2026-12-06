@@ -102,7 +102,7 @@ flowchart TD
 ## 四、色彩与画幅红线铁律
 
 ### 1. 官方 36 色库铁律（Zero Color Hallucination）
-- 所有配色必须 100% 映射自手绘 Skill 官方标准配色库 [`references/colors.json`](references/colors.json)（编号 `C-01` ~ `C-36`）；
+- 所有配色必须 100% 映射自手绘 Skill 官方标准配色库 `references/colors.json`（编号 `C-01` ~ `C-36`）；
 - 严禁凭空捏造色彩编号；
 - 单色案例采用 `C-xx`；双色混搭采用 `C-xx + C-yy`。
 

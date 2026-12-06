@@ -10,7 +10,7 @@ The foundations of good motion for every layer in a Subclip project: timing, eas
 
 ## Reference
 
-[examples/motion-principles-reference.mp4](examples/motion-principles-reference.mp4) shows six principles side by side, each without and with: slow in and slow out, squash and stretch, anticipation, arcs, follow-through and overlap, and staging. It was built in Subclip with three HyperFrames layers and a CC0 music bed, 0 credits.
+examples/motion-principles-reference.mp4 shows six principles side by side, each without and with: slow in and slow out, squash and stretch, anticipation, arcs, follow-through and overlap, and staging. It was built in Subclip with three HyperFrames layers and a CC0 music bed, 0 credits.
 
 ## What is inside
 
@@ -50,9 +50,9 @@ In Subclip: **Skills > Add skill**, paste `https://github.com/subclip-app/commun
 
 ## Examples
 
-<p align="center"><a href="examples/motion-principles-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-principles/motion-principles-reference.gif" alt="1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model." width="480"></a><br><sub>1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model. <a href="examples/motion-principles-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motion-design-principles/motion-principles-reference.gif" alt="1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model." width="480"><br><sub>1. Six principles without and with: slow in and out, squash and stretch, anticipation, arcs, follow-through, staging. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/one-second-contact-sheet.jpg" alt="2. One frame per second of the reference: three seekable HyperFrames layers. Rendered in code, no AI model." width="720"><br><sub>2. One frame per second of the reference: three seekable HyperFrames layers. Rendered in code, no AI model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the reference: three seekable HyperFrames layers. Rendered in code, no AI model.</sub></p>
 
 <p align="center"><sub>Test outputs made with this skill in Subclip. Scenes rendered in code (HyperFrames: HTML and GSAP): no image or video model. Music: Airport Lounge by code_box on Freesound (CC0).</sub></p>
 

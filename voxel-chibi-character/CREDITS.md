@@ -5,7 +5,7 @@
 
 ## 再分发软件 / Redistributing software
 
-再分发本项目 Apache 覆盖的代码、指令、软件文档或其衍生作品时，附完整 [LICENSE](LICENSE)，保留适用的 [NOTICE](NOTICE) 和源文件中的相关声明，并在修改文件上显著注明修改。NOTICE 可按 Apache-2.0 第 4(d) 条放在随附通知、源码/文档或惯常第三方声明显示处，不要求首页广告、水印或宣传。保留复制部分的第三方许可。许可范围见 [LICENSING.md](LICENSING.md)。
+再分发本项目 Apache 覆盖的代码、指令、软件文档或其衍生作品时，附完整 LICENSE，保留适用的 NOTICE 和源文件中的相关声明，并在修改文件上显著注明修改。NOTICE 可按 Apache-2.0 第 4(d) 条放在随附通知、源码/文档或惯常第三方声明显示处，不要求首页广告、水印或宣传。保留复制部分的第三方许可。许可范围见 [LICENSING.md](LICENSING.md)。
 
 When redistributing covered software or derivatives, include LICENSE, retain applicable NOTICE and source notices, and prominently identify modified files. Apache-2.0 section 4(d) permits the applicable notice in a distributed notice file, source/documentation, or the customary third-party-notice display. No advertising placement or watermark is required. Preserve licenses for copied third-party components.
 

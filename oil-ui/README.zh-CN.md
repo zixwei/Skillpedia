@@ -11,11 +11,10 @@ npx skills add oil-oil/oil-ui
 **兼容宿主：** Claude Code, Cursor, Codex, Windsurf, Cline, Antigravity, OpenCode, GitHub Copilot, Roo Code, DeepSeek Harness（[dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui)）, Kimi Code, Trae 及任意支持 `SKILL.md` 的 Agent。
 
 <p align="center">
-  <img src="./assets/readme/hero.webp" width="100%" alt="oil-ui：把 AI 的 UI 设计能力推到极限。插画里的人把黄色图钉按在三张风格不同的小样中间那张上">
 </p>
 
 <p align="center">
-  <a href="https://ui.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=showcase-banner"><img src="./assets/readme/showcase.webp" width="100%" alt="先看效果：画廊里的部分作品，包括学英语 App、音乐年度报告、硬件官网、组件库官网、项目管理工具、打车 App、语音助手、结账流程和胶片相机"></a>
+  <a href="https://ui.oiloil.org/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=showcase-banner"></a>
 </p>
 
 ### 把官网做出艺术感（Oil UI Pro 免费附赠 `oil-art-landing`）
@@ -23,7 +22,7 @@ npx skills add oil-oil/oil-ui
 除了日常产品界面与后台工作台，**Oil UI Pro** 还免费附赠独立配套 Skill **`oil-art-landing`**：内置**涵盖桌面与移动 App 的丰富视觉锚点**（红外胶片、极地冰川、X 光暗房、温室龟背竹、暗岩苔藓、长虹玻璃、棉纸压凹、陶土沙丘、冰块兰花、靛蓝扎染等）与按业务派生语法，先并排挑方向再按你的产品适配出图，并还原成带前景遮挡层次与滚动动效的真实网页。[查看 20 套可交互实测案例 →](https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=art-landing-banner)
 
 <p align="center">
-  <a href="https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=art-landing-banner"><img src="./assets/readme/art-landing.webp" width="100%" alt="Oil Art Landing 实测作品精选：包含 Kova、Aperture、Cairn、Helixa、Riso、Aquarelle 六套桌面官网与 Duna、Kryo、Aizome 三套移动 App 视觉风格"></a>
+  <a href="https://ui.oiloil.org/art-landing/?utm_source=github&utm_medium=referral&utm_campaign=readme-zh&utm_content=art-landing-banner"></a>
 </p>
 
 ## 安装
@@ -79,7 +78,6 @@ npx skills add oil-oil/oil-ui
 ## 自带的风格对比页
 
 <p align="center">
-  <img src="./assets/readme/proof-mona-lisa.webp" width="100%" alt="风格对比页：同一个《蒙娜丽莎》特展页面的三种设计方向，分别是三十厘米、号外 1911 和晕涂">
 </p>
 
 想比较几份设计时，它会把它们并排放进同一个页面。放进去的可以是 HTML 文件、图片，也可以是正在运行的开发页面，当前版本可放在第一个当对照。支持切换电脑和手机尺寸、点开看实际大小、用方向键翻看；看中哪一份点“选择”，把复制出来的一句话发给 Agent 就能接着推进。
@@ -87,7 +85,6 @@ npx skills add oil-oil/oil-ui
 ## 开源版和 Pro
 
 <p align="center">
-  <img src="./assets/readme/proof-van-gogh.webp" width="100%" alt="完整版的风格对比页：梵高特展页面的三种设计方向，致提奥、笔触和东窗">
 </p>
 
 开源版能把一个新页面从头做到好看。Pro 在这之上，帮你把界面做得好用、把老项目稳妥改好，并用更严格的评审和精修把质量往上推。
@@ -128,4 +125,4 @@ Oil UI Pro 99 元，一次买断，永久更新（送 100 生图积分并免费�
 
 ## 许可
 
-[MIT](LICENSE)
+MIT

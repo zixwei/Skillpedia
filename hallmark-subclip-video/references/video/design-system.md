@@ -5,7 +5,7 @@ In website mode Hallmark writes its decisions into a stamp at the top of the CSS
 ## Where the values come from
 
 1. **The product's own brand,** when the film shows a real product: sample its colours and faces from captures (`get_media_context`, `view_current_frame`) or its site (`inspect_public_website`). A real brand is never themed from memory ([`../brand-truth.md`](../brand-truth.md)).
-2. **A theme,** when there is no brand: pick from [`../themes/index.json`](../themes/index.json) by genre and keywords, load only that theme file, and take its `:root` block, faces, radius and surfaces. Never its page layout.
+2. **A theme,** when there is no brand: pick from `../themes/index.json` by genre and keywords, load only that theme file, and take its `:root` block, faces, radius and surfaces. Never its page layout.
 3. **Custom,** when the creator asks: [`../direction.md`](../direction.md), under the same floor.
 
 ## The block

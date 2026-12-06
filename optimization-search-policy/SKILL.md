@@ -160,7 +160,7 @@ After Phase 7, return to Phase 1 with the updated context.
 ## Before candidate search
 
 Resolve the acceptance contract using the
-[acceptance-criteria procedure](../../measurement/performance-ceiling-analysis/references/acceptance-criteria.md):
+acceptance-criteria procedure:
 use user-supplied criteria; otherwise derive targets with
 `performance-ceiling-analysis`. Preserve partial requirements, record provenance
 and freeze the resolved gates before search. Candidate outcomes cannot set or
@@ -180,9 +180,9 @@ Before generating a new candidate, consult:
    in this configuration? If yes, the burden of justification is higher —
    something about the conditions must have changed to try again.
 
-   InferRSI's source-linked options are the [Qwen B300 rejection case](../../../casebooks/inference/inference-optimization-casebook/cases/qwen-b300-rejected-directions.md),
-   [Ascend reported rejection case](../../../casebooks/inference/inference-optimization-casebook/cases/qwen-ascend-rejected-directions.md)
-   and [Drama3 diagnostic case](../../../casebooks/inference/inference-optimization-casebook/cases/drama3-rejected-directions.md).
+   InferRSI's source-linked options are the Qwen B300 rejection case,
+   Ascend reported rejection case
+   and Drama3 diagnostic case.
    First distinguish quality rejection, no demonstrated gain, resource failure,
    confounded control, unintegrated lead and analytical rejection. Match the
    source revision, workload, device and evidence level before drawing a lesson.
@@ -233,19 +233,19 @@ constraint from it. Example: "KV cache compression at this sequence length did
 not reduce memory traffic (measured: mte2_ratio unchanged at concurrency=4)."
 That constraint narrows the remaining search space.
 
-For a serving-tuner shortlist, follow the calibration owner's [Infera provenance reference](../../measurement/calibrate-serving-simulation/references/infera-serving-search/README.md). Keep the deterministic seed-only comparator, complete evaluated-trial ledger and actual fidelity visible. That reference qualifies the scalar/DES metric boundary and the proposed, unrun trace-ranking check.
+For a serving-tuner shortlist, follow the calibration owner's Infera provenance reference. Keep the deterministic seed-only comparator, complete evaluated-trial ledger and actual fidelity visible. That reference qualifies the scalar/DES metric boundary and the proposed, unrun trace-ranking check.
 
 ## Cost-aware candidate selection
 
 For observed prefill interference with ongoing decodes, consult the
 [Sarathi-Serve chunk-budget case](cases/sarathi-chunk-budget.md) and its
-[source record](cases/sarathi-chunk-budget.json) before proposing a budget sweep.
+source record before proposing a budget sweep.
 Account for decode tokens before partial and new prefills; preserve TTFT,
 token-gap latency, queueing and prefill-efficiency tradeoffs. This source-derived
 candidate supplies neither a universal budget nor current-engine validation.
-Use [admission diagnosis](../../../systems/engines/vllm/diagnose-vllm-admission-pressure/SKILL.md),
+Use admission diagnosis,
 [preemption assessment](../assess-serving-preemption/SKILL.md) and
-[serving-simulation calibration](../../measurement/calibrate-serving-simulation/SKILL.md)
+serving-simulation calibration
 for their existing responsibilities.
 
 Not all experiments cost the same. Order candidates by cost-adjusted expected
@@ -305,8 +305,8 @@ cost, not a paper's fixed percentage. Restore and verify the best fully valid
 incumbent through its canonical launcher. Report best-seen and delivered outcomes
 separately; a successful probe does not qualify a broken final state.
 
-The [experiment-governance procedure](../../measurement/performance-ceiling-analysis/references/papers-20261015/govern-optimization-experiments/procedure.md)
-and [decision cases](../../measurement/performance-ceiling-analysis/references/papers-20261015/cases/decision-cases.md)
+The experiment-governance procedure
+and decision cases
 retain the reviewed A-pack mechanism, costs and limits. InferenceBench's
 within-vLLM matched two-hour comparison is separate from its grid of independent
 per-engine two-hour searches. None is an InferRSI measurement.
@@ -370,7 +370,7 @@ new resource spending or publication.
 
 When budget/stop reasoning depends on a Goal's current authority or a repeated
 settlement, follow the existing
-[RSI evidence owner's LoopX reference](../../../workflows/governance/rsi-evidence/references/loopx-goal-governance/README.md).
+RSI evidence owner's LoopX reference.
 Use its source/decision/receipt distinctions before selecting another experiment.
 That owner retains the mechanism and counterexamples; this search policy does
 not duplicate its accounting rules or turn a local quota into a provider cost

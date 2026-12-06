@@ -17,9 +17,9 @@ that Pierre explains in Phase 5 presentation; checks 32–56 never emit PASS.
 ## Rules
 
 **Optional TypeSafe/Jev support:** when the user enables semantic assistance, follow
-[`typesafe.md`](typesafe.md) for bounded typed judgments, evidence bundles and uncertainty
+`typesafe.md` for bounded typed judgments, evidence bundles and uncertainty
 handoffs. Keep full Pierre review during shadow evaluation; Jev cannot inspect images.
-Use stable identities from [`review-catalog.json`](review-catalog.json). Neither the
+Use stable identities from `review-catalog.json`. Neither the
 typed judgments nor their advisory output changes the scanner verdict or upload token.
 
 - **Read-only:** never modify project files.

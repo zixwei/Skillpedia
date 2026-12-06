@@ -21,7 +21,6 @@ segment = one video-generation call, ≤ 15s, never crosses scenes
 
 Outputs `storyboard.json`, a Markdown shot list, and a self-contained `storyboard-report.html`:
 
-![storyboard-report.html](assets/report.webp)
 
 ## Eighteen quality gates, all code
 

@@ -166,7 +166,7 @@ Before blacklisting a conflicting NIC driver, map the interface to its bound mod
 
 ## References
 
-- [Current vulnerability triage and dated watchlist](../../docs/security/current-vulnerability-triage.md): match vendor package, release and exposure before choosing a remediation.
+- Current vulnerability triage and dated watchlist: match vendor package, release and exposure before choosing a remediation.
 
 
 - [`references/module-management.md`](references/module-management.md) — deep

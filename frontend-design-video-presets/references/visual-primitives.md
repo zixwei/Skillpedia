@@ -1,6 +1,6 @@
 # Video visual primitives
 
-Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow [video-studio](../../video-studio/SKILL.md) and do not acquire extra approvals from this reference.
+Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow video-studio and do not acquire extra approvals from this reference.
 
 These are adaptable ingredients for model-authored HTML, not fixed templates. Select only the primitives justified by the brief, then change geometry, scale, copy, density, and motion to fit the subject.
 
@@ -221,7 +221,7 @@ window.__timelines.explain = gsap.timeline({ paused: true })
 // ORKAS-SCENE-MOTION-END:explain
 ```
 
-Use explicit positions from the scene's start; scenes are shown and hidden for you ([timeline](../../video-studio/references/timeline.md)). CSS animations, timers, random particles, and runtime network calls are not render-safe.
+Use explicit positions from the scene's start; scenes are shown and hidden for you (timeline). CSS animations, timers, random particles, and runtime network calls are not render-safe.
 
 ## Primitive selection guide
 

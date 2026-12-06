@@ -49,4 +49,4 @@ bagian yang bergantung pada jawabannya.
 
 Untuk persoalan modalitas, rujukan, dan cakupan syarat, baca
 [panduan penulisan](references/writing-rules.md).
-Untuk melihat penerapannya, baca [contoh sebelum dan sesudah](examples/before-after.md).
+Untuk melihat penerapannya, baca contoh sebelum dan sesudah.

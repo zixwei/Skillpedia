@@ -15,7 +15,6 @@ One line is held firmly though: **dialogue is structured data, not prose.**
 
 Outputs `script.json`, a Markdown script, and a self-contained `script-report.html`:
 
-![script-report.html](assets/report.webp)
 
 ## Ten quality gates, all code
 

@@ -1,6 +1,6 @@
 # Pure Roofline helper contract
 
-The bundled [helper](../scripts/roofline.py) implements the existing L1 formulas
+The bundled helper implements the existing L1 formulas
 and [bound discipline](papers-20261015/knowledge/bounds-predictions-and-decisions.md).
 It is InferRSI-authored software, not copied upstream code. The procedure remains
 candidate / empirical_validation=not_run; CPU arithmetic checks do not establish
@@ -81,7 +81,7 @@ never substitutes for unknown. Nothing executes or grants authorization.
 
 ## Worked caller-controlled attachment
 
-[roofline-example.json](roofline-example.json) contains entirely synthetic facts,
+roofline-example.json contains entirely synthetic facts,
 not device specifications. Calling `analyze(example["workload"], example["hardware"])`
 gives AI 6 FLOP/byte, roof 60 FLOP/s, ridge 10 FLOP/byte, conditional floor 10 s,
 `memory` and `evidence_basis=synthetic`. These are dimensional test numbers.

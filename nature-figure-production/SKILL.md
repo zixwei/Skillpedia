@@ -57,11 +57,11 @@ Load references on demand:
 - **[references/quadrant.md](references/quadrant.md)** — region plots: where the dividing lines come from, sensitivity, naming, layering, marginals, insets, the legend-as-schematic
 - **[references/maps.md](references/maps.md)** — map panels: the layer stack, basemap presets, points vs polygons, implementation traps, which layer to turn on. Skip if the data has no coordinates
 - **[references/workflow.md](references/workflow.md)** — panel-separated production pipeline, assembly, checklist
-- **[assets/nature_style.py](assets/nature_style.py)** — drop-in module: `panel()`, `apply_style()`, `landed_report()`, the palettes from `palettes.md` as importable constants, `diverging_cmap()`, `palette_report()`, `save_all()`, `export_legend()`
-- **[assets/nature_panels.py](assets/nature_panels.py)** — the recurring panel families: `violin_box()`, `forest()`, `stacked_bars()`, `grouped_bars()`, `fit_line()`, `density_field()`, `runs()`, `state_bands()`, `matrix_panel()`, plus `auto_unit()`, `headroom()`, `stat_box()`, `ragged_grid()`, `tidy_grid()`
-- **[assets/nature_map.py](assets/nature_map.py)** — map panel layers: basemap, polygon outlines, choropleth, density field, ringed value points, marginal profiles, data-driven colormap choice
-- **[assets/nature_quadrant.py](assets/nature_quadrant.py)** — region plots: `threshold()`, `gmm_threshold()`, `sensitivity()`, `regions()`, `region_background()`, `divider()`, `bubble_scatter()`, marginals, `zoom_inset()`, `label_points()`, `counts_table()`, `partition_legend()`
-- **[assets/nature_chord.R](assets/nature_chord.R)** — chord diagram (circlize): magnitude-encoded ribbon opacity, sub-threshold ribbons hidden without shrinking sectors, landed-pt label sizing, vector PDF export, and an opt-in grouping layer (group arcs, labels, and a gap budget)
+- **assets/nature_style.py** — drop-in module: `panel()`, `apply_style()`, `landed_report()`, the palettes from `palettes.md` as importable constants, `diverging_cmap()`, `palette_report()`, `save_all()`, `export_legend()`
+- **assets/nature_panels.py** — the recurring panel families: `violin_box()`, `forest()`, `stacked_bars()`, `grouped_bars()`, `fit_line()`, `density_field()`, `runs()`, `state_bands()`, `matrix_panel()`, plus `auto_unit()`, `headroom()`, `stat_box()`, `ragged_grid()`, `tidy_grid()`
+- **assets/nature_map.py** — map panel layers: basemap, polygon outlines, choropleth, density field, ringed value points, marginal profiles, data-driven colormap choice
+- **assets/nature_quadrant.py** — region plots: `threshold()`, `gmm_threshold()`, `sensitivity()`, `regions()`, `region_background()`, `divider()`, `bubble_scatter()`, marginals, `zoom_inset()`, `label_points()`, `counts_table()`, `partition_legend()`
+- **assets/nature_chord.R** — chord diagram (circlize): magnitude-encoded ribbon opacity, sub-threshold ribbons hidden without shrinking sectors, landed-pt label sizing, vector PDF export, and an opt-in grouping layer (group arcs, labels, and a gap budget)
 
 Each asset module runs its own self-test on synthetic data:
 `python nature_panels.py`, `python nature_quadrant.py`, `Rscript nature_chord.R`.

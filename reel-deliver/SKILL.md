@@ -7,7 +7,7 @@ description: "Build matching reel giveaways and Skool/ManyChat handoffs, package
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [Skool](../../references/skool.md), [ManyChat](../../references/manychat.md), and `<project>/production/delivery/README.md`. Use the existing authorized destinations and current state; do not recreate the project or infer a public URL.
+Read Skool, ManyChat, and `<project>/production/delivery/README.md`. Use the existing authorized destinations and current state; do not recreate the project or infer a public URL.
 
 Build the exact promised resource. Use relevant inspected Eden saves with attribution and appropriate reuse, or create an original guide/prompt pack. Verify its contents and hash. The CTA, keyword, resource title and delivery copy must agree. Show the real resource in the edit.
 

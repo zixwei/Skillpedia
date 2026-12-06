@@ -20,7 +20,7 @@ Official docs:
 ## Quick Links
 
 1. [concepts/sdk-lifecycle.md](concepts/sdk-lifecycle.md)
-2. [examples/service-patterns.md](examples/service-patterns.md)
+2. examples/service-patterns.md
 3. [references/ios-reference-map.md](references/ios-reference-map.md)
 4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 
@@ -44,8 +44,8 @@ Official docs:
 
 ## Common Chains
 
-- Contact Center apps in Zoom client: [../../zoom-apps-sdk/SKILL.md](../../zoom-apps-sdk/SKILL.md)
-- OAuth and identity: [../../oauth/SKILL.md](../../oauth/SKILL.md)
+- Contact Center apps in Zoom client: [../../zoom-apps-sdk/SKILL.md](../zoom-apps-sdk/SKILL.md)
+- OAuth and identity: [../../oauth/SKILL.md](../oauth/SKILL.md)
 
 ## Operations
 

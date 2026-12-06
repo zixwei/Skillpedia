@@ -12,7 +12,7 @@ a headline score becomes a thing people optimize against, so the output stays a
 breakdown plus a plain-language readiness call.
 
 Rules, categories, severity, and the override-merge order live in
-[`../../shared/spec.md`](../../shared/spec.md). Read it before scoring.
+`../../shared/spec.md`. Read it before scoring.
 
 ## How to score
 

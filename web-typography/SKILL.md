@@ -241,7 +241,7 @@ See: [references/css-implementation.md](references/css-implementation.md) when i
 | Context | Application | Example |
 |---------|------------|---------|
 | Content site | Fluid sizes with clamp() | `font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem)` |
-| E-commerce | Preload hero font, lazy-load secondary weights | `<link rel="preload" href="font.woff2" as="font">` |
+| E-commerce | Preload hero font, lazy-load secondary weights | `` |
 | Global product | Subset per language to cut payload | Latin subset for English, CJK subset for Asian pages |
 
 **Copy patterns:**

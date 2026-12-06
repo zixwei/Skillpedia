@@ -51,4 +51,4 @@ This skill helps you create importable JSON templates for the Obsidian Web Clipp
 
 ## Examples
 
-See [assets/](assets/) for JSON examples.
+See assets/ for JSON examples.

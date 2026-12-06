@@ -164,7 +164,7 @@ and the byte-identical Qwen control that a previous account had called clean.
 The experiment supports a proper glyph-conditioned restorer, not shipping the
 plain OCR/system-font compositor. Exact hashes, metrics, masks, and provider
 verdicts are tracked in
-[`data/evaluations/fidelity/text-restoration-2026-08-13.csv`](../data/evaluations/fidelity/text-restoration-2026-08-13.csv).
+`data/evaluations/fidelity/text-restoration-2026-08-13.csv`.
 
 ## 2026-08-13 AnyText2 follow-up
 
@@ -189,7 +189,7 @@ is public, while AnyText2XL remains listed as future work. The current wrapper
 also truncates each quoted text line to 20 characters, which prevents a direct
 test of several tracked English and Russian poster lines. Exact model provenance,
 output hashes, and metrics are recorded in
-[`data/evaluations/fidelity/anytext2-restoration-2026-08-13.csv`](../data/evaluations/fidelity/anytext2-restoration-2026-08-13.csv).
+`data/evaluations/fidelity/anytext2-restoration-2026-08-13.csv`.
 
 The same cross-check exposes a measurement bug in the earlier lightweight
 restoration result. Paddle detection made tight boxes that omitted the final
@@ -216,7 +216,7 @@ afterward as the positive control. The dark poster was visually clean. The light
 poster still showed one local old-text shadow, so mask construction remains the
 blocking defect. Exact hashes, metrics, mask fractions, and oracle controls are
 in
-[`data/evaluations/fidelity/selective-text-restoration-2026-08-13.csv`](../data/evaluations/fidelity/selective-text-restoration-2026-08-13.csv).
+`data/evaluations/fidelity/selective-text-restoration-2026-08-13.csv`.
 
 Uniformly expanding every selected glyph mask by two pixels removed that light
 poster shadow and moved CER from 0.101 to 0.081 without a meaningful LPIPS cost.
