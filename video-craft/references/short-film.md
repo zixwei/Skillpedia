@@ -28,13 +28,13 @@ Write scenes with a heading (place, time of day), action, dialogue and sound.
 For each shot, record its purpose, what happens in order, shot size and camera,
 the first and last frame as still pictures, who is in it, the spoken line and
 its time. Estimate spoken lines with
-[script timing](../../video-studio/references/script-timing.md).
+[script timing](../../video-studio-orkas-ai/references/script-timing.md).
 A script-only request ends with this document.
 
 ## Cast and places
 
 Write `cast.md` in the production before you price anything with
-the spending authorization in [generation guidance](../../video-studio/references/generation.md):
+the spending authorization in [generation guidance](../../chibi-character-sheet/references/generation.md):
 
 - For each recurring character, one look line: age, face, hair, build and the
   clothes they keep, in words a camera can see. Then what may change, and the
@@ -65,7 +65,7 @@ A later turn or episode copies the exact words from this file.
   to redo than a wrong clip.
 - Check each returned clip against the key images: face, hair, build, clothes,
   and which side of the frame each person is on. Name the drift in the retry,
-  within the limits in [generation](../../video-studio/references/generation.md).
+  within the limits in [generation](../../chibi-character-sheet/references/generation.md).
 
 ## Continuity
 
@@ -98,14 +98,14 @@ A later turn or episode copies the exact words from this file.
   from `cast.md`.
 - In shots without dialogue, keep the clip's own sound when its ambience carries
   the scene. Narration, music and levels follow
-  [audio](../../video-studio/references/audio.md). Leave room for silence at
+  [audio](../../brag/references/audio.md). Leave room for silence at
   the turn.
 
 ## Spending
 
 Plan the fewest generated shots that tell the story, and reuse key images and
 finished clips. List key images, opening stills and clips together in the one
-the spending authorization in [generation guidance](../../video-studio/references/generation.md) call.
+the spending authorization in [generation guidance](../../chibi-character-sheet/references/generation.md) call.
 
 ## Review
 

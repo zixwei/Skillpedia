@@ -18,7 +18,7 @@ description: 主图 A/B 组与转化复盘。商品图 + 卖点 → 多组对照
 | --- | --- |
 | 单变量对照组 | 一次只改一个维度，其余保持一致 |
 | 假设记录 | 每组附「预期效果 + 理由」，跑完能复盘 |
-| 合规校验 | 每张自动过 [platform-compliance](../platform-compliance/skill.md)，避免因驳回污染数据 |
+| 合规校验 | 每张自动过 [platform-compliance](../platform-compliance/SKILL.md)，避免因驳回污染数据 |
 | 复盘模板 | 产出可填数据的对照表 |
 
 | 不能做 | 说明 |
@@ -124,4 +124,4 @@ python3 scripts/check_listing.py out/ab/*.jpg --platform amazon
 
 - **一次一个变量，一轮两周**。急着一周出结论通常是自欺。
 - **先测大变量**。有没有模特、白底还是场景，这类差异远大于色温微调。
-- **赢的那版存进 [brand-kit](../brand-kit/skill.md)**，让它成为之后的默认，实验成果才会沉淀。
+- **赢的那版存进 [brand-kit](../brand-kit/SKILL.md)**，让它成为之后的默认，实验成果才会沉淀。

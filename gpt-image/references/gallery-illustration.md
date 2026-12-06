@@ -43,4 +43,4 @@ Create a densely populated hand-drawn seek-and-find picture of a multilevel cybe
 ```
 
 - Visual QA: The night market contains the six-armed chef, robot queue stopped by a sleeping cat, rooftop plants, chess players, pigeon repair scene and octopus booth. A sufficiently recognisable single instance of the supplied character could not be confirmed. Keep reference-only; do not present it as a solved seek-and-find puzzle.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md#second-round-six-community-candidates).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md#second-round-six-community-candidates).

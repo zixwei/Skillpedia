@@ -53,7 +53,7 @@ teaching. Story, pacing and caption basics are in video-craft §2, §3 and §6.
   units are shown; a cut axis is said on screen; no 3D or second axis.
   Highlight the series that matters and grey the rest, and let the title state
   the point. Put the source on screen. For the look, see the data-led example
-  in [worked compositions](../../frontend-design/references/worked-compositions.md).
+  in [worked compositions](../../frontend-design-video-presets/references/worked-compositions.md).
 
 ## Tutorials from a screen recording
 

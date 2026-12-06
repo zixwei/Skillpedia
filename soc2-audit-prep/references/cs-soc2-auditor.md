@@ -141,9 +141,9 @@ python ${CLAUDE_PLUGIN_ROOT}/skills/compliance-os/scripts/audit_simulator.py soc
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/SKILL.md)
-- Playbook: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/references/soc2_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/references/soc2_audit_playbook.md)
-- Sibling command: [`/compliance-os:soc2-audit-prep`](../skills/soc2-audit-prep/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/SKILL.md](../../soc2-compliance/SKILL.md)
+- Playbook: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/soc2-compliance/references/soc2_audit_playbook.md](../../soc2-compliance/references/soc2_audit_playbook.md)
+- Sibling command: [`/compliance-os:soc2-audit-prep`](../SKILL.md)
 
 ---
 

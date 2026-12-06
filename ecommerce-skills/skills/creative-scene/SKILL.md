@@ -230,7 +230,7 @@ photorealistic, [镜头语言：shot on 85mm, shallow depth of field], no text, 
 4. **定稿后 `--imageSize 2K`** 出正式图。
 5. **要连续改**（先定人，再改姿势，再改搭配）：把上一步的输出作为下一步的 `--images`，每步只改一个维度。
 6. **质检**：构图景别对不对、是否够真实、手部、服装细节是否受控。
-7. **要上架的图**建议过一遍 [detect-task](../detect-task/skill.md) 做投前检测。
+7. **要上架的图**建议过一遍 [detect-task](../detect-task/SKILL.md) 做投前检测。
 
 ---
 

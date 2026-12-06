@@ -56,7 +56,7 @@ content.
   readable type.
 - Where a line says what someone does in a site or app (search, pick, upload,
   confirm), show it done on that screen with `screen-demo.js`
-  ([timeline](../../video-studio/references/timeline.md)): tap or type where
+  ([timeline](../../video-studio-orkas-ai/references/timeline.md)): tap or type where
   the line says, cut to the screen it leads to, and move in on or ring what the
   line points at.
 - Never redraw a captured screen or photo as placeholder bars or a simplified

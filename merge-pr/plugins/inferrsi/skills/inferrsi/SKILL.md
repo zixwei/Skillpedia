@@ -1,0 +1,165 @@
+---
+name: inferrsi
+description: Use InferRSI for day-zero model support, performance optimization, debugging, accuracy repair, engine and plugin version alignment, derived-engine development and independent runtime bring-up. Use it to research bottlenecks, run benchmark sessions and inspect controlled comparisons and evidence.
+---
+
+# InferRSI
+
+The agent investigates and edits. InferRSI executes and evaluates in the user's
+target workspace.
+
+For local calls, resolve `scripts/inferrsi.py` relative to this Skill and run
+`python -X utf8 "<launcher>" <args>` with Python 3.10+. Check `--plugin-info`
+and `--help` for setup. The core bundle needs no pip install. If the launcher
+or interpreter is missing, repair the installed bundle or select a compatible
+interpreter before continuing.
+
+For DSH, follow the [remote startup procedure](references/dsh-remote.md#cli-and-startup).
+
+Run in the target workspace. For setup, check readiness without benchmarking
+or probing hardware. Use `doctor` only when the task needs hardware inspection.
+
+## Load the primary inference task
+
+Choose one row by the requested acceptance result. Run it through the same
+launcher and **read its `instructions` before the first evidence search**.
+If it fails, stop and report which Task is unavailable.
+
+| Requested deliverable | First knowledge command |
+| --- | --- |
+| Support a new model on day zero | `skills enter task-day-0` |
+| Meet a performance target on a working baseline | `skills enter task-performance` |
+| Diagnose a crash, hang or execution failure | `skills enter task-debug` |
+| Repair an accuracy or output-quality regression | `skills enter task-accuracy` |
+| Align engine, framework or plugin versions | `skills enter task-version-alignment` |
+| Build a fork retaining the parent engine's execution core | `skills enter task-derived-engine` |
+| Bring up an independently owned runtime on a target device and OS | `skills enter task-independent-engine` |
+
+Use the actual target stack, workload, acceptance criteria and authorized scope.
+Follow the Task's directions to load supporting material only as needed. Frozen
+evaluations use their assigned Task and knowledge condition, including
+knowledge-off isolation. Setup, dashboard and explicit evidence-ID requests
+use their own commands.
+
+## Confirm task-performance intake
+
+After entering `task-performance`, start a fresh record. Before building,
+profiling, measuring or deciding gates, run
+`task intake evaluate --task task-performance --record <record.json> --json`.
+Use `--source prompt` only for supplied values, `--source repo_inspection`
+for observed facts and `--frozen <user-selected-file>` for a user-selected plan.
+
+For `needs_user_input`, ask the first related batch in the user's language
+using `request_user_input_async` or `request_user_input` when available.
+Wait for actual replies, record each with
+`task intake answer --record <record.json> --question <id> --value <value>`
+or `--unknown`, then re-evaluate. Confirm performance and quality targets
+with direction, numeric bounds or tolerances and units. Confirm baseline,
+benchmark versions and splits, workload, concurrency, profiling and budget.
+
+Before freezing any project performance goal, apply the performance-ceiling-analysis
+procedure to evaluate the proposed target against comparable baseline variation
+and calibrated end-to-end headroom. Preserve the source of each target. Pass the
+calibration and rationale to `session start project --target-review <file>`; the Harness
+computes the feasibility decision before freezing. Revisit unsupported goals or
+collect missing evidence without silently relaxing a user requirement.
+
+For measurements, prepare the actual launch options with
+`session start project --prepare-intake --intake <record.json>` before the
+final brief. Resolve reported mismatches. Preparation starts no measurements.
+At `brief_review: awaiting_confirmation`, read back the complete
+`task_brief.conditions` and prepared `campaign_launch`. Use a separate native
+card to ask for explicit approval even when the initial request was complete.
+Wait for the reply and answer the returned `q:task_brief:...` with `approve`
+or `revise`. Regenerate and show a revised brief for fresh approval. Keep
+preparation read-only until approval. Start using the same record and options
+with `session start project --intake <record.json>`.
+
+## Optimize an ordinary user project
+
+Use the current chat and `session start project --help`. Take the workload,
+scripts, gates and budget from the approved intake. Choose an output directory
+outside the editable project. Declare all execution inputs with `--include`,
+freeze scripts and inputs with `--protocol`, and run the retained paths
+`{candidate}`, `{baseline}` and `{protocol}` with `{result}` as applicable.
+For AB/BA, pass the approved dataset version and split to `--quality-benchmark`
+and have the quality script report `dataset`. Report the numeric score's `unit`
+for AB/BA and service reuse, including percentage-point tolerance where approved.
+
+Work in the returned candidate. For a Codex rollout, record the round's
+starting line in a separate tool call before the first `find`. When the frozen
+knowledge condition allows retrieval, follow the
+[managed-round evidence workflow](references/evidence-and-attribution.md#for-managed-rounds).
+Submit each hypothesis and candidate with `session round`, read feedback and
+retain failed rounds. For a Codex rollout, close the search archive after each round
+using the linked procedure. Collect profiles within the approved scope.
+Use `up_to` for a limit or `exact` for fixed rounds. Reserve time for independent
+`session final`. For early stop, supply `--reason <why>` to retest the retained
+best candidate. `session recover` only collects existing work. Import observed
+usage when available and leave missing values unknown.
+
+## Complete an optimization task benchmark
+
+Default to a fresh chat on the current host unless the user selects the current
+one. Use `benchmarks list/show` and `agents prepare --prompt-file ...` with the
+exact task and runtime revision, entry Skill, launcher, knowledge condition,
+budgets, sampling, environment and output paths. Write a self-contained prompt
+free of prior solutions and history. With `agents dispatch`, `may_create: true`
+permits one native creation call with the exact returned prompt in the requested
+workspace and host/model. Bind the native ID and creation receipt via
+`agents bind`. Monitor with native tools, cancel there if needed and retain outputs
+with `agents record`. If creation is unavailable or uncertain, report it and
+verify any existing session before proceeding. The execution chat owns
+measurement and final reporting and runs without delegating again.
+
+In that chat, use `session start benchmark` with the assigned controls and
+read the frozen `TASK.md`. For a Codex rollout, record the round's starting
+line in a separate tool call before the first `find`. When the frozen knowledge
+condition allows retrieval, follow the
+[managed-round evidence workflow](references/evidence-and-attribution.md#for-managed-rounds).
+When required, run its frozen Find request and read the named card before submitting the first round.
+Submit each candidate and hypothesis with `session round`, inspect independent
+feedback and retain failures. For a Codex rollout, close the search archive after each round
+using the linked procedure. Complete the frozen budget and `session final`.
+Report `summary.json`, round data and observed usage. Recover an interrupted
+attempt with `session recover`.
+
+## Research and diagnose
+
+Use `find "<problem or symptom>"` after entering the Task. Add `--kinds case`
+for past observations. Follow the hit's `read` command with its source and
+revision. Browse sealed libraries with `knowledge navigation` and source builds
+with `knowledge list`.
+Check applicability to the actual workload and stack before using a result.
+For a Codex search capture, record its starting line in a separate tool call
+before the first search.
+Open references as needed.
+
+- [Search, pinned reads and attachments](references/knowledge-search.md)
+- [MindIE for unresolved Ascend questions](references/mindie-lookup.md)
+- [Research receipts and Codex search capture](references/evidence-and-attribution.md)
+
+## Prepare and run a comparison
+
+Load the [comparison procedure](references/comparison.md) before preparing a
+comparison. Preserve the accepted criteria, candidate snapshot and SIAS plane.
+Use `plan` for preview, then `run` within the authorized scope. Inspect the
+existing process and evidence before retrying after an interruption.
+
+## Open the optimization dashboard
+
+Use the existing campaign or run directory. Locally run
+`dashboard --input "<dir>" --live --port 0` and use the returned `dashboard`
+URL. For offline HTML use `dashboard --input "<dir>" --output "<output.html>"`.
+For DSH, follow the [remote dashboard procedure](references/dsh-remote.md#dashboard-and-cleanup).
+Reuse an owned server for the same input. Retain its process or connection
+identity for cleanup.
+
+## Inspect and explain
+
+Use `status --run-id <id> --output-dir <root>` for progress and `report` with
+the same flags to regenerate HTML. Link the report and underlying evidence.
+Report process state, PASS / FAIL / INCONCLUSIVE, and goal acceptance separately.
+Limit claims to the verified scope. Use `evidence record` for legacy manual
+campaigns and the managed session's receipts for managed campaigns. Promotion,
+publication and new measurements require the user's scope.

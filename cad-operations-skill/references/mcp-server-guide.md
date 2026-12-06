@@ -1,0 +1,164 @@
+# CAD Operations Skill — MCP Server 与自动出图 Web 网关指南
+
+本文档说明如何启动和接入 `cad_skill_core.mcp` 提供的标准 **MCP（Model Context Protocol）Server** 与 **自动出图网站 FastAPI HTTP 网关**。
+
+> **组件版本与兼容边界说明**
+> - **运行时与技能包版本 (`cad-2d-skill` / `cad-operations` 10 技能)**：`2.15.0`（标识 CLI 命令、二维/三维/多专业出图与存量精改引擎版本，含 1 个根路由技能 + 9 个配套子技能）。
+> - **MCP 服务端接口协议版本 (`serverInfo.version`)**：`2.1.0`（标识 `/mcp` JSON-RPC 2.0 42 项工具契约、按专业域 `--domain` 动态裁剪与 `/api/v1/*` 网关版本，兼容 MCP `2024-11-05` 与 `2025-03-26`）。
+
+---
+
+## 1. 本地 AI 客户端接入（`stdio` 模式）
+
+支持 Claude Desktop、Cursor、Codex、Antigravity 等所有兼容 MCP `2024-11-05` / `2025-03-26` JSON-RPC `stdio` 协议的客户端。
+
+### `mcpServers` 配置示例
+
+```json
+{
+  "mcpServers": {
+    "cad-operations-skill": {
+      "command": "D:\\Python312\\python.exe",
+      "args": [
+        "-B",
+        "-m",
+        "cad_skill_core.cli",
+        "mcp-stdio",
+        "--workspace",
+        "D:\\CAD-Workspace\\cad-operations-skill\\output\\mcp_workspace"
+      ],
+      "env": {
+        "PYTHONPATH": "D:\\CAD-Workspace\\cad-operations-skill\\runtime\\cad-2d-skill\\src"
+      }
+    }
+  }
+}
+```
+
+---
+
+## 2. 自动出图网站与远程 Agent 接入（HTTP 模式）
+
+启动命令：
+
+```powershell
+$env:PYTHONPATH="D:\CAD-Workspace\cad-operations-skill\runtime\cad-2d-skill\src"
+D:\Python312\python.exe -B -m cad_skill_core.cli mcp-http --host 127.0.0.1 --port 8765
+```
+
+### 核心 HTTP 端点
+
+| 端点 | 方法 | 用途 |
+| :--- | :--- | :--- |
+| `/` 或 `/showcase` | `GET` | 内置 **四区工程样图与实证门户（Showcase Portal）**（机械/土木桥梁/环境水务/电气暖通案例一键载入 Studio） |
+| `/studio` | `GET` | 内置中文 **CAD 智能自动出图与精改工作台（Web Studio 2.0）**（支持二维矢量点选/框选、红绿叠图 Diff、三维拖拽检视与步骤回放） |
+| `/mcp` | `POST` | 标准 MCP Streamable HTTP JSON-RPC 2.0 接口 |
+| `/api/v1/health` | `GET` | 服务状态、协议版本、已注册工具数、鉴权开启状态与沙箱路径 |
+| `/api/v1/drivers` | `GET` | 本机 AutoCAD（2021–2026）与国产 CAD（中望/浩辰/CAXA/ODA/LibreDWG）实时探测矩阵 |
+| `/api/v1/standards` | `GET` | 列出内置 4 套多行业制图标准预设包（机械精加工 / 重工夹具 / 市政土建 / ISO 国际蓝图） |
+| `/api/v1/standards/enterprise-pack` | `POST` | 创建、检视或套用企业院标包（`.cad-pack.zip`，封装 `INSERT+ATTRIB` 属性图框、`.ctb` 与标准件 `BLOCK` 符号库） |
+| `/api/v1/uploads` | `POST` | 上传本地 `.dxf` / `.dwg` / `.step` / `.docx` / `.doc` / `.pdf` / `.cad-pack.zip` / `.ctb` 至受控沙箱 |
+| `/api/v1/tasks/compile` | `POST` | 从项目书 Markdown / Word / PDF 参数表编译 `DrawingSpec` |
+| `/api/v1/tasks/generate` | `POST` | 同步生成二维/三维图纸（支持 `standard_profile` 标准切换并自动返回 `rubric_score`） |
+| `/api/v1/tasks/revise` | `POST` | 基于图元 Handle 与 SHA-256 指纹执行原子局部改图 |
+| `/api/v1/tasks/revise-nl` | `POST` | 基于蓝色虚线框选坐标（或图元 Handle）执行口语化自然语言直接改图并联动刷新画布 |
+| `/api/v1/tasks/redline-closeout` | `POST` | 审图红线批注 PDF（支持单页/多页按页图纸关联与总数核验）自动改图并生成逐条销项回复单 PDF |
+| `/api/v1/tasks/score` | `POST` | 对任务图纸或任意 DXF 执行 100 分制五维工程审图打分（兼容 `cad-1000-hours` `rubrics.json`） |
+| `/api/v1/tasks/acceptance` | `POST` | 统一分级验收入口（`light` / `delivery`，支持本机 CAD 或 `driver_preference="opensource"` + `.ctb` 双引擎矢量 PDF 交付核验） |
+| `/api/v1/tasks/{task_id}/acceptance` | `GET` | 读取指定任务的哈希绑定统一分级验收报告（与 CLI、MCP 同源） |
+| `/api/v1/mechanical/tolerance-dfm` | `POST` | `GB/T 1800` / `ISO 286` 孔轴公差配合解算、一维极值/RSS 尺寸链与机械 DFM 审查 |
+| `/api/v1/civil/calc` | `POST` | 公路桥梁水文、截面（T 梁/单箱多室箱梁）、连续多跨包络、弯斜桥放样、`E1/E2` 抗震、三维钢束防碰撞与 Word 毕设论文生成 |
+| `/api/v1/civil/generate` | `POST` | 生成土木与桥梁审计级 CAD 图纸（总体布置、横断面、钢束布置、桥墩桥台及支座、力学影响线与包络图） |
+| `/api/v1/env/generate` | `POST` | 污水处理厂水力高程剖面、厂区总平管综交叉/共线净距防碰撞、阀门井大样与暴雨非恒定流调蓄路由 |
+| `/api/v1/electrical/analysis` | `POST` | `IEC 60909` 三相短路电流与断路器动热稳定校验、主接线拓扑审计及直流防跳二次原理图 DXF 生成 |
+| `/api/v1/hvac/generate` | `POST` | 天正建筑 `ACAD_PROXY_ENTITY` 无损底图重建、`GB/T 50114` 多层/高层供暖轴测图与材料表生成及分层审查 |
+| `/api/v1/benchmark/cad1k` | `POST` | 运行免视频 `cad-1000-hours` 离线工程基准评测套件并返回成绩单 |
+| `/api/v1/tasks/{task_id}` | `GET` | 查询任务状态、审计摘要与产物清单 |
+| `/api/v1/tasks/{task_id}/artifacts/{filename}` | `GET` | 安全下载 `.dxf` / `.svg` / `.png` / `.pdf` / `.step` / `.stl` / `.obj` / `.glb` / `audit.json` |
+| `/api/v1/jobs` | `POST` / `GET` | 提交或列出 **独立子进程隔离的异步出图任务**（`queued` → `running` → `completed`） |
+| `/api/v1/jobs/{job_id}` | `GET` | 查询异步任务实时状态、耗时与结果 |
+| `/api/v1/jobs/{job_id}/cancel` | `POST` | 安全取消排队中或运行中的异步任务 |
+| `/api/v1/tasks/generate-stream` | `POST` | **边画边看**：生成并以 SSE 逐阶段推送（`start` → `stage`* → `process` → `result` → `done`）；参数同 `generate`，另加 `pace_ms` 观看节奏（不拖慢生成本身） |
+| `/api/v1/tasks/{task_id}/process` | `GET` | 读取任务图纸的制图步骤日志（`cad-process-journal/v1`）与坐标化检查结果（`cad-process-checks/v1`） |
+| `/api/v1/process` | `POST` | 同上，按 `task_id` 或沙箱内 `dxf_path` 读取 |
+| `/api/v1/live-draw` | `POST` | 按步骤把图纸重画进运行中的 AutoCAD/中望/浩辰（Windows COM，默认新建文档）、监听 DXF，或只生成 `live_draw.ps1` 脚本 |
+
+### 生产部署安全环境变量（可选）
+
+- `CAD_API_KEY`：设置后自动对 `/mcp` 与 `/api/v1/*` 启用常量时间 `Bearer <token>` / `X-API-Key` 鉴权（未设置时保持本地开发免密模式）。
+- `CAD_CORS_ORIGINS`：逗号分隔的允许跨域前端源列表（如 `http://localhost:3000`）。
+
+---
+
+## 3. 已暴露的 MCP Tools（当前 42 个，以 `tools/list` / `/api/v1/health` 返回为准；支持 `--domain core|mechanical|3d|civil|hvac|electrical|environmental|revision|standards` 按 9 个专业域动态挂载）
+
+1. `cad_doctor`：诊断 Python 渲染栈、本机中文字体覆盖率、三维内核能力与多厂商 CAD 驱动状态。
+2. `cad_compile_spec`：解析项目书/手册/CSV/DOCX/PDF，编译 `DrawingSpec`（自动融合已确认的项目制图偏好记忆）并拦截缺失尺寸与冲突参数。
+3. `cad_validate_spec`：严格校验 `DrawingSpec` 结构、尺寸锚点与溯源完整性。
+4. `cad_learn_standard`：从参考样图 `.dxf`、施工图册文件夹（多张 `.dxf`）及学院参考说明书 `.docx` 自动反向提取图层、线宽、字高、`DIMSTYLE`、图号前缀习惯以及 Word 页边距/封面栏标签/三级标题字号/三线表样式，沉淀至 `.cad-memory/`（自动剥离样本学生个人信息）。
+5. `cad_generate_mechanical_2d`：生成国标/ISO 三视图零件与装配图（支持 `standard_profile` 标准预设切换、自动避让修复与实时 `rubric_score`）。
+6. `cad_generate_electrical_sld`：生成单母/分段/双母电气主接线图（DXF/SVG/PDF/PNG + 交叉审计 + 制图步骤日志 `*.journal.json` + 坐标化检查 `*.checks.json`；调用带 `_meta.progressToken` 时逐阶段发送 `notifications/progress`）。
+7. `cad_generate_pavement`：生成道路路面结构设计图（原生 `HATCH` + `DIMENSION` 审计级 DXF + PNG）。
+8. `cad_inventory_dxf`：列出 DXF 可编辑图元句柄（Handle）、坐标与当前 SHA-256。
+9. `cad_revise_dxf`：执行带 `DocumentCheckpoint` 回滚保护的局部原子改图（支持 `dry_run`）。
+10. `cad_revise_by_nl`：基于框选区域或图元句柄执行多子句自然语言直接改图，写盘后自动重读 DXF 逐项核对物理尺寸（`PostConditionVerifier`）。
+11. `cad_preview_and_diff`：渲染局部放大 PNG 区域图或改图前后对比图；传 `process_stage=k` 时渲染“画到第 k 步”的图纸（返回 `next_stage_index`，可逐步给聊天用户看图）。
+12. `cad_generate_3d`：生成并独立回测水密流形三维模型（`model.step` AP214 / `.stl` / `.obj` / `.glb` / `model3d.dxf` / `iso.png` / `audit-3d.json`）。
+13. `cad_project_3d_to_2d`：将三维规约 `Model3DSpec` 正交/剖视投影为多视图二维 `DrawingSpec`。
+14. `cad_list_drivers`：只读探测本机安装的 AutoCAD（2021–2026）、中望 CAD（ZWCAD）、浩辰 CAD（GstarCAD）、CAXA 电子图板及 ODA 转换器矩阵。
+15. `cad_verify_roundtrip`：核验 DWG ↔ DXF 双向往返前后的图层、块、布局、样式、图元数与总包围盒结构无损性。
+16. `cad_compile_3d_spec`：将中英文口语化描述或项目书文档编译为三维 `Model3DSpec`。
+17. `cad_open_viewer`：打开 MCP App 常驻交互式蓝图与三维审图台。
+18. `cad_app_load_scene`：供 MCP App 画布内部加载二维矢量图元与三维棱线网格（默认附带 `process`：步骤日志与检查标记）。
+19. `cad_score_drawing`：执行 100 分制五维工程审图打分（评定 `S/A/B/C/D` 级，兼容 `cad-1000-hours` `rubrics.json`），并可通过 `include_unified_acceptance=true` 执行统一分级验收（`light` / `delivery`）。
+20. `cad_run_cad1k_eval`：运行免视频 `cad-1000-hours` 离线工程基准评测套件。
+21. `cad_audit_legacy_drawing`：对任意外部/历史存量 DXF 执行六维体检与确定性自动清洗（按 `$INSUNITS` 换算接缝容差并保留三维高程几何）。
+22. `cad_apply_revision_ir`：执行统一结构化改图中间表示（`cad-revision-ir/v2.3`，覆盖 10 种几何增删改特征原语 + 事后重开 DXF 逐项物理核验）。
+23. `cad_vector_diff`：计算改图前后句柄级与图块引用级红绿矢量叠加差异。
+24. `cad_manage_preferences`：查询、带作用域识别的口语教学（自动区分「这张」单图临时要求与「以后/本项目」长期偏好）、样图内容哈希去重提取、确认/停用及成对出图验收（`evaluate_paired`）。
+25. `cad_generate_feature_graph`：基于自由轮廓 + 可组合特征图谱（`cad-feature-graph/v1`：多边形/T 型板/圆角倒角/阵列孔/腰形槽/矩形方槽）生成非标异形件国标三视图。
+26. `cad_manage_regressions`：沉淀错题或审图修正案例（含出错条件、修复动作、无参可迁移检查 `transferable_checks`，以及统一验收反例包 `capture_acceptance` / `replay_acceptance_bundle`），支持按零件族/操作类型检索（`query`）、异参新图双图验证晋升（`promote`）与一键回放核验（`replay`）。
+27. `cad_civil_bridge_calc`：零外部软件依赖的公路桥梁结构计算与跨图一致性/电算表超限校核引擎（`JTG D60-2015` / `JTG 3362-2018`）。
+28. `cad_generate_civil_bridge`：生成 5 类公路桥梁与结构力学审计级 CAD 图纸（原生 `ARCHTICK` 建筑斜线标注、圆柱桩 S 折断符、地面线、100 分制审图评分）。
+29. `cad_get_drawing_process`：说明一张图是怎么画出来的——按顺序的制图阶段（生成时实录，或按图层推断并明确标注）及每步依据参数，加上按坐标标注的检查发现、已通过项与未检查项（只读）。
+30. `cad_live_draw`：在运行中的 AutoCAD/中望/浩辰 里按步骤重画（Windows COM，默认新建文档）、写入监听 DXF，或只生成 `live_draw.ps1`；逐步发送进度并列出跳过的图元类型。
+31. `cad_propagate_fixture_change`：声明式三维/二维装配联动工程变更引擎（支持 `drilling_jig`、`flange_bolted_joint`、`bearing_cap_assembly` 多体 STEP/GLB 贴合面与同轴度实测校核、`GB/T 70.1` / `5782` 紧固件自动选型、二维全剖视图与 BOM 明细表同步及工程师决策一键重算）。
+32. `cad_run_acceptance`：统一分级验收工具（`light` / `delivery`，支持本机 AutoCAD/中望/浩辰或 `--driver opensource` 无 GUI 纯服务端 `.ctb` 双引擎矢量 PDF 交付核验）。
+33. `cad_project_external_3d`：外部 `.step/.stp/.stl/.glb` 三维实体消隐（HLR）与全剖/半剖 `ANSI31` 剖面二维三视图投射（可选前置 `boolean_step`）。
+34. `cad_grip_edit`：零漂移单句柄微调 `DIMENSION` / `LEADER` / `TEXT` / `MTEXT` 夹点坐标（严格锁定公称测量值与未改图元）。
+35. `cad_generate_wwtp`：污水处理厂全套工具（水力高程剖面、厂区总平管综交叉三维净距防碰撞与检查井坐标表、标准阀门井大样图、暴雨非恒定流溢流调蓄路由）。
+36. `cad_redline_closeout`：审图中心红线批注 PDF（`/Annots` 或红色云线矢量框 + 中文批注）配准、生成哈希锁 `CommentLedger`、自动逐条局部改图并输出销项回复单 PDF。
+37. `cad_tolerance_and_dfm`：`GB/T 1800` / `ISO 286` 孔轴公差配合解算（如 `Ø40 H7/g6`）、一维尺寸链极值/均方根（RSS）校核与机械 DFM 工艺防呆审查（只读安全工具）。
+38. `cad_manage_enterprise_pack`：创建、检视或套用可移植企业院标包（`.cad-pack.zip`，封装自定义 `INSERT+ATTRIB` 属性图框、会签栏、`.ctb` 样式表与标准件 `BLOCK` 符号库）。
+39. `cad_electrical_analysis`：`IEC 60909` 三相短路电流与断路器动热稳定校验、独立主接线拓扑连通性审计及直流控制防跳回路 + 端子排二次原理图出图。
+40. `cad_reconstruct_tianzheng`：动态解析 `doc.classes` 中天正建筑（`T20`/`TArch` `TCH_*`/`TDb*`）`ACAD_PROXY_ENTITY` 二进制墙体、门窗洞口、构造柱、楼梯与 GBK 标注并重建为标准 `ARCH-*` 图层原生图元（对无法识别的代理实体原样保留并列出 `unrecognized_proxies`，严禁误删或覆盖原文件）。
+41. `cad_generate_hvac`：基于统一热网模型 `HeatingNetworkModel` 与建筑条件底图 DXF，一键生成全套 5 张 `GB/T 50114-2010` 热水供暖施工图（`暖施-01`..`暖施-05`：首层/标准层/顶层平面图、正面斜二测系统轴测图、设计说明及设备材料表，原子确定性落盘）并执行图集一致性校核。
+42. `cad_audit_hvac`：只读审计单张暖通 DXF、全套 `暖施-01`..`暖施-05` 施工图集或 `HeatingNetworkModel` 拓扑（核验必出图号齐全性、干管/立管/散热器/表格实绘图元数量、总回水管 `Z1` 管径/长度/坡度参数一致性、`MTEXT`/`TEXT` 图例与零文字重叠）。
+
+## 4. MCP Resources 与 Prompts
+
+- **Resources**：
+  - `ui://cad-operations/viewer.html`
+  - `cad://standards/gb-mechanical`
+  - `cad://standards/presets`
+  - `cad://schemas/drawing-spec`
+  - `cad://schemas/model-3d-spec`
+  - `cad://revision/operations`
+  - `cad://tasks/{task_id}/audit`
+  - `cad://tasks/{task_id}/acceptance`
+  - `cad://tasks/{task_id}/process`（制图步骤日志 + 坐标化检查结果）
+- **Prompts**：
+  - `draft-from-brief`
+  - `safe-dxf-revision`
+
+## 5. 制图过程可视化（步骤日志 · 回放 · 检查上图 · 实时推送 · CAD 逐步重画）
+
+| 能力 | 入口 | 说明 |
+| :--- | :--- | :--- |
+| 步骤日志 | `<stem>.journal.json`（`cad-process-journal/v1`） | 每个阶段记录标题、依据参数 `basis`、新增图元句柄、范围框和耗时。主接线图由生成器边画边记（`inferred: false`）；其它图纸按图层常规顺序推断（`inferred: true`，界面标为“按图层推断”）。DXF 被修改后哈希不符，自动改回推断，不会拿旧日志冒充。 |
+| Studio 回放 | `/studio` 画布底部时间轴 | ▶ 回放 / 上一步 / 下一步 / 拖动进度条；当前阶段橙色高亮并框出范围，标出依据参数；“步骤与检查”面板可点选任一步。 |
+| 检查上图 | `<stem>.checks.json`（`cad-process-checks/v1`） | 无接点的线路交叉、文字重叠等发现按图纸坐标标在图上，并随所属阶段出现；同时列出“已检查通过”和“没有检查的内容”，干净的画布不等于工程审批通过。 |
+| 实时推送 | `POST /api/v1/tasks/generate-stream`、MCP `notifications/progress` | Studio “🎬 边画边看”逐阶段画到画布；主接线图为生成时直播（临时句柄 `~n`，完成后换成正式 DXF 句柄），其它领域为成图后按日志回放（`replay: true`）。 |
+| CAD 逐步重画 | `POST /api/v1/live-draw`、Studio “🖥️ CAD 重画” | Windows 上通过 COM 在运行中的 AutoCAD/中望/浩辰 **新建文档** 里按阶段画出并自动缩放（需显式 `target=active_document` 才画进当前图；脚本从不保存或关闭用户图纸）；`watched_dxf` 模式在任意平台按阶段原子改写沙箱内 DXF；`script_only` 只生成 `live_draw.ps1`。COM 不支持的图元类型（标注、填充、块）会计数并在报告中列出。 |
+
+> MCP 入口：`cad_get_drawing_process`（只读，读取步骤与检查）、`cad_live_draw`（按步骤重画，READ_ONLY 模式下禁用）、`cad_preview_and_diff` 的 `process_stage`、`cad_app_load_scene` 的 `process` 字段，以及 `cad://tasks/{task_id}/process` 资源。

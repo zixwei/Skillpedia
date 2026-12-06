@@ -1,6 +1,6 @@
 # Maintaining the library
 
-**For the repository owner only.** If you are making a film for a user, go back to [`AGENTS.md`](AGENTS.md): nothing here applies.
+**For the repository owner only.** If you are making a film for a user, go back to [`AGENTS.md`](AGENTS.upstream.md): nothing here applies.
 
 ## Add a style
 

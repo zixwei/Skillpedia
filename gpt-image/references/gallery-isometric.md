@@ -31,7 +31,7 @@ Use warm amber interiors against deep teal evening shadows, tactile brick, glaze
 ```
 
 - Visual QA: The main street layout, fountain and three requested shop names remain clear. Cutaway rooms, jazz lounge, spiral staircase and rooftop greenhouse appear. The result has two enclosed storeys plus roof space, short of the requested three enclosed storeys.
-- Run evidence: [Sunburst sample runs](../../../docs/sunburst-samples.md).
+- Run evidence: [Sunburst sample runs](../docs/sunburst-samples.md).
 
 ### No. 55 · Isometric fantasy village map
 

@@ -66,7 +66,7 @@ dlazy gpt-image-2 \
 | --- | --- |
 | 折叠摆放 | 袖子折在身上，模型算不出袖子长度 |
 | 大面积褶皱 | 褶皱会被当成结构撑成怪形状 |
-| 已带人体 | 真人上身图请用 [one-shot](../one-shot/skill.md) |
+| 已带人体 | 真人上身图请用 [one-shot](../one-shot/SKILL.md) |
 | 套装同框 | 拆成单件分别跑 |
 
 ---
@@ -197,7 +197,7 @@ No mannequin, no person, no visible support, no text.
 | 版型被撑胖 | 只说了加体积没说保比例 | 追加保比例句：`Add volume, not size.` |
 | 领口是平的黑洞 | 未描述内里 | 追加领口内里句 |
 | 袖子直挺挺贴身侧 | 未描述袖姿 | 追加 `hanging slightly forward and away from the body` |
-| 织法糊了 | `--quality medium` | 改 `high`；或接 [material-enhancement](../material-enhancement/skill.md) |
+| 织法糊了 | `--quality medium` | 改 `high`；或接 [material-enhancement](../material-enhancement/SKILL.md) |
 | 折叠摆放的图效果很差 | 输入违规 | 重拍成完全摊平的平铺图 |
 
 ---

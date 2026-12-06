@@ -7,7 +7,7 @@ description: 商品精修、去褶皱。随手拍的商品图 → 可直接上�
 
 把**随手拍的商品图**修成**可上架的精修图**：压平褶皱、摆正对称、匀光、提纯背景。
 
-和 [material-enhancement](../material-enhancement/skill.md) 的分工：material-enhancement 修**面料纹理**（在模特图上），本技能修**摆放与光照**（在商品图上）。两者可以串起来用。
+和 [material-enhancement](../material-enhancement/SKILL.md) 的分工：material-enhancement 修**面料纹理**（在模特图上），本技能修**摆放与光照**（在商品图上）。两者可以串起来用。
 
 ---
 
@@ -196,7 +196,7 @@ Photorealistic, print-ready, no text, no watermark.
 3. **写保真句 + 背景句**；如果商品有结构性褶皱，务必加「不许压平」句。
 4. **`--quality high`** → `--batch 2` 挑图，落盘到 `docs/item-repair/`。
 5. **并排对比原图**：结构褶是否还在、五金位置是否没动、有没有被磨皮、商品缺陷有没有被不当抹除。
-6. **需要面料纹理进一步提升**时，接 [material-enhancement](../material-enhancement/skill.md)。
+6. **需要面料纹理进一步提升**时，接 [material-enhancement](../material-enhancement/SKILL.md)。
 
 ---
 

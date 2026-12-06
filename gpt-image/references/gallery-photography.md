@@ -131,4 +131,4 @@ gpt-image --model gpt-image-2.6-flare -i docs/character-design/character-sheet.p
 ```
 
 - Visual QA: Nine cells show a blocked lens, bad framing, motion blur, spilled drinks and rain. Hair, glasses and jacket details recur, but the result shifts toward live-action cosplay; exact facial identity is not guaranteed.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md).

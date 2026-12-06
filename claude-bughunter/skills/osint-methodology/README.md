@@ -59,7 +59,7 @@ The full content lives in this `SKILL.md` (or in `docs/full-skills/osint-methodo
 
 ## Self-test
 
-Run the prompts in [`../../tests/smoke-test-prompts.md`](../../tests/smoke-test-prompts.md) to verify skill behavior after install. Methodology-targeted prompts are tagged in the test file.
+Run the prompts in `../../tests/smoke-test-prompts.md` to verify skill behavior after install. Methodology-targeted prompts are tagged in the test file.
 
 ## License
 

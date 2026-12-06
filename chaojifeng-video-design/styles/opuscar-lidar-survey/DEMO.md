@@ -14,7 +14,7 @@ Arc: a claim (a July 2016 aerial photo, nothing but canopy) → the medium chang
 
 Native moves spent: *photo to points* at the opening; *the canopy peel* as the signature shot; *points condense* at the turn; *the section* for the detail; *the window* (the survey area as a stage inside the dim, unpeeled cloud) throughout; *the regrowth* as the ending.
 
-Every number and its source is in [`demo/FACTS.md`](demo/FACTS.md); measured values are labelled as measured or traced on screen.
+Every number and its source is in `demo/FACTS.md`; measured values are labelled as measured or traced on screen.
 
 ## Shots
 

@@ -14,7 +14,7 @@ Arc: a claim (a printed atlas page of the 1960 sea, its serif name 咸海) → t
 
 Native moves spent: *the map against the photograph* at the reveal; *time rings in a locked frame* as the signature shot; *the range line* for the human scale; *colour returns where the story turns* for the North Aral; *the dive and the climb* as bookends; *the reticle becomes the frame* for the end card.
 
-Measured values are labelled as measured on screen; every number and its source is in [`demo/FACTS.md`](demo/FACTS.md).
+Measured values are labelled as measured on screen; every number and its source is in `demo/FACTS.md`.
 
 ## Shots
 

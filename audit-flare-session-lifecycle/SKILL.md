@@ -113,11 +113,11 @@ is supplied by this knowledge.
 
 | Question | Route |
 |---|---|
-| What may leave Python preparation and be reconstructed by Rust? | Existing [weight-loading owner](../../../../playbooks/optimization/weight-loading-optimization/SKILL.md#10-separate-preparation-from-serving), including its Flare preparation reference |
+| What may leave Python preparation and be reconstructed by Rust? | Existing [weight-loading owner](playbooks/optimization/weight-loading-optimization/SKILL.md#10-separate-preparation-from-serving), including its Flare preparation reference |
 | What constitutes a restorable Flare checkpoint? | [Complete state and lifetimes](references/lifecycle.md#complete-state) |
 | Why did a host match fail to save prefill? | [Admission outcomes](references/diagnostics.md#admission-outcomes) |
 | What must remain live after cancellation? | [Transfer and fence ledger](references/lifecycle.md#ownership-and-completion) |
-| Is this vLLM connector retention or LMCache MP tier policy? | Their separate [vLLM](../../vllm/audit-vllm-kv-lifetimes/SKILL.md) and [LMCache](../../lmcache/kv-tier-management/SKILL.md) owners; do not transplant those contracts |
+| Is this vLLM connector retention or LMCache MP tier policy? | Their separate [vLLM](../vllm/audit-vllm-kv-lifetimes/SKILL.md) and [LMCache](lmcache/kv-tier-management/SKILL.md) owners; do not transplant those contracts |
 
 ## Inputs
 

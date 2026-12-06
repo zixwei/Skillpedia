@@ -88,7 +88,7 @@ serialization for both 2.6 variants, default endpoint routing, output saving,
 and errors without model fallback. Live checks on 2026-11-09 completed four
 Flare generations and four single-reference edits through the repository CLI.
 One further generation was rejected at output moderation with no retry.
-The saved outputs were visually inspected; see the [sample record](../../../docs/image-2.6-samples.md)
+The saved outputs were visually inspected; see the [sample record](../docs/image-2.6-samples.md)
 for prompts, settings and limitations. 2.6 Sunburst and the other parameter
 combinations remain unverified.
 
@@ -97,7 +97,7 @@ The CLI outputs PNG/JPEG/WebP and native GIF on 2.6. GIF accepts `--frames`
 masks and compression. Frame sizes must be multiples of 16; the API checks the
 request pixel budget. A native 9-frame Flare GIF edit was inspected on 2026-11-09.
 `gpt-image animate` also assembles a sprite sheet locally with no API request.
-See [creative workflows](../../../docs/creative-workflows.md) for results and limits.
+See [creative workflows](../docs/creative-workflows.md) for results and limits.
 SVG, complexity control and markup-guided editing are not exposed by this CLI yet.
 Historical 2.5 samples are not evidence of 2.6 output quality.
 
@@ -117,7 +117,7 @@ captured a private fingerprint and passed the verified credential to the CLI.
 A separate read-only audit verified the current local credential and account
 through `/v1/me` and `/v1/models` (HTTP 200). Model metadata lookup
 alone cannot establish generation availability. See the
-[samples, exact settings and visual checks](../../../docs/sunburst-samples.md).
+[samples, exact settings and visual checks](../docs/sunburst-samples.md).
 
 These runs cover Sunburst generation and single-reference editing. Flare,
 masks, transparency, `xhigh`/`max`, explicit 2.5 input fidelity, and the separate

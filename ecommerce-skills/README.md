@@ -30,7 +30,7 @@
 
 ### 商品上身 — 让商品出现在人身上
 
-#### [flat-lay](skills/flat-lay/skill.md) — 服装图一键上身试穿
+#### [flat-lay](skills/flat-lay/SKILL.md) — 服装图一键上身试穿
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/flat-lay/garment-flatlay.jpg" alt="输入 · 服装平铺图 800×800" height="168"><br><sub>输入 · 服装平铺图 800×800</sub></td>
@@ -53,7 +53,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [wear-everything](skills/wear-everything/skill.md) — 鞋包配饰真人穿戴
+#### [wear-everything](skills/wear-everything/SKILL.md) — 鞋包配饰真人穿戴
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/wear-everything/product-sunglasses.jpg" alt="输入 · 玳瑁色方框墨镜 768×1024" height="168"><br><sub>输入 · 玳瑁色方框墨镜 768×1024</sub></td>
@@ -76,7 +76,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [image-fusion](skills/image-fusion/skill.md) — 多单品自由搭配融图
+#### [image-fusion](skills/image-fusion/SKILL.md) — 多单品自由搭配融图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/image-fusion/item-sweater.jpg" alt="输入 1 · 麻花针织毛衣" height="168"><br><sub>输入 1 · 麻花针织毛衣</sub></td>
@@ -102,7 +102,7 @@ dlazy seedream-5.0 \
 
 ### 单图变多图 — 一张图裂变成一屏
 
-#### [one-shot](skills/one-shot/skill.md) — 换模特 / 换背景
+#### [one-shot](skills/one-shot/SKILL.md) — 换模特 / 换背景
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/one-shot/source-model.jpg" alt="输入 · 原模特图 768×1024" height="168"><br><sub>输入 · 原模特图 768×1024</sub></td>
@@ -124,7 +124,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [fission-pattern](skills/fission-pattern/skill.md) — 一张图裂变完整套图
+#### [fission-pattern](skills/fission-pattern/SKILL.md) — 一张图裂变完整套图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/fission-pattern/product-watch.jpg" alt="输入 · 商品图" height="168"><br><sub>输入 · 商品图</sub></td>
@@ -148,7 +148,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-detail](skills/item-detail/skill.md) — 一键生成全套详情图
+#### [item-detail](skills/item-detail/SKILL.md) — 一键生成全套详情图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-detail/product-flatlay.jpg" alt="输入 · 商品平铺图 800×800" height="168"><br><sub>输入 · 商品平铺图 800×800</sub></td>
@@ -171,7 +171,7 @@ dlazy seedream-5.0-pro \
 
 ### 图片创作 — 从零造图
 
-#### [creative-scene](skills/creative-scene/skill.md) — 创意生图 + 改模特/姿势/搭配模板
+#### [creative-scene](skills/creative-scene/SKILL.md) — 创意生图 + 改模特/姿势/搭配模板
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/creative-scene/example-output.jpg" alt="输出 · 3:4 / 2K · 18 credits" height="168"><br><sub>输出 · 3:4 / 2K · 18 credits</sub></td>
@@ -193,7 +193,7 @@ dlazy banana-pro \
 
 ### 企业功能 — 规模化与质量把关
 
-#### [batch-image](skills/batch-image/skill.md) — 多商品批量生图流水线
+#### [batch-image](skills/batch-image/SKILL.md) — 多商品批量生图流水线
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/batch-image/sku-a-sweater.jpg" alt="输入 · SKU001 毛衣" height="168"><br><sub>输入 · SKU001 毛衣</sub></td>
@@ -222,7 +222,7 @@ done
 
 </details>
 
-#### [detect-task](skills/detect-task/skill.md) — 投前检测（AI 图质检）
+#### [detect-task](skills/detect-task/SKILL.md) — 投前检测（AI 图质检）
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/detect-task/candidate.jpg" alt="输入 · 待检图（flat-lay 的输出）" height="168"><br><sub>输入 · 待检图（flat-lay 的输出）</sub></td>
@@ -261,7 +261,7 @@ dlazy claude-sonnet-5 \
 
 ### 自定义功能 — 单点能力
 
-#### [to-3d](skills/to-3d/skill.md) — 平铺图转 3D 立体图
+#### [to-3d](skills/to-3d/SKILL.md) — 平铺图转 3D 立体图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/to-3d/garment-flatlay.jpg" alt="输入 · 平铺图 800×800" height="168"><br><sub>输入 · 平铺图 800×800</sub></td>
@@ -283,7 +283,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-extraction](skills/clothing-extraction/skill.md) — 从任意图提取商品平铺图
+#### [clothing-extraction](skills/clothing-extraction/SKILL.md) — 从任意图提取商品平铺图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-extraction/source-photo.jpg" alt="输入 · 真人街拍图 480×640" height="168"><br><sub>输入 · 真人街拍图 480×640</sub></td>
@@ -305,7 +305,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [fabric-on-body](skills/fabric-on-body/skill.md) — 一键替换服装面料
+#### [fabric-on-body](skills/fabric-on-body/SKILL.md) — 一键替换服装面料
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/fabric-on-body/style-sheet.jpg" alt="输入 · 服装版式图 800×800" height="168"><br><sub>输入 · 服装版式图 800×800</sub></td>
@@ -328,7 +328,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-detail](skills/clothing-detail/skill.md) — 服装细节放大图
+#### [clothing-detail](skills/clothing-detail/SKILL.md) — 服装细节放大图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-detail/garment-flatlay.jpg" alt="输入 · 服装平铺图 800×800" height="168"><br><sub>输入 · 服装平铺图 800×800</sub></td>
@@ -350,7 +350,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [clothing-grass-planting](skills/clothing-grass-planting/skill.md) — 相同穿搭改模特场景姿势
+#### [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) — 相同穿搭改模特场景姿势
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/clothing-grass-planting/source-outfit.jpg" alt="输入 · 原穿搭图" height="168"><br><sub>输入 · 原穿搭图</sub></td>
@@ -373,7 +373,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-selling-point](skills/item-selling-point/skill.md) — 商品图生成电商主图
+#### [item-selling-point](skills/item-selling-point/SKILL.md) — 商品图生成电商主图
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-selling-point/product-shoes.jpg" alt="输入 · 商品图 800×800" height="168"><br><sub>输入 · 商品图 800×800</sub></td>
@@ -394,7 +394,7 @@ dlazy seedream-5.0-pro \
 
 </details>
 
-#### [item-change-background](skills/item-change-background/skill.md) — 商品换背景
+#### [item-change-background](skills/item-change-background/SKILL.md) — 商品换背景
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-change-background/product-shoes.jpg" alt="输入 · 白底商品图 800×800" height="168"><br><sub>输入 · 白底商品图 800×800</sub></td>
@@ -416,7 +416,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [remove-watermark](skills/remove-watermark/skill.md) — 去水印去文字
+#### [remove-watermark](skills/remove-watermark/SKILL.md) — 去水印去文字
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/remove-watermark/source-watermarked.jpg" alt="输入 · 带边框/文案/角标的促销图" height="168"><br><sub>输入 · 带边框/文案/角标的促销图</sub></td>
@@ -440,7 +440,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [material-enhancement](skills/material-enhancement/skill.md) — 材质质感增强
+#### [material-enhancement](skills/material-enhancement/SKILL.md) — 材质质感增强
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/material-enhancement/source-image.jpg" alt="输入 · 待增强上身图 1024×1536" height="168"><br><sub>输入 · 待增强上身图 1024×1536</sub></td>
@@ -463,7 +463,7 @@ dlazy gpt-image-2 \
 
 </details>
 
-#### [item-repair](skills/item-repair/skill.md) — 商品精修 / 去褶皱
+#### [item-repair](skills/item-repair/SKILL.md) — 商品精修 / 去褶皱
 
 <table><tr>
 <td align="center" valign="bottom"><img src="docs/item-repair/source-flatlay.jpg" alt="输入 · 带褶皱的平铺图 800×800" height="168"><br><sub>输入 · 带褶皱的平铺图 800×800</sub></td>
@@ -575,9 +575,9 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [flat-lay](skills/flat-lay/skill.md) | 服装图一键上身试穿 | 服装平铺图 + 参考图 → 模特上身商拍图 | `gpt-image-2` |
-| [wear-everything](skills/wear-everything/skill.md) | 鞋包配饰真人穿戴 | 商品图 + 参考图 → 真人佩戴图 | `gpt-image-2` |
-| [image-fusion](skills/image-fusion/skill.md) | 多单品自由搭配融图 | 最多 8 张单品 → 一整套 Look 模特图 | `seedream-5.0` |
+| [flat-lay](skills/flat-lay/SKILL.md) | 服装图一键上身试穿 | 服装平铺图 + 参考图 → 模特上身商拍图 | `gpt-image-2` |
+| [wear-everything](skills/wear-everything/SKILL.md) | 鞋包配饰真人穿戴 | 商品图 + 参考图 → 真人佩戴图 | `gpt-image-2` |
+| [image-fusion](skills/image-fusion/SKILL.md) | 多单品自由搭配融图 | 最多 8 张单品 → 一整套 Look 模特图 | `seedream-5.0` |
 
 </details>
 
@@ -590,9 +590,9 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [one-shot](skills/one-shot/skill.md) | 换模特 / 换背景 | 已有模特图 → 多人群多场景版本 | `gpt-image-2` |
-| [fission-pattern](skills/fission-pattern/skill.md) | 一张图裂变完整套图 | 商品图 + 卖点 → 多角度多场景套图 | `gpt-image-2` |
-| [item-detail](skills/item-detail/skill.md) | 一键生成全套详情图 | 商品图 + 卖点 → 带中文排版的详情页模块 | `seedream-5.0-pro` |
+| [one-shot](skills/one-shot/SKILL.md) | 换模特 / 换背景 | 已有模特图 → 多人群多场景版本 | `gpt-image-2` |
+| [fission-pattern](skills/fission-pattern/SKILL.md) | 一张图裂变完整套图 | 商品图 + 卖点 → 多角度多场景套图 | `gpt-image-2` |
+| [item-detail](skills/item-detail/SKILL.md) | 一键生成全套详情图 | 商品图 + 卖点 → 带中文排版的详情页模块 | `seedream-5.0-pro` |
 
 </details>
 
@@ -600,7 +600,7 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [creative-scene](skills/creative-scene/skill.md) | 创意生图 + 改模特/姿势/搭配模板 | 一句描述（可选参考图）→ 图 | `banana-pro` |
+| [creative-scene](skills/creative-scene/SKILL.md) | 创意生图 + 改模特/姿势/搭配模板 | 一句描述（可选参考图）→ 图 | `banana-pro` |
 
 ### 视频 — 静态素材之外的另一半
 
@@ -611,9 +611,9 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 需要 |
 | --- | --- | --- | --- |
-| [main-image-video](skills/main-image-video/skill.md) | 静态主图转主图视频 | 一张商品图 → 3–5 秒短视频 | 视频模型 |
-| [product-video-ad](skills/product-video-ad/skill.md) | 商品短视频广告 | 卖点 → 分镜 → 成片带字幕 | 视频模型 + ffmpeg |
-| [ugc-testimonial](skills/ugc-testimonial/skill.md) | UGC 口播种草视频 | 商品 + 人设 → 口播脚本与成片 | 视频模型 + ffmpeg |
+| [main-image-video](skills/main-image-video/SKILL.md) | 静态主图转主图视频 | 一张商品图 → 3–5 秒短视频 | 视频模型 |
+| [product-video-ad](skills/product-video-ad/SKILL.md) | 商品短视频广告 | 卖点 → 分镜 → 成片带字幕 | 视频模型 + ffmpeg |
+| [ugc-testimonial](skills/ugc-testimonial/SKILL.md) | UGC 口播种草视频 | 商品 + 人设 → 口播脚本与成片 | 视频模型 + ffmpeg |
 
 </details>
 
@@ -626,10 +626,10 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [batch-image](skills/batch-image/skill.md) | 多商品批量生图流水线 | 商品清单 CSV → 整批统一视觉的商拍图 | `seedream-5.0` |
-| [detect-task](skills/detect-task/skill.md) | 投前检测（AI 图质检） | 待检图 → 风险报告 + prompt 修正句 | `claude-sonnet-5` |
-| [platform-compliance](skills/platform-compliance/skill.md) | 上架前合规校验与自动修复 | 待上架图 → 各平台通过/驳回报告 + 合规图 | 无（读像素） |
-| [brand-kit](skills/brand-kit/skill.md) | 店铺视觉统一 | brand.yaml → 全技能共用的画面约束 | 无（纯规范） |
+| [batch-image](skills/batch-image/SKILL.md) | 多商品批量生图流水线 | 商品清单 CSV → 整批统一视觉的商拍图 | `seedream-5.0` |
+| [detect-task](skills/detect-task/SKILL.md) | 投前检测（AI 图质检） | 待检图 → 风险报告 + prompt 修正句 | `claude-sonnet-5` |
+| [platform-compliance](skills/platform-compliance/SKILL.md) | 上架前合规校验与自动修复 | 待上架图 → 各平台通过/驳回报告 + 合规图 | 无（读像素） |
+| [brand-kit](skills/brand-kit/SKILL.md) | 店铺视觉统一 | brand.yaml → 全技能共用的画面约束 | 无（纯规范） |
 
 </details>
 
@@ -642,8 +642,8 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [listing-optimizer](skills/listing-optimizer/skill.md) | 主图 A/B 组与转化复盘 | 商品图 + 卖点 → 对照组 + 假设 + 复盘表 | `gpt-image-2` |
-| [cross-border-localize](skills/cross-border-localize/skill.md) | 跨境多区域本地化 | 一套素材 → 多语言文案、尺码表、区域版主图 | `seedream-5.0-pro` |
+| [listing-optimizer](skills/listing-optimizer/SKILL.md) | 主图 A/B 组与转化复盘 | 商品图 + 卖点 → 对照组 + 假设 + 复盘表 | `gpt-image-2` |
+| [cross-border-localize](skills/cross-border-localize/SKILL.md) | 跨境多区域本地化 | 一套素材 → 多语言文案、尺码表、区域版主图 | `seedream-5.0-pro` |
 
 </details>
 
@@ -656,16 +656,16 @@ node shared/scripts/gen.mjs --doctor      # 看当前哪个后端可用
 
 | 技能 | 做什么 | 输入 → 输出 | 模型 |
 | --- | --- | --- | --- |
-| [to-3d](skills/to-3d/skill.md) | 平铺图转 3D 立体图 | 平铺图 → 隐形模特立体图 | `gpt-image-2` |
-| [clothing-extraction](skills/clothing-extraction/skill.md) | 从任意图提取商品平铺图 | 真人图/街拍图 → 干净平铺图 | `gpt-image-2` |
-| [fabric-on-body](skills/fabric-on-body/skill.md) | 一键替换服装面料 | 版式图 + 面料图 → 新面料样衣 | `gpt-image-2` |
-| [clothing-detail](skills/clothing-detail/skill.md) | 服装细节放大图 | 服装图 → 工艺/面料微距特写 | `gpt-image-2` |
-| [clothing-grass-planting](skills/clothing-grass-planting/skill.md) | 相同穿搭改模特场景姿势 | 穿搭图 → 社交平台种草图 | `gpt-image-2` |
-| [item-selling-point](skills/item-selling-point/skill.md) | 商品图生成电商主图 | 商品图 + 卖点 → 带文案的转化主图 | `seedream-5.0-pro` |
-| [item-change-background](skills/item-change-background/skill.md) | 商品换背景 | 白底商品图 → 逼真场景图 | `gpt-image-2` |
-| [remove-watermark](skills/remove-watermark/skill.md) | 去水印去文字 | 带文字/水印的图 → 干净图 | `gpt-image-2` |
-| [material-enhancement](skills/material-enhancement/skill.md) | 材质质感增强 | 糊掉的图 + 高清商品图 → 纹理重建 | `gpt-image-2` |
-| [item-repair](skills/item-repair/skill.md) | 商品精修 / 去褶皱 | 随手拍商品图 → 精修可上架图 | `gpt-image-2` |
+| [to-3d](skills/to-3d/SKILL.md) | 平铺图转 3D 立体图 | 平铺图 → 隐形模特立体图 | `gpt-image-2` |
+| [clothing-extraction](skills/clothing-extraction/SKILL.md) | 从任意图提取商品平铺图 | 真人图/街拍图 → 干净平铺图 | `gpt-image-2` |
+| [fabric-on-body](skills/fabric-on-body/SKILL.md) | 一键替换服装面料 | 版式图 + 面料图 → 新面料样衣 | `gpt-image-2` |
+| [clothing-detail](skills/clothing-detail/SKILL.md) | 服装细节放大图 | 服装图 → 工艺/面料微距特写 | `gpt-image-2` |
+| [clothing-grass-planting](skills/clothing-grass-planting/SKILL.md) | 相同穿搭改模特场景姿势 | 穿搭图 → 社交平台种草图 | `gpt-image-2` |
+| [item-selling-point](skills/item-selling-point/SKILL.md) | 商品图生成电商主图 | 商品图 + 卖点 → 带文案的转化主图 | `seedream-5.0-pro` |
+| [item-change-background](skills/item-change-background/SKILL.md) | 商品换背景 | 白底商品图 → 逼真场景图 | `gpt-image-2` |
+| [remove-watermark](skills/remove-watermark/SKILL.md) | 去水印去文字 | 带文字/水印的图 → 干净图 | `gpt-image-2` |
+| [material-enhancement](skills/material-enhancement/SKILL.md) | 材质质感增强 | 糊掉的图 + 高清商品图 → 纹理重建 | `gpt-image-2` |
+| [item-repair](skills/item-repair/SKILL.md) | 商品精修 / 去褶皱 | 随手拍商品图 → 精修可上架图 | `gpt-image-2` |
 
 </details>
 
@@ -754,9 +754,9 @@ docs/flat-lay/example-output.jpg  ·  Amazon 主图  ·  有驳回风险
 
 - **生成结果需要人工鉴别**。所有输出都是模型推断，被遮挡区域、重建区域不保证与实物一致；关键部位（图案位置、五金细节、尺码信息）上架前必须人工核对。
 - **不做的事**写在每个技能的「能力边界」里：不编造商品不具备的功能、不生成虚假促销、不伪造他人肖像代言、不抹除商品缺陷。
-- **合规**：带文案的技能（[item-detail](skills/item-detail/skill.md)、[item-selling-point](skills/item-selling-point/skill.md)）注意绝对化用语与虚假促销；上架前建议过一遍 [detect-task](skills/detect-task/skill.md) 与 [platform-compliance](skills/platform-compliance/skill.md)。
+- **合规**：带文案的技能（[item-detail](skills/item-detail/SKILL.md)、[item-selling-point](skills/item-selling-point/SKILL.md)）注意绝对化用语与虚假促销；上架前建议过一遍 [detect-task](skills/detect-task/SKILL.md) 与 [platform-compliance](skills/platform-compliance/SKILL.md)。
 - **平台规则会变**。`check_listing.py` 内置的是可机检子集，以各平台最新官方文档为准；需要改口径用 `--rules` 传自己的 JSON。
-- **AI 生成内容的标注**：[ugc-testimonial](skills/ugc-testimonial/skill.md) 这类拟真内容不得声称是真实买家评价；部分平台强制标注 AI 生成，投放前确认目标平台规则。
+- **AI 生成内容的标注**：[ugc-testimonial](skills/ugc-testimonial/SKILL.md) 这类拟真内容不得声称是真实买家评价；部分平台强制标注 AI 生成，投放前确认目标平台规则。
 - **视频模型不写死**。各家视频模型 ID 差异大更新快，写死只会误导，所以要你显式指定 `DLAZY_VIDEO_MODEL`。
 
 ---

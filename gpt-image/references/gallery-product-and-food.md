@@ -101,4 +101,4 @@ Design a high-end commercial poster for a product called "Aurora Oolong Cold Bre
 - Output metadata: `gpt-image-2.5-sunburst` · `high` · `1024x1024` · `2026-09-09`
 - Prompt attribution: Author: Unknown · Source: [Xiaohongshu](https://www.xiaohongshu.com/explore/69e7878300000000230050bb)
 - Visual QA: The output adds decorative commercial copy not specified in the prompt; treat it as unverified, not factual product claims.
-- Run evidence: [Sunburst sample runs](../../../docs/sunburst-samples.md).
+- Run evidence: [Sunburst sample runs](../docs/sunburst-samples.md).

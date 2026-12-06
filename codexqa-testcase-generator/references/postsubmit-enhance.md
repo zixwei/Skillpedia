@@ -12,7 +12,7 @@ This file is the Incremental execution entry. Do diff enhancement or a direct up
 Read contract details on demand:
 
 - Start the task: [incremental/exec-layout.md](incremental/exec-layout.md), [incremental/input-spec.md](incremental/input-spec.md), [incremental/script-spec.md](incremental/script-spec.md), [incremental/standard-source-spec.md](incremental/standard-source-spec.md), [incremental/code-fetch-spec.md](incremental/code-fetch-spec.md)
-- Generate artifacts: [incremental/artifact-spec.md](incremental/artifact-spec.md), [incremental/output-spec.md](incremental/output-spec.md), [incremental/report-spec.md](incremental/report-spec.md)
+- Generate artifacts: [incremental/artifact-spec.md](incremental/artifact-spec.md), [incremental/output-spec.md](incremental/output-spec.md), [../../claude-security/specs/report-spec.md](../../claude-security/specs/report-spec.md)
 - End standard and publish: [incremental/case-standard-format.md](incremental/case-standard-format.md), [incremental/publish-rules.md](incremental/publish-rules.md)
 
 Script entries always use this repo's `scripts/incremental/`. Long output follows the file-relay and segmented-read rules in [shared-rules.md](shared-rules.md).
@@ -72,7 +72,7 @@ Execute only when the user asks to compare old vs new materials:
 8. If the archive includes `test_env`, write `environment-review.json` per [incremental/case-standard-format.md](incremental/case-standard-format.md); do not generate that end's delivery content when decisions are incomplete. Pure environment supplementation promotes `KEEP` to `MODIFY`.
 9. For each new target, first read the container rules for the current end and current source; after writing, read back the full entry points and the affected details.
 10. Generate `delivery-manifest.json` and `content/` only after placement checks pass.
-11. Generate `review-summary.md` per [incremental/report-spec.md](incremental/report-spec.md).
+11. Generate `review-summary.md` per [../../claude-security/specs/report-spec.md](../../claude-security/specs/report-spec.md).
 
 The candidate script's `candidateConfidence` only means mechanical similarity. The Agent must state the real change, the case impact, and the action.
 

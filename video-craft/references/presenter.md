@@ -5,7 +5,7 @@ presenter (口播, 数字人带货), a creator-style review, unboxing, try-on or
 tutorial. Lines, look lines, key images and lip-synced sound follow
 [short-film.md](short-film.md); product facts follow [ecommerce.md](ecommerce.md);
 the product's appearance follows
-[product fidelity](../../video-studio/references/product-fidelity.md).
+[product fidelity](../../video-studio-orkas-ai/references/product-fidelity.md).
 
 ## The script
 
@@ -16,7 +16,7 @@ the product's appearance follows
   Each later line talks about what its own clip shows; words that describe
   something off screen read as a voice pasted over the wrong footage.
 - Keep a natural pace and check it with
-  [script timing](../../video-studio/references/script-timing.md); when a line
+  [script timing](../../video-studio-orkas-ai/references/script-timing.md); when a line
   runs long, cut words rather than speed up the voice.
 - A generated presenter has not used the product. It can state the product's
   facts, show it working and voice the offer, but not claim experience ("I've
@@ -29,7 +29,7 @@ the product's appearance follows
   person. A real person appears only from the user's own footage or photos.
 - When animating an authorized supplied portrait, use the original if it meets
   the selected service's requirements and frame the result in the edit. If the
-  service needs a crop, use [image preparation](../../video-studio/references/image-preparation.md).
+  service needs a crop, use [image preparation](../../video-studio-orkas-ai/references/image-preparation.md).
 - For a fictional presenter, make one key image and reuse it on every clip: head and shoulders at arm's
   length, looking into the lens, natural light, hands empty. Describe the face
   feature by feature in the look line rather than with adjectives.

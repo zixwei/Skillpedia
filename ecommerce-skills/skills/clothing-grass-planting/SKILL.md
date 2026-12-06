@@ -7,7 +7,7 @@ description: 同款穿搭换模特换场景做种草图。穿搭图 → 社交�
 
 **穿搭不动，人 / 场景 / 姿势全换**，换成社交平台的种草风格。
 
-和 [one-shot](../one-shot/skill.md) 的区别：one-shot 面向电商主图（保持棚拍规范、构图不动），本技能面向**内容种草**——要的是生活感、抓拍感、氛围光，构图和景别都可以变。
+和 [one-shot](../one-shot/SKILL.md) 的区别：one-shot 面向电商主图（保持棚拍规范、构图不动），本技能面向**内容种草**——要的是生活感、抓拍感、氛围光，构图和景别都可以变。
 
 ---
 
@@ -197,7 +197,7 @@ slight film grain, natural colour grading, no text, no watermark.
 
 ## 6、执行流程
 
-1. **洗干净输入**：去掉滤镜、文字贴纸（[remove-watermark](../remove-watermark/skill.md)）。
+1. **洗干净输入**：去掉滤镜、文字贴纸（[remove-watermark](../remove-watermark/SKILL.md)）。
 2. **逐件列穿搭**：上装 / 下装 / 鞋 / 包 / 配饰——一件一句，这段整组复用。
 3. **定内容主题**：通勤 / 约会 / 旅行 / 居家 / 运动，每个主题对应一组场景 + 动作 + 光线（第三节配方）。
 4. **补相机语言**：50mm、浅景深、轻微颗粒——这是「像随手拍」的关键。

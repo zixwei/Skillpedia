@@ -190,4 +190,4 @@ A witty six-panel editorial comic on one portrait page, two columns by three row
 ```
 
 - Visual QA: Six panels show the escalating task and the final blue button. Main captions are readable and the character is consistent. The initial button is not visible, so unchanged colour is conveyed by the final joke rather than demonstrated; the requested twelve monitors are not all present.
-- Run record: [Image 2.6 community samples](../../../docs/image-2.6-samples.md#second-round-six-community-candidates).
+- Run record: [Image 2.6 community samples](../docs/image-2.6-samples.md#second-round-six-community-candidates).

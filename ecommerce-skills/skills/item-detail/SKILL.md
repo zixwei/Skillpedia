@@ -67,7 +67,7 @@ dlazy seedream-5.0-pro \
 
 | 做法 | 说明 |
 | --- | --- |
-| ✅ 商品图干净 | 带文字的图会让新排版和旧文字打架，先走 [remove-watermark](../remove-watermark/skill.md) |
+| ✅ 商品图干净 | 带文字的图会让新排版和旧文字打架，先走 [remove-watermark](../remove-watermark/SKILL.md) |
 | ✅ 卖点写成短句 | `亲肤不扎` 比 `采用优质柔软亲肤面料不刺激皮肤` 好排版 |
 | ✅ 文案字数控制 | 主标题 ≤ 8 字，副标题 ≤ 16 字，图标文案 ≤ 5 字 |
 | ❌ 一个模块塞十条卖点 | 排不下，会挤成乱码 |
@@ -208,7 +208,7 @@ dlazy seedream-5.0-pro --dry-run --prompt '...' --images a.jpg --size 3:4
 
 ## 7、执行流程
 
-1. **洗干净商品图**（[remove-watermark](../remove-watermark/skill.md)），避免新旧文字打架。
+1. **洗干净商品图**（[remove-watermark](../remove-watermark/SKILL.md)），避免新旧文字打架。
 2. **定类目 → 取版式基调**（第四节表格）。
 3. **把卖点压成短句**：主标题 ≤8 字，副标题 ≤16 字，图标文案 ≤5 字。
 4. **拆模块**：banner / 卖点图标 / 材质说明 / 细节 / 尺码——**一个模块一条 prompt**。

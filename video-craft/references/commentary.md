@@ -4,7 +4,7 @@ Read when the user supplies a film or drama episodes and wants a narrated
 recap or commentary cut from them (影视解说, 电影解说, 短剧解说, 一口气看完).
 The picture is the user's footage; the new part is the voice-over. Cutting
 follows [stage-decide](../../stage-decide/SKILL.md) and [stage-edit](../../stage-edit/SKILL.md);
-the voice follows [audio guidance](../../video-studio/references/audio.md).
+the voice follows [audio guidance](../../brag/references/audio.md).
 
 Three things every recap gets right, whether or not you write the files below:
 
@@ -75,7 +75,7 @@ AI label where it is published, and offer to add a small visible one.
   end: the turn, the reveal or the cliffhanger.
 - Write for the ear: short sentences, names rather than "he" or "she" when
   several people are on screen. Fit each line to its span with
-  [script timing](../../video-studio/references/script-timing.md); if it is
+  [script timing](../../video-studio-orkas-ai/references/script-timing.md); if it is
   longer, extend the span within its scene or shorten the line, never let the
   picture run on into the next scene.
 - A recap over about 2 minutes shows the narration for review before it is

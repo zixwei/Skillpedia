@@ -7,7 +7,7 @@ description: 已有模特图换模特、换背景。一张模特图 → 多人�
 
 拿一张**已经拍好的模特图或人台图**，在**商品完全不动**的前提下换掉人、换掉背景，或两者都换。
 
-和 [flat-lay](../flat-lay/skill.md) 的区别：flat-lay 从平铺图**造**一张模特图；本技能是把**已有**的模特图**裂变**成多个人群 / 场景版本——一次拍摄，覆盖国内海外、不同年龄段、不同肤色的投放需求。
+和 [flat-lay](../flat-lay/SKILL.md) 的区别：flat-lay 从平铺图**造**一张模特图；本技能是把**已有**的模特图**裂变**成多个人群 / 场景版本——一次拍摄，覆盖国内海外、不同年龄段、不同肤色的投放需求。
 
 ---
 
@@ -210,7 +210,7 @@ Photorealistic catalog shot, natural light, no text, no watermark.
 | 手指崩坏 | 换人时手部重绘 | 加修手句 + `--batch 4` 挑图 |
 | 只换背景却把人也换了 | 模式句不完整 | 补 `Keep the model identical — same face, hair, body and pose.` |
 | 新背景光线和人对不上 | 未约束光向 | 追加 `Match the new background lighting to the light direction on the model in image 1.` |
-| 面料纹理被抹平 | `--quality medium` | 改 `--quality high`，或换图后接 [material-enhancement](../material-enhancement/skill.md) |
+| 面料纹理被抹平 | `--quality medium` | 改 `--quality high`，或换图后接 [material-enhancement](../material-enhancement/SKILL.md) |
 | 人台图转真人后脖子/手很怪 | 缺少补全指令 | 用第五节人台图专用句，明确要求补出头颈与手臂 |
 
 ---

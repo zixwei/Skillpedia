@@ -9,7 +9,7 @@ description: 上架前平台合规校验与自动修复。待上架图 → Amazo
 
 这个技能只回答后者：这张图传上去会不会被驳回，卡在哪一条，怎么改。
 
-和 [detect-task](../detect-task/skill.md) 的分工：
+和 [detect-task](../detect-task/SKILL.md) 的分工：
 detect-task 用视觉模型判断「像不像真的」，主观、要花算力；
 本技能读像素做客观判定，不花算力、毫秒级、结论可复现。**两个都过才叫能投。**
 
@@ -17,7 +17,7 @@ detect-task 用视觉模型判断「像不像真的」，主观、要花算力�
 
 ## 生成效果示例
 
-拿本仓库 [flat-lay](../flat-lay/skill.md) 的实际产出图，按 Amazon 主图规则检：
+拿本仓库 [flat-lay](../flat-lay/SKILL.md) 的实际产出图，按 Amazon 主图规则检：
 
 ```bash
 python3 scripts/check_listing.py docs/flat-lay/example-output.jpg --platform amazon
@@ -66,15 +66,15 @@ out/example-output-fixed.jpg  ·  Amazon 主图  ·  通过
 | 客观规格判定 | 背景纯度、主体占比、分辨率、比例、透明通道、描边、格式、体积、色彩模式 |
 | 多平台规则 | Amazon / TikTok Shop / Temu / Shopee / Shopify / 淘宝，可自定义 |
 | 自动修复 | 压白底、按目标占比重构画布、补分辨率、压到体积上限 |
-| 批量 | 一次传多张，或配合 [batch-image](../batch-image/skill.md) 整批过 |
+| 批量 | 一次传多张，或配合 [batch-image](../batch-image/SKILL.md) 整批过 |
 | 退出码 | 0 = 可投；1 = 有驳回风险，便于接进 CI 或流水线 |
 
 | 不能做 | 去哪 |
 | --- | --- |
-| 判断有没有文字 / 水印 / 拼图 | [detect-task](../detect-task/skill.md) 的视觉模型 |
-| 判断商品有没有崩 | [detect-task](../detect-task/skill.md) |
-| 去水印 | [remove-watermark](../remove-watermark/skill.md) |
-| 修图、去褶皱 | [item-repair](../item-repair/skill.md) |
+| 判断有没有文字 / 水印 / 拼图 | [detect-task](../detect-task/SKILL.md) 的视觉模型 |
+| 判断商品有没有崩 | [detect-task](../detect-task/SKILL.md) |
+| 去水印 | [remove-watermark](../remove-watermark/SKILL.md) |
+| 修图、去褶皱 | [item-repair](../item-repair/SKILL.md) |
 
 **自动修复的边界**：`--fix` 只做几何与色彩层面的合规化，它不会替你修图。
 如果原图本身是糊的、崩的、带水印的，修完还是糊的崩的带水印的。
@@ -156,7 +156,7 @@ pip install Pillow
 | 无文字水印 | `No text, no logo, no watermark, no inset images, no borders anywhere in the frame.` |
 | 方图 | `Square 1:1 composition, product centered.` |
 
-[run_loop](../detect-task/skill.md) 会自动做这件事：合规校验失败时，
+[run_loop](../detect-task/SKILL.md) 会自动做这件事：合规校验失败时，
 它把上面对应的句子追加进 prompt 再跑一轮，不用人管。
 
 ---

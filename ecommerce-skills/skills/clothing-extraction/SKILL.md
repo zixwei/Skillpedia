@@ -5,9 +5,9 @@ description: 从任意图提取干净商品平铺图。真人图 / 街拍图 →
 
 # clothing-extraction — 从任意图中提取商品平铺图
 
-任意一张图 → **干净的商品平铺图**。这是 [flat-lay](../flat-lay/skill.md) 的**逆操作**。
+任意一张图 → **干净的商品平铺图**。这是 [flat-lay](../flat-lay/SKILL.md) 的**逆操作**。
 
-最常见的用途是补素材：手上只有一张真人上身图 / 买家秀 / 竞品截图，但主图位需要一张干净平铺图；或者要把它作为 [to-3d](../to-3d/skill.md)、[fabric-on-body](../fabric-on-body/skill.md)、[flat-lay](../flat-lay/skill.md) 的干净输入。
+最常见的用途是补素材：手上只有一张真人上身图 / 买家秀 / 竞品截图，但主图位需要一张干净平铺图；或者要把它作为 [to-3d](../to-3d/SKILL.md)、[fabric-on-body](../fabric-on-body/SKILL.md)、[flat-lay](../flat-lay/SKILL.md) 的干净输入。
 
 ---
 
