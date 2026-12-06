@@ -109,14 +109,14 @@ echo "IR runbook check: ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-adviso
 
 ## Related Agents
 
-- [cs-cto-advisor](../../agents/c-level/cs-cto-advisor.md) — security architecture
+- cs-cto-advisor — security architecture
 - [cs-cfo-advisor](cs-cfo-advisor.md) — risk → insurance, audit budget
-- [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — ISO 27001, GDPR execution
-- [cs-senior-engineer](../../agents/engineering/cs-senior-engineer.md) — secure coding
+- cs-quality-regulatory — ISO 27001, GDPR execution
+- cs-senior-engineer — secure coding
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ciso-advisor/SKILL.md](../../ciso-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
 
 ---

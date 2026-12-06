@@ -108,11 +108,11 @@ echo "Pipeline coverage and retention dashboard ready."
 - [cs-cfo-advisor](cs-cfo-advisor.md) — revenue → cash conversion
 - [cs-cmo-advisor](cs-cmo-advisor.md) — pipeline contribution
 - [cs-cpo-advisor](cs-cpo-advisor.md) — product gaps in win/loss
-- [cs-growth-strategist](../../agents/business-growth/cs-growth-strategist.md) — execution
+- cs-growth-strategist — execution
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cro-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cro-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cro-advisor/SKILL.md](../../cro-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
 
 ---

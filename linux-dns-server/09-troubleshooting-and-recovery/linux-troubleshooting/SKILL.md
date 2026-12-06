@@ -38,8 +38,8 @@ sudo getenforce                                  # Enforcing?
 ```
 
 Fix with the right context/boolean/port — do **not** `setenforce 0`. See
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md). In `sk-*`
+[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../../linux-server-hardening/references/selinux-reference.md)
+and `docs/multi-distro/plan.md`. In `sk-*`
 scripts resolve unit names via `svc_name` from `common.sh`.
 
 ## Use when
@@ -134,10 +134,8 @@ For a 502 after deployment, first capture proxy and upstream status, listeners, 
 ## References
 
 - [`references/diagnosis-tree.md`](references/diagnosis-tree.md)
-- [`../../docs/continuous-improvement/incident-learning-standard.md`](../../docs/continuous-improvement/incident-learning-standard.md)
-- [`../../docs/continuous-improvement/safe-reversible-operations-standard.md`](../../docs/continuous-improvement/safe-reversible-operations-standard.md)
 - [`references/packet-capture-and-tracing.md`](references/packet-capture-and-tracing.md) — `tcpdump` packet capture (BPF filters, pcap, ring buffers) and `strace`/`ltrace`/`lsof` process & file diagnostics
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux as a hidden cause (RHEL family)
+- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../../linux-server-hardening/references/selinux-reference.md) — SELinux as a hidden cause (RHEL family)
 
 **This skill is self-contained.** Every command below works on a stock
 Debian/Ubuntu or RHEL-family server with no additional tooling. The `sk-*` scripts in the
@@ -206,7 +204,7 @@ dmesg -T | grep -iE 'link (up|down)|nic' | tail -20
 If a switch or router is in the path, the equivalent read-only layer-1/2
 evidence is `show interfaces <interface> status`, `show vlan brief`, and
 `show spanning-tree` — see
-[`cisco-ios-patterns`](../../16-network-equipment/cisco-ios-patterns/SKILL.md#read-only-collection).
+`cisco-ios-patterns`.
 
 ### Layer 3 — Network (addressing and routing)
 
@@ -240,9 +238,9 @@ dig @8.8.8.8 <name> +short
 ```
 
 If local and public resolvers disagree, the fault is the local resolver path
-— see [`linux-network-admin`](../../03-networking-and-dns/linux-network-admin/SKILL.md#resolve-dns-correctly).
+— see [`linux-network-admin`](../../../linux-network-admin/SKILL.md#resolve-dns-correctly).
 If the DNS server in the path is Pi-hole specifically, see
-[`linux-dns-server`'s Pi-hole reference](../../03-networking-and-dns/linux-dns-server/references/pihole-blocklist-sinkholing.md#troubleshooting).
+[`linux-dns-server`'s Pi-hole reference](../../references/pihole-blocklist-sinkholing.md#troubleshooting).
 
 ### Application/policy layer (firewalls, ACLs)
 
@@ -260,9 +258,9 @@ show logging | include <interface>|ACL|DENY|DROP
 ```
 
 Full detail and the "why not to test by disabling a rule" rule:
-[`cisco-ios-patterns` § ACL Placement Review](../../16-network-equipment/cisco-ios-patterns/SKILL.md#acl-placement-review)
+`cisco-ios-patterns` § ACL Placement Review
 and
-[`network-config-validation`](../../16-network-equipment/network-config-validation/SKILL.md)
+`network-config-validation`
 for validating a candidate ACL/config change before it is even proposed.
 
 ### Output format

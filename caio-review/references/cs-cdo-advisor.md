@@ -143,7 +143,7 @@ echo "Kill criteria + checkpoint dates in each output."
 
 ## Related Agents
 
-- [cs-cto-advisor](../../agents/c-level/cs-cto-advisor.md) — architecture capacity
+- cs-cto-advisor — architecture capacity
 - [cs-ciso-advisor](cs-ciso-advisor.md) — data security, threat modeling for productized data
 - [cs-cpo-advisor](cs-cpo-advisor.md) — product strategy (when data becomes product)
 - [cs-general-counsel-advisor](cs-general-counsel-advisor.md) — contractual constraints, DPA, training-rights
@@ -152,9 +152,9 @@ echo "Kill criteria + checkpoint dates in each output."
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/SKILL.md](../../chief-data-officer-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
-- Sibling command: [`/c-level-agents:cdo-review`](../skills/cdo-review/SKILL.md)
+- Sibling command: [`/c-level-agents:cdo-review`](../../cdo-review/SKILL.md)
 
 ---
 

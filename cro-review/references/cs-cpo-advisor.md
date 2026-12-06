@@ -110,12 +110,12 @@ echo "Pair with RICE: python3 ${CLAUDE_PLUGIN_ROOT}/vendor/product-team/product-
 
 - [cs-cmo-advisor](cs-cmo-advisor.md) — positioning alignment
 - [cs-cro-advisor](cs-cro-advisor.md) — win/loss feedback
-- [cs-product-manager](../../agents/product/cs-product-manager.md) — execution
-- [cs-product-strategist](../../agents/product/cs-product-strategist.md) — OKR cascade
+- cs-product-manager — execution
+- cs-product-strategist — OKR cascade
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cpo-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cpo-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cpo-advisor/SKILL.md](../../cpo-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
 
 ---

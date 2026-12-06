@@ -131,7 +131,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-ai-officer-advisor/scr
 
 ## Related
 
-- Agent: [`cs-caio-advisor`](../../agents/cs-caio-advisor.md)
+- Agent: [`cs-caio-advisor`](../../references/cs-caio-advisor.md)
 - Skill: [`chief-ai-officer-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-ai-officer-advisor/SKILL.md)
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chief-data-officer-advisor/` (training data rights, data strategy)
 

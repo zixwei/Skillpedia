@@ -140,7 +140,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 
 ## Related
 
-- Agent: [`cs-ai-act-compliance`](../../agents/cs-ai-act-compliance.md)
+- Agent: [`cs-ai-act-compliance`](../../references/cs-ai-act-compliance.md)
 - Skill: [`eu-ai-act-specialist`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/SKILL.md)
 - Adjacent: `../../skills/compliance-os/`, `../aims-audit/`, `../compliance-readiness/`, `${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/gdpr-dsgvo-expert/`
 

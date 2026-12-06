@@ -110,8 +110,8 @@ echo "📚 Reference: positioning + playbooks"
 
 - [cs-cpo-advisor](cs-cpo-advisor.md) — positioning ↔ product alignment
 - [cs-cro-advisor](cs-cro-advisor.md) — pipeline contribution
-- [cs-content-creator](../../agents/marketing/cs-content-creator.md) — execution
-- [cs-demand-gen-specialist](../../agents/marketing/cs-demand-gen-specialist.md) — execution
+- cs-content-creator — execution
+- cs-demand-gen-specialist — execution
 
 ## References
 

@@ -633,6 +633,6 @@ Controller formats response
 
 **Related Files:**
 - [SKILL.md](SKILL.md)
-- [routing-and-controllers.md](routing-and-controllers.md)
-- [services-and-repositories.md](services-and-repositories.md)
-- [validation-patterns.md](validation-patterns.md)
+- [routing-and-controllers.md](resources/routing-and-controllers.md)
+- [services-and-repositories.md](resources/services-and-repositories.md)
+- [validation-patterns.md](resources/validation-patterns.md)

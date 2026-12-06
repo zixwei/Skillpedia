@@ -1,3 +1,7 @@
+---
+name: 21st-dev
+---
+
 # 21st.dev — UI component registry skill
 
 21st.dev is a community registry of 12,000+ production-ready React components,

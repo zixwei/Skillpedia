@@ -112,7 +112,7 @@ echo "Reference: ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/coo-advisor/refere
 - [cs-cfo-advisor](cs-cfo-advisor.md) — finance cadence
 - [cs-cro-advisor](cs-cro-advisor.md) — revenue cadence
 - [cs-chief-of-staff](cs-chief-of-staff.md) — decision logging
-- [cs-engineering-lead](../../agents/engineering-team/cs-engineering-lead.md) — eng ops
+- cs-engineering-lead — eng ops
 
 ## References
 

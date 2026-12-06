@@ -23,7 +23,7 @@ of 10K high-quality music tracks, and on the ShutterStock and Pond5 music data.
 
 ## Model Card
 
-See [the model card](../model_cards/MUSICGEN_MODEL_CARD.md).
+See [the model card](model_cards/MUSICGEN_MODEL_CARD.md).
 
 
 ## Installation
@@ -150,7 +150,7 @@ We provide a dummy dataset containing just a few examples for illustrative purpo
 Please read first the , in particular the Environment Setup section.
 
 
-**Warning:** As of version 1.1.0, a few breaking changes were introduced. Check the [CHANGELOG.md](../CHANGELOG.md)
+**Warning:** As of version 1.1.0, a few breaking changes were introduced. Check the [CHANGELOG.md](CHANGELOG.md)
 file for more information. You might need to retrain some of your models.
 
 ### Example configurations and grids
@@ -410,7 +410,7 @@ activations by sharding the optimizer state.
 
 ## License
 
-See license information in the [model card](../model_cards/MUSICGEN_MODEL_CARD.md).
+See license information in the [model card](model_cards/MUSICGEN_MODEL_CARD.md).
 
 
 [arxiv]: https://arxiv.org/abs/2306.05284
