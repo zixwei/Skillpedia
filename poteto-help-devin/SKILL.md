@@ -40,7 +40,7 @@ When the execution rule is missing and it matters, ask whether the user wants to
 2. Run [`/setup-pstack`](../setup-pstack/SKILL.md). It asks for a reasoning budget, maps cloud agent modes and local subagent profiles to roles, and writes a rule. The rule applies to new chats. Then it offers once each to generate a verification skill and a formal verification skill for the project, unless the project already has one.
 3. Start a real task with `/poteto-mode`, a goal, and a check that can pass or fail.
 
-Installing changes nothing until the user invokes a skill. Only `/setup-pstack` loads from the user's words. The [README](../README.md) and guide page 1 have the details. Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
+Installing changes nothing until the user invokes a skill. Only `/setup-pstack` loads from the user's words. The README and guide page 1 have the details. Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
 
 If cost is the worry, say where the tokens go and how to spend fewer. pstack spends extra tokens on subagents, cloud child sessions, and review panels — and no quota-consuming cloud session starts without the user's explicit approval of the mode, or a `pstack-models.md` envelope that pre-approves it. Rerun `/setup-pstack` and pick a smaller budget or cheaper local profiles. In `cloud_modes`, a role set to `auto` or `inherit-parent` omits `devin_mode` and inherits the parent cloud session mode. In `local_profiles`, it maps to `subagent_general`, which follows the parent model and can cost like another parent session. A shorter panel list runs fewer workers, one for each entry. Save `/poteto-mode` for work that needs rigor.
 
