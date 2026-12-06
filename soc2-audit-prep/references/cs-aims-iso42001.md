@@ -114,14 +114,14 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/scripts/aims_
 
 - [cs-compliance-officer](cs-compliance-officer.md) — Multi-framework orchestrator (routes here for ISO 42001 deep work)
 - [cs-ai-act-compliance](cs-ai-act-compliance.md) — EU AI Act Article-cited compliance
-- [cs-caio-advisor](../../c-level-agents/agents/cs-caio-advisor.md) — Executive AI strategy
-- [cs-ciso-advisor](../../c-level-agents/agents/cs-ciso-advisor.md) — Executive cybersecurity (ISO 27001 / SOC 2 strategy)
-- [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — Medical-device QMS / regulatory orchestrator
+- cs-caio-advisor — Executive AI strategy
+- cs-ciso-advisor — Executive cybersecurity (ISO 27001 / SOC 2 strategy)
+- cs-quality-regulatory — Medical-device QMS / regulatory orchestrator
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/SKILL.md)
-- Sibling command: [`/compliance-os:aims-audit`](../skills/aims-audit/SKILL.md)
+- Skill: ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/iso42001-specialist/SKILL.md
+- Sibling command: [`/compliance-os:aims-audit`](../../aims-audit/SKILL.md)
 
 ---
 

@@ -1,3 +1,7 @@
+---
+name: space_live_data
+---
+
 # Build Spaces with Live Data
 
 Choose how a Space gets its data before building: bake it in (static) or read it live (fullstack).

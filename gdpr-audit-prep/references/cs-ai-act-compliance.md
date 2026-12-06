@@ -122,13 +122,12 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/scripts/conf
 
 - [cs-compliance-officer](cs-compliance-officer.md) — Multi-framework orchestrator (routes here for EU AI Act deep work)
 - [cs-aims-iso42001](cs-aims-iso42001.md) — ISO 42001 AIMS specialist
-- [cs-caio-advisor](../../c-level-agents/agents/cs-caio-advisor.md) — Executive AI strategy
-- [cs-general-counsel-advisor](../../c-level-agents/agents/cs-general-counsel-advisor.md) — Novel-case legal review
+- cs-caio-advisor — Executive AI strategy
+- cs-general-counsel-advisor — Novel-case legal review
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/eu-ai-act-specialist/SKILL.md)
-- Sibling command: [`/compliance-os:ai-act-readiness`](../skills/ai-act-readiness/SKILL.md)
+- Sibling command: [`/compliance-os:ai-act-readiness`](../../ai-act-readiness/SKILL.md)
 
 ---
 

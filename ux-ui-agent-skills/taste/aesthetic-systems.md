@@ -140,9 +140,7 @@ An npm install carries the index (`design-systems/library.json`) and no spec.
 the index, and prints the path; `library.mjs pull` fetches all of them for
 offline use. A clone or a plugin install already has every spec on disk.
 
-Through the MCP server the same library is `get_design_system`. The full list,
-grouped by category, is [`design-systems/catalog.md`](../design-systems/catalog.md),
-generated from the folder so it cannot fall behind it.
+Through the MCP server the same library is `get_design_system`.
 
 Pick two or three candidates that match the brief's positioning, not only its
 industry, read their `DESIGN.md`, and choose. A brand's own name in the brief

@@ -1,3 +1,7 @@
+---
+name: instagram_collection_media
+---
+
 # Fetch Instagram Collection Images
 
 ## When this applies

@@ -151,14 +151,14 @@ echo "  ☐ /c-level-agents:freeze applied if irreversible (term sheet, M&A LOI,
 
 - [cs-cfo-advisor](cs-cfo-advisor.md) — term sheet → dilution math
 - [cs-ciso-advisor](cs-ciso-advisor.md) — data-touching contracts, compliance overlap
-- [cs-ceo-advisor](../../agents/c-level/cs-ceo-advisor.md) — board / fundraising strategic context
-- [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — regulated-industry execution (ISO 13485, MDR, FDA)
+- cs-ceo-advisor — board / fundraising strategic context
+- cs-quality-regulatory — regulated-industry execution (ISO 13485, MDR, FDA)
 
 ## References
 
 - Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
-- Sibling command: [`/c-level-agents:gc-review`](../skills/gc-review/SKILL.md)
+- Sibling command: [`/c-level-agents:gc-review`](../../gc-review/SKILL.md)
 
 ---
 

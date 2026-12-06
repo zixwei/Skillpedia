@@ -148,7 +148,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py fda_qsr_scope.json
 ## Related
 
 - Agent: [`cs-fda-qsr-auditor`](../../agents/cs-fda-qsr-auditor.md)
-- Skill: [`fda-consultant-specialist`](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md)
+- Skill: `fda-consultant-specialist`
 - Adjacent: `../iso13485-audit-prep/`, `../compliance-readiness/`
 
 ---

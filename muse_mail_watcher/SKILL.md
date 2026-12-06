@@ -1,3 +1,7 @@
+---
+name: muse_mail_watcher
+---
+
 # Muse Mail Sender Watcher
 
 ## What this solves

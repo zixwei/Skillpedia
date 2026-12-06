@@ -3,7 +3,7 @@
 > This file tracks the standalone `@clickhouse/rowbinary` package (the RowBinary
 > parser library and agent skill). Entries relevant to it (through
 > `@clickhouse/client` 1.23.0) were previously recorded in the now-frozen
-> repository-wide [`CHANGELOG.md`](../CHANGELOG.md).
+> repository-wide `CHANGELOG.md`.
 
 # 0.2.0
 

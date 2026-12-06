@@ -1,3 +1,7 @@
+---
+name: pending_box
+---
+
 # Pending Box （保留箱） Format and Procedure
 
 The resident core — write an 引っかかり in on the spot; resolution means deletion — lives in AGENTS.md. This skill carries the format and handling detail, consulted when writing to or showing the box.

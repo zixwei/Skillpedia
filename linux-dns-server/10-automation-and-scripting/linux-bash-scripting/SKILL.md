@@ -31,7 +31,7 @@ family: Fedora, RHEL, CentOS Stream, Rocky, Alma, Oracle).
 | Gate the script | check `$ID` | `require_family <debian|rhel|any>` |
 
 Full contract: [`references/common-sh-contract.md`](references/common-sh-contract.md).
-Plan: [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+Plan: `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 
@@ -121,13 +121,10 @@ For `sk-cifs-mount`, make share, mount point, and credentials source explicit fl
 
 ## References
 
-- [`../../docs/continuous-improvement/safe-reversible-operations-standard.md`](../../docs/continuous-improvement/safe-reversible-operations-standard.md)
-- [`../../docs/continuous-improvement/two-family-validation-and-recovery.md`](../../docs/continuous-improvement/two-family-validation-and-recovery.md)
 
 - [`references/script-template.sh`](references/script-template.sh)
 - [`references/common-sh-contract.md`](references/common-sh-contract.md)
 - [`references/interactive-ux.md`](references/interactive-ux.md)
-- [`docs/engine-design/spec.md`](../../docs/engine-design/spec.md)
 
 This skill is the foundation every other script in `linux-skills` is built on.
 Before writing a new `sk-*` script, or reviewing an existing one, load this
@@ -142,8 +139,8 @@ It defines:
 5. Safety patterns every script must follow.
 6. How Claude Code invokes these scripts non-interactively.
 
-Read the full engine spec in [`docs/engine-design/spec.md`](../../docs/engine-design/spec.md)
-and the script catalogue in [`docs/engine-design/script-inventory.md`](../../docs/engine-design/script-inventory.md)
+Read the full engine spec in `docs/engine-design/spec.md`
+and the script catalogue in `docs/engine-design/script-inventory.md`
 for context.
 
 ---
@@ -396,5 +393,5 @@ silent workaround.
 - [`references/script-template.sh`](references/script-template.sh) — the canonical six-section template.
 - [`references/common-sh-contract.md`](references/common-sh-contract.md) — full function contract for the shared library.
 - [`references/interactive-ux.md`](references/interactive-ux.md) — interactive UX rules in detail.
-- [`docs/engine-design/spec.md`](../../docs/engine-design/spec.md) — the binding engine specification.
-- [`docs/engine-design/script-inventory.md`](../../docs/engine-design/script-inventory.md) — the curated catalogue.
+- `docs/engine-design/spec.md` — the binding engine specification.
+- `docs/engine-design/script-inventory.md` — the curated catalogue.

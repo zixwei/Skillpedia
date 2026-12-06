@@ -1,3 +1,7 @@
+---
+name: opencode_delegation
+---
+
 # Delegate to the OpenCode LXC
 
 Pick the LXC agent by whether the run may change things (nyanshiba's guidance, 2026-11-12).

@@ -1,3 +1,7 @@
+---
+name: ios_pdf_reading
+---
+
 # Read iOS-Generated PDFs
 
 Read PDFs produced by iOS Safari or Shortcuts with PyMuPDF, not poppler (learned 2026-11-07).

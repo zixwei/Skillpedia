@@ -113,16 +113,16 @@ echo "Artifacts ready in /tmp/. Feed into /c-level-agents:boardroom brief."
 
 ## Related Agents
 
-- [cs-ceo-advisor](../../agents/c-level/cs-ceo-advisor.md) — strategy & capital allocation partner
+- cs-ceo-advisor — strategy & capital allocation partner
 - [cs-cro-advisor](cs-cro-advisor.md) — revenue forecast feed
-- [cs-financial-analyst](../../agents/finance/cs-financial-analyst.md) — deep modeling
+- cs-financial-analyst — deep modeling
 - [cs-chief-of-staff](cs-chief-of-staff.md) — routes financial questions here
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cfo-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cfo-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cfo-advisor/SKILL.md](../../cfo-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
-- Domain guide: [../../CLAUDE.md](../../CLAUDE.md)
+- Domain guide: ../../CLAUDE.md
 
 ---
 

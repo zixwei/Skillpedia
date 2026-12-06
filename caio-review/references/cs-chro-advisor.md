@@ -106,12 +106,12 @@ echo "Ladder reference: ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chro-adviso
 
 - [cs-coo-advisor](cs-coo-advisor.md) — org design partner
 - [cs-cfo-advisor](cs-cfo-advisor.md) — comp budget
-- [cs-ceo-advisor](../../agents/c-level/cs-ceo-advisor.md) — exec team
-- [cs-workspace-admin](../../agents/engineering-team/cs-workspace-admin.md) — onboarding tooling
+- cs-ceo-advisor — exec team
+- cs-workspace-admin — onboarding tooling
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chro-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chro-advisor/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/chro-advisor/SKILL.md](../../chro-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
 
 ---

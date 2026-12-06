@@ -118,8 +118,8 @@ echo "Decision logged to ~/.claude/decisions/raw/$(date +%Y-%m-%d)-$RANDOM.md"
 ## Related Agents
 
 - All cs-* C-level advisors (routes to them)
-- [cs-ceo-advisor](../../agents/c-level/cs-ceo-advisor.md) — primary upward report
-- [executive-mentor / devils-advocate](../../c-level-advisor/executive-mentor/agents/devils-advocate.md) — pre-decision adversarial check
+- cs-ceo-advisor — primary upward report
+- executive-mentor / devils-advocate — pre-decision adversarial check
 
 ## References
 

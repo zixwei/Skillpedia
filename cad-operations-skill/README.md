@@ -188,7 +188,7 @@ In local Studio, open the mechanical 2D tab and choose **法兰制图与圈改**
 </p>
 </details>
 
-**Next Steps**　[Sample Input (`project_brief.md`)](examples/project_brief.md) · [2D Drafting Guide](companion-skills/cad-2d-geometry/references/new-drawing-workflow.md) · [3D &amp; SolidWorks Guide](references/solidworks-mcp.md) · [Revision Tools Guide](references/revision-tools.md)
+**Next Steps**　[Sample Input (`project_brief.md`)](examples/project_brief.md) · [2D Drafting Guide](../cad-2d-geometry/references/new-drawing-workflow.md) · [3D &amp; SolidWorks Guide](references/solidworks-mcp.md) · [Revision Tools Guide](references/revision-tools.md)
 
 ---
 
@@ -284,7 +284,7 @@ Focuses on wastewater treatment plants (WWTP) and water/sludge engineering: prov
 </p>
 </details>
 
-**Next Steps**　[Parametric WWTP Spec (`wwtp_hydraulic_spec.json`)](examples/wwtp_hydraulic_spec.json) · [Open Full-Size WWTP Sample](assets/showcase/municipal-elevation-2d.png) · [Env Companion Skill](companion-skills/cad-environmental-water/SKILL.md) · [Local Revision Guide](references/revision-tools.md) · [Review &amp; Environment Guide](references/review-and-environment.md)
+**Next Steps**　[Parametric WWTP Spec (`wwtp_hydraulic_spec.json`)](examples/wwtp_hydraulic_spec.json) · [Open Full-Size WWTP Sample](assets/showcase/municipal-elevation-2d.png) · [Env Companion Skill](../cad-environmental-water/SKILL.md) · [Local Revision Guide](references/revision-tools.md) · [Review &amp; Environment Guide](references/review-and-environment.md)
 
 ---
 
@@ -334,7 +334,7 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
       <img src="assets/cards/card-2d-gbt.svg" width="216" alt="2D Blueprints"/>
     </td>
     <td>
-      <b>GB/T &amp; ISO 2D Parametric Drafting &amp; HVAC/Tianzheng Engine</b> — Compiles <code>.md</code> / <code>.doc</code> / <code>.docx</code> / <code>.pdf</code> / <code>.csv</code> specs (with OMML math &amp; 3-bucket dimension provenance), reconstructs Tianzheng <code>PROXYGRAPHICS=0</code> base maps, and renders gears, bearing caps, brackets, flanges, shafts, <code>GB/T 50114</code> HVAC plans/axonometrics, electrical SLDs, pavement sections &amp; WWTP elevations with 100-point rubric scoring. <a href="companion-skills/cad-2d-geometry/SKILL.md">Docs →</a>
+      <b>GB/T &amp; ISO 2D Parametric Drafting &amp; HVAC/Tianzheng Engine</b> — Compiles <code>.md</code> / <code>.doc</code> / <code>.docx</code> / <code>.pdf</code> / <code>.csv</code> specs (with OMML math &amp; 3-bucket dimension provenance), reconstructs Tianzheng <code>PROXYGRAPHICS=0</code> base maps, and renders gears, bearing caps, brackets, flanges, shafts, <code>GB/T 50114</code> HVAC plans/axonometrics, electrical SLDs, pavement sections &amp; WWTP elevations with 100-point rubric scoring. <a href="../cad-2d-geometry/SKILL.md">Docs →</a>
     </td>
   </tr>
   <tr>
@@ -383,7 +383,7 @@ Demonstrates substation main single-line diagrams (SLD) from voltage levels, bus
 
 ## Shared Capabilities &amp; Access
 
-Uses a modular **Router + 9 Specialized Companion Skills** architecture for low-token progressive loading: [cad-operations](SKILL.md) handles intent routing and safety guardrails, delegating domain specifics to [cad-2d-planner](companion-skills/cad-2d-planner/SKILL.md), [cad-2d-geometry](companion-skills/cad-2d-geometry/SKILL.md), [cad-gb-standard](companion-skills/cad-gb-standard/SKILL.md), [cad-font-annotation](companion-skills/cad-font-annotation/SKILL.md), [cad-revision-and-acceptance](companion-skills/cad-revision-and-acceptance/SKILL.md), [cad-civil-bridge-road](companion-skills/cad-civil-bridge-road/SKILL.md), [cad-hvac-heating](companion-skills/cad-hvac-heating/SKILL.md), [cad-electrical-sld](companion-skills/cad-electrical-sld/SKILL.md), and [cad-environmental-water](companion-skills/cad-environmental-water/SKILL.md).
+Uses a modular **Router + 9 Specialized Companion Skills** architecture for low-token progressive loading: [cad-operations](SKILL.md) handles intent routing and safety guardrails, delegating domain specifics to [cad-2d-planner](../cad-2d-planner/SKILL.md), [cad-2d-geometry](../cad-2d-geometry/SKILL.md), [cad-gb-standard](../cad-gb-standard/SKILL.md), [cad-font-annotation](../cad-font-annotation/SKILL.md), [cad-revision-and-acceptance](../cad-revision-and-acceptance/SKILL.md), [cad-civil-bridge-road](../cad-civil-bridge-road/SKILL.md), [cad-hvac-heating](../cad-hvac-heating/SKILL.md), [cad-electrical-sld](../cad-electrical-sld/SKILL.md), and [cad-environmental-water](../cad-environmental-water/SKILL.md).
 
 | Shared Capability | Scope &amp; Entrypoint |
 | --- | --- |

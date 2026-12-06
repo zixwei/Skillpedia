@@ -16,7 +16,7 @@ Markdown の下書きを、WeChat 公式アカウントのエディターにそ�
 
 ## インストール
 
-この Skill は [**minli-skill**](../README.ja.md) コレクションの一部で、コレクションと一緒に入ります：
+この Skill は **minli-skill** コレクションの一部で、コレクションと一緒に入ります：
 
 ```bash
 cd ~
@@ -25,7 +25,7 @@ git clone https://github.com/limin112/minli-skill.git .claude/skills/minli-skill
 
 この Skill だけが欲しい場合は、このフォルダーだけを `~/.claude/skills/wechat-publish-template/` にコピーします。
 
-インストールの詳細（Windows での注意点を含む）は[コレクションの README](../README.ja.md#インストール) を参照してください。次に Claude Code を起動したときから有効になります。
+インストールの詳細（Windows での注意点を含む）はコレクションの README を参照してください。次に Claude Code を起動したときから有効になります。
 
 ## 使い方
 
