@@ -18,26 +18,26 @@ aliphatic carbon in SMARTS; lowercase `c` means aromatic carbon.
 | Alcohol on saturated C | `[OX2H1][CX4]` | `CCO` | `CC(=O)O` |
 | Primary alcohol, excluding methanol | `[CX4H2][OX2H1]` | `CCO` | `CC(O)C` |
 | Secondary alcohol | `[CX4H1][OX2H1]` | `CC(O)C` | `CCO` |
-| Tertiary alcohol | `[CX4H0]([OX2H1])([#6])([#6])[#6]` | `CC(C)(C)O` | `CC(O)C` |
+| Tertiary alcohol | `CX4H0([#6])([#6])[#6]` | `CC(C)(C)O` | `CC(O)C` |
 | Phenol | `c[OX2H1]` | `Oc1ccccc1` | `COc1ccccc1` |
 | Aldehyde with carbon substituent | `[#6][CX3H1]=O` | `CC=O` | `CC(=O)C` |
-| Ketone | `[#6][CX3](=O)[#6]` | `CC(=O)C` | `CC(=O)O` |
+| Ketone | `[#6]CX3[#6]` | `CC(=O)C` | `CC(=O)O` |
 | Carbonyl | `[CX3]=O` | `CC=O` | `CCO` |
-| Carboxylic acid | `[CX3](=O)[OX2H1]` | `CC(=O)O` | `CC(=O)[O-]` |
-| Carboxylate | `[CX3](=O)[O-]` | `CC(=O)[O-]` | `CC(=O)O` |
-| Ester motif | `[CX3](=O)[OX2H0][#6]` | `CC(=O)OC` | `CC(=O)O` |
-| Amide | `[CX3](=O)[NX3]` | `CC(=O)N` | `CCN` |
+| Carboxylic acid | `CX3[OX2H1]` | `CC(=O)O` | `CC(=O)[O-]` |
+| Carboxylate | `CX3[O-]` | `CC(=O)[O-]` | `CC(=O)O` |
+| Ester motif | `CX3[OX2H0][#6]` | `CC(=O)OC` | `CC(=O)O` |
+| Amide | `CX3[NX3]` | `CC(=O)N` | `CCN` |
 | Neutral amine motif | `[NX3;$(N-[#6]);!$(N-C=O);!$(N-S(=O)=O);!$(N-P=O);!$(N=*)]` | `CCN` | `CC(=O)N` |
 | Primary amine motif | `[NX3H2;!$(N-C=O);!$(N-S(=O)=O);!$(N-P=O)]` | `CN` | `CNC` |
 | Ether excluding ester O | `[#6][OX2H0;!$(O-C=O)][#6]` | `COC` | `CC(=O)OC` |
 | Alkyl halide | `[CX4][F,Cl,Br,I]` | `CCCl` | `Clc1ccccc1` |
 | Aryl halide | `c[F,Cl,Br,I]` | `Clc1ccccc1` | `CCCl` |
 | Nitrile | `C#N` | `CC#N` | `CCN` |
-| Nitro | `[N+](=O)[O-]` | `C[N+](=O)[O-]` | `CN` |
+| Nitro | `N+[O-]` | `CN+[O-]` | `CN` |
 | Thiol | `[#6][SX2H1]` | `CCS` | `CSC` |
 | Sulfide | `[#6][SX2H0][#6]` | `CSC` | `CS(=O)C` |
-| Sulfoxide | `[#6][SX3](=O)[#6]` | `CS(=O)C` | `CS(=O)(=O)C` |
-| Sulfone | `[#6][SX4](=O)(=O)[#6]` | `CS(=O)(=O)C` | `CS(=O)C` |
+| Sulfoxide | `[#6]SX3[#6]` | `CS(=O)C` | `CS(=O)(=O)C` |
+| Sulfone | `[#6]SX4(=O)[#6]` | `CS(=O)(=O)C` | `CS(=O)C` |
 
 An ester motif may also match a larger derivative such as an anhydride; an
 amine motif needs further exclusions to classify unusual N–N/N–O compounds.
@@ -97,7 +97,7 @@ bridged graph. `[R]` means any ring atom; `[R2]` depends on the perceived ring s
 | `C-C`, `C=C`, `C#C` | Specified single, double, triple bond |
 | `c:c` | Aromatic bond |
 | `[*]~[*]` | Any bond |
-| `[C;D2]([#6])[#6]` | Aliphatic C with exactly two explicit neighbors, both carbon |
+| `C;D2[#6]` | Aliphatic C with exactly two explicit neighbors, both carbon |
 
 `[!C]` also matches aromatic carbon; it does not mean “not element carbon”.
 Hydrogen syntax is context-sensitive: use atomic numbers for element exclusion.

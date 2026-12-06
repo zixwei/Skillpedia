@@ -1,6 +1,6 @@
 # cinematic-cream — spec
 
-The authoritative spec lives in [template.html](template.html)'s header comment (DNA-only:
+The authoritative spec lives in template.html's header comment (DNA-only:
 what's LOCKED vs OPEN, the LAYOUT/planes contract, READING ORDER + hand-off, hero sizing).
 Read that header before authoring plan.json. Quick contract:
 

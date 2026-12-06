@@ -518,6 +518,6 @@ grep -oP 'id "\K[0-9]+' "$AUDIT_LOG" | sort | uniq -c | sort -rn | \
 
 ## Related Skills
 
-- [dast-scanning](../../scanning/dast-scanning/) - Web security testing
-- [ssl-tls-management](../ssl-tls-management/) - HTTPS configuration
+- dast-scanning - Web security testing
+- ssl-tls-management - HTTPS configuration
 - [firewall-config](../firewall-config/) - Network-level firewalling

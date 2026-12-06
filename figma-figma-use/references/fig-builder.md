@@ -129,7 +129,7 @@ cs.x = 480
 cs.y = 80
 ```
 
-Skipping step 2–4 is the single most common variant bug — the set collapses to one visible variant with the rest hidden behind it. For the full multi-axis version (State on columns, Size/Style on rows) plus doc frames and grid labels, see [Laying Out Variants After combineAsVariants (Required)](component-patterns.md#laying-out-variants-after-combineasvariants-required) and the complete [`createComponentWithVariants.js`](../../figma-generate-library/scripts/createComponentWithVariants.js) script.
+Skipping step 2–4 is the single most common variant bug — the set collapses to one visible variant with the rest hidden behind it. For the full multi-axis version (State on columns, Size/Style on rows) plus doc frames and grid labels, see [Laying Out Variants After combineAsVariants (Required)](component-patterns.md#laying-out-variants-after-combineasvariants-required) and the complete `createComponentWithVariants.js` script.
 
 ## Creating instances from component plan nodes
 
@@ -175,7 +175,7 @@ $fig.component({ name: 'Button' }, [
 
 Prefer these over raw `comp.addComponentProperty(...)`, which must run on a materialized *product* component in the right order — mis-sequencing throws (`"Can only set component property definitions on a product component"`, `"no setter for property"`). The `$fig` methods handle the timing and the variant de-dup for you. To set property *values* on an instance (not define them), use `setProperties` — see [component-patterns.md](component-patterns.md).
 
-**Setting values on instances.** Pass the declared property names (no `#id` suffix) in `props`; a variant axis name selects the variant: `$fig.instance(setId, { props: { State: 'Today', Date: '15', 'Show Event 2': false } })`. For an existing or nested instance, use `$fig.get(instanceId).set({ props: {...} })` — look nested instances up on the materialized parent (`parent.node.children.find(...)`), not with `$fig.query(selector, planNode)`, which can match the same layer in every instance. Worked recipe with component reuse across calls: [figma-generate-design → componentization](../../figma-generate-design/references/componentization.md).
+**Setting values on instances.** Pass the declared property names (no `#id` suffix) in `props`; a variant axis name selects the variant: `$fig.instance(setId, { props: { State: 'Today', Date: '15', 'Show Event 2': false } })`. For an existing or nested instance, use `$fig.get(instanceId).set({ props: {...} })` — look nested instances up on the materialized parent (`parent.node.children.find(...)`), not with `$fig.query(selector, planNode)`, which can match the same layer in every instance. Worked recipe with component reuse across calls: [figma-generate-design → componentization](../../figma-figma-generate-design/references/componentization.md).
 
 ## Styles — create, reference, apply
 

@@ -126,7 +126,7 @@ Verify: `synth_design -lint` succeeded, `$lint_report_file` non-empty, design st
 **This step is required for ALL Vivado versions.** Do NOT skip it.
 
 - **Vivado ≥ 2026.1** (`$lint_csv_format = true`): The lint report is already a CSV — use it directly.
-- **Vivado < 2026.1** (`$lint_csv_format = false`): Run [parse_lint_report.py](parse_lint_report.py)
+- **Vivado < 2026.1** (`$lint_csv_format = false`): Run parse_lint_report.py
   via `exec python3` in TCL to convert the `.rpt` into the canonical 7-column CSV.
   TCL: [tcl-reference.md § Step 4](tcl-reference.md)
 

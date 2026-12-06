@@ -35667,7 +35667,6 @@ echo -n "payload" | base64
 base64 file.txt > encoded.txt
 
 
-[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("payload"))
 
 
 python3 -c "import base64; print(base64.b64encode(b'payload').decode())"`
@@ -35676,7 +35675,6 @@ echo "cGF5bG9hZA==" | base64 -d
 base64 -d encoded.txt > decoded.txt
 
 
-[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String("cGF5bG9hZA=="))
 
 
 python3 -c "import base64; print(base64.b64decode('cGF5bG9hZA==').decode())"`

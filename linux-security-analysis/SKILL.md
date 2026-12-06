@@ -28,8 +28,8 @@ inspect different tools. The body uses Debian/Ubuntu; substitute per this matrix
 
 **RHEL-family addition:** a security audit must flag SELinux not Enforcing,
 stray `permissive` domains, and unreviewed AVC denials (`ausearch -m AVC`). See
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`../linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md)
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 
@@ -119,8 +119,8 @@ On a public RHEL web host, record `getenforce` returning `Permissive` alongside 
 ## References
 
 - [`references/audit-layers.md`](references/audit-layers.md)
-- [`../../docs/security/current-vulnerability-triage.md`](../../docs/security/current-vulnerability-triage.md) — source-led package/CVE triage; consult when a finding or pending security update needs applicability and remediation verification.
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux audit checks (RHEL family)
+- `../../docs/security/current-vulnerability-triage.md` — source-led package/CVE triage; consult when a finding or pending security update needs applicability and remediation verification.
+- [`../linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md) — SELinux audit checks (RHEL family)
 
 **This skill is self-contained.** The 10 audit layers below work on a stock
 Debian/Ubuntu or RHEL-family server using nothing but built-in tools (substitute

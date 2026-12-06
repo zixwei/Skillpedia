@@ -74,7 +74,7 @@ Show the owner the top candidates with the evidence attached, and one line on an
 
 Everyone who applied hears back. That is the standard, and for an SMB it is also reputation management in a town where word travels.
 
-Three message types, all drafted in the owner's voice per [the shared voice profile](../../shared/voice-profile.md). If that file holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, draft plainly and say the replies are un-voiced rather than inventing a personality:
+Three message types, all drafted in the owner's voice per the shared voice profile. If that file holds no profile yet, follow its "When there is no sample" instruction — ask for three emails the owner was happy with; if they decline, draft plainly and say the replies are un-voiced rather than inventing a personality:
 
 - **Invite to interview** — with the times offered
 - **Hold** — honest that they are under consideration, with a date they will hear

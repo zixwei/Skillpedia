@@ -19,8 +19,8 @@ Bu beceri, **Said Sürücü**'nün seminerinden hareketle geliştirilmiş olup; 
 
 - **Fon Kodları, Takvim Hesabı, Varyant Matrisi ve Sözlük:** [fon-kodlari-ve-paleografya-rehberi.md](./references/fon-kodlari-ve-paleografya-rehberi.md)
 - **Balkanlar, Adalar, Girit ve Kafkasya Göçmen/Mübadil Rehberi:** [gocmen-ve-mubadil-rehberi.md](./references/gocmen-ve-mubadil-rehberi.md)
-- **Tarayıcı İçi Güvenli Arama ve Varak Ayırma Yardımcıları:** [dab_helpers.js](./scripts/dab_helpers.js)
-- **İndirilen `.zip / .jpg` Belgelerden 1:1 Piksel Kesiti Alma Aracı:** [crop_and_verify.py](./scripts/crop_and_verify.py)
+- **Tarayıcı İçi Güvenli Arama ve Varak Ayırma Yardımcıları:** dab_helpers.js
+- **İndirilen `.zip / .jpg` Belgelerden 1:1 Piksel Kesiti Alma Aracı:** crop_and_verify.py
 - **Kullanıcılar İçin Hazır Şablon İstemler:** [ornek-kullanim-promptlari.md](./examples/ornek-kullanim-promptlari.md)
 
 ---
@@ -31,7 +31,7 @@ Bu beceri, **Said Sürücü**'nün seminerinden hareketle geliştirilmiş olup; 
 2. **Doğrulama / CAPTCHA ve WAF (`HTTP 418`) Kuralı:**
    - e-Devlet giriş ekranı, oturum zaman aşımı veya herhangi bir doğrulama/CAPTCHA ekranıyla karşılaşıldığında **derhal durun** ve işlemi tarayıcıda kullanıcının tamamlamasını isteyin.
    - `BelgeGoster.aspx` görüntü sunucusuna **asla paralel (`Promise.all`) çoklu istek göndermeyin**; paralel istekler güvenlik duvarını (`HTTP 418 — Erişim Engellendi`) tetikler. Yalnızca sıralı ve en az `1800 ms` aralıklı istek kullanın; `HTTP 418` alınırsa otomatik görüntü çekimini derhal durdurup kullanıcıya tam defter ve poz (`Mi`) numaralarını verin.
-3. **Sıfır Uydurma ve 1:1 Kesit Disiplini:** Osmanlıca el yazmasında okunamayan veya filigran altında kalan harfleri **asla tahminle tamamlamayın**; `[şüpheli okuma / filigran altında: ...]` olarak işaretleyin. Her kritik hane ve isim satırını [crop_and_verify.py](./scripts/crop_and_verify.py) veya `<canvas>` ile **1:1 piksel kesiti** alarak doğrulayın.
+3. **Sıfır Uydurma ve 1:1 Kesit Disiplini:** Osmanlıca el yazmasında okunamayan veya filigran altında kalan harfleri **asla tahminle tamamlamayın**; `[şüpheli okuma / filigran altında: ...]` olarak işaretleyin. Her kritik hane ve isim satırını crop_and_verify.py veya `<canvas>` ile **1:1 piksel kesiti** alarak doğrulayın.
 
 ---
 
@@ -40,7 +40,7 @@ Bu beceri, **Said Sürücü**'nün seminerinden hareketle geliştirilmiş olup; 
 Kullanıcının elindeki veriye göre iki moddan uygun olanı (veya ikisini birlikte) çalıştırın:
 
 - **Mod A — Canlı Katalog ve Fihrist Keşfi (`Chrome DevTools MCP`):** Kullanıcının açık Chrome oturumunda fon/defter araması yapar, fihrist (`Mi=1..5`) sayfalarını okuyarak doğru defteri ve tam varak/poz aralığını tespit eder (kullanıcının yanlış defteri toptan satın almasını önler).
-- **Mod B — İndirilmiş Filigransız `.zip / .jpg` Klasöründen 1:1 Paleografik Okuma:** Kullanıcının e-Satış sepetinden indirip çalışma klasörüne koyduğu yüksek çözünürlüklü (`.zip` veya `.jpg`) defter sayfalarını [crop_and_verify.py](./scripts/crop_and_verify.py) ile sağ/sol varak ve 1:1 satır kesitlerine ayırarak sıfır filigran hatasıyla okur.
+- **Mod B — İndirilmiş Filigransız `.zip / .jpg` Klasöründen 1:1 Paleografik Okuma:** Kullanıcının e-Satış sepetinden indirip çalışma klasörüne koyduğu yüksek çözünürlüklü (`.zip` veya `.jpg`) defter sayfalarını crop_and_verify.py ile sağ/sol varak ve 1:1 satır kesitlerine ayırarak sıfır filigran hatasıyla okur.
 
 ---
 
@@ -114,7 +114,7 @@ Arşivde günümüzden 1500'lere doğru şu **6 basamaklı merdiveni** izleyin:
 1. **Eş adlı köye aldanmak:** Sayfa başlığındaki `tâbi-i ...` (bağlı olduğu kaza/nahiye) kaydını ve komşu köy sırasını kontrol etmeden okuma yapmayın.
 2. **Poz (`Mi`) ile Varak (`vr.`) numarasını karıştırmak:** Her defterde ofseti bizzat hesaplayın.
 3. **Yaş tutarsızlığını görmezden gelmek:** Baba-oğul yaş farkını ve sayımlar arası `+ΔYıl` artışını mutlaka test edin.
-4. **Filigranlı düşük çözünürlükte harf uydurmak:** Mavi filigran yazısının harf noktalarını örttüğü yerlerde filigransız asıl görüntüden [crop_and_verify.py](./scripts/crop_and_verify.py) ile 1:1 kesit alın.
+4. **Filigranlı düşük çözünürlükte harf uydurmak:** Mavi filigran yazısının harf noktalarını örttüğü yerlerde filigransız asıl görüntüden crop_and_verify.py ile 1:1 kesit alın.
 5. **Yan soyu ve köy bütününü atlamak:** Köyün tamamını okumak, aynı sülalenin komşu hanelerdeki amcazade kollarını da ortaya çıkarır.
 
 ---

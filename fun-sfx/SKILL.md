@@ -9,9 +9,9 @@ Use this folder as the skill root. Resolve its location before running commands;
 
 ## Find the sound
 
-Run `python3 <skill-root>/scripts/sfx.py search "whoosh" --json` to get candidates with absolute audio paths. Search also accepts scene descriptions such as `"failed attempt"` or `"photo capture"`. It matches titles, IDs, categories, tags, recommended uses, and examples; multiple words must all match. It deliberately excludes negative guidance. Run `list --json` for the complete collection or `show <id>` for a full record. Read [the catalog](references/CATALOG.md) for a human-readable overview.
+Run `python3 <skill-root>/scripts/sfx.py search "whoosh" --json` to get candidates with absolute audio paths. Search also accepts scene descriptions such as `"failed attempt"` or `"photo capture"`. It matches titles, IDs, categories, tags, recommended uses, and examples; multiple words must all match. It deliberately excludes negative guidance. Run `list --json` for the complete collection or `show <id>` for a full record. Read the catalog for a human-readable overview.
 
-Every supplied recording has an individual [use-case guide](references/USE_CASES.md): recommended scenes, timing, situations to avoid, and an example edit. Use the record's `usage` fields to choose a sound for the scene, not just a matching category. These are creative recommendations, not mandatory uses.
+Every supplied recording has an individual use-case guide: recommended scenes, timing, situations to avoid, and an example edit. Use the record's `usage` fields to choose a sound for the scene, not just a matching category. These are creative recommendations, not mandatory uses.
 
 Tags remain filename-derived. Check `audio_review.status`: seven recordings have automated audio-analysis notes; the other 64 have filename-based recommendations with unconfirmed audible contents. Automated notes can also mishear speech; heed `audio_review.uncertainty`. No recording is claimed to have been human-auditioned. Audition candidates before choosing them, especially vague names such as Walmart, Whoop, or Spotlight. Files can contain speech, music, silence, several effects, or abrupt volume changes. The cinematic-whoosh collection and long horror clip need selected excerpts. Timing guidance is relative to the visual action, not a verified source in/out point.
 
@@ -23,7 +23,7 @@ python3 <skill-root>/scripts/sfx.py export <id> /absolute/output/cue.wav --start
 
 The output is stereo PCM WAV at 48 kHz. `--start` is a source offset; timeline placement is a separate edit. The command refuses an existing output. Keep original recordings intact. Use modest gain, preserve dialogue intelligibility, and audition the final mix; one volume setting will not suit every recording.
 
-Use the user's existing video editor or editing tools to place the prepared cue. Read [editing.md](references/editing.md) for cue-sheet fields, timing guidance, and FFmpeg mixing examples. Record the chosen ID, source excerpt, timeline position, and gain so the edit is reproducible. Do not add sound to every cut by default.
+Use the user's existing video editor or editing tools to place the prepared cue. Read editing.md for cue-sheet fields, timing guidance, and FFmpeg mixing examples. Record the chosen ID, source excerpt, timeline position, and gain so the edit is reproducible. Do not add sound to every cut by default.
 
 ## Rights and integrity
 

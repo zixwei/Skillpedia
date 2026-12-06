@@ -48,7 +48,7 @@ On POSIX, use `export MERMAID_BROWSER_PATH=/absolute/path/to/browser`, or use Pu
 
 1. Confirm the input Markdown file, output destination, and font. If no destination is provided, use the input path with a `.docx` extension.
 2. Check that the output does not exist. Never delete or overwrite an existing document; ask for a different destination.
-3. Run [scripts/markdown_to_word.py](scripts/markdown_to_word.py). Preserve the user's diagram source and meaning. Do not silently repair invalid Mermaid.
+3. Run scripts/markdown_to_word.py. Preserve the user's diagram source and meaning. Do not silently repair invalid Mermaid.
 4. Check the generated package and, when Word is available, inspect the document visually. Report package checks and visual checks separately.
 
 With `mmdc` on PATH:

@@ -6,7 +6,7 @@ Please **do not** open a public issue for a security vulnerability.
 
 Report it privately through GitHub's private vulnerability reporting:
 
-1. Go to the [Security tab](../../security) of this repository.
+1. Go to the Security tab of this repository.
 2. Click **Advisories**, then **Report a vulnerability**.
 3. Describe the issue, its impact, and steps to reproduce it.
 

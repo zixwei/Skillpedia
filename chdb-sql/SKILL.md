@@ -108,7 +108,7 @@ conn.close()
 - [API Reference](references/api-reference.md) — query/Session/connect signatures
 - [Table Functions](references/table-functions.md) — All ClickHouse table functions
 - [SQL Functions](references/sql-functions.md) — Commonly used SQL functions
-- [Examples](examples/examples.md) — 9 runnable examples with expected output
+- [Examples](../chdb-datastore/examples/examples.md) — 9 runnable examples with expected output
 - [Official Docs](https://clickhouse.com/docs/chdb)
 
 > Note: This skill teaches how to *use* chdb SQL.

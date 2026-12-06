@@ -58,7 +58,7 @@ Why this split:
 | "When using Generate Image, prefer realistic photography over `8k cinematic`" | `Generate Image` tool description |
 | "When the user uploads an image and asks for background changes, edit it, don't generate new" | `Edit Image` tool description (and a "do not use" boundary on `Generate Image`) |
 | "Use 9:16 aspect ratio for video tools" | `Generate Video` tool description |
-| "Respond with markdown image embeds: `![alt](url)`" | **System prompt** (global display rule) |
+| "Respond with markdown image embeds: " | **System prompt** (global display rule) |
 | "Refuse to generate images of real people without consent" | **System prompt** (global safety) |
 | "Today is 2026-04-25" | **System prompt** as `{{ $now }}` (universal context, computed) |
 

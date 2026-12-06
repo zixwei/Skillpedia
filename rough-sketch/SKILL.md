@@ -17,9 +17,9 @@ How this differs from nearby skills:
 
 Subclip layers only load pinned GSAP, Lottie and HyperFrames scripts from a CDN. A `<script src>` that points at Rough.js on jsDelivr or unpkg is rejected by `validate_runtime_layer_source`, and Remotion layers cannot import it either. So:
 
-1. Read [assets/rough.min.js](assets/rough.min.js) with `read_subclip_skill` (`skillName: "rough-sketch"`, `resourcePath: "assets/rough.min.js"`; follow `nextOffset` until the file is complete). It is the unchanged Rough.js 4.6.6 browser build with its MIT notice on the first line.
+1. Read assets/rough.min.js with `read_subclip_skill` (`skillName: "rough-sketch"`, `resourcePath: "assets/rough.min.js"`; follow `nextOffset` until the file is complete). It is the unchanged Rough.js 4.6.6 browser build with its MIT notice on the first line.
 2. Paste it, notice included, into an inline `<script>` in the layer. Inline source may be up to 32 MiB; this file is about 28 KB.
-3. Read [references/sketch-kit.js](references/sketch-kit.js) the same way and paste it into a second inline `<script>`. It turns each Rough.js shape into separate SVG strokes and reveals them along their length on the layer's GSAP timeline.
+3. Read references/sketch-kit.js the same way and paste it into a second inline `<script>`. It turns each Rough.js shape into separate SVG strokes and reveals them along their length on the layer's GSAP timeline.
 4. Start from [references/layer-template.md](references/layer-template.md) for the document shape.
 
 Layer rules learned in testing:
@@ -79,6 +79,6 @@ Drawing, animation, captions and local narration use zero Subclip credits. Cloud
 
 ## Reference
 
-[rough-sketch-reference.mp4](examples/rough-sketch-reference.mp4): a 22 second whiteboard explainer of how a web request travels from browser to server and back, then a bar chart of where the wait goes with the database bar circled. Two HyperFrames layers built with this kit (the second cloned from the first and patched with `edit_layer_source`), local narration with word times from `transcribe_project`, Subclip's default captions recolored navy for the white board, and the CC0 loop Zimbalom by BuytheField. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second. Zero AI credits.
+rough-sketch-reference.mp4: a 22 second whiteboard explainer of how a web request travels from browser to server and back, then a bar chart of where the wait goes with the database bar circled. Two HyperFrames layers built with this kit (the second cloned from the first and patched with `edit_layer_source`), local narration with word times from `transcribe_project`, Subclip's default captions recolored navy for the white board, and the CC0 loop Zimbalom by BuytheField. The contact sheet shows one frame per second. Zero AI credits.
 
 Adapted for Subclip from [rough-stuff/rough](https://github.com/rough-stuff/rough) (Rough.js) by Preet Shihn, MIT.

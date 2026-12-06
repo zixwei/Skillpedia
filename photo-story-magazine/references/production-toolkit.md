@@ -4,7 +4,7 @@
 
 ## 从包内资源启动
 
-Python 3.11+；依赖版本固定在 [requirements.txt](../scripts/requirements.txt)。预览还需要 Poppler 的 pdftoppm；没有它仍可生成 PDF，但必须在可用的阅读器中完成视觉检查。所有命令从本 Skill 根目录运行，使用环境里可用的 Python，不写死某台机器的解释器。
+Python 3.11+；依赖版本固定在 requirements.txt。预览还需要 Poppler 的 pdftoppm；没有它仍可生成 PDF，但必须在可用的阅读器中完成视觉检查。所有命令从本 Skill 根目录运行，使用环境里可用的 Python，不写死某台机器的解释器。
 
 ```sh
 python -m pip install -r scripts/requirements.txt
@@ -22,7 +22,7 @@ python scripts/prepare_fonts.py --out work/fonts-final --text work/issue.json
 
 ## 默认字体系统
 
-固定配置在 [default-fonts.json](../assets/default-fonts.json)，角色也定义默认字号、行距。尺寸仅为本 Skill 可运行起点，不称为样刊官方参数。
+固定配置在 default-fonts.json，角色也定义默认字号、行距。尺寸仅为本 Skill 可运行起点，不称为样刊官方参数。
 
 |角色|默认家族与字重|字号 / 行距（pt）|
 |---|---|---|
@@ -34,11 +34,11 @@ python scripts/prepare_fonts.py --out work/fonts-final --text work/issue.json
 
 Roboto Condensed 是为可分发性选定的开源窄体，**不是 Arial Narrow 的等宽替代品**；V5 原页面必须重新校准。无声替换字体会改变断行与页高，因此更换字体必须修改 profile、记录哈希、重做视觉样张。复杂文字另按地方文字指南选择塑形引擎；本运行时不自动支持藏文塑形。
 
-包内保留未修改的三份 OFL 字体源及许可证；运行时为实例/子集设置独立 FieldKit 字族名，保留版权记录。来源、版本及哈希见 [字体来源](../assets/fonts/sources.json)。
+包内保留未修改的三份 OFL 字体源及许可证；运行时为实例/子集设置独立 FieldKit 字族名，保留版权记录。来源、版本及哈希见 字体来源。
 
 ## 输入格式
 
-JSON schema_version=1。真实制作时，根据本期已经选定的封面配方和跨页方案新建work/issue.json；按内容组合下列组件，确定主图焦点、文字字场与层次。教学[pilot.json](../assets/specimens/pilot.json)只解释数据结构，不能只换image.src后当作本期设计；其几何前景不是真实照片蒙版。素材可与plan放在一起，或用--asset-root指定素材根目录。相对路径按plan所在目录解析，字体按font-manifest所在目录解析，不依赖当前工作目录。
+JSON schema_version=1。真实制作时，根据本期已经选定的封面配方和跨页方案新建work/issue.json；按内容组合下列组件，确定主图焦点、文字字场与层次。教学pilot.json只解释数据结构，不能只换image.src后当作本期设计；其几何前景不是真实照片蒙版。素材可与plan放在一起，或用--asset-root指定素材根目录。相对路径按plan所在目录解析，字体按font-manifest所在目录解析，不依赖当前工作目录。
 
 顶层：title、author、page_mm（单页宽高，默认190×254mm）、pages。每个 pages 项是一个物理画布：leaves=1 单页、leaves=2 对页；id、name、background、elements、可选 navigation。按元素数组顺序绘制，即后元素覆盖前元素。所有坐标单位 **mm，原点左上角**；字号/行距/线宽为 **pt**。单页文字框跨中缝与否由设计者明确选择。
 

@@ -4,7 +4,7 @@
 
 ## 从成品回到可执行输入
 
-[河流配方](../assets/examples/river-journey.json)、[建筑配方](../assets/examples/architecture-close.json)、[微距配方](../assets/examples/stone-macro.json)、[山岳配方](../assets/examples/mountain-depth.json)分别附有实际成品与编译提示词。原V5的[铁路稻田配方](../assets/railway-cover-recipe.json)保留编辑目标、轨道方向、天空、稻穗与文字层次；它需要本期实际输入照片，不含用户原始图。
+河流配方、建筑配方、微距配方、山岳配方分别附有实际成品与编译提示词。原V5的铁路稻田配方保留编辑目标、轨道方向、天空、稻穗与文字层次；它需要本期实际输入照片，不含用户原始图。
 
 ```sh
 python scripts/build_cover_prompt.py --recipe assets/examples/architecture-close.json --out work/architecture-prompt.txt

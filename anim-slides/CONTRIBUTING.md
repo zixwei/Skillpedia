@@ -37,14 +37,14 @@ python3 -m unittest tests.test_gallery -v
 ## Add a pool entry
 
 A pool entry is an example other people adapt, so it has to be generic and clean.
-[`pool/README.md`](pool/README.md) is the authority on what an entry contains; the steps
+`pool/README.md` is the authority on what an entry contains; the steps
 below are the short form.
 
 1. **Story.** Domain-neutral: no company, client, product or personal names, no real data.
    Mark illustrative numbers as such. All fields are welcome (biology, finance, civics, earth
    science, teaching, software).
 2. **Verb.** Pick the one motion verb that carries the claim, from
-   [`references/motion-verbs.md`](references/motion-verbs.md). Use a travelling marker (verb
+   `references/motion-verbs.md`. Use a travelling marker (verb
    `travel`, the trip of a `cycle`, or the `packet-hop` move) only for a named thing that
    really travels. At most a third of the pool may use one, so check the current share
    before you add another.

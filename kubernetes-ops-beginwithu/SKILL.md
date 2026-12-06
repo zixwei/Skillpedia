@@ -511,6 +511,6 @@ kubectl create secret docker-registry regcred \
 
 ## Related Skills
 
-- [helm-charts](../helm-charts/) - Package management
-- [argocd-gitops](../argocd-gitops/) - GitOps deployments
-- [kubernetes-hardening](../../../security/hardening/kubernetes-hardening/) - Security
+- helm-charts - Package management
+- argocd-gitops - GitOps deployments
+- kubernetes-hardening - Security

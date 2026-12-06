@@ -6,7 +6,7 @@
 
 > この Skill 自体の指示書とリファレンス（`SKILL.md`、`references/`）は中国語で書かれています。Claude にはどの言語で話しかけても、その内容に沿って動きます。
 
-▶ **デモ**：[demo.mp4](examples/demo.mp4)（30 秒 · 1080p · 9 MB）· **ツイート**：[https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
+▶ **デモ**：demo.mp4（30 秒 · 1080p · 9 MB）· **ツイート**：[https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
 
 ```
 元動画 ─▶ ショット分割 ─▶ ショット選び・曲のカット ─▶ 最初と最後のフレームを取得 ─▶ 顔の入れ替え / マスクして描き直し（画像モデル）
@@ -54,7 +54,7 @@ Claude Code でこう言います：
 
 全体で 4 つのチェックポイントがあり、そのたびに止まって見せてくれます。完成後はショット単位でコメントでき（「このショットはしゃべらないで」「動きが速すぎる」）、そのショットだけをやり直します。
 
-Claude Code を使わずに手動で実行することもできます。コマンドは [SKILL.md](SKILL.md)、設定のテンプレートは [examples/minimal/](examples/minimal/) にあります。
+Claude Code を使わずに手動で実行することもできます。コマンドは [SKILL.md](SKILL.md)、設定のテンプレートは examples/minimal/ にあります。
 
 ## ディレクトリ構成
 | パス | 内容 |
@@ -73,4 +73,4 @@ python3 -m pytest tests
 ```
 
 ## ライセンス
-この Skill のコードとドキュメントは [MIT](LICENSE) です。サードパーティのコンポーネントは [NOTICE.md](NOTICE.md) を参照してください。
+この Skill のコードとドキュメントは MIT です。サードパーティのコンポーネントは [NOTICE.md](NOTICE.md) を参照してください。

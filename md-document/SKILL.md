@@ -61,7 +61,7 @@ python3 markdown-html/skills/md-document/scripts/html_renderer.py --sample \
 
 CommonMark subset sufficient for agent-generated artifacts:
 - Headings H1-H6 (every H2+ gets an anchor id and TOC entry)
-- Paragraphs with inline **bold** / *italic* / `code` / [links](url) / ![images](url)
+- Paragraphs with inline **bold** / *italic* / `code` / links /
 - Fenced code blocks (` ```python `) with Prism.js highlighting on demand
 - GFM tables with per-column alignment
 - GFM callouts (`> [!NOTE]`, `> [!TIP]`, `> [!IMPORTANT]`, `> [!WARNING]`, `> [!CAUTION]`)

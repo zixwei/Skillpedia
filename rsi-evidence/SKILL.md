@@ -61,7 +61,7 @@ Use when documenting or reviewing optimization campaigns in ThinkFlowLab-style r
 
 Use the user's supplied criteria, including a referenced accepted plan. If none
 were supplied, use `performance-ceiling-analysis` to formulate evidence-backed
-targets under its [acceptance-criteria procedure](../../../playbooks/measurement/performance-ceiling-analysis/references/acceptance-criteria.md).
+targets under its acceptance-criteria procedure.
 Preserve partial requirements and derive only missing fields. Record the source
 of each criterion, derivation evidence and freeze authority before search.
 Unknown inputs remain explicit; estimates cannot relax supplied or frozen gates.

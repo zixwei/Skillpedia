@@ -15,7 +15,7 @@ whisper.cpp ouve cada trecho de novo ─▶ alinhamento caractere a caractere �
 
 https://github.com/user-attachments/assets/b1b299ae-412f-4722-a6cc-b3edc19e1f8f
 
-▶ **Vídeo final**: toca direto acima (540p) · versão nítida [ep01.mp4](examples/ep01-moss-lora/ep01.mp4) (3 min 38 s · 720p · 23 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **Repositório**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
+▶ **Vídeo final**: toca direto acima (540p) · versão nítida ep01.mp4 (3 min 38 s · 720p · 23 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **Repositório**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
 
 ## Como é o projeto de um episódio
 
@@ -43,10 +43,10 @@ my-episode/
 
 | | id | |
 |---|---|---|
-| <img src="assets/cast/moss_916.jpg" width="80"> | `moss` | apresentador principal de aparência realista (MOSS-Image + LoRA moss01 treinado pelo autor) |
-| <img src="assets/cast/oliver_916.jpg" width="80"> | `oliver` | parceiro britânico de óculos de armação preta |
-| <img src="assets/cast/hoot_169.jpg" width="140"> | `hoot` | coruja assistente no estilo Pixar |
-| <img src="assets/cast/chibi_916.jpg" width="80"> | `chibi` | chibi em estilo anime |
+|  | `moss` | apresentador principal de aparência realista (MOSS-Image + LoRA moss01 treinado pelo autor) |
+|  | `oliver` | parceiro britânico de óculos de armação preta |
+|  | `hoot` | coruja assistente no estilo Pixar |
+|  | `chibi` | chibi em estilo anime |
 
 Personagem novo: gere o primeiro frame com `scripts/gen_image.py` e registre no cast.json (`references/new-avatar.md`).
 
@@ -82,6 +82,6 @@ Os endereços das máquinas e os caminhos dos modelos ficam nas seções `h3` / 
 | **H3 + Turbo, 8 passos · 480×864 · 7–9 s** | **~2–4,5 minutos** (duas GPUs em paralelo; 25 trechos em cerca de 45 minutos) |
 
 ## Origem e licença
-- Fork de [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (MIT, veja [LICENSE-upstream](LICENSE-upstream)): os templates de texto animado, os 48 componentes de embalagem e os scripts de reescuta / alinhamento / unificação de voz vêm do upstream. Este fork trocou o backend de geração por texto-para-imagem local + MiniMax H3 e acrescentou o template genérico de explicação de artigos, os visuais declarativos, a biblioteca de personagens, vários personagens, vários idiomas, o agendamento em duas GPUs e os presets de clima da trilha.
+- Fork de [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (MIT, veja LICENSE-upstream): os templates de texto animado, os 48 componentes de embalagem e os scripts de reescuta / alinhamento / unificação de voz vêm do upstream. Este fork trocou o backend de geração por texto-para-imagem local + MiniMax H3 e acrescentou o template genérico de explicação de artigos, os visuais declarativos, a biblioteca de personagens, vários personagens, vários idiomas, o agendamento em duas GPUs e os presets de clima da trilha.
 - As imagens do apresentador, as prévias de estilo e o catálogo de embalagem do upstream são o humano digital do autor original e, conforme o NOTICE do upstream, não são distribuídos aqui (veja [assets/README.md](assets/README.md)).
 - Componentes de terceiros estão listados em [NOTICE.md](NOTICE.md). Todos os personagens são figuras fictícias geradas por IA, não correspondem a pessoas reais nem a IPs existentes, e os vídeos finais levam a marcação "gerado por IA".

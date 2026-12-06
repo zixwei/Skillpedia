@@ -121,7 +121,7 @@ python3.12 -m venv .venv            # 任意 3.10+ 的解释器
 .venv/bin/python evals/run_eval.py --split dev --limit 6   # 抽 6 条，几秒钟
 ```
 
-去掉 `--limit` 跑整个 split。评测协议见 [evals/README.md](evals/README.md)。
+去掉 `--limit` 跑整个 split。评测协议见 evals/README.md。
 
 ## 项目规矩
 

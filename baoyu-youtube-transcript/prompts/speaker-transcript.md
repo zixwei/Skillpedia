@@ -9,7 +9,7 @@ Produce a single cohesive markdown file containing:
 2. `# Title` heading (from frontmatter title)
 3. Description/summary paragraph (from frontmatter `description`)
 4. Table of Contents
-5. Cover image (if `cover` exists in frontmatter): `![cover](imgs/cover.jpg)` — right after the ToC
+5. Cover image (if `cover` exists in frontmatter):  — right after the ToC
 6. Full chapter-segmented transcript with speaker labels
 
 Use the same language as the transcription for the title and ToC.

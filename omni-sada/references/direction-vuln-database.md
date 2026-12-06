@@ -27043,7 +27043,7 @@ fingerprint: ["PHPMailer"]
 
 ## 漏洞描述
 
-PHPMailer 是 PHP 中常用的邮件发送库。在 5.2.18 之前，在发送邮件的过程中，PHPMailer 会在邮件内容中寻找图片标签（`<img src="...">`），并将其 src 属性的值提取出来作为附件。攻击者可以利用 `<img src="/etc/passwd">` 将服务器上的文件作为附件读取出来。
+PHPMailer 是 PHP 中常用的邮件发送库。在 5.2.18 之前，在发送邮件的过程中，PHPMailer 会在邮件内容中寻找图片标签（`<img>`），并将其 src 属性的值提取出来作为附件。攻击者可以利用 `<img src="/etc/passwd">` 将服务器上的文件作为附件读取出来。
 
 ## 影响版本
 

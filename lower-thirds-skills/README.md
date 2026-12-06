@@ -2,7 +2,6 @@
 
 > Animated lower thirds with a real transparent background, made by your AI coding agent from one sentence. Every frame is drawn in JavaScript on a canvas and rendered to **WebM with alpha** for OBS, or **ProRes 4444** for Premiere Pro, DaVinci Resolve and Final Cut. No After Effects, no templates, no green screen.
 
-![Three lower thirds made by an agent from one sentence each: a podcast strap, a Twitch name card, a church speaker card. Left: the transparent file on a checkerboard. Right: the same file on a dark background](./showcase.gif)
 
 *Three [examples](./examples), each made by a fresh agent from a one-line request with no human edits. Left: the exported file is see-through. Right: the same file on a dark background.*
 

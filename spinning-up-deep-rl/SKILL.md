@@ -175,7 +175,7 @@ making the explore-exploit trade-off an explicit coefficient `alpha`. (ch17, ch1
 
 ## Supporting Files
 
-- [glossary.md](glossary.md) · [patterns.md](patterns.md) · [cheatsheet.md](cheatsheet.md)
+- glossary.md · patterns.md · cheatsheet.md
 
 ## Scope & Limits
 

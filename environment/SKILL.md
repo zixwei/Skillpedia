@@ -170,9 +170,9 @@ The `config` field contains current configuration:
 
 The `patch` field in `environmentStagedChanges` contains pending changes. The effective configuration is the base `config` merged with the staged `patch`.
 
-For complete field reference, see [reference/environment-config.md](../reference/environment-config.md).
+For complete field reference, see reference/environment-config.md.
 
-For variable syntax and service wiring patterns, see [reference/variables.md](../reference/variables.md).
+For variable syntax and service wiring patterns, see reference/variables.md.
 
 ## Get Rendered Variables
 

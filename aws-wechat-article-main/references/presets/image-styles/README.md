@@ -7,7 +7,7 @@
 ## Schema
 
 - 每个文件描述一种视觉风格：风格名、描述、适用场景、**prompt 要点或关键词**（供 Agent/脚本生成图片时使用）。
-- 正文配图风格库见 [styles.md](../../../../aws-wechat-article-images/references/image-styles/styles.md)。
+- 正文配图风格库见 styles.md。
 - 文件名即预设名（不含后缀）。
 
 ## 示例

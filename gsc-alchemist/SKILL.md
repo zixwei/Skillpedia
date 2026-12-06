@@ -37,13 +37,13 @@ The Search Console integration is essential to identify measured high-opportunit
 Before starting Step 1, check whether the current session already has working tools for all three required capabilities: **Search Console**, **web fetching**, and **browser inspection**. Host built-in web fetch/search tools satisfy the web-fetching capability; do not install the `fetch` MCP server when they are available.
 
 - If all three are available and Search Console can list the target property, skip directly to **Step 1**.
-- If any required capability is missing, or Search Console fails authentication / lacks credentials, read [`references/mcp-setup.md`](./references/mcp-setup.md) and guide the user through first-run setup:
+- If any required capability is missing, or Search Console fails authentication / lacks credentials, read [`../docker-docs/references/mcp-setup.md`](../docker-docs/references/mcp-setup.md) and guide the user through first-run setup:
   1. **Report what is missing:** list which capabilities (Search Console, web fetching, browser inspection) are ready vs. missing.
   2. **Check prerequisites:** verify `node` / `npx`, `uv` / `uvx`, and Google Chrome are available. If `uv` or Node.js is missing, offer the package-manager install options from the reference and ask before running any installer.
   3. **Choose a Search Console auth method:** ask whether the user already has credentials. Offer a Service Account JSON key (stable, no recurring login) or Desktop OAuth (for organizations whose policy blocks Service Account key creation). Grant the Service Account only **Restricted** permission in Search Console unless the user explicitly needs owner-level actions. Never ask the user to paste key or client-secret contents into chat, and never store them inside git-tracked directories.
   4. **Install / write MCP config (with explicit approval):** detect the user's host (e.g., VS Code `.vscode/mcp.json`, Claude Code `.mcp.json` / `claude mcp add -s project|user`, Cursor `.cursor/mcp.json`) and ask whether to configure at project or user level. After the user approves, **merge** the missing entries (with pinned versions) into the host's config file without overwriting existing servers. Leave `GSC_ALLOW_DESTRUCTIVE` unset (read-only); write actions require both **Full** Search Console permission and `GSC_ALLOW_DESTRUCTIVE=true`, and only when the user explicitly requests them.
   5. **Reload & verify:** ask the user to reload/restart MCP servers, then test Search Console connectivity (e.g., `list_properties`) before continuing to Step 1.
-- If Search Console API access cannot be set up at all, guide the user through the **Manual export** steps in [`references/mcp-setup.md`](./references/mcp-setup.md) (a site-level Pages export plus a per-page Queries export with a Page filter, since the UI does not export page–query pairs). Label all findings as based on a manual export and note any missing dimensions or truncated rows.
+- If Search Console API access cannot be set up at all, guide the user through the **Manual export** steps in [`../docker-docs/references/mcp-setup.md`](../docker-docs/references/mcp-setup.md) (a site-level Pages export plus a per-page Queries export with a Page filter, since the UI does not export page–query pairs). Label all findings as based on a manual export and note any missing dimensions or truncated rows.
 
 ### 1. Establish scope and gather evidence
 
@@ -105,7 +105,7 @@ Inspect the relevant source files for the target page (templates or views, share
 - **Targeted content reinforcement (for positions 8–15):**
   - When a page averages **position 8–15**, add a concise FAQ, quick-reference table, comparison summary, or practical examples below the main tool, product, or hero section to cover high-impression long-tail queries missing from the body.
   - Keep the primary above-the-fold experience clean, protect CLS, and avoid introducing template, rendering, or client-hydration regressions.
-- **Structured data, technical checks, and Core Web Vitals:** before recommending changes in these areas, read [`references/audit-checklist.md`](./references/audit-checklist.md) and apply the sections that match the site and request (JSON-LD types and deprecations, headings/meta/Open Graph, `noindex`, canonical, sitemap/internal links, `hreflang`, and field-first Core Web Vitals). Never fabricate ratings, reviews, or prices in schema.
+- **Structured data, technical checks, and Core Web Vitals:** before recommending changes in these areas, read `references/audit-checklist.md` and apply the sections that match the site and request (JSON-LD types and deprecations, headings/meta/Open Graph, `noindex`, canonical, sitemap/internal links, `hreflang`, and field-first Core Web Vitals). Never fabricate ratings, reviews, or prices in schema.
 
 Write each recommendation in the **Each recommendation** format under *Suggested audit response* (finding, evidence or hypothesis, priority, before → after with character counts or exact location, risks and verification).
 
@@ -115,7 +115,7 @@ If implementation was requested:
 
 - Follow the repository's conventions and make the smallest changes that address the agreed findings.
 - Use the project's existing run, build, preview, or test commands to serve the updated page locally or in staging. Do not deploy or make external Search Console changes unless separately authorized.
-- Use the browser-inspection integration (`chrome-devtools`) to verify the final rendered output—not just source text—following **Rendered-output verification** in [`references/audit-checklist.md`](./references/audit-checklist.md) (metadata, canonical/`hreflang`, JSON-LD parsing, console errors, Lighthouse SEO, and a before/after performance trace when performance-sensitive code changed).
+- Use the browser-inspection integration (`chrome-devtools`) to verify the final rendered output—not just source text—following **Rendered-output verification** in `references/audit-checklist.md` (metadata, canonical/`hreflang`, JSON-LD parsing, console errors, Lighthouse SEO, and a before/after performance trace when performance-sensitive code changed).
 - **Record a changelog entry** (e.g., in `docs/seo-changelog.md`, if the project tracks ongoing SEO changes): date, target URL, before/after Title & Meta Description, schema/content summary, and the **28-day baseline metrics** (impressions, clicks, CTR, average position, and date range).
 - Report checks run, results, unresolved issues, and any actions not performed.
 

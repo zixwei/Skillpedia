@@ -15,7 +15,7 @@ whisper.cpp로 구간별 다시 듣기 ─▶ 글자 단위 정렬 ─▶ 범용
 
 https://github.com/user-attachments/assets/b1b299ae-412f-4722-a6cc-b3edc19e1f8f
 
-▶ **완성본**: 위에서 바로 재생(540p) · 고화질 [ep01.mp4](examples/ep01-moss-lora/ep01.mp4)(3분 38초 · 720p · 23 MB) · **트윗**: [https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **저장소**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
+▶ **완성본**: 위에서 바로 재생(540p) · 고화질 ep01.mp4(3분 38초 · 720p · 23 MB) · **트윗**: [https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **저장소**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
 
 ## 에피소드 하나의 프로젝트 구성
 
@@ -43,10 +43,10 @@ my-episode/
 
 | | id | |
 |---|---|---|
-| <img src="assets/cast/moss_916.jpg" width="80"> | `moss` | 실사 느낌의 메인 진행자(MOSS-Image + 직접 학습한 moss01 LoRA) |
-| <img src="assets/cast/oliver_916.jpg" width="80"> | `oliver` | 검은 뿔테 안경의 영국풍 파트너 |
-| <img src="assets/cast/hoot_169.jpg" width="140"> | `hoot` | Pixar 풍 부엉이 조교 |
-| <img src="assets/cast/chibi_916.jpg" width="80"> | `chibi` | 애니메이션풍 SD 캐릭터 |
+|  | `moss` | 실사 느낌의 메인 진행자(MOSS-Image + 직접 학습한 moss01 LoRA) |
+|  | `oliver` | 검은 뿔테 안경의 영국풍 파트너 |
+|  | `hoot` | Pixar 풍 부엉이 조교 |
+|  | `chibi` | 애니메이션풍 SD 캐릭터 |
 
 새 캐릭터: `scripts/gen_image.py`로 첫 프레임을 만들고 cast.json에 적습니다(`references/new-avatar.md`).
 
@@ -82,6 +82,6 @@ cd edit && npx remotion render src/index.ts Explainer out/video.mp4
 | **H3 + Turbo 8스텝 · 480×864 · 7–9초** | **약 2–4.5분**(GPU 두 장 병렬, 25구간에 약 45분) |
 
 ## 출처와 라이선스
-- [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)(MIT, [LICENSE-upstream](LICENSE-upstream) 참고)의 fork입니다. 자막 효과 템플릿, 패키징 컴포넌트 48개, 다시 듣기 / 정렬 / 음성 통일 스크립트는 업스트림에서 왔습니다. 이 fork는 생성 백엔드를 로컬 텍스트-이미지 + MiniMax H3로 바꾸고, 범용 글 설명 템플릿, 선언형 화면, 캐릭터 라이브러리, 다중 캐릭터, 다국어, GPU 두 장 스케줄링, 음악 분위기 프리셋을 더했습니다.
+- [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)(MIT, LICENSE-upstream 참고)의 fork입니다. 자막 효과 템플릿, 패키징 컴포넌트 48개, 다시 듣기 / 정렬 / 음성 통일 스크립트는 업스트림에서 왔습니다. 이 fork는 생성 백엔드를 로컬 텍스트-이미지 + MiniMax H3로 바꾸고, 범용 글 설명 템플릿, 선언형 화면, 캐릭터 라이브러리, 다중 캐릭터, 다국어, GPU 두 장 스케줄링, 음악 분위기 프리셋을 더했습니다.
 - 업스트림의 진행자 이미지, 스타일 미리보기, 패키징 도감은 원작자의 디지털 휴먼이므로 업스트림 NOTICE에 따라 여기서는 배포하지 않습니다([assets/README.md](assets/README.md) 참고).
 - 서드파티 구성 요소는 [NOTICE.md](NOTICE.md)를 보세요. 모든 캐릭터는 AI가 생성한 가상 인물로, 실제 인물이나 기존 IP에 대응하지 않으며 완성본에는 "AI 생성"이라고 표시합니다.

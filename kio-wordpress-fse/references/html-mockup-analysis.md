@@ -86,7 +86,7 @@ Rules while splitting:
   Never leave `href="#"`.
 - Text a client would plausibly edit becomes a block attribute rendered through `esc_html()`;
   everything else stays static markup.
-- `<img src="images/hero.jpg">` becomes a Media Library lookup — see `content-seeding.md`.
+- `<img>` becomes a Media Library lookup — see `content-seeding.md`.
 - Keep the DOM shape identical: no extra wrappers, no reordering, no renamed classes.
 
 ## 5. Mockup JavaScript

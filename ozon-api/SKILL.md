@@ -58,7 +58,7 @@ python3 scripts/lookup_endpoint.py tag-info Auth
 jq '.components.schemas | keys[:50]' references/ozon-seller-openapi.json
 ```
 
-For a category overview, browse [references/index.md](references/index.md) — a flat per-section list of all paths and summaries with deprecated markers.
+For a category overview, browse references/index.md — a flat per-section list of all paths and summaries with deprecated markers.
 
 **Why this matters:** the same logical method often exists in several versions (`/v1/product/info/stocks-by-warehouse/fbs` **and** `/v2/...`, postings have `/v2` and `/v3` lists) and the older ones are deprecated. Field names and limits differ between versions. Guessing leads to 404s, wrong schemas, or deprecated paths. Always look up before composing a request.
 
@@ -121,7 +121,7 @@ When you report an error to the user, include the HTTP status and relevant error
 
 ## Sections at a glance
 
-56 sections in 4 groups. Full per-endpoint list is in [references/index.md](references/index.md).
+56 sections in 4 groups. Full per-endpoint list is in references/index.md.
 
 | Group | # | What's inside |
 |---|---:|---|
@@ -153,7 +153,7 @@ python3 scripts/lookup_endpoint.py search статистика --api performance
 python3 scripts/lookup_endpoint.py show /api/client/campaign --api performance
 ```
 
-Index: [references/index-performance.md](references/index-performance.md). Sections: Кампании (`Campaign`), Статистика (`Statistics`, 17 — the biggest), Оплата за клик (`Ad`, `Product`), Оплата за заказ (`Search-Promo`), Аналитика внешнего трафика (`Vendor`).
+Index: references/index-performance.md. Sections: Кампании (`Campaign`), Статистика (`Statistics`, 17 — the biggest), Оплата за клик (`Ad`, `Product`), Оплата за заказ (`Search-Promo`), Аналитика внешнего трафика (`Vendor`).
 
 Performance-specific gotchas:
 

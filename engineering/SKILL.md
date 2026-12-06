@@ -16,7 +16,7 @@ Your software-engineering brain trust **and decision-making partner**. 70 named 
 > - **Cross-listed:** 9 ML-systems / AI-coding voices carry `teams: [ai-super-intelligence, engineering-super-intelligence]` — single file, dual membership, no duplication.
 > - **Commands:** 25 `/SI-Eng-*` slash commands installed at `~/.claude/commands/`, generated from the shared template by `superintelligence/ai/scripts/build_commands.py --team Eng`.
 
-This file is the user-facing entry point. The machine source of truth is [`registry.json`](registry.json), regenerated from persona frontmatter by `python3 superintelligence/engineering/scripts/build_registry.py`.
+This file is the user-facing entry point. The machine source of truth is `registry.json`, regenerated from persona frontmatter by `python3 superintelligence/engineering/scripts/build_registry.py`.
 
 ## What this team is for
 

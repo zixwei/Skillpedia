@@ -11,7 +11,6 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#インストール)
 
-![PowerPoint の編集画面からスライドショーを始めると、各スライドがその場で動く Web ページになる（実際の録画）](assets/demo.gif)
 
 <sub>実際の PowerPoint スライドショーを録画したものです。画面のデッキは各社とは無関係な非公式のデザインオマージュで、全 18 本は [ppt-html-examples](https://github.com/Krocean/ppt-html-examples) にあります。</sub>
 
@@ -29,7 +28,6 @@ AI（Claude Code、OpenAI Codex、Gemini CLI）に「この内容を、クリッ
 
 > **`.pptm` ひとつが Windows でも Mac でも動きます。** Windows で作っても Mac で作っても、すべての HTML スライドに Windows 用の実行部（マクロ + Edge）と、Mac・Microsoft 365 用の対話型コンテンツが一緒に入ります。Mac で `.pptm` を開くとマクロについて一度聞かれますが、どちらを選んでも HTML スライドは動きます（迷ったら **Disable Macros**）。HTML スライドをクリックしたあとは **Esc** を一度押してから矢印キーで進みます。
 
-![普通のスライドでスライドショーを始めると、スライドが燃え落ちてその場でロケットが打ち上がる（実際の録画）](assets/spacex.gif)
 
 <sub>実際の PowerPoint スライドショーの録画です。SpaceX とは無関係な非公式のデザインオマージュです。</sub>
 
@@ -51,11 +49,9 @@ AI で発表資料を作る道は大きく二つあります。ブラウザで�
 
 ## 入っているもの
 
-[![サンプルページ 23 種：表紙、目次、大きな数字、KPI、料金表、タイムライン、比較、投票など](assets/templates/gallery.png)](assets/templates/gallery.png)
 
 <sub>同梱のサンプルページ 23 種（サンプルの文章は韓国語）。クリックで拡大。どれもスライドショーの中でクリックでき、動きます。</sub>
 
-[![同じ KPI ページに 17 種のテーマを適用したところ](assets/kit/themes.png)](assets/kit/themes.png)
 
 <sub>同じページに 17 種のテーマを適用したところ。「テーマを ink に変えて」のひとことで変わります。</sub>
 
@@ -118,7 +114,7 @@ git clone https://github.com/Krocean/PPHTML-BD.git "$env:USERPROFILE\.agents\ski
 
 ### マクロが入っていますが、信用できますか
 
-- マクロのソースは [scripts/vba](scripts/vba) にテキストのまま置いてあります。どのデッキにも同じコードが入ります。
+- マクロのソースは scripts/vba にテキストのまま置いてあります。どのデッキにも同じコードが入ります。
 - レジストリ、セキュリティ設定、信頼できる場所は変更しません。受け取ったファイルのブロックを勝手に解除することもありません。
 - マクロを有効にしたくなければ、しなくて構いません。Microsoft 365 の PowerPoint では HTML スライドが対話型コンテンツとして動き、一緒に出る Web 版 `.html` はブラウザで開けます。
 - セキュリティの問題を見つけたら [SECURITY.md](SECURITY.md) をご覧ください。

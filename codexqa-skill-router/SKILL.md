@@ -40,7 +40,7 @@ python3 <this_skill_dir>/scripts/discover_skills.py --with-catalog
 ```
 
 - Live siblings with `SKILL.md` appear as `source: "live"`, `installed: true`.
-- Missing workers still appear from [references/catalog.json](references/catalog.json)
+- Missing workers still appear from references/catalog.json
   as `source: "bundled"`, `installed: false` (for matching only).
 - `needsInstall` lists names that must be fetched before hand-off.
 - Optional: `--skills-root <abs-path>` when the pack is not this skill's parent.

@@ -2,7 +2,6 @@
 
 [简体中文](README.md) | **English** | [Bahasa Indonesia](README.id.md)
 
-<img src="assets/showcase/hero.png" alt="huashu-art-motion film gallery: 35 art styles and 9 explainer animation grammars" width="100%" />
 
 # huashu-art-motion · Art in Motion
 
@@ -30,13 +29,12 @@ The skill instructions and most reference documents are in Chinese. This README 
 
 Turn yourself into a pixel-art hero and play through a whole level. Bricks, pipes, level movement, and transitions are built in code; the character is composited from generated frames. These clips come directly from the 65-second film.
 
-<img src="assets/showcase/mario-claude.gif" alt="Huashu hits a brick to open a subscription choice, moves the cursor from OpenAI to Claude, and grows after receiving a starburst power-up" width="100%" />
 
 Even eating a mushroom requires choosing a subscription: OpenAI or Claude? Choose Claude, and a starburst power-up drops in to make Huashu grow.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/mario-combo.gif" alt="Huashu stomps a pixel enemy, kicks its curled-up form into another character, then breaks bricks overhead" width="100%" /><br/>Stomp and kick · Pixel Sam and Dario cameo as enemies</td>
-<td width="50%"><img src="assets/showcase/mario-pipe.gif" alt="Huashu enters a pipe; the camera travels through a green tunnel into a coin chamber, then returns above ground with a scanline whip transition" width="100%" /><br/>Down the pipe · Coin chamber and scanline whip transition</td>
+<td width="50%"><br/>Stomp and kick · Pixel Sam and Dario cameo as enemies</td>
+<td width="50%"><br/>Down the pipe · Coin chamber and scanline whip transition</td>
 </tr></table>
 
 These show the finished film. The GIFs are silent and loop. See [clip timestamps and export settings](assets/showcase/mario-clips.md).
@@ -45,13 +43,12 @@ These show the finished film. The GIFs are silent and loop. See [clip timestamps
 
 Clawd, Claude Code's pixel mascot, jumps out of the terminal on a security guard's computer, explores New York's Metropolitan Museum of Art with a flashlight, crosses Central Park to the natural history museum, and returns before dawn to pose as an exhibit. The film runs 98 seconds across 16 scenes, with no narration. Its music is synthesized in code too.
 
-<img src="assets/showcase/clawd-vangogh.gif" alt="Clawd jumps into Van Gogh's Wheat Field with Cypresses, is redrawn with impasto brushstrokes, and runs through the wheat" width="100%" />
 
 Inside Van Gogh's *Wheat Field with Cypresses*, brushstroke directions come from the original painting's structure tensor, and Clawd is redrawn in impasto.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/clawd-trex.gif" alt="A T. rex skeleton pounces after the flashlight spot like a cat chasing a laser pointer" width="100%" /><br/>T. rex skeleton · Chasing the flashlight</td>
-<td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="At dawn, Clawd poses inside a picture frame while the guard sets down a coffee; Clawd blinks once" width="100%" /><br/>Dawn · Posing as an exhibit, with one blink</td>
+<td width="50%"><br/>T. rex skeleton · Chasing the flashlight</td>
+<td width="50%"><br/>Dawn · Posing as an exhibit, with one blink</td>
 </tr></table>
 
 The darkness is rendered as a charcoal night scene; color appears only where the flashlight shines. The five paintings Clawd enters—by Van Gogh, Seurat, Vermeer, Rembrandt, and Leutze—are CC0 originals from The Met's Open Access collection, redrawn in code using each painter's brushwork. Find the full film in [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest), with [clip timestamps and notes](assets/showcase/clawd-clips.md).
@@ -60,18 +57,16 @@ The darkness is rendered as a charcoal night scene; color appears only where the
 
 The paintings actually move. These three clips come from the same journey film: scenes are drawn in code, and characters are composited from generated frames.
 
-<img src="assets/showcase/monet.gif" alt="Monet's Japanese Bridge: a skipping stone sends ripples across the water" width="100%" />
 
 Skipping a stone by the Japanese Bridge.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/egypt.gif" alt="Ancient Egypt: interacting with a scarab beetle" width="100%" /><br/>Ancient Egypt · Scarab beetle</td>
-<td width="50%"><img src="assets/showcase/pixel.gif" alt="8-bit: hitting a block to release a coin" width="100%" /><br/>8-bit · Coins from blocks</td>
+<td width="50%"><br/>Ancient Egypt · Scarab beetle</td>
+<td width="50%"><br/>8-bit · Coins from blocks</td>
 </tr></table>
 
 ## See the results
 
-<img src="assets/全风格总览.jpg" alt="Overview of actual demo frames across 35 art styles" width="100%" />
 
 One frame from each of 35 animated demos: the same girl, orange-and-white cat, and table travel from caves in 40,000 BCE to 2026. Every scene moves: Van Gogh's starry sky turns, mosaic colors flow across stones, and ink washes carry the image into the next era.
 
@@ -81,16 +76,15 @@ The shared composition is part of the art-history speedrun: styles change while 
 
 The long-scroll demo follows a character walking from left to right. At each boundary, both the world and the character change art style. The repository includes three sample worlds: Egyptian murals → Monet's *Japanese Bridge* → 8-bit.
 
-<img src="assets/长卷穿越_总览.jpg" alt="Long-scroll demo: Egyptian murals, Monet's Japanese Bridge, and 8-bit pixel art" width="100%" />
 
 Eight explainer animation grammars each have a runnable demo film; the images below show one frame per shot. A ninth, presenter-led finance explainers, includes a grammar card and a full-film code snapshot that requires your own character assets. Whiteboard works well for drawing relationships alongside narration; Vox works well for graphics and information collage.
 
 | | |
 |---|---|
-| <img src="assets/动画语法/y1_kurzgesagt_总览.jpg" alt="Kurzgesagt style" /> Kurzgesagt: flat shapes without outlines, journeys across scales | <img src="assets/动画语法/y2_vox_总览.jpg" alt="Vox style" /> Vox: clippings, red lines, highlighter marks |
-| <img src="assets/动画语法/y3_whiteboard_总览.jpg" alt="Whiteboard style" /> Whiteboard: a pen tip reveals the line drawing | <img src="assets/动画语法/t1_3b1b_总览.jpg" alt="3Blue1Brown style" /> 3Blue1Brown: one object transforms into the next |
-| <img src="assets/动画语法/y4_storytime_总览.jpg" alt="Storytime style" /> Storytime: reaction close-ups and pauses for jokes | <img src="assets/动画语法/y5_kinetic_type_总览.jpg" alt="Kinetic typography" /> Kinetic type: key words land with impact |
-| <img src="assets/动画语法/t2_keynote_ui_总览.jpg" alt="Keynote presentation style" /> Keynote UI: light spots, frosted-glass cards, large numbers | <img src="assets/动画语法/t3_finance_chart_总览.jpg" alt="Finance charts" /> Finance charts: axes first, then data, with one thing highlighted |
+|  Kurzgesagt: flat shapes without outlines, journeys across scales |  Vox: clippings, red lines, highlighter marks |
+|  Whiteboard: a pen tip reveals the line drawing |  3Blue1Brown: one object transforms into the next |
+|  Storytime: reaction close-ups and pauses for jokes |  Kinetic type: key words land with impact |
+|  Keynote UI: light spots, frosted-glass cards, large numbers |  Finance charts: axes first, then data, with one thing highlighted |
 
 ---
 

@@ -79,7 +79,7 @@ No Claude Code, diga:
 
 Primeiro ela pergunta com o que você quer gerar o vídeo e apresenta uma tabela de beats; depois para em três pontos para mostrar o resultado: fichas de personagem, keyframes e vídeo final. Cada projeto tem uma página `board.html` (um grafo de nós: frames originais → keyframes → mapa de profundidade → trechos de vídeo → vídeo final), onde você anota em cada nó e exporta as anotações para o Claude, que refaz só esses pontos.
 
-Também dá para rodar manualmente, sem o Claude Code: os comandos estão em [SKILL.md](SKILL.md) e os modelos de configuração em [examples/minimal/](examples/minimal/).
+Também dá para rodar manualmente, sem o Claude Code: os comandos estão em [SKILL.md](SKILL.md) e os modelos de configuração em examples/minimal/.
 
 ## Estrutura de diretórios
 | Caminho | Conteúdo |
@@ -98,4 +98,4 @@ python3 -m pytest tests
 ```
 
 ## Licença
-Código e documentação sob [MIT](LICENSE). Componentes de terceiros estão listados em [NOTICE.md](NOTICE.md).
+Código e documentação sob MIT. Componentes de terceiros estão listados em [NOTICE.md](NOTICE.md).

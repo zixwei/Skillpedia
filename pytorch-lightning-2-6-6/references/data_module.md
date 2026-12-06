@@ -1,7 +1,7 @@
 # LightningDataModule and evaluation data
 
 Reviewed against Lightning 2.6.6. Use the executable
-[`template_datamodule.py`](../scripts/template_datamodule.py) as the complete
+`template_datamodule.py` as the complete
 example; project-specific fragments below are illustrative.
 
 ## Lifecycle

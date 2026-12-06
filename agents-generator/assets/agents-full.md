@@ -426,7 +426,7 @@ If the project has existing documentation (CONTRIBUTING.md, docs/\*.md, style gu
 ```
 
 - **@import** for docs the agent should ALWAYS have in context (conventions, patterns, style rules).
-- **Plain markdown link** `[Topic](path)` for docs only needed occasionally.
+- **Plain markdown link**  for docs only needed occasionally.
 - **Warn about large imports**: if a doc is over ~300 lines (~1500 tokens), flag it: "⚠️ Large file — consider importing only key sections."
 - Never duplicate content that already exists in project docs.
 

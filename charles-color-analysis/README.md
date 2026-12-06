@@ -1,6 +1,5 @@
 # charles-color-analysis
 
-![Before, the recommended fix, and the desaturated version of a coffee roaster's hero](examples/kiln.jpg)
 
 Critiques colour the way a designer would, with numbers.
 
@@ -41,4 +40,4 @@ Chromium. No API keys.
 
 ## Pairs with
 
-[charles-hero-mockups](../../drops/charles-hero-mockups/) to make heroes worth critiquing.
+charles-hero-mockups to make heroes worth critiquing.

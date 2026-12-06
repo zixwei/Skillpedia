@@ -15,7 +15,7 @@ request and accepted decisions without repeating initialization or planning. Pro
 are relative to the returned project directory; documentation links are relative to this Skill’s directory.
 Game follows its delivered Game workflow. Web and Mobile share the common workflow and tool
 rules below. Each selected template README adds its specific facts and
-overrides; [Mobile](templates/expo/README.md) owns the fixed starter, device/backend, development
+overrides; Mobile owns the fixed starter, device/backend, development
 and app-build workflow. Web-specific setup, routing and publication rules do not apply to Mobile.
 
 ### 1. Plan
@@ -164,7 +164,7 @@ Manage the native server/process/settings. Presets provide prepared starting poi
 
 ##### Start a preset
 
-Use the `launcher` argv returned by `GET runtime/post-edit`: its runtime executable runs the supplied script. Append the subcommand and arguments shown below; `manus-webdev-lsp` in examples stands for this complete launcher, not the raw `cli_path`. Quote paths for your shell; PowerShell needs `&` before a quoted executable path. This works without a global PATH command or executable permission on the script. If no launcher is available, use the [custom-server contract](references/diagnostics.md#start-your-own-server-and-register-it).
+Use the `launcher` argv returned by `GET runtime/post-edit`: its runtime executable runs the supplied script. Append the subcommand and arguments shown below; `manus-webdev-lsp` in examples stands for this complete launcher, not the raw `cli_path`. Quote paths for your shell; PowerShell needs `&` before a quoted executable path. This works without a global PATH command or executable permission on the script. If no launcher is available, use the custom-server contract.
 
 Start the language server as a resident process using `exec` with `service: true` and an explicit project working directory:
 
@@ -182,7 +182,7 @@ Resolve actionable diagnostics; if reliable LSP checking is unavailable, use the
 existing check-only command. An actionable diagnostic on a real source file and its removal
 after correction establish that a newly selected setup is checking; process readiness alone does not.
 Custom server registration, native settings/reload, recovery and published logs are in
-[Diagnostics](references/diagnostics.md); select that page in the planning batch when the task
+Diagnostics; select that page in the planning batch when the task
 already needs those operations.
 
 #### Website route manifest
@@ -235,7 +235,7 @@ Prefer `PUT config/{domain}` with the complete domain fragment, e.g. `{"runtime"
 it replaces only that domain, so preserve its unchanged fields. Secret declarations change only
 their named key; unrelated scoped updates do not share a project revision. Whole `PUT config`
 replaces the document: include `version:1`, `runtime` and all intended fields. Read
-[Configuration details](references/configuration.md) for whole-document imports or interactive
+Configuration details for whole-document imports or interactive
 recovery. Do not combine Git transitions or
 new secret candidates with unrelated changes. Integration enablement uses its dedicated route.
 
@@ -255,14 +255,14 @@ Web `features` accepts only `server` and `database`. Both start off; later omitt
 effective values. `server:true` does not request a database. `database:true` also enables server
 when omitted; explicitly pairing it with `server:false` is invalid. Enablement is one-way.
 For requested Manus login select server during init, then read Authentication before implementation.
-Game/Mobile retain their distinct [feature policies](references/features.md).
+Game/Mobile retain their distinct feature policies.
 
 `runtime` requires `port` (1024–65535); preserve `post_edit`. Optional `endpoints` contains 1–4
 distinct `{name,port}` entries; names match `^[a-z](?:[a-z0-9-]{0,30}[a-z0-9])?$` and exclude
 `primary`/`preview`; ports differ from the primary port. Reserved: 5900, 5901, 8328, 8330, 8340,
 8350, 9222, 9330, 19780, 50031. In Studio, only Session-local `runtime.port` is writable here;
 keep GET's effective port unchanged in whole-document writes. Preview extras and recovery:
-[Runtime](references/runtime.md). Configuration never starts the application for you.
+Runtime. Configuration never starts the application for you.
 
 ## Deployment
 
@@ -339,8 +339,8 @@ and private/no-store/no-cache, Set-Cookie or unsupported Vary prevent storage. T
 may omit Cache-Control or send `public,max-age=0`; the platform still sends no-store to browsers.
 Use shared caching only for visitor-independent content. Prefer long-lived caching for versioned
 public assets, fresh/revalidated HTML, and private/no-store for sensitive responses. Detailed runtime/build failures,
-CSP/HTML injection and cache verification are optional [build](references/build-contracts.md)
-and [response](references/routing-and-responses.md) references.
+CSP/HTML injection and cache verification are optional build
+and response references.
 
 ## Checkpoints and publication
 
@@ -369,7 +369,7 @@ its actual result before retrying; do not repeat the whole Git command just to r
 publication; never enable it yourself. If the user says not to publish while enabled, ask them
 to turn off the Dashboard switch before a triggering push. Auto-publish completion appears in
 the Dashboard; do not submit another publish for the same work. Explicit publication, rollback
-and Git recovery use [Publishing, rollback and Git recovery](references/git-checkpoints.md).
+and Git recovery use Publishing, rollback and Git recovery.
 MCP Publish is a background job returning its final result automatically; continue independent
 work without polling.
 
@@ -391,53 +391,53 @@ implementation, verification and delivery. Cross-links locate owners.
 
 | Guide | Facts and dependencies |
 | --- | --- |
-| [web-db-user README](templates/web-db-user/README.md) | Starter commands, code and resource-dependent setup. Supplied helpers use Authentication, Database, Storage and Service API capabilities below; their presence does not enable those services. |
-| [Expo README](templates/expo/README.md) | Fixed Mobile stack, two listeners, device credentials, icons/builds. Its app capabilities use Authentication, Database, Storage and Service API; Preview uses Runtime, local setup choice uses Work Locally. |
-| [Dependency setup](references/dependency-setup.md) | New Node toolchains/dependencies: pnpm pinning and lifecycle permissions before installation; blocked-script recovery. |
-| [Work Locally](worklocally/SKILL.md) | Pre-init directory/permission choice, identity, separate Managed Git, environment loading and Preview. Local platform calls depend on that environment. Repository transfer uses Git canonical; Game has its separate workflow. |
+| web-db-user README | Starter commands, code and resource-dependent setup. Supplied helpers use Authentication, Database, Storage and Service API capabilities below; their presence does not enable those services. |
+| Expo README | Fixed Mobile stack, two listeners, device credentials, icons/builds. Its app capabilities use Authentication, Database, Storage and Service API; Preview uses Runtime, local setup choice uses Work Locally. |
+| Dependency setup | New Node toolchains/dependencies: pnpm pinning and lifecycle permissions before installation; blocked-script recovery. |
+| Work Locally | Pre-init directory/permission choice, identity, separate Managed Git, environment loading and Preview. Local platform calls depend on that environment. Repository transfer uses Git canonical; Game has its separate workflow. |
 
 ### Capabilities
 
 | Guide | Facts and dependencies |
 | --- | --- |
-| [Service API](references/service-api.md) | Shared URLs, credentials, HTTP/RPC and errors for LLM, Images, Speech, Maps, API hub, Storage, Owner notifications and schedule-management RPCs. Owns platform signing names; independent keys use Secrets, build availability uses the main deployment contract. OAuth/Database/Stripe have separate transports. |
-| [Authentication](references/authentication.md) | Any login, including self-managed email/password: application sessions, roles and cross-site Preview cookies. Manus OAuth is the default only when no provider is specified. Requires Server; user/role records use Database, independent credentials use Secrets, Preview proxy uses Runtime. |
-| [Database](references/database.md) | Managed MySQL, migrations and shared development/published data; requires Server. No application tables or ownership model are supplied. External DSNs use Secrets; unusual startup preparation uses Build contracts. |
-| [Storage](references/storage.md) | Service API transfers and durable `/manus-storage/` paths. Stable Cloud Preview and published routing are platform-owned; direct dev-port reads bypass that route. Database owns indexes, Authentication access; Runtime Images need transfer, Agent images already exist, and LLM inputs may need signed downloads. |
-| [LLM](references/llm.md) | Built-in Manus AI is the default for requested AI text/chat generation. It uses project-provided credentials; no separate model-provider account or key is required. Read with Service API for chat completions, models, structured output and streaming. File/image inputs must be fetchable; Storage owns private-asset access. Responses do not persist conversations or implement accounts. |
-| [Images](references/images.md) | Service API generation/editing and model catalog. Returns URL/base64, not a durable asset; persistence belongs to Storage. Agent artwork has a different managed-asset result. |
-| [Speech](references/speech.md) | Service API transcription returns text/timestamps. Recording retention belongs to Storage; application transcript records belong to Database. |
-| [Maps](references/maps.md) | Google browser/Web Service proxy with Service API credentials and Google-style key authentication. The main deployment contract owns build-time public values; results are not persisted application data. |
-| [API hub](references/api-hub.md) | Service API calls to managed external data APIs; registered API search supplies discovery. Separate provider keys use Secrets. |
-| [Owner notifications](references/owner-notifications.md) | Service API messages to the project owner only; no customer-email channel or business-event store. Separate provider credentials use Secrets; durable records use Database. |
-| [Scheduled work](references/scheduled-work.md) | Published callbacks, retries and task identity. Callback authentication is self-contained. Management RPCs use Service API; task associations use Database; AI work uses LLM. Publication uses Git/checkpoints; lifecycle/routes use the main deployment contract. |
-| [Payments](references/payments.md) | Stripe provisioning, checkout, webhooks and live handoff; requires Server. App identity/entitlements use Authentication/Database. User-input keys use Secrets; advanced declarations/pending state use Configuration. Mutually exclusive with Shopify. |
-| [Shopify](references/shopify.md) | Storefront stack, store choice, Admin and claim flow; relevant before init/stack selection. Excludes Stripe. Product-image assets use Storage; independent credentials use Secrets. |
-| [Secrets](references/secrets.md) | User-input keys, separate signing secrets and external DSNs; declaration/card/environment scopes. Managed values belong to Authentication, Service API, Payments or Database. Advanced imports/pending state use Configuration. |
-| [SEO](seo/SKILL.md) | Initial HTML, metadata, panel thresholds and gateway sitemap/robots. Build contracts cover special build placement; Routing and responses covers HTML, CSP and caching. |
-| [PWA](references/pwa.md) | Platform/application manifest ownership and configuration modes. Advanced imports/recovery use Configuration. |
+| Service API | Shared URLs, credentials, HTTP/RPC and errors for LLM, Images, Speech, Maps, API hub, Storage, Owner notifications and schedule-management RPCs. Owns platform signing names; independent keys use Secrets, build availability uses the main deployment contract. OAuth/Database/Stripe have separate transports. |
+| Authentication | Any login, including self-managed email/password: application sessions, roles and cross-site Preview cookies. Manus OAuth is the default only when no provider is specified. Requires Server; user/role records use Database, independent credentials use Secrets, Preview proxy uses Runtime. |
+| Database | Managed MySQL, migrations and shared development/published data; requires Server. No application tables or ownership model are supplied. External DSNs use Secrets; unusual startup preparation uses Build contracts. |
+| Storage | Service API transfers and durable `/manus-storage/` paths. Stable Cloud Preview and published routing are platform-owned; direct dev-port reads bypass that route. Database owns indexes, Authentication access; Runtime Images need transfer, Agent images already exist, and LLM inputs may need signed downloads. |
+| LLM | Built-in Manus AI is the default for requested AI text/chat generation. It uses project-provided credentials; no separate model-provider account or key is required. Read with Service API for chat completions, models, structured output and streaming. File/image inputs must be fetchable; Storage owns private-asset access. Responses do not persist conversations or implement accounts. |
+| Images | Service API generation/editing and model catalog. Returns URL/base64, not a durable asset; persistence belongs to Storage. Agent artwork has a different managed-asset result. |
+| Speech | Service API transcription returns text/timestamps. Recording retention belongs to Storage; application transcript records belong to Database. |
+| Maps | Google browser/Web Service proxy with Service API credentials and Google-style key authentication. The main deployment contract owns build-time public values; results are not persisted application data. |
+| API hub | Service API calls to managed external data APIs; registered API search supplies discovery. Separate provider keys use Secrets. |
+| Owner notifications | Service API messages to the project owner only; no customer-email channel or business-event store. Separate provider credentials use Secrets; durable records use Database. |
+| Scheduled work | Published callbacks, retries and task identity. Callback authentication is self-contained. Management RPCs use Service API; task associations use Database; AI work uses LLM. Publication uses Git/checkpoints; lifecycle/routes use the main deployment contract. |
+| Payments | Stripe provisioning, checkout, webhooks and live handoff; requires Server. App identity/entitlements use Authentication/Database. User-input keys use Secrets; advanced declarations/pending state use Configuration. Mutually exclusive with Shopify. |
+| Shopify | Storefront stack, store choice, Admin and claim flow; relevant before init/stack selection. Excludes Stripe. Product-image assets use Storage; independent credentials use Secrets. |
+| Secrets | User-input keys, separate signing secrets and external DSNs; declaration/card/environment scopes. Managed values belong to Authentication, Service API, Payments or Database. Advanced imports/pending state use Configuration. |
+| SEO | Initial HTML, metadata, panel thresholds and gateway sitemap/robots. Build contracts cover special build placement; Routing and responses covers HTML, CSP and caching. |
+| PWA | Platform/application manifest ownership and configuration modes. Advanced imports/recovery use Configuration. |
 
 ### Configuration and delivery details
 
 | Guide | Facts and dependencies |
 | --- | --- |
-| [Configuration](references/configuration.md) | Whole imports, interactive cards and stored/applied state. Domain facts belong to Features, Runtime, Hosting, PWA, Secrets, Git canonical/checkpoints, Payments and Shopify; runtime credentials to Service API, logs to Diagnostics, failures to Errors/Project background. |
-| [Runtime](references/runtime.md) | Extra Preview connections, proxy behavior and listener recovery. Login/cookies use Authentication; Local loading uses Work Locally, fixed Mobile uses Expo README, advanced state uses Configuration, custom checking uses Diagnostics. |
-| [Hosting](references/hosting.md) | Resource sizing, hosting/idle policy and serving observations. Writes use Configuration, publication uses Git/checkpoints, logs use Diagnostics, container lifecycle uses the main deployment contract. |
-| [Git/checkpoints](references/git-checkpoints.md) | Publication, native rollback and Git recovery. Local transport uses Work Locally, repository ownership uses Git canonical, special build failures use Build contracts. |
-| [GitHub connection and repository switching](references/git-canonical.md) | Saving, pushing or connecting the project to the user's GitHub, moving it back to Manus, or completing/canceling that switch; read only when the request involves these operations. A separate backup does not switch the project repository. Config transitions use Configuration; versions/publication use Git/checkpoints; Local transport uses Work Locally. |
+| Configuration | Whole imports, interactive cards and stored/applied state. Domain facts belong to Features, Runtime, Hosting, PWA, Secrets, Git canonical/checkpoints, Payments and Shopify; runtime credentials to Service API, logs to Diagnostics, failures to Errors/Project background. |
+| Runtime | Extra Preview connections, proxy behavior and listener recovery. Login/cookies use Authentication; Local loading uses Work Locally, fixed Mobile uses Expo README, advanced state uses Configuration, custom checking uses Diagnostics. |
+| Hosting | Resource sizing, hosting/idle policy and serving observations. Writes use Configuration, publication uses Git/checkpoints, logs use Diagnostics, container lifecycle uses the main deployment contract. |
+| Git/checkpoints | Publication, native rollback and Git recovery. Local transport uses Work Locally, repository ownership uses Git canonical, special build failures use Build contracts. |
+| GitHub connection and repository switching | Saving, pushing or connecting the project to the user's GitHub, moving it back to Manus, or completing/canceling that switch; read only when the request involves these operations. A separate backup does not switch the project repository. Config transitions use Configuration; versions/publication use Git/checkpoints; Local transport uses Work Locally. |
 
 ### Exceptional setup and recovery
 
 | Guide | Facts and dependencies |
 | --- | --- |
-| [Diagnostics](references/diagnostics.md) | Custom LSP, native settings/reload, failed checking, recovery and published logs. Configuration and Errors own config/error envelopes. |
-| [Build contracts](references/build-contracts.md) | Nonstandard toolchains, build/startup failures and focused reproduction. Service variables: Service API; policy: Hosting; logs: Diagnostics; process-independent work: Scheduled work; HTTP: Routing and responses; rendering: SEO; advanced writes: Configuration. |
-| [Routing and responses](references/routing-and-responses.md) | HTML transformation, CSP, advanced caching and route failures. Configuration owns advanced writes and rejected-operation state. |
-| [Features](references/features.md) | Provisioning and non-Web policies. Use follows Database, Authentication, Payments and Secrets; advanced state uses Configuration, build shape uses Build contracts. |
-| [Errors](references/errors.md) | Concrete error-code lookup pointing directly to its contract/recovery section; do not preload. |
-| [Project background](references/project.md) | Rare unresolved init/attach, Sandbox or legacy failures; never preload for ordinary work. |
+| Diagnostics | Custom LSP, native settings/reload, failed checking, recovery and published logs. Configuration and Errors own config/error envelopes. |
+| Build contracts | Nonstandard toolchains, build/startup failures and focused reproduction. Service variables: Service API; policy: Hosting; logs: Diagnostics; process-independent work: Scheduled work; HTTP: Routing and responses; rendering: SEO; advanced writes: Configuration. |
+| Routing and responses | HTML transformation, CSP, advanced caching and route failures. Configuration owns advanced writes and rejected-operation state. |
+| Features | Provisioning and non-Web policies. Use follows Database, Authentication, Payments and Secrets; advanced state uses Configuration, build shape uses Build contracts. |
+| Errors | Concrete error-code lookup pointing directly to its contract/recovery section; do not preload. |
+| Project background | Rare unresolved init/attach, Sandbox or legacy failures; never preload for ordinary work. |
 
-Game follows its recorded engine: read [setup](references/game-setup.md) before init; Three.js uses its starter receipt and Web build/checkpoints, while Godot uses its [workflow](references/game-workflow.md). For either engine, read [Game sharing](references/game-sharing.md) before sharing metadata/OG work or `game/sharing` writes.
+Game follows its recorded engine: read setup before init; Three.js uses its starter receipt and Web build/checkpoints, while Godot uses its workflow. For either engine, read Game sharing before sharing metadata/OG work or `game/sharing` writes.
 
-For Godot, read [Game Tweak language](references/game-runtime.md#tweak-presentation-language) before creating or editing Tweak parameters, including existing projects and after context loss.
+For Godot, read Game Tweak language before creating or editing Tweak parameters, including existing projects and after context loss.

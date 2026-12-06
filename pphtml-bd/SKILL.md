@@ -21,7 +21,7 @@ python3 scripts/portable_pptm.py -o 발표.pptm 첫장.html 둘째장.html
 
 Mac 공유본 페이지에서 **iframe은 쓰지 않는다**(PowerPoint for Mac이 그 장을 "Simulated crash due to iframe addition."으로 바꾼다). 사용자에게는 "HTML 장을 누른 뒤에는 **Esc**를 한 번 눌러야 방향키·리모컨으로 넘어간다", "Mac에서 `.pptm`을 열면 매크로 질문이 한 번 나오는데 어느 쪽을 눌러도 HTML 장은 움직인다(질문 없이 열려면 `.ppsm`으로 저장해 보낸다)"고 알린다. Mac의 HTML 장 안에서는 페이지가 장을 넘길 수 없다(`pptHtml.next()`는 안내만 띄움): 장 이동은 PowerPoint 단추(`--links`)나 방향키로 한다.
 
-선택, 비교, 정답 확인처럼 결과가 정해져 있고 수신자의 버전이나 인터넷 연결을 모르면, 각 상태를 한 장씩 만들고 `--static-slide`와 `--links`로 기본 PowerPoint 단추를 연결한다. 임의의 JavaScript 입력은 Microsoft 365 대화형 콘텐츠 장에 넣는다. 이 형식의 자동 작성은 실험적이다. 같은 파일에 두 방식을 넣은 [동작 예제](examples/mac/Workshop-Mac.pptm)가 있다.
+선택, 비교, 정답 확인처럼 결과가 정해져 있고 수신자의 버전이나 인터넷 연결을 모르면, 각 상태를 한 장씩 만들고 `--static-slide`와 `--links`로 기본 PowerPoint 단추를 연결한다. 임의의 JavaScript 입력은 Microsoft 365 대화형 콘텐츠 장에 넣는다. 이 형식의 자동 작성은 실험적이다. 같은 파일에 두 방식을 넣은 동작 예제가 있다.
 
 Windows에서 만든 발표는 따로 옵션 없이 Mac과 공유할 수 있다(위). VBA가 전혀 없는 파일이 필요할 때만 `html2ppt.ps1 -Portable` 또는 job의 `"portable": true`를 쓴다. Mac에서는 아래의 Windows용 초기 점검, Star 스크립트, 숨은 PowerPoint 검사를 건너뛴다. 수신자에게는 **슬라이드 쇼 → 처음부터**, 기본 단추의 이름, Microsoft 365가 필요한 조작을 알려 준다. 실제 Mac 재생과 파일·브라우저 검증 결과를 구분해 전달한다.
 

@@ -9,7 +9,7 @@ and campaign verdict rules independently of the score.
 | Scope and intent | 15 | Governing Issue, accepted scope, hypothesis or requested behavior, and the fit between the diff and the delivery slice. |
 | Correctness and safety | 25 | Architecture ownership, public contracts, failure handling, cleanup, and the correctness of any changed evaluator or validator. |
 | Validation | 20 | Focused tests, relevant CI, and replay or verification of the affected artifacts. |
-| Claim evidence | 30 | Frozen gates, source and environment pins, trial index, measured outputs, and a verdict supported by the bundle. Use the [evidence rules](../../../../docs/contributing.md#evidence-and-claims). |
+| Claim evidence | 30 | Frozen gates, source and environment pins, trial index, measured outputs, and a verdict supported by the bundle. Use the [evidence rules](../../docs/contributing.md#evidence-and-claims). |
 | Simplicity | 10 | Focused changes, reuse of the owning API and validator, and avoidable duplication or state. |
 
 ## Hard scoring requirements
@@ -51,7 +51,7 @@ comparison, provide the required outputs for both sides.
 
 Use attachments or stable links the reviewer can open. Match each file to
 its revision, input, and frozen quality protocol. Hashes and metrics supplement
-the actual files. The [campaign evidence rules](../../../../docs/contributing.md#evidence-and-claims)
+the actual files. The [campaign evidence rules](../../docs/contributing.md#evidence-and-claims)
 govern the campaign verdict.
 
 ## Rating and delivery

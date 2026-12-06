@@ -1,8 +1,7 @@
 # One idea. One short video.
 
-[Watch the finished film](film.mp4)
+Watch the finished film
 
-![Generated speaking shot with its motion layer](poster.jpg)
 
 This is a real run of the standalone package, made on 2026-10-25. It uses one **5-second fal H3 request at 768P**, followed by an ElevenLabs-narrated motion scene. The assembled film is approximately 11.1 seconds.
 

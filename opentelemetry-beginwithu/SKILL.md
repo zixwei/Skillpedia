@@ -469,8 +469,8 @@ processors:
 
 ## Related Skills
 
-- [prometheus-grafana](../prometheus-grafana/) - Dashboarding and alerting
+- prometheus-grafana - Dashboarding and alerting
 - [datadog](../datadog/) - Managed observability backend
-- [alerting-oncall](../alerting-oncall/) - On-call routing and escalation
-- [rag-observability-evals](../../ai/rag-observability-evals/) - RAG-specific observability
-- [agent-observability](../../ai/agent-observability/) - AI agent tracing
+- alerting-oncall - On-call routing and escalation
+- rag-observability-evals - RAG-specific observability
+- agent-observability - AI agent tracing

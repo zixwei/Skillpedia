@@ -199,14 +199,14 @@ python scripts/batch_id_converter.py input_ids.txt --from UniProtKB_AC-ID --to K
 python scripts/batch_id_converter.py --list-databases
 ```
 
-- [Protein analysis](scripts/protein_analysis_workflow.py): UniProt, optional
+- Protein analysis: UniProt, optional
   BLAST, all mapped KEGG genes, STRING associations, paginated QuickGO terms.
   Prefer a stable accession; free-text searches display and use the first hit.
-- [Pathway analysis](scripts/pathway_analysis.py): KGML entry/subtype counts and
+- Pathway analysis: KGML entry/subtype counts and
   CSV/SIF exports. Missing KGML is reported and skipped.
-- [Compound lookup](scripts/compound_cross_reference.py): unique exact KEGG name match (or sole hit),
+- Compound lookup: unique exact KEGG name match (or sole hit),
   all ChEBI candidates, guarded UniChem mapping, ChEBI/ChEMBL properties.
-- [Batch converter](scripts/batch_id_converter.py): preserves multiple targets;
+- Batch converter: preserves multiple targets;
   CSV distinguishes `Success`, explicit `Unmapped`, and request/incomplete `Failed`.
 
 See [workflow patterns](references/workflow_patterns.md) for integration examples.

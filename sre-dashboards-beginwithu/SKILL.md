@@ -112,7 +112,7 @@ histogram_quantile(0.95,
 
 ## Related Skills
 
-- [prometheus-grafana](../prometheus-grafana/) - Dashboard implementation and PromQL
-- [opentelemetry](../opentelemetry/) - Standardized telemetry instrumentation
-- [alerting-oncall](../alerting-oncall/) - Reliability alert routing and escalation
-- [agent-observability](../../ai/agent-observability/) - AI workload reliability telemetry
+- prometheus-grafana - Dashboard implementation and PromQL
+- opentelemetry - Standardized telemetry instrumentation
+- alerting-oncall - Reliability alert routing and escalation
+- agent-observability - AI workload reliability telemetry

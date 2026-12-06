@@ -22,7 +22,7 @@ Run the bundled cross-platform IPA/Mach-O scanner first (works on **Windows, Lin
 ```bash
 python skills/ios-macho-re/scripts/macho_ipa_triage.py Target.ipa --json
 ```
-- **Bundled Helper**: [macho_ipa_triage.py](./scripts/macho_ipa_triage.py)
+- **Bundled Helper**: macho_ipa_triage.py
 
 1. **Verify `cryptid` First**:
    ```bash

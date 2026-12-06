@@ -120,7 +120,7 @@ Fix problems at the stage they started (re-voice a beat, regenerate a frame), no
 
 ## Reference video
 
-[Why is summer hot](examples/why-summer-is-hot.mp4) is a 44 second film made with this skill in Subclip at zero credits: five beats, local voice narration, collage scenes drawn in code instead of generated keyframes, clause captions, a quiet piano bed and page-turn cuts. [One frame per second](examples/why-summer-is-hot-contact.jpg). [Silent hero](preview.mp4).
+Why is summer hot is a 44 second film made with this skill in Subclip at zero credits: five beats, local voice narration, collage scenes drawn in code instead of generated keyframes, clause captions, a quiet piano bed and page-turn cuts. One frame per second. Silent hero.
 
 ## References
 

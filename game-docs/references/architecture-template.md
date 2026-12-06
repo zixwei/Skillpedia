@@ -1,13 +1,13 @@
 # ARCHITECTURE template
 
-Copy into `ARCHITECTURE.md` next to the GDD once the code has structure that more than one feature depends on (a save format, an event bus, a scene flow), or when the user asks. Until then, the engine is one line in the GDD summary. If the GDD has another file name, change the `[GDD](GDD.md)` link to match. A feature's own modules, data and events go in its `implementation.md`, which links back here for the shared parts.
+Copy into `ARCHITECTURE.md` next to the GDD once the code has structure that more than one feature depends on (a save format, an event bus, a scene flow), or when the user asks. Until then, the engine is one line in the GDD summary. If the GDD has another file name, change the  link to match. A feature's own modules, data and events go in its `implementation.md`, which links back here for the shared parts.
 
 **Describe the code as it is**: read the repo and use real paths and names. Leave out a section with nothing in it yet. Text in *italics* is guidance; don't copy it.
 
 ~~~markdown
 # <Title> — Architecture
 
-**Updated:** <YYYY-MM-DD> · [GDD](GDD.md)
+**Updated:** <YYYY-MM-DD> · GDD
 
 ## 1. Stack
 | | |
@@ -28,7 +28,7 @@ Copy into `ARCHITECTURE.md` next to the GDD once the code has structure that mor
 ## 3. Module map
 | Module / folder | Responsibility | Used by features |
 |---|---|---|
-| `src/systems/runSim.ts` | one run as pure logic, no rendering | [combo](features/combo/implementation.md), … |
+| `src/systems/runSim.ts` | one run as pure logic, no rendering | combo, … |
 
 ## 4. Cross-cutting conventions
 - **Events / messaging:** *(bus or direct calls; the list of shared event names and payloads; who may emit)*

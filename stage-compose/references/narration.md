@@ -1,6 +1,6 @@
 ## Narration / Audio Track
 
-Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow [video-studio](../../video-studio/SKILL.md) and do not acquire extra approvals from this reference.
+Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow video-studio and do not acquire extra approvals from this reference.
 
 **WHO OWNS NARRATION -- decide this first:**
 
@@ -15,7 +15,7 @@ To give a STANDALONE explainer a voiceover: synthesize the narration to an audio
 ```
 
 - Declare audio in the manifest; reconcile generates the direct-child `<audio>` element. Its duration, the root duration, and the final scene end must agree with the approved delivery timeline.
-- Before the first TTS call, estimate the script length from `video-craft` cadence (~150-160 wpm for explainers) and trim the text to the approved target duration. Do not synthesize multiple full versions just to discover timing. One full TTS pass plus at most one shortened retry is the limit. A measured line short of a duration the user fixed may instead be refilled with a longer line up to twice, within the approved budget, as in [audio](../../video-studio/references/audio.md).
+- Before the first TTS call, estimate the script length from `video-craft` cadence (~150-160 wpm for explainers) and trim the text to the approved target duration. Do not synthesize multiple full versions just to discover timing. One full TTS pass plus at most one shortened retry is the limit. A measured line short of a duration the user fixed may instead be refilled with a longer line up to twice, within the approved budget, as in audio.
 - After the one successful synthesis, probe the produced file (`ovs edit probe project/composition/assets/narration.mp3`). If it differs from the estimate, keep the audio, retime manifest scene windows only within the approved delivery duration, update the narration track duration, then reconcile. Do **not** synthesize another full version merely to chase the original estimate.
 - If an exact fixed duration was an explicit user constraint and the measured audio still cannot be accommodated, stop and ask before another paid synthesis. Otherwise prefer the measured audio duration. This rule is for standalone COMPOSE; EDIT/AUTO may have supplied footage as the master timeline.
 - If `ovs speak` fails, never silently continue: tell the user, then either fix and retry the narration or explicitly proceed silent with that stated at the gate.

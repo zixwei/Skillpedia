@@ -354,5 +354,5 @@ mutate path, `detect_distro`/`require_family any`, `confirm` before applying,
   `grubby --update-kernel ALL --args/--remove-args` for persistent cmdline edits.
 - *Mastering Debian* / Debian GRUB docs — `update-grub` wrapping `grub-mkconfig`,
   `/boot/grub/grub.cfg`, `grub-set-default`, `GRUB_CMDLINE_LINUX_DEFAULT`.
-- See also: [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md)
+- See also: [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../linux-disaster-recovery/SKILL.md)
   for GRUB regeneration after corruption and initramfs/filesystem repair.

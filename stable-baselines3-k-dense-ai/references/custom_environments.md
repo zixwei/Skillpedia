@@ -2,7 +2,7 @@
 
 Targets Gymnasium 1.3.0 and SB3 2.9.0. Partial classes/methods below are
 illustrative design fragments; the executable complete template is
-[custom_env_template.py](../scripts/custom_env_template.py). The template observes
+custom_env_template.py. The template observes
 both agent and random goal, and the registered environment has a 100-step limit.
 A hidden random goal makes a different, partially observable problem; an API
 checker cannot detect that scientific error.
@@ -538,6 +538,6 @@ def step(self, action):
 
 ## Additional Resources
 
-- Template: [custom_env_template.py](../scripts/custom_env_template.py)
+- Template: custom_env_template.py
 - Gymnasium Documentation: https://gymnasium.farama.org/
 - SB3 Custom Env Guide: https://stable-baselines3.readthedocs.io/en/v2.9.0/guide/custom_env.html

@@ -41,8 +41,8 @@ RHEL family use `systemd-nspawn` for system containers and Podman for
 application containers (see `linux-container-engine`). KVM/libvirt is identical
 across families. SELinux relabels bind-mounted host storage — append `:z`
 (shared) or `:Z` (private). See
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
-and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`../linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md)
+and `../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -318,7 +318,7 @@ lxc config show web01 | grep -E 'limits\.'
 - Docker/Podman application containers: `linux-container-engine`,
   `linux-container-deployment`, `linux-image-hygiene` in
   `12-containers-and-orchestration`.
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux volume labeling (RHEL family)
+- [`../linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md) — SELinux volume labeling (RHEL family)
 - Book: *Ubuntu Server Guide* (Canonical, Focal) — LXD and KVM chapters.
 - Man pages: `lxc(1)`, `virsh(1)`.
 

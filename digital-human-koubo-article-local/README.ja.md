@@ -15,7 +15,7 @@ whisper.cpp で全セグメントを聞き直し ─▶ 文字単位のタイミ
 
 https://github.com/user-attachments/assets/b1b299ae-412f-4722-a6cc-b3edc19e1f8f
 
-▶ **動画**：上でそのまま再生（540p）· 高画質版 [ep01.mp4](examples/ep01-moss-lora/ep01.mp4)（3 分 38 秒 · 720p · 23 MB）· **ポスト**：[x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **リポジトリ**：[github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
+▶ **動画**：上でそのまま再生（540p）· 高画質版 ep01.mp4（3 分 38 秒 · 720p · 23 MB）· **ポスト**：[x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **リポジトリ**：[github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
 
 ## 1 本分のプロジェクト構成
 
@@ -43,10 +43,10 @@ my-episode/
 
 | | id | |
 |---|---|---|
-| <img src="assets/cast/moss_916.jpg" width="80"> | `moss` | 実写風のメインホスト（MOSS-Image + 自作の moss01 LoRA） |
-| <img src="assets/cast/oliver_916.jpg" width="80"> | `oliver` | 黒縁メガネのイギリス人相棒 |
-| <img src="assets/cast/hoot_169.jpg" width="140"> | `hoot` | Pixar 風フクロウのアシスタント |
-| <img src="assets/cast/chibi_916.jpg" width="80"> | `chibi` | 二次元のちびキャラ |
+|  | `moss` | 実写風のメインホスト（MOSS-Image + 自作の moss01 LoRA） |
+|  | `oliver` | 黒縁メガネのイギリス人相棒 |
+|  | `hoot` | Pixar 風フクロウのアシスタント |
+|  | `chibi` | 二次元のちびキャラ |
 
 新しいキャラクター：`scripts/gen_image.py` で初期フレームを作り、`cast.json` に書きます（`references/new-avatar.md`）。
 
@@ -82,6 +82,6 @@ cd edit && npx remotion render src/index.ts Explainer out/video.mp4
 | **H3 + Turbo 8 ステップ · 480×864 · 7–9 秒** | **約 2–4.5 分**（GPU 2 枚で並列、25 セグメントで約 45 分） |
 
 ## クレジットとライセンス
-- [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)（MIT、[LICENSE-upstream](LICENSE-upstream) 参照）からのフォークです。テロップ風テンプレート、48 種の演出コンポーネント、聞き直し / 位置合わせ / 声の統一スクリプトは上流由来です。このフォークでは生成バックエンドをローカルの画像生成 + MiniMax H3 に置き換え、汎用の記事解説テンプレート、宣言的な画面、キャラクターライブラリ、複数キャラ・多言語、GPU 2 枚のスケジューリング、BGM のムードプリセットを加えました。
+- [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)（MIT、LICENSE-upstream 参照）からのフォークです。テロップ風テンプレート、48 種の演出コンポーネント、聞き直し / 位置合わせ / 声の統一スクリプトは上流由来です。このフォークでは生成バックエンドをローカルの画像生成 + MiniMax H3 に置き換え、汎用の記事解説テンプレート、宣言的な画面、キャラクターライブラリ、複数キャラ・多言語、GPU 2 枚のスケジューリング、BGM のムードプリセットを加えました。
 - 上流のホスト画像、スタイルのプレビュー、演出カタログは原作者のデジタルヒューマンなので、上流の NOTICE に従いここでは再配布していません（[assets/README.md](assets/README.md) 参照）。
 - サードパーティのコンポーネントは [NOTICE.md](NOTICE.md)。キャラクターはすべて AI が生成した架空の人物で、実在の人物や既存の IP ではありません。動画には「AI 生成」と表示しています。

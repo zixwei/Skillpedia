@@ -6,7 +6,7 @@ At [Unsloth](https://app.gitbook.com/o/HpyELzcNe0topgVLGCZY/s/xhOjnexMCB3dmuQFQ2
 
 Our docs will guide you through running & training your own model locally.
 
-<a href="beginner-start-here" class="button primary">Get started</a> <a href="https://github.com/unslothai/unsloth" class="button secondary">Our GitHub</a>
+Get started <a href="https://github.com/unslothai/unsloth" class="button secondary">Our GitHub</a>
 
 {% columns %}
 {% column %}

@@ -4,7 +4,7 @@
 
 This repository is about the local ComfyUI route. The cloud route of the original project, [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (Grok Video, GPT Image, Wan), is kept as it was. You can choose per video, or mix it with the local route.
 
-<p align="center"><img src="images/cover.jpg" width="820" alt="One photo + one sentence → a 27-second livestream sales ad"></p>
+<p align="center"></p>
 
 > This 27-second livestream ad has no real presenter. Face, voice, studio, captions and the price animation are all AI.
 > The only input was one sentence: *"Use this digital human to make a 30-second livestream ad for the WorkBuddy course — 10 lessons, ¥99, was ¥999."*
@@ -14,14 +14,11 @@ This repository is about the local ComfyUI route. The cloud route of the origina
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/workbuddy-live-ad.mp4"><img src="gifs/workbuddy-live-ad.gif" width="230"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/renoise-koubo-huazi.mp4"><img src="gifs/renoise-koubo-huazi.gif" width="230"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/text-behind.mp4"><img src="gifs/text-behind.gif" width="300"></a> |
 | **Livestream sales ad** · 9:16 · 27 s<br>Style B + depth-text price ¥999→¥99<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/workbuddy-live-ad.mp4) | **Product recommendation** · 9:16 · 89 s<br>Animated captions, emoji, picture-in-picture<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/renoise-koubo-huazi.mp4) | **Text behind the presenter** · 5 s<br>Vision person matting, 3-layer composite<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/text-behind.mp4) |
 
 | | |
 |:---:|:---:|
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-ep2.mp4"><img src="gifs/tutorial-ep2.gif" width="400"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-digital-human-upgrade.mp4"><img src="gifs/tutorial-digital-human-upgrade.gif" width="400"></a> |
 | **Step-by-step tutorial** · 16:9 · 4:36<br>The digital human teaches how she was made (Style D)<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-ep2.mp4) | **Digital human, upgraded** · 16:9 · 5:55<br>Two presenters, 6 languages, 4 scenes, cat & dog (Style E)<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-digital-human-upgrade.mp4) |
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/memt-launch.mp4"><img src="gifs/memt-launch.gif" width="400"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/xiaolin-style-explainer.mp4"><img src="gifs/xiaolin-style-explainer.gif" width="400"></a> |
 | **Launch breakdown** · 16:9 · 39 s<br>Presenter on the side, code B-roll on the right (Style C)<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/memt-launch.mp4) | **Finance / tech explainer** · 16:9 · 2:21<br>Charts, documents, chapter cards (Style A)<br>[▶ Watch](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/xiaolin-style-explainer.mp4) |
 
 > These presenters are AI digital humans; the male presenter is the original author's own digital twin, made from his own photo.
@@ -66,7 +63,7 @@ On the cloud route the default voice is Grok's native voice (best lip-sync). For
 
 Details: [`references/new-avatar.md`](../skills/digital-human-koubo/references/new-avatar.md). The `material:` IDs in this repo belong to the original author's account and won't work on yours — that's expected. For the local route, just add a host to `persona.json → comfy.hosts` (see [Presenters](WORKFLOWS.md#presenters-for-the-local-route)).
 
-<p align="center"><img src="images/scene-composite.jpg" width="720" alt="Reference photo → composited livestream studio"></p>
+<p align="center"></p>
 
 ## Cloud cost reference (real runs)
 

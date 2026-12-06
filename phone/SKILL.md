@@ -30,7 +30,7 @@ Official docs:
 
 ## Routing Guardrail
 
-- If the user needs embedded softphone behavior in a web app, use Smart Embed ([examples/smart-embed-postmessage-bridge.md](examples/smart-embed-postmessage-bridge.md)).
+- If the user needs embedded softphone behavior in a web app, use Smart Embed (examples/smart-embed-postmessage-bridge.md).
 - If the user needs call records, analytics, or automation, use Phone REST API and webhooks ([references/deprecations-and-migrations.md](references/deprecations-and-migrations.md)).
 - If the user needs click-to-dial/SMS launch from external UI, use URI schemes (`zoomphonecall://`, `zoomphonesms://`).
 - If the user mixes Zoom Phone and Contact Center, chain with [../contact-center/SKILL.md](../contact-center/SKILL.md).
@@ -48,8 +48,8 @@ Start here:
 8. [references/crm-sample-validation.md](references/crm-sample-validation.md)
 9. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 10. [RUNBOOK.md](RUNBOOK.md)
-11. [examples/smart-embed-postmessage-bridge.md](examples/smart-embed-postmessage-bridge.md)
-12. [examples/phone-api-service-pattern.md](examples/phone-api-service-pattern.md)
+11. examples/smart-embed-postmessage-bridge.md
+12. examples/phone-api-service-pattern.md
 13. [references/source-map.md](references/source-map.md)
 
 ## Common Lifecycle Pattern

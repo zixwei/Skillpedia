@@ -6,7 +6,7 @@
 
 > As instruções e os documentos de referência da skill (`SKILL.md`, `references/`) estão em chinês. O Claude os segue em qualquer idioma que você usar para falar com ele.
 
-▶ **Demo**: [demo.mp4](examples/demo.mp4) (30 s · 1080p · 9 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
+▶ **Demo**: demo.mp4 (30 s · 1080p · 9 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
 
 ```
 original ─▶ cortar em planos ─▶ escolher planos, cortar a música ─▶ pegar primeiro e último frame ─▶ troca de rosto / mascarar e repintar (modelo de imagem)
@@ -54,7 +54,7 @@ No Claude Code, diga:
 
 O fluxo tem 4 pontos de verificação e para em cada um para mostrar o resultado. Com o vídeo pronto, você pode comentar por plano ("sem fala neste plano", "o movimento está rápido demais") e só esses planos são refeitos.
 
-Também dá para rodar manualmente, sem o Claude Code: os comandos estão em [SKILL.md](SKILL.md) e os modelos de configuração em [examples/minimal/](examples/minimal/).
+Também dá para rodar manualmente, sem o Claude Code: os comandos estão em [SKILL.md](SKILL.md) e os modelos de configuração em examples/minimal/.
 
 ## Estrutura de diretórios
 | Caminho | Conteúdo |
@@ -73,4 +73,4 @@ python3 -m pytest tests
 ```
 
 ## Licença
-O código e a documentação desta skill estão sob [MIT](LICENSE). Componentes de terceiros estão listados em [NOTICE.md](NOTICE.md).
+O código e a documentação desta skill estão sob MIT. Componentes de terceiros estão listados em [NOTICE.md](NOTICE.md).

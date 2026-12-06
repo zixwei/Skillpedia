@@ -7,7 +7,7 @@ description: "Coordinate Samin’s complete reel pipeline or resume a multi-stag
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [operator runbook](../../references/operator-runbook.md). Inspect the existing reel state and artifacts before starting. Use `reel.py doctor` to identify missing local dependencies; it does not verify provider authentication. Do not repeat a completed batch transcription, recreate the project or overwrite a prior edit.
+Read operator runbook. Inspect the existing reel state and artifacts before starting. Use `reel.py doctor` to identify missing local dependencies; it does not verify provider authentication. Do not repeat a completed batch transcription, recreate the project or overwrite a prior edit.
 
 Route by the next unfinished outcome:
 
@@ -28,6 +28,6 @@ Use the current task's tools and available subagents when useful; do not require
 
 Maintain `operator-state.json`: observed stage, input/output paths, current issue, next action, exact render hash and review status. The original script/voice, source evidence, asset job, final picture and CTA must remain traceable. A valid JSON file is not proof that its claims are true.
 
-Use the [state template](../../templates/operator-state.json) for a new job; fill real inputs before advancing its stage. Keep it in the project run, not the installed plugin.
+Use the state template for a new job; fill real inputs before advancing its stage. Keep it in the project run, not the installed plugin.
 
 For video requests, deliver an actual MP4, index/timeline and review receipt. For research-only requests, stop at the requested research artifact. Keep full playback, publication and subscriber delivery pending until actually observed. Creating the pipeline does not authorize unrelated messages, jobs or account changes.

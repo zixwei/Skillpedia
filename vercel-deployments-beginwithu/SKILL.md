@@ -275,6 +275,6 @@ export default function RootLayout({ children }) {
 
 ## Related Skills
 
-- [github-actions](../../../devops/ci-cd/github-actions/) — Automated deployment gates
-- [cloudflare-pages](../../cloudflare/cloudflare-pages/) — Alternative edge hosting
-- [ssl-tls-management](../../../security/network/ssl-tls-management/) — Custom certificate setup
+- github-actions — Automated deployment gates
+- cloudflare-pages — Alternative edge hosting
+- ssl-tls-management — Custom certificate setup

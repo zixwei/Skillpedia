@@ -17,7 +17,7 @@ model/service behavior remain unverified. Read
 lifetime and interface rules, and [troubleshooting](references/troubleshooting.md)
 for discriminating checks and recovery boundaries.
 
-Use the root [offline request builder](../../scripts/request_template.py) to
+Use the root offline request builder to
 prepare a small body without starting inference or contacting a service.
 
 ## Establish the request and server contract

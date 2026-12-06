@@ -79,7 +79,7 @@ Export only when asked: `get_export_configuration`, `list_render_queue`, then `e
 
 ## Reference
 
-A finished example: [beat-cut-reference.mp4](examples/beat-cut-reference.mp4). Thirteen shots cut to a 120 BPM loop with four-beat shots in the first two bars, two-beat shots in the next two, a one-beat roll, and a held final shot with a punch-in on the last downbeat. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second.
+A finished example: beat-cut-reference.mp4. Thirteen shots cut to a 120 BPM loop with four-beat shots in the first two bars, two-beat shots in the next two, a one-beat roll, and a held final shot with a punch-in on the last downbeat. The contact sheet shows one frame per second.
 
 ## Cost
 

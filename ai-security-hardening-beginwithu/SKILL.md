@@ -311,8 +311,8 @@ def log_llm_interaction(
 
 ## Related Skills
 
-- [hashicorp-vault](../../secrets/hashicorp-vault/) - Secrets management for API keys
-- [network-security](../../network/) - Network-level controls
-- [linux-hardening](../../hardening/linux-hardening/) - Host hardening
-- [agent-observability](../../../devops/ai/agent-observability/) - AI audit logging
-- [llm-gateway](../../../infrastructure/networking/llm-gateway/) - Centralized access control
+- hashicorp-vault - Secrets management for API keys
+- network-security - Network-level controls
+- linux-hardening - Host hardening
+- agent-observability - AI audit logging
+- llm-gateway - Centralized access control

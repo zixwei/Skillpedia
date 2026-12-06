@@ -24,7 +24,7 @@ description: 全球AI新闻简报 — 一个关键词同时搜索抖音、小红
 | 11 | YouTube | `/story/api/youtube/searchVideo` | searchQuery, continuationToken | — |
 
 > 所有接口 Host: `https://redfox.hk`，Method: `POST`，Content-Type: `application/json`，鉴权方式见下方「🔑 鉴权」。
-> 详细请求/响应字段见 [api-reference.md](api-reference.md)。
+> 详细请求/响应字段见 api-reference.md。
 
 ## 🔑 鉴权
 
@@ -58,7 +58,7 @@ export REDFOX_API_KEY="ak_xxxx..."
 
 ### Step 2：并行数据采集
 
-使用脚本 [scripts/fetch_all.py](scripts/fetch_all.py) 一键并行采集（内部用线程池并发请求全部平台）：
+使用脚本 scripts/fetch_all.py 一键并行采集（内部用线程池并发请求全部平台）：
 
 ```bash
 python3 ~/.agents/skills/global-ai-news-brief/scripts/fetch_all.py "关键词" --pretty
@@ -211,7 +211,7 @@ AI 深度分析"意味着什么"——提炼洞察与判断。
 
 ### Step 5：HTML 报告生成
 
-使用 [assets/report-template.html](assets/report-template.html) 模板生成交互式 HTML 报告，严格按四大板块组织：
+使用 assets/report-template.html 模板生成交互式 HTML 报告，严格按四大板块组织：
 
 1. **顶部概览**：subtitle 行展示搜索关键词、覆盖平台数、总内容条数、**数据时间范围（短格式「YYYY-MM-DD ~ YYYY-MM-DD」，长说明在数据源标题后）**；概览卡片区仅 4 张卡（覆盖平台/内容总数/总互动量/活跃平台）；生成时间只出现在页面底部 footer
 2. **板块一 · 新闻事件**：事件概述卡片 + 垂直时间轴 + 热点话题标签云 + 热点话题详情卡片（.topic-list 网格 + .topic-card 卡片样式，卡头带蓝色小方块装饰 + 话题名 + 平台数，正文为项目符号列表）
@@ -230,7 +230,7 @@ AI 深度分析"意味着什么"——提炼洞察与判断。
 - 互动量计算公式口径：互动量 = 点赞 + 评论 + 分享 + 播放（接口不返回播放量的平台按 0 计）
 - 各平台数据统计、互动排名、报告文件路径
 
-HTML 文件保存到本 Skill 的 [output/](output/) 目录，文件名 `global-ai-news-brief-report-{keyword}-{date}.html`（目录不存在时先创建），用 `open` 命令打开。禁止保存到 /tmp 等临时目录。
+HTML 文件保存到本 Skill 的 output/ 目录，文件名 `global-ai-news-brief-report-{keyword}-{date}.html`（目录不存在时先创建），用 `open` 命令打开。禁止保存到 /tmp 等临时目录。
 
 ## 错误处理
 

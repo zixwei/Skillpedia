@@ -126,7 +126,7 @@ WebAssembly.instantiateStreaming(fetch("game.wasm"), go.importObject).then(r => 
 - Serve over HTTP (a `file://` page cannot fetch the `.wasm`). The server must
   send `application/wasm` for `instantiateStreaming`.
 - Embed the game page in another page with
-  `<iframe src="index.html" width="1280" height="720" allow="autoplay"></iframe>`.
+  `<iframe width="1280" height="720" allow="autoplay"></iframe>`.
 - Audio starts only after a user gesture; keyboard input needs focus (click first).
 - `wasm_exec.js` must match the Go version used to build; it lives in
   `$(go env GOROOT)/lib/wasm/` for current Go releases.

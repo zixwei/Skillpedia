@@ -338,6 +338,8 @@ This skill (as part of scientific-agent-skills) is distributed under the MIT Lic
 
 ---
 
-[^1]: GitHub Blog. (2022). "Include diagrams in your Markdown files with Mermaid." https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
+[^1]:
+    GitHub Blog. (2022). "Include diagrams in your Markdown files with Mermaid." https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
 
-[^2]: Mermaid. "Mermaid Diagramming and Charting Tool." https://mermaid.js.org/
+[^2]:
+    Mermaid. "Mermaid Diagramming and Charting Tool." https://mermaid.js.org/

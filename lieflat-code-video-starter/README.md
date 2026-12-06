@@ -16,9 +16,8 @@ A Claude Code skill built with Remotion + React, bringing camera movement, produ
 
 For more templates, the complete production resources and commercial use, **[purchase the full package and the appropriate commercial license on lieflat.work](https://lieflat.work/skills/code-video/)**. This repository provides a public selection; the full template library is sold separately.
 
-[![Watch the lieflat code video showreel](assets/showreel.gif)](assets/showreel.mp4)
 
-**[▶ Watch the full showreel · 55 seconds, with sound](assets/showreel.mp4)**
+**▶ Watch the full showreel · 55 seconds, with sound**
 
 Four products, four visual directions. The preview above uses excerpts from the full film.
 
@@ -36,38 +35,30 @@ Lens is a visual vocabulary of **64 animated examples across 8 chapters**. Brows
 
 ### 01 — Camera movement
 
-![Lens 01–08: dolly in, pull back, pan, tracking, orbit, crane up, dolly zoom and whip pan](assets/lens-01.gif)
 
 ### 02 — Transitions & handoffs
 
-![Lens 09–16: carry, shrink into, push through, cursor follow, beat cuts, match cuts, occlusion and a fade counterexample](assets/lens-02.gif)
 
 <details>
 <summary><strong>Explore the other 48 examples →</strong></summary>
 
 ### 03 — More cameras & transitions · 17–24
 
-![Fly-through, handheld drift, Dutch angle, parallax, rack focus, burst, blur swap and color changes](assets/lens-03.gif)
 
 ### 04 — Physics & rhythm · 25–32
 
-![Springs, overshoot, two-edge stretch, stagger, speed ramps, motion blur, freeze frames and burst-and-breath rhythm](assets/lens-04.gif)
 
 ### 05 — Product interfaces · 33–40
 
-![Hero controls, objects in a sentence, soft fields, tilted pages, exploded layers, checklists, notifications and two cursors](assets/lens-05.gif)
 
 ### 06 — Typography & claims · 41–48
 
-![Typing, scattered words, word reels, keyword fills, letter substitutions, stacked type, title cards and split claims](assets/lens-06.gif)
 
 ### 07 — Proof & data · 49–56
 
-![Counters, live races, dials, metric ladders, file walls, emerging results, asset grids and prompt-to-result](assets/lens-07.gif)
 
 ### 08 — Rhythm, interfaces & endings · 57–64
 
-![Slow motion, rotating proof, noise-to-text, before-and-after, seamless loops, light sweeps, one takes and end lockups](assets/lens-08.gif)
 
 </details>
 
@@ -81,20 +72,19 @@ The 64 entries are references, not 64 finished film templates. **16** is a fade 
 
 <table>
 <tr>
-<td width="50%"><img src="assets/charts.jpg" alt="Lieflat Charts: chart cards arranged in space" width="100%"><br><strong>Lieflat Charts</strong><br>Orbiting cards, data and changing themes.</td>
-<td width="50%"><img src="assets/diagrams.jpg" alt="Lieflat Diagrams: a diagram growing from a prompt" width="100%"><br><strong>Lieflat Diagrams</strong><br>A prompt becomes a diagram, then changes form.</td>
+<td width="50%"><br><strong>Lieflat Charts</strong><br>Orbiting cards, data and changing themes.</td>
+<td width="50%"><br><strong>Lieflat Diagrams</strong><br>A prompt becomes a diagram, then changes form.</td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/writing-dna.jpg" alt="Writing DNA: editorial typography and a terminal interface" width="100%"><br><strong>Writing DNA</strong><br>Editorial type meets a working interface.</td>
-<td width="50%"><img src="assets/less-ai-tone.jpg" alt="Less AI Tone: phrases crossed out and rewritten" width="100%"><br><strong>Less AI Tone</strong><br>Words become the action: cut, replace, refine.</td>
+<td width="50%"><br><strong>Writing DNA</strong><br>Editorial type meets a working interface.</td>
+<td width="50%"><br><strong>Less AI Tone</strong><br>Words become the action: cut, replace, refine.</td>
 </tr>
 </table>
 
-All four appear in the [full showreel](assets/showreel.mp4). These are examples of the production workflow; this repository also includes a separate runnable starter, but not the full projects used to render those four films.
+All four appear in the full showreel. These are examples of the production workflow; this repository also includes a separate runnable starter, but not the full projects used to render those four films.
 
 ## How a film comes together
 
-![Film structure: Hook → Ask → Work → Proof → Handoff → Close](assets/workflow-en.svg)
 
 Start with what the audience needs to understand. Give each point a slot, fill it with a product interaction or a motion idea, then connect the slots through camera movement and rhythm.
 
@@ -111,9 +101,8 @@ The full workflow is **outline → storyboard → configure → preview → chec
 
 The repository includes a **runnable, editable video project**. Its 12-second Acme Notes example is a fictional product film with camera movement, typing, a growing result card, a word reel and a closing lockup. The source for this example is included.
 
-[![Runnable Acme Notes starter example](assets/starter-example.gif)](assets/starter-example.mp4)
 
-**[▶ Watch the actual starter render · 12 seconds, silent](assets/starter-example.mp4)**
+**▶ Watch the actual starter render · 12 seconds, silent**
 
 ### Quick start
 

@@ -38,4 +38,4 @@
 - 人物skill：自建仓库 + 调研底稿自包含 + 诚实边界 + [保真度评分卡](references/fidelity-scorecard.md) ≥ B
 - 合集/工具/编排项目：README说清楚与女娲的关系，无伦理红线问题
 
-一行格式：`| [owner/repo](链接) | 一句话说明 |`
+一行格式：`| owner/repo | 一句话说明 |`

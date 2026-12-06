@@ -92,7 +92,7 @@ Produce actual files and actual copy, not advice:
 - Rewritten titles and meta descriptions
 - Rewritten or new page content that answers real customer questions
 
-Content gets written in the owner's voice — read [the shared voice profile](../../shared/voice-profile.md). Follow `reference/content_rewrite.md` for the structure that reads well to people and quotes cleanly for machines.
+Content gets written in the owner's voice — read [the shared voice profile](../shared/voice-profile.md). Follow `reference/content_rewrite.md` for the structure that reads well to people and quotes cleanly for machines.
 
 **With Wix connected, these get applied rather than handed over** — page content, SEO titles
 and descriptions, alt text, and schema blocks, written straight to the site. Every write is

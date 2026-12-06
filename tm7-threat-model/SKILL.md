@@ -35,7 +35,7 @@ When asked to produce a `.tm7` file:
 7. **Write the file with no XML declaration and no pretty-print indentation** (a single
    continuous XML stream is what the serializer emits).
 
-Always open [`assets/example-minimal.tm7`](./assets/example-minimal.tm7) first and adapt it — reuse its exact
+Always open `assets/example-minimal.tm7` first and adapt it — reuse its exact
 serialization skeleton and only change stencil types, names, coordinates, flows, and threats.
 
 ## CRITICAL: Serialization format
@@ -302,7 +302,7 @@ Use the standard STRIDE categories for `UserThreatCategory`: **S**poofing, **T**
 
 ## Reference asset
 
-Always use [`assets/example-minimal.tm7`](./assets/example-minimal.tm7) in this skill's
+Always use `assets/example-minimal.tm7` in this skill's
 directory as the structural reference. It is a fully synthetic, sanitized export (no personal or
 project data) that opens cleanly in the tool: two stencils connected by one data flow, with one
 STRIDE threat whose every reference resolves. Adapt the stencil types, names, properties,

@@ -16,7 +16,6 @@ Everything runs on your own machine with Python, ffmpeg and Pillow. No paid API 
 npx skills add social-media-skills/youtube-skill -g -a claude-code -y
 ```
 
-![Before and after: a raw upload with a filename title and a random frame, next to the package the skill built, with a search-first title, a thumbnail made from the video, a description opening and 7 chapters](skills/youtube-skill/examples/water-budget/showcase.png)
 
 *A 3:43 animation packaged in [`examples/water-budget/`](skills/youtube-skill/examples/water-budget/). It covers the main phrase "how much water is on earth" (YouTube's top suggestion for the topic), a title of 61 characters, a description that answers the question in its first line, 7 chapters, 8 tags, captions and 3 thumbnail ideas. The video is "Earth Water Budget Animation", courtesy NASA/JPL-Caltech; the text and thumbnails were written by an AI agent with this skill, as an example. See [CREDITS](skills/youtube-skill/examples/water-budget/CREDITS.md).*
 

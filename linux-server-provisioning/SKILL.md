@@ -34,15 +34,15 @@ step differ. Body uses Debian/Ubuntu; substitute per this matrix.
 | Set/list default kernel | `grub-set-default` + `update-grub` | `grubby --set-default` / `grub2-set-default`; `grubby --default-kernel` |
 | Edit kernel boot args | edit `GRUB_CMDLINE_LINUX` + regenerate | `grubby --update-kernel ALL --args/--remove-args` |
 
-See [`../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md`](../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md)
+See [`../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md`](../linux-cloud-init/references/kickstart-reference.md)
 for automated installs and
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md)
+[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md)
 for SELinux. Workstation-only AppImage package baselines are owned by
 [`linux-package-management`](../linux-package-management/SKILL.md); add them
 only when the target host is a desktop/workstation, not a headless production
 server. In `sk-*` scripts use the `common.sh` primitives (`pkg_install`,
 `ensure_epel`, `firewall_allow`, `svc_name`) instead of hardcoding. Plan:
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -100,9 +100,9 @@ server. In `sk-*` scripts use the `common.sh` primitives (`pkg_install`,
 - [`references/provisioning-steps.md`](references/provisioning-steps.md)
 - [`references/post-install-verification.md`](references/post-install-verification.md)
 - [`references/grub2-and-kernel-rollback.md`](references/grub2-and-kernel-rollback.md) — GRUB2 config model per family, default-kernel and boot-parameter management, kernel lifecycle, and rolling back to a known-good kernel after a panic
-- [`../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md`](../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md) — Kickstart automated install (RHEL family)
-- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux on a fresh RHEL server
-- [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md) — GRUB *regeneration after corruption* and initramfs/filesystem repair from a rescue environment (use when GRUB itself is broken, not just the kernel)
+- [`../../01-provisioning-and-bootstrap/linux-cloud-init/references/kickstart-reference.md`](../linux-cloud-init/references/kickstart-reference.md) — Kickstart automated install (RHEL family)
+- [`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md) — SELinux on a fresh RHEL server
+- [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../linux-disaster-recovery/SKILL.md) — GRUB *regeneration after corruption* and initramfs/filesystem repair from a rescue environment (use when GRUB itself is broken, not just the kernel)
 
 ## Evidence Produced
 

@@ -56,7 +56,7 @@ a reproduction. Never disable watchdog/error handling as a generic fix.
 
 FSDP, DTensor rules, distributed functional collectives, pipeline patches,
 RPC/Tensorpipe, symmetric memory and distributed Muon are inventoried in the
-[support reference](../../../references/support-workflows.md). These layer on
+support reference. These layer on
 different sharding/autograd/topology/transport contracts. For a sharded workload,
 retain placement/local-shape/global-shape and group identities and verify
 collective correctness first. RPC requires the separately pinned Tensorpipe

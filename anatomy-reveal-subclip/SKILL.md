@@ -7,7 +7,7 @@ description: Build any physical product (a camera, headphones, a kettle, a sneak
 
 The product is never a stock 3D model, a traced picture or a generated image. It is built part by part from its real dimensions: every panel, screw, dial, glass element and board is its own convex solid, shaded in four tones by how it faces the light and drawn in an order solved from separating planes. Because the product is real geometry, the same model turns through any angle, comes apart and drives the whole film. Everything is code, so the core workflow uses zero Subclip AI credits.
 
-In Subclip the film is one HyperFrames layer: the kit in [assets/reveal-kit.js](assets/reveal-kit.js), a scene block that builds the product and a film block of keyed beats. Music and sound effects are native audio items.
+In Subclip the film is one HyperFrames layer: the kit in assets/reveal-kit.js, a scene block that builds the product and a film block of keyed beats. Music and sound effects are native audio items.
 
 How this differs from nearby skills:
 
@@ -22,7 +22,7 @@ Read before building:
 - [references/shots.md](references/shots.md): the beats, keys, eases, highlights and framing.
 - [references/look.md](references/look.md): white ground, plate, materials and the highlight.
 - [references/layer-template.md](references/layer-template.md): the layer document, the kit API and the validator rules.
-- [references/example-camera.js](references/example-camera.js): the complete scene and film blocks of the reference video.
+- references/example-camera.js: the complete scene and film blocks of the reference video.
 
 ## Workflow
 
@@ -65,6 +65,6 @@ Building, animating and exporting use zero Subclip credits. Music and effects fr
 
 ## Reference
 
-[anatomy-reveal-reference.mp4](examples/anatomy-reveal-reference.mp4): a 30 second reveal of a compact mirrorless camera built from 53 convex parts in 21 assemblies. It tumbles in, whips to the mode dial (which turns), the shutter button (which presses), the tilting rear screen and the zooming lens, explodes, highlights the image sensor, the battery and the main board one at a time with callouts, and comes back together for the hero shot. One HyperFrames layer made with this kit and [references/example-camera.js](references/example-camera.js), white ground, the CC0 music bed crushed-suspense-001 by Johnmode and whooshes from the Subclip sound library. The [contact sheet](examples/anatomy-reveal-contact-sheet.jpg) shows one frame per second. Zero AI credits.
+anatomy-reveal-reference.mp4: a 30 second reveal of a compact mirrorless camera built from 53 convex parts in 21 assemblies. It tumbles in, whips to the mode dial (which turns), the shutter button (which presses), the tilting rear screen and the zooming lens, explodes, highlights the image sensor, the battery and the main board one at a time with callouts, and comes back together for the hero shot. One HyperFrames layer made with this kit and references/example-camera.js, white ground, the CC0 music bed crushed-suspense-001 by Johnmode and whooshes from the Subclip sound library. The contact sheet shows one frame per second. Zero AI credits.
 
 Adapted for Subclip from [annnguyentt/anatomy-reveal-skill](https://github.com/annnguyentt/anatomy-reveal-skill) by Ann Nguyen ([@ann_nnng](https://x.com/ann_nnng)), MIT. The original builds on the Anatomy kit by Ryan ([wheresryan22/anatomy](https://github.com/wheresryan22/anatomy), MIT).

@@ -20,7 +20,7 @@ description: 管理自建图库（角色库、道具库、场景库）全生命�
 
 ## 支持的核心指令与操作规范
 
-底层统一调用 Python 引擎：[`skills/handdraw-style-prompter/scripts/custom_library_manager.py`](../handdraw-style-prompter/scripts/custom_library_manager.py)
+底层统一调用 Python 引擎：`skills/handdraw-style-prompter/scripts/custom_library_manager.py`
 
 ### 1. 初始化或挂载图库目录 (Init / Attach)
 * **用户触发词**：

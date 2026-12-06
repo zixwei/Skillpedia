@@ -11,7 +11,6 @@
 ![Tested on RTX 3090](https://img.shields.io/badge/tested-RTX%203090%2024GB-76b900)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 
-<img src="docs/images/local-cover.jpg" width="880" alt="本地 ComfyUI 路线做的五条数字人口播成片封面">
 
 | 🖥️ 全本地 | 🔑 零积分 · 零 API Key | 💬 一句指令出片 |
 |:---:|:---:|:---:|
@@ -35,7 +34,7 @@
 
 <div align="center">
 <!-- 想让视频在页面里直接播放（带声音）：在 GitHub 网页上编辑本文件，把 MP4 拖进编辑框，用生成的 user-attachments 链接替换下面这个 <a> 块 -->
-<a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-b-five-styles.mp4"><img src="docs/gifs/local-b-five-styles.gif" width="270" alt="风格 B 网红花字口播成片预览"></a><br>
+<br>
 <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-b-five-styles.mp4">▶ 播放（有声）</a>
 </div>
 
@@ -125,9 +124,7 @@ Skill 检测到 `127.0.0.1:8188` 在线就走本地路线。仓库自带两个 A
 
 | | |
 |:---:|:---:|
-| <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-a-72-rule.mp4"><img src="docs/gifs/local-a-72-rule.gif" width="400"></a> | <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-c-h3-launch.mp4"><img src="docs/gifs/local-c-h3-launch.gif" width="400"></a> |
 | **风格 A · 小林式解说** · 16:9 · 35 秒 · [▶ 播放](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-a-72-rule.mp4)<br><sub>「在本地做个口播，小林式解说：72 法则，存一笔钱多久能翻一倍，16:9，35 秒。开场用景深字，算例放题板配主播小窗。」</sub> | **风格 C · 发布解读** · 16:9 · 41 秒 · [▶ 播放](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-c-h3-launch.mp4)<br><sub>「在本地做个口播，发布解读：MiniMax H3 开源了，画面和声音一起生成，40 秒，主播在侧边，配参数卡。」</sub> |
-| <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-d-tutorial.mp4"><img src="docs/gifs/local-d-tutorial.gif" width="400"></a> | <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-e-relay.mp4"><img src="docs/gifs/local-e-relay.gif" width="400"></a> |
 | **风格 D · 保姆级教程** · 16:9 · 44 秒 · [▶ 播放](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-d-tutorial.mp4)<br><sub>「在本地做个口播，保姆级教程：三步在自己电脑上做出数字人口播（克隆声音 → 生成画面 → 合成剪辑），16:9，45 秒。」</sub> | **风格 E · 双主播接力** · 16:9 · 37 秒 · [▶ 播放](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-e-relay.mp4)<br><sub>「在本地做个口播：annie 和 ella 接力讲双 11 的三个坑，16:9，40 秒。」</sub> |
 
 风格 B（9:16 网红花字口播）就是[页面顶部那条](#一句话一条成片)。
@@ -225,7 +222,7 @@ annie 和 ella 接力讲租房的三个坑：第二个坑把 annie 放进 Qwen I
 
 ## 五种剪辑风格
 
-<p align="center"><img src="docs/images/five-styles.jpg" width="820" alt="五种剪辑风格"></p>
+<p align="center"></p>
 
 | 风格 | 比例 | 适合 |
 |---|---|---|
@@ -240,7 +237,7 @@ annie 和 ella 接力讲租房的三个坑：第二个坑把 annie 放进 Qwen I
 每种风格自带默认包装，来自 **48 个包装组件**（逐帧拆了 25 支头部博主视频提炼出来的：景深字、数字钉子、对比条、地图航线、弹幕、步骤追踪……）。想加减直接说名字或效果。
 
 <div align="center">
-<a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4"><img src="docs/gifs/packaging-gallery.gif" width="560" alt="48 个包装组件图鉴"></a><br>
+<br>
 <b>包装组件图鉴</b> · 48 个组件 · 2 分 40 秒 · <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4">▶ 播放</a>
 </div>
 

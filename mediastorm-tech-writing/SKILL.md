@@ -48,12 +48,12 @@ description: >-
 
 | 何时读取 | 文件路径 | 用途 |
 | :--- | :--- | :--- |
-| **所有写作/重写/评审前必读** | [voice_and_precision.md](./references/voice_and_precision.md) | 镜头推进法、“口语骨架 + 术语肌肉”句型分层、精准度四铁律 |
-| **所有写作/重写/评审前必读** | [anti_patterns.md](./references/anti_patterns.md) | AI 味、戏精词、清嗓子报幕、低龄口语、半截话黑名单 |
-| **起草或重构大纲时读取** | [narrative_playbooks.md](./references/narrative_playbooks.md) | 四大体裁叙事骨架（原理解析 / 踩坑复盘 / 工具实战 / 项目设计）与钩子检查法 |
-| **校准节奏与镜头感时读取** | [golden_excerpts.md](./examples/golden_excerpts.md) | 带镜头拆解标注的标杆范例片段 |
-| **改写草稿对标时读取** | [before_after_rewrites.md](./examples/before_after_rewrites.md) | 真实 Bad → Good 改写对照库 |
-| **交稿终审时必读** | [review_rubric.md](./references/review_rubric.md) | 8 维终审核查表（Pass / Fail） |
+| **所有写作/重写/评审前必读** | voice_and_precision.md | 镜头推进法、“口语骨架 + 术语肌肉”句型分层、精准度四铁律 |
+| **所有写作/重写/评审前必读** | anti_patterns.md | AI 味、戏精词、清嗓子报幕、低龄口语、半截话黑名单 |
+| **起草或重构大纲时读取** | narrative_playbooks.md | 四大体裁叙事骨架（原理解析 / 踩坑复盘 / 工具实战 / 项目设计）与钩子检查法 |
+| **校准节奏与镜头感时读取** | golden_excerpts.md | 带镜头拆解标注的标杆范例片段 |
+| **改写草稿对标时读取** | before_after_rewrites.md | 真实 Bad → Good 改写对照库 |
+| **交稿终审时必读** | review_rubric.md | 8 维终审核查表（Pass / Fail） |
 
 ---
 
@@ -85,7 +85,7 @@ description: >-
 ### 模式 D（沉淀演进：持续积累复杂 Skill）
 
 当用户指出某类写法不适或认可某段表达时，**不要把细节堆进 `SKILL.md`**，按类型分流归档：
-- 新语言禁忌 / 病句 → [anti_patterns.md](./references/anti_patterns.md)（可正则检测的同步补入 [lint_article.py](./scripts/lint_article.py)）
-- 新 Bad → Good 改写 → [before_after_rewrites.md](./examples/before_after_rewrites.md)
-- 新标杆段落 → [golden_excerpts.md](./examples/golden_excerpts.md)（附镜头标注）
-- 新体裁骨架或表达技法 → [narrative_playbooks.md](./references/narrative_playbooks.md) / [voice_and_precision.md](./references/voice_and_precision.md)
+- 新语言禁忌 / 病句 → anti_patterns.md（可正则检测的同步补入 lint_article.py）
+- 新 Bad → Good 改写 → before_after_rewrites.md
+- 新标杆段落 → golden_excerpts.md（附镜头标注）
+- 新体裁骨架或表达技法 → narrative_playbooks.md / voice_and_precision.md

@@ -38,7 +38,7 @@ Code layers, local speech, local transcription and catalog audio cost 0 credits.
 
 ## Reference
 
-The [Koa story video with sound](examples/archify-koa-reference.mp4) and its [one-frame-per-second sheet](examples/archify-koa-contact.jpg) were made by following the skill on a real open-source repository, koajs/koa at commit 98a19bc, for 0 credits. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP; no AI generation model (voice: Subclip local speech). The [silent preview](preview.mp4) is the hero.
+The Koa story video with sound and its one-frame-per-second sheet were made by following the skill on a real open-source repository, koajs/koa at commit 98a19bc, for 0 credits. Edited by Claude Opus 5.5 (claude-opus-5-5) driving Subclip over MCP; no AI generation model (voice: Subclip local speech). The silent preview is the hero.
 
 ## Changes and what is not included
 
@@ -48,9 +48,9 @@ The original is a Node package that renders and checks HTML diagrams, exports SV
 
 ## Examples
 
-<p align="center"><a href="examples/archify-koa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/archify/archify-koa-reference.gif" alt="1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS." width="480"></a><br><sub>1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS. <a href="examples/archify-koa-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/archify/archify-koa-reference.gif" alt="1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS." width="480"><br><sub>1. How Koa handles a request, from koajs/koa source. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP. Voice: Subclip local TTS. Play with sound</sub></p>
 
-<p align="center"><img src="examples/archify-koa-contact.jpg" alt="2. One frame per second: architecture, sequence with code, respond() and the loop. Edited by Claude Opus 5.5, no AI generation model." width="720"><br><sub>2. One frame per second: architecture, sequence with code, respond() and the loop. Edited by Claude Opus 5.5, no AI generation model.</sub></p>
+<p align="center"><br><sub>2. One frame per second: architecture, sequence with code, respond() and the loop. Edited by Claude Opus 5.5, no AI generation model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits. Edited by Claude Opus 5.5 (claude-opus-5-5) over MCP; no AI generation model (voice: Subclip local TTS). Source: koajs/koa at 98a19bc. Music: Chill Background Music by Seth_Makes_Sounds (CC0). SFX: Subclip catalog.</sub></p>
 

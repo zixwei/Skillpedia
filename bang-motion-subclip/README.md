@@ -2,7 +2,6 @@ Adapted for Subclip from [bangtutorial/bang-motion](https://github.com/bangtutor
 
 <div align="center">
 
-<img src="media/icon.svg" width="112" alt="Bang Motion icon">
 
 # Bang Motion
 
@@ -18,9 +17,8 @@ Openers, promos, product demos, kinetic typography and explainers, built as edit
 [![Works with](https://img.shields.io/badge/works%20with-Claude%20Code%2C%20Codex%2C%20Cursor%2C%20Subclip%20agent-7a5af5?style=flat-square)](#install)
 [![Original](https://img.shields.io/badge/original-bangtutorial%2Fbang--motion-1c2a4a?style=flat-square)](https://github.com/bangtutorial/bang-motion)
 
-<img src="media/gallery/hero.jpg" alt="A grid of styles Bang Motion can build: grainy gradient opener, SaaS product tour, flat pop promo with photos, visual journalism explainer, continuous action explainer, cartoon collage explainer" width="100%">
 
-[Watch the silent preview](preview.mp4).
+Watch the silent preview.
 
 [What you can make](#what-you-can-make) - [Style gallery](#style-gallery) - [Install](#install) - [Example prompts](#example-prompts) - [Models](#models) - [What changed](#what-changed)
 
@@ -54,28 +52,28 @@ Every deliverable is one `index.html`: double-click to play, autoplay + loop, `?
 
 <table>
 <tr>
-<td width="50%"><img src="media/gallery/01-grainy-gradient.jpg" alt="Grainy gradient opener"><br><b>Grainy gradient</b> - opener<br><sub>Glowing layered shapes, soft grain, a camera that travels through them. Tech, AI, music, premium launches.</sub></td>
-<td width="50%"><img src="media/gallery/02-kinetic-colorblock.jpg" alt="Kinetic typography in poster color-block"><br><b>Poster color-block</b> - kinetic typography<br><sub>Huge cropped words, solid color fields that slam in on the beat. Events, music, launches.</sub></td>
+<td width="50%"><br><b>Grainy gradient</b> - opener<br><sub>Glowing layered shapes, soft grain, a camera that travels through them. Tech, AI, music, premium launches.</sub></td>
+<td width="50%"><br><b>Poster color-block</b> - kinetic typography<br><sub>Huge cropped words, solid color fields that slam in on the beat. Events, music, launches.</sub></td>
 </tr>
 <tr>
-<td><img src="media/gallery/03-saas-ui-tour.jpg" alt="SaaS product tour"><br><b>Product tour with claims</b> - SaaS demo<br><sub>Real UI lifted out of the dashboard, the camera zooms into what gets clicked. SaaS, dashboards, B2B.</sub></td>
-<td><img src="media/gallery/04-flat-vector.jpg" alt="Flat vector illustration promo"><br><b>Flat vector illustration</b> - promo<br><sub>Solid fills, stylized hands, UI drawn flat, shapes with gentle overshoot. Fintech, consumer apps.</sub></td>
+<td><br><b>Product tour with claims</b> - SaaS demo<br><sub>Real UI lifted out of the dashboard, the camera zooms into what gets clicked. SaaS, dashboards, B2B.</sub></td>
+<td><br><b>Flat vector illustration</b> - promo<br><sub>Solid fills, stylized hands, UI drawn flat, shapes with gentle overshoot. Fintech, consumer apps.</sub></td>
 </tr>
 <tr>
-<td><img src="media/gallery/07-flat-pop-photo.jpg" alt="Flat pop with photos promo"><br><b>Flat pop with photos</b> - promo<br><sub>Photo cutouts popping in, stickers, brand color fields that change with a visible trigger. Consumer apps, campaigns.</sub></td>
-<td><img src="media/gallery/05-continuous-action.jpg" alt="Continuous action explainer"><br><b>Continuous action</b> - explainer<br><sub>One subject that never stops, numbers and maps living inside the world. Speed, routes, processes.</sub></td>
+<td><br><b>Flat pop with photos</b> - promo<br><sub>Photo cutouts popping in, stickers, brand color fields that change with a visible trigger. Consumer apps, campaigns.</sub></td>
+<td><br><b>Continuous action</b> - explainer<br><sub>One subject that never stops, numbers and maps living inside the world. Speed, routes, processes.</sub></td>
 </tr>
 <tr>
-<td><img src="media/gallery/09-visual-journalism.jpg" alt="Visual journalism explainer"><br><b>Visual journalism</b> - explainer<br><sub>Black ground, real photos with source tags, highlighter, dashed annotations. News, current issues.</sub></td>
-<td><img src="media/gallery/08-white-catalog.jpg" alt="White catalog explainer"><br><b>White catalog</b> - explainer<br><sub>White grid, product cutouts, mixed script and heavy sans. Products, brands.</sub></td>
+<td><br><b>Visual journalism</b> - explainer<br><sub>Black ground, real photos with source tags, highlighter, dashed annotations. News, current issues.</sub></td>
+<td><br><b>White catalog</b> - explainer<br><sub>White grid, product cutouts, mixed script and heavy sans. Products, brands.</sub></td>
 </tr>
 <tr>
-<td><img src="media/gallery/10-vintage-sketch.jpg" alt="Vintage sketch explainer"><br><b>Vintage sketch</b> - explainer<br><sub>Sepia paper, engraving art, classic serifs, rust notes. History, biography.</sub></td>
-<td><img src="media/gallery/11-cartoon-collage.jpg" alt="Cartoon collage explainer"><br><b>Cartoon collage</b> - explainer<br><sub>Cream paper, flat illustration cutouts, color pills, handwriting. Science, education.</sub></td>
+<td><br><b>Vintage sketch</b> - explainer<br><sub>Sepia paper, engraving art, classic serifs, rust notes. History, biography.</sub></td>
+<td><br><b>Cartoon collage</b> - explainer<br><sub>Cream paper, flat illustration cutouts, color pills, handwriting. Science, education.</sub></td>
 </tr>
 <tr>
-<td><img src="media/gallery/06-cartoon-stage.jpg" alt="Cartoon stage explainer"><br><b>Cartoon stage</b> - explainer<br><sub>One living stage per scene, jointed characters, no captions. Education with characters.</sub></td>
-<td><img src="media/gallery/12-more-combinations.jpg" alt="Style brief with three concept candidates and one recommended pick"><br><b>…and many more</b><br><sub>10 styles × 19 concepts × 9 render families: three candidates, one pick.</sub></td>
+<td><br><b>Cartoon stage</b> - explainer<br><sub>One living stage per scene, jointed characters, no captions. Education with characters.</sub></td>
+<td><br><b>…and many more</b><br><sub>10 styles × 19 concepts × 9 render families: three candidates, one pick.</sub></td>
 </tr>
 </table>
 
@@ -192,31 +190,31 @@ The scanner reports the optional Grok choice required by the conversion guide an
 
 There is no automatic equivalent in this skill for the upstream raster pupil/mouth expression script or standalone HTML player delivery. Use the vector face recipe or approved generated variants. Audio-reactive graphics use supplied beat times or a stated procedural approximation, not an invented automatic beat-analysis tool. These limits do not block the native motion workflow.
 
-The cover is the upstream hero grid and the gallery images come from the upstream docs/gallery folder (MIT). The silent preview was built in Subclip with animated headlines, framed gallery cards and editable Remotion layers. Upstream says gallery brands and data are fictional. No executable source scripts are included. Original copyright and MIT terms are preserved byte for byte in [LICENSE](LICENSE).
+The cover is the upstream hero grid and the gallery images come from the upstream docs/gallery folder (MIT). The silent preview was built in Subclip with animated headlines, framed gallery cards and editable Remotion layers. Upstream says gallery brands and data are fictional. No executable source scripts are included. Original copyright and MIT terms are preserved byte for byte in LICENSE.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/01-grainy-gradient.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/01-grainy-gradient.gif" alt="1. Grainy gradient: arches rise, an orb falls and floats, words blur in, slow push-in. Code scene, no AI model." width="480"></a><br><sub>1. Grainy gradient: arches rise, an orb falls and floats, words blur in, slow push-in. Code scene, no AI model. <a href="examples/01-grainy-gradient.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/01-grainy-gradient.gif" alt="1. Grainy gradient: arches rise, an orb falls and floats, words blur in, slow push-in. Code scene, no AI model." width="480"><br><sub>1. Grainy gradient: arches rise, an orb falls and floats, words blur in, slow push-in. Code scene, no AI model. Play with sound</sub></p>
 
-<p align="center"><a href="examples/02-kinetic-typography.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/02-kinetic-typography.gif" alt="2. Kinetic typography: letters slam in, blocks slide, a counter hits 48, camera pulses on the beat. Code scene, no AI model." width="480"></a><br><sub>2. Kinetic typography: letters slam in, blocks slide, a counter hits 48, camera pulses on the beat. Code scene, no AI model. <a href="examples/02-kinetic-typography.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/02-kinetic-typography.gif" alt="2. Kinetic typography: letters slam in, blocks slide, a counter hits 48, camera pulses on the beat. Code scene, no AI model." width="480"><br><sub>2. Kinetic typography: letters slam in, blocks slide, a counter hits 48, camera pulses on the beat. Code scene, no AI model. Play with sound</sub></p>
 
-<p align="center"><a href="examples/03-flat-vector.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/03-flat-vector.gif" alt="3. Flat vector: a paper plane flies in, the button sends it, it returns. One persistent subject. Code scene, no AI model." width="480"></a><br><sub>3. Flat vector: a paper plane flies in, the button sends it, it returns. One persistent subject. Code scene, no AI model. <a href="examples/03-flat-vector.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/03-flat-vector.gif" alt="3. Flat vector: a paper plane flies in, the button sends it, it returns. One persistent subject. Code scene, no AI model." width="480"><br><sub>3. Flat vector: a paper plane flies in, the button sends it, it returns. One persistent subject. Code scene, no AI model. Play with sound</sub></p>
 
-<p align="center"><a href="examples/04-continuous-action.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/04-continuous-action.gif" alt="4. Continuous action: one unbroken shot, parallax scenery, speed readout and gauge tied to the train. Code scene, no AI model." width="480"></a><br><sub>4. Continuous action: one unbroken shot, parallax scenery, speed readout and gauge tied to the train. Code scene, no AI model. <a href="examples/04-continuous-action.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/04-continuous-action.gif" alt="4. Continuous action: one unbroken shot, parallax scenery, speed readout and gauge tied to the train. Code scene, no AI model." width="480"><br><sub>4. Continuous action: one unbroken shot, parallax scenery, speed readout and gauge tied to the train. Code scene, no AI model. Play with sound</sub></p>
 
-<p align="center"><a href="examples/05-cartoon-collage.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/05-cartoon-collage.gif" alt="5. Cartoon collage: headline and highlight pop in, volcano smoke and embers move. Original still plus code layers, no AI model." width="480"></a><br><sub>5. Cartoon collage: headline and highlight pop in, volcano smoke and embers move. Original still plus code layers, no AI model. <a href="examples/05-cartoon-collage.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/bang-motion/05-cartoon-collage.gif" alt="5. Cartoon collage: headline and highlight pop in, volcano smoke and embers move. Original still plus code layers, no AI model." width="480"><br><sub>5. Cartoon collage: headline and highlight pop in, volcano smoke and embers move. Original still plus code layers, no AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/grainy-gradient.jpg" alt="6. Grainy gradient still: a glowing blue opener with layered shapes and soft grain. Original author." width="720"><br><sub>6. Grainy gradient still: a glowing blue opener with layered shapes and soft grain. Original author.</sub></p>
+<p align="center"><br><sub>6. Grainy gradient still: a glowing blue opener with layered shapes and soft grain. Original author.</sub></p>
 
-<p align="center"><img src="examples/kinetic-typography.jpg" alt="7. Kinetic typography still: oversized words cropped across bright poster blocks. Original author." width="720"><br><sub>7. Kinetic typography still: oversized words cropped across bright poster blocks. Original author.</sub></p>
+<p align="center"><br><sub>7. Kinetic typography still: oversized words cropped across bright poster blocks. Original author.</sub></p>
 
-<p align="center"><img src="examples/flat-vector.jpg" alt="8. Flat vector still: a product promo made with flat shapes and illustrated controls. Original author." width="720"><br><sub>8. Flat vector still: a product promo made with flat shapes and illustrated controls. Original author.</sub></p>
+<p align="center"><br><sub>8. Flat vector still: a product promo made with flat shapes and illustrated controls. Original author.</sub></p>
 
-<p align="center"><img src="examples/continuous-action.jpg" alt="9. Continuous action still: a train explainer that places the speed readout in the scene. Original author." width="720"><br><sub>9. Continuous action still: a train explainer that places the speed readout in the scene. Original author.</sub></p>
+<p align="center"><br><sub>9. Continuous action still: a train explainer that places the speed readout in the scene. Original author.</sub></p>
 
-<p align="center"><img src="examples/cartoon-collage.jpg" alt="10. Cartoon collage still: a volcano explainer with illustrated cutouts on a paper background. Original author." width="720"><br><sub>10. Cartoon collage still: a volcano explainer with illustrated cutouts on a paper background. Original author.</sub></p>
+<p align="center"><br><sub>10. Cartoon collage still: a volcano explainer with illustrated cutouts on a paper background. Original author.</sub></p>
 
 <p align="center"><sub>Stills by bangtutorial, MIT, from github.com/bangtutorial/bang-motion. Clips 1 to 5 are our own deterministic code animations of those compositions, and the hero preview is a reel cut from them, made in Subclip with no image, video or audio model.</sub></p>
 

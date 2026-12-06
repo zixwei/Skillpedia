@@ -1,6 +1,6 @@
 # Render and preview evidence
 
-Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow [video-studio](../../video-studio/SKILL.md) and do not acquire extra approvals from this reference.
+Legacy v2 compatibility reference. Apply this only to an existing v2 composition or an explicitly selected legacy review workflow. Current scene-timeline requests follow video-studio and do not acquire extra approvals from this reference.
 
 Use the contact sheet as an index, not as final visual proof. Open the cover, every QA-named frame, and any doubtful/risky cell at full size. Review the complete current revision; do not mix frames from different authored signatures.
 

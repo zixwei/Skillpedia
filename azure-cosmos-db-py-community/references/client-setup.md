@@ -219,4 +219,4 @@ def reset_connection() -> None:
 
 ## Complete Implementation
 
-See [assets/cosmos_client_template.py](../assets/cosmos_client_template.py) for a application-specific starter implementation.
+See assets/cosmos_client_template.py for a application-specific starter implementation.

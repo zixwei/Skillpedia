@@ -73,4 +73,4 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/scope_classes_and_routes.md`](references/scope_classes_and_routes.md) — scope and exclusions, roles, Annex III/IV, Art 32 routes, support period (6 sources)
 - [`references/essential_requirements_and_evidence.md`](references/essential_requirements_and_evidence.md) — every Annex I/II/VII item with typical evidence, retention periods, standards status (8 sources)
 - [`assets/article14_runbook.md`](assets/article14_runbook.md) — standing set-up and per-event record for the SRP
-- [`assets/inventory.example.csv`](assets/inventory.example.csv), [`assets/events.example.csv`](assets/events.example.csv), [`assets/assessment.example.csv`](assets/assessment.example.csv), [`assets/sbom.example.cdx.json`](assets/sbom.example.cdx.json) — input formats
+- `assets/inventory.example.csv`, `assets/events.example.csv`, `assets/assessment.example.csv`, `assets/sbom.example.cdx.json` — input formats

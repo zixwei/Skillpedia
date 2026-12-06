@@ -21,7 +21,7 @@ Follow these steps every time.
 
 ### 1. Load the manifest and core layer
 
-Read [manifest.yaml](manifest.yaml), then read every file under `always_load`. Do not generate the card from this router alone.
+Read manifest.yaml, then read every file under `always_load`. Do not generate the card from this router alone.
 
 ### 2. Establish the source boundary
 

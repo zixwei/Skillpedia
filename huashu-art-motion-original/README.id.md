@@ -2,7 +2,6 @@
 
 [简体中文](README.md) | [English](README.en.md) | **Bahasa Indonesia**
 
-<img src="assets/showcase/hero.png" alt="Galeri film huashu-art-motion: 35 gaya seni, 9 tata bahasa video penjelasan" width="100%" />
 
 # huashu-art-motion · Animasi Seni
 
@@ -28,13 +27,12 @@ npx skills add alchaincyf/huashu-art-motion
 
 Mengubah diri sendiri menjadi tokoh piksel dan menamatkan satu level penuh. Balok bata, pipa, gerak level, dan transisi dibuat dengan kode; tokohnya dikomposit dari frame hasil generasi gambar. Cuplikan di bawah diambil langsung dari film jadi berdurasi 65 detik.
 
-<img src="assets/showcase/mario-claude.gif" alt="Huashu menyundul bata dan memicu pilihan langganan, kursor berpindah dari OpenAI ke Claude, lalu ia membesar setelah mendapat item bintang" width="100%" />
 
 Bahkan untuk makan jamur pun harus pilih langganan dulu: OpenAI atau Claude? Setelah memilih Claude, item bintang jatuh dan Huashu membesar.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/mario-combo.gif" alt="Huashu menginjak musuh piksel, menendang musuh yang mengerut jadi bola hingga menabrak tokoh di depan, lalu menyundul hancur sebuah bata" width="100%" /><br/>Injak lalu tendang beruntun · Sam dan Dario versi piksel tampil sebagai musuh</td>
-<td width="50%"><img src="assets/showcase/mario-pipe.gif" alt="Huashu masuk ke pipa, kamera menembus terowongan hijau menuju ruang koin, lalu kembali ke permukaan dengan whip pan garis pindai" width="100%" /><br/>Masuk pipa · ruang koin dan whip pan garis pindai</td>
+<td width="50%"><br/>Injak lalu tendang beruntun · Sam dan Dario versi piksel tampil sebagai musuh</td>
+<td width="50%"><br/>Masuk pipa · ruang koin dan whip pan garis pindai</td>
 </tr></table>
 
 Bagian ini memperlihatkan hasil akhir; GIF tanpa suara dan berulang terus. [Titik waktu klip dan parameter ekspor](assets/showcase/mario-clips.md).
@@ -43,13 +41,12 @@ Bagian ini memperlihatkan hasil akhir; GIF tanpa suara dan berulang terus. [Titi
 
 Clawd, maskot piksel Claude Code, melompat keluar dari terminal di komputer satpam, berpatroli malam dengan senter di Metropolitan Museum of Art New York, lalu menyeberangi Central Park ke Museum Sejarah Alam, dan kembali sebelum fajar untuk menyamar sebagai pajangan. 98 detik, 16 adegan, tanpa narasi, musiknya pun disintesis dengan kode.
 
-<img src="assets/showcase/clawd-vangogh.gif" alt="Clawd melompat ke dalam lukisan Van Gogh Wheat Field with Cypresses, digambar ulang dengan sapuan impasto, dan berlari di tengah ombak gandum" width="100%" />
 
 Melompat ke dalam *Wheat Field with Cypresses* karya Van Gogh: arah sapuan kuas diambil dari structure tensor karya aslinya, dan Clawd digambar ulang dengan gaya impasto.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/clawd-trex.gif" alt="Kerangka T-Rex menerkam ke sana kemari mengejar bercak cahaya senter seperti kucing mengejar titik laser" width="100%" /><br/>Kerangka T-Rex · mengejar bercak cahaya senter</td>
-<td width="50%"><img src="assets/showcase/clawd-dawn.gif" alt="Fajar tiba, Clawd menyamar sebagai pajangan di dalam bingkai, tangan satpam meletakkan kopi, Clawd berkedip sekali" width="100%" /><br/>Fajar · menyamar jadi pajangan dan berkedip sekali</td>
+<td width="50%"><br/>Kerangka T-Rex · mengejar bercak cahaya senter</td>
+<td width="50%"><br/>Fajar · menyamar jadi pajangan dan berkedip sekali</td>
 </tr></table>
 
 Bagian gelap berupa pemandangan malam gaya arang, warna hanya muncul di tempat yang tersorot senter. Lima lukisan yang dimasuki (Van Gogh, Seurat, Vermeer, Rembrandt, Lenz) semuanya karya asli open access CC0 dari The Met, digambar ulang dengan kode mengikuti teknik tiap pelukisnya. Film lengkap ada di [Releases](https://github.com/alchaincyf/huashu-art-motion/releases/latest); [titik waktu klip dan keterangan](assets/showcase/clawd-clips.md).
@@ -58,18 +55,16 @@ Bagian gelap berupa pemandangan malam gaya arang, warna hanya muncul di tempat y
 
 Di dalam lukisan, semuanya benar-benar bergerak. Tiga bagian berikut berasal dari satu film pendek tembus-lukisan yang sama; adegan digambar dengan kode, tokoh dikomposit dari frame hasil generasi.
 
-<img src="assets/showcase/monet.gif" alt="Jembatan Jepang karya Monet: melempar batu pipih, riak menyebar di permukaan air" width="100%" />
 
 Satu lemparan batu pipih di Jembatan Jepang.
 
 <table><tr>
-<td width="50%"><img src="assets/showcase/egypt.gif" alt="Mesir Kuno: berinteraksi dengan kumbang scarab" width="100%" /><br/>Mesir Kuno · kumbang scarab</td>
-<td width="50%"><img src="assets/showcase/pixel.gif" alt="8-bit: menyundul balok mengeluarkan koin" width="100%" /><br/>8-bit · menyundul keluar koin</td>
+<td width="50%"><br/>Mesir Kuno · kumbang scarab</td>
+<td width="50%"><br/>8-bit · menyundul keluar koin</td>
 </tr></table>
 
 ## Hasilnya
 
-<img src="assets/全风格总览.jpg" alt="Ikhtisar cuplikan nyata 35 gaya seni" width="100%" />
 
 Satu frame dari masing-masing 35 cuplikan: gadis yang sama, kucing oranye-putih yang sama, meja yang sama, dari gua tahun 40000 SM hingga 2026. Setiap segmen bergerak: langit berbintang Van Gogh berputar, warna mosaik mengalir di atas batu-batunya, dan sapuan tinta membawa gambar ke zaman berikutnya.
 
@@ -79,16 +74,15 @@ Perhatian: 35 kotak ini memakai komposisi yang sama. Itu mekanisme film kilat se
 
 Film gulungan panjang: seorang tokoh berjalan dari kiri ke kanan, dan begitu melewati batas, dunia dan gaya lukisnya ikut berganti (gambar di bawah adalah 3 segmen contoh yang disertakan di repo: lukisan dinding Mesir → *Japanese Footbridge* Monet → piksel 8-bit):
 
-<img src="assets/长卷穿越_总览.jpg" alt="Contoh film gulungan panjang: lukisan dinding Mesir, Jembatan Jepang Monet, piksel 8-bit" width="100%" />
 
 Masing-masing dari 8 tata bahasa video penjelasan punya satu film contoh yang bisa dijalankan (gambar di bawah mengambil satu frame per shot). Ada juga tata bahasa ke-9, "sains keuangan populer ala presenter", yang menyediakan kartu tata bahasa dan snapshot kode film utuh yang memerlukan karakter milik sendiri. Papan tulis cocok untuk menggambar hubungan mengikuti narasi; Vox cocok untuk kolase grafik dan informasi:
 
 | | |
 |---|---|
-| <img src="assets/动画语法/y1_kurzgesagt_总览.jpg" alt="Gaya Kurzgesagt" /> Kurzgesagt: datar tanpa kontur, perjalanan lintas skala | <img src="assets/动画语法/y2_vox_总览.jpg" alt="Gaya Vox" /> Vox: kliping koran, garis merah, stabilo |
-| <img src="assets/动画语法/y3_whiteboard_总览.jpg" alt="Gaya papan tulis" /> Papan tulis: ujung pena menyingkap sketsa garis | <img src="assets/动画语法/t1_3b1b_总览.jpg" alt="Gaya 3Blue1Brown" /> 3Blue1Brown: satu objek berubah bentuk menjadi objek berikutnya |
-| <img src="assets/动画语法/y4_storytime_总览.jpg" alt="Gaya storytime" /> Storytime: close-up reaksi, jeda untuk punchline | <img src="assets/动画语法/y5_kinetic_type_总览.jpg" alt="Teks kinetik" /> Teks kinetik: kata utama menghantam masuk |
-| <img src="assets/动画语法/t2_keynote_ui_总览.jpg" alt="Gaya peluncuran produk" /> Peluncuran produk: latar bercak cahaya, kartu kaca buram, angka besar | <img src="assets/动画语法/t3_finance_chart_总览.jpg" alt="Grafik keuangan" /> Grafik keuangan: sumbu dulu, data kemudian, hanya satu hal yang diberi label |
+|  Kurzgesagt: datar tanpa kontur, perjalanan lintas skala |  Vox: kliping koran, garis merah, stabilo |
+|  Papan tulis: ujung pena menyingkap sketsa garis |  3Blue1Brown: satu objek berubah bentuk menjadi objek berikutnya |
+|  Storytime: close-up reaksi, jeda untuk punchline |  Teks kinetik: kata utama menghantam masuk |
+|  Peluncuran produk: latar bercak cahaya, kartu kaca buram, angka besar |  Grafik keuangan: sumbu dulu, data kemudian, hanya satu hal yang diberi label |
 
 ---
 

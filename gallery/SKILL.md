@@ -25,7 +25,7 @@ One Agent writes a document at a time; the user's browser edits merge with yours
 
 1. **Read the rules:** `gallery preferences list`, then the enabled files that bear on this document.
 2. **Create it, send the address.** `gallery new <slug> "<title>" "<description>"` (a lowercase kebab-case slug), or `gallery import <file> [<slug> ["<title>"]]` for a file to turn into the document (Markdown, HTML, Word, PDF, …). It starts the server and ends with a `交给用户（…）：` line: send that address to the user now, in a message of its own, so that they can open the document while you work. Follow its `下一步：`; place the document in the tree as [Organizing documents](#organizing-documents) says.
-3. **Write `doc.html`.** Read [references/writing-html.md](references/writing-html.md), whole, for a new document. For one block's markup, search [references/example-report.html](references/example-report.html) for its class (it shows every block once; do not read it through). Before a chart or a diagram, read [references/charts-and-figures.md](references/charts-and-figures.md).
+3. **Write `doc.html`.** Read [references/writing-html.md](references/writing-html.md), whole, for a new document. For one block's markup, search references/example-report.html for its class (it shows every block once; do not read it through). Before a chart or a diagram, read [references/charts-and-figures.md](references/charts-and-figures.md).
    - Raw inputs that travel with the document go in `<slug>/materials/`.
    - Records the reader keeps changing (tasks by status, a pipeline) seen as a table, board, calendar or chart are a 多维表格, `div.doc-database` ([references/databases.md](references/databases.md)). A count or sum of a table's column kept in step is `gallery/metric`: a table with `data-doc-chart-source="<key>"`, then the instance with `data-doc-from="<key>"` (`gallery block add metric` first; `gallery block show metric` prints how). Any other chart is one of yours (above).
 4. **Export and check.** First, do the review 写作偏好 asks for, if it asks for one. `gallery qa <slug>` exports first whenever `doc.html` changed (the kit's markup and every block's `data-block-id` written into the page, the checks, the deliverable `<workspace>/exports/<slug>.html`), then looks at the export in Chrome or Edge. `gallery check <slug>` runs the checks alone; `gallery export <slug> --format pdf|markdown` writes the other formats (`gallery help export`).
@@ -85,4 +85,4 @@ A line that asks something of you starts with a fixed word, in Chinese whatever 
 
 ## References
 
-A clickable UI proposal or standalone prototype: [references/previews.md](references/previews.md). Exact API types: `sdk/*.d.ts`, from [`sdk/index.d.ts`](sdk/index.d.ts).
+A clickable UI proposal or standalone prototype: [references/previews.md](references/previews.md). Exact API types: `sdk/*.d.ts`, from `sdk/index.d.ts`.

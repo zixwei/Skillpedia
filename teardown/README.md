@@ -4,11 +4,9 @@ A Claude Code skill that turns any machine into a 3D simulator you can take apar
 
 Ask how something works. Claude builds it as one offline HTML page: the machine runs in the middle, every panel around it reads the real numbers, a button opens the part doing the work, and when nobody touches it the page tours itself.
 
-![Mellis HB-7 robotic bee simulator](docs/bee.gif)
 
 | Telson SC-8 robotic scorpion | Pelagos OC-8 robotic octopus |
 |---|---|
-| ![Telson SC-8 robotic scorpion](docs/scorpion.gif) | ![Pelagos OC-8 robotic octopus](docs/octopus.gif) |
 
 ## Install
 

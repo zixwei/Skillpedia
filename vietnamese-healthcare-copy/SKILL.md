@@ -156,5 +156,5 @@ python skills/vietnamese-healthcare-copy/scripts/validate_copy.py emr.md --docty
 - [references/pharma-and-tpcn-compliance.md](references/pharma-and-tpcn-compliance.md) — Statutory compliance for health supplements (TPCN), SmPC/PIL package inserts, and medical device tiers.
 - [references/patient-communication.md](references/patient-communication.md) — Patient-centered communication, SPIKES protocol for breaking bad news, procedure preparation, and PDPD privacy.
 - [references/qa-checklist.md](references/qa-checklist.md) — 15-point pre-publish quality gate for clinicians, marketers, and legal counsel.
-- [assets/huong-dan-xuat-vien.md.template](assets/huong-dan-xuat-vien.md.template) — Fully compliant discharge summary template.
-- [assets/thong-tin-tpcn.md.template](assets/thong-tin-tpcn.md.template) — Fully compliant health supplement (TPCN) disclosure template.
+- assets/huong-dan-xuat-vien.md.template — Fully compliant discharge summary template.
+- assets/thong-tin-tpcn.md.template — Fully compliant health supplement (TPCN) disclosure template.

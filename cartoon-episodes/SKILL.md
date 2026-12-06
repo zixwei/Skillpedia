@@ -76,7 +76,7 @@ Open the same project and the bible. Do not redefine anything. Describe the next
 
 ## Reference output
 
-A finished test of this method: [Juniper's greenhouse scene](examples/juniper-blooms-reference.mp4), one wilted seedling, a watering and a bloom, with Juniper's voice and captions. The stills (cast sheet and set) are [Juniper](examples/juniper-cast-sheet.jpg) and the [greenhouse](examples/greenhouse-set.jpg). The video came from one Seedance 2 720p shot started from a reviewed still.
+A finished test of this method: Juniper's greenhouse scene, one wilted seedling, a watering and a bloom, with Juniper's voice and captions. The stills (cast sheet and set) are Juniper and the greenhouse. The video came from one Seedance 2 720p shot started from a reviewed still.
 
 ---
 

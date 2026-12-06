@@ -1,6 +1,6 @@
 # Dense pool ledger helper
 
-[screen_pool_budget.py](../scripts/screen_pool_budget.py) is a standard-library,
+screen_pool_budget.py is a standard-library,
 offline adaptation of selected
 [default pool](https://github.com/vllm-project/vllm-metal/blob/e7df7a6ff215f99c7842552d230fdbc709835934/vllm_metal/v1/kv_offload/config.py#L58-L79)
 and [cap/floor](https://github.com/vllm-project/vllm-metal/blob/e7df7a6ff215f99c7842552d230fdbc709835934/vllm_metal/v1/cache_policy.py#L1303-L1382)

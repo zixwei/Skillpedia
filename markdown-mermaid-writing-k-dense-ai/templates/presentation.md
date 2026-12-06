@@ -289,7 +289,8 @@ flowchart LR
 
 _All footnote references from the presentation are collected here:_
 
-[^1]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^1]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
 ### Further reading
 

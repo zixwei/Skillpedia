@@ -400,7 +400,7 @@ Nonconforming Product Identified
 
 | Tool | Purpose | Usage |
 |------|---------|-------|
-| [qms_audit_checklist.py](scripts/qms_audit_checklist.py) | Generate audit checklists by clause or process | `python qms_audit_checklist.py --help` |
+| qms_audit_checklist.py | Generate audit checklists by clause or process | `python qms_audit_checklist.py --help` |
 
 **Audit Checklist Generator Features:**
 - Generate clause-specific checklists (e.g., `--clause 7.3`)
@@ -433,8 +433,8 @@ Nonconforming Product Identified
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qmr](../quality-manager-qmr/) | Management review, quality policy |
-| [capa-officer](../capa-officer/) | CAPA system management |
-| [qms-audit-expert](../qms-audit-expert/) | Advanced audit techniques |
-| [quality-documentation-manager](../quality-documentation-manager/) | DHF, DMR, DHR management |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 integration |
+| quality-manager-qmr | Management review, quality policy |
+| capa-officer | CAPA system management |
+| qms-audit-expert | Advanced audit techniques |
+| quality-documentation-manager | DHF, DMR, DHR management |
+| risk-management-specialist | ISO 14971 integration |

@@ -4,7 +4,7 @@
 
 ## Adding text to a slide
 
-Canonical recipe: load font → `await` → mutate → return affected IDs. Inter is preloaded; for any other family the same `loadFontAsync` step is required or you'll hit `Cannot write to node with unloaded font "<family> <style>"`. See [figma-use → gotchas.md → Canonical text-edit recipe](../../figma-use/references/gotchas.md#canonical-text-edit-recipe-font-load--await--mutate--return-ids).
+Canonical recipe: load font → `await` → mutate → return affected IDs. Inter is preloaded; for any other family the same `loadFontAsync` step is required or you'll hit `Cannot write to node with unloaded font "<family> <style>"`. See figma-use → gotchas.md → Canonical text-edit recipe.
 
 ```js
 const slide = figma.getNodeById("SLIDE_ID");
@@ -73,7 +73,7 @@ return { createdNodeIds: [rect.id] };
 
 **`upload_assets` is the ONLY supported way to put images on slides.** Call `upload_assets` with the Slides `fileKey`; the tool returns single-use upload URLs that you POST raw image bytes to, and each image is committed and placed automatically. Pass `nodeIds` (with one entry per upload) to attach uploads to existing slide nodes as fills (e.g. rectangles already on the slide); omit `nodeIds` to drop the images onto slides as new layers.
 
-For the full request/response shape, see [figma-use → api-reference.md → Images](../../figma-use/references/api-reference.md#images).
+For the full request/response shape, see figma-use → api-reference.md → Images.
 
 ## Using auto-layout within slides
 

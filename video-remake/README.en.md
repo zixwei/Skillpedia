@@ -79,7 +79,7 @@ In Claude Code, say:
 
 It first asks what you want to generate the video with and gives you a beat mapping table, then stops to show you the result at three points: character sheets, keyframes, and the final video. Each project has a `board.html` page (a node graph: source frames → keyframes → depth map → video segments → final video) where you can leave notes on individual nodes and export them back to Claude, so only those parts are redone.
 
-You can also run it by hand without Claude Code: the commands are in [SKILL.md](SKILL.md), and config templates are in [examples/minimal/](examples/minimal/).
+You can also run it by hand without Claude Code: the commands are in [SKILL.md](SKILL.md), and config templates are in examples/minimal/.
 
 ## Directory layout
 | Path | Contents |
@@ -98,4 +98,4 @@ python3 -m pytest tests
 ```
 
 ## License
-Code and docs are under [MIT](LICENSE). Third-party components are listed in [NOTICE.md](NOTICE.md).
+Code and docs are under MIT. Third-party components are listed in [NOTICE.md](NOTICE.md).

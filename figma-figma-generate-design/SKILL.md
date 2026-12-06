@@ -260,7 +260,7 @@ If initial searches return empty, try shorter fragments or different naming conv
 
 Use `figma.variables.getVariableByIdAsync(id)` for a variable already available by ID. If you need to import a library variable, pass the verified key to `figma.variables.importVariableByKeyAsync(key)`.
 
-See [variable-patterns.md](../figma-use/references/variable-patterns.md) for binding patterns.
+See [variable-patterns.md](../figma-figma-use/references/variable-patterns.md) for binding patterns.
 
 #### 2c: Discover styles (text styles, effect styles)
 
@@ -268,11 +268,11 @@ Use `textStyles` and `effectStyles` from the 2a-iii inventory and resolve requir
 
 Use the destination ID for a style already available by ID. If you need to import a library style, pass the verified key to `figma.importStyleByKeyAsync(verifiedKey)`. Apply the style ID through `textStyleId` or `effectStyleId`.
 
-See [text-style-patterns.md](../figma-use/references/text-style-patterns.md) and [effect-style-patterns.md](../figma-use/references/effect-style-patterns.md) for details.
+See [text-style-patterns.md](../figma-figma-use/references/text-style-patterns.md) and [effect-style-patterns.md](../figma-figma-use/references/effect-style-patterns.md) for details.
 
 ### Step 3: Create the Wrapper Frame First With Placeholders
 
-**MUST use $fig** Use `$fig` for all node creation. Start with the `$fig` quick reference in [figma-use](../figma-use/SKILL.md); open [fig-builder.md](../figma-use/references/fig-builder.md) only for APIs it does not list.
+**MUST use $fig** Use `$fig` for all node creation. Start with the `$fig` quick reference in [figma-use](../figma-use/SKILL.md); open [fig-builder.md](../figma-figma-use/references/fig-builder.md) only for APIs it does not list.
 
 **Use as few `use_figma` calls as safely possible.** When the view fits in one retry-safe script, create the wrapper and build its sections in that same call. Use placeholders only for sections that must be built in a later call. New nodes with `placeholder: true` show up in the tool call result after plan changes are auto-flushed, e.g. `{ created: { '0:3': 'My Screen', '0:4': 'Header Placeholder' }}`
 
@@ -406,7 +406,7 @@ const chevron = $fig.svg(
 // or append onto an existing plan node — e.g. row.svg('<svg .../>', { name: 'icon/chevron-right' })
 ```
 
-**Codebase SVGs usually use `currentColor`** (e.g. `stroke="currentColor"` / `fill="currentColor"`), which `createNodeFromSvg` imports as **black** — it does not inherit the parent's color. Set the intended color after import: substitute the literal color into the SVG string before importing, or bind the imported vector fills/strokes to a design-system color variable with `setBoundVariableForPaint` (same as any paint). To turn an imported SVG into a reusable icon component (for INSTANCE_SWAP), see [figma-generate-library → Creating Icon Components](../figma-generate-library/references/component-creation.md) and the [INSTANCE_SWAP pattern](../figma-use/references/component-patterns.md#instance_swap-avoiding-variant-explosion).
+**Codebase SVGs usually use `currentColor`** (e.g. `stroke="currentColor"` / `fill="currentColor"`), which `createNodeFromSvg` imports as **black** — it does not inherit the parent's color. Set the intended color after import: substitute the literal color into the SVG string before importing, or bind the imported vector fills/strokes to a design-system color variable with `setBoundVariableForPaint` (same as any paint). To turn an imported SVG into a reusable icon component (for INSTANCE_SWAP), see [figma-generate-library → Creating Icon Components](../figma-figma-generate-library/references/component-creation.md) and the [INSTANCE_SWAP pattern](../figma-use/references/component-patterns.md#instance_swap-avoiding-variant-explosion).
 
 ### Step 5: Validate the Full View and Transfer Images
 
@@ -494,14 +494,14 @@ return { success: true, mutatedNodeIds: [existingButton.id] };
 For detailed API patterns and gotchas, load these from the [figma-use](../figma-use/SKILL.md) references as needed:
 
 - [component-patterns.md](../figma-use/references/component-patterns.md) — importing by key, finding variants, setProperties, text overrides, working with instances
-- [variable-patterns.md](../figma-use/references/variable-patterns.md) — creating/binding variables, importing library variables, scopes, aliasing, discovering existing variables
-- [text-style-patterns.md](../figma-use/references/text-style-patterns.md) — creating/applying text styles, importing library text styles, type ramps
-- [effect-style-patterns.md](../figma-use/references/effect-style-patterns.md) — creating/applying effect styles (shadows), importing library effect styles
+- [variable-patterns.md](../figma-figma-use/references/variable-patterns.md) — creating/binding variables, importing library variables, scopes, aliasing, discovering existing variables
+- [text-style-patterns.md](../figma-figma-use/references/text-style-patterns.md) — creating/applying text styles, importing library text styles, type ramps
+- [effect-style-patterns.md](../figma-figma-use/references/effect-style-patterns.md) — creating/applying effect styles (shadows), importing library effect styles
 - [gotchas.md](../figma-use/references/gotchas.md) — layout pitfalls (HUG/FILL interactions, counterAxisAlignItems, sizing order), paint/color issues, page context resets
 
 ## Error Recovery
 
-Follow [figma-use error recovery](../figma-use/references/validation-and-recovery.md#error-recovery-after-failed-use_figma):
+Follow [figma-use error recovery](../figma-figma-use/references/validation-and-recovery.md#error-recovery-after-failed-use_figma):
 
 - If `safeToRetryWithoutCanvasRead` is `true`, fix the error and retry.
 - If `false`, read the canvas, determine what changed, then make changes.

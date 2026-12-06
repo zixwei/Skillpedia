@@ -20,7 +20,7 @@ Run the bundled zero-dependency ELF scanner first (parses `PT_DYNAMIC` even if s
 ```bash
 python skills/so-jni-triage/scripts/elf_so_triage.py libtarget.so --json
 ```
-- **Bundled Helpers**: [elf_so_triage.py](./scripts/elf_so_triage.py) · [frida17_jni_and_init_tracer.js](./scripts/frida17_jni_and_init_tracer.js)
+- **Bundled Helpers**: elf_so_triage.py · frida17_jni_and_init_tracer.js
 
 Before decompiling anything, inspect ELF metadata (`elf_so_triage.py`, `readelf -d`, `rabin2 -I`, or IDA Segments):
 

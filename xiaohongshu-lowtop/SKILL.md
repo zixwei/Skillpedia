@@ -250,7 +250,7 @@ A：生成一个完整的小红书风格页面，每条笔记都有独立卡片�
 
 ## 8. 资源索引
 
-- 核心脚本：[scripts/fetch_explosive_articles.py](scripts/fetch_explosive_articles.py) — 数据获取（原生 socket+SSL，三级 API Key 鉴权）、分析和 md 输出
-- HTML生成：[scripts/generate_html_on_demand.py](scripts/generate_html_on_demand.py) — 用户回复「2」后调用，支持 `--from-cache` 节能模式（0次API请求）和 `--rank_date` 回退模式
-- 页面模版：[assets/preview-template.html](assets/preview-template.html) — HTML文件包排版模版
+- 核心脚本：scripts/fetch_explosive_articles.py — 数据获取（原生 socket+SSL，三级 API Key 鉴权）、分析和 md 输出
+- HTML生成：scripts/generate_html_on_demand.py — 用户回复「2」后调用，支持 `--from-cache` 节能模式（0次API请求）和 `--rank_date` 回退模式
+- 页面模版：assets/preview-template.html — HTML文件包排版模版
 - 接口规范：[references/api-spec.md](references/api-spec.md) — 数据接口说明及 API Key 认证方式

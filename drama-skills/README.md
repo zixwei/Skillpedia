@@ -91,7 +91,7 @@ done
 
 </details>
 
-也可在 [ClawHub](https://clawhub.ai/) 中查找安装（清单见 [`.clawhub/publish.json`](.clawhub/publish.json)）。技能本身统一使用宿主中立的技能名（如 `short-drama`、`short-drama-write`），调用前缀随运行环境而变：Claude Code 用 `/short-drama`，Codex 用 `$short-drama`，其他支持 Agent Skill 规范的环境直接用技能名或自然语言描述任务；下文示例统一以 `$` 为例，按所用宿主替换或省略前缀即可。
+也可在 [ClawHub](https://clawhub.ai/) 中查找安装（清单见 `.clawhub/publish.json`）。技能本身统一使用宿主中立的技能名（如 `short-drama`、`short-drama-write`），调用前缀随运行环境而变：Claude Code 用 `/short-drama`，Codex 用 `$short-drama`，其他支持 Agent Skill 规范的环境直接用技能名或自然语言描述任务；下文示例统一以 `$` 为例，按所用宿主替换或省略前缀即可。
 
 > 版本变更见 [CHANGELOG.md](CHANGELOG.md) 与 [Releases](https://github.com/zenstory-ai/drama-skills/releases)；旧项目升级见[「升级到新版本后要做什么」](#升级到新版本后要做什么)。
 
@@ -146,7 +146,7 @@ done
 
 ### 一集写出来是什么样
 
-公开样例 [《让你管账号》EP001](examples/creator-first/EP001/) 中，同一个镜头在四份文档里各管一层。剧本只写戏剧动作与对白：
+公开样例 《让你管账号》EP001 中，同一个镜头在四份文档里各管一层。剧本只写戏剧动作与对白：
 
 ```markdown
 [OS] 其他军团的人：火箭军？四个号，加起来四个粉吧。
@@ -255,7 +255,6 @@ flowchart LR
 /short-drama dashboard
 ```
 
-<img src="docs/assets/dashboard-zh.png" alt="短剧创作台的分镜视图：阶段栏、对照节奏目标的四个指标、按时长与景别着色的节奏条和镜头卡" width="680">
 
 原生支持 macOS、Linux、WSL 与 Windows。创作台默认在后台独立运行（`--detach`），会话期间链接持续有效；可用 `--status` 查看当前地址，`--stop` 关闭服务。服务仅监听本机，项目内容不上传。
 

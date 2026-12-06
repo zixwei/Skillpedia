@@ -2,7 +2,7 @@
 
 作品本身是主角，强调排版、白盒展示与作品数量对应的网格。
 
-整组对比图：[assets/sheets/portfolio-creative.jpg](../../assets/sheets/portfolio-creative.jpg)——本组 10 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/portfolio-creative.jpg——本组 10 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -38,7 +38,7 @@
 - English: A layout approach that breaks traditional symmetric grids, creating dynamic and engaging page structures through irregular column widths, overlapping elements, and visual tension. Ideal for creative portfolios, art exhibitions, and brand showcases.
 - 关键词：非对称、网格、不规则、动态、张力、重叠、创意
 - 可搭配：`editorial`、`neo-brutalist`、`geometric-bold`、`swiss-style`
-- 素材：[规格](../styles/asymmetric-grid.md)｜[CSS 变量](../registry/asymmetric-grid.json)｜[封面](../../assets/covers/asymmetric-grid.svg)
+- 素材：[规格](../styles/asymmetric-grid.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/asymmetric-grid
 
 ## `horizontal-gallery` 横滚画廊 / Horizontal Gallery
@@ -49,7 +49,7 @@
 - 摘要：白盒美术馆式的横向滚动作品集布局，无边框大图沿水平展线依次排开，留白即展墙，编号与极细图注还原策展语言，观看是一场步行。
 - English: A white-cube, curator-style portfolio layout. Borderless large images line up along a horizontal snap-scroll rail; whitespace acts as the gallery wall, numbered hairline captions echo museum labels, and viewing becomes a walk.
 - 关键词：横滚、画廊、策展、白盒、作品集、留白
-- 素材：[规格](../styles/horizontal-gallery.md)｜[CSS 变量](../registry/horizontal-gallery.json)｜[封面](../../assets/covers/horizontal-gallery.svg)
+- 素材：[规格](../styles/horizontal-gallery.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/horizontal-gallery
 
 ## `studio-bold` 创意工作室风 / Creative Studio
@@ -60,7 +60,7 @@
 - 摘要：自信大胆的设计工作室风格：超大字重排版自成声明，珊瑚色醒目强调，项目卡片配合丰富的悬停效果。适合设计工作室、创意机构和自由职业者的作品集及官网。
 - English: A bold, confident portfolio style for design studios, agencies, and freelancers. Oversized typography, bold color blocking, rich hover states, client logo walls, and team grids — professional but never corporate, with personality built in.
 - 关键词：工作室、创意、作品集、代理、品牌、项目展示、大胆、现代
-- 素材：[规格](../styles/studio-bold.md)｜[CSS 变量](../registry/studio-bold.json)｜[封面](../../assets/covers/studio-bold.svg)
+- 素材：[规格](../styles/studio-bold.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/studio-bold
 
 ## `gallery-dark` 暗色画廊风 / Dark Gallery
@@ -71,7 +71,7 @@
 - 摘要：暗调画廊感的设计风格：近黑底色让影像成为绝对主角，full-bleed 大图铺满视口，暖琥珀色细节点缀元信息。适合摄影师、电影人、视觉艺术家的个人作品集。
 - English: A dark photography gallery portfolio: near-black canvases let full-bleed images command absolute attention; warm amber accents highlight metadata and captions while ultra-light typography retreats into the background. For photographers, filmmakers, and visual artists whose work speaks louder than chrome.
 - 关键词：摄影、画廊、暗色、作品集、全出血、大图、极简、视觉艺术家
-- 素材：[规格](../styles/gallery-dark.md)｜[CSS 变量](../registry/gallery-dark.json)｜[封面](../../assets/covers/gallery-dark.svg)
+- 素材：[规格](../styles/gallery-dark.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/gallery-dark
 
 ## `masonry-flow` 瀑布流布局 / Masonry Flow
@@ -83,7 +83,7 @@
 - English: Pinterest-style masonry layout with variable-height cards, achieved through CSS columns or masonry grid for a naturally flowing visual effect. Ideal for image galleries, portfolios, and social media.
 - 关键词：瀑布流、Pinterest、不等高、图片墙、作品集、gallery
 - 可搭配：`glassmorphism`、`minimalist-flat`、`soft-ui`、`natural-organic`、`editorial`
-- 素材：[规格](../styles/masonry-flow.md)｜[CSS 变量](../registry/masonry-flow.json)｜[封面](../../assets/covers/masonry-flow.svg)
+- 素材：[规格](../styles/masonry-flow.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/masonry-flow
 
 ## `geometric-bold` 几何大胆风 / Geometric Bold
@@ -94,7 +94,7 @@
 - 摘要：大胆的几何图形设计，强烈的形状对比、鲜明的色块、动态的构图。适合艺术展览、设计机构、创意品牌。
 - English: Bold geometric design with strong shape contrasts, vivid color blocks, and dynamic compositions. Ideal for art exhibitions, design agencies, and creative brands.
 - 关键词：几何、大胆、色块、艺术、创意、设计、先锋
-- 素材：[规格](../styles/geometric-bold.md)｜[CSS 变量](../registry/geometric-bold.json)｜[封面](../../assets/covers/geometric-bold.svg)
+- 素材：[规格](../styles/geometric-bold.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/geometric-bold
 
 ## `op-art` 欧普艺术 / Op Art
@@ -105,7 +105,7 @@
 - 摘要：光学艺术运动风格，利用几何图案制造视觉幻象和运动感。黑白对比为核心，辅以振动色彩对。
 - English: Op Art movement style that uses geometric patterns to create optical illusions and a sense of motion. Black-and-white contrast at its core, supplemented by vibrating color pairs.
 - 关键词：光学、幻觉、视觉、运动感、几何、黑白、振动
-- 素材：[规格](../styles/op-art.md)｜[CSS 变量](../registry/op-art.json)｜[封面](../../assets/covers/op-art.svg)
+- 素材：[规格](../styles/op-art.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/op-art
 
 ## `generative-art` 生成艺术 / Generative Art
@@ -116,7 +116,7 @@
 - 摘要：算法驱动的程序化视觉美学，以数学函数、噪声纹理和参数化图形创造独特动态界面。适合创意编程、数据可视化、艺术项目。
 - English: Algorithm-driven procedural visual aesthetics using mathematical functions, noise textures, and parametric graphics to create unique dynamic interfaces. Ideal for creative coding, data visualization, and art projects.
 - 关键词：generative、algorithmic、procedural、noise、particles、fractal、code art、creative coding、生成艺术、算法、程序化
-- 素材：[规格](../styles/generative-art.md)｜[CSS 变量](../registry/generative-art.json)｜[封面](../../assets/covers/generative-art.svg)
+- 素材：[规格](../styles/generative-art.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/generative-art
 
 ## `blueprint` 工程蓝图 / Blueprint
@@ -126,7 +126,7 @@
 - 摘要：工程蓝图与技术图纸风格，蓝底白线、网格坐标、标注线和尺寸标记。适合建筑、工程、科技和教育领域。
 - English: Engineering blueprint and technical drawing style with white lines on blue, grid coordinates, annotation lines, and dimension markers. Ideal for architecture, engineering, tech, and education.
 - 关键词：蓝图、工程、技术、图纸、网格、标注、坐标
-- 素材：[规格](../styles/blueprint.md)｜[CSS 变量](../registry/blueprint.json)｜[封面](../../assets/covers/blueprint.svg)
+- 素材：[规格](../styles/blueprint.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/blueprint
 
 ## `swiss-poster` 瑞士海报风 / Swiss Poster
@@ -137,5 +137,5 @@
 - 摘要：大胆排版、网格对齐、原色色块和实验性布局。源于瑞士国际主义海报设计传统，以超大字体和强烈的视觉层次构建信息传达。
 - English: Bold typography, grid alignment, primary color blocks, and experimental layouts. Rooted in the Swiss International Style poster design tradition, building information delivery through oversized type and strong visual hierarchy. Differs from swiss-style by focusing more on poster-level experimental large-scale typography.
 - 关键词：海报、大字体、网格、实验排版、国际主义、平面设计
-- 素材：[规格](../styles/swiss-poster.md)｜[CSS 变量](../registry/swiss-poster.json)｜[封面](../../assets/covers/swiss-poster.svg)
+- 素材：[规格](../styles/swiss-poster.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/swiss-poster

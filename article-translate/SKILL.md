@@ -28,7 +28,7 @@ node ${CLAUDE_SKILL_DIR}/scripts/translate.mjs stats <目录>/article.md
 读 `references/translate-guide.md`，然后写 `<目录>/article.zh.md`：
 - **front matter**：复制原文的全部字段；`title` 换成中文标题；加 `lang: "zh"`、`translated_from: "article.md"`、`source_title: "<原标题>"`。
 - **正文**：逐块翻译，块的种类和顺序不变——原文一段就是译文一段，一个列表项就是一个列表项，表格行列不变，`# 标题` 那行换成中文标题。
-- **原样保留**：代码块、图片 `![…](地址)`、链接地址、人名和品牌名的原文写法（可以首次出现时括注中文）。
+- **原样保留**：代码块、图片 、链接地址、人名和品牌名的原文写法（可以首次出现时括注中文）。
 - 原文里粗体、斜体在哪，译文对应的词也加上。
 - 长文分几次写完没关系（先写前半，再用编辑追加），但不能为了省事概括。
 

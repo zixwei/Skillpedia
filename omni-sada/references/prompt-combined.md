@@ -1518,7 +1518,7 @@ vuln_report.html/src_submission.html/findings_index.html/evidence_index.html 全
    - XSS：搜索 rich-text/nodes\s*=/web-view/src\s*=\s*.*\$\{
    - 文件操作：搜索 wx\.getFileSystemManager/readFile\s*\(/writeFile\s*\(/readFileSync\s*\(/writeFileSync\s*\(/copyFile\s*\(/rename\s*\(/unzip\s*\(/saveFile\s*\(
    - 不安全传输：搜索 http://、wx\.request\s*\(\s*\{[^}]*url:\s*['"]http://
-   - 本地数据篡改：搜索 wx\.getStorageSync\s*\(\s*['"](user|role|isAdmin|admin|vip|level|balance|score|permission|auth)
+   - 本地数据篡改：搜索 wx\.getStorageSync\s*\(\s*'"
 5. 权限逻辑审计（重点）：
    - 审计 pages/login/ 登录流程：wx\.login/code2Session/openid/unionid/session_key
    - 检查后端是否信任前端传的 openid/userId（身份伪造风险）
@@ -1529,13 +1529,13 @@ vuln_report.html/src_submission.html/findings_index.html/evidence_index.html 全
    - 审计 pages/pay/ 支付逻辑：wx\.requestPayment/amount/price/totalFee/total_fee/money/payMoney/orderPrice
    - 审计验证码逻辑：sendCode/sendSms/verifyCode/captcha/sms_code/vcode
 6. API 接口提取（重点）——全局搜索提取所有后端接口：
-   - wx\.request\s*\(\s*\{[^}]*url:\s*['"]([^'"]+)['"]（wx.request 调用）
-   - url:\s*(BASE_URL|API_BASE|baseUrl|apiUrl)\s*\+\s*['"]([^'"]+)['"]（URL 变量拼接）
+   - wx\.request\s*\(\s*\{[^}]*url:\s*'"['"]（wx.request 调用）
+   - url:\s*(BASE_URL|API_BASE|baseUrl|apiUrl)\s*\+\s*'"['"]（URL 变量拼接）
    - /api/[a-zA-Z0-9/_-]+、/v[0-9]+/[a-zA-Z0-9/_-]+（字符串拼接路径）
    - wx\.uploadFile\s*\(\s*\{[^}]*url:（文件上传接口）
    - wx\.downloadFile\s*\(\s*\{[^}]*url:（文件下载接口）
-   - wx\.cloud\.callFunction\s*\(\s*\{[^}]*name:\s*['"]([^'"]+)['"]（云函数名）
-   - wx\.cloud\.database\s*\(（云数据库调用）、db\.collection\s*\(\s*['"]([^'"]+)['"]（云数据库集合名）
+   - wx\.cloud\.callFunction\s*\(\s*\{[^}]*name:\s*'"['"]（云函数名）
+   - wx\.cloud\.database\s*\(（云数据库调用）、db\.collection\s*\(\s*'"['"]（云数据库集合名）
    - wx\.cloud\.uploadFile/wx\.cloud\.downloadFile（云存储路径）
    - 整理为完整接口清单（方法、URL、参数、鉴权方式、功能、风险评级）
 7. 第三方依赖审计：

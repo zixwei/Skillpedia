@@ -55,7 +55,7 @@ it does not install `osgeo` or the GDAL command-line programs.
 
 ## Local raster recipes
 
-Import the bundled [raster helper](scripts/raster_workflows.py) from its directory
+Import the bundled raster helper from its directory
 (add that directory to `PYTHONPATH` or run from it). It implements small in-memory
 recipes; use windows/Dask for larger data. Writers require a new output path. It does not infer band identities or masks.
 

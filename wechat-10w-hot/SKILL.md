@@ -304,8 +304,8 @@ wechat-10w-hot/
 
 ### 资源索引
 
-- 脚本: 见 [scripts/fetch_hot_articles.py](scripts/fetch_hot_articles.py)（用途: 根据分类和时间获取10w+热门文章数据）
-- 脚本: 见 [scripts/generate_hot_html.py](scripts/generate_hot_html.py)（用途: 从临时JSON文件读取数据，生成公众号风格HTML页面）
+- 脚本: 见 scripts/fetch_hot_articles.py（用途: 根据分类和时间获取10w+热门文章数据）
+- 脚本: 见 scripts/generate_hot_html.py（用途: 从临时JSON文件读取数据，生成公众号风格HTML页面）
 - 参考: 见 [references/api-spec.md](references/api-spec.md)（何时读取: 查看API接口规范时使用）
 - 参考: 见 [references/category-mapping.md](references/category-mapping.md)（何时读取: 查看分类泛化映射规则时使用）
 

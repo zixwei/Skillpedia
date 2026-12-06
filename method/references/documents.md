@@ -55,7 +55,7 @@
 Other steps read or change these, and the checks read several:
 - **`Parent:`**, among the first lines:
   - of a task file: `Parent: [sprint <n>](README.md)`;
-  - of a sprint's README: `Parent: [the architecture](../../ARCHITECTURE.md)`.
+  - of a sprint's README: `Parent: the architecture`.
 - **A task's header** is the table under its title, and holds rows for:
   - its Status;
   - its Story: story ids, or the milestone a setup task serves;

@@ -1,6 +1,6 @@
 # Claims triage — Specification
 
-> Last updated: 2026-10-12 · Scenario: n/a · Deployment plan: [.azure/deployment-plan.md](../.azure/deployment-plan.md)
+> Last updated: 2026-10-12 · Scenario: n/a · Deployment plan: .azure/deployment-plan.md
 
 ## 1. Summary
 

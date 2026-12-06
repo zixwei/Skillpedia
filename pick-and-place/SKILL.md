@@ -10,17 +10,17 @@ metadata:
   publisher: google
 ---
 
-# Pick and Place ([`grasp_helpers.py`](scripts/grasp_helpers.py))
+# Pick and Place (`grasp_helpers.py`)
 
-Compose [`grasp_helpers.py`](scripts/grasp_helpers.py) (`numpy`) with
-[`physical_robot_safety.md`](../../rules/physical_robot_safety.md),
+Compose `grasp_helpers.py` (`numpy`) with
+`physical_robot_safety.md`,
 [`workspace-calibration`](../workspace-calibration/SKILL.md),
 [`rgb-object-localization`](../rgb-object-localization/SKILL.md),
 [`visual-servoing`](../visual-servoing/SKILL.md), and
 [`motion-planning`](../motion-planning/SKILL.md) (when obstacles or walls sit
 near the swept path). Whenever `surface_z` or wrist hand-eye is not yet cached,
 read [`workspace-calibration`](../workspace-calibration/SKILL.md) and import
-[`calibration.py`](../workspace-calibration/scripts/calibration.py)
+`calibration.py`
 (`probe_surface_z`, `fit_wrist_jacobian`, `jacobian_step_xy`) — **never
 hand-roll a Z-probe**.
 
@@ -51,7 +51,7 @@ hand-roll a Z-probe**.
      at hover, check wrist limits with `plan_wrist_yaw(...)` (`±π` pre-wind or
      midpoint regrasp), and gently nudge wall-flush objects into open space
      before grasping.
-   - **Import [`grasp_helpers.py`](scripts/grasp_helpers.py)** rather than
+   - **Import `grasp_helpers.py`** rather than
      hand-rolling grip loops: close with `close_until_contact(...)`
      (polarity-agnostic contact stall to `g_hold`, keeping `tol_frac` small for
      thin shafts) and verify twice with `verify_grasp(...)` (**post-close** and

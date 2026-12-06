@@ -386,6 +386,6 @@ policies:
 
 ## Related Skills
 
-- [docker-management](../../../devops/containers/docker-management/) - Container basics
-- [container-hardening](../../hardening/container-hardening/) - Security hardening
-- [kubernetes-hardening](../../hardening/kubernetes-hardening/) - K8s security
+- docker-management - Container basics
+- container-hardening - Security hardening
+- kubernetes-hardening - K8s security

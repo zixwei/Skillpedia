@@ -212,7 +212,7 @@ Specified stereo, unspecified stereo and a racemate are different data meanings;
 `useChirality=True` cannot recover information absent from the source.
 
 Even enabling chirality cannot make a folded fingerprint an identity key. In
-2026.03.6, `C[C@H](F)Cl` and `C[C@@H](F)Cl` have identical 2048-bit atom-pair
+2026.03.6, `CC@HCl` and `CC@@HCl` have identical 2048-bit atom-pair
 fingerprints with `includeChirality=True`, despite different sparse count
 fingerprints. Increasing length changes collisions, not the identity guarantee.
 

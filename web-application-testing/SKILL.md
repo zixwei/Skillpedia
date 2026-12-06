@@ -65,7 +65,7 @@ For each suspected issue, capture a minimal request/response excerpt with secret
 
 ## Output
 
-A route and role inventory, reviewed observations, manually validated findings, test limitations and remediation guidance. Use [the finding report template](../../templates/finding-report.md).
+A route and role inventory, reviewed observations, manually validated findings, test limitations and remediation guidance. Use [the finding report template](../templates/finding-report.md).
 
 ## Stop conditions
 

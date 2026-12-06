@@ -1,6 +1,5 @@
 # charles-learn-anything
 
-![A lesson on anti-aliasing: the narration on the left with the spoken word highlighted inside a stand-out fact and the step's key points under it, and a demo of moving edges on the right](examples/anti-aliasing.jpg)
 
 Turns any topic into a short interactive lesson that opens in Chrome and reads itself to you, highlighting each word as it goes.
 

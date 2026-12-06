@@ -78,4 +78,4 @@ session's transcript when a prompt asks about past work; disable it with `AGENT_
 - [`references/recorded_vs_inferred.md`](references/recorded_vs_inferred.md): why self-reports are not evidence, and the inference rules (7)
 - [`references/claim_verification.md`](references/claim_verification.md): turning a summary into claims, verdicts, and how to correct an account (7)
 - [`assets/forensic_answer_template.md`](assets/forensic_answer_template.md): the shape of an answer
-- [`assets/claims_example.txt`](assets/claims_example.txt): a claims file for `--claims-file`
+- `assets/claims_example.txt`: a claims file for `--claims-file`

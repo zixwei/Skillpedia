@@ -148,5 +148,5 @@ paper/data/figures/consistency-report.md
 
 - `scripts/plot_clinical_svg.py`：纯标准库色盲友好临床矢量图工具，支持森林图（`forest`）、Kaplan-Meier 含风险表（`km`）、RoB 2 交通灯图（`rob2`）与 ROC 曲线（`roc`），输出 `.provenance.json` 并支持 `--check` 溯源防篡改校验。
 - [图文一致性清单](templates/figure-text-consistency-checklist.md)
-- [虚构教学示例](examples/worked-example.md)
+- [虚构教学示例](../dyz-med-flowchart/examples/worked-example.md)
 - [方法学与报告规范](references/methodology-references.md)

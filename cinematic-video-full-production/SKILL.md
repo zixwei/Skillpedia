@@ -15,7 +15,7 @@ This is a workflow skill. Read this file first, then open the reference for the 
 |---|---|
 | 1–2 Brief, research, fact-checking | [references/research.md](references/research.md) |
 | 3 Story, acts, pacing | [references/story-and-pacing.md](references/story-and-pacing.md) |
-| 4 Visual system and scene archetypes | [references/visual-system.md](references/visual-system.md) |
+| 4 Visual system and scene archetypes | [references/visual-system.md](../landing-page-design/references/visual-system.md) |
 | 5 Score and sound design | [references/music.md](references/music.md) |
 | 6 Layout QA (cropping and overlap) | [references/qa.md](references/qa.md) |
 | 7 Render, deliver, revise, pitfalls | [references/render-and-ops.md](references/render-and-ops.md) |
@@ -93,7 +93,7 @@ Details are in [story-and-pacing.md](references/story-and-pacing.md). The core r
 1. Copy `template/` to a new project folder. Run `tools/setup.sh`, setting `REUSE_NODE_MODULES` to hard-link
    an existing Remotion install.
 2. Write `video/src/timeline.json`, then implement scenes in `scenes.tsx` from the archetypes: cold open,
-   title, act card, split, grid, hero, outro. See [visual-system.md](references/visual-system.md) for
+   title, act card, split, grid, hero, outro. See [visual-system.md](../landing-page-design/references/visual-system.md) for
    the layout grid, safe area, typography and palette tokens.
 3. Put every readable block inside the primitives (`Eyebrow`, `Title`, `Body`, `Card`, `Window`) or give it
    `data-qa`, so the probe can see it.

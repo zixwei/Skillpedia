@@ -76,6 +76,6 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/rendered_checks_wcag22.md`](references/rendered_checks_wcag22.md): each rendered check, its WCAG 2.2 criterion and exceptions (7 sources)
 - [`references/interaction_states.md`](references/interaction_states.md): required states per kind and what done looks like (7 sources)
 - [`references/generic_ui_defaults.md`](references/generic_ui_defaults.md): unfinished-work patterns and the template traits (6 sources)
-- [`assets/collect_snapshot.js`](assets/collect_snapshot.js), [`assets/capture_snapshot.mjs`](assets/capture_snapshot.mjs): snapshot capture
-- [`assets/states.example.csv`](assets/states.example.csv), [`assets/snapshot.example.json`](assets/snapshot.example.json), [`assets/waivers.example.csv`](assets/waivers.example.csv): input formats
+- `assets/collect_snapshot.js`, `assets/capture_snapshot.mjs`: snapshot capture
+- `assets/states.example.csv`, `assets/snapshot.example.json`, `assets/waivers.example.csv`: input formats
 - [`assets/finish_signoff.md`](assets/finish_signoff.md): sign-off before a screen is called done

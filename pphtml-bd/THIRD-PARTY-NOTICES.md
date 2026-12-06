@@ -5,7 +5,7 @@ PPHTML-BD bundles the following openly licensed works. Their licences apply to t
 ## Fonts (`assets/fonts`) — SIL Open Font License 1.1
 
 Subsets (fewer characters, otherwise unchanged) of: Noto Sans KR, Noto Serif KR, Pretendard, Inter, Roboto, Open Sans, Geist, IBM Plex Sans KR.
-Copyright statements of each font are in [`assets/fonts/LICENSE-fonts.txt`](assets/fonts/LICENSE-fonts.txt). Licence text: https://openfontlicense.org
+Copyright statements of each font are in `assets/fonts/LICENSE-fonts.txt`. Licence text: https://openfontlicense.org
 
 ## Build tools (`assets/tools`, `assets/corejs.min.txt`) — run at build time in Edge, never inside a presentation
 

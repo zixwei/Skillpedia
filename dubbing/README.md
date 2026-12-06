@@ -14,18 +14,18 @@ npx skills add elevenlabs/skills
 
 | Skill | Description |
 |-------|-------------|
-| [text-to-speech](./text-to-speech) | Convert text to lifelike speech using ElevenLabs' AI voices |
-| [speech-to-text](./speech-to-text) | Transcribe audio files to text with timestamps |
-| [speech-engine](./speech-engine) | Add real-time voice conversations to a custom LLM or chat agent |
-| [realtime](./realtime) | Run agents on ElevenLabs Realtime models, or migrate an OpenAI Realtime voice app to them |
-| [agents](./agents) | Build conversational voice AI agents |
-| [sound-effects](./sound-effects) | Generate sound effects from text descriptions |
-| [music](./music) | Generate music tracks using AI composition |
-| [voice-changer](./voice-changer) | Transform the voice in an audio recording into a different target voice (speech-to-speech) |
-| [voice-isolator](./voice-isolator) | Remove background noise and isolate vocals/speech from audio |
+| text-to-speech | Convert text to lifelike speech using ElevenLabs' AI voices |
+| speech-to-text | Transcribe audio files to text with timestamps |
+| speech-engine | Add real-time voice conversations to a custom LLM or chat agent |
+| realtime | Run agents on ElevenLabs Realtime models, or migrate an OpenAI Realtime voice app to them |
+| agents | Build conversational voice AI agents |
+| sound-effects | Generate sound effects from text descriptions |
+| music | Generate music tracks using AI composition |
+| voice-changer | Transform the voice in an audio recording into a different target voice (speech-to-speech) |
+| voice-isolator | Remove background noise and isolate vocals/speech from audio |
 | [dubbing](./dubbing) | Dub audio/video into other languages while preserving the original speakers' voices |
-| [onboarding](./onboarding) | Add ElevenLabs to a project from scratch: sign-in, API key, SDK and a first request |
-| [setup-api-key](./setup-api-key) | Fix or hand-configure an existing ElevenLabs API key |
+| onboarding | Add ElevenLabs to a project from scratch: sign-in, API key, SDK and a first request |
+| setup-api-key | Fix or hand-configure an existing ElevenLabs API key |
 
 ## Configuration
 

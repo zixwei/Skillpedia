@@ -89,6 +89,6 @@ Code scenes, local voice and catalog audio cost 0 credits. Before any paid step,
 
 ## Reference
 
-The [Pisa reference episode with sound](examples/pisa-reference.mp4) and its [one-frame-per-second sheet](examples/pisa-contact.jpg) were made by following this skill: three 10 second blocks (hook, turn, payoff) in the editorial collage look, the tower and its lean as the through-line, five sized shots per block, local voice, 0 credits. The plan file is in `references/arc-and-shots.md`.
+The Pisa reference episode with sound and its one-frame-per-second sheet were made by following this skill: three 10 second blocks (hook, turn, payoff) in the editorial collage look, the tower and its lean as the through-line, five sized shots per block, local voice, 0 credits. The plan file is in `references/arc-and-shots.md`.
 
 Adapted for Subclip from [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) by Higgsfield AI, MIT

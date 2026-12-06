@@ -2,7 +2,7 @@
 
 **原片**：一形万象 One Shape, Every Story · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 7.64 / 10
 
-**源码**：[demos/08-morph/](../demos/08-morph/)
+**源码**：demos/08-morph/
 
 ## 怎么用
 

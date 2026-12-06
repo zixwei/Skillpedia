@@ -150,11 +150,11 @@ Every error goes in the "Errors Encountered" section. This builds knowledge for 
 
 ## Advanced Patterns
 
-See [reference.md](reference.md) for:
+See reference.md for:
 - Attention manipulation techniques
 - Error recovery patterns
 - Context optimization from Manus
 
-See [examples.md](examples.md) for:
+See examples.md for:
 - Real task examples
 - Complex workflow patterns

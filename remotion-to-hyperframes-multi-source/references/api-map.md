@@ -41,7 +41,7 @@ See [sequencing.md](sequencing.md) for nesting and stagger details.
 
 | Remotion                                   | HyperFrames                                                                                                                                                                                                                 |
 | ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `<Sequence from={F} durationInFrames={D}>` | a host `<div data-composition-src="compositions/<name>.html" data-start="<F/fps>" data-duration="<D/fps>" data-track-index="N">` in the root, its content in that sub-composition file (see [sequencing.md](sequencing.md)) |
+| `<Sequence from={F} durationInFrames={D}>` | a host `<div data-composition- data-start="<F/fps>" data-duration="<D/fps>" data-track-index="N">` in the root, its content in that sub-composition file (see [sequencing.md](sequencing.md)) |
 | `<Series>` + `<Series.Sequence>`           | sibling scene hosts with sequential `data-start` values                                                                                                                                                                     |
 | `<Loop durationInFrames={D}>`              | not a primitive — emit a bounded GSAP repeat from the available duration                                                                                                                                                    |
 | `<Freeze frame={F}>`                       | drop the wrapper; HF doesn't have running animation outside the seek-driven timeline so freeze is a no-op                                                                                                                   |
@@ -150,5 +150,5 @@ If any blocker pattern is present, recommend the runtime interop pattern from
 [PR #214](https://github.com/heygen-com/hyperframes/pull/214) instead of
 attempting translation. See [escape-hatch.md](escape-hatch.md).
 
-The blockers are documented in [`scripts/lint_source.py`](../scripts/lint_source.py)
+The blockers are documented in `scripts/lint_source.py`
 and tested by [tier-4-escape-hatch](../assets/test-corpus/tier-4-escape-hatch/).

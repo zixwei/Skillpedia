@@ -72,9 +72,9 @@ python3 scripts/repurpose_splitter.py --input talk.md --ledger .linkedin-ledger.
 
 | Script | Role |
 |---|---|
-| [`scripts/post_linter.py`](scripts/post_linter.py) | 0-100 across mechanics / hook / integrity / accessibility; blocking findings for the cap, bait, and pseudo-bold. |
-| [`scripts/format_picker.py`](scripts/format_picker.py) | Ranks nine native formats against goal, material, and minutes; refuses camera-less video and decision-less polls. |
-| [`scripts/repurpose_splitter.py`](scripts/repurpose_splitter.py) | Splits a source into standalone units, scores them, and skips anything already in the reuse ledger. |
+| `scripts/post_linter.py` | 0-100 across mechanics / hook / integrity / accessibility; blocking findings for the cap, bait, and pseudo-bold. |
+| `scripts/format_picker.py` | Ranks nine native formats against goal, material, and minutes; refuses camera-less video and decision-less polls. |
+| `scripts/repurpose_splitter.py` | Splits a source into standalone units, scores them, and skips anything already in the reuse ledger. |
 
 ## References and assets
 

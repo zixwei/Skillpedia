@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="assets/hero.jpg" alt="clipwise" width="100%">
 </p>
 
 <h3 align="center">Give your coding agent a video link. Get viral Shorts back.</h3>
@@ -20,15 +19,15 @@ per-minute fees.
 
 ## Demo
 
-<p align="center"><img src="assets/before-after.jpg" alt="A 16:9 talking-head video becomes a 9:16 Short with the face centred and word-by-word captions" width="100%"></p>
+<p align="center"></p>
 
-<p align="center"><img src="assets/phones.jpg" alt="Finished Shorts on phones" width="100%"></p>
+<p align="center"></p>
 
 A real contact sheet from the test render (40.6 s clip from a CC BY interview, default
 quality, measured on a 2-core CPU). Ten evenly spaced frames; the red line marks where the
 platform UI starts.
 
-<p align="center"><img src="assets/demo-contact-sheet.jpg" alt="Contact sheet of a rendered clip: face centred in every frame, captions below the chin and above the UI line" width="100%"></p>
+<p align="center"></p>
 
 ## What it does
 
@@ -54,7 +53,7 @@ platform UI starts.
 
 ## How it works
 
-<p align="center"><img src="assets/pipeline.svg" alt="Pipeline: video or link, fetch, transcribe, agent picks moments with the rubric, you approve, render, Shorts plus titles" width="100%"></p>
+<p align="center"></p>
 
 1. `fetch.py` downloads and conforms the source to a clean H.264/AAC file.
 2. `transcribe.py` writes `transcript.txt` with timestamps and word indices.

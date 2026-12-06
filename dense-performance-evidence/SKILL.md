@@ -191,8 +191,8 @@ with conditional denominators. Preserve worse metrics and per-task regressions;
 a shared task budget alone does not prove equal total cost. An unresolved source
 protocol/denominator mismatch stays unresolved.
 
-[Paper-method comparison](../../../workflows/maintenance/npu-skill-factory/references/papers-20261015/COMPARISON.md)
-and [protocol details](../../../workflows/maintenance/npu-skill-factory/references/papers-20261015/references/protocol-details.md)
+[Paper-method comparison](../npu-skill-factory/references/papers-20261015/COMPARISON.md)
+and [protocol details](../npu-skill-factory/references/papers-20261015/references/protocol-details.md)
 provide the reviewed evidence; neither upstream scores nor local packaging checks
 promote an InferRSI candidate. For performance predictions, distinguish physical
 bounds, observed envelopes, simulator predictions and measured application results
@@ -224,4 +224,4 @@ evidence preservation in rejected edit records).
 
 ## Scoped internal experience
 
-Read the single authoritative [admission/drain occupancy case](../../../casebooks/inference/inference-optimization-casebook/cases/admission-drain-occupancy.md) when interpreting finite service cohorts. It separates recorded observation, action and interpretation; phase-selected occupancy is not end-to-end gain. The original frozen evidence remains linked, not copied. This shared reference is included in the packaged skill library; standalone folder export is not supported.
+Read the single authoritative [admission/drain occupancy case](../inference-optimization-casebook/cases/admission-drain-occupancy.md) when interpreting finite service cohorts. It separates recorded observation, action and interpretation; phase-selected occupancy is not end-to-end gain. The original frozen evidence remains linked, not copied. This shared reference is included in the packaged skill library; standalone folder export is not supported.

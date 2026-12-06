@@ -1,6 +1,6 @@
 # Writing the page
 
-The rules behind the blocks of [example-report.html](example-report.html), which shows each block once.
+The rules behind the blocks of example-report.html, which shows each block once.
 
 Write the document as an ordinary web page, with a class only where HTML has no element. `gallery export` rewrites in `doc.html` what the kit has a block for as the kit's markup and gives every block its `data-block-id`; `gallery check <slug>` lists what it would rewrite and changes nothing.
 
@@ -23,7 +23,7 @@ Each block by the name Gallery's menu gives it (the user's word for it), what yo
 | 公式块, a formula in a line | `<p>\[…\]</p>`, `\(…\)` | | Text and lists |
 | 表格 | `<table>`, its title a `<caption>` | `div.doc-table-wrap` › `table.doc-table`, the caption a `p.doc-note` above it | Tables |
 | 多维表格 | `div.doc-database` › `<script type="application/json">` (its columns and views), then `<table>` (a row per record, `th[data-column]`) | | Databases |
-| 图片 | `<figure><img src="assets/…"><figcaption>`, or a lone `<img>` | `figure.doc-image` | Pictures |
+| 图片 | `<figure><img><figcaption>`, or a lone `<img>` | `figure.doc-image` | Pictures |
 | 小字 | `<p class="doc-note">`, `span.doc-tab` at its right | | Kit blocks |
 | 提示块, 高亮块 | `div.doc-callout` holding `<p>`; `<aside>` | `aside.doc-panel` (one made in the preview a `div.doc-panel`, the same block) | Kit blocks |
 | 步骤流程图 | `ol.doc-flow`, a step `<li><p><strong>…</strong></p>…</li>` | | Kit blocks |
@@ -87,7 +87,7 @@ A place for a picture the user adds later (添加图片) is an empty one, `<figu
 
 A picture with no width shows at its own size, at most its column's width and 80% of the window's height (a tall scan shows whole, narrower); `width="360"` (pixels) gives it that share of the 712px reading width, `width="50%"` half the width it stands in. The share holds on a narrow page too: `width="300"` is 0.42 of a phone's 336px, 141px. A reader's click on a picture opens it large with its caption; you write nothing for it. A picture in a link follows the link; an icon or a picture shown under 48px does not open.
 
-A small picture in a table's cell (a thumbnail, a logo, a product shot beside its row's words) stands amid the cell's words: `<td>猫 <img src="assets/cat.png" alt="小猫" width="120"></td>`, a file of `assets/` as any picture, `width` in pixels or none (it then shows 240px wide at most), no other attribute; the user resizes it by its edge. Written any other way, the cell is read-only (`gallery check` says why).
+A small picture in a table's cell (a thumbnail, a logo, a product shot beside its row's words) stands amid the cell's words: `<td>猫 <img alt="小猫" width="120"></td>`, a file of `assets/` as any picture, `width` in pixels or none (it then shows 240px wide at most), no other attribute; the user resizes it by its edge. Written any other way, the cell is read-only (`gallery check` says why).
 
 ## Kit blocks
 
@@ -109,7 +109,7 @@ The blocks HTML has no element for, written with the kit's classes as the exampl
 
 **Detail card** (详情卡片): a term's details over the page, opened by a link in the text; its `<dialog>` stands right after the link's paragraph, its id letters, digits, `-` and `_`, a letter first, and no other element's, and it starts with a plain `<h3>` of its title, the blocks after it (with no title, it starts with its blocks). `gallery qa` opens each one and checks it; its pictures show the blocks in it that changed, and `--tiles` the whole card.
 
-**A link to another document** of the workspace is an ordinary relative link between the two files, by the other's folder name (its slug, which `gallery list` prints; `gallery list <address>` for an address the user gave you), not a title or a server's address: `<a href="../<slug>/doc.html">its title</a>`, `…/doc.html#<block id>` for one of its blocks, `<a href="#<block id>">` for a block of this document (the ids are the blocks' `data-block-id`). A click goes there inside Gallery, and an export of the two together links their files; a link to a document left out of an export keeps its words. The editor's page block is the same link shown with the document's icon and title (`<a class="doc-link-mention" href="../<slug>/doc.html"><span class="doc-link-mention-icon"></span>its title</a>`, written exactly so). `gallery check` notes a link to a document or a block that is not there. A slug shaped `doc-` and eight lowercase letters or digits (`doc-tacti90g`) is the workbench's page id: choose a slug of words.
+**A link to another document** of the workspace is an ordinary relative link between the two files, by the other's folder name (its slug, which `gallery list` prints; `gallery list <address>` for an address the user gave you), not a title or a server's address: `<a>its title</a>`, `…/doc.html#<block id>` for one of its blocks, `<a href="#<block id>">` for a block of this document (the ids are the blocks' `data-block-id`). A click goes there inside Gallery, and an export of the two together links their files; a link to a document left out of an export keeps its words. The editor's page block is the same link shown with the document's icon and title (`<a class="doc-link-mention"><span class="doc-link-mention-icon"></span>its title</a>`, written exactly so). `gallery check` notes a link to a document or a block that is not there. A slug shaped `doc-` and eight lowercase letters or digits (`doc-tacti90g`) is the workbench's page id: choose a slug of words.
 
 **Files, bookmarks and embeds**: cards, written as the example writes them. A file's or an embed's caption is always there (`<figcaption></figcaption>` when there is none). A file is one file of `assets/` the reader saves: its link's `download` the name it is saved as; keep it small, as the export embeds it. A bookmark is a paragraph holding only its link, `<p><a class="doc-bookmark" href="https://…" title="…">…</a></p>`: an `https://` address, its words the page's title, its `title` its description; the tools write the card (`figure.doc-bookmark`) and fetch nothing. An embed shows an HTML or PDF file of `assets/` (`doc-embed--file`; an HTML file's `sandbox` without `allow-same-origin`, a PDF's none), shown offline too, or an `https://` page with a `sandbox`, shown only online; `--doc-embed-height` on the figure sets its height.
 

@@ -359,7 +359,7 @@ Improve the orchestrator:
 3. Report matching issues
 4. Enhance plan generation logic
 
-[Contributing Guide](../../CONTRIBUTING.md)
+Contributing Guide
 
 ## Related Skills
 
@@ -369,7 +369,7 @@ Improve the orchestrator:
 
 ## License
 
-MIT License - See [LICENSE](../../LICENSE)
+MIT License - See LICENSE
 
 ## What's New in v2.0
 

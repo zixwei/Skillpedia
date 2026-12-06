@@ -3,7 +3,7 @@
 <p align="center">Narrated cinematic films, built entirely from code, by your coding agent.</p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-24292f?style=flat" alt="MIT License" /></a>
+  <img src="https://img.shields.io/badge/license-MIT-24292f?style=flat" alt="MIT License" />
   &nbsp;
   <img src="https://img.shields.io/badge/agents-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor%20%C2%B7%20Gemini%20%C2%B7%20OpenCode-24292f?style=flat" alt="Works with Claude Code, Codex, Cursor, Gemini CLI and OpenCode" />
   &nbsp;
@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <img src="examples/film-cold-open.webp" alt="The cold open of a code-built documentary about the first flight: the date set big on a yellow block, the camera pulls back to a map pin on the Outer Banks, then glides to the 1903 first-flight photograph pinned to a cork wall as counters roll up to 12 seconds and 120 feet." width="100%" />
 </p>
 
 Ask your agent for "a 90 second documentary about the Wright brothers" and it writes the script, records a voice, finds public-domain photos with their licences, and builds one continuous camera move over a single designed world. Stamps slam, highlighters swipe and numbers roll up on the exact word the narrator says. It finishes with sound effects, an optional score and burned-in captions.
@@ -20,8 +19,8 @@ Nothing is generated video. Every frame is drawn by code (Skia, in Python), so t
 
 <table>
   <tr>
-    <td width="50%"><img src="examples/film-wall.webp" alt="The final pull-back of the documentary: a US map print with Ohio and North Carolina filled, a route from Dayton to Kill Devil Hills, portraits, a typeset letter, Langley's failed machine with two stamps, and the first-flight photo with its counters, all on one cork wall" /></td>
-    <td width="50%"><img src="examples/film-explainer.webp" alt="The starter explainer in the light studio look: the title From Cherry to Cup over four cards, Grow, Pick, Roast and Brew, joined by arrows, with a 200 degree counter" /></td>
+    <td width="50%"></td>
+    <td width="50%"></td>
   </tr>
 </table>
 
@@ -142,4 +141,4 @@ Open an issue or a pull request, or find me on X at [@exploraX_](https://x.com/e
 
 ## License
 
-[MIT License](LICENSE) · Copyright (c) 2026 exploraX
+MIT License · Copyright (c) 2026 exploraX

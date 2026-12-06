@@ -116,13 +116,13 @@ Research mechanisms, not claims of original inventions. Run studies.html locally
 | 86 | 立体折页 · 把内容立起来 | 编辑与叙事 | [View](gallery/086.svg) | [Source](https://github.com/yihui-dev/awesome-kimi-k3-1-videos) |
 | 87 | 剖面追光 · 看见里面的关系 | 产品揭露 | [View](gallery/087.svg) | [Source](https://github.com/yihui-dev/awesome-kimi-k3-1-videos) |
 | 88 | 一镜回环 · 结尾接上开头 | 镜头编排升级 | [View](gallery/088.svg) | [Source](https://github.com/yihui-dev/awesome-kimi-k3-1-videos) |
-| 89 | 从全貌，走进一个细节 | 取景与讲述 | [View](gallery/089.png) | [Source](https://github.com/yomotsu/camera-controls) |
-| 90 | 前景掠过，视线继续向前 | 运镜与遮挡 | [View](gallery/090.png) | [Source](https://github.com/theatre-js/theatre) |
-| 91 | 围着作品，换一个观看角度 | 空间与视角 | [View](gallery/091.png) | [Source](https://github.com/codrops/Scroll3DGrid) |
-| 92 | 穿过画框，进入下一镜 | 运镜与遮挡 | [View](gallery/092.png) | [Source](https://github.com/codrops/RepeatingImageTransition) |
-| 93 | 转动视角，把动作接过去 | 运镜与遮挡 | [View](gallery/093.png) | [Source](https://github.com/codrops/RotatingOnScrollAnimations) |
-| 94 | 镜头移动，解释跟着细节走 | 取景与讲述 | [View](gallery/094.png) | [Source](https://github.com/yomotsu/camera-controls) |
-| 95 | 把清晰，交给正在讲的地方 | 取景与讲述 | [View](gallery/095.png) | [Source](https://github.com/theatre-js/theatre) |
-| 96 | 主体稳住，空间发生变化 | 空间与视角 | [View](gallery/096.png) | [Source](https://github.com/yomotsu/camera-controls) |
+| 89 | 从全貌，走进一个细节 | 取景与讲述 | View | [Source](https://github.com/yomotsu/camera-controls) |
+| 90 | 前景掠过，视线继续向前 | 运镜与遮挡 | View | [Source](https://github.com/theatre-js/theatre) |
+| 91 | 围着作品，换一个观看角度 | 空间与视角 | View | [Source](https://github.com/codrops/Scroll3DGrid) |
+| 92 | 穿过画框，进入下一镜 | 运镜与遮挡 | View | [Source](https://github.com/codrops/RepeatingImageTransition) |
+| 93 | 转动视角，把动作接过去 | 运镜与遮挡 | View | [Source](https://github.com/codrops/RotatingOnScrollAnimations) |
+| 94 | 镜头移动，解释跟着细节走 | 取景与讲述 | View | [Source](https://github.com/yomotsu/camera-controls) |
+| 95 | 把清晰，交给正在讲的地方 | 取景与讲述 | View | [Source](https://github.com/theatre-js/theatre) |
+| 96 | 主体稳住，空间发生变化 | 空间与视角 | View | [Source](https://github.com/yomotsu/camera-controls) |
 
 Early IDs 1-64 lack complete per-item provenance. No missing authors were invented. See [ATTRIBUTION](../ATTRIBUTION.md) and [LICENSE_SCOPE](../LICENSE_SCOPE.md).

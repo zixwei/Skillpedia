@@ -211,7 +211,7 @@ A：本 skill 不提供法律或财税意见，请咨询专业人士或主管部
 <a id="zh-license"></a>
 ### 许可
 
-本项目禁止商业用途；个人学习与非商业使用可免费使用。如转载请通过 GitHub 联系作者 [@huaxialucaicaizi](https://github.com/huaxialucaicaizi)。上架到第三方 AI 产品或 Skill 商店须事先取得作者许可。详见 [LICENSE](./LICENSE)。
+本项目禁止商业用途；个人学习与非商业使用可免费使用。如转载请通过 GitHub 联系作者 [@huaxialucaicaizi](https://github.com/huaxialucaicaizi)。上架到第三方 AI 产品或 Skill 商店须事先取得作者许可。详见 LICENSE。
 
 [↑ 返回顶部](#top)
 
@@ -408,6 +408,6 @@ If this skill helps you, a Star ⭐ is appreciated.
 <a id="en-license"></a>
 ### License
 
-Non-commercial use only. Free for personal learning and non-commercial use. For republication, contact [@huaxialucaicaizi](https://github.com/huaxialucaicaizi) on GitHub. Listing on third-party AI products or Skill stores requires prior author permission. See [LICENSE](./LICENSE).
+Non-commercial use only. Free for personal learning and non-commercial use. For republication, contact [@huaxialucaicaizi](https://github.com/huaxialucaicaizi) on GitHub. Listing on third-party AI products or Skill stores requires prior author permission. See LICENSE.
 
 [↑ Back to top](#top)

@@ -97,7 +97,7 @@ npx hyperframes render --quality draft --output renders/demo.mp4
 ```
 
 The demo uses local GSAP. HyperFrames may download and cache its font substitutions on the first render. It has no voiceover. The separate
-[synthetic transcript](examples/editing/source.json) exercises the cutting tools;
+synthetic transcript exercises the cutting tools;
 it is fictional test data, not a transcript of the title animation.
 
 ## Edit your footage
@@ -110,7 +110,7 @@ Open this repository folder in Codex or Claude Code and say:
 
 Codex: `$edit-video`. Claude Code: `/edit-video`. For a single operation use
 `cut-silences`, `cut-mistakes`, `video-storytelling`, or `style-library`.
-See the [step-by-step workflow](docs/WORKFLOW.md), [prompt recipes](docs/PROMPTS.md),
+See the [step-by-step workflow](docs/WORKFLOW.md), [prompt recipes](../motion-skill/docs/PROMPTS.md),
 and [storytelling workbook](docs/STORYTELLING-WORKBOOK.md).
 
 ## Create a reel or YouTube Short

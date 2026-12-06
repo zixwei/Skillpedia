@@ -56,7 +56,7 @@ export MATLAB_BIN=/path/to/matlab/bin/matlab
 
 Then every new shell (and Claude Code launched from it) will have these variables.
 
-**What [`/setup`](.claude/skills/setup/SKILL.md) does**:
+**What [`/setup`](reference/setup.md) does**:
 - **Vitis HLS**: Verifies `$XILINX_VITIS` is set and `vitis-run` is on `$PATH` (source your Vitis installation's `settings64.sh` beforehand if not already set)
 - **OpenCV**: Uses `$OPENCV_INCLUDE` and `$OPENCV_LIB` from your environment
 - **MATLAB**: Uses `$MATLAB_BIN` from your environment or finds `matlab` on `$PATH`
@@ -86,7 +86,7 @@ Where:
 /hls-matlab-to-cpp  rgbEdgeDetector  4400 FPS  part=xczu9eg-ffvb1156-2-e  clock=3.3
 ```
 
-This runs the entire pipeline: [`/setup`](.claude/skills/setup/SKILL.md) → [`/hls-matlab-to-cpp`](.claude/skills/hls-matlab-to-cpp/SKILL.md) → [`/architect`](.claude/skills/architect/SKILL.md) → [`/hls-optimize`](.claude/skills/hls-optimize/SKILL.md).
+This runs the entire pipeline: [`/setup`](reference/setup.md) → [`/hls-matlab-to-cpp`](SKILL.md) → [`/architect`](../hls-architect/SKILL.md) → [`/hls-optimize`](../hls-optimize/SKILL.md).
 
 ---
 
@@ -119,7 +119,7 @@ Then in Claude Code:
 /hls-optimize make it 8x faster than baseline
 ```
 
-This runs: [`/hls-optimize`](.claude/skills/hls-optimize/SKILL.md).
+This runs: [`/hls-optimize`](../hls-optimize/SKILL.md).
 
 The skill will:
 1. Analyze your `kernel.cpp` (simple triple-nested matrix multiply)
@@ -286,23 +286,23 @@ design_name/
 
 | Skill | Purpose |
 |---|---|
-| [`/setup`](.claude/skills/setup/SKILL.md) | Verify Vitis / MATLAB / OpenCV; discover design + build commands |
-| [`/hls-matlab-to-cpp`](.claude/skills/hls-matlab-to-cpp/SKILL.md) | MATLAB → frame-based C++ with `ap_fixed` types |
-| [`/design-layout`](.claude/skills/design-layout/SKILL.md) | Create canonical directory tree per stage (`golden/`, `frame_based/`, `rearchitect/v1/` …) |
-| [`/architect`](.claude/skills/architect/SKILL.md) | Frame-based C++ → HLS dataflow macro-architecture |
-| [`/perf-pragma`](.claude/skills/perf-pragma/SKILL.md) | Cascade `target_ti` from top-level → loops |
-| [`/hls-optimize`](.claude/skills/hls-optimize/SKILL.md) | Iterate pragmas until throughput target met |
-| [`/vitis-libraries`](.claude/skills/vitis-libraries/SKILL.md) | Study production HLS coding patterns before writing |
-| [`/hls-line-buffer`](.claude/skills/hls-line-buffer/SKILL.md) | Stencil II=1 line-buffer recipe |
+| [`/setup`](reference/setup.md) | Verify Vitis / MATLAB / OpenCV; discover design + build commands |
+| [`/hls-matlab-to-cpp`](SKILL.md) | MATLAB → frame-based C++ with `ap_fixed` types |
+| [`/design-layout`](reference/design-layout.md) | Create canonical directory tree per stage (`golden/`, `frame_based/`, `rearchitect/v1/` …) |
+| [`/architect`](../hls-architect/SKILL.md) | Frame-based C++ → HLS dataflow macro-architecture |
+| [`/perf-pragma`](../hls-perf-pragma/SKILL.md) | Cascade `target_ti` from top-level → loops |
+| [`/hls-optimize`](../hls-optimize/SKILL.md) | Iterate pragmas until throughput target met |
+| [`/vitis-libraries`](../hls-architect/reference/vitis-libraries.md) | Study production HLS coding patterns before writing |
+| [`/hls-line-buffer`](../hls-line-buffer/SKILL.md) | Stencil II=1 line-buffer recipe |
 
 **Validation skills (called by `/architect` to check the generated code):**
 
-- [`/hls-dataflow`](.claude/skills/hls-dataflow/SKILL.md) — DATAFLOW canonical-form check
-- [`/hls-synthesizable`](.claude/skills/hls-synthesizable/SKILL.md) — guards against unsynthesizable C++
-- [`/hls-burst-inference`](.claude/skills/hls-burst-inference/SKILL.md) — verify AXI bursts will be inferred
-- [`/hls-flattenable`](.claude/skills/hls-flattenable/SKILL.md) — loop-nest flatten eligibility
-- [`/hls-array-to-stream`](.claude/skills/hls-array-to-stream/SKILL.md) — opportunities to convert PIPO → stream
-- [`/hls-stencil-pattern`](.claude/skills/hls-stencil-pattern/SKILL.md) — stencil-shape recognition
+- [`/hls-dataflow`](../hls-dataflow/SKILL.md) — DATAFLOW canonical-form check
+- [`/hls-synthesizable`](../hls-synthesizable/SKILL.md) — guards against unsynthesizable C++
+- [`/hls-burst-inference`](../hls-burst-inference/SKILL.md) — verify AXI bursts will be inferred
+- [`/hls-flattenable`](../hls-flattenable/SKILL.md) — loop-nest flatten eligibility
+- [`/hls-array-to-stream`](../hls-array-to-stream/SKILL.md) — opportunities to convert PIPO → stream
+- [`/hls-stencil-pattern`](../hls-stencil-pattern/SKILL.md) — stencil-shape recognition
 
 ---
 
@@ -311,11 +311,11 @@ design_name/
 End-to-end examples under this repo:
 
 **MATLAB → HLS Examples:**
-- **[`test-demosaic/`](test-demosaic/)** — Bayer demosaicing (Malvar et al. linear interpolation)
-- **[`test-edge-detection/`](test-edge-detection/)** — RGB edge detection (Sobel-style, 3 modes)
+- **`test-demosaic/`** — Bayer demosaicing (Malvar et al. linear interpolation)
+- **`test-edge-detection/`** — RGB edge detection (Sobel-style, 3 modes)
 
 **C++ → HLS Examples:**
-- **[`hls-intro-matmul/`](hls-intro-matmul/)** — Matrix multiplication (simple triple-nested loop baseline)
+- **`hls-intro-matmul/`** — Matrix multiplication (simple triple-nested loop baseline)
 
 Each has its own README with the algorithm description and how to drive the LLM flow against it.
 

@@ -25,7 +25,7 @@ Official docs:
 ## Quick Links
 
 1. [concepts/lifecycle-and-events.md](concepts/lifecycle-and-events.md)
-2. [examples/campaign-and-entry-patterns.md](examples/campaign-and-entry-patterns.md)
+2. [examples/campaign-and-entry-patterns.md](../virtual-agent/web/examples/campaign-and-entry-patterns.md)
 3. [references/web-reference-map.md](references/web-reference-map.md)
 4. [troubleshooting/common-issues.md](troubleshooting/common-issues.md)
 
@@ -38,6 +38,6 @@ Official docs:
 
 ## Chaining
 
-- Product-level architecture and drift checks: [../SKILL.md](../SKILL.md)
-- Contact Center web context: [../../contact-center/web/SKILL.md](../../contact-center/web/SKILL.md)
-- OAuth or REST for backend workflows: [../../oauth/SKILL.md](../../oauth/SKILL.md), [../../rest-api/SKILL.md](../../rest-api/SKILL.md)
+- Product-level architecture and drift checks: [../SKILL.md](SKILL.md)
+- Contact Center web context: [../../contact-center/web/SKILL.md](../contact-center/web/SKILL.md)
+- OAuth or REST for backend workflows: [../../oauth/SKILL.md](../oauth/SKILL.md), [../../rest-api/SKILL.md](../rest-api/SKILL.md)

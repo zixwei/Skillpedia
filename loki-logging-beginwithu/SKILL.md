@@ -450,6 +450,6 @@ groups:
 
 ## Related Skills
 
-- [prometheus-grafana](../prometheus-grafana/) - Metrics monitoring
+- prometheus-grafana - Metrics monitoring
 - [elk-stack](../elk-stack/) - Alternative logging
-- [alerting-oncall](../alerting-oncall/) - Alert management
+- alerting-oncall - Alert management

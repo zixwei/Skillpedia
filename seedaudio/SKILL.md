@@ -52,7 +52,7 @@ Every prompt for 全能配音 follows the exact same five-part skeleton. Keeping
 3. **State negative constraints explicitly.** If you want no BGM, say "全程无背景音乐". If cleaning a video, say "去除原视频风噪与杂声". If on-screen text appears in a reference video, mark "画面文字无需朗读".
 4. **Lock timbre across languages.** When one speaker switches languages, specify "跨语种保持同一音色、音区和共鸣位置，音调随当前语种自然起伏".
 
-For full parameter limits, mode comparisons, and official examples, read [references/prompt-craft.md](./references/prompt-craft.md).
+For full parameter limits, mode comparisons, and official examples, read [references/prompt-craft.md](references/prompt-craft.md).
 
 ---
 
@@ -61,7 +61,7 @@ For full parameter limits, mode comparisons, and official examples, read [refere
 Use this for podcasts, radio dramas, audiobooks, multi-language showcases, dialect comedy, vocal soundscapes, or pure narration.
 
 1. **Confirm scope quickly (or pick sensible defaults):** Target duration (default 60s for showcase, up to 360s), genre, speaker count, and whether reference audio (`@音频1`) is used.
-2. **Consult proven patterns:** Read [references/templates.md](./references/templates.md) for battle-tested prompts (suspense radio drama, 10-language street soundscape, 4-dialect comedy, natural two-host podcast, fast-paced explainer narration, solo vocal performance).
+2. **Consult proven patterns:** Read [references/templates.md](references/templates.md) for battle-tested prompts (suspense radio drama, 10-language street soundscape, 4-dialect comedy, natural two-host podcast, fast-paced explainer narration, solo vocal performance).
 3. **Draft the prompt as one copy-pasteable code block.** Do not scatter markdown headings or bullet points inside the prompt block — the user pastes the entire block directly into SeedAudio's prompt box.
 4. **Validate before delivering:** Run the bundled linter to catch character limit overflows, timeline gaps, rushed segments, and vague adjectives:
    ```bash
@@ -105,7 +105,7 @@ Use this exact template:
 
 Build high-craft animated explainer videos (like 3Blue1Brown math/tech explainers or product launches) by pairing a deterministic HTML Canvas stage with a single-pass SeedAudio 1.5 soundscape (voice + SFX + BGM), then rendering to a crisp 1080p MP4.
 
-Read [references/html-video-workflow.md](./references/html-video-workflow.md) for visual craft standards, audio tail trimming, and realigning animation beats to actual audio waveforms.
+Read [references/html-video-workflow.md](references/html-video-workflow.md) for visual craft standards, audio tail trimming, and realigning animation beats to actual audio waveforms.
 
 ### Step 1: Lock the Beat Sheet First (声画分镜表)
 
@@ -148,7 +148,7 @@ Once the user generates the audio in SeedAudio 1.5 and hands back the `.wav`/`.m
 
 Use this workflow when combining **multiple real video clips, A/B dubbing comparisons, audio-only demos, animated typography, and personal/AI host narration** into a polished 60–120s product or model showcase video — with a browser-playable HTML preview stage before final MP4 export.
 
-Read [references/showcase-montage-workflow.md](./references/showcase-montage-workflow.md) for the complete 6-act pacing guide, dual-mode HTML markup, and visual QA checklist.
+Read [references/showcase-montage-workflow.md](references/showcase-montage-workflow.md) for the complete 6-act pacing guide, dual-mode HTML markup, and visual QA checklist.
 
 ### Step 1: Narration + Offline Master Audio (`master.m4a` + `timeline.json`)
 
@@ -206,11 +206,11 @@ Before delivering, always verify:
 
 ## Bundled Resources
 
-- [references/prompt-craft.md](./references/prompt-craft.md) — Official SeedAudio 1.5 modes, parameter limits, negative constraints, and annotated official examples.
-- [references/templates.md](./references/templates.md) — Six battle-tested copy-paste templates (suspense drama, 10-language soundscape, 4-dialect comedy, vocal performance, fast-paced explainer, natural two-host podcast).
-- [references/html-video-workflow.md](./references/html-video-workflow.md) — End-to-end guide for HTML Canvas + SeedAudio synchronization, waveform alignment, and visual QA checklist.
-- [references/showcase-montage-workflow.md](./references/showcase-montage-workflow.md) — End-to-end guide for 60–120s multi-asset HTML showcase videos, zero-black-frame pre-decoded rendering, curated posters, cover capture, and contact-sheet QA.
-- [assets/html-stage-template.html](./assets/html-stage-template.html) — Ready-to-customize 1920x1080 Canvas stage with drag-and-drop audio preview and `window.__STAGE__` export hook.
+- [references/prompt-craft.md](references/prompt-craft.md) — Official SeedAudio 1.5 modes, parameter limits, negative constraints, and annotated official examples.
+- [references/templates.md](references/templates.md) — Six battle-tested copy-paste templates (suspense drama, 10-language soundscape, 4-dialect comedy, vocal performance, fast-paced explainer, natural two-host podcast).
+- [references/html-video-workflow.md](references/html-video-workflow.md) — End-to-end guide for HTML Canvas + SeedAudio synchronization, waveform alignment, and visual QA checklist.
+- [references/showcase-montage-workflow.md](references/showcase-montage-workflow.md) — End-to-end guide for 60–120s multi-asset HTML showcase videos, zero-black-frame pre-decoded rendering, curated posters, cover capture, and contact-sheet QA.
+- assets/html-stage-template.html — Ready-to-customize 1920x1080 Canvas stage with drag-and-drop audio preview and `window.__STAGE__` export hook.
 - `scripts/check_prompt.py` — Validates prompt length, timeline continuity/overlaps, speaking-rate density, and vague-word anti-patterns.
 - `scripts/prep_showcase_clips.py` — Runs `blackdetect`, repairs leading black frames in place without duration drift, extracts 30fps JPEG frame sequences, and generates curated mid-clip highlight posters + `clips_manifest.json`.
 - `scripts/render_html_video.py` — Drives headless Chrome/Chromium via CDP (`renderAt` or `renderAtAsync` + `preloadAll`), supports PNG or fast JPEG piping, trims/fades the audio track, captures a clean cover frame (`--cover-time`), and muxes into H.264/AAC MP4 with an embedded `attached_pic` cover stream.

@@ -2,7 +2,7 @@
 
 面向客户的产品介绍、定价与信任建立；通常需要明确的字体级别与一个主色。
 
-整组对比图：[assets/sheets/saas-marketing.jpg](../../assets/sheets/saas-marketing.jpg)——本组 15 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/saas-marketing.jpg——本组 15 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -41,7 +41,7 @@
 - 摘要：专业简洁的企业风格，强调可读性、一致性和信任感。适合B2B SaaS、企业官网、后台管理系统。
 - English: Professional and clean enterprise style emphasizing readability, consistency and trustworthiness. Ideal for B2B SaaS, corporate websites, and admin dashboards.
 - 关键词：企业、专业、简洁、B2B、SaaS、后台、Dashboard
-- 素材：[规格](../styles/corporate-clean.md)｜[CSS 变量](../registry/corporate-clean.json)｜[封面](../../assets/covers/corporate-clean.svg)
+- 素材：[规格](../styles/corporate-clean.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/corporate-clean
 
 ## `stripe-style` Stripe 风格 / Stripe Style
@@ -52,7 +52,7 @@
 - 摘要：精致专业的金融科技风格，以 Stripe 紫为主色调，配合渐变网格背景、精致卡片阴影和流畅动画，适合支付产品和开发者工具。
 - English: A refined and professional fintech style featuring Stripe purple as the primary color, complemented by gradient grid backgrounds, elegant card shadows, and smooth animations, ideal for payment products and developer tools.
 - 关键词：Stripe、金融、支付、SaaS、开发者、专业、科技
-- 素材：[规格](../styles/stripe-style.md)｜[CSS 变量](../registry/stripe-style.json)｜[封面](../../assets/covers/stripe-style.svg)
+- 素材：[规格](../styles/stripe-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/stripe-style
 
 ## `minimalist-flat` 极简扁平风 / Minimalist Flat
@@ -62,7 +62,7 @@
 - 摘要：极致简约的扁平设计，无阴影无渐变，通过颜色和留白创造层次。适合作品集、创意机构、艺术网站。
 - English: Ultra-minimal flat design with no shadows or gradients, creating hierarchy through color and whitespace. Ideal for portfolios, creative agencies, and art websites.
 - 关键词：极简、扁平、无阴影、作品集、创意、艺术
-- 素材：[规格](../styles/minimalist-flat.md)｜[CSS 变量](../registry/minimalist-flat.json)｜[封面](../../assets/covers/minimalist-flat.svg)
+- 素材：[规格](../styles/minimalist-flat.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/minimalist-flat
 
 ## `monochrome` 单色极简 / Monochrome
@@ -73,7 +73,7 @@
 - 摘要：纯黑白灰的极致单色设计，通过精确的灰阶层次、字重对比和负空间构建视觉层次，不依赖任何色彩即达到高级感。适合摄影、建筑和高端品牌。
 - English: An ultimate monochrome design in pure black, white, and gray, building visual hierarchy through precise grayscale levels, font-weight contrast, and negative space without relying on any color. Ideal for photography, architecture, and premium brands.
 - 关键词：单色、黑白、灰阶、极简、无色彩、高级感、摄影、建筑
-- 素材：[规格](../styles/monochrome.md)｜[CSS 变量](../registry/monochrome.json)｜[封面](../../assets/covers/monochrome.svg)
+- 素材：[规格](../styles/monochrome.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/monochrome
 
 ## `swiss-style` 瑞士国际风格 / Swiss International
@@ -84,7 +84,7 @@
 - 摘要：源于瑞士的理性主义设计风格，强调网格系统、无衬线字体、清晰层次和客观信息传达，是现代平面设计的基石。
 - English: A rationalist design style originating from Switzerland, emphasizing grid systems, sans-serif typography, clear hierarchy, and objective information delivery -- a cornerstone of modern graphic design.
 - 关键词：瑞士、国际主义、网格、Helvetica、理性、排版、极简
-- 素材：[规格](../styles/swiss-style.md)｜[CSS 变量](../registry/swiss-style.json)｜[封面](../../assets/covers/swiss-style.svg)
+- 素材：[规格](../styles/swiss-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/swiss-style
 
 ## `modern-gradient` 现代渐变风 / Modern Gradient
@@ -95,7 +95,7 @@
 - 摘要：充满活力的现代渐变风格，多彩渐变背景、玻璃质感卡片、动态光影效果。适合创业公司、数字产品、活动页面。
 - English: Vibrant modern gradient style with colorful gradient backgrounds, glass-textured cards, and dynamic lighting effects. Ideal for startups, digital products, and event pages.
 - 关键词：渐变、现代、活力、创业、数字、动态、科技感
-- 素材：[规格](../styles/modern-gradient.md)｜[CSS 变量](../registry/modern-gradient.json)｜[封面](../../assets/covers/modern-gradient.svg)
+- 素材：[规格](../styles/modern-gradient.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/modern-gradient
 
 ## `shader-gradient` 着色器渐变 / Shader Gradient
@@ -105,7 +105,7 @@
 - 摘要：以实时 WebGL 片元着色器驱动的流动网格渐变作背景的高端 SaaS 美学。近黑画布上一层缓慢呼吸的虹彩渐变场，冻毛玻璃内容面板悬浮其上，干净现代无衬线配一支明亮强调色——Stripe / Linear / Vercel 首屏的活体渐变。
 - English: A premium SaaS aesthetic built on a real-time WebGL fragment-shader mesh gradient. A slowly breathing iridescent field flows across a near-black canvas while frosted-glass panels float above it, paired with a clean modern sans and a single bright accent - the living-gradient look of Stripe, Linear, and Vercel heroes.
 - 关键词：shader、webgl、gradient、mesh gradient、fragment shader、living background、iridescent、着色器、渐变、流体渐变、网格渐变、首屏背景、高端 SaaS
-- 素材：[规格](../styles/shader-gradient.md)｜[CSS 变量](../registry/shader-gradient.json)｜[封面](../../assets/covers/shader-gradient.svg)
+- 素材：[规格](../styles/shader-gradient.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/shader-gradient
 
 ## `neon-gradient` 霓虹渐变 / Neon Gradient
@@ -116,7 +116,7 @@
 - 摘要：深色背景上的鲜艳渐变卡片，配合粗彩色边框和霓虹发光效果，适合科技产品、SaaS 着陆页、年轻化品牌。
 - English: Vivid gradient cards on dark backgrounds with thick colored borders and neon glow effects. Ideal for tech products, SaaS landing pages, and youth-oriented brands.
 - 关键词：霓虹、渐变、深色、发光、科技、SaaS、年轻化
-- 素材：[规格](../styles/neon-gradient.md)｜[CSS 变量](../registry/neon-gradient.json)｜[封面](../../assets/covers/neon-gradient.svg)
+- 素材：[规格](../styles/neon-gradient.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/neon-gradient
 
 ## `liquid-glass` Apple 流动玻璃 / Apple Liquid Glass
@@ -127,7 +127,7 @@
 - 摘要：Apple WWDC 2025 发布的全新设计语言，通过 SVG 折射滤镜、彩虹边缘光晕、流体形变动画和多层玻璃堆叠，创造出超越传统毛玻璃的有机流动视觉体验。
 - English: Apple's revolutionary design language from WWDC 2025, creating an organic, fluid visual experience beyond traditional frosted glass through SVG refraction filters, rainbow edge halos, fluid morphing animations, and multi-layer glass stacking.
 - 关键词：Apple、Liquid Glass、流动玻璃、彩虹边缘、折射、多层堆叠、WWDC 2025
-- 素材：[规格](../styles/liquid-glass.md)｜[CSS 变量](../registry/liquid-glass.json)｜[封面](../../assets/covers/liquid-glass.svg)
+- 素材：[规格](../styles/liquid-glass.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/liquid-glass
 
 ## `glassmorphism` 玻璃拟态 / Glassmorphism
@@ -138,7 +138,7 @@
 - 摘要：半透明毛玻璃效果，通过 backdrop-blur 模糊背景、柔和边框和微妙阴影，创造现代感十足的层叠界面。
 - English: Premium frosted glass inspired by Apple Liquid Glass. High gaussian blur, saturation boost, multi-layer inner glow and chromatic edges create the sensation of light flowing through real glass.
 - 关键词：毛玻璃、透明、模糊、现代、层叠
-- 素材：[规格](../styles/glassmorphism.md)｜[CSS 变量](../registry/glassmorphism.json)｜[封面](../../assets/covers/glassmorphism.svg)
+- 素材：[规格](../styles/glassmorphism.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/glassmorphism
 
 ## `bento-grid` 便当盒布局 / Bento Grid
@@ -150,7 +150,7 @@
 - English: Irregular grid layout inspired by Japanese bento boxes, creating visual hierarchy through varied card sizes. Commonly used for portfolios and product showcases.
 - 关键词：网格、卡片、不规则、作品集、现代
 - 可搭配：`glassmorphism`、`neo-brutalist`、`editorial`、`neumorphism`
-- 素材：[规格](../styles/bento-grid.md)｜[CSS 变量](../registry/bento-grid.json)｜[封面](../../assets/covers/bento-grid.svg)
+- 素材：[规格](../styles/bento-grid.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/bento-grid
 
 ## `launch-keynote` 发布会主题 / Launch Keynote
@@ -160,7 +160,7 @@
 - 摘要：苹果发布会式的产品揭幕美学：纯黑舞台、发光产品、超大紧字距标题、唯一电蓝强调。招牌技法是滚动逐帧序列——一个 sticky 画布随滚动播放预渲染的产品动画，一屏一产品一句话，像万亿市值的产品页。
 - English: An Apple-keynote product-reveal aesthetic: a pitch-black stage, luminous product imagery, huge tight-tracking headlines and one electric-blue accent. The signature is a scroll-scrubbed frame sequence - a sticky canvas plays a pre-rendered product animation as you scroll, one product and one message per viewport, like a trillion-dollar product page.
 - 关键词：keynote、apple、product launch、scroll scrub、frame sequence、发布会、产品发布、滚动逐帧、揭幕、纯黑舞台
-- 素材：[规格](../styles/launch-keynote.md)｜[CSS 变量](../registry/launch-keynote.json)｜[封面](../../assets/covers/launch-keynote.svg)
+- 素材：[规格](../styles/launch-keynote.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/launch-keynote
 
 ## `apple-style` Apple 风格 / Apple Style
@@ -171,7 +171,7 @@
 - 摘要：极致简约的高端设计风格，大量留白、精致圆角、微妙阴影和 SF Pro 风格字体，传达高端科技产品的品质感。
 - English: An ultra-minimalist premium design style with generous whitespace, refined border radii, subtle shadows, and SF Pro-style typography, conveying the quality feel of high-end tech products.
 - 关键词：Apple、极简、高端、科技、产品、留白、精致
-- 素材：[规格](../styles/apple-style.md)｜[CSS 变量](../registry/apple-style.json)｜[封面](../../assets/covers/apple-style.svg)
+- 素材：[规格](../styles/apple-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/apple-style
 
 ## `marble-luxury` 大理石奢华 / Marble Luxury
@@ -181,7 +181,7 @@
 - 摘要：大理石纹理与金色装饰的高端设计风格，白色大理石质感背景、金色线条分隔、黑色文字。适合奢侈品牌、酒店。
 - English: High-end design style with marble textures and gold accents, featuring white marble-textured backgrounds, gold line separators, and black text. Ideal for luxury brands, hotels, and premium real estate.
 - 关键词：大理石、奢华、金色、高端、纹理、精致、品牌
-- 素材：[规格](../styles/marble-luxury.md)｜[CSS 变量](../registry/marble-luxury.json)｜[封面](../../assets/covers/marble-luxury.svg)
+- 素材：[规格](../styles/marble-luxury.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/marble-luxury
 
 ## `particle` 粒子系统 / Particle System
@@ -192,5 +192,5 @@
 - 摘要：深色科技背景上漂浮的粒子网络，以连线、脉冲和轨迹营造数据流动感。适合科技公司、数据可视化、创意作品集。
 - English: A floating particle network on deep dark tech backgrounds, using connection lines, pulses, and trails to create a sense of data flow. Ideal for tech companies, data visualization, and creative portfolios.
 - 关键词：particles、network、connections、floating、tech、nodes、constellation
-- 素材：[规格](../styles/particle.md)｜[CSS 变量](../registry/particle.json)｜[封面](../../assets/covers/particle.svg)
+- 素材：[规格](../styles/particle.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/particle

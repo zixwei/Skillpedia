@@ -1,6 +1,6 @@
 # NInfer state-restoration and completion contracts
 
-Use this reference to freeze a validation plan or audit a supplied hybrid speculative-decoding report. It identifies the state, counts and completion observations a comparison needs. The [source record](ninfer-source.json) fixes NInfer's identity, exact readset and rights. This is candidate knowledge; native correctness, model quality, performance and agent efficacy are unverified.
+Use this reference to freeze a validation plan or audit a supplied hybrid speculative-decoding report. It identifies the state, counts and completion observations a comparison needs. The source record fixes NInfer's identity, exact readset and rights. This is candidate knowledge; native correctness, model quality, performance and agent efficacy are unverified.
 
 The inspected implementation slice is Qwen3.5 GDN/MTP, with an eager producer-to-fold path and the source's public checkpoint and execution contracts. KDA/GLM, DFlash probability math, distributed/Spark behavior and current Graph/kernel qualification are outside this slice. A historical CUDA Graph campaign is a separate author-reported measurement, not evidence that this current implementation was run.
 
@@ -81,8 +81,8 @@ All 820 formal requests were reported free of request/CUDA/allocation errors, bu
 
 ## Route to the existing responsibility
 
-- For verification-row allocation from acceptance and a cost model, use [budget-speculative-verification](../../../../systems/engines/deepinfer/budget-speculative-verification/SKILL.md). It budgets verification; it does not supply this GDN restore oracle.
-- For Ouro LAST_EXITED depth-plane KV propagation and contiguous written-history checks, use [audit-recurrent-kv-finalization](../../../../systems/engines/vllm-rlt/audit-recurrent-kv-finalization/SKILL.md). Its scoped synchronous path excludes speculation/preemption; it is not a replacement for this source's StateImage/frontier contract.
+- For verification-row allocation from acceptance and a cost model, use [budget-speculative-verification](../../budget-speculative-verification/SKILL.md). It budgets verification; it does not supply this GDN restore oracle.
+- For Ouro LAST_EXITED depth-plane KV propagation and contiguous written-history checks, use [audit-recurrent-kv-finalization](../../audit-recurrent-kv-finalization/SKILL.md). Its scoped synchronous path excludes speculation/preemption; it is not a replacement for this source's StateImage/frontier contract.
 - Use this reference to produce a frozen validation plan or source-bound report interpretation. Model/device parity, quality, repeated performance and service acceptance require separately authorized native evidence and frozen campaign gates.
 
 ## Rights and evidence boundary

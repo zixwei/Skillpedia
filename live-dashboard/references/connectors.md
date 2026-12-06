@@ -106,7 +106,7 @@ same shape with provider-specific `endpoint` strings.
    `RUNTIME_DATA_DIR`. Do not infer a path from the project cwd or restate one
    here. Before changing this lookup, read root `AGENTS.md` → **Daemon data
    directory contract** and
-   [`apps/daemon/src/media/config.ts`](../../../apps/daemon/src/media/config.ts).
+   `apps/daemon/src/media/config.ts`.
 
    The artifact never opens any of these paths itself — it always goes
    through the daemon poll endpoint, and the daemon enforces the

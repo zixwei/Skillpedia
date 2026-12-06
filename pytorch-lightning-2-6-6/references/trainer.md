@@ -1,7 +1,7 @@
 # Trainer configuration and resume
 
 Targets Lightning 2.6.6. See
-[`quick_trainer_setup.py`](../scripts/quick_trainer_setup.py) for helpers. These
+`quick_trainer_setup.py` for helpers. These
 helpers log locally and monitor `val/loss`, matching the model template. GPU,
 FSDP and DeepSpeed configurations remain illustrative on the CPU audit host.
 

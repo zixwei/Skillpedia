@@ -25,7 +25,7 @@ The Mac alternative described in the project notes uses MLX/Metal and a third-pa
 ## Agent production workflow
 
 For complex creative requests, use the compact workflow contract in
-[`references/agent-workflow.md`](references/agent-workflow.md):
+`references/agent-workflow.md`:
 
 ```text
 intent route → reference/identity anchors → prompt enhancement → execute → verify
@@ -41,7 +41,7 @@ cloud service, MCP dependency, second model, or second inference pass.
 
 When a creative brief is vague (for example, it only says “more cinematic”
 or “make it a nice 3D animation”), optionally read
-[`references/prompt-assist.md`](references/prompt-assist.md). It adapts the
+`references/prompt-assist.md`. It adapts the
 public Higgsfield prompt structure—stable style/identity lock, one clear scene
 action, physical camera motion, audio, and compact anti-drift constraints—to
 H3's native fields. Use it as a writing aid only: do not call Higgsfield, copy
@@ -672,7 +672,7 @@ support larger canvases; use the doctor, planner, and preflight result as the
 source of truth for the selected local canvas. Add upscale only when the user
 explicitly asks for a target beyond that selected canvas, and never promise
 pixel-exact consumer labels ("1080p") as model output sizes. Read
-[`references/video-upscale.md`](references/video-upscale.md) for the routes,
+`references/video-upscale.md` for the routes,
 portable path discovery, measured case studies, and the problem table.
 
 Rules:

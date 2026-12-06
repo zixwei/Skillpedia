@@ -48,7 +48,7 @@ The next block can then read them off `window` directly: `const { Terminal, Line
 
 ## Starter components to drop in
 
-The host's MCP starters server exposes these via `mcp__starters__copy_starter`. Each is a single `.jsx` file that drops into the project; reference it from the iframe's `<head>` with `<script type="text/babel" src="<name>.jsx">`.
+The host's MCP starters server exposes these via `mcp__starters__copy_starter`. Each is a single `.jsx` file that drops into the project; reference it from the iframe's `<head>` with `<script type="text/babel">`.
 
 | Starter | Use it for |
 |---|---|

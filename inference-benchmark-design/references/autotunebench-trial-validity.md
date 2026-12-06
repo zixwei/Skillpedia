@@ -1,7 +1,7 @@
 # AutoTuneBench: treatment delivery and trial validity
 
 Status: source-derived candidate; empirical validation not_run. The ordinary
-[source record](autotunebench-source.json) owns the paired repository/paper
+source record owns the paired repository/paper
 identity, inspected regions, digests, rights and unresolved evidence. This
 reference supplies an interpretation procedure, not a tuning controller or an
 executed benchmark.

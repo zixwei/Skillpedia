@@ -29,9 +29,9 @@ Use schema v2 for new workflows and keep schema v1 when an existing source must
 retain fixed geometry. In both versions, `col` stays in `0..5` and semantic
 edge labels are never deleted as a spacing repair. Do not change only
 `schema_version` when absolute coordinates exist: follow the canonical
-[migration and layout-receipt contract](../renderers/workflow/README.md#migration-and-layout-receipt).
+migration and layout-receipt contract.
 The complete normative invariants live in the workflow renderer's
-[layout contracts](../renderers/workflow/README.md#layout-contracts).
+layout contracts.
 For sequential stages stacked in one container, use one v2 lane and group,
 omit `meta.viewBox`, and center nodes around the lane content with symmetric
 `yOffset` values such as `-90 / 0 / 90`. Keep semantic edge labels and act on
@@ -327,7 +327,7 @@ and use large `yOffset` values. Readable-v2 reserves symmetric space around
 offsets. With a same-column vertical stack, an implicit canvas and no absolute
 route or label pins, it measures each lane independently. Other cases retain
 shared-height geometry for compatibility; see the canonical
-[lane measurement contract](../renderers/workflow/README.md#readable-v2).
+lane measurement contract.
 
 Where the source's ownership and explicit geometry permit, redistribute steps
 across logical columns and meaningful lanes, keeping the main path monotonic.
@@ -428,7 +428,7 @@ interior floor is a `composition/short-interior-segment` failure.
 An automatic canvas is sized so the default legend is always in the generated
 content, and a canvas the author fixes with `meta.viewBox` reports its legend
 capacity instead of dropping the key; see
-[`../renderers/erd/README.md`](../renderers/erd/README.md) for the band, port, and
+`../renderers/erd/README.md` for the band, port, and
 reader contract.
 
 ### Tree
@@ -451,7 +451,7 @@ attach `sources`.
 When a user asks for a decision tree, use Tree if each outcome has exactly one
 parent and the conditions fit in the child labels. Use Workflow for labeled
 transitions, joins, or loops. See
-[`../renderers/tree/README.md`](../renderers/tree/README.md).
+`../renderers/tree/README.md`.
 
 ### Class
 
@@ -476,7 +476,7 @@ Place types on the `row`/`col` grid with supertypes above their subtypes. Two
 or more automatic generalizations into one supertype draw as one hierarchy bus
 with a single triangle. Members never truncate: a type grows to its widest
 member up to `layout.typeMaxW` and longer members wrap at parameter boundaries.
-See [`../renderers/class/README.md`](../renderers/class/README.md).
+See `../renderers/class/README.md`.
 
 First-draft shape: types use `row`/`col` (not `pos`/`size`), fields go in
 `attributes[]`, operations in `methods[]` with `parameters` as one string such as
@@ -501,7 +501,7 @@ colours the card; inventing values such as `milestone` fails schema validation. 
 simultaneous and close events stack. By default a quiet period longer than 8×
 the median gap and 10% of the span is drawn as a fixed-width break labelled
 with the omitted duration; `layout.breaks: "none"` keeps one proportional axis.
-See [`../renderers/timeline/README.md`](../renderers/timeline/README.md).
+See `../renderers/timeline/README.md`.
 
 ### Waterfall
 
@@ -519,7 +519,7 @@ an end before the start, a missing parent, or a parent cycle is refused.
 Percentages are always "of the wall-clock total"; parent and child durations
 are inclusive and never summed. Do not mark a critical path or waiting time
 unless the input states the dependency. See
-[`../renderers/waterfall/README.md`](../renderers/waterfall/README.md).
+`../renderers/waterfall/README.md`.
 
 ### Lifecycle
 
@@ -666,4 +666,4 @@ workflow, pair `type: "backend", icon: "calendar"` with
 an appropriate legend label for make-up work. Keep the node label meaningful:
 icons are decorative and are hidden from assistive technology.
 
-See [holiday planning](../examples/holiday-planning.workflow.json) for a complete workflow example.
+See holiday planning for a complete workflow example.

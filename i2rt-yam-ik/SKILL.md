@@ -5,9 +5,9 @@ metadata:
   publisher: google
 ---
 
-# I2RT YAM Inverse Kinematics (`mink` + `daqp` via [`YamIk`](scripts/yam_ik.py))
+# I2RT YAM Inverse Kinematics (`mink` + `daqp` via `YamIk`)
 
-Use bundled [`YamIk`](scripts/yam_ik.py) (`pip install mink daqp mujoco`, `<1 ms`/solve on Linux & macOS) parameterized by `arm_type` (`"yam"` or `"yam_pro"`) and `gripper_type` (`"linear_4310"`, `"crank_4310"`, `"linear_3507"`, `"flexible_4310"`, etc.) via `combine_arm_and_gripper_xml` — **never** load standalone `yam.xml` when driving a gripper-equipped arm because bare `yam.xml` has `nsite = 0`:
+Use bundled `YamIk` (`pip install mink daqp mujoco`, `<1 ms`/solve on Linux & macOS) parameterized by `arm_type` (`"yam"` or `"yam_pro"`) and `gripper_type` (`"linear_4310"`, `"crank_4310"`, `"linear_3507"`, `"flexible_4310"`, etc.) via `combine_arm_and_gripper_xml` — **never** load standalone `yam.xml` when driving a gripper-equipped arm because bare `yam.xml` has `nsite = 0`:
 
 1. **Dynamic `grasp_site` Jaw-Closing Axis & Wrist Camera Extrinsics**:
    - YAM has 3 parallel pitch axes (`J2 || J3 || J4`) and a `74.0 mm` `J4-J5`
@@ -34,7 +34,7 @@ Use bundled [`YamIk`](scripts/yam_ik.py) (`pip install mink daqp mujoco`, `<1 ms
        `ik.jaw_perp_axis_site || ±a` so `ik.closing_axis_site` closes across
        the object, wrapped by `±pi` around `J6 = 0` so `J6` stays inside
        `[-2.094, 2.094] rad`).
-2. **Reliable Seeding & Mandatory FK Verification ([yam_ik.py](scripts/yam_ik.py))**:
+2. **Reliable Seeding & Mandatory FK Verification (yam_ik.py)**:
    - Instantiate `ik = YamIk(arm_type=..., gripper_type=...)` once and call `q_goal = ik.solve(T_target, q_seed=...)`.
    - `Q_DEFAULT_SEED = [0.0, 1.2, 1.2, -1.2, 0.0, 0.0]` avoids stalling against `J4 in [-1.693, 1.571] rad` on downward grasps; pass `q_seed=q_actual[:6]` for local moves so `PostureTask` regularizes smoothly around the current configuration.
    - `YamIk.solve` enforces `solver="daqp"`, `ConfigurationLimit`, non-adjacent self-collision limits, frozen gripper DOFs (clamped to each model's `jnt_range`), fresh re-seeding every call, and strict MuJoCo FK verification (`pos_err <= 2 mm`), raising `ValueError` before motion if any phase waypoint is unreachable.

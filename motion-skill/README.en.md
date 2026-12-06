@@ -6,7 +6,7 @@
 
 ## Watch the reference
 
-[![48-second silent preview with real footage, motion graphics and Chinese captions](demo/motion-skill-preview.gif)](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
+[48-second silent preview with real footage, motion graphics and Chinese captions](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
 
 [Download the full video with audio](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4) · [Editable reference project](examples/voice-to-video/README.md)
 

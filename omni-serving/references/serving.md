@@ -56,4 +56,4 @@ For speech, distinguish text TTFT from first audio TTFP, report chunk-gap tails 
 | Corrupt/repeated/missing media | Payload shape/type, chunk identity/order, accumulation, completion event | Preserve trace and output; stop perf search and run output/transport tests |
 | Multi-GPU hang | Collective group, placement, per-rank startup/error and peer failure | Reproduce smallest supported topology, test affected native transport/collective |
 
-See [pinned quickstart, schema, deploy, modes and qwen-deploy](../../../references/evidence.md). Commands are source-checked recipes; they were not executed as GPU serving in this package.
+See [pinned quickstart, schema, deploy, modes and qwen-deploy](../../references/evidence.md). Commands are source-checked recipes; they were not executed as GPU serving in this package.

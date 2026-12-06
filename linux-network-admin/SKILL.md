@@ -37,7 +37,7 @@ CentOS Stream, Rocky, Alma, Oracle) uses **NetworkManager / `nmcli`** —
 (see the reference). In `sk-*` scripts gate config tooling on the detected
 family via `common.sh`. See
 [`references/networkmanager-reference.md`](references/networkmanager-reference.md)
-and [`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+and `docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -197,7 +197,7 @@ Guide* (netplan, systemd-networkd, systemd-resolved).
    try` (apply with revert), then re-read the specific interface/route/DNS
    state that changed and compare to the pre-change baseline before
    confirming. This is the same discipline
-   [`cisco-ios-patterns`](../../16-network-equipment/cisco-ios-patterns/SKILL.md#change-window-verification)
+   `cisco-ios-patterns`
    applies to router/switch changes — capture state, apply the smallest
    change, re-read and diff, only then persist.
 
@@ -413,4 +413,4 @@ journalctl -u chrony -n 50 --no-pager
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

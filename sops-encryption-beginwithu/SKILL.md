@@ -96,5 +96,5 @@ sops:
 
 ## Related Skills
 
-- [hashicorp-vault](../hashicorp-vault/) - Centralized secrets
-- [argocd-gitops](../../../devops/orchestration/argocd-gitops/) - GitOps integration
+- hashicorp-vault - Centralized secrets
+- argocd-gitops - GitOps integration

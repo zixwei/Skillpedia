@@ -3,7 +3,6 @@
 # 女娲.skill
 
 <p align="center">
-  <img src="assets/hero.gif" alt="女娲.skill 宣传动画" />
   <br/>
   <sub>动画由 huashu-motion 制作，女娲形象与每一种画风都由代码绘制</sub>
 </p>
@@ -349,7 +348,6 @@ nuwa-skill/
 | 📕 小红书 | [花叔](https://www.xiaohongshu.com/user/profile/5abc6f17e8ac2b109179dfdf) |
 | 💬 公众号 | 微信搜「花叔」或扫码关注 ↓ |
 
-<img src="wechat-qrcode.jpg" alt="公众号二维码" width="360">
 
 ## 许可证
 

@@ -122,7 +122,7 @@ from stable_baselines3.common.env_checker import check_env
 check_env(env, warn=True)
 ```
 
-See [the template](scripts/custom_env_template.py) and [environment guide](references/custom_environments.md).
+See the template and [environment guide](references/custom_environments.md).
 The template now observes both agent and random goal coordinates, shape `(4,)`;
 old shape `(2,)` checkpoints require retraining. `gym.make("CustomEnv-v0")` adds
 the 100-step time limit; direct `CustomEnv()` does not. `check_env` checks API
@@ -275,7 +275,7 @@ env = VecVideoRecorder(
 )
 ```
 
-Use [evaluate_agent.py](scripts/evaluate_agent.py), passing `algorithm=SAC` etc.
+Use evaluate_agent.py, passing `algorithm=SAC` etc.
 for the training algorithm and the normalization file from that exact checkpoint.
 The helper records one bounded clip. It raises on a missing requested statistics
 file. MaskablePPO requires the specialized contrib evaluator.

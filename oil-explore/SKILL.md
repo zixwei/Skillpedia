@@ -94,6 +94,6 @@ PREFS set oil-explore --host <宿主> --text "<合并后的完整文字>"
 ## 资源导航
 
 - [references/parallel-exploration.md](references/parallel-exploration.md)：进入 `thorough` 档并行探索时阅读，说明子系统切片原则与简报格式。
-- [scripts/repo_map.py](scripts/repo_map.py)：零第三方依赖的 Git 文件分布、规范入口、真实脚本列表（含 justfile 与 CI 命令）与 Worktree 快照工具。
-- [scripts/preferences.py](scripts/preferences.py)：读写本机个人偏好文件，零第三方依赖。
-- [tests/test_repo_map.py](tests/test_repo_map.py)、[tests/test_preferences.py](tests/test_preferences.py)：两个脚本的回归测试，仅在修改脚本时运行。
+- scripts/repo_map.py：零第三方依赖的 Git 文件分布、规范入口、真实脚本列表（含 justfile 与 CI 命令）与 Worktree 快照工具。
+- scripts/preferences.py：读写本机个人偏好文件，零第三方依赖。
+- tests/test_repo_map.py、tests/test_preferences.py：两个脚本的回归测试，仅在修改脚本时运行。

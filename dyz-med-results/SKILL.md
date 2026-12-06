@@ -72,7 +72,7 @@ description: >-
 
 ### 6. 可选只读数值对账
 
-仅在用户请求核对时，使用自包含标准库[对账脚本](scripts/check_result_consistency.py)。输入为显式
+仅在用户请求核对时，使用自包含标准库对账脚本。输入为显式
 工件清单、规范化结果JSON与有定位的报告值JSON；不通用提取Word/PDF、不运行统计模型、不改稿或源结果。
 现有YAML可继续人工读取；需要机器核对时在获准输出区另建JSON派生工件，同时绑定原件并人工核实转换。
 
@@ -116,5 +116,5 @@ python -B "<本技能目录>/scripts/check_result_consistency.py" paper/data/sta
 
 - [结果部分骨架](templates/results-section-skeleton.md)
 - [结果自查清单](templates/results-self-check-checklist.md)
-- [虚构示例](examples/worked-example-xelox-dfs.md)
+- 虚构示例
 - [报告规范参考](references/citation-list.md)

@@ -125,5 +125,5 @@ roleRef:
 
 ## Related Skills
 
-- [kubernetes-ops](../../../devops/orchestration/kubernetes-ops/) - K8s operations
-- [container-hardening](../container-hardening/) - Container security
+- kubernetes-ops - K8s operations
+- container-hardening - Container security

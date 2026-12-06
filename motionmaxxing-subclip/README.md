@@ -37,7 +37,7 @@ Code layers, local speech and catalog audio cost 0 credits. Paid steps are quote
 
 ## Reference
 
-The [Knotwork reference with sound](examples/knotwork-reference.mp4) and its [one-frame-per-second sheet](examples/knotwork-contact.jpg) were made by following the skill for an invented to-do app, 0 credits: checking a task pulls its loose thread taut, and the threads become the knot logo. The [silent preview](preview.mp4) is the hero.
+The Knotwork reference with sound and its one-frame-per-second sheet were made by following the skill for an invented to-do app, 0 credits: checking a task pulls its loose thread taut, and the threads become the knot logo. The silent preview is the hero.
 
 ## Changes and what is not included
 
@@ -47,9 +47,9 @@ Modified for Subclip: the upstream scripts (brand capture, render, `look.py`, `l
 
 ## Examples
 
-<p align="center"><a href="examples/knotwork-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motionmaxxing/knotwork-reference.gif" alt="1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model." width="480"></a><br><sub>1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model. <a href="examples/knotwork-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/motionmaxxing/knotwork-reference.gif" alt="1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model." width="480"><br><sub>1. Knotwork sting: loose task threads pulled taut become the knot logo. Code layers, measured eases, no AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/knotwork-contact.jpg" alt="2. One frame per second of the Knotwork sting: hook, five tasks tied off, knot lockup. No AI model." width="720"><br><sub>2. One frame per second of the Knotwork sting: hook, five tasks tied off, knot lockup. No AI model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the Knotwork sting: hook, five tasks tied off, knot lockup. No AI model.</sub></p>
 
 <p align="center"><sub>Test output made with this skill in Subclip for 0 credits, for an invented product. Three HyperFrames layers with the Motion runtime. Music: Electronic Perk loops by aikighost (CC0). Click, whoosh and ding from the Subclip catalog.</sub></p>
 

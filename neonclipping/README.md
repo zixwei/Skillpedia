@@ -54,9 +54,9 @@ Use long-to-shorts for a podcast; use this one for a stream.
 
 Two clips made by following this skill on [Inde Navarrette, Lets Play Phasmophobia (Part 01)](https://www.youtube.com/watch?v=voQeFH0DXYk), a Twitch-style stream that Inde Navarrette published under a Creative Commons Attribution licence (reuse allowed, shown on the video page). Credit goes to Inde Navarrette for the stream, her voice and her webcam.
 
-- [They killed me](examples/they-killed-me-face-gameplay.mp4): Face + gameplay layout, GTA Neon captions, opening heading.
-- [Spirit box](examples/spirit-box-circle-cam.mp4): Circle camera layout over the gameplay.
-- [Contact sheet](examples/neonclipping-contact-sheet.jpg): one frame per second from the first 10 seconds of both clips.
+- They killed me: Face + gameplay layout, GTA Neon captions, opening heading.
+- Spirit box: Circle camera layout over the gameplay.
+- Contact sheet: one frame per second from the first 10 seconds of both clips.
 
 The [worked example](references/worked-example.md) has the moment scores, boxes and settings. No AI model, zero credits; captions from the free local speech model.
 
@@ -73,7 +73,7 @@ It uses only Subclip's own tools. No outside API keys, no scripts to run.
 
 ## Licence
 
-This adaptation is shared under the AGPL-3.0, like the original. The NeonClipping name and logo belong to its author; this skill is an adaptation of its method and is not presented as NeonClipping itself. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+This adaptation is shared under the AGPL-3.0, like the original. The NeonClipping name and logo belong to its author; this skill is an adaptation of its method and is not presented as NeonClipping itself. See LICENSE and NOTICE.
 
 <!-- examples:start -->
 
@@ -81,11 +81,11 @@ This adaptation is shared under the AGPL-3.0, like the original. The NeonClippin
 
 <p align="center"><sub>Source video: <a href="https://www.youtube.com/watch?v=voQeFH0DXYk">Inde Navarrette | Lets Play Phasmophobia [Part 01]</a>, Inde Navarrette, CC BY</sub></p>
 
-<p align="center"><a href="examples/they-killed-me-face-gameplay.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/they-killed-me-face-gameplay.gif" alt="1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"></a><br><sub>1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. <a href="examples/they-killed-me-face-gameplay.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/they-killed-me-face-gameplay.gif" alt="1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"><br><sub>1. They killed me: facecam above gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. Play with sound</sub></p>
 
-<p align="center"><a href="examples/spirit-box-circle-cam.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/spirit-box-circle-cam.gif" alt="2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"></a><br><sub>2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. <a href="examples/spirit-box-circle-cam.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/neonclipping/spirit-box-circle-cam.gif" alt="2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model." width="480"><br><sub>2. Spirit box: circle facecam over gameplay, GTA Neon captions, 8 s heading. Inde Navarrette stream, CC BY. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/neonclipping-contact-sheet.jpg" alt="3. Contact sheet at 1 s: the first 10 s of both clips with heading, captions and credit line. No AI model." width="720"><br><sub>3. Contact sheet at 1 s: the first 10 s of both clips with heading, captions and credit line. No AI model.</sub></p>
+<p align="center"><br><sub>3. Contact sheet at 1 s: the first 10 s of both clips with heading, captions and credit line. No AI model.</sub></p>
 
 <p align="center"><sub>Clips cut with this skill in Subclip from Inde Navarrette, Lets Play Phasmophobia Part 01 (https://www.youtube.com/watch?v=voQeFH0DXYk), CC BY. Her own stream, voice and webcam; YouTube captions, no AI model, zero credits.</sub></p>
 

@@ -76,7 +76,7 @@ One block, `div.doc-database`, holding two parts, straight inside it: a `<script
 | `multi` | options by their names, apart by `, ` | `options` |
 | `date` | `2026-11-12` | |
 | `checkbox` | `✓` checked, empty unchecked | |
-| `url` | an address, or one `<a href="…">words</a>` (its value the address) | |
+| `url` | an address, or one `<a>words</a>` (its value the address) | |
 | `formula` | no cells | `formula` |
 
 Every column takes `id`, `name`, `type`, and `width` (pixels, 40 or more; else as wide as its kind is). `align` (`left`, `center`, `right`) is for a number, date or formula column. A field that is none of these is not read: there is no `format`, `choices`, `description` or `default`.

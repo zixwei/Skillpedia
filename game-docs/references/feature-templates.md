@@ -13,7 +13,7 @@ One folder per feature, `features/<slug>/` in the docs folder. `design.md` comes
 ~~~markdown
 # <Feature name>
 
-**Status:** designed · **Updated:** <YYYY-MM-DD> · [GDD](../../GDD.md)
+**Status:** designed · **Updated:** <YYYY-MM-DD> · GDD
 
 <One paragraph: what the player does and feels, and how it changes play. Name the pillar it serves.>
 
@@ -35,7 +35,7 @@ One folder per feature, `features/<slug>/` in the docs folder. `design.md` comes
 - <YYYY-MM-DD>: designed.
 ~~~
 
-Add these sections only when the feature needs them: **Interactions** (a table of the other features it touches, linked), **Feel and UI** (feedback per event, HUD, onboarding), **Non-goals** (what it deliberately doesn't do). When `implementation.md` and `testing.md` exist, add `· [Implementation](implementation.md) · [Testing](testing.md)` to the header.
+Add these sections only when the feature needs them: **Interactions** (a table of the other features it touches, linked), **Feel and UI** (feedback per event, HUD, onboarding), **Non-goals** (what it deliberately doesn't do). When `implementation.md` and `testing.md` exist, add `· Implementation · Testing` to the header.
 
 ## implementation.md: once code exists
 
@@ -44,7 +44,7 @@ Add these sections only when the feature needs them: **Interactions** (a table o
 ~~~markdown
 # <Feature name>: implementation
 
-**Updated:** <YYYY-MM-DD> · [Design](design.md) · [Testing](testing.md)
+**Updated:** <YYYY-MM-DD> · Design · Testing
 
 ## Approach
 <A few sentences: the shape of the solution and why. Name a rejected approach if it was a real option.>
@@ -74,14 +74,14 @@ Add when it matters: **Flow** (events emitted and consumed, update order, a stat
 ~~~markdown
 # <Feature name>: testing
 
-**Updated:** <YYYY-MM-DD> · [Design](design.md) · [Implementation](implementation.md)
+**Updated:** <YYYY-MM-DD> · Design · Implementation
 
 ## Acceptance criteria
 - [x] <Checkable statement, worded as narrowly as its proof>. *(`tests/<file>.test.ts` › <suite>)*
 - [x] <Statement>. *(manual check <date>: <device or browser>, <anything stubbed>)*
 - [ ] <The part not proven yet>. *(not proven: <no test / the test checks less / needs a device>)*
 
-Covered in [<other feature>](../<slug>/testing.md): <a rule whose criterion lives there>.
+Covered in <other feature>: <a rule whose criterion lives there>.
 
 ## Playtest checks
 1. *(steps a person runs, with the expected result and the device)*

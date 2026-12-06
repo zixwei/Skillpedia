@@ -60,7 +60,7 @@ python scripts/report_builder.py \
   --output /secure/review/report-validated.json
 ```
 
-Where an external JSON Schema validator is available, validate against [report-data.schema.json](../../templates/report-data.schema.json) as an additional check.
+Where an external JSON Schema validator is available, validate against report-data.schema.json as an additional check.
 
 ### 7. Inspect every export
 

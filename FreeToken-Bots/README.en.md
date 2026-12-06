@@ -158,7 +158,7 @@ opencode                           # /models: opencode/*-free (Zen free) or free
 ftb run opencode -- run "Explain this repository"   # the way that changes no files (injected through OPENCODE_CONFIG_CONTENT)
 ```
 
-Example: [examples/opencode.json](examples/opencode.json).
+Example: examples/opencode.json.
 
 ### Pi
 
@@ -168,7 +168,7 @@ ftb agent pi --apply               # merge into ~/.pi/agent/models.json (automat
 pi --provider freetoken --model auto
 ```
 
-The generated provider uses `api: "openai-completions"`, and every model has `cost` 0. Example: [examples/pi-models.json](examples/pi-models.json).
+The generated provider uses `api: "openai-completions"`, and every model has `cost` 0. Example: examples/pi-models.json.
 
 ### Codex CLI
 
@@ -209,9 +209,9 @@ ftb run aider      # = aider --model openai/auto --openai-api-base http://127.0.
 
 - Cline / Roo Code: Settings → API Provider, choose **OpenAI Compatible**, Base URL `http://127.0.0.1:8787/v1`, API Key `ftb-local`, Model ID `auto`.
 - Hermes Agent: in `hermes model`, choose a custom OpenAI-compatible endpoint and enter the same address and the model `auto` (the config format has not been verified on this machine).
-- Others: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` and set the model to `auto`; or `ftb run <command>`. Examples: [examples/curl.sh](examples/curl.sh), [examples/openai_sdk.py](examples/openai_sdk.py).
+- Others: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` and set the model to `auto`; or `ftb run <command>`. Examples: examples/curl.sh, examples/openai_sdk.py.
 
-**Adding an agent**: add one entry to `AGENTS` in [freetoken_bots/agents.py](freetoken_bots/agents.py); neither the router nor the core logic needs to change.
+**Adding an agent**: add one entry to `AGENTS` in freetoken_bots/agents.py; neither the router nor the core logic needs to change.
 
 ## ftb delegate: Zen free models for any agent
 
@@ -280,7 +280,7 @@ When scanning a platform fails, its models are not misreported as "removed".
 
 ## Configuration
 
-`ftb init` generates `~/.freetoken-bots/config.json`; you can also write only the keys you want to change (they are merged with the defaults). The full defaults are in [examples/config.example.json](examples/config.example.json).
+`ftb init` generates `~/.freetoken-bots/config.json`; you can also write only the keys you want to change (they are merged with the defaults). The full defaults are in examples/config.example.json.
 
 | Key | Default | Description |
 |---|---|---|

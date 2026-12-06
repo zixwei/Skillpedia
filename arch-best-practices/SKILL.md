@@ -34,7 +34,7 @@ description: >-
 - 若当前环境已启用 `context7` MCP（`resolve-library-id` $\rightarrow$ `query-docs`），优先拉取对应版本的最新官方示例与 API 签名，杜绝幻觉出已废弃配置。
 
 ### Step 2：用量化筛选脚本从顶级生产开源仓“扒真经”
-运行本技能自带的高信噪比仓库检索脚本 [find_gold_repos.mjs](./scripts/find_gold_repos.mjs)（自动剔除 `awesome-*` 纯列表、`tutorial/demo/starter` 玩具仓和超 1 年停更项目，优先匹配活跃维护的生产级 TS 仓库）：
+运行本技能自带的高信噪比仓库检索脚本 find_gold_repos.mjs（自动剔除 `awesome-*` 纯列表、`tutorial/demo/starter` 玩具仓和超 1 年停更项目，优先匹配活跃维护的生产级 TS 仓库）：
 
 ```bash
 node "<本技能目录>/scripts/find_gold_repos.mjs" "drizzle postgres cursor pagination"

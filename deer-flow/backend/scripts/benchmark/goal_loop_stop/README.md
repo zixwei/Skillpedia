@@ -22,9 +22,7 @@ re-entry and keeps the Goal active for a later user turn.
 | Last Goal stand-down reason | max_continuations_reached | loop_capped |
 | Run stop reason | loop_capped | loop_capped |
 
-![Controlled call counts](figures/call-counts.png)
 
-![Before and after control flow](figures/flow.png)
 
 The fixture deliberately sets the identical-call hard limit to 5 and the maximum
 Goal continuations to 1. Both chat-only runs retain the existing run status
@@ -70,7 +68,6 @@ a reload, against mocked Gateway responses. The production frontend renders the
 localized stop reason and retains the active Goal; this is separate from the
 native worker reproduction above.
 
-![Goal retained after a loop safety stop](figures/goal-status.png)
 
 ## Investigation context and scope
 
@@ -97,7 +94,7 @@ checks; other blockers and unclassified stop reasons keep their existing behavio
 - [Before](evidence/before.json), [after](evidence/after.json), and [CSV counts](evidence/comparison.csv)
 - [Source/version provenance](evidence/provenance.json)
 - [Historical investigation summary](evidence/investigation-context.json)
-- Figures: [call counts](figures/call-counts.png), [flow](figures/flow.png)
+- Figures: call counts, flow
 
 All committed results are synthetic counts and non-secret version/source metadata.
 They contain no provider requests, credentials, user messages or production logs.

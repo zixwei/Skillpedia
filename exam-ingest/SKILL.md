@@ -83,8 +83,8 @@ Activate when the confirmed workspace lacks its wiki, bank, or progress state; w
 
 Load the matching student wording before emitting a receipt:
 
-- `中文` → [`../../locales/zh/skills/exam-ingest.md`](../../locales/zh/skills/exam-ingest.md)
-- `English` → [`../../locales/en/skills/exam-ingest.md`](../../locales/en/skills/exam-ingest.md)
+- `中文` → [`../../locales/zh/skills/exam-ingest.md`](../zh/skills/exam-ingest.md)
+- `English` → [`../../locales/en/skills/exam-ingest.md`](../en/skills/exam-ingest.md)
 - `双语` → compose both packs block by block, Chinese first with a `> EN:` mirror
 
 `zh`, `en`, and `bilingual` are the persisted canonical values. `中文`, `English`, and `双语` are display/legacy input aliases normalized before storage.

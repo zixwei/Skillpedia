@@ -49,5 +49,5 @@ When an AI video clip ruins the Roblox aesthetic, the cause is almost always one
   1. `beatIntent` & single `audienceRead` (the joke readable without dialogue);
   2. `performance.gazeTarget` (`pupils tracking ...`) + `reactionCause` + `eyebrows`;
   3. `interaction` (`hand`, `propId`, controlled `intent` in `hold|present|tap|slam|point|drop|receive`, and `visibility: "camera-facing"`).
-- **`poor-readability` (Gate 10 · Thumbnail & Safe-Zone Readability)**: Keep actor silhouettes separated (`|dx| >= 0.28` or depth-staggered), never park a standing actor in front of `gazeTarget`, keep `chatEn` to `<= 4` words, and pass `--assets-dir <dir>` to verify `64×64` thumbnail/avatar contrast. See [`examples/subway-acting-versus-baseline/`](../examples/subway-acting-versus-baseline/) for a controlled single-variable comparison.
+- **`poor-readability` (Gate 10 · Thumbnail & Safe-Zone Readability)**: Keep actor silhouettes separated (`|dx| >= 0.28` or depth-staggered), never park a standing actor in front of `gazeTarget`, keep `chatEn` to `<= 4` words, and pass `--assets-dir <dir>` to verify `64×64` thumbnail/avatar contrast. See `examples/subway-acting-versus-baseline/` for a controlled single-variable comparison.
 

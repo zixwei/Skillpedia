@@ -18,7 +18,7 @@ metadata:
 
 Run this check once per task, never per phase.
 
-Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. This skill is mostly STOP criteria: its most valuable output is often a dated, evidence-backed `walk away`.
+Run [rea-bridge-triage](../rea-bridge-triage/SKILL.md) first. This skill is mostly STOP criteria: its most valuable output is often a dated, evidence-backed `walk away`.
 
 ## When to use
 
@@ -63,7 +63,7 @@ Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. This ski
 
 ## Dead ends
 
-- Replaying a captured challenge parameter — it is single-use; replay returns a "fresh challenge required" error. See [dead-ends.jsonl](../../data/dead-ends.jsonl).
+- Replaying a captured challenge parameter — it is single-use; replay returns a "fresh challenge required" error. See dead-ends.jsonl.
 - Solver services for invisible captcha variants whose tokens the target's risk engine silently rejects — correct answers, zero acceptance.
 - Treating a solver's "solved" response as success — success is upstream acceptance of the resulting request, nothing else.
 - Rotating egress or fingerprints to chase a behavior score — that is evasion at scale and farming-adjacent; see Guardrails.
@@ -71,10 +71,10 @@ Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. This ski
 
 ## Verification gate
 
-- [ ] Read and apply [bridge-verification](../../skills/bridge-verification/SKILL.md).
+- [ ] Read and apply [bridge-verification](../bridge-verification/SKILL.md).
 - [ ] For an `implement` verdict: offline reproduction evidence (3 captures, 1+ byte-for-byte match) is recorded.
-- [ ] Run [verify_bridge.py](../../tools/verify_bridge.py) against any bridge built from this assessment: `python3 ../../tools/verify_bridge.py --base-url <bridge-url> --api-key <bridge-key>`.
-- [ ] Result is PASS, including served-model checks — a working signature proves authenticity of requests, not honesty of models. Use [masking_simulator.py](../../tools/masking_simulator.py) to sanity-check detection.
+- [ ] Run verify_bridge.py against any bridge built from this assessment: `python3 ../../tools/verify_bridge.py --base-url <bridge-url> --api-key <bridge-key>`.
+- [ ] Result is PASS, including served-model checks — a working signature proves authenticity of requests, not honesty of models. Use masking_simulator.py to sanity-check detection.
 - IF the verdict is `walk away` THEN no gate applies; instead record the dead end with its measurements.
 
 ## Guardrails

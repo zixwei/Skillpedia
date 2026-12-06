@@ -96,245 +96,245 @@ Collected 2026-11-22. Every entry links to its public source. Counts describe th
 
 ### re-agentic
 
-- [Claude-BugHunter](elementalsouls/Claude-BugHunter) - 16707 stars. 83-skill bug bounty and red-team bundle with 681 disclosed-report patterns, triage gates, enterprise identity chains and
-- [ARTEX](BaaRai/ARTEX) - 15555 stars. Self-hosted multi-agent pentest platform with planner, workers, evidence-bound findings, scope gates and approval budget
+- Claude-BugHunter - 16707 stars. 83-skill bug bounty and red-team bundle with 681 disclosed-report patterns, triage gates, enterprise identity chains and
+- ARTEX - 15555 stars. Self-hosted multi-agent pentest platform with planner, workers, evidence-bound findings, scope gates and approval budget
 
 ### re-binary
 
-- [lief](lief-project/LIEF) - ? stars. Parse and modify ELF, PE, and Mach-O.
-- [pefile](erocarrera/pefile) - ? stars. Python PE parser.
-- [pyelftools](eliben/pyelftools) - ? stars. Python ELF and DWARF parser.
-- [capstone](capstone-engine/capstone) - ? stars. Disassembly framework.
+- lief - ? stars. Parse and modify ELF, PE, and Mach-O.
+- pefile - ? stars. Python PE parser.
+- pyelftools - ? stars. Python ELF and DWARF parser.
+- capstone - ? stars. Disassembly framework.
 
 ### re-binja
 
-- [borzacchiello/seninja](borzacchiello/seninja) - 361 stars. symbolic execution plugin for binary ninja
-- [fkie-cad/dewolf](fkie-cad/dewolf) - 237 stars. A research decompiler implemented as a Binary Ninja plugin.
-- [yrp604/bad64](yrp604/bad64) - 108 stars. Binja Arm64 Disassembler
-- [matteyeux/binja-diff](matteyeux/binja-diff) - 100 stars. Binary Ninja diffing tool
-- [withzombies/bnil-graph](withzombies/bnil-graph) - 89 stars. A BinaryNinja plugin to graph a BNIL instruction tree
-- [Vector35/tanto](Vector35/tanto) - 80 stars. Tantō slices functions into more consumable chunks
+- borzacchiello/seninja - 361 stars. symbolic execution plugin for binary ninja
+- fkie-cad/dewolf - 237 stars. A research decompiler implemented as a Binary Ninja plugin.
+- yrp604/bad64 - 108 stars. Binja Arm64 Disassembler
+- matteyeux/binja-diff - 100 stars. Binary Ninja diffing tool
+- withzombies/bnil-graph - 89 stars. A BinaryNinja plugin to graph a BNIL instruction tree
+- Vector35/tanto - 80 stars. Tantō slices functions into more consumable chunks
 
 ### re-bytecode
 
-- [Col-E/Recaf](Col-E/Recaf) - 7481 stars. The modern Java bytecode editor
-- [Jon-Becker/heimdall-rs](Jon-Becker/heimdall-rs) - 1648 stars. Heimdall is an advanced EVM smart contract toolkit specializing in bytecode analysis and extracting information from unv
-- [mirkosertic/Bytecoder](mirkosertic/Bytecoder) - 965 stars. Framework to interpret and transpile JVM bytecode to JavaScript, OpenCL or WebAssembly.
+- Col-E/Recaf - 7481 stars. The modern Java bytecode editor
+- Jon-Becker/heimdall-rs - 1648 stars. Heimdall is an advanced EVM smart contract toolkit specializing in bytecode analysis and extracting information from unv
+- mirkosertic/Bytecoder - 965 stars. Framework to interpret and transpile JVM bytecode to JavaScript, OpenCL or WebAssembly.
 
 ### re-capability
 
-- [capa](mandiant/capa) - ? stars. Identify capabilities from imports and structure.
-- [floss](mandiant/flare-floss) - ? stars. Extract obfuscated and stack strings.
+- capa - ? stars. Identify capabilities from imports and structure.
+- floss - ? stars. Extract obfuscated and stack strings.
 
 ### re-cfg
 
-- [google/binnavi](google/binnavi) - 2883 stars. BinNavi is a binary analysis IDE that allows to inspect, navigate, edit and annotate control flow graphs and call graphs
-- [DucPhamNgoc08/CodeVisualizer](DucPhamNgoc08/CodeVisualizer) - 702 stars. CodeVisualizer is a powerful VS Code extension that provides two main visualization capabilities: function-level flowcha
-- [danielplohmann/smda](danielplohmann/smda) - 264 stars. SMDA is a minimalist recursive disassembler library that is optimized for accurate Control Flow Graph (CFG) recovery fro
-- [ircmaxell/php-cfg](ircmaxell/php-cfg) - 247 stars. A Control Flow Graph implementation in PHP
-- [coetaur0/staticfg](coetaur0/staticfg) - 216 stars. Python3 control flow graph generator
-- [tech-srl/Nero](tech-srl/Nero) - 208 stars. Code and resources for the paper: "Neural Reverse Engineering of Stripped Binaries using Augmented Control Flow Graphs"
+- google/binnavi - 2883 stars. BinNavi is a binary analysis IDE that allows to inspect, navigate, edit and annotate control flow graphs and call graphs
+- DucPhamNgoc08/CodeVisualizer - 702 stars. CodeVisualizer is a powerful VS Code extension that provides two main visualization capabilities: function-level flowcha
+- danielplohmann/smda - 264 stars. SMDA is a minimalist recursive disassembler library that is optimized for accurate Control Flow Graph (CFG) recovery fro
+- ircmaxell/php-cfg - 247 stars. A Control Flow Graph implementation in PHP
+- coetaur0/staticfg - 216 stars. Python3 control flow graph generator
+- tech-srl/Nero - 208 stars. Code and resources for the paper: "Neural Reverse Engineering of Stripped Binaries using Augmented Control Flow Graphs"
 
 ### re-debugger
 
-- [unicorn-engine/unicorn](unicorn-engine/unicorn) - 9601 stars. Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)
-- [mohitmishra786/low-level-dev-skills](mohitmishra786/low-level-dev-skills) - 298 stars. A curated suite of AI agent skills for systems and low-level programming with C/C++, Rust, and Zig toolchains, covering 
-- [x64dbg](x64dbg/x64dbg) - ? stars. Windows user-mode debugger.
+- unicorn-engine/unicorn - 9601 stars. Unicorn CPU emulator framework (ARM, AArch64, M68K, Mips, Sparc, PowerPC, RiscV, S390x, TriCore, X86)
+- mohitmishra786/low-level-dev-skills - 298 stars. A curated suite of AI agent skills for systems and low-level programming with C/C++, Rust, and Zig toolchains, covering
+- x64dbg - ? stars. Windows user-mode debugger.
 - [windbg](Microsoft WinDbg) - ? stars. Windows kernel and user-mode debugger with TTD.
-- [pwndbg](pwndbg/pwndbg) - ? stars. GDB plugin for exploit development and heap inspection.
-- [gef](hugsy/gef) - ? stars. GDB plugin with exploit-oriented views.
+- pwndbg - ? stars. GDB plugin for exploit development and heap inspection.
+- gef - ? stars. GDB plugin with exploit-oriented views.
 
 ### re-decompiler
 
-- [icsharpcode/ILSpy](icsharpcode/ILSpy) - 27128 stars. .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
-- [Konloch/bytecode-viewer](Konloch/bytecode-viewer) - 15729 stars. A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
-- [jindrapetrik/jpexs-decompiler](jindrapetrik/jpexs-decompiler) - 6062 stars. JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, image
-- [charles2gan/GDA-android-reversing-Tool](charles2gan/GDA-android-reversing-Tool) - 4879 stars. the fastest and most powerful android decompiler(native tool working without Java VM) for the APK, DEX, ODEX, OAT, JAR, 
-- [zrax/pycdc](zrax/pycdc) - 4678 stars. C++ python bytecode disassembler and decompiler
-- [JetBrains/fernflower](JetBrains/fernflower) - 4448 stars. Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
+- icsharpcode/ILSpy - 27128 stars. .NET Decompiler with support for PDB generation, ReadyToRun, Metadata (&more) - cross-platform!
+- Konloch/bytecode-viewer - 15729 stars. A Java 8+ Jar & Android APK Reverse Engineering Suite (Decompiler, Editor, Debugger & More)
+- jindrapetrik/jpexs-decompiler - 6062 stars. JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, image
+- charles2gan/GDA-android-reversing-Tool - 4879 stars. the fastest and most powerful android decompiler(native tool working without Java VM) for the APK, DEX, ODEX, OAT, JAR,
+- zrax/pycdc - 4678 stars. C++ python bytecode disassembler and decompiler
+- JetBrains/fernflower - 4448 stars. Decompiler from Java bytecode to Java, used in IntelliJ IDEA.
 
 ### re-diff
 
-- [secretsquirrel/the-backdoor-factory](secretsquirrel/the-backdoor-factory) - 3446 stars. Patch PE, ELF, Mach-O binaries with shellcode new version in development, available only to sponsors
-- [sisong/HDiffPatch](sisong/HDiffPatch) - 2159 stars. a C\C++ library and command-line tools for Diff & Patch between binary files or directories(folder); cross-platform; run
-- [mendsley/bsdiff](mendsley/bsdiff) - 2147 stars. bsdiff and bspatch are libraries for building and applying patches to binary files.
-- [ddvk/remarkable-hacks](ddvk/remarkable-hacks) - 1772 stars. additional functionality via binary patching
-- [jmacd/xdelta](jmacd/xdelta) - 1392 stars. open-source binary diff, delta/differential compression tools, VCDIFF/RFC 3284 delta compression
-- [ovobrowsersupport/ovobrowser](ovobrowsersupport/ovobrowser) - 1288 stars. 源码级 Chromium 指纹内核，检测站按普通 Chrome 评分。Source-level Chromium fingerprint kernel that passes bot detection tests. Not JS inje
+- secretsquirrel/the-backdoor-factory - 3446 stars. Patch PE, ELF, Mach-O binaries with shellcode new version in development, available only to sponsors
+- sisong/HDiffPatch - 2159 stars. a C\C++ library and command-line tools for Diff & Patch between binary files or directories(folder); cross-platform; run
+- mendsley/bsdiff - 2147 stars. bsdiff and bspatch are libraries for building and applying patches to binary files.
+- ddvk/remarkable-hacks - 1772 stars. additional functionality via binary patching
+- jmacd/xdelta - 1392 stars. open-source binary diff, delta/differential compression tools, VCDIFF/RFC 3284 delta compression
+- ovobrowsersupport/ovobrowser - 1288 stars. 源码级 Chromium 指纹内核，检测站按普通 Chrome 评分。Source-level Chromium fingerprint kernel that passes bot detection tests. Not JS inje
 
 ### re-disassembler
 
-- [ghidra](NationalSecurityAgency/ghidra) - ? stars. NSA reverse-engineering framework with decompiler and headless mode.
-- [binaryninja](Vector35/binaryninja-api) - ? stars. Commercial reverse-engineering platform with BNIL and Python API. Headless needs a license.
-- [ida](hex-rays/ida) - ? stars. Industry decompiler and plugin ecosystem. IDA Free is limited.
-- [rizin](rizinorg/rizin) - ? stars. Command-first binary analysis framework and radare2 fork.
-- [radare2](radareorg/radare2) - ? stars. Long-running command-line reverse-engineering framework.
+- ghidra - ? stars. NSA reverse-engineering framework with decompiler and headless mode.
+- binaryninja - ? stars. Commercial reverse-engineering platform with BNIL and Python API. Headless needs a license.
+- ida - ? stars. Industry decompiler and plugin ecosystem. IDA Free is limited.
+- rizin - ? stars. Command-first binary analysis framework and radare2 fork.
+- radare2 - ? stars. Long-running command-line reverse-engineering framework.
 
 ### re-dynamic
 
-- [frida](frida/frida) - ? stars. Dynamic instrumentation toolkit for native and managed code.
-- [objection](sensepost/objection) - ? stars. Frida-powered mobile runtime exploration.
-- [dynamorio](DynamoRIO/dynamorio) - ? stars. Dynamic binary instrumentation framework.
-- [pin](intel/pin) - ? stars. Intel dynamic instrumentation.
+- frida - ? stars. Dynamic instrumentation toolkit for native and managed code.
+- objection - ? stars. Frida-powered mobile runtime exploration.
+- dynamorio - ? stars. Dynamic binary instrumentation framework.
+- pin - ? stars. Intel dynamic instrumentation.
 
 ### re-firmware
 
-- [reacher-z/Awesome-REA](reacher-z/Awesome-REA) - 3322 stars. Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols. 
-- [morluto/awesome-reverse-engineering](morluto/awesome-reverse-engineering) - 2273 stars. Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
-- [firmadyne/firmadyne](firmadyne/firmadyne) - 2129 stars. Platform for emulation and dynamic analysis of Linux-based firmware
-- [attify/firmware-analysis-toolkit](attify/firmware-analysis-toolkit) - 1642 stars. Firmware security research platform combining binary analysis, taint tracing, and emulation across IoT, edge AI, mobile 
-- [fkie-cad/FACT_core](fkie-cad/FACT_core) - 1476 stars. Firmware Analysis and Comparison Tool
-- [platomav/MEAnalyzer](platomav/MEAnalyzer) - 1353 stars. Intel Engine & Graphics Firmware Analysis Tool
+- reacher-z/Awesome-REA - 3322 stars. Curated tools, case studies and papers for reverse engineering websites, games, apps, binaries, firmware and protocols.
+- morluto/awesome-reverse-engineering - 2273 stars. Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
+- firmadyne/firmadyne - 2129 stars. Platform for emulation and dynamic analysis of Linux-based firmware
+- attify/firmware-analysis-toolkit - 1642 stars. Firmware security research platform combining binary analysis, taint tracing, and emulation across IoT, edge AI, mobile
+- fkie-cad/FACT_core - 1476 stars. Firmware Analysis and Comparison Tool
+- platomav/MEAnalyzer - 1353 stars. Intel Engine & Graphics Firmware Analysis Tool
 
 ### re-fuzz
 
-- [marin-m/pbtk](marin-m/pbtk) - 1700 stars. A toolset for reverse engineering and fuzzing Protobuf-based apps
+- marin-m/pbtk - 1700 stars. A toolset for reverse engineering and fuzzing Protobuf-based apps
 
 ### re-fuzzing
 
-- [aflpp](AFLplusplus/AFLplusplus) - ? stars. Coverage-guided fuzzer.
-- [libfuzzer](llvm/llvm-project) - ? stars. In-process coverage-guided fuzzer.
-- [honggfuzz](google/honggfuzz) - ? stars. Coverage-guided fuzzer with hardware feedback.
-- [syzkaller](google/syzkaller) - ? stars. Kernel syscall fuzzer.
-- [casr](ispras/casr) - ? stars. Crash report collection, deduplication, and severity.
-- [nyx](nyx-fuzz/Nyx) - ? stars. Snapshot fuzzing engine for AFL++.
+- aflpp - ? stars. Coverage-guided fuzzer.
+- libfuzzer - ? stars. In-process coverage-guided fuzzer.
+- honggfuzz - ? stars. Coverage-guided fuzzer with hardware feedback.
+- syzkaller - ? stars. Kernel syscall fuzzer.
+- casr - ? stars. Crash report collection, deduplication, and severity.
+- nyx - ? stars. Snapshot fuzzing engine for AFL++.
 
 ### re-ghidra
 
-- [bethington/ghidra-mcp](bethington/ghidra-mcp) - 6322 stars. Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, 
-- [Dryxio/reagent](Dryxio/reagent) - 2458 stars. Reconstruct and validate C/C++ code from compiled programs with AI.
-- [bootleg/ret-sync](bootleg/ret-sync) - 2416 stars. ret-sync is a set of plugins that helps to synchronize a debugging session (WinDbg/GDB/LLDB/OllyDbg2/x64dbg) with IDA/Gh
-- [KeenSecurityLab/BinAbsInspector](KeenSecurityLab/BinAbsInspector) - 1685 stars. BinAbsInspector: Vulnerability Scanner for Binaries
-- [fr0gger/awesome-ida-x64-olly-plugin](fr0gger/awesome-ida-x64-olly-plugin) - 1609 stars. A curated list of IDA x64DBG, Ghidra and OllyDBG plugins.
-- [AllsafeCyberSecurity/awesome-ghidra](AllsafeCyberSecurity/awesome-ghidra) - 1466 stars. A curated list of awesome Ghidra materials
+- bethington/ghidra-mcp - 6322 stars. Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading,
+- Dryxio/reagent - 2458 stars. Reconstruct and validate C/C++ code from compiled programs with AI.
+- bootleg/ret-sync - 2416 stars. ret-sync is a set of plugins that helps to synchronize a debugging session (WinDbg/GDB/LLDB/OllyDbg2/x64dbg) with IDA/Gh
+- KeenSecurityLab/BinAbsInspector - 1685 stars. BinAbsInspector: Vulnerability Scanner for Binaries
+- fr0gger/awesome-ida-x64-olly-plugin - 1609 stars. A curated list of IDA x64DBG, Ghidra and OllyDBG plugins.
+- AllsafeCyberSecurity/awesome-ghidra - 1466 stars. A curated list of awesome Ghidra materials
 
 ### re-gui
 
-- [cutter](rizinorg/cutter) - ? stars. Qt GUI for rizin.
+- cutter - ? stars. Qt GUI for rizin.
 
 ### re-hex
 
-- [WerWolv/ImHex](WerWolv/ImHex) - 56000 stars. 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
+- WerWolv/ImHex - 56000 stars. 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 
 ### re-ida
 
-- [mrexodia/ida-pro-mcp](mrexodia/ida-pro-mcp) - 13541 stars. AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
-- [mandiant/flare-ida](mandiant/flare-ida) - 2452 stars. IDA Pro utilities from FLARE team
-- [KasperskyLab/hrtng](KasperskyLab/hrtng) - 1974 stars. IDA Pro plugin with a rich set of features: decryption, deobfuscation, patching, lib code recognition and various pseudo
-- [airbus-seclab/bincat](airbus-seclab/bincat) - 1881 stars. Binary code static analyser, with IDA integration. Performs value and taint analysis, type reconstruction, use-after-fre
-- [illera88/Ponce](illera88/Ponce) - 1634 stars. IDA 2016 plugin contest winner! Symbolic Execution just one-click away!
-- [igogo-x86/HexRaysPyTools](igogo-x86/HexRaysPyTools) - 1544 stars. IDA Pro plugin which improves work with HexRays decompiler and helps in process of reconstruction structures and classes
+- mrexodia/ida-pro-mcp - 13541 stars. AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
+- mandiant/flare-ida - 2452 stars. IDA Pro utilities from FLARE team
+- KasperskyLab/hrtng - 1974 stars. IDA Pro plugin with a rich set of features: decryption, deobfuscation, patching, lib code recognition and various pseudo
+- airbus-seclab/bincat - 1881 stars. Binary code static analyser, with IDA integration. Performs value and taint analysis, type reconstruction, use-after-fre
+- illera88/Ponce - 1634 stars. IDA 2016 plugin contest winner! Symbolic Execution just one-click away!
+- igogo-x86/HexRaysPyTools - 1544 stars. IDA Pro plugin which improves work with HexRays decompiler and helps in process of reconstruction structures and classes
 
 ### re-il2cpp
 
-- [Perfare/Il2CppDumper](Perfare/Il2CppDumper) - 9689 stars. Unity il2cpp reverse engineer
-- [SamboyCoding/Cpp2IL](SamboyCoding/Cpp2IL) - 3131 stars. Work-in-progress tool to reverse unity's IL2CPP toolchain.
-- [dlang-community/Pegged](dlang-community/Pegged) - 547 stars. A Parsing Expression Grammar (PEG) module, using the D programming language.
-- [VBForumsCommunity/sqlite3win32](VBForumsCommunity/sqlite3win32) - 28 stars. VB-friendly sqlite3 library with __stdcall calling convention
+- Perfare/Il2CppDumper - 9689 stars. Unity il2cpp reverse engineer
+- SamboyCoding/Cpp2IL - 3131 stars. Work-in-progress tool to reverse unity's IL2CPP toolchain.
+- dlang-community/Pegged - 547 stars. A Parsing Expression Grammar (PEG) module, using the D programming language.
+- VBForumsCommunity/sqlite3win32 - 28 stars. VB-friendly sqlite3 library with __stdcall calling convention
 
 ### re-lab
 
-- [mandiant/flare-vm](mandiant/flare-vm) - 9343 stars. A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a revers
+- mandiant/flare-vm - 9343 stars. A collection of software installations scripts for Windows systems that allows you to easily setup and maintain a revers
 
 ### re-learning
 
-- [mytechnotalent/Reverse-Engineering](mytechnotalent/Reverse-Engineering) - 15232 stars. A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V arch
-- [cirosantilli/x86-assembly-cheat](cirosantilli/x86-assembly-cheat) - 896 stars. MOVED TO: https://cirosantilli.com/linux-kernel-module-cheat/userland-assembly with code at https://github.com/cirosanti
-- [ManojKumarPatnaik/Major-project-list](ManojKumarPatnaik/Major-project-list) - 262 stars. A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divid
-- [CNTRUN/Termux-command](CNTRUN/Termux-command) - 120 stars. char const* const commands[] = { "aapt", " aapt", " zipalign", "abduco", " abduco", "abook", " abook", "alpine", " alpin
+- mytechnotalent/Reverse-Engineering - 15232 stars. A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V arch
+- cirosantilli/x86-assembly-cheat - 896 stars. MOVED TO: https://cirosantilli.com/linux-kernel-module-cheat/userland-assembly with code at https://github.com/cirosanti
+- ManojKumarPatnaik/Major-project-list - 262 stars. A list of practical projects that anyone can solve in any programming language (See solutions). These projects are divid
+- CNTRUN/Termux-command - 120 stars. char const* const commands[] = { "aapt", " aapt", " zipalign", "abduco", " abduco", "abook", " abook", "alpine", " alpin
 
 ### re-malware
 
-- [rshipp/awesome-malware-analysis](rshipp/awesome-malware-analysis) - 14453 stars. Defund the Police.
-- [ytisf/theZoo](ytisf/theZoo) - 13596 stars. A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malw
-- [qilingframework/qiling](qilingframework/qiling) - 6194 stars. A True Instrumentable Binary Emulation Framework
-- [cuckoosandbox/cuckoo](cuckoosandbox/cuckoo) - 5956 stars. Cuckoo Sandbox is an automated dynamic malware analysis system
-- [RPISEC/Malware](RPISEC/Malware) - 4587 stars. Course materials for Malware Analysis by RPISEC
-- [alexandreborges/malwoverview](alexandreborges/malwoverview) - 4146 stars. Malwoverview is a first response tool for threat hunting across VirusTotal, Hybrid Analysis, URLHaus, Polyswarm, Malshar
+- rshipp/awesome-malware-analysis - 14453 stars. Defund the Police.
+- ytisf/theZoo - 13596 stars. A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malw
+- qilingframework/qiling - 6194 stars. A True Instrumentable Binary Emulation Framework
+- cuckoosandbox/cuckoo - 5956 stars. Cuckoo Sandbox is an automated dynamic malware analysis system
+- RPISEC/Malware - 4587 stars. Course materials for Malware Analysis by RPISEC
+- alexandreborges/malwoverview - 4146 stars. Malwoverview is a first response tool for threat hunting across VirusTotal, Hybrid Analysis, URLHaus, Polyswarm, Malshar
 
 ### re-mcp
 
-- [rehan-remade/universal-modder](rehan-remade/universal-modder) - 9832 stars. Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reve
-- [duty1g/x64dbg-mcp-server](duty1g/x64dbg-mcp-server) - 2855 stars. x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functional
-- [imjustprism/borer](imjustprism/borer) - 29 stars. Blazing fast, Rust-based reverse engineering tool built for humans and AI. Next-generation binary analysis in pure Rust:
-- [GeRiY/callgraph](GeRiY/callgraph) - 18 stars. A token-efficient code map for AI coding agents: outline, call graph, "who calls this?" and impact analysis without read
+- rehan-remade/universal-modder - 9832 stars. Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reve
+- duty1g/x64dbg-mcp-server - 2855 stars. x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functional
+- imjustprism/borer - 29 stars. Blazing fast, Rust-based reverse engineering tool built for humans and AI. Next-generation binary analysis in pure Rust:
+- GeRiY/callgraph - 18 stars. A token-efficient code map for AI coding agents: outline, call graph, "who calls this?" and impact analysis without read
 
 ### re-mobile
 
-- [OWASP/mastg](OWASP/mastg) - 13367 stars. The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing an
-- [majd/ipatool](majd/ipatool) - 12425 stars. Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, a
-- [firerpa/lamda](firerpa/lamda) - 8759 stars. Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MIT
-- [qybaihe/bla](qybaihe/bla) - 6396 stars. 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM
-- [alphaSeclab/awesome-reverse-engineering](alphaSeclab/awesome-reverse-engineering) - 5224 stars. Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500
-- [Ch0pin/medusa](Ch0pin/medusa) - 2373 stars. Mobile Edge-Dynamic Unified Security Analysis
+- OWASP/mastg - 13367 stars. The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing an
+- majd/ipatool - 12425 stars. Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, a
+- firerpa/lamda - 8759 stars. Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MIT
+- qybaihe/bla - 6396 stars. 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM
+- alphaSeclab/awesome-reverse-engineering - 5224 stars. Reverse Engineering Resources About All Platforms(Windows/Linux/macOS/Android/iOS/IoT) And Every Aspect! (More than 3500
+- Ch0pin/medusa - 2373 stars. Mobile Edge-Dynamic Unified Security Analysis
 
 ### re-network
 
-- [wireshark](wireshark/wireshark) - ? stars. Protocol analyzer.
-- [mitmproxy](mitmproxy/mitmproxy) - ? stars. Interactive HTTPS proxy.
+- wireshark - ? stars. Protocol analyzer.
+- mitmproxy - ? stars. Interactive HTTPS proxy.
 
 ### re-other
 
-- [BinaryAnalysisPlatform/bap](BinaryAnalysisPlatform/bap) - 2263 stars. Binary Analysis Platform
-- [redasm-dev/redasm](redasm-dev/redasm) - 1835 stars. The Open Source Disassembler
-- [komorra/NodeEditorWinforms](komorra/NodeEditorWinforms) - 612 stars. Node based user control / editor for Windows Forms
-- [babakhani/PersianDate](babakhani/PersianDate) - 607 stars. javascript date library for parsing, validating, manipulating, and formatting persian dates System.
-- [ScottDuncanAI/PID-to-Knowledge-Graph](ScottDuncanAI/PID-to-Knowledge-Graph) - 312 stars. P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned) into a process knowledge graph of flow
-- [ergrelet/cpplumber](ergrelet/cpplumber) - 90 stars. Static analysis tool based on clang, which detects source-to-binary information leaks in C and C++ projects
+- BinaryAnalysisPlatform/bap - 2263 stars. Binary Analysis Platform
+- redasm-dev/redasm - 1835 stars. The Open Source Disassembler
+- komorra/NodeEditorWinforms - 612 stars. Node based user control / editor for Windows Forms
+- babakhani/PersianDate - 607 stars. javascript date library for parsing, validating, manipulating, and formatting persian dates System.
+- ScottDuncanAI/PID-to-Knowledge-Graph - 312 stars. P&ID to Knowledge Graph: a Claude skill that turns P&ID PDFs (digital or scanned) into a process knowledge graph of flow
+- ergrelet/cpplumber - 90 stars. Static analysis tool based on clang, which detects source-to-binary information leaks in C and C++ projects
 
 ### re-parser
 
-- [orhun/binsider](orhun/binsider) - 4532 stars. Analyze ELF binaries like a boss 😼🕵️‍♂️
-- [taocpp/PEGTL](taocpp/PEGTL) - 2175 stars. Parsing Expression Grammar Template Library
-- [JusticeRage/Manalyze](JusticeRage/Manalyze) - 1156 stars. A static analyzer for PE executables.
-- [Washi1337/AsmResolver](Washi1337/AsmResolver) - 1139 stars. A library for creating, reading and editing PE files and .NET modules.
-- [trailofbits/pe-parse](trailofbits/pe-parse) - 912 stars. Principled, lightweight C/C++ PE parser
-- [hasherezade/bearparser](hasherezade/bearparser) - 657 stars. Portable Executable parsing library (from PE-bear)
+- orhun/binsider - 4532 stars. Analyze ELF binaries like a boss 😼🕵️‍♂️
+- taocpp/PEGTL - 2175 stars. Parsing Expression Grammar Template Library
+- JusticeRage/Manalyze - 1156 stars. A static analyzer for PE executables.
+- Washi1337/AsmResolver - 1139 stars. A library for creating, reading and editing PE files and .NET modules.
+- trailofbits/pe-parse - 912 stars. Principled, lightweight C/C++ PE parser
+- hasherezade/bearparser - 657 stars. Portable Executable parsing library (from PE-bear)
 
 ### re-patching
 
-- [chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020](chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020) - 325 stars. NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking f
-- [Adamkadaban/LearnPwn](Adamkadaban/LearnPwn) - 192 stars. Learn Binary Exploitation with sample problems and solutions
+- chrisneagu/FTC-Skystone-Dark-Angels-Romania-2020 - 325 stars. NOTICE This repository contains the public FTC SDK for the SKYSTONE (2019-2020) competition season. If you are looking f
+- Adamkadaban/LearnPwn - 192 stars. Learn Binary Exploitation with sample problems and solutions
 
 ### re-radare
 
-- [hteso/iaito](hteso/iaito) - 1461 stars. This project has been moved to:
-- [nowsecure/r2frida](nowsecure/r2frida) - 1457 stars. Radare2 and Frida better together.
-- [radareorg/radare2-book](radareorg/radare2-book) - 929 stars. The Official Radare2 Book
-- [radareorg/awesome-radare2](radareorg/awesome-radare2) - 738 stars. A curated list of awesome projects, articles and the other materials powered by Radare2
-- [aemmitt-ns/radius2](aemmitt-ns/radius2) - 638 stars. radius2 is a fast binary emulation and symbolic execution framework using radare2
-- [radareorg/r2ai](radareorg/r2ai) - 546 stars. LLM-based reversing for radare2
+- hteso/iaito - 1461 stars. This project has been moved to:
+- nowsecure/r2frida - 1457 stars. Radare2 and Frida better together.
+- radareorg/radare2-book - 929 stars. The Official Radare2 Book
+- radareorg/awesome-radare2 - 738 stars. A curated list of awesome projects, articles and the other materials powered by Radare2
+- aemmitt-ns/radius2 - 638 stars. radius2 is a fast binary emulation and symbolic execution framework using radare2
+- radareorg/r2ai - 546 stars. LLM-based reversing for radare2
 
 ### re-rust
 
-- [m4b/goblin](m4b/goblin) - 1574 stars. An impish, cross-platform binary parsing crate, written in Rust
-- [falconre/falcon](falconre/falcon) - 594 stars. Binary Analysis Framework in Rust
-- [fugue-re/fugue-core](fugue-re/fugue-core) - 186 stars. A binary analysis framework written in Rust.
-- [xmoezzz/rfvp](xmoezzz/rfvp) - 156 stars. A Non-Official Rust cross-platform implementation of the FVP engine & IDE
-- [JPCERTCC/rust-binary-analysis-research-ja](JPCERTCC/rust-binary-analysis-research-ja) - 73 stars. Rustで作成されたバイナリのリバースエンジニアリング調査レポート
-- [JPCERTCC/rust-binary-analysis-research-en](JPCERTCC/rust-binary-analysis-research-en) - 43 stars. Study of binaries created with Rust through reverse engineering
+- m4b/goblin - 1574 stars. An impish, cross-platform binary parsing crate, written in Rust
+- falconre/falcon - 594 stars. Binary Analysis Framework in Rust
+- fugue-re/fugue-core - 186 stars. A binary analysis framework written in Rust.
+- xmoezzz/rfvp - 156 stars. A Non-Official Rust cross-platform implementation of the FVP engine & IDE
+- JPCERTCC/rust-binary-analysis-research-ja - 73 stars. Rustで作成されたバイナリのリバースエンジニアリング調査レポート
+- JPCERTCC/rust-binary-analysis-research-en - 43 stars. Study of binaries created with Rust through reverse engineering
 
 ### re-signature
 
-- [yara](VirusTotal/yara) - ? stars. Pattern matching for malware families and packers.
+- yara - ? stars. Pattern matching for malware families and packers.
 
 ### re-source
 
-- [codeql](github/codeql) - ? stars. Semantic code query engine with data flow.
-- [joern](joernio/joern) - ? stars. Code property graph query engine.
-- [semgrep](semgrep/semgrep) - ? stars. Fast rule-based static analysis.
-- [weggli](weggli/weggli) - ? stars. Fast C/C++ syntax query tool.
-- [cppcheck](danmar/cppcheck) - ? stars. C/C++ static analyzer.
-- [infer](facebook/infer) - ? stars. Static analyzer for Java, C, C++, and Objective-C.
+- codeql - ? stars. Semantic code query engine with data flow.
+- joern - ? stars. Code property graph query engine.
+- semgrep - ? stars. Fast rule-based static analysis.
+- weggli - ? stars. Fast C/C++ syntax query tool.
+- cppcheck - ? stars. C/C++ static analyzer.
+- infer - ? stars. Static analyzer for Java, C, C++, and Objective-C.
 
 ### re-symbolic
 
-- [ConsenSysDiligence/mythril](ConsenSysDiligence/mythril) - 4278 stars. Mythril is a symbolic-execution-based securty analysis tool for EVM bytecode. It detects security vulnerabilities in sma
-- [trailofbits/manticore](trailofbits/manticore) - 3857 stars. Symbolic execution tool
-- [JonathanSalwan/VMProtect-devirtualization](JonathanSalwan/VMProtect-devirtualization) - 1555 stars. Playing with the VMProtect software protection. Automatic deobfuscation of pure functions using symbolic execution and L
-- [ksluckow/awesome-symbolic-execution](ksluckow/awesome-symbolic-execution) - 1505 stars. A curated list of awesome symbolic execution resources including essential research papers, lectures, videos, and tools.
-- [shellphish/driller](shellphish/driller) - 988 stars. Driller: augmenting AFL with symbolic execution!
-- [AngoraFuzzer/Angora](AngoraFuzzer/Angora) - 957 stars. Angora is a mutation-based fuzzer. The main goal of Angora is to increase branch coverage by solving path constraints wi
+- ConsenSysDiligence/mythril - 4278 stars. Mythril is a symbolic-execution-based securty analysis tool for EVM bytecode. It detects security vulnerabilities in sma
+- trailofbits/manticore - 3857 stars. Symbolic execution tool
+- JonathanSalwan/VMProtect-devirtualization - 1555 stars. Playing with the VMProtect software protection. Automatic deobfuscation of pure functions using symbolic execution and L
+- ksluckow/awesome-symbolic-execution - 1505 stars. A curated list of awesome symbolic execution resources including essential research papers, lectures, videos, and tools.
+- shellphish/driller - 988 stars. Driller: augmenting AFL with symbolic execution!
+- AngoraFuzzer/Angora - 957 stars. Angora is a mutation-based fuzzer. The main goal of Angora is to increase branch coverage by solving path constraints wi
 
 ### recon
 

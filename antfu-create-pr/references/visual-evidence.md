@@ -49,7 +49,7 @@ gh pr create \
 
 - Paths in `--attach` must match the paths in the body exactly; unmatched files are appended to the end of the body.
 - `gh pr edit --attach` and `gh pr comment --attach` work the same way for follow-ups.
-- A video reference (`![](path.mp4)`) alone in its paragraph renders as a player.
+- A video reference () alone in its paragraph renders as a player.
 - Attaching requires push access to the repo. Only image and media types are accepted.
 
 After creating the PR, open it and confirm every image renders and matches its label. Do not probe the asset URLs with GET/HEAD; anonymous requests can return 404 while the image still renders inside GitHub.

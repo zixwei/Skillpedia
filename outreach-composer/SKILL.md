@@ -27,7 +27,7 @@ The single most repeated condition owners set is some version of "without soundi
 
 ## Step 1 — Learn the voice before writing anything
 
-Read [the shared voice profile](../../shared/voice-profile.md) first. If a profile already exists there, use it and skip to Step 2 — rebuilding it every time wastes the owner's patience and produces drift.
+Read [the shared voice profile](../shared/voice-profile.md) first. If a profile already exists there, use it and skip to Step 2 — rebuilding it every time wastes the owner's patience and produces drift.
 
 If there is no profile, build one from evidence:
 
@@ -137,7 +137,7 @@ The sequence is approved, queued or drafted, and every touch is logged. The natu
 
 ## Reference files
 
-- [`../../shared/voice-profile.md`](../../shared/voice-profile.md) — the owner's voice, shared by every skill that writes in their name
+- [`../../shared/voice-profile.md`](../shared/voice-profile.md) — the owner's voice, shared by every skill that writes in their name
 - `reference/sequence_patterns.md` — structure and cadence by scenario
 - `reference/slop_test.md` — the checklist that catches machine-written copy
 - `reference/output_template.md` — how sequences are presented for approval

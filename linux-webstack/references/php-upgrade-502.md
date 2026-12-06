@@ -50,7 +50,7 @@ and config provenance, tests/exit status, response-body witness, elapsed time,
 rollback result and residual risk. Without the host/logs this is a diagnosis
 plan; label the cause and recovery outcome NOT_ASSESSED.
 
-The disposable [502 lab](../../../tests/labs/web_502.sh) exercises listener
+The disposable 502 lab exercises listener
 migration, an observed502, correction, a rejected invalid configuration and
 actual rollback. It simulates an upgrade's listener change; it does not test a
 real package upgrade, systemd, SELinux or application-version compatibility.

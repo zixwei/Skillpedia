@@ -2,7 +2,7 @@
 
 A skill is only as good as an agent's ability to *find and apply* the right entry under a real
 problem. These evals test that, in two tiers, against a fixed set of realistic scenarios
-([`cases.jsonl`](cases.jsonl)) spanning both halves of the skill (remote-GPU operations on every
+(`cases.jsonl`) spanning both halves of the skill (remote-GPU operations on every
 platform family + the DL-training-debug layer, including the `convergence-debugging` and
 `data-pipeline` files).
 

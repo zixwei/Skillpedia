@@ -2,7 +2,7 @@
 
 [中文](README.md) | English
 
-[![Writing DNA Distiller: distill any author's writing style into reusable Writing DNA for AI agents](assets/writing-dna-hero-en.png)](https://moxt.ai/hub?view=skill&id=writing-dna-skill)
+[Writing DNA Distiller: distill any author's writing style into reusable Writing DNA for AI agents](https://moxt.ai/hub?view=skill&id=writing-dna-skill)
 
 Skill name: `writing-dna-skill`
 

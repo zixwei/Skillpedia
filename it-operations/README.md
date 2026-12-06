@@ -25,31 +25,31 @@ This skill provides expert guidance on all aspects of IT operations, from managi
 
 ### For New Operations Teams
 
-1. **Start with Monitoring** - [reference/monitoring.md](reference/monitoring.md)
+1. **Start with Monitoring** - reference/monitoring.md
    - Set up basic infrastructure monitoring (CPU, memory, disk, network)
    - Implement the Four Golden Signals (latency, traffic, errors, saturation)
    - Configure alerting with proper thresholds
    - Create operational dashboards
 
-2. **Establish Incident Response** - [reference/incident-management.md](reference/incident-management.md)
+2. **Establish Incident Response** - reference/incident-management.md
    - Define severity levels (P1-P4)
    - Document escalation procedures
    - Create on-call rotation
    - Build incident response runbooks
 
-3. **Document Infrastructure** - [reference/infrastructure.md](reference/infrastructure.md)
+3. **Document Infrastructure** - reference/infrastructure.md
    - Inventory all servers and systems
    - Document network topology
    - Establish capacity planning baseline
    - Create server provisioning procedures
 
-4. **Implement Backups** - [reference/backup-recovery.md](reference/backup-recovery.md)
+4. **Implement Backups** - reference/backup-recovery.md
    - Follow the 3-2-1 backup rule
    - Define RPO/RTO for each system
    - Automate backup processes
    - Test recovery procedures
 
-5. **Automate Repetitive Tasks** - [reference/automation.md](reference/automation.md)
+5. **Automate Repetitive Tasks** - reference/automation.md
    - Identify high-ROI automation opportunities
    - Start with scripts for common tasks
    - Progress to configuration management
@@ -84,11 +84,11 @@ it-operations/
 **Problem**: Alert fires indicating high CPU usage on production server
 
 **Response**:
-1. Check [monitoring.md](reference/monitoring.md) for diagnostic queries
-2. Follow incident response workflow in [incident-management.md](reference/incident-management.md)
+1. Check monitoring.md for diagnostic queries
+2. Follow incident response workflow in incident-management.md
 3. Investigate top CPU consumers
 4. Decision:
-   - If capacity issue: Scale up (see [infrastructure.md](reference/infrastructure.md))
+   - If capacity issue: Scale up (see infrastructure.md)
    - If application issue: Engage development team
    - If attack: Engage security team
 5. Document in post-incident review
@@ -97,20 +97,20 @@ it-operations/
 **Problem**: Critical application is completely down
 
 **Response**:
-1. Declare P1 incident ([incident-management.md](reference/incident-management.md))
+1. Declare P1 incident (incident-management.md)
 2. Activate incident response team
 3. Check recent changes (deployments, configuration)
 4. Review runbook for service (see SKILL.md)
 5. Consider rollback if recent deployment
-6. Restore from backup if data corruption ([backup-recovery.md](reference/backup-recovery.md))
+6. Restore from backup if data corruption (backup-recovery.md)
 7. Conduct blameless post-mortem
 
 ### Scenario 3: Capacity Planning
 **Problem**: Need to forecast infrastructure needs for next quarter
 
 **Response**:
-1. Collect baseline metrics ([monitoring.md](reference/monitoring.md))
-2. Analyze trends ([infrastructure.md](reference/infrastructure.md) - Capacity Planning section)
+1. Collect baseline metrics (monitoring.md)
+2. Analyze trends (infrastructure.md - Capacity Planning section)
 3. Calculate growth rate and forecast
 4. Plan procurement or cloud scaling
 5. Budget approval and execution
@@ -119,7 +119,7 @@ it-operations/
 **Problem**: Annual DR test is scheduled
 
 **Response**:
-1. Review DR plan ([backup-recovery.md](reference/backup-recovery.md))
+1. Review DR plan (backup-recovery.md)
 2. Notify stakeholders of test window
 3. Execute failover to DR site
 4. Validate all systems functional
@@ -132,7 +132,7 @@ it-operations/
 
 **Response**:
 1. Track time spent on tasks (weekly)
-2. Calculate automation ROI ([automation.md](reference/automation.md))
+2. Calculate automation ROI (automation.md)
 3. Prioritize high-impact, high-ROI tasks
 4. Develop automation (scripts, then configuration management)
 5. Measure time saved

@@ -393,7 +393,7 @@ Sort by severity **within** each tier, then by CVSS descending.
 | Remediation Effort | Medium |
 | Mitigation Type | Standard Mitigation |
 | Component | API Gateway |
-| Related Threats | [T01.S](2-stride-analysis.md#api-gateway), [T01.R](2-stride-analysis.md#api-gateway) |
+| Related Threats | [T01.S](skeletons/skeleton-stride-analysis.md#api-gateway), [T01.R](skeletons/skeleton-stride-analysis.md#api-gateway) |
 
 #### Description
 
@@ -485,13 +485,13 @@ The Report Files table MUST list `0-assessment.md` (this file) as the FIRST row,
 
 | File | Description |
 |------|-------------|
-| [0-assessment.md](0-assessment.md) | This document — executive summary, risk rating, action plan, metadata |
-| [0.1-architecture.md](0.1-architecture.md) | Architecture overview, components, scenarios, tech stack |
-| [1-threatmodel.md](1-threatmodel.md) | Threat model DFD diagram with element, flow, and boundary tables |
-| [1.1-threatmodel.mmd](1.1-threatmodel.mmd) | Pure Mermaid DFD source file |
-| [1.2-threatmodel-summary.mmd](1.2-threatmodel-summary.mmd) | Summary DFD (only if generated) |
-| [2-stride-analysis.md](2-stride-analysis.md) | Full STRIDE-A analysis for all components |
-| [3-findings.md](3-findings.md) | Prioritized security findings with remediation |
+| [0-assessment.md](skeletons/skeleton-assessment.md) | This document — executive summary, risk rating, action plan, metadata |
+| [0.1-architecture.md](skeletons/skeleton-architecture.md) | Architecture overview, components, scenarios, tech stack |
+| [1-threatmodel.md](skeletons/skeleton-threatmodel.md) | Threat model DFD diagram with element, flow, and boundary tables |
+| 1.1-threatmodel.mmd | Pure Mermaid DFD source file |
+| 1.2-threatmodel-summary.mmd | Summary DFD (only if generated) |
+| [2-stride-analysis.md](skeletons/skeleton-stride-analysis.md) | Full STRIDE-A analysis for all components |
+| [3-findings.md](skeletons/skeleton-findings.md) | Prioritized security findings with remediation |
 ```
 
 ⚠️ **`0-assessment.md` MUST be the first row.** The model consistently lists `0.1-architecture.md` first — that is WRONG. This file IS the front page of the report and lists itself first.

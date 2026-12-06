@@ -98,12 +98,12 @@ targets the agent wrote from its references, with sampled colours and proportion
 
 | Reference photo | Built frame | What the agent took from it |
 |---|---|---|
-| ![](../assets/gallery/refs/golden-line-ref-drone-side.jpg) | ![](../assets/gallery/golden-line-drone.jpg) | Side light from a low sun, ochre lit slopes against olive-brown shade, a plume over half the frame wide and two to three times as thick as the train is tall. |
-| ![](../assets/gallery/refs/golden-line-ref-viaduct.jpg) | ![](../assets/gallery/golden-line-viaduct.jpg) | The viaduct sweeping through the frame in a long curve, the train small against it, weathered masonry, dark pines with yellow birches. |
-| ![](../assets/gallery/refs/golden-line-ref-carriage.jpg) | ![](../assets/gallery/golden-line-window-seat.jpg) | Slanted window-shaped sun patches on crimson seats, glossy mahogany, a cream ceiling with a warm bounce, windows far brighter than the room. |
-| ![](../assets/gallery/refs/golden-line-ref-dusk.jpg) | ![](../assets/gallery/golden-line-dusk.jpg) | A sky that is still blue and lights every unlit surface blue, modest warm windows, the brightest point the headlamps, warm spill on the rails. |
-| ![](../assets/gallery/refs/paper-snow-ref-porch-house.jpg) | ![](../assets/gallery/paper-snow-close.jpg) | Porch house proportions, a picket fence, snow sitting on every ledge. |
-| ![](../assets/gallery/refs/paper-snow-ref-low-sun.jpg) | ![](../assets/gallery/paper-snow-sunrise.jpg) | A low winter sun on the pines and long blue shadows across the snow. |
+|  |  | Side light from a low sun, ochre lit slopes against olive-brown shade, a plume over half the frame wide and two to three times as thick as the train is tall. |
+|  |  | The viaduct sweeping through the frame in a long curve, the train small against it, weathered masonry, dark pines with yellow birches. |
+|  |  | Slanted window-shaped sun patches on crimson seats, glossy mahogany, a cream ceiling with a warm bounce, windows far brighter than the room. |
+|  |  | A sky that is still blue and lights every unlit surface blue, modest warm windows, the brightest point the headlamps, warm spill on the rails. |
+|  |  | Porch house proportions, a picket fence, snow sitting on every ledge. |
+|  |  | A low winter sun on the pines and long blue shadows across the snow. |
 
 The frame never copies the photo. It takes the light, the colour relationships and the proportions, and builds its own
 world with them.
@@ -117,12 +117,12 @@ run will produce.
 
 | Frame | The prompt it came from |
 |---|---|
-| ![](../assets/gallery/range/pine-lake-sunrise.jpg) | A misty pine lake at sunrise from ground level at the shoreline: low warm sun behind thin mist, reeds and wet stones close to the camera, a wooden dock in the middle distance, pine hills fading into pale haze. |
-| ![](../assets/gallery/range/neon-street-rain.jpg) | A narrow city street after rain at night, eye level: neon in pink and teal reflected in puddles, steam from a grate close to the camera, a tram line and balconies fading into blue haze. |
-| ![](../assets/gallery/range/alpine-village-blue-hour.jpg) | A small alpine village in snow at blue hour on a snowy lane: warm lit windows, a steaming chimney, a fence with snow caps close to the camera, pine slopes and a ridge fading into blue dusk. |
-| ![](../assets/gallery/range/canyon-road-golden-hour.jpg) | A desert canyon road at golden hour from a low drone height: red sandstone with deep warm shadows, a two-lane road curving away, scrub and rocks close to the camera, far mesas in warm haze. |
-| ![](../assets/gallery/range/tropical-cove.jpg) | A tropical cove at late morning from the beach: clear turquoise shallows over sand and dark reef, palm trunks and their shadows close to the camera, a green headland fading into bright haze. |
-| ![](../assets/gallery/range/autumn-forest-path.jpg) | An autumn forest path in the morning at ground level: low sun rays through orange and gold beech leaves, fallen leaves and a mossy log close to the camera, the path curving into blue-grey mist. |
+|  | A misty pine lake at sunrise from ground level at the shoreline: low warm sun behind thin mist, reeds and wet stones close to the camera, a wooden dock in the middle distance, pine hills fading into pale haze. |
+|  | A narrow city street after rain at night, eye level: neon in pink and teal reflected in puddles, steam from a grate close to the camera, a tram line and balconies fading into blue haze. |
+|  | A small alpine village in snow at blue hour on a snowy lane: warm lit windows, a steaming chimney, a fence with snow caps close to the camera, pine slopes and a ridge fading into blue dusk. |
+|  | A desert canyon road at golden hour from a low drone height: red sandstone with deep warm shadows, a two-lane road curving away, scrub and rocks close to the camera, far mesas in warm haze. |
+|  | A tropical cove at late morning from the beach: clear turquoise shallows over sand and dark reef, palm trunks and their shadows close to the camera, a green headland fading into bright haze. |
+|  | An autumn forest path in the morning at ground level: low sun rays through orange and gold beech leaves, fallen leaves and a mossy log close to the camera, the path curving into blue-grey mist. |
 
 Every one of them keeps the rules in section 6: one low sun, a named time of day, something close to the camera, and
 far layers fading into haze.

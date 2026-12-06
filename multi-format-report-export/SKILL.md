@@ -27,7 +27,7 @@ SARIF is primarily intended for exchanging static-analysis results. Use it for c
 
 ## Prerequisites
 
-- Report data follows [the canonical schema](../../templates/report-data.schema.json).
+- Report data follows the canonical schema.
 - Findings and evidence have passed [report quality assurance](../report-quality-assurance/SKILL.md).
 - Sensitive evidence has passed [redaction review](../evidence-redaction/SKILL.md).
 - The report owner has approved the format, recipients, classification and output location.

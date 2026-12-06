@@ -153,4 +153,4 @@ open "HTML文件路径"
 ## 其他资源
 
 - [输出规则与模板](references/output-rules.md) - 输出规则（LAW）、通用/对比查询输出格式模板
-- [脚本文件](scripts/cn_last30days.py) - Python 引擎（Python 3.8+，仅标准库）
+- 脚本文件 - Python 引擎（Python 3.8+，仅标准库）

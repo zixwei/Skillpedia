@@ -56,7 +56,7 @@ configured). Filter and rank the results yourself from the asset metadata.
 
 Copies the asset into the project (default subdir `library/`, or the `dir` you
 pass) and returns `{ "relPath": "assets/<hash>.png" }`. Reference that
-`relPath` from the HTML/CSS you write (e.g. `<img src="assets/ab12cd34ef.png">`).
+`relPath` from the HTML/CSS you write (e.g. `<img>`).
 
 ## Recipe
 

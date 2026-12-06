@@ -156,7 +156,7 @@ puts "Verification passed: $lint_report_file created ([expr {$file_size / 1024.0
 ## Step 4: Parse Report to CSV
 
 For Vivado ≥ 26.1, `$lint_report_file` is already a headerless CSV (`linter.csv`).
-For older versions, run [parse_lint_report.py](parse_lint_report.py) to convert the
+For older versions, run parse_lint_report.py to convert the
 `.rpt` file into the same CSV format.
 
 ```tcl

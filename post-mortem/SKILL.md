@@ -106,9 +106,9 @@ The dissent column from `/c-level-agents:boardroom` is the single most useful pi
 
 ## Related
 
-- Skill: [`decision-logger`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/decision-logger/SKILL.md)
+- Skill: [`decision-logger`](../decision-logger/SKILL.md)
 - Agent: [`cs-chief-of-staff`](references/cs-chief-of-staff.md)
-- Sibling: [`/executive-mentor:postmortem`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/executive-mentor/postmortem/SKILL.md) — adversarial single-decision post-mortem
+- Sibling: [`/executive-mentor:postmortem`](../executive-mentor/postmortem/SKILL.md) — adversarial single-decision post-mortem
 
 ---
 

@@ -49,7 +49,7 @@ Of the project's own files, it changes only `.gitignore`, with the line `docs/de
    - **Git:** read the user's rules about git, in `AGENTS.md`, `docs/agents/development-cycle.md` and their own words. A rule of theirs that bars git writes makes the commit theirs.
 
    [The capabilities](../method/references/capabilities.md), [the contract](../method/references/contract.md) and [the documents](../method/references/documents.md) hold the details: read one when a step needs it. Done when Playwright is ready, and what the demo shows is known.
-2. **Write.** The walkthrough, from [the template](assets/walkthrough.mjs):
+2. **Write.** The walkthrough, from the template:
    - Where `git check-ignore -v docs/demos/x.webm` prints nothing, add the line `docs/demos/*.webm` to `.gitignore`, creating it where there is none.
    - Name it `docs/demos/YYYY-MM-DD-<topic>.mjs`: today's date, and a topic of one to three lower-case words that no demo holds. To record a topic again after a change, copy its final walkthrough under today's date, with the draft mark, and fix what moved: the old pair stays as it is.
    - Fill `app` from the commands doc, or from the browser tests' own server: the command that serves the production build first, else the dev server, and its address. `size` stays 1280 by 720, or a phone's, such as 390 by 844, where the user asks.

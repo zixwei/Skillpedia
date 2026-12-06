@@ -119,7 +119,7 @@ gpg --batch --symmetric --cipher-algo AES256 \
 
 Key hygiene — store the passphrase/key off the server and never inside the
 backup it unlocks — is in the disaster-recovery
-[`backup-strategy.md`](../../../09-troubleshooting-and-recovery/linux-disaster-recovery/references/backup-strategy.md).
+[`backup-strategy.md`](../../linux-disaster-recovery/references/backup-strategy.md).
 
 [GROUNDING-GAP: borg and restic (deduplicating, encrypted, prune-aware backup
 tools) replace hand-rolled tar incrementals for many production cases. From

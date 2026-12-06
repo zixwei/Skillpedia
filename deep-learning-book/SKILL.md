@@ -158,9 +158,9 @@ high loss → saturation or dead units. NaN → numerics first. Change one thing
 
 ## Supporting Files
 
-- [glossary.md](glossary.md) — every key term with its chapter
-- [patterns.md](patterns.md) — techniques as instruments, with trade-offs
-- [cheatsheet.md](cheatsheet.md) — decision tables and defaults
+- glossary.md — every key term with its chapter
+- patterns.md — techniques as instruments, with trade-offs
+- cheatsheet.md — decision tables and defaults
 - [references/book_to_2026_delta.md](references/book_to_2026_delta.md) — what changed, per chapter
 - [references/prerequisite_map.md](references/prerequisite_map.md) — the real dependency graph
 - [references/study_method_canon.md](references/study_method_canon.md) — how to study a hard text

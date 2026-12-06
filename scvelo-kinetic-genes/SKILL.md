@@ -86,7 +86,7 @@ AnnData 0.13 `write_loom` is not used.
 
 ## Run the maintained workflow
 
-The [bundled script](scripts/rna_velocity_workflow.py) accepts local files and
+The bundled script accepts local files and
 never downloads a demonstration dataset on startup:
 
 ```bash

@@ -194,7 +194,7 @@ ledger and its human-skill/small-model counterexample before claiming transfer.
 
 ## Task solver and improver are different claims
 
-Use the [adaptation-interface records](../../../playbooks/planning/optimization-search-policy/references/papers-20261015/knowledge/adaptation-interfaces.md)
+Use the [adaptation-interface records](../optimization-search-policy/references/papers-20261015/knowledge/adaptation-interfaces.md)
 for Dream-RSI replay support, AIDE²'s separate inner/private/outer evaluation
 boundaries and JitRL's candidate-scoring prerequisites. A stronger task-solving
 agent is not automatically a stronger improver. The AIDE² improver comparison

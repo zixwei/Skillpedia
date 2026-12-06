@@ -92,8 +92,8 @@ Select the owner by the state or configuration you need to explain. Loading and 
 
 | Question | Existing owner and readset | Fixed source snapshot | Carried static inspection |
 | --- | --- | --- | --- |
-| Loading modes, mapping/locking and lazy tensors | [weight-loading-optimization §6](../../../../playbooks/optimization/weight-loading-optimization/SKILL.md); [loading readset](../../../../playbooks/optimization/weight-loading-optimization/references/llama-loading-readset.md) | `3e390af18de1131dda27913c00511725b4274c8a` | 2026-10-22 |
-| NUMA modes and generation/batch thread placement | [os-process-placement](../../../platforms/host/os-process-placement/SKILL.md); [NUMA/thread readset](../../../platforms/host/os-process-placement/references/llama-numa-thread-readset.md) | `3e390af18de1131dda27913c00511725b4274c8a` | 2026-10-22 |
+| Loading modes, mapping/locking and lazy tensors | weight-loading-optimization §6; loading readset | `3e390af18de1131dda27913c00511725b4274c8a` | 2026-10-22 |
+| NUMA modes and generation/batch thread placement | os-process-placement; NUMA/thread readset | `3e390af18de1131dda27913c00511725b4274c8a` | 2026-10-22 |
 | Decode progress, graph/input reuse and task/slot cancellation | [This runtime audit](#diagnostic-procedure); [runtime source notes](references/source-notes.md) | `707616feb5f379e99ff7442680a55b4a1704c7c9` | 2026-10-21 |
 
 The dates are carried source inspections, not native results. Apply each owner's prerequisites and readset at its own pinned revision. These snapshots do not establish an intervening version range or cross-backend compatibility.

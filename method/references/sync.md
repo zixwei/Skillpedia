@@ -9,7 +9,7 @@
 - **Its callers:** decide, for its decisions; architecture, for a changed stack or structure; design task, build task and close task, for a change they took, as [the change](change.md) says; close task, for what the task made stale; close sprint, for what the sprint built.
 - **In a subagent** where your host has one, on the model your host's map gives a build. Wait for its report. Without subagents, run it here, at the same point, and keep its report apart.
 - **The brief** holds:
-  - the absolute paths of the project, this file, documents.md, [the check](../scripts/check-docs.mjs) and your host's map;
+  - the absolute paths of the project, this file, documents.md, the check and your host's map;
   - the source, with its record's path: the decisions and what they replace, a change and its note or record, the closed task and the facts it added, or the closed sprint;
   - your list of documents to check, such as a task's "Documents to check on close";
   - from design task, build task or close task, that the task's file and design are its own: leave them, and report what in them is stale;

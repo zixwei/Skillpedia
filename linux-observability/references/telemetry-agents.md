@@ -309,7 +309,7 @@ If any of these are unacceptable, stay on the OSS `node_exporter` (or Telegraf
 ## API-key handling
 
 Both Telegraf (InfluxDB token) and Datadog (API key) need a long-lived secret
-on the host. Handle it the way the [`linux-secrets`](../../../02-users-access-and-secrets/linux-secrets/SKILL.md)
+on the host. Handle it the way the [`linux-secrets`](../../linux-secrets/SKILL.md)
 skill prescribes — do not hardcode it in a world-readable config or commit it
 to a config-management repo in plaintext:
 
@@ -336,7 +336,7 @@ to a config-management repo in plaintext:
   history (`history -c`) after any manual key handling.
 - Where your secrets tooling supports it (Vault, SOPS, cloud secret manager),
   template the env file at deploy time rather than storing the plaintext at
-  rest. See [`linux-secrets`](../../../02-users-access-and-secrets/linux-secrets/SKILL.md).
+  rest. See [`linux-secrets`](../../linux-secrets/SKILL.md).
 
 ---
 
@@ -347,5 +347,5 @@ to a config-management repo in plaintext:
 - [`log-forwarding.md`](log-forwarding.md) — log shipping (Telegraf and
   Datadog can also collect logs; rsyslog/fluent-bit/vector remain the
   vendor-neutral options).
-- [`linux-secrets`](../../../02-users-access-and-secrets/linux-secrets/SKILL.md) —
+- [`linux-secrets`](../../linux-secrets/SKILL.md) —
   secure handling of the InfluxDB token / Datadog API key.

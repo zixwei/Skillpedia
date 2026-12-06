@@ -74,11 +74,11 @@ single search. Then answer the user.
 
 ## Setup scripts
 
-[`scripts/`](scripts/) holds two setup scripts for the user, described in the
+`scripts/` holds two setup scripts for the user, described in the
 local-coding plugin README. They are not part of a task: never run them while
 you work on the user's request.
 
-- [`scripts/Set-LocalOutputCap.ps1`](scripts/Set-LocalOutputCap.ps1) caps the
+- `scripts/Set-LocalOutputCap.ps1` caps the
   local model's output tokens in the user's `providers.json`.
-- [`scripts/Update-LocalCodingPlugin.ps1`](scripts/Update-LocalCodingPlugin.ps1)
+- `scripts/Update-LocalCodingPlugin.ps1`
   installs or updates the plugin, then runs the cap script.

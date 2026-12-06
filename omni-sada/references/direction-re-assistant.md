@@ -10109,7 +10109,7 @@ Pages reference shared assets as `help/shared/foo.png` in HTML — JavaHelp reso
 
 1. **Anchor names must be globally unique across every HTML file in this module.** JavaHelpValidator treats the module as one namespace. Common collision risks: `RelatedTopics`, `Tips`, `Troubleshooting`, `Configuration`, `ProgramPath`. Prefer prefixed names: `Troubleshoot<Specific>`, `Config<Section>`.
 2. **Every `<A name="X">` referenced from `TOC_Source.xml` or another page must exist** with that exact case. Validator catches dangling targets.
-3. **Every `<IMG src="...">` and `<LINK href="...">` must resolve.** Either the asset is in `src/main/resources/help/shared/` (this module) or it's a known Ghidra core shared asset (`DefaultStyle.css`, `arrow.gif`, `close16.gif`, `note.yellow.png` — see `Ghidra/Framework/Help/src/main/resources/help/shared/`).
+3. **Every `<IMG>` and `<LINK>` must resolve.** Either the asset is in `src/main/resources/help/shared/` (this module) or it's a known Ghidra core shared asset (`DefaultStyle.css`, `arrow.gif`, `close16.gif`, `note.yellow.png` — see `Ghidra/Framework/Help/src/main/resources/help/shared/`).
 4. **`tocdef id` and `map.xml` entries must agree.** TOC ids are the contract for help-button targets in plugin UI code.
 5. **`<TITLE>` must be set** on every HTML file; missing titles fail validation.
 
@@ -10118,9 +10118,9 @@ Pages reference shared assets as `help/shared/foo.png` in HTML — JavaHelp reso
 - Write for humans, not for LLMs. Keep example prompts and capability tables; remove tool-by-tool parameter docs (commit 722d519 deleted ~7000 lines of those — they belong in the MCP tool descriptions, not help).
 - Use `<H1><A name="PageAnchor">` for the page title, `<H2><A name="...">`/`<H3>` for sections.
 - Wrap section bodies in `<BLOCKQUOTE>` to match Ghidra's house style.
-- For callouts: `<P><IMG border="0" src="help/shared/note.png" alt=""> ...</P>` (also `tip.png`, `warning.png`).
+- For callouts: `<P><IMG border="0" alt=""> ...</P>` (also `tip.png`, `warning.png`).
 - Use `<CODE>` for command names and paths; `<I>` for example prompts.
-- Cross-reference other pages with `<A href="ReVa_installation.html#Anchor">`.
+- Cross-reference other pages with `<A>`.
 
 ## Verifying before commit
 

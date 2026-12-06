@@ -134,7 +134,7 @@ import { GoogleMapsEmbed } from '@next/third-parties/google'
 
 | Pattern | Issue | Fix |
 |---------|-------|-----|
-| `<script src="...">` | No optimization | Use `next/script` |
+| `<script>` | No optimization | Use `next/script` |
 | `<Script>` without id | Can't track inline scripts | Add `id` attribute |
 | `<Script>` inside `<Head>` | Wrong placement | Move outside Head |
 | Inline GA/GTM scripts | No optimization | Use `@next/third-parties` |

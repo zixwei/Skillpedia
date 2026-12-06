@@ -13,7 +13,7 @@ whisper.cpp 逐段回听 ─▶ 逐字对齐 ─▶ 通用 Remotion 模板 + 代
 
 https://github.com/user-attachments/assets/b1b299ae-412f-4722-a6cc-b3edc19e1f8f
 
-▶ **成片**：上面直接播放（540p）· 清晰版 [ep01.mp4](examples/ep01-moss-lora/ep01.mp4)（3 分 38 秒 · 720p · 23 MB）· **推文**：[https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **仓库**：[github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
+▶ **成片**：上面直接播放（540p）· 清晰版 ep01.mp4（3 分 38 秒 · 720p · 23 MB）· **推文**：[https://x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **仓库**：[github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
 
 ## 一期工程长这样
 
@@ -41,10 +41,10 @@ my-episode/
 
 | | id | |
 |---|---|---|
-| <img src="assets/cast/moss_916.jpg" width="80"> | `moss` | 真人感主讲（MOSS-Image + 自训 moss01 LoRA） |
-| <img src="assets/cast/oliver_916.jpg" width="80"> | `oliver` | 英式黑框眼镜搭档 |
-| <img src="assets/cast/hoot_169.jpg" width="140"> | `hoot` | Pixar 风猫头鹰助教 |
-| <img src="assets/cast/chibi_916.jpg" width="80"> | `chibi` | 二次元 Q 版 |
+|  | `moss` | 真人感主讲（MOSS-Image + 自训 moss01 LoRA） |
+|  | `oliver` | 英式黑框眼镜搭档 |
+|  | `hoot` | Pixar 风猫头鹰助教 |
+|  | `chibi` | 二次元 Q 版 |
 
 新角色：`scripts/gen_image.py` 出首帧，写进 cast.json（`references/new-avatar.md`）。
 
@@ -80,6 +80,6 @@ cd edit && npx remotion render src/index.ts Explainer out/video.mp4
 | **H3 + Turbo 8 步 · 480×864 · 7–9 秒** | **~2–4.5 分钟**（双卡并行，25 段约 45 分钟） |
 
 ## 来源与授权
-- fork 自 [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)（MIT，见 [LICENSE-upstream](LICENSE-upstream)）：花字模板、48 个包装组件、回听 / 对齐 / 声音统一脚本来自上游。本 fork 把生成后端换成本地文生图 + MiniMax H3，加了通用文章讲解模板、声明式画面、角色库、多角色、多语言、双卡调度和配乐情绪预设。
+- fork 自 [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo)（MIT，见 LICENSE-upstream）：花字模板、48 个包装组件、回听 / 对齐 / 声音统一脚本来自上游。本 fork 把生成后端换成本地文生图 + MiniMax H3，加了通用文章讲解模板、声明式画面、角色库、多角色、多语言、双卡调度和配乐情绪预设。
 - 上游的主播形象图、风格预览图、包装图鉴是原作者的数字人，按上游 NOTICE 不随这里分发（见 [assets/README.md](assets/README.md)）。
 - 第三方组件见 [NOTICE.md](NOTICE.md)。所有角色都是 AI 生成的虚构人物，不对应真人或现有 IP，成片里标「AI 生成」。

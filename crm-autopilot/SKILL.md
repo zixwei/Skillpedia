@@ -79,7 +79,7 @@ Find them with `search_crm_objects` on deals: open pipeline stages only, filtere
 
 For deals that have gone quiet, draft the next touch rather than just flagging it. A flag creates work; a draft removes it.
 
-Write in the owner's voice per [the shared voice profile](../../shared/voice-profile.md) — if it has no profile yet, follow its "When there is no sample" instruction, ask for three emails the owner was happy with, and if they decline write plain and neutral and say the drafts are un-voiced. Never invent a personality. Ground every draft in what actually happened last — the last exchange, the last commitment, what was promised. Every draft waits for approval before sending.
+Write in the owner's voice per the shared voice profile — if it has no profile yet, follow its "When there is no sample" instruction, ask for three emails the owner was happy with, and if they decline write plain and neutral and say the drafts are un-voiced. Never invent a personality. Ground every draft in what actually happened last — the last exchange, the last commitment, what was promised. Every draft waits for approval before sending.
 
 Maintain the next-step queue: every open deal should have an owner, a next action, and a date. Deals with none are the ones that quietly die, and surfacing them is most of the value here.
 

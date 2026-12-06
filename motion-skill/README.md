@@ -38,13 +38,13 @@ ACE-Step 用于本地生成音乐，Motion Skill 负责画面与动作编排。*
 
 ## 先看 reference 效果
 
-[![48秒reference动图预览：实拍＋MG动效＋同步字幕](demo/motion-skill-preview.gif)](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
+[48秒reference动图预览：实拍＋MG动效＋同步字幕](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
 
 **上方是48秒循环动图预览（静音）。**
 
 ### ▶ [下载完整有声视频 · 1080p / 48秒 / 中文字幕](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
 
-[视频发布页](https://github.com/derek-zhuolin/motion-skill/releases/tag/v1.1.0-beta.1) · [仓库内的MP4原文件](demo/motion-skill-reference.mp4) · [可编辑reference工程](examples/voice-to-video/README.md)
+[视频发布页](https://github.com/derek-zhuolin/motion-skill/releases/tag/v1.1.0-beta.1) · 仓库内的MP4原文件 · [可编辑reference工程](examples/voice-to-video/README.md)
 
 
 **96 项动效机制研究 · 19 个分类 · 10 个生产组件 · 5 类语义结构 · 48 秒有声 reference**
@@ -133,7 +133,6 @@ python3 scripts/motion.py select-motion assets/semantic-plan.example.json \
 - [96 项机制目录、分类与缩略图](docs/EFFECTS.md)
 - [来源与参考者署名](ATTRIBUTION.md) · [许可范围](LICENSE_SCOPE.md)
 
-![16项动效研究预览：文字、卡片、流程与相机效果](docs/study-contact-sheet.png)
 
 上图是机制的单帧示意；在本地打开 `studies.html` 可逐项播放 96 项研究。它们是二维/SVG/CSS 研究和近似效果，不是 96 项全新发明，也不是本片用了 96 个效果。
 

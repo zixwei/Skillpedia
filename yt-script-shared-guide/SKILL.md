@@ -37,7 +37,7 @@ python3 "$YT_SKILL_DIR/hookscore.py" --hook "one line"      # score a single one
 and show a reason to expect the payoff. The times below suit a longer video; for Shorts, establish
 context in the first seconds and scale every beat to the requested runtime.
 
-1. **Hook.** Write FIVE against [the 21 formulas](hooks.json), run them through `hookscore.py`,
+1. **Hook.** Write FIVE against the 21 formulas, run them through `hookscore.py`,
    keep the strongest options, and report actual scores if run. If the user requests one final hook,
    select it and continue into the full script.
 2. **The turn** (0:15-0:45). Say what the video is going to do, in one sentence, and start doing it.

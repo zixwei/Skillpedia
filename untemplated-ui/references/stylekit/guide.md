@@ -47,19 +47,19 @@
 
 | 场景 | 组 | 条数 | 对比图 |
 | --- | --- | --- | --- |
-| 后台、仪表盘、管理工具 | [admin-tools](references/groups/admin-tools.md) | 10 | [对比图](assets/sheets/admin-tools.jpg) |
-| 官网、SaaS 营销页 | [saas-marketing](references/groups/saas-marketing.md) | 15 | [对比图](assets/sheets/saas-marketing.jpg) |
-| 落地页、首屏 | [landing-hero](references/groups/landing-hero.md) | 11 | [对比图](assets/sheets/landing-hero.jpg) |
-| 作品集、创意展示 | [portfolio-creative](references/groups/portfolio-creative.md) | 10 | [对比图](assets/sheets/portfolio-creative.jpg) |
-| 长文、文档、内容阅读 | [editorial-content](references/groups/editorial-content.md) | 9 | [对比图](assets/sheets/editorial-content.jpg) |
-| 电商、零售 | [ecommerce](references/groups/ecommerce.md) | 5 | [对比图](assets/sheets/ecommerce.jpg) |
-| 游戏、动漫、幻想 | [game-anime](references/groups/game-anime.md) | 20 | [对比图](assets/sheets/game-anime.jpg) |
-| 消费级 App 界面 | [consumer-app](references/groups/consumer-app.md) | 9 | [对比图](assets/sheets/consumer-app.jpg) |
-| 生活方式、自然、东方 | [lifestyle-natural](references/groups/lifestyle-natural.md) | 10 | [对比图](assets/sheets/lifestyle-natural.jpg) |
-| 复古、年代风格 | [retro-era](references/groups/retro-era.md) | 21 | [对比图](assets/sheets/retro-era.jpg) |
-| 表现主义、实验风格 | [expressive-experimental](references/groups/expressive-experimental.md) | 17 | [对比图](assets/sheets/expressive-experimental.jpg) |
-| 手绘、手作质感 | [handcrafted](references/groups/handcrafted.md) | 7 | [对比图](assets/sheets/handcrafted.jpg) |
-| 文化纹样、民族风 | [cultural-pattern](references/groups/cultural-pattern.md) | 4 | [对比图](assets/sheets/cultural-pattern.jpg) |
+| 后台、仪表盘、管理工具 | [admin-tools](references/groups/admin-tools.md) | 10 | 对比图 |
+| 官网、SaaS 营销页 | [saas-marketing](references/groups/saas-marketing.md) | 15 | 对比图 |
+| 落地页、首屏 | [landing-hero](references/groups/landing-hero.md) | 11 | 对比图 |
+| 作品集、创意展示 | [portfolio-creative](references/groups/portfolio-creative.md) | 10 | 对比图 |
+| 长文、文档、内容阅读 | [editorial-content](references/groups/editorial-content.md) | 9 | 对比图 |
+| 电商、零售 | [ecommerce](references/groups/ecommerce.md) | 5 | 对比图 |
+| 游戏、动漫、幻想 | [game-anime](references/groups/game-anime.md) | 20 | 对比图 |
+| 消费级 App 界面 | [consumer-app](references/groups/consumer-app.md) | 9 | 对比图 |
+| 生活方式、自然、东方 | [lifestyle-natural](references/groups/lifestyle-natural.md) | 10 | 对比图 |
+| 复古、年代风格 | [retro-era](references/groups/retro-era.md) | 21 | 对比图 |
+| 表现主义、实验风格 | [expressive-experimental](references/groups/expressive-experimental.md) | 17 | 对比图 |
+| 手绘、手作质感 | [handcrafted](references/groups/handcrafted.md) | 7 | 对比图 |
+| 文化纹样、民族风 | [cultural-pattern](references/groups/cultural-pattern.md) | 4 | 对比图 |
 
 总览与全部 slug 清单见 `references/catalog.md`。
 

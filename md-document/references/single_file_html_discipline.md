@@ -56,8 +56,8 @@ For a typical 100-500-line spec, the user gets a ~15-25 KB artifact they can ema
 
 ## Anti-patterns
 
-- ❌ `<link rel="stylesheet" href="./style.css">` — separate file = shareability broken.
-- ❌ `<script src="./app.js">` — same problem.
+- ❌ `<link rel="stylesheet">` — separate file = shareability broken.
+- ❌ `<script>` — same problem.
 - ❌ `cdn.tailwindcss.com` — 200 KB of unused atomic CSS.
 - ❌ `<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/some-icons">` — adds a third external; we don't need it.
 - ❌ Service worker registration — single-file artifacts aren't apps.

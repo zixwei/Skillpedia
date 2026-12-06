@@ -8,25 +8,25 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 | 场景组 | 适用 | 数量 | 明细 | 对比图 |
 | --- | --- | --- | --- | --- |
-| 后台与管理工具 `admin-tools` | 数据密集、长时间使用、对比度克制的应用界面；先保证信息层级与可读性，再考虑装饰。 | 10 | [明细](groups/admin-tools.md) | [图](../assets/sheets/admin-tools.jpg) |
-| 官网与 SaaS 营销页 `saas-marketing` | 面向客户的产品介绍、定价与信任建立；通常需要明确的字体级别与一个主色。 | 15 | [明细](groups/saas-marketing.md) | [图](../assets/sheets/saas-marketing.jpg) |
-| 落地页与首屏展示 `landing-hero` | 首屏冲击力、滚动叙事与转化引导；布局类风格多为整页结构。 | 11 | [明细](groups/landing-hero.md) | [图](../assets/sheets/landing-hero.jpg) |
-| 作品集与创意展示 `portfolio-creative` | 作品本身是主角，强调排版、白盒展示与作品数量对应的网格。 | 10 | [明细](groups/portfolio-creative.md) | [图](../assets/sheets/portfolio-creative.jpg) |
-| 内容阅读与文档 `editorial-content` | 长文、杂志式栏目与知识型内容；行高、栏宽和标题层级是主要参数。 | 9 | [明细](groups/editorial-content.md) | [图](../assets/sheets/editorial-content.jpg) |
-| 电商与零售 `ecommerce` | 商品陈列、价格层级与结账路径；图片占比与信任元素优先。 | 5 | [明细](groups/ecommerce.md) | [图](../assets/sheets/ecommerce.jpg) |
-| 游戏与动漫幻想 `game-anime` | 沉浸式娱乐、HUD、对话框与世界观表达；动效与氛围占比高。 | 20 | [明细](groups/game-anime.md) | [图](../assets/sheets/game-anime.jpg) |
-| 消费级应用界面 `consumer-app` | 高频使用的友好界面；状态颜色清晰、圆角与柔和阴影为主要语言。 | 9 | [明细](groups/consumer-app.md) | [图](../assets/sheets/consumer-app.jpg) |
-| 生活方式与自然东方 `lifestyle-natural` | 自然材质、暖调与东方留白气质；适合品牌与内容型产品。 | 10 | [明细](groups/lifestyle-natural.md) | [图](../assets/sheets/lifestyle-natural.jpg) |
-| 复古与年代风格 `retro-era` | 特定年代或流派的完整视觉语言；细节约束强，适合主题性产品。 | 21 | [明细](groups/retro-era.md) | [图](../assets/sheets/retro-era.jpg) |
-| 表现主义与实验风格 `expressive-experimental` | 强对比、强个性，适合作为差异化的界面主张；误用会降低可读性。 | 17 | [明细](groups/expressive-experimental.md) | [图](../assets/sheets/expressive-experimental.jpg) |
-| 手绘与手作质感 `handcrafted` | 模拟纸、笔、颜料等真实材料的触感；边缘不规则是风格特征而非缺陷。 | 7 | [明细](groups/handcrafted.md) | [图](../assets/sheets/handcrafted.jpg) |
-| 文化纹样与民族风 `cultural-pattern` | 以传统纹样、节庆色彩为主视觉；需考虑文化语境的使用边界。 | 4 | [明细](groups/cultural-pattern.md) | [图](../assets/sheets/cultural-pattern.jpg) |
+| 后台与管理工具 `admin-tools` | 数据密集、长时间使用、对比度克制的应用界面；先保证信息层级与可读性，再考虑装饰。 | 10 | [明细](groups/admin-tools.md) | 图 |
+| 官网与 SaaS 营销页 `saas-marketing` | 面向客户的产品介绍、定价与信任建立；通常需要明确的字体级别与一个主色。 | 15 | [明细](groups/saas-marketing.md) | 图 |
+| 落地页与首屏展示 `landing-hero` | 首屏冲击力、滚动叙事与转化引导；布局类风格多为整页结构。 | 11 | [明细](groups/landing-hero.md) | 图 |
+| 作品集与创意展示 `portfolio-creative` | 作品本身是主角，强调排版、白盒展示与作品数量对应的网格。 | 10 | [明细](groups/portfolio-creative.md) | 图 |
+| 内容阅读与文档 `editorial-content` | 长文、杂志式栏目与知识型内容；行高、栏宽和标题层级是主要参数。 | 9 | [明细](groups/editorial-content.md) | 图 |
+| 电商与零售 `ecommerce` | 商品陈列、价格层级与结账路径；图片占比与信任元素优先。 | 5 | [明细](groups/ecommerce.md) | 图 |
+| 游戏与动漫幻想 `game-anime` | 沉浸式娱乐、HUD、对话框与世界观表达；动效与氛围占比高。 | 20 | [明细](groups/game-anime.md) | 图 |
+| 消费级应用界面 `consumer-app` | 高频使用的友好界面；状态颜色清晰、圆角与柔和阴影为主要语言。 | 9 | [明细](groups/consumer-app.md) | 图 |
+| 生活方式与自然东方 `lifestyle-natural` | 自然材质、暖调与东方留白气质；适合品牌与内容型产品。 | 10 | [明细](groups/lifestyle-natural.md) | 图 |
+| 复古与年代风格 `retro-era` | 特定年代或流派的完整视觉语言；细节约束强，适合主题性产品。 | 21 | [明细](groups/retro-era.md) | 图 |
+| 表现主义与实验风格 `expressive-experimental` | 强对比、强个性，适合作为差异化的界面主张；误用会降低可读性。 | 17 | [明细](groups/expressive-experimental.md) | 图 |
+| 手绘与手作质感 `handcrafted` | 模拟纸、笔、颜料等真实材料的触感；边缘不规则是风格特征而非缺陷。 | 7 | [明细](groups/handcrafted.md) | 图 |
+| 文化纹样与民族风 `cultural-pattern` | 以传统纹样、节庆色彩为主视觉；需考虑文化语境的使用边界。 | 4 | [明细](groups/cultural-pattern.md) | 图 |
 
 ## 后台与管理工具 `admin-tools`（10）
 
 数据密集、长时间使用、对比度克制的应用界面；先保证信息层级与可读性，再考虑装饰。
 
-整组对比图：[../assets/sheets/admin-tools.jpg](../assets/sheets/admin-tools.jpg)
+整组对比图：../assets/sheets/admin-tools.jpg
 
 - `dashboard-layout` 仪表盘布局 / Dashboard Layout
 - `sidebar-fixed` 固定侧边栏布局 / Fixed Sidebar
@@ -45,7 +45,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 面向客户的产品介绍、定价与信任建立；通常需要明确的字体级别与一个主色。
 
-整组对比图：[../assets/sheets/saas-marketing.jpg](../assets/sheets/saas-marketing.jpg)
+整组对比图：../assets/sheets/saas-marketing.jpg
 
 - `corporate-clean` 企业简洁风 / Corporate Clean
 - `stripe-style` Stripe 风格 / Stripe Style
@@ -69,7 +69,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 首屏冲击力、滚动叙事与转化引导；布局类风格多为整页结构。
 
-整组对比图：[../assets/sheets/landing-hero.jpg](../assets/sheets/landing-hero.jpg)
+整组对比图：../assets/sheets/landing-hero.jpg
 
 - `hero-fullscreen` 全屏英雄区布局 / Fullscreen Hero
 - `cinematic-video-hero` 电影视频首屏 / Cinematic Video Hero
@@ -89,7 +89,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 作品本身是主角，强调排版、白盒展示与作品数量对应的网格。
 
-整组对比图：[../assets/sheets/portfolio-creative.jpg](../assets/sheets/portfolio-creative.jpg)
+整组对比图：../assets/sheets/portfolio-creative.jpg
 
 - `asymmetric-grid` 非对称网格 / Asymmetric Grid
 - `horizontal-gallery` 横滚画廊 / Horizontal Gallery
@@ -108,7 +108,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 长文、杂志式栏目与知识型内容；行高、栏宽和标题层级是主要参数。
 
-整组对比图：[../assets/sheets/editorial-content.jpg](../assets/sheets/editorial-content.jpg)
+整组对比图：../assets/sheets/editorial-content.jpg
 
 - `editorial` 编辑杂志风 / Editorial
 - `magazine-grid` 杂志网格布局 / Magazine Grid
@@ -126,7 +126,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 商品陈列、价格层级与结账路径；图片占比与信任元素优先。
 
-整组对比图：[../assets/sheets/ecommerce.jpg](../assets/sheets/ecommerce.jpg)
+整组对比图：../assets/sheets/ecommerce.jpg
 
 - `shopify-clean` 清爽电商 / Shopify Clean
 - `luxury-retail` 奢品零售 / Luxury Retail
@@ -140,7 +140,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 沉浸式娱乐、HUD、对话框与世界观表达；动效与氛围占比高。
 
-整组对比图：[../assets/sheets/game-anime.jpg](../assets/sheets/game-anime.jpg)
+整组对比图：../assets/sheets/game-anime.jpg
 
 - `pixel-art` 像素艺术风 / Pixel Art
 - `pixel-anime` 像素动漫风 / Pixel Anime
@@ -169,7 +169,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 高频使用的友好界面；状态颜色清晰、圆角与柔和阴影为主要语言。
 
-整组对比图：[../assets/sheets/consumer-app.jpg](../assets/sheets/consumer-app.jpg)
+整组对比图：../assets/sheets/consumer-app.jpg
 
 - `soft-ui` 柔和界面风 / Soft UI
 - `claymorphism` 粘土拟态 / Claymorphism
@@ -187,7 +187,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 自然材质、暖调与东方留白气质；适合品牌与内容型产品。
 
-整组对比图：[../assets/sheets/lifestyle-natural.jpg](../assets/sheets/lifestyle-natural.jpg)
+整组对比图：../assets/sheets/lifestyle-natural.jpg
 
 - `natural-organic` 自然有机风 / Natural Organic
 - `scandinavian` 北欧极简风 / Scandinavian Minimalism
@@ -206,7 +206,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 特定年代或流派的完整视觉语言；细节约束强，适合主题性产品。
 
-整组对比图：[../assets/sheets/retro-era.jpg](../assets/sheets/retro-era.jpg)
+整组对比图：../assets/sheets/retro-era.jpg
 
 - `retro-vintage` 复古怀旧风 / Retro Vintage
 - `vaporwave` 霓虹复古 / Neon Retro
@@ -236,7 +236,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 强对比、强个性，适合作为差异化的界面主张；误用会降低可读性。
 
-整组对比图：[../assets/sheets/expressive-experimental.jpg](../assets/sheets/expressive-experimental.jpg)
+整组对比图：../assets/sheets/expressive-experimental.jpg
 
 - `neo-brutalist` 新野兽派 / Neo-Brutalist
 - `neo-brutalist-soft` 柔和野兽派 / Neo-Brutalist Soft
@@ -262,7 +262,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 模拟纸、笔、颜料等真实材料的触感；边缘不规则是风格特征而非缺陷。
 
-整组对比图：[../assets/sheets/handcrafted.jpg](../assets/sheets/handcrafted.jpg)
+整组对比图：../assets/sheets/handcrafted.jpg
 
 - `sketch-style` 铅笔手绘风 / Sketch Style
 - `watercolor-style` 水彩画风 / Watercolor Style
@@ -278,7 +278,7 @@ StyleKit 共 148 条风格（26/09/2026 抓取），按使用场景分为 13 组
 
 以传统纹样、节庆色彩为主视觉；需考虑文化语境的使用边界。
 
-整组对比图：[../assets/sheets/cultural-pattern.jpg](../assets/sheets/cultural-pattern.jpg)
+整组对比图：../assets/sheets/cultural-pattern.jpg
 
 - `islamic-geometric` 伊斯兰几何 / Islamic Geometric
 - `indian-festive` 印度节庆 / Indian Festive

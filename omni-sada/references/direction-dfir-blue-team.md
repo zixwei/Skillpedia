@@ -976,7 +976,6 @@ OWASP Top 10 代表了 Web 应用最关键的安全风险。此映射将实操�
 ## README
 
 <p align="center">
-  <img src="assets/banner.png" alt="网络安全技能库" width="600">
 </p>
 
 <p align="center">
@@ -984,7 +983,7 @@ OWASP Top 10 代表了 Web 应用最关键的安全风险。此映射将实操�
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg?style=flat" alt="License"></a>
+  <img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg?style=flat" alt="License">
   <img src="https://img.shields.io/badge/skills-734%2B-brightgreen?style=flat" alt="Skills Count">
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/standard-agentskills.io-purple?style=flat" alt="Agent Skills"></a>
   <img src="https://img.shields.io/badge/platforms-26%2B-orange?style=flat" alt="Platforms">
@@ -1108,7 +1107,7 @@ skills/{skill-name}/
 
 ## 许可证
 
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg?style=flat" alt="License"></a>
+<img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg?style=flat" alt="License">
 
 本项目基于 Apache License 2.0 许可。详情请参阅 LICENSE（上游附件未随包分发：`LICENSE`；仅保留引用说明，测试方法以本文件已合并正文和当前工具输出为准）。
 
@@ -193092,7 +193091,7 @@ Web 相似度评分：{finding.get('ssdeep_score', 'N/A')}%
 
 | 元素 | 用途 |
 |---------|---------|
-| `<iframe src="target" style="opacity:0">` | 不可见目标框架覆盖层 |
+| `<iframe style="opacity:0">` | 不可见目标框架覆盖层 |
 | `<div class="decoy">` | 框架下方的可见诱饵内容 |
 | `sandbox` 属性 | 绕过 iframe 上的 JS 框架破坏 |
 
@@ -197579,7 +197578,7 @@ license: Apache-2.0
 | `<form action="target" method="POST">` | 跨域表单提交 |
 | `<input type="hidden">` | 预填充的表单参数 |
 | `document.getElementById().submit()` | 页面加载时自动提交 |
-| `<img src="target?action=delete">` | 通过图片标签的基于 GET 的 CSRF |
+| `<img>` | 通过图片标签的基于 GET 的 CSRF |
 
 ## OWASP 测试指南
 
@@ -259502,7 +259501,7 @@ license: Apache-2.0
   - HTML 正文：`<div>USER_INPUT</div>`
   - HTML 属性：`<input value="USER_INPUT">`
   - JavaScript 字符串：`var x = 'USER_INPUT';`
-  - URL 上下文：`<a href="USER_INPUT">`
+  - URL 上下文：`<a>`
   - CSS 上下文：`<div style="color: USER_INPUT">`
 
 ## 步骤二：反射型 XSS 测试

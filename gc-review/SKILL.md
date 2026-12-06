@@ -122,7 +122,7 @@ The `cs-general-counsel-advisor` agent orchestrates both tools plus 3 references
 
 ## Related
 
-- Skill: [`general-counsel-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md) — full skill with Python tools + references
+- Skill: [`general-counsel-advisor`](vendor/c-level-advisor/general-counsel-advisor/SKILL.md) — full skill with Python tools + references
 - Agent: [`cs-general-counsel-advisor`](references/cs-general-counsel-advisor.md)
 - Compliance execution: `../../../ra-qm-team/`
 - Adjacent: `${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/ma-playbook/`

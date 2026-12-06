@@ -128,7 +128,7 @@ Congrats - you just deployed your first Google Cloud resource!
 
 ## Reference Directory
 
--   [Google Cloud Setup Guide](reference/google-cloud-setup.md): Detailed
+-   Google Cloud Setup Guide: Detailed
     setup instructions and reference for Google Cloud onboarding.
 
 ## Validation Logic

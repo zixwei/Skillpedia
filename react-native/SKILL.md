@@ -20,9 +20,9 @@ Use this skill when building React Native apps that need embedded Zoom meeting j
 1. **[Lifecycle Workflow](concepts/lifecycle-workflow.md)** - init -> auth -> join/start -> in-meeting -> cleanup
 2. **[Architecture](concepts/architecture.md)** - JS wrapper, native bridge, iOS/Android SDK layers
 3. **[High-Level Scenarios](concepts/high-level-scenarios.md)** - practical product patterns
-4. **[Setup Guide](examples/setup-guide.md)** - install package + platform requirements
-5. **[Join Meeting Pattern](examples/join-meeting-pattern.md)** - JWT + meetingNumber + password
-6. **[Start Meeting Pattern](examples/start-meeting-pattern.md)** - ZAK-based host start
+4. **Setup Guide** - install package + platform requirements
+5. **Join Meeting Pattern** - JWT + meetingNumber + password
+6. **Start Meeting Pattern** - ZAK-based host start
 7. **[SKILL.md](SKILL.md)** - full navigation
 
 ## Core APIs (Wrapper)
@@ -60,9 +60,9 @@ See: **[Wrapper API](references/wrapper-api.md)**
 
 ## Related Skills
 
-- **[zoom-meeting-sdk](../SKILL.md)** - parent Meeting SDK hub
-- **[zoom-oauth](../../oauth/SKILL.md)** - auth flow and token management
-- **[zoom-general](../../general/SKILL.md)** - cross-product architecture decisions
+- **zoom-meeting-sdk** - parent Meeting SDK hub
+- **[zoom-oauth](../oauth/SKILL.md)** - auth flow and token management
+- **[zoom-general](../general/SKILL.md)** - cross-product architecture decisions
 
 ## Documentation Index
 
@@ -71,7 +71,7 @@ See: **[Wrapper API](references/wrapper-api.md)**
 1. [SKILL.md](SKILL.md)
 2. [Lifecycle Workflow](concepts/lifecycle-workflow.md)
 3. [Architecture](concepts/architecture.md)
-4. [Setup Guide](examples/setup-guide.md)
+4. Setup Guide
 
 ### Concepts
 
@@ -82,10 +82,10 @@ See: **[Wrapper API](references/wrapper-api.md)**
 
 ### Examples
 
-- [Setup Guide](examples/setup-guide.md)
-- [Join Meeting Pattern](examples/join-meeting-pattern.md)
-- [Start Meeting Pattern](examples/start-meeting-pattern.md)
-- [Provider Hook Pattern](examples/provider-hook-pattern.md)
+- Setup Guide
+- Join Meeting Pattern
+- Start Meeting Pattern
+- Provider Hook Pattern
 
 ### References
 

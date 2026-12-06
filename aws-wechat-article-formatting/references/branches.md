@@ -26,7 +26,7 @@ SKILL.md 只写主路径：选模版 → 跑 `format.py` → 得 `article.html`�
 
 ### 查找顺序
 
-内置组件在 [components/](components/)，用户自定义放 `.aws-article/presets/components/<名>.yaml`。组件还可**按骨架整套替换**：`components/<骨架名>/<组件名>.yaml`。
+内置组件在 components/，用户自定义放 `.aws-article/presets/components/<名>.yaml`。组件还可**按骨架整套替换**：`components/<骨架名>/<组件名>.yaml`。
 
 查找顺序：**内置基础版 → 骨架专属 → 用户自定义**，后者覆盖前者。
 

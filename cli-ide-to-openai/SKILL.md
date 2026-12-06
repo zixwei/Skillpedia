@@ -22,7 +22,7 @@ Derive an API lane from a desktop code-assistant app (CLI or IDE client),
 then expose it as an OpenAI-compatible endpoint. Evidence-first, per REA:
 every claim about the lane points to bundle content or a live probe.
 
-Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first.
+Run [rea-bridge-triage](../rea-bridge-triage/SKILL.md) first.
 This skill starts only after triage selected the client-lane pattern.
 
 ## When to use
@@ -76,12 +76,12 @@ This skill starts only after triage selected the client-lane pattern.
 5. **Decide the signing class.**
    - IF the lane accepts plain HTTPS plus the recovered headers THEN build
      a pass-through bridge from
-     [bridge.py](../../templates/bridge-skeleton/bridge.py) with header
+     bridge.py with header
      injection: store base URL and headers together in one connection
      record, translate request/response shapes, pass SSE through unchanged.
    - IF requests are additionally signed per-request (signature header that
      changes per body/timestamp) THEN stop building here and hand off to
-     [signature-and-captcha](../../skills/signature-and-captcha/SKILL.md)
+     [signature-and-captcha](../signature-and-captcha/SKILL.md)
      for a signature assessment before any bridge code is written.
    - IF signing is bound to a hardware or OS key you cannot inspect THEN
      treat as a dead end; record it and exit.
@@ -106,7 +106,7 @@ This skill starts only after triage selected the client-lane pattern.
 ## Dead ends
 
 - Guessing lane-version values after an HTTP 426 instead of re-dissecting
-  the updated bundle. See [dead-ends.jsonl](../../data/dead-ends.jsonl).
+  the updated bundle. See dead-ends.jsonl.
 - Concluding keys are dead from a single datacenter/VPN exit when the same
   keys succeed from a clean exit.
 - Bridging a catalog where every model is metered/premier on a free tier:
@@ -123,8 +123,8 @@ This skill starts only after triage selected the client-lane pattern.
 
 Mandatory, no exceptions:
 
-1. Complete [bridge-verification](../../skills/bridge-verification/SKILL.md).
-2. Run [verify_bridge.py](../../tools/verify_bridge.py) against the running
+1. Complete [bridge-verification](../bridge-verification/SKILL.md).
+2. Run verify_bridge.py against the running
    bridge with unique prompts per model.
 3. PASS requires: exit status PASS, served `model` equals requested model
    on every probe, streaming (SSE) checked, and the error path checked.

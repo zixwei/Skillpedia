@@ -1077,6 +1077,6 @@ logger.addFilter(PIIRedactingFilter())
 
 ## Related Skills
 
-- [alerting-oncall](../../observability/alerting-oncall/) - Alert workflows and on-call routing
-- [agent-evals](../agent-evals/) - Quality verification and evaluation pipelines
-- [sre-dashboards](../../observability/sre-dashboards/) - General SRE dashboard patterns
+- alerting-oncall - Alert workflows and on-call routing
+- agent-evals - Quality verification and evaluation pipelines
+- sre-dashboards - General SRE dashboard patterns

@@ -2,7 +2,7 @@
 
 中文 | [English](README.en.md)
 
-[![写作蒸馏器.skill：将任意作者的写作风格蒸馏成 Agent 可复用的 Writing DNA](assets/writing-dna-hero-zh.png)](https://moxt.ai/zh-CN/hub?view=skill&id=writing-dna-skill)
+[写作蒸馏器.skill：将任意作者的写作风格蒸馏成 Agent 可复用的 Writing DNA](https://moxt.ai/zh-CN/hub?view=skill&id=writing-dna-skill)
 
 英文名：`writing-dna-skill`
 

@@ -142,7 +142,7 @@ Touching a property that doesn't exist on a node's type throws `TypeError: node.
 - **`counterAxisAlignItems` is an enum**: only `'MIN' | 'CENTER' | 'MAX' | 'BASELINE'`. `'STRETCH'` / `'SPACE_BETWEEN'` fail. `primaryAxisAlignItems` has different valid values — don't confuse.
 - **There is NO `instance.swapMainComponent(...)`.** Use `instance.setProperties({...})` with the component-property variant value, OR `$fig.query(...).set({componentProperties: {...}})`. There IS `instance.swapComponent(component)` (different method name).
 
-Before referencing any property: (a) check `'<prop>' in node`, (b) gate by `if (node.type === 'FRAME' || ...)`, or (c) consult [plugin-api-standalone.d.ts](plugin-api-standalone.d.ts).
+Before referencing any property: (a) check `'<prop>' in node`, (b) gate by `if (node.type === 'FRAME' || ...)`, or (c) consult plugin-api-standalone.d.ts.
 
 ---
 

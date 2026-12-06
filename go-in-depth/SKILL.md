@@ -50,7 +50,7 @@ Workflow({ name: "go-in-depth", args: { query: "efficacy of intermittent fasting
 
 ## Workflow Script
 
-[scripts/workflow-script.js](scripts/workflow-script.js)
+scripts/workflow-script.js
 
 ## Limitations
 

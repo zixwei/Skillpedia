@@ -71,8 +71,8 @@ After searching, you'll see a table like this:
 
 | # | Title | Author | Views | Likes | Comments | Reposts | Publish Date | Type |
 |---|-------|--------|-------|-------|----------|---------|-------------|------|
-| 1 | [Trending article title truncated to 30 chars...](link) | Author Name | 12w | 3.2k | 412 | 89 | 2026-06-30 14:30 | Article |
-| 2 | [Another hot video title displayed...](link) | Another Author | 8.5w | 1.5k | 230 | 56 | 2026-06-30 12:00 | Video |
+| 1 | Trending article title truncated to 30 chars... | Author Name | 12w | 3.2k | 412 | 89 | 2026-06-30 14:30 | Article |
+| 2 | Another hot video title displayed... | Another Author | 8.5w | 1.5k | 230 | 56 | 2026-06-30 12:00 | Video |
 
 > 📄 CSV and HTML report saved to `~/Downloads/QoderToutiaoSearch/`.
 

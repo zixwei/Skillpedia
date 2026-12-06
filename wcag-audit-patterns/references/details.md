@@ -19,12 +19,8 @@ Check:
 
 ```html
 <!-- Good -->
-<img src="chart.png" alt="Sales increased 25% from Q1 to Q2" />
-<img src="decorative-line.png" alt="" />
 
 <!-- Bad -->
-<img src="chart.png" />
-<img src="decorative-line.png" alt="decorative line" />
 ```
 ````
 

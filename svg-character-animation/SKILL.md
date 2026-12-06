@@ -86,7 +86,7 @@ Record decisions with `update_project_director_brief` and `write_session_summary
 
 ## Reference
 
-A finished example: [bolt-reference.mp4](examples/bolt-reference.mp4). Bolt is a robot drawn from separate SVG parts in three short HyperFrames layers (walk in, talk and wave, celebrate). Mouth shapes switch on the loudness of a local text-to-speech voice in steps of 0.1 s, the eyes lead the head and arm, pivot markers fade in on the word pivot, and a hop ends the clip. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second.
+A finished example: bolt-reference.mp4. Bolt is a robot drawn from separate SVG parts in three short HyperFrames layers (walk in, talk and wave, celebrate). Mouth shapes switch on the loudness of a local text-to-speech voice in steps of 0.1 s, the eyes lead the head and arm, pivot markers fade in on the word pivot, and a hop ends the clip. The contact sheet shows one frame per second.
 
 ## Sources
 

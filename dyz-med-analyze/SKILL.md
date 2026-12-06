@@ -172,5 +172,5 @@ paper/data/stats/session-info.txt
 - `scripts/meta_analysis.py`：二分类 DerSimonian-Laird 随机效应 Meta 分析、95% PI、亚组与留一法。
 - `scripts/diagnostic_accuracy.py`：诊断试验 2×2、Wilson 95% CI、PPV/NPV/LR+/LR- 与 DeLong ROC-AUC。
 - [统计分析计划模板](templates/statistical-analysis-plan.md)
-- [虚构队列示例](examples/worked-example-cohort.md)
+- 虚构队列示例
 - [方法学与报告规范](references/methodology-references.md)

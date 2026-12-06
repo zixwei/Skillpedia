@@ -27,7 +27,7 @@ playwright install chromium
 
 ## 设计基线
 
-每页生图提示词末尾都会固定追加 [`references/design-baseline.txt`](references/design-baseline.txt) 中的一段话，它来自 55 张 1K 图的对照实验，用于稳定版面水准、禁掉常见模板杂物并保留安静的背景细节；完整写法与实验结论见 [`references/prompt-compiler.md`](references/prompt-compiler.md)。
+每页生图提示词末尾都会固定追加 `references/design-baseline.txt` 中的一段话，它来自 55 张 1K 图的对照实验，用于稳定版面水准、禁掉常见模板杂物并保留安静的背景细节；完整写法与实验结论见 [`references/prompt-compiler.md`](references/prompt-compiler.md)。
 
 ## 随附脚本清单
 
@@ -35,16 +35,16 @@ playwright install chromium
 
 | 脚本 | 用途 |
 | --- | --- |
-| [`scripts/brand_ref.py`](scripts/brand_ref.py) | 生成透明 Logo（深浅双版）与 `1280×720` 品牌参考卡 |
-| [`scripts/oiloil-image.mjs`](scripts/oiloil-image.mjs) | 可选生图 CLI（Node 22+ 零依赖，支持 `--size` / `--ref` / `--background transparent`） |
-| [`scripts/oiloil-connect.mjs`](scripts/oiloil-connect.mjs) | 本机文件夹连接器与本地 MCP stdio 服务（Node 22+ 零依赖，支持 `connect <folder> [--allow-write]` 与 `--mcp-stdio`） |
-| [`scripts/crop_asset.py`](scripts/crop_asset.py) | 本地坐标裁切，支持遮罩、去底与边缘渐隐 |
-| [`scripts/prepare_plate.py`](scripts/prepare_plate.py) | 压缩 >2 MiB 参考图（`prepare-ref`）、提取无构图色卡（`style-swatch`）与拼总览图（`stitch`） |
-| [`scripts/measure_slide_layout.py`](scripts/measure_slide_layout.py) | 吸色、底图纹理判定与 `1920×1080` 坐标骨架量测 |
-| [`scripts/deck_shell.py`](scripts/deck_shell.py) | 确定性组装无缝 `1920×1080` HTML 舞台 |
-| [`scripts/html_to_pptx.py`](scripts/html_to_pptx.py) | 通用 HTML→原生 `.pptx` 编译器（锁定 `<p:bg>`、原生表格/虚线、自动转码 WEBP） |
-| [`scripts/render_gradient.py`](scripts/render_gradient.py) | 无色带平滑渐变底图生成（可选） |
-| [`scripts/verify_deck.py`](scripts/verify_deck.py) | `--skip-pptx` 快速 HTML 核验与 HTML/PPTX 双端并排对比 |
+| `scripts/brand_ref.py` | 生成透明 Logo（深浅双版）与 `1280×720` 品牌参考卡 |
+| `scripts/oiloil-image.mjs` | 可选生图 CLI（Node 22+ 零依赖，支持 `--size` / `--ref` / `--background transparent`） |
+| `scripts/oiloil-connect.mjs` | 本机文件夹连接器与本地 MCP stdio 服务（Node 22+ 零依赖，支持 `connect <folder> [--allow-write]` 与 `--mcp-stdio`） |
+| `scripts/crop_asset.py` | 本地坐标裁切，支持遮罩、去底与边缘渐隐 |
+| `scripts/prepare_plate.py` | 压缩 >2 MiB 参考图（`prepare-ref`）、提取无构图色卡（`style-swatch`）与拼总览图（`stitch`） |
+| `scripts/measure_slide_layout.py` | 吸色、底图纹理判定与 `1920×1080` 坐标骨架量测 |
+| `scripts/deck_shell.py` | 确定性组装无缝 `1920×1080` HTML 舞台 |
+| `scripts/html_to_pptx.py` | 通用 HTML→原生 `.pptx` 编译器（锁定 `<p:bg>`、原生表格/虚线、自动转码 WEBP） |
+| `scripts/render_gradient.py` | 无色带平滑渐变底图生成（可选） |
+| `scripts/verify_deck.py` | `--skip-pptx` 快速 HTML 核验与 HTML/PPTX 双端并排对比 |
 
 ## 环境要求与生图配置
 
@@ -55,4 +55,4 @@ playwright install chromium
 ## 适用边界与许可
 
 - 面向 16:9 演示文稿；不用于纵向滚动官网、普通文档撰写，或直接编辑任意来源的复杂存量 `.pptx` 文件。
-- 本 Skill 基于 [MIT License](LICENSE) 开源。
+- 本 Skill 基于 MIT License 开源。

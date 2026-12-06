@@ -2,7 +2,6 @@
 
 [完整有声视频发布页](https://github.com/derek-zhuolin/motion-skill/releases/tag/v1.1.0-beta.1) · [直接下载MP4](https://github.com/derek-zhuolin/motion-skill/releases/download/v1.1.0-beta.1/motion-skill-reference.mp4)
 
-![48秒静音动图预览](../demo/motion-skill-preview.gif)
 
 ## 实际制作方式
 

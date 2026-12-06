@@ -13,9 +13,9 @@ IDEA -> 1 Brief -> 2 Reference sheets -> 3 Three video blocks -> 4 Voice -> 5 Cu
 
 ## Finished reference
 
-The seasons short opens with the myth that Earth is closer to the Sun in summer. It uses Earth's closest approach in January to set up a demonstration of how axial tilt changes the angle of sunlight and the length of the day. It pairs a Seedance 2 snowman shot with native image motion, editable diagrams, a separate narration track and captions. [Watch with sound](examples/seasons-globe.mp4). [Watch the silent hero](preview.mp4).
+The seasons short opens with the myth that Earth is closer to the Sun in summer. It uses Earth's closest approach in January to set up a demonstration of how axial tilt changes the angle of sunlight and the length of the day. It pairs a Seedance 2 snowman shot with native image motion, editable diagrams, a separate narration track and captions. Watch with sound. Watch the silent hero.
 
-The example uses a warm workshop look, a tilted globe and a two-card experiment to show how angled light spreads. [Workshop style key](examples/seasons-style-key.jpg). [Tilted globe sheet](examples/tilted-globe-sheet.jpg). [Sunlight footprint plate](examples/sunlight-footprint.jpg).
+The example uses a warm workshop look, a tilted globe and a two-card experiment to show how angled light spreads. Workshop style key. Tilted globe sheet. Sunlight footprint plate.
 
 Science sources for the seasons short. [NASA Space Place](https://spaceplace.nasa.gov/seasons/en/). [NOAA NESDIS](https://www.nesdis.noaa.gov/our-environment/solar-phenomena/changing-of-the-seasons).
 

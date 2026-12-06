@@ -384,6 +384,6 @@ jobs:
 
 ## Related Skills
 
-- [docker-management](../../containers/docker-management/) — Container image optimization
-- [github-actions](../../ci-cd/github-actions/) — CI/CD pipeline setup
-- [linux-administration](../../../infrastructure/servers/linux-administration/) — System-level tooling
+- docker-management — Container image optimization
+- github-actions — CI/CD pipeline setup
+- linux-administration — System-level tooling

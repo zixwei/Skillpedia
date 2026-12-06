@@ -2,7 +2,7 @@
 
 **原片**：PIXEL QUEST 像素冒险 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 8.07 / 10
 
-**源码**：[demos/20-pixel/](../demos/20-pixel/)
+**源码**：demos/20-pixel/
 
 ## 怎么用
 

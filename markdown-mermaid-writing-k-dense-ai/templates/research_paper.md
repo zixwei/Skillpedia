@@ -287,19 +287,26 @@ xychart-beta
 
 _All sources cited in this paper:_
 
-[^1]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^1]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^2]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^2]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^3]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^3]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^4]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^4]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^5]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^5]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^6]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^6]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
-[^7]: [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
+[^7]:
+    [Author/Org]. ([Year]). "[Title]." _[Publication]_. <https://example.com>
 
 ---
 

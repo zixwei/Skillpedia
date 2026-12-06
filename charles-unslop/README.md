@@ -1,6 +1,5 @@
 # charles-unslop
 
-![Show the actual product: a glossy sphere becomes a cited answer](examples/show-the-product.jpg)
 
 Turns a screen that looks AI-made into one with its own point of view.
 
@@ -22,9 +21,7 @@ Add `-g` to install it for every project, or copy this folder into `~/.claude/sk
 Fixes from my "20 Ways to Unslop AI Designs" reel, on pages that AI models built. The one at the top is "show the
 actual product".
 
-![Keep icons consistent: emoji become one set of line icons](examples/consistent-icons.jpg)
 
-![Add specificity to your headline: "Curiosity, meet clarity." becomes "Cited answers from papers."](examples/specific-headline.jpg)
 
 ## Try it
 

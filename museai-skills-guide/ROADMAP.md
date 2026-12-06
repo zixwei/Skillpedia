@@ -1,6 +1,6 @@
 # Roadmap
 
-The canonical public issue body is [`docs/roadmap-issue.md`](docs/roadmap-issue.md). Use the included maintenance script to create and pin it on GitHub.
+The canonical public issue body is `docs/roadmap-issue.md`. Use the included maintenance script to create and pin it on GitHub.
 
 - [x] Publish usage-audit prompt
 - [x] Add privacy-safe repository scaffold

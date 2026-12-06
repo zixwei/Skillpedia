@@ -1,7 +1,7 @@
 # LightningModule contracts
 
 Reviewed against Lightning 2.6.6. The executable example is
-[`template_lightning_module.py`](../scripts/template_lightning_module.py).
+`template_lightning_module.py`.
 Fragments with project-defined names below are illustrative.
 
 ## Model and hooks

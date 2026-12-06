@@ -2,7 +2,7 @@
 
 模拟纸、笔、颜料等真实材料的触感；边缘不规则是风格特征而非缺陷。
 
-整组对比图：[assets/sheets/handcrafted.jpg](../../assets/sheets/handcrafted.jpg)——本组 7 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/handcrafted.jpg——本组 7 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -34,7 +34,7 @@
 - 摘要：模拟铅笔手绘的设计风格，不规则线条边框、纸张纹理背景、手写字体感、素描阴影和涂鸦装饰，传达亲切温暖的手工质感。
 - English: A design style simulating pencil hand-drawing, with irregular line borders, paper texture backgrounds, handwritten font feel, sketch shadows, and doodle decorations, conveying a warm and approachable handcrafted texture.
 - 关键词：手绘、铅笔、素描、纸张、手写、涂鸦、不规则
-- 素材：[规格](../styles/sketch-style.md)｜[CSS 变量](../registry/sketch-style.json)｜[封面](../../assets/covers/sketch-style.svg)
+- 素材：[规格](../styles/sketch-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/sketch-style
 
 ## `watercolor-style` 水彩画风 / Watercolor Style
@@ -45,7 +45,7 @@
 - 摘要：灵感源自水彩画的设计风格，柔和的颜色渐变、模糊的边缘效果、纸张质感背景和流动的色彩扩散，传递艺术感与诗意。
 - English: A design style inspired by watercolor painting, featuring soft color gradients, blurred edge effects, paper texture backgrounds, and flowing color diffusion, conveying artistry and poetry.
 - 关键词：水彩、渐变、柔和、纸张、艺术、流动、诗意
-- 素材：[规格](../styles/watercolor-style.md)｜[CSS 变量](../registry/watercolor-style.json)｜[封面](../../assets/covers/watercolor-style.svg)
+- 素材：[规格](../styles/watercolor-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/watercolor-style
 
 ## `watercolor-art` 水彩艺术风 / Watercolor Art
@@ -56,7 +56,7 @@
 - 摘要：真实水彩画美学，柔和的水彩晕染、透明度叠加、纸张质感和艺术笔触，营造出如同水彩画作般的精致视觉体验。
 - English: Authentic watercolor aesthetics with organic bleeding edges, pigment pooling effects, paper texture overlays, and botanical watercolor accents, creating a natural and organic visual experience reminiscent of hand-painted watercolors.
 - 关键词：水彩、晕染、透明、纸张、艺术、笔触、留白
-- 素材：[规格](../styles/watercolor-art.md)｜[CSS 变量](../registry/watercolor-art.json)｜[封面](../../assets/covers/watercolor-art.svg)
+- 素材：[规格](../styles/watercolor-art.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/watercolor-art
 
 ## `hand-drawn-doodle` 手绘涂鸦风 / Hand-Drawn Doodle
@@ -67,7 +67,7 @@
 - 摘要：手绘线条、涂鸦插画、不规则形状和手写字体。像在笔记本上随手画出的设计，充满创意和趣味性，传达温暖亲切的手工感。
 - English: Hand-drawn lines, doodle illustrations, irregular shapes, and handwritten fonts. Like designs casually sketched in a notebook -- full of creativity and fun, conveying a warm and approachable handmade feel.
 - 关键词：手绘、涂鸦、插画、不规则、手写、创意
-- 素材：[规格](../styles/hand-drawn-doodle.md)｜[CSS 变量](../registry/hand-drawn-doodle.json)｜[封面](../../assets/covers/hand-drawn-doodle.svg)
+- 素材：[规格](../styles/hand-drawn-doodle.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/hand-drawn-doodle
 
 ## `paper-craft` 纸艺手作 / Paper Craft
@@ -78,7 +78,7 @@
 - 摘要：纸艺与剪纸风格，层叠纸张效果、柔和阴影暗示深度、手作质感边缘。适合儿童品牌、教育产品、创意工作室。
 - English: Paper craft and paper-cut style with layered paper effects, soft shadows suggesting depth, and handmade textured edges. Ideal for children's brands, educational products, and creative studios.
 - 关键词：纸艺、剪纸、手作、层叠、阴影、创意、质感
-- 素材：[规格](../styles/paper-craft.md)｜[CSS 变量](../registry/paper-craft.json)｜[封面](../../assets/covers/paper-craft.svg)
+- 素材：[规格](../styles/paper-craft.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/paper-craft
 
 ## `comic-style` 漫画风格 / Comic Style
@@ -89,7 +89,7 @@
 - 摘要：灵感源自漫画书和日式漫画的设计风格，浓重的墨线边框、网点填充、对话气泡、动作线和分镜面板布局，充满故事感和视觉冲击力。
 - English: A design style inspired by comic books and manga, featuring heavy ink-line borders, halftone fills, speech bubbles, action lines, and panel layouts, full of narrative and visual impact.
 - 关键词：漫画、manga、网点、对话气泡、分镜、动作线、墨线
-- 素材：[规格](../styles/comic-style.md)｜[CSS 变量](../registry/comic-style.json)｜[封面](../../assets/covers/comic-style.svg)
+- 素材：[规格](../styles/comic-style.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/comic-style
 
 ## `collage-art` 拼贴艺术风 / Collage Art
@@ -100,5 +100,5 @@
 - 摘要：杂志拼贴和混合材料美学，纸片剪切、多层叠加、撕纸边缘和混搭字体，营造充满创意和手工感的视觉冲击。
 - English: Magazine collage and mixed-media aesthetics with paper cutouts, multi-layer stacking, torn paper edges, and mixed typography, creating a visually impactful handcrafted creative experience.
 - 关键词：拼贴、剪贴、混合材质、多层、杂志、撕纸、混搭
-- 素材：[规格](../styles/collage-art.md)｜[CSS 变量](../registry/collage-art.json)｜[封面](../../assets/covers/collage-art.svg)
+- 素材：[规格](../styles/collage-art.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/collage-art

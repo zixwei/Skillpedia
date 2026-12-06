@@ -43,8 +43,8 @@ RHEL, CentOS Stream, Rocky, Alma, Oracle) equivalents are in the matrix and the
 In `sk-*` scripts, **do not hardcode either column** — call the `common.sh`
 primitives (`pkg_install`, `pkg_update`, `pkg_is_installed`, `ensure_epel`,
 `svc_name`) which resolve to the right command for the detected family. See
-[`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`linux-bash-scripting`](../linux-bash-scripting/SKILL.md) and
+`docs/multi-distro/plan.md`.
 
 **RHEL-family gotchas:** EPEL must be enabled (`ensure_epel`) for many extra
 packages on RHEL/Rocky/Alma — but **not** on Fedora, which ships them in the
@@ -105,14 +105,14 @@ surface is the same for everything here).
 
 ## References
 
-- [Current vulnerability triage and dated watchlist](../../docs/security/current-vulnerability-triage.md): match vendor package, release and exposure before choosing a remediation.
+- Current vulnerability triage and dated watchlist: match vendor package, release and exposure before choosing a remediation.
 
 
 - [`references/apt-reference.md`](references/apt-reference.md)
 - [`references/snap-reference.md`](references/snap-reference.md)
 - [`references/unattended-upgrades-reference.md`](references/unattended-upgrades-reference.md)
 - [`references/dnf-reference.md`](references/dnf-reference.md)
-- For PHP security updates and branch migrations, use [`linux-webstack/references/php-security-and-runtime-upgrades.md`](../../04-web-and-mail-services/linux-webstack/references/php-security-and-runtime-upgrades.md) alongside the package-family procedure here.
+- For PHP security updates and branch migrations, use [`linux-webstack/references/php-security-and-runtime-upgrades.md`](../linux-webstack/references/php-security-and-runtime-upgrades.md) alongside the package-family procedure here.
 
 ## Evidence Produced
 
@@ -398,4 +398,4 @@ sudo apt update
 
 ## Script availability
 
-No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in [the script inventory](../../docs/engine-design/script-inventory.md) until their source files are present.
+No wrapper commands for this skill are shipped in this checkout. Use the native procedures above; planned wrappers remain in the script inventory until their source files are present.

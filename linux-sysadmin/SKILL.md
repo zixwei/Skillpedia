@@ -100,11 +100,11 @@ If the server or catalogue cannot be inspected, return the top three plausible s
 
 ## References
 
-- [`docs/engine-design/spec.md`](../docs/engine-design/spec.md)
-- [`docs/engine-design/script-inventory.md`](../docs/engine-design/script-inventory.md)
-- [`meta/kaizen-improvement-system/SKILL.md`](../meta/kaizen-improvement-system/SKILL.md)
-- [`docs/continuous-improvement/linux-product-audit-checklist.md`](../docs/continuous-improvement/linux-product-audit-checklist.md)
-- [`docs/continuous-improvement/two-family-validation-and-recovery.md`](../docs/continuous-improvement/two-family-validation-and-recovery.md)
+- `docs/engine-design/spec.md`
+- `docs/engine-design/script-inventory.md`
+- `meta/kaizen-improvement-system/SKILL.md`
+- `docs/continuous-improvement/linux-product-audit-checklist.md`
+- `docs/continuous-improvement/two-family-validation-and-recovery.md`
 
 ## Server Context
 
@@ -129,9 +129,9 @@ Logs:      /var/log/linux-skills/
 ## Engine design
 
 All scripts and skills in this repo follow the conventions in
-[`docs/engine-design/spec.md`](../docs/engine-design/spec.md). The curated
+`docs/engine-design/spec.md`. The curated
 catalogue of ~88 scripts lives in
-[`docs/engine-design/script-inventory.md`](../docs/engine-design/script-inventory.md).
+`docs/engine-design/script-inventory.md`.
 Before writing or reviewing a script, load `linux-bash-scripting`.
 
 ## What Do You Need To Do?
@@ -280,7 +280,7 @@ Linux Server Management
   See `linux-repo-sync` — this is a binding standard on every server.
 - Backup credential files must always be mode 600.
 - Every `sk-*` script follows the conventions in
-  [`docs/engine-design/spec.md`](../docs/engine-design/spec.md) and sources
+  `docs/engine-design/spec.md` and sources
   `/usr/local/lib/linux-skills/common.sh`.
 - On a fresh server, run `sudo install-skills-bin core` once during setup.
   Individual skills lazy-install their own scripts on first use.

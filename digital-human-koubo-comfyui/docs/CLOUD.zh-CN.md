@@ -4,7 +4,7 @@
 
 本仓库的重点是本地 ComfyUI 路线。原项目 [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) 的云端路线（Grok Video、GPT Image、Wan）原样保留，每条片子可以自己选，也可以和本地路线混着用。
 
-<p align="center"><img src="images/cover.jpg" width="820" alt="一张照片 + 一句话，27 秒直播带货广告"></p>
+<p align="center"></p>
 
 > 这条 27 秒的直播间广告里，主播不存在。脸、声音、直播间、花字、价格动画，全是 AI 做的。
 > 输入只有一句话：「用这个数字人做一条 30 秒直播间广告，卖 WorkBuddy 上手课，10 节课 99 元，原价 999。」
@@ -14,14 +14,11 @@
 
 | | | |
 |:---:|:---:|:---:|
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/workbuddy-live-ad.mp4"><img src="gifs/workbuddy-live-ad.gif" width="230"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/renoise-koubo-huazi.mp4"><img src="gifs/renoise-koubo-huazi.gif" width="230"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/text-behind.mp4"><img src="gifs/text-behind.gif" width="300"></a> |
 | **直播间带货广告** · 9:16 · 27 秒<br>风格 B + 景深价格 ¥999→¥99<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/workbuddy-live-ad.mp4) | **产品推荐口播** · 9:16 · 89 秒<br>花字、动态表情、画中画<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/renoise-koubo-huazi.mp4) | **文字在人身后（景深字）** · 5 秒<br>Vision 人像抠图，三层合成<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/text-behind.mp4) |
 
 | | |
 |:---:|:---:|
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-ep2.mp4"><img src="gifs/tutorial-ep2.gif" width="400"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-digital-human-upgrade.mp4"><img src="gifs/tutorial-digital-human-upgrade.gif" width="400"></a> |
 | **保姆级教程** · 16:9 · 4 分 36 秒<br>数字人亲自讲「我是怎么被做出来的」（风格 D）<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-ep2.mp4) | **数字人升级版** · 16:9 · 5 分 55 秒<br>两位主播、六种语言、四个场景、猫狗角色（风格 E）<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/tutorial-digital-human-upgrade.mp4) |
-| <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/memt-launch.mp4"><img src="gifs/memt-launch.gif" width="400"></a> | <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/xiaolin-style-explainer.mp4"><img src="gifs/xiaolin-style-explainer.gif" width="400"></a> |
 | **发布解读** · 16:9 · 39 秒<br>主播在侧边，右侧代码动效（风格 C）<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/memt-launch.mp4) | **财经 / 科技解说** · 16:9 · 2 分 21 秒<br>图表、文件标黄、章节卡（风格 A）<br>[▶ 播放](https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/xiaolin-style-explainer.mp4) |
 
 > 这些主播都是 AI 数字人；男主播是原作者用本人照片做的数字分身。
@@ -66,7 +63,7 @@
 
 详细步骤见 [`references/new-avatar.md`](../skills/digital-human-koubo/references/new-avatar.md)。仓库里的 `material:` ID 属于原作者的账号，你的账号用不了，这是正常的。本地路线只要在 `persona.json → comfy.hosts` 里加一个主播（见[本地路线的主播](WORKFLOWS.zh-CN.md#本地路线的主播)）。
 
-<p align="center"><img src="images/scene-composite.jpg" width="720" alt="参考照 → 合成直播间"></p>
+<p align="center"></p>
 
 ## 云端成本参考（真实跑过的数）
 

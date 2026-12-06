@@ -71,7 +71,7 @@ An explicit user instruction to keep work in the background skips opening/focusi
 ## Native composition contract
 
 - Root: `data-composition-id`, `data-start="0"`, `data-duration`, `data-width`, `data-height`, and optional `data-fps`.
-- Scene hosts: unique `id`, matching `data-composition-id`, `data-composition-src="compositions/scene.html"`, `data-start`, `data-duration`, and `data-track-index`. Scene files wrap markup, styles and scripts inside `<template>`.
+- Scene hosts: unique `id`, matching `data-composition-id`, `data-composition-src`, `data-start`, `data-duration`, and `data-track-index`. Scene files wrap markup, styles and scripts inside `<template>`.
 - Clips use native timing in seconds. A scene's clock starts at zero. Media trim is `data-media-start`; track index controls the Studio lane, while CSS controls paint order.
 - Give authored body elements stable, document-unique `data-hf-id` values, including composition roots, clips and nested artwork. Keep existing values across edits. The pinned Studio stamps missing element identities into HTML on opening, which changes its revision after a source save. Supplying the identities with the initial source preserves the saved version through that normalization. Scripts, styles and template wrappers need no identity.
 - Use the local `assets/gsap.min.js` installed with the default project. Register a paused GSAP timeline under `window.__timelines[compositionId]`. Prefer `fromTo` for repeatable seeking. Do not use wall-clock timers or call `.play()` to drive render animation.

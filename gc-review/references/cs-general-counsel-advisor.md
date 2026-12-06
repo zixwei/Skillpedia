@@ -149,16 +149,16 @@ echo "  ☐ /c-level-agents:freeze applied if irreversible (term sheet, M&A LOI,
 
 ## Related Agents
 
-- [cs-cfo-advisor](cs-cfo-advisor.md) — term sheet → dilution math
-- [cs-ciso-advisor](cs-ciso-advisor.md) — data-touching contracts, compliance overlap
+- [cs-cfo-advisor](../../cfo-review/references/cs-cfo-advisor.md) — term sheet → dilution math
+- [cs-ciso-advisor](../../ciso-review/references/cs-ciso-advisor.md) — data-touching contracts, compliance overlap
 - [cs-ceo-advisor](../../agents/c-level/cs-ceo-advisor.md) — board / fundraising strategic context
 - [cs-quality-regulatory](../../agents/ra-qm-team/cs-quality-regulatory.md) — regulated-industry execution (ISO 13485, MDR, FDA)
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md)
-- Voice spec: [../references/persona-voices.md](../references/persona-voices.md)
-- Sibling command: [`/c-level-agents:gc-review`](../skills/gc-review/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/general-counsel-advisor/SKILL.md](../vendor/c-level-advisor/general-counsel-advisor/SKILL.md)
+- Voice spec: [../references/persona-voices.md](../../c-level-agents/references/persona-voices.md)
+- Sibling command: [`/c-level-agents:gc-review`](../SKILL.md)
 
 ---
 

@@ -40,8 +40,8 @@ Trigger on an explicit request for 「考前小抄 / 速记 / 总复习」, or w
 
 ## Language packs
 
-- `中文` → [`../../locales/zh/skills/exam-cheatsheet.md`](../../locales/zh/skills/exam-cheatsheet.md)
-- `English` → [`../../locales/en/skills/exam-cheatsheet.md`](../../locales/en/skills/exam-cheatsheet.md)
+- `中文` → `../../locales/zh/skills/exam-cheatsheet.md`
+- `English` → `../../locales/en/skills/exam-cheatsheet.md`
 - `双语` → compose both blockwise, zh then `> EN:`, under [`docs/language-policy.md`](../docs/language-policy.md)
 
 Display aliases are normalized to `zh`, `en`, or `bilingual`.

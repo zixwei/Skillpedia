@@ -606,6 +606,6 @@ Write-Host "`n=== Audit Complete ===" -ForegroundColor Cyan
 
 ## Related Skills
 
-- [cis-benchmarks](../cis-benchmarks/) - Compliance scanning
-- [windows-server](../../../infrastructure/servers/windows-server/) - Server administration
-- [linux-hardening](../linux-hardening/) - Linux security hardening
+- cis-benchmarks - Compliance scanning
+- windows-server - Server administration
+- linux-hardening - Linux security hardening

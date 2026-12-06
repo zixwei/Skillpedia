@@ -6,7 +6,7 @@
 
 > 이 Skill의 지침과 참고 문서(`SKILL.md`, `references/`)는 중국어로 작성되어 있습니다. Claude에게는 어떤 언어로 말해도 그 내용대로 동작합니다.
 
-▶ **데모**: [demo.mp4](examples/demo.mp4)(30초 · 1080p · 9 MB) · **트윗**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
+▶ **데모**: demo.mp4(30초 · 1080p · 9 MB) · **트윗**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
 
 ```
 원본 ─▶ 샷 나누기 ─▶ 샷 고르기, 노래 자르기 ─▶ 첫·마지막 프레임 추출 ─▶ 얼굴 교체 / 가리고 다시 그리기(이미지 모델)
@@ -54,7 +54,7 @@ Claude Code에서 이렇게 말합니다:
 
 전체 과정에 체크포인트가 4개 있고, 그때마다 멈춰서 결과를 보여 줍니다. 완성 후에는 샷별로 의견을 낼 수 있고("이 샷에서는 말하지 않게", "동작이 너무 빨라"), 그 샷들만 다시 만듭니다.
 
-Claude Code 없이 수동으로도 실행할 수 있습니다. 명령은 [SKILL.md](SKILL.md)에, 설정 템플릿은 [examples/minimal/](examples/minimal/)에 있습니다.
+Claude Code 없이 수동으로도 실행할 수 있습니다. 명령은 [SKILL.md](SKILL.md)에, 설정 템플릿은 examples/minimal/에 있습니다.
 
 ## 디렉터리 구조
 | 경로 | 내용 |
@@ -73,4 +73,4 @@ python3 -m pytest tests
 ```
 
 ## 라이선스
-이 Skill의 코드와 문서는 [MIT](LICENSE)입니다. 서드파티 구성 요소는 [NOTICE.md](NOTICE.md)를 보세요.
+이 Skill의 코드와 문서는 MIT입니다. 서드파티 구성 요소는 [NOTICE.md](NOTICE.md)를 보세요.

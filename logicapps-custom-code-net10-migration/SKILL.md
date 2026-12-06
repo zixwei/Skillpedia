@@ -74,5 +74,5 @@ for the helper; do not install dependencies or start services merely by activati
   restore/build errors, copy .NET 10 DLLs to `net472`, or manufacture passing checks.
 
 Installation and test commands are in [README.md](README.md).
-Bundled resources include the [migration helper](scripts/migrate.py),
-[regression tests](tests/test_migrate.py), and [MIT license](LICENSE).
+Bundled resources include the migration helper,
+regression tests, and [MIT license](LICENSE).

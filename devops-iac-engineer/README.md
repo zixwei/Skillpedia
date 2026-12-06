@@ -38,42 +38,42 @@ DevOps IaC Engineer/
 ## Quick Start
 
 ### 1. For Infrastructure as Code
-Start with [SKILL.md](SKILL.md) → [reference/terraform.md](reference/terraform.md)
+Start with [SKILL.md](SKILL.md) → reference/terraform.md
 - Use Terraform module templates for reusable infrastructure
 - Implement remote state management with S3 + DynamoDB
 - Follow security best practices for secrets and credentials
 - Apply cost optimization patterns
 
 ### 2. For Kubernetes Deployments
-[reference/kubernetes.md](reference/kubernetes.md) → [reference/templates.md](reference/templates.md)
+reference/kubernetes.md → reference/templates.md
 - Deploy production-ready workloads with health checks
 - Implement autoscaling (HPA/VPA)
 - Configure RBAC and network policies
 - Use Helm charts for application packaging
 
 ### 3. For Cloud Architecture
-[reference/cloud_platforms.md](reference/cloud_platforms.md)
+reference/cloud_platforms.md
 - Design multi-tier architectures on AWS/Azure/GCP
 - Implement high availability and disaster recovery
 - Optimize costs with right-sizing and spot instances
 - Follow Well-Architected Framework principles
 
 ### 4. For CI/CD Pipelines
-[reference/cicd.md](reference/cicd.md)
+reference/cicd.md
 - Implement GitOps workflows with ArgoCD or Flux
 - Create automated testing pipelines
 - Configure deployment strategies (blue/green, canary)
 - Set up infrastructure validation and security scanning
 
 ### 5. For Observability
-[reference/observability.md](reference/observability.md)
+reference/observability.md
 - Define SLIs, SLOs, and SLAs
 - Implement structured logging with correlation IDs
 - Set up distributed tracing
 - Create actionable alerts and runbooks
 
 ### 6. For Security
-[reference/security.md](reference/security.md)
+reference/security.md
 - Implement least privilege access
 - Automate security scanning and compliance checks
 - Manage secrets with cloud-native solutions
@@ -132,12 +132,12 @@ This skill follows the DevOps best practices:
 
 Before using this skill, customize:
 
-1. **Cloud Provider Standards** ([reference/cloud_platforms.md](reference/cloud_platforms.md))
+1. **Cloud Provider Standards** (reference/cloud_platforms.md)
    - Update with your organization's cloud accounts
    - Add your naming conventions and tagging standards
    - Include your cost allocation and budgeting approach
 
-2. **Security Requirements** ([reference/security.md](reference/security.md))
+2. **Security Requirements** (reference/security.md)
    - Define your compliance requirements (HIPAA, PCI-DSS, SOC2)
    - Specify your secrets management solution
    - Add your organization's security policies
@@ -147,7 +147,7 @@ Before using this skill, customize:
    - Use consistent environment names (dev, staging, prod)
    - Include your resource tagging strategy
 
-4. **Observability Tools** ([reference/observability.md](reference/observability.md))
+4. **Observability Tools** (reference/observability.md)
    - Specify your monitoring stack (Prometheus, Datadog, New Relic)
    - Define your logging solution (ELK, Splunk, CloudWatch)
    - Add your alerting and on-call system
@@ -155,12 +155,12 @@ Before using this skill, customize:
 ## Common DevOps Workflows
 
 ### Workflow: Deploy New Application
-1. Design architecture using [reference/cloud_platforms.md](reference/cloud_platforms.md)
-2. Create infrastructure with [reference/terraform.md](reference/terraform.md)
-3. Containerize application and deploy with [reference/kubernetes.md](reference/kubernetes.md)
-4. Set up CI/CD pipeline using [reference/cicd.md](reference/cicd.md)
-5. Implement monitoring with [reference/observability.md](reference/observability.md)
-6. Apply security controls from [reference/security.md](reference/security.md)
+1. Design architecture using reference/cloud_platforms.md
+2. Create infrastructure with reference/terraform.md
+3. Containerize application and deploy with reference/kubernetes.md
+4. Set up CI/CD pipeline using reference/cicd.md
+5. Implement monitoring with reference/observability.md
+6. Apply security controls from reference/security.md
 
 ### Workflow: Cloud Migration
 1. Assess current architecture and dependencies
@@ -201,12 +201,12 @@ Each reference file includes:
 - Implementation guidance
 
 For questions about specific topics:
-- **Terraform & IaC**: See [reference/terraform.md](reference/terraform.md)
-- **Kubernetes**: See [reference/kubernetes.md](reference/kubernetes.md)
-- **Cloud platforms**: See [reference/cloud_platforms.md](reference/cloud_platforms.md)
-- **CI/CD**: See [reference/cicd.md](reference/cicd.md)
-- **Observability**: See [reference/observability.md](reference/observability.md)
-- **Security**: See [reference/security.md](reference/security.md)
+- **Terraform & IaC**: See reference/terraform.md
+- **Kubernetes**: See reference/kubernetes.md
+- **Cloud platforms**: See reference/cloud_platforms.md
+- **CI/CD**: See reference/cicd.md
+- **Observability**: See reference/observability.md
+- **Security**: See reference/security.md
 
 ## Version History
 

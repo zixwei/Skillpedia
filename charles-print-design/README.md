@@ -1,9 +1,6 @@
 # charles-print-design
 
 <p align="center">
-<img src="examples/first-sunrise.jpg" width="32%" alt="A Japanese Swiss poster on bone paper: Mount Fuji in black and white with a large red sun behind its summit, 初日の出 set vertically down the right, and a timeline of the first sunrise of 2026 along the bottom">
-<img src="examples/east-river-bridge.jpg" width="24%" alt="A neo-Swiss poster: a 1982 survey photograph of the Brooklyn Bridge's Manhattan tower in black and white, the river printed in cobalt, the headline East River Bridge in compressed black capitals">
-<img src="examples/first-week-of-june.jpg" width="32%" alt="A botanical stamp on a deep red ground: a bouquet of foxglove, pansies, a poppy and a peony from Prévost's 1805 plate, titled First week of June">
 </p>
 
 Posters and postage stamps that look printed: a real plate or photograph, live type, true words, and foil when
@@ -33,16 +30,11 @@ Add `-g` to install it for every project, or copy this folder into `~/.claude/sk
 ## Examples
 
 <p align="center">
-<img src="examples/sakurajima.jpg" width="27%" alt="A tall Japanese Swiss poster: the volcano Sakurajima in black and white with a red sun behind it, 桜島 down the right, and a timeline of when the first sunrise clears the volcano at four places in Kagoshima">
-<img src="examples/kind-of-blue.jpg" width="35%" alt="A neo-Swiss poster for Miles Davis' Kind of Blue: five columns of grainy cobalt falling to near-black, each as wide as its track is long, with the timings from the 1959 label">
-<img src="examples/pine-trees-at-new-year.jpg" width="35%" alt="A se-tenant pair of tall stamps on black: one panel from each of Hasegawa Tōhaku's Pine Trees screens, one red sun across the perforations between them">
 </p>
 
 Three looks. The Sakurajima poster and both neo-Swiss posters were made by agents that had only the skill.
 
 <p align="center">
-<img src="examples/tiger-lily-pair.jpg" width="49%" alt="A se-tenant pair of stamps on oxblood: a tiger lily shut and open, from an 1873 chromolithograph">
-<img src="examples/anemone-foil.jpg" width="39%" alt="A stamp on black: the etched lines of a 1690 anemone stamped in holographic foil on a black panel inside a bone margin">
 </p>
 
 Stamps: a pair that shows one lily shut and open, and an etching's own lines stamped in holographic foil.
@@ -66,8 +58,8 @@ references are free and download as you go; the Japanese checks call Wikipedia's
 ## Pairs with
 
 For a poster built on one witty picture for a brand, use
-[charles-create-posters](../../drops/charles-create-posters/). To see a landing page's look before you build it,
-use [charles-hero-mockups](../../drops/charles-hero-mockups/).
+charles-create-posters. To see a landing page's look before you build it,
+use charles-hero-mockups.
 
 ## Credits
 

@@ -904,7 +904,7 @@ publish → review → accept，creator-first 项目并不产生这些记录。
 而一条看起来像锁却写不完整的行会被报成语法错误并指出原文，不会被悄悄跳过——锁不能变成空转。
 
 写法、什么值得上锁与反例见
-[跨镜一致性锁](skills/short-drama-assets/references/continuity-lock.md)。
+[跨镜一致性锁](skills/short-drama-assets/references/continuity-and-locks.md)。
 
 *升级*：没有声明任何锁的项目行为不变，既有产物不受影响。声明一条锁后，生效范围内缺锁面的
 关键帧或运动正文会被校验器指出来——那正是它要抓的漂移。

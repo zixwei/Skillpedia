@@ -24,7 +24,7 @@ description: >-
 ## 创建与读取
 
 1. 若项目已有 passport，先读取并保留未知字段。
-2. 若不存在，仅在需要共享状态且用户已同意写入位置时按[项目状态模板](templates/project-passport.template.yaml)创建最小文件。单技能可直接使用明确输入，不强制创建 passport、安装兄弟技能或连接数据库。
+2. 若不存在，仅在需要共享状态且用户已同意写入位置时按项目状态模板创建最小文件。单技能可直接使用明确输入，不强制创建 passport、安装兄弟技能或连接数据库。
 3. 只从用户确认、现有工件或实际检查报告填值。
 4. 不确定值使用 `unknown`、`not_checked`、`needs_confirmation` 或空值；不得合理猜测。
 
@@ -53,7 +53,7 @@ description: >-
 
 ## 只读版本核验
 
-字段、路径、兼容规则和退出码见[工件合同](references/artifact-contract.md)。本技能内置[验证脚本](scripts/validate_passport.py)，可独立运行，无兄弟目录导入。JSON只需标准库；YAML缺少既有PyYAML时报告 blocked，不安装。
+字段、路径、兼容规则和退出码见[工件合同](references/artifact-contract.md)。本技能内置验证脚本，可独立运行，无兄弟目录导入。JSON只需标准库；YAML缺少既有PyYAML时报告 blocked，不安装。
 
 从实际加载的本技能目录定位脚本；下面的 `<本技能目录>` 须替换为 `SKILL.md` 所在目录的绝对路径。在医生的论文项目根目录运行，输入及 `--root` 指向论文项目，不把项目材料写入技能安装目录。
 
@@ -87,7 +87,7 @@ python -B "<本技能目录>/scripts/validate_passport.py" paper/project-passpor
 
 ## 配套资源
 
-- [项目状态模板](templates/project-passport.template.yaml)
+- 项目状态模板
 - [开放问题提示模板](templates/blocking-report.md)
-- [虚构状态示例](examples/虚构项目状态文件样例.yaml)
+- 虚构状态示例
 - [可追溯性说明](references/项目状态记录与可追溯性实践说明.md)

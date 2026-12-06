@@ -16,13 +16,13 @@ Start with a topic, an outline, an existing Subclip slide project, or slide copy
 
 ## Examples
 
-<p align="center"><img src="examples/swiss-modern.jpg" alt="Swiss Modern opener with a stark asymmetric grid and red botanical accent." width="720"><br><sub>Swiss Modern opener with a stark asymmetric grid and red botanical accent.</sub></p>
+<p align="center"><br><sub>Swiss Modern opener with a stark asymmetric grid and red botanical accent.</sub></p>
 
-<p align="center"><img src="examples/grove.jpg" alt="Grove opener with forest green, warm serif type, and a terracotta leaf study." width="720"><br><sub>Grove opener with forest green, warm serif type, and a terracotta leaf study.</sub></p>
+<p align="center"><br><sub>Grove opener with forest green, warm serif type, and a terracotta leaf study.</sub></p>
 
-<p align="center"><img src="examples/field-notebook.jpg" alt="Field notebook wildcard with ruled paper and a teal specimen drawing." width="720"><br><sub>Field notebook wildcard with ruled paper and a teal specimen drawing.</sub></p>
+<p align="center"><br><sub>Field notebook wildcard with ruled paper and a teal specimen drawing.</sub></p>
 
-<p align="center"><a href="examples/forest-slide-openers.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/frontend-slides/forest-slide-openers.gif" alt="Three animated openers for the same forest lesson in Swiss Modern, Grove and Field Notebook styles." width="480"></a><br><sub>Three animated openers for the same forest lesson in Swiss Modern, Grove and Field Notebook styles. <a href="examples/forest-slide-openers.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/frontend-slides/forest-slide-openers.gif" alt="Three animated openers for the same forest lesson in Swiss Modern, Grove and Field Notebook styles." width="480"><br><sub>Three animated openers for the same forest lesson in Swiss Modern, Grove and Field Notebook styles. Play with sound</sub></p>
 
 <p align="center"><sub>Test outputs made with this skill in Subclip. Rendered in code (HTML, SVG or canvas, HyperFrames): no image, video or audio model. The hero preview adds text from Subclip's own text templates.</sub></p>
 

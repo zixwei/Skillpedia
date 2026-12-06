@@ -16,9 +16,8 @@
 
 想体验更多模板、完整制作资源或用于商业项目，请到 **[lieflat.work 购买完整版及适用的商业授权](https://lieflat.work/skills/code-video/)**。本仓库提供公开精选资源；完整版模板库另行购买。
 
-[![点击观看 lieflat code video 作品合集](assets/showreel.gif)](assets/showreel.mp4)
 
-**[▶ 观看完整作品合集 · 约 55 秒，含声音](assets/showreel.mp4)**
+**▶ 观看完整作品合集 · 约 55 秒，含声音**
 
 四个产品，四种视觉表达。上方 GIF 为完整视频的片段节选。
 
@@ -38,38 +37,30 @@ Lens 收录了 **64 个动态示例，分成 8 组镜头语言**。推近、跟�
 
 ### 01 — 镜头运动
 
-![Lens 01–08：推近、拉远、横摇、跟拍、环绕、摇臂上升、推轨变焦、甩镜](assets/lens-01.gif)
 
 ### 02 — 转场与递接
 
-![Lens 09–16：变形带过去、缩进元素、钻进按钮、跟着光标走、卡拍硬切、匹配剪辑、遮挡转场与淡入淡出反例](assets/lens-02.gif)
 
 <details>
 <summary><strong>展开另外 48 个动态示例 →</strong></summary>
 
 ### 03 — 镜头与转场（续）· 17–24
 
-![穿越、手持漂移、荷兰角、视差分层、拉焦、爆开飞散、模糊换内容、整屏换色节拍](assets/lens-03.gif)
 
 ### 04 — 物理与节奏 · 25–32
 
-![弹簧落定、过冲、两边弹簧、错开出现、速度渐变、运动拖影、定格、爆发与喘气](assets/lens-04.gif)
 
 ### 05 — 界面展示 · 33–40
 
-![控件特写、句中嵌界面、柔光界面、倾斜页面、爆炸分层、清单打勾、通知叠加、双光标协作](assets/lens-05.gif)
 
 ### 06 — 文字与主张 · 41–48
 
-![打字、单词汇聚、老虎机换词、关键词填色、图标替换字母、叠排大字、标题卡、左右分屏主张](assets/lens-06.gif)
 
 ### 07 — 证明与数据 · 49–56
 
-![计数冲高、左右计数赛跑、仪表盘、价格阶梯、文件墙、结果从来源长出、素材落成网格、一句话出结果](assets/lens-07.gif)
 
 ### 08 — 节奏、界面与收尾 · 57–64
 
-![慢动作、固定标题轮换证据、从噪点浮现、前后对比、首尾循环、光扫过、一镜到底、结尾落版](assets/lens-08.gif)
 
 </details>
 
@@ -83,20 +74,19 @@ Lens 收录了 **64 个动态示例，分成 8 组镜头语言**。推近、跟�
 
 <table>
 <tr>
-<td width="50%"><img src="assets/charts.jpg" alt="Lieflat Charts：在空间中排列的图表卡片" width="100%"><br><strong>Lieflat Charts</strong><br>环绕卡片、数据展示与主题切换。</td>
-<td width="50%"><img src="assets/diagrams.jpg" alt="Lieflat Diagrams：从一句指令生长出的图示" width="100%"><br><strong>Lieflat Diagrams</strong><br>从一句指令，到图示生成与结构变化。</td>
+<td width="50%"><br><strong>Lieflat Charts</strong><br>环绕卡片、数据展示与主题切换。</td>
+<td width="50%"><br><strong>Lieflat Diagrams</strong><br>从一句指令，到图示生成与结构变化。</td>
 </tr>
 <tr>
-<td width="50%"><img src="assets/writing-dna.jpg" alt="Writing DNA：编辑式排版与终端界面" width="100%"><br><strong>Writing DNA</strong><br>把编辑式排版与实际操作界面接在一起。</td>
-<td width="50%"><img src="assets/less-ai-tone.jpg" alt="Less AI Tone：被划去、替换和重新组织的句子" width="100%"><br><strong>Less AI Tone</strong><br>让文字本身成为动作：删去、替换、重写。</td>
+<td width="50%"><br><strong>Writing DNA</strong><br>把编辑式排版与实际操作界面接在一起。</td>
+<td width="50%"><br><strong>Less AI Tone</strong><br>让文字本身成为动作：删去、替换、重写。</td>
 </tr>
 </table>
 
-这四个案例均出现在[完整作品合集](assets/showreel.mp4)中。它们用于展示制作流程的效果；本仓库另附一套可运行的起步工程；这四部案例的完整工程暂不包含。
+这四个案例均出现在完整作品合集中。它们用于展示制作流程的效果；本仓库另附一套可运行的起步工程；这四部案例的完整工程暂不包含。
 
 ## 一部片子是怎样组织起来的
 
-![影片结构：钩子 → 提问 → 干活 → 证明 → 交接 → 结尾](assets/workflow-zh.svg)
 
 先列出观众必须看懂的内容，再给每一点安排一个插槽。插槽里可以放产品操作，也可以放一个动作；镜头和节奏负责把它们连起来。
 
@@ -113,9 +103,8 @@ Lens 收录了 **64 个动态示例，分成 8 组镜头语言**。推近、跟�
 
 仓库包含一个**可以预览、修改并导出视频的起步工程**。内置虚构产品 Acme Notes 的 12 秒示例，镜头运动、输入交互、卡片变形、词语转轮和结尾落版都可以直接查看与修改源码。
 
-[![可直接运行的 Acme Notes 示例](assets/starter-example.gif)](assets/starter-example.mp4)
 
-**[▶ 观看起步工程实际导出的示例 · 12 秒，无声](assets/starter-example.mp4)**
+**▶ 观看起步工程实际导出的示例 · 12 秒，无声**
 
 ### 快速开始
 

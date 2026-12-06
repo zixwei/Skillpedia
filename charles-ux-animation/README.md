@@ -1,6 +1,5 @@
 # charles-ux-animation
 
-![The 20 principles as cards from my reel, most shown before and after](examples/principles.jpg)
 
 Makes your app move and respond the way the best ones do: every tip from my two animation reels, as steps your agent
 follows whenever it builds or reviews an interaction.

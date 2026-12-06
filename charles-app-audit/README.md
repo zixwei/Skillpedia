@@ -1,6 +1,5 @@
 # charles-app-audit
 
-![The skill's real report on a small pet-sitting app built with Next.js, Supabase, Twilio, Stripe and OpenAI: what to do today, then 18 findings worst first, each with its check, the file and line, and what's at stake, from a service-role key shipped to the browser and texts anyone can trigger (about $4,300 a day) down to fonts loaded from Google before consent](examples/audit.jpg)
 
 Checks the app you built with AI for everything that could get you hacked, sued or hit with a surprise bill, and shows
 you the proof and the fix for each one.

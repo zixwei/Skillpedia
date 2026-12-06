@@ -23,7 +23,7 @@ print(sequences)
 # Live review returned one sequence beginning WURCS=2.0/2,2,1/...
 ```
 
-Import [scripts/glytoucan_lookup.py](../scripts/glytoucan_lookup.py) from the
+Import scripts/glytoucan_lookup.py from the
 skill's scripts directory. Tested with requests 2.34.2.
 
 | Contract | Verified behavior |

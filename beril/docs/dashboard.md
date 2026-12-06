@@ -1,6 +1,5 @@
 # Dashboard
 
-![dashboard](../assets/dashboard.png)
 
 A local dashboard for every catalog in Beril. Orbit-style: monochrome, thin rules, one spacing scale, flat panels, light and dark.
 

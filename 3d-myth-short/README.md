@@ -18,19 +18,19 @@ This version keeps the original workflow for scripting and visual continuity. Ge
 
 ## Finished reference
 
-A workshop globe and two patches of light show why the seasons change. The January reveal sets up the final snowman gag. [Watch the narrated reference](examples/seasons-globe.mp4). [Watch the silent hero](preview.mp4).
+A workshop globe and two patches of light show why the seasons change. The January reveal sets up the final snowman gag. Watch the narrated reference. Watch the silent hero.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/seasons-globe.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-myth-short/seasons-globe.gif" alt="1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small." width="480"></a><br><sub>1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small. <a href="examples/seasons-globe.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/3d-myth-short/seasons-globe.gif" alt="1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small." width="480"><br><sub>1. Seasons: how tilt shapes sunlight. Images: gpt-image-2. Video: Seedance 2 720p. Voice: Supertonic F2. Captions: Whisper Small. Play with sound</sub></p>
 
-<p align="center"><img src="examples/seasons-style-key.jpg" alt="2. Style key: the Sun and painted globe on a workshop table. Images: gpt-image-2." width="720"><br><sub>2. Style key: the Sun and painted globe on a workshop table. Images: gpt-image-2.</sub></p>
+<p align="center"><br><sub>2. Style key: the Sun and painted globe on a workshop table. Images: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/tilted-globe-sheet.jpg" alt="3. Globe sheet: the tilted axle, painted continents and brass cradle. Images: gpt-image-2." width="720"><br><sub>3. Globe sheet: the tilted axle, painted continents and brass cradle. Images: gpt-image-2.</sub></p>
+<p align="center"><br><sub>3. Globe sheet: the tilted axle, painted continents and brass cradle. Images: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/sunlight-footprint.jpg" alt="4. Light footprints: a round patch on an upright card and an oval on an angled card. Images: gpt-image-2." width="720"><br><sub>4. Light footprints: a round patch on an upright card and an oval on an angled card. Images: gpt-image-2.</sub></p>
+<p align="center"><br><sub>4. Light footprints: a round patch on an upright card and an oval on an angled card. Images: gpt-image-2.</sub></p>
 
 <p align="center"><sub>Made in Subclip with gpt-image-2 storyboard stills, a Seedance 2 snowman shot with scene sound, Supertonic F2 narration and Whisper Small captions. Other shots use native image motion and editable diagrams.</sub></p>
 

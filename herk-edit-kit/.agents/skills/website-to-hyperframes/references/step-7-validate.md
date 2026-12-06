@@ -57,7 +57,7 @@ This renders one frame per beat at the moment when content is most visible. Use 
 
 **Code vs. rendered verification:**
 
-- For each beat, check: does the snapshot show the assets you referenced in the HTML? If a composition has `<img src="...wave.png">` but the snapshot shows no wave — the image isn't loading, the path is wrong, or it's hidden behind another element.
+- For each beat, check: does the snapshot show the assets you referenced in the HTML? If a composition has `<img>` but the snapshot shows no wave — the image isn't loading, the path is wrong, or it's hidden behind another element.
 - If a snapshot shows nothing at a timestamp, try a slightly different time (1-2 seconds later). Compositions may still be in entrance animations.
 - The snapshot command is fast — run it multiple times at different timestamps if needed.
 

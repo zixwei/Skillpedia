@@ -50,7 +50,7 @@
 1. **TTS 通道返回时间元数据（仅 `opendesign` Cloud Key）**：目前仅 `opendesign`（OpenDesign Cloud Key）会将模型返回的字符级 `alignment` 或句/词级 `sentences` 写入 `job.result`；默认优先的 `account`（OpenDesign Plus）以及 `fal`、`wavespeed`、`atlascloud`、OpenAI 兼容接口均不保存 `job.result` 时间戳。可通过 `openmotion_assets_use` 的 `status` 读取 `job.result`，或同时传入 `assetId` 与 `versionId` 调 `action: "get"` 从顶层 `version.result` 读取，过滤仅含空 `words` 的重复句项、按 `startTime`/`endTime`（或 `alignment`）核对文本与顺序一致，并用 `ffprobe` 与 `ffmpeg -af silencedetect` 复核首尾有效发声边界（中英混排时部分模型可能折叠英文词起始时间，需以实际波形/静音检测校准起止）后换算句或词区间。
 2. **无时间戳的 TTS 通道或新生成分句配音**：使用 `account` 等不返回时间戳的配音通道时，不要把整篇旁白一次合成为单条长音频；应按句或按拍分段生成语音，对每段实际导入文件运行 `ffprobe` 与 `ffmpeg -af silencedetect`，按容器时长及真实有效发声起止汇总放置对应字幕，防止吞词或提前消失。
 3. **无声视频 + 用户纯文案（不配音）**：无需生成伪配音或跑转写，按短句断行与阅读时长直接规划每句起止，写入 `caption_add`。
-4. **已有口播录音 + 纯文案（缺时间）或无文案录音**：已有长音频（含误用无时间戳通道整段合成的长旁白）但缺少时间轴时，不重生成 TTS；先按[语音转写与字幕工作流](../../../../docs/transcripts.md#public-operations-and-storage)调 `transcript`（`command: "models"`）确认是否有可用转写模型，或直接导入已有 SRT/VTT。若 `models` 返回空且手头只有带人声的音视频而无文案/SRT：禁止将音频 `base64` 编码或强行喂给文本视觉模型（会触发 `400 Audio input is not available`），也不要擅自联网下载安装重型本地 ASR；应先如实告知用户当前未配置语音识别服务，请对方在设置中配置 OpenAI 兼容转写模型，或直接提供口播文案／字幕文件后，再结合 `ffmpeg -af silencedetect` 对齐并挂载字幕。
+4. **已有口播录音 + 纯文案（缺时间）或无文案录音**：已有长音频（含误用无时间戳通道整段合成的长旁白）但缺少时间轴时，不重生成 TTS；先按[语音转写与字幕工作流](../../../docs/transcripts.md#public-operations-and-storage)调 `transcript`（`command: "models"`）确认是否有可用转写模型，或直接导入已有 SRT/VTT。若 `models` 返回空且手头只有带人声的音视频而无文案/SRT：禁止将音频 `base64` 编码或强行喂给文本视觉模型（会触发 `400 Audio input is not available`），也不要擅自联网下载安装重型本地 ASR；应先如实告知用户当前未配置语音识别服务，请对方在设置中配置 OpenAI 兼容转写模型，或直接提供口播文案／字幕文件后，再结合 `ffmpeg -af silencedetect` 对齐并挂载字幕。
 
 写入可编辑原生字幕层，不将字幕烘焙进生成画面像素，也不写成无法在字幕面板管理的零散节点：
 

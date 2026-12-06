@@ -608,11 +608,11 @@ Also prefer `defaultView: 'speaker'` during `ZoomMtg.init()` unless you have Sha
 
 ## Resources
 
-- [Main Web SDK Skill](../SKILL.md)
+- [Main Web SDK Skill](SKILL.md)
 - [Reference Index](references/README.md)
-- [Error Codes](../troubleshooting/error-codes.md)
-- [Common Issues](../troubleshooting/common-issues.md)
-- [SharedArrayBuffer Setup](../concepts/sharedarraybuffer.md)
+- Error Codes
+- Common Issues
+- SharedArrayBuffer Setup
 - [Official API Reference](https://marketplacefront.zoom.us/sdk/meeting/web/index.html)
 
 ## Operations

@@ -36,8 +36,8 @@ restoring onto a host whose UID/GID-to-name mapping differs from the source.
 
 In `sk-*` scripts use the `common.sh` package primitives rather than hardcoding
 apt/dnf. See
-[`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md)
-and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`../../10-automation-and-scripting/linux-bash-scripting/SKILL.md`
+and `../../docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use When
@@ -55,7 +55,7 @@ and [`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
 - You need a crash-consistent image of a live database volume; use
   [`../linux-filesystem-snapshots/SKILL.md`](../linux-filesystem-snapshots/SKILL.md).
 - You are restoring an existing encrypted backup in an incident; use
-  [`../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`](../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md).
+  `../../09-troubleshooting-and-recovery/linux-disaster-recovery/SKILL.md`.
 
 ## Required Inputs
 
@@ -267,7 +267,7 @@ gpg --batch --symmetric --cipher-algo AES256 \
 
 Key hygiene (store the key off the server, never in the backup it unlocks) is
 covered in
-[`../../09-troubleshooting-and-recovery/linux-disaster-recovery/references/backup-strategy.md`](../../09-troubleshooting-and-recovery/linux-disaster-recovery/references/backup-strategy.md).
+[`../linux-disaster-recovery/references/backup-strategy.md`](../linux-disaster-recovery/references/backup-strategy.md).
 
 [GROUNDING-GAP: Modern dedup/snapshot backup tools — borg and restic — supersede
 hand-rolled tar incrementals for many use cases (dedup, encryption, prune

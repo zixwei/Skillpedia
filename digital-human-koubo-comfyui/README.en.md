@@ -11,7 +11,6 @@ Voice cloning, lip sync, scene images, B-roll, music, captions and the edit are 
 ![Tested on RTX 3090](https://img.shields.io/badge/tested-RTX%203090%2024GB-76b900)
 [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE)
 
-<img src="docs/images/local-cover.jpg" width="880" alt="Covers of the five digital-human videos made with the local ComfyUI route">
 
 | 🖥️ Fully local | 🔑 No credits · no API keys | 💬 One sentence per video |
 |:---:|:---:|:---:|
@@ -35,7 +34,7 @@ One RTX 3090 later, you get this 44-second video (click the image for the full v
 
 <div align="center">
 <!-- To play the video inline with sound: edit this file on github.com, drag the MP4 into the editor, and replace the <a> block below with the generated user-attachments link -->
-<a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-b-five-styles.mp4"><img src="docs/gifs/local-b-five-styles.gif" width="270" alt="Preview of the Style B captioned talking-head video"></a><br>
+<br>
 <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-b-five-styles.mp4">▶ Watch (with sound)</a>
 </div>
 
@@ -125,9 +124,7 @@ One video per editing style, each made end to end on a single RTX 3090. Under ea
 
 | | |
 |:---:|:---:|
-| <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-a-72-rule.mp4"><img src="docs/gifs/local-a-72-rule.gif" width="400"></a> | <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-c-h3-launch.mp4"><img src="docs/gifs/local-c-h3-launch.gif" width="400"></a> |
 | **Style A · Xiaolin-style explainer** · 16:9 · 35 s · [▶ Watch](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-a-72-rule.mp4)<br><sub>"Make a talking-head video locally, Xiaolin-style explainer: the rule of 72 (how long until your money doubles), 16:9, 35 seconds. Open with text behind the presenter, put the worked example on a board with a presenter window."</sub> | **Style C · Launch breakdown** · 16:9 · 41 s · [▶ Watch](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-c-h3-launch.mp4)<br><sub>"Make a talking-head video locally, launch breakdown: MiniMax H3 is open source and generates picture and sound together, 40 seconds, presenter at the side, with spec cards."</sub> |
-| <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-d-tutorial.mp4"><img src="docs/gifs/local-d-tutorial.gif" width="400"></a> | <a href="https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-e-relay.mp4"><img src="docs/gifs/local-e-relay.gif" width="400"></a> |
 | **Style D · Step-by-step tutorial** · 16:9 · 44 s · [▶ Watch](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-d-tutorial.mp4)<br><sub>"Make a talking-head video locally, step-by-step tutorial: a talking-head video on your own PC in three steps (clone the voice → generate the video → edit), 16:9, 45 seconds."</sub> | **Style E · Two-host relay** · 16:9 · 37 s · [▶ Watch](https://github.com/walkskysu/digital-human-koubo-comfyui/releases/download/local-demos/local-e-relay.mp4)<br><sub>"Make a talking-head video locally: annie and ella take turns on three Singles' Day shopping traps, 16:9, 40 seconds."</sub> |
 
 Style B (9:16 talking head with animated captions) is [the one at the top of this page](#one-sentence-one-finished-video).
@@ -225,7 +222,7 @@ Setup, demos and costs for the cloud route: [docs/CLOUD.md](docs/CLOUD.md).
 
 ## Five editing styles
 
-<p align="center"><img src="docs/images/five-styles.jpg" width="820" alt="The five editing styles"></p>
+<p align="center"></p>
 
 | Style | Ratio | Best for |
 |---|---|---|
@@ -240,7 +237,7 @@ You don't have to choose: the agent reads your content and recommends two, with 
 Each style comes with default packaging drawn from **48 packaging components**, distilled from a frame-by-frame study of 25 videos by top creators (text behind the presenter, number spikes, comparison bars, map routes, bullet comments, step trackers…). Add or remove any of them by name or by describing the effect.
 
 <div align="center">
-<a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4"><img src="docs/gifs/packaging-gallery.gif" width="560" alt="Gallery of the 48 packaging components"></a><br>
+<br>
 <b>Packaging component gallery</b> · 48 components · 2:40 · <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4">▶ Watch</a>
 </div>
 

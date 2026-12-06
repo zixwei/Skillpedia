@@ -1,6 +1,5 @@
 <div align="center">
 
-![Skill Siphon](assets/banner.svg)
 
 # 吸星大法 · Skill Siphon
 
@@ -31,7 +30,6 @@ A field / a top skill → search & choose → deep-read the source → distill t
 
 <div align="center">
 
-<img src="assets/hero-art-en.jpg" alt="Open Source Skill-Siphon — Distill Any Skill, Learn from the Experts: SKILL files are drawn into a golden cauldron of distilled knowledge" width="100%">
 
 </div>
 
@@ -49,7 +47,6 @@ Give it a **learning goal** and it gathers credible skills in that field, presen
 
 ## 🧠 How it works
 
-![How it works](assets/workflow.svg)
 
 | Phase | Key question | Module |
 |---|---|---|
@@ -209,7 +206,7 @@ Docs, translations, and typo fixes may go straight to PR. Full rules in [CONTRIB
 
 ## 📄 License
 
-[MIT](LICENSE) — use it, change it, build with it.
+MIT — use it, change it, build with it.
 
 * * *
 
@@ -219,7 +216,6 @@ The author also writes the WeChat column AI Buyer Show (「AI买家秀」), cove
 
 <div align="center">
 
-<img src="assets/wechat-qrcode.jpg" alt="AI Buyer Show · WeChat QR code" width="220">
 
 *AI Buyer Show (「AI买家秀」) · QR code*
 

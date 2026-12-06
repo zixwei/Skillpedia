@@ -117,5 +117,5 @@ paper/data/stats/sensitivity-run.log
 ## 参考材料
 
 - [敏感性分析记录表](templates/sensitivity-analysis-log.md)
-- [虚构教学示例](examples/worked-example.md)
+- [虚构教学示例](../dyz-med-flowchart/examples/worked-example.md)
 - [方法学与报告规范](references/methodology-references.md)

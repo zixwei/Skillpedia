@@ -7,9 +7,7 @@ links and lets you revoke them. Revocation and expiry stop subsequent reads,
 file downloads and imports; recipients keep copies they already downloaded or
 imported.
 
-![The conversation menu's Share action](assets/sharing/share-menu.png)
 
-![Create, copy and revoke a snapshot link](assets/sharing/share-entry.png)
 
 The snapshot contains the visible conversation history and the output files
 presented as artifacts at creation time. Later messages and file edits do not
@@ -24,7 +22,6 @@ for download. Text previews show at most 512 KiB. HTML scripts, forms and networ
 requests are blocked. The page rechecks availability on return and every
 30 seconds while visible.
 
-![A public read-only conversation snapshot](assets/sharing/share-preview.png)
 
 Choose **Continue in my workspace** to create an independent conversation with
 copied history and output files. Visitors sign in first and return to the shared

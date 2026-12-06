@@ -9,8 +9,8 @@ description: "発表スライド (LT・登壇・社内発表・論文紹介・�
 
 **原則: ユーザーに見せる前に、全フレームを自分の目で見て、この規範で潰しきる。**
 
-- [references/anti-patterns.md](references/anti-patterns.md): よくある指摘 (悪い例 → 直し方)。迷ったら読む。
-- [scripts/deck-check.mjs](scripts/deck-check.mjs): HTML デッキの全フレームを撮影し、機械的な問題を検出する (§7)。
+- references/anti-patterns.md: よくある指摘 (悪い例 → 直し方)。迷ったら読む。
+- scripts/deck-check.mjs: HTML デッキの全フレームを撮影し、機械的な問題を検出する (§7)。
 
 ## 0. ハウススタイルを読む
 

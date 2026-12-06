@@ -2,7 +2,7 @@
 
 **原片**：popwise「One Dot」一个点的一镜到底 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 7.64 / 10
 
-**源码**：[demos/01-flat-vector/](../demos/01-flat-vector/)
+**源码**：demos/01-flat-vector/
 
 ## 怎么用
 

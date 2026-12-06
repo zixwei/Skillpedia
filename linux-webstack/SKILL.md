@@ -36,7 +36,7 @@ site. Full detail: [`references/httpd-reference.md`](references/httpd-reference.
 In `sk-*` scripts use `svc_name apache`, `web_conf_dir apache`, and
 `web_reload apache` from `common.sh` instead of hardcoding. See
 [`references/httpd-reference.md`](references/httpd-reference.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 ## Use when
@@ -91,7 +91,7 @@ In `sk-*` scripts use `svc_name apache`, `web_conf_dir apache`, and
 
 ## References
 
-- [Current vulnerability triage and dated watchlist](../../docs/security/current-vulnerability-triage.md): match vendor package, release and exposure before choosing a remediation.
+- Current vulnerability triage and dated watchlist: match vendor package, release and exposure before choosing a remediation.
 
 
 - [`references/nginx-directives.md`](references/nginx-directives.md)

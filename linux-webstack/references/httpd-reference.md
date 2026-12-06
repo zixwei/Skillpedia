@@ -72,7 +72,7 @@ sudo a2ensite example.conf && sudo apache2ctl configtest && sudo systemctl reloa
 On RHEL-family hosts, a vhost with correct file permissions can **still** fail
 with 403s or connection errors purely because of SELinux. None of this exists
 on Debian/Ubuntu. (Full detail:
-[`../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md).)
+`../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`.)
 
 ```bash
 # 1. Content must be labeled httpd_sys_content_t (writable areas: _rw_content_t)
@@ -126,7 +126,7 @@ policy when using the default `/run/php-fpm/www.sock`.
 ## Firewall
 
 Open the web ports with the family's firewall (see
-[`../../../07-security-and-hardening/linux-firewall-ssl/references/firewalld-reference.md`](../../../07-security-and-hardening/linux-firewall-ssl/references/firewalld-reference.md)):
+`../../../07-security-and-hardening/linux-firewall-ssl/references/firewalld-reference.md`):
 
 ```bash
 # RHEL family
@@ -143,5 +143,5 @@ sudo ufw allow 80,443/tcp
 - [`config-patterns.md`](config-patterns.md) — shared web config patterns.
 - [`nginx-directives.md`](nginx-directives.md) — Nginx (portable; conf.d on both).
 - [`php-fpm-tuning.md`](php-fpm-tuning.md) — pool/process tuning (portable).
-- [`../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md) — SELinux for web.
+- `../../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md` — SELinux for web.
 - Man/docs: `httpd(8)`, `apachectl(8)`, Fedora "Setting up the Apache HTTP web server".

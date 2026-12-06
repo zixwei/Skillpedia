@@ -11,7 +11,7 @@ description: 生成小红书和 B 站 AI 工具实操视频封面，支持脚本
 
 ## API Key 配置入口
 
-需要外部服务凭据时先读[API Key 配置与业务读取](references/api-key-setup.md)：复用已有安全入口；本机缺少 Key 时使用随附固定页面，保存后通过业务包装入口读取。内置能力与纯本地流程不要求配置 Key。
+需要外部服务凭据时先读[API Key 配置与业务读取](../oil-subtitle/references/api-key-setup.md)：复用已有安全入口；本机缺少 Key 时使用随附固定页面，保存后通过业务包装入口读取。内置能力与纯本地流程不要求配置 Key。
 
 ## 两种执行模式
 

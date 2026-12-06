@@ -6,7 +6,7 @@
 
 ## 一镜穿过四份文档：分镜追得回剧本，造型锁得住
 
-出处：[公开样例 `examples/creator-first/EP001`](../examples/creator-first/EP001/)，按当前文档格式约定整理，`creator_markdown_check.py` 校验通过。同一个镜头 `SHOT-EP001-002`，在四份文档里各管一层。剧本只写发生了什么：
+出处：公开样例 `examples/creator-first/EP001`，按当前文档格式约定整理，`creator_markdown_check.py` 校验通过。同一个镜头 `SHOT-EP001-002`，在四份文档里各管一层。剧本只写发生了什么：
 
 ```markdown
 [OS] 其他军团的人：火箭军？四个号，加起来四个粉吧。
@@ -173,8 +173,8 @@ ERROR: SHOT-EP001-003: 分镜时长 2 秒与视频提示词 3 秒不一致；视
 （这次的执行者事先通读过全书，`triage.md` 开头的「执行者声明」写明对照结果因此偏乐观：它示范的是回查核对做法，测不出盲抽本身的准确度。）
 该次 v0.4.2 实跑记录中，每个候选集都带 `source_ref` / `chapter_range` 指回章节索引，`creator_acceptance` 一律填 `pending`；现行流程改为写入含 `chapter_range`、`payoffs` 等核心字段的轻量记录，作为待定建议移交故事开发（`short-drama-develop`）由创作者拍板。
 原文：[`triage.md`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/triage.md) ·
-[`adaptation-value.md`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/adaptation-value.md) ·
-[`episode-candidates.jsonl`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/episode-candidates.jsonl)
+[`adaptation-value.md`](../skills/short-drama-novel-analyze/references/adaptation-value.md) ·
+`episode-candidates.jsonl`
 
 ## 原著设定兑现表：每条关键设定写明在哪一集、哪个画面拍出来
 
@@ -191,9 +191,9 @@ ERROR: SHOT-EP001-003: 分镜时长 2 秒与视频提示词 3 秒不一致；视
 > DEV-04 · 使用代价：装置给的每一样东西都会被这个世界当成他自己的才华。这个误认无法澄清——他一旦否认，
 > 装置授予的能力在该次表演中失效。首次生效：EP001（代价第一次可见在 EP007）。
 
-原文：[`creative-brief.md`](../evaluations/让你管账号/reference-run/项目开发/creative-brief.md) ·
-[`story-engine.md`](../evaluations/让你管账号/reference-run/项目开发/story-engine.md) ·
-[`episode-map.jsonl`](../evaluations/让你管账号/reference-run/项目开发/episode-map.jsonl)
+原文：[`creative-brief.md`](../skills/short-drama-develop/assets/creative-brief.md) ·
+[`story-engine.md`](../skills/short-drama-develop/assets/story-engine.md) ·
+`episode-map.jsonl`
 
 ## 技能里关于模型的说法，先拿真实生成核对过
 

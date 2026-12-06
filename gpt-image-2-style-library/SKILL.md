@@ -9,7 +9,6 @@ Use this skill to turn a user's image-generation intent into a production-ready 
 
 ## Example Output
 
-![City life system map example](assets/city-life-system-map.png)
 
 Example request: `用 gpt-image-2-style-library 技能生成城市生命系统图谱`
 

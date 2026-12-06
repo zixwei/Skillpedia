@@ -1,3 +1,8 @@
+---
+name: x-post-fetch
+description: Read X posts and threads via the custom.x_thread helper, no browser, login, or API key needed.
+---
+
 # Read X Posts and Threads
 
 ## Choose the route
@@ -36,7 +41,7 @@ python3 ~/workspace/custom-connectors/custom.x_thread/bin/x_thread.py "<url>"
 
 ## Available connectors
 
-- [X Thread (no browser)](../../custom-connectors/custom.x_thread/CONNECTOR.md) for the helper's commands, output format, error codes and limits.
+- X Thread (no browser) for the helper's commands, output format, error codes and limits.
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 

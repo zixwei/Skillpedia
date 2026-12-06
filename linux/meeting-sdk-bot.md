@@ -12,7 +12,7 @@ Meeting SDK bots join as real participants (visible in participant list) and can
 - You need local recording control
 - You're processing your own meetings or have user consent
 
-**Alternative:** See [rtms/examples/rtms-bot.md](../../rtms/examples/rtms-bot.md) for invisible, read-only access via RTMS.
+**Alternative:** See [rtms/examples/rtms-bot.md](../rtms/examples/rtms-bot.md) for invisible, read-only access via RTMS.
 
 ## Architecture
 
@@ -822,4 +822,4 @@ int main() {
 - **OBF FAQ**: https://developers.zoom.us/docs/meeting-sdk/obf-faq/
 - **REST API - Get Meeting**: https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/#operation/meeting
 - **REST API - Get OBF Token**: https://developers.zoom.us/docs/api/rest/reference/zoom-api/methods/#operation/userToken
-- **RTMS Bot Alternative**: [../../rtms/examples/rtms-bot.md](../../rtms/examples/rtms-bot.md)
+- **RTMS Bot Alternative**: [../rtms/examples/rtms-bot.md](../rtms/examples/rtms-bot.md)

@@ -158,7 +158,7 @@ opencode                           # /models: opencode/*-free(Zen 무료) 또는
 ftb run opencode -- run "이 저장소를 설명해 줘"   # 어떤 파일도 바꾸지 않는 방식(OPENCODE_CONFIG_CONTENT 주입)
 ```
 
-예시: [examples/opencode.json](examples/opencode.json).
+예시: examples/opencode.json.
 
 ### Pi
 
@@ -168,7 +168,7 @@ ftb agent pi --apply               # ~/.pi/agent/models.json에 병합(자동 �
 pi --provider freetoken --model auto
 ```
 
-생성되는 provider는 `api: "openai-completions"`를 쓰고 모든 모델의 `cost`가 0입니다. 예시: [examples/pi-models.json](examples/pi-models.json).
+생성되는 provider는 `api: "openai-completions"`를 쓰고 모든 모델의 `cost`가 0입니다. 예시: examples/pi-models.json.
 
 ### Codex CLI
 
@@ -209,9 +209,9 @@ ftb run aider      # = aider --model openai/auto --openai-api-base http://127.0.
 
 - Cline / Roo Code: 설정 → API Provider에서 **OpenAI Compatible**을 고르고 Base URL `http://127.0.0.1:8787/v1`, API Key `ftb-local`, Model ID `auto`.
 - Hermes Agent: `hermes model`에서 사용자 지정 OpenAI 호환 엔드포인트를 고르고 같은 주소와 모델 `auto`를 넣습니다(설정 형식은 이 컴퓨터에서 검증하지 않았습니다).
-- 그 밖: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local`로 두고 모델을 `auto`로 지정하거나, `ftb run <명령>`을 씁니다. 예시: [examples/curl.sh](examples/curl.sh), [examples/openai_sdk.py](examples/openai_sdk.py).
+- 그 밖: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local`로 두고 모델을 `auto`로 지정하거나, `ftb run <명령>`을 씁니다. 예시: examples/curl.sh, examples/openai_sdk.py.
 
-**Agent 추가하기**: [freetoken_bots/agents.py](freetoken_bots/agents.py)의 `AGENTS`에 항목 하나를 추가하면 됩니다. 라우터와 핵심 로직은 건드릴 필요가 없습니다.
+**Agent 추가하기**: freetoken_bots/agents.py의 `AGENTS`에 항목 하나를 추가하면 됩니다. 라우터와 핵심 로직은 건드릴 필요가 없습니다.
 
 ## ftb delegate: 어떤 Agent든 Zen 무료 모델 쓰기
 
@@ -280,7 +280,7 @@ ftb schedule --install launchd      # macOS
 
 ## 설정
 
-`ftb init`은 `~/.freetoken-bots/config.json`을 생성합니다. 바꾸고 싶은 항목만 적어도 됩니다(기본값과 병합됩니다). 전체 기본값은 [examples/config.example.json](examples/config.example.json)에 있습니다.
+`ftb init`은 `~/.freetoken-bots/config.json`을 생성합니다. 바꾸고 싶은 항목만 적어도 됩니다(기본값과 병합됩니다). 전체 기본값은 examples/config.example.json에 있습니다.
 
 | 키 | 기본값 | 설명 |
 |---|---|---|

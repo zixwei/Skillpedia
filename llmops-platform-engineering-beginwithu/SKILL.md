@@ -440,8 +440,8 @@ spec:
 
 ## Related Skills
 
-- [ai-pipeline-orchestration](../ai-pipeline-orchestration/) - Orchestrate ingestion and inference workflows
-- [agent-evals](../agent-evals/) - Build evaluation gates for releases
-- [llm-gateway](../../../infrastructure/networking/llm-gateway/) - Route and control LLM traffic
+- ai-pipeline-orchestration - Orchestrate ingestion and inference workflows
+- agent-evals - Build evaluation gates for releases
+- llm-gateway - Route and control LLM traffic
 - [model-registry-governance](../model-registry-governance/) - Model lifecycle and approval workflows
-- [ai-sre-incident-response](../ai-sre-incident-response/) - AI-specific incident response
+- ai-sre-incident-response - AI-specific incident response

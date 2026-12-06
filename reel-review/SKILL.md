@@ -7,7 +7,7 @@ description: "Judge the actual reel against its spoken claims and reference, ins
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [quality procedure](../../references/quality-procedure.md) and `<project>/production/editorial-judgment.md`. Review the actual hashed output, not just the planned timeline or previous render.
+Read quality procedure and `<project>/production/editorial-judgment.md`. Review the actual hashed output, not just the planned timeline or previous render.
 
 Check each beat's visible detail against the source and narration. Count entities, read product/model names, verify input/result relationships and identify irrelevant or misleading proof. Inspect source crops and captions at phone size. Watch whole playback with sound for timing, lip sync, speech clarity, cuts and final-word integrity; document tool/perception limits.
 

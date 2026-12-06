@@ -38,7 +38,7 @@ Load this file during the **Accessibility Deep-Dive** phase (Full mode) or when 
 | Element | Use For | Never Use For |
 |---------|---------|---------------|
 | `<button>` | Actions: submit, toggle, open menu, delete | Navigation to another page |
-| `<a href="...">` | Navigation to a URL or page section | Actions that do not navigate (use `<button>`) |
+| `<a>` | Navigation to a URL or page section | Actions that do not navigate (use `<button>`) |
 | `<nav>` | Primary and secondary navigation regions | Wrapping any list of links |
 | `<main>` | Primary page content (one per page) | Sidebars, headers, footers |
 | `<header>` | Introductory content, site banner | Generic container |

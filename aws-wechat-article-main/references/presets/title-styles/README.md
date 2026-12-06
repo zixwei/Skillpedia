@@ -6,7 +6,7 @@
 
 - 每个文件描述一种标题风格：风格名、特点、适用场景、**示例句式或模板**（可含占位符如 XX、N）。
 - 选题 skill 会混合多种风格生成标题候选；若指定本目录下的预设名，则优先按该风格的示例生成。
-- 文件名即预设名（不含后缀）。内置风格见 [title-presets](../../../aws-wechat-article-topics/references/title-presets.md)：悬念型、干货型、数字型、反问型、故事型。
+- 文件名即预设名（不含后缀）。内置风格见 [title-presets](../../../../aws-wechat-article-topics/references/title-presets.md)：悬念型、干货型、数字型、反问型、故事型。
 
 ## 示例
 

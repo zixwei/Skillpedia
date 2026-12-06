@@ -37,8 +37,8 @@ either. Open the firewall with firewalld, not ufw.
 
 In `sk-*` scripts use the `common.sh` primitives (`pkg_install`, `ensure_epel`,
 `firewall_allow`) instead of hardcoding the family. See
-[`linux-bash-scripting`](../../10-automation-and-scripting/linux-bash-scripting/SKILL.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+[`linux-bash-scripting`](../linux-bash-scripting/SKILL.md) and
+`docs/multi-distro/plan.md`.
 
 ## Use when
 
@@ -127,8 +127,8 @@ For node_exporter on Rocky Linux, restrict TCP 9100 to the Prometheus source, va
 
 ## References
 
-- [`../../docs/continuous-improvement/value-stream-5s-qc-story.md`](../../docs/continuous-improvement/value-stream-5s-qc-story.md)
-- [`../../docs/continuous-improvement/incident-learning-standard.md`](../../docs/continuous-improvement/incident-learning-standard.md)
+- `../../docs/continuous-improvement/value-stream-5s-qc-story.md`
+- `../../docs/continuous-improvement/incident-learning-standard.md`
 
 - [`references/prometheus-setup.md`](references/prometheus-setup.md)
 - [`references/telemetry-agents.md`](references/telemetry-agents.md)
@@ -267,7 +267,7 @@ integrations, and the **privacy/egress** consideration of a SaaS agent — all i
 
 **API keys / tokens** (Telegraf InfluxDB token, Datadog API key) are never put
 in a world-readable config: store them in a `0600`/root systemd env file and
-inject via the unit — see [`linux-secrets`](../../02-users-access-and-secrets/linux-secrets/SKILL.md).
+inject via the unit — see [`linux-secrets`](../linux-secrets/SKILL.md).
 
 ### Log forwarding with rsyslog (TLS)
 

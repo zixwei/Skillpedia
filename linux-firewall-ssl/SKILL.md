@@ -44,7 +44,7 @@ Full detail in
 In `sk-*` scripts use the `firewall_allow` helper from `common.sh`, which
 targets whichever firewall is active. See
 [`references/firewalld-reference.md`](references/firewalld-reference.md) and
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 <!-- dual-compat-start -->
 

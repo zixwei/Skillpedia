@@ -50,7 +50,7 @@ The route comes from neo-swiss.md step 2. Each has one treatment and one test th
 
 | Route | Prepare | Place | It worked when |
 | --- | --- | --- | --- |
-| CUT-OUT | `print.mjs plate <file> --out <dir>/pic/cut.png --mode cut --mono --density 1.3 --box x,y,w,h --max 3000` | `<img class='cut' src='pic/cut.png'>` inside `<div class="picture">`, placed with `data-focus`, `data-zoom`, `data-at`; set `--contrast: 1.3 to 1.45; --bright: 1.03` on it | its edge has no pale halo over the darkest ground it crosses (open the render at 100%), and its brightest ridge is paper-white |
+| CUT-OUT | `print.mjs plate <file> --out <dir>/pic/cut.png --mode cut --mono --density 1.3 --box x,y,w,h --max 3000` | `<img class='cut'>` inside `<div class="picture">`, placed with `data-focus`, `data-zoom`, `data-at`; set `--contrast: 1.3 to 1.45; --bright: 1.03` on it | its edge has no pale halo over the darkest ground it crosses (open the render at 100%), and its brightest ridge is paper-white |
 | PHOTOCOPY | a crop: `plate <file> --out <dir>/pic/crop.png --mode keep --box x,y,w,h` | `<print-photo mode="photocopy" black="0.3" white="0.66" contrast="1.3" grain="0.55" size="1.5">` | the shape reads with no mid-grey left; it breaks into specks → raise `black` by 0.05; it clogs into a blob → lower it |
 | TONAL | the file as downloaded, or a crop with `--mode keep` | `<print-photo mode="mono" contrast="1.25" black="0.06" white="0.9" grain="0.5" size="1.2">` | there is a true black and a paper white somewhere on the sheet, and the grain is visible on the phone copy |
 

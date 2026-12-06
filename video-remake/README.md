@@ -77,7 +77,7 @@ python3 $S/configure.py --default-engine manual
 
 它会先问你用什么生成视频，给你一张节拍对照表，之后在定妆、关键帧、成片三处停下来给你看。每个工程有一页 `board.html`（节点图：原帧 → 关键帧 → 白模 → 视频段 → 成片），可以逐个节点写意见再导出给它，只重做那几处。
 
-不用 Claude Code 也能手动跑，命令见 [SKILL.md](SKILL.md)，配置模板在 [examples/minimal/](examples/minimal/)。
+不用 Claude Code 也能手动跑，命令见 [SKILL.md](SKILL.md)，配置模板在 examples/minimal/。
 
 ## 目录结构
 | 路径 | 内容 |
@@ -96,4 +96,4 @@ python3 -m pytest tests
 ```
 
 ## 协议
-代码和文档用 [MIT](LICENSE)。第三方组件见 [NOTICE.md](NOTICE.md)。
+代码和文档用 MIT。第三方组件见 [NOTICE.md](NOTICE.md)。

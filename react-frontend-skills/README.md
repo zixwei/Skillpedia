@@ -10,7 +10,7 @@
   <a href="https://github.com/PyModel/react-frontend-skills/issues"><img src="https://img.shields.io/github/issues/PyModel/react-frontend-skills?style=flat&logo=github&logoColor=white&color=e07b39&labelColor=1c1c1c" alt="Issues" /></a>
   <a href="https://www.npmjs.com/package/@pymodel/react-frontend-skills"><img src="https://img.shields.io/npm/v/@pymodel/react-frontend-skills?style=flat&logo=npm&logoColor=white&color=cb3837&labelColor=1c1c1c" alt="npm" /></a>
   <a href="https://skills.sh/PyModel/react-frontend-skills"><img src="https://skills.sh/b/PyModel/react-frontend-skills" alt="skills.sh installs" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/PyModel/react-frontend-skills?style=flat&color=3fb950&labelColor=1c1c1c" alt="License" /></a>
+  <img src="https://img.shields.io/github/license/PyModel/react-frontend-skills?style=flat&color=3fb950&labelColor=1c1c1c" alt="License" />
 </p>
 
 <p align="center">
@@ -282,7 +282,7 @@ Improving an existing skill counts just as much. New rules, corrections, version
 
 ## License
 
-MIT, 2026 [Mohamed Elkholy](https://github.com/PyModel). See [LICENSE](LICENSE).
+MIT, 2026 [Mohamed Elkholy](https://github.com/PyModel). See LICENSE.
 
 ---
 

@@ -61,7 +61,7 @@ de-identified biological replicate IDs.
 
 ## Execute
 
-The helper lives at [scripts/amplicon_workflow.py](scripts/amplicon_workflow.py). Commands below
+The helper lives at scripts/amplicon_workflow.py. Commands below
 assume the skill directory is the working directory. First validate
 without QIIME. These example primers and lengths are **illustrative**, not universal assay settings:
 

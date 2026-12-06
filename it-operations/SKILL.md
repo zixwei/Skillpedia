@@ -405,16 +405,16 @@ Emergency Change Process:
 ## Reference Files
 
 For detailed technical guidance, see:
-- [reference/monitoring.md](reference/monitoring.md) - Observability, metrics, alerting, and dashboard design
-- [reference/incident-management.md](reference/incident-management.md) - Incident response, root cause analysis, post-mortems
-- [reference/infrastructure.md](reference/infrastructure.md) - Server management, network operations, capacity planning
-- [reference/automation.md](reference/automation.md) - Scripting, configuration management, orchestration tools
-- [reference/backup-recovery.md](reference/backup-recovery.md) - Backup strategies, disaster recovery, business continuity
+- reference/monitoring.md - Observability, metrics, alerting, and dashboard design
+- reference/incident-management.md - Incident response, root cause analysis, post-mortems
+- reference/infrastructure.md - Server management, network operations, capacity planning
+- reference/automation.md - Scripting, configuration management, orchestration tools
+- reference/backup-recovery.md - Backup strategies, disaster recovery, business continuity
 
 ## Getting Started
 
-1. **For New Infrastructure**: Start with [reference/infrastructure.md](reference/infrastructure.md) for setup guidance
-2. **For Monitoring Setup**: Review [reference/monitoring.md](reference/monitoring.md) for observability strategy
-3. **For Incident Response**: See [reference/incident-management.md](reference/incident-management.md) for procedures
-4. **For Automation Projects**: Check [reference/automation.md](reference/automation.md) for tooling recommendations
-5. **For DR Planning**: Consult [reference/backup-recovery.md](reference/backup-recovery.md) for recovery strategies
+1. **For New Infrastructure**: Start with reference/infrastructure.md for setup guidance
+2. **For Monitoring Setup**: Review reference/monitoring.md for observability strategy
+3. **For Incident Response**: See reference/incident-management.md for procedures
+4. **For Automation Projects**: Check reference/automation.md for tooling recommendations
+5. **For DR Planning**: Consult reference/backup-recovery.md for recovery strategies

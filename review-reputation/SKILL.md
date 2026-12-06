@@ -58,7 +58,7 @@ Report what the data shows, never what it implies about a number you do not have
 
 ## Step 4 — Draft a response to every review
 
-Read [the shared voice profile](../../shared/voice-profile.md). Every skill writing in the owner's name reads the same file, so a correction made once holds everywhere. Without a profile, build one from their own writing and confirm it — a public review response in a guessed voice is embarrassing in a way a draft email is not.
+Read [the shared voice profile](../shared/voice-profile.md). Every skill writing in the owner's name reads the same file, so a correction made once holds everywhere. Without a profile, build one from their own writing and confirm it — a public review response in a guessed voice is embarrassing in a way a draft email is not.
 
 Answer every review, not only the bad ones. Read `reference/response-patterns.md` for the shape of each.
 

@@ -13,8 +13,8 @@ metadata:
 
 | Item | Value |
 |------|-------|
-| Script | [`references/Invoke-PortalSearchNav.ps1`](references/Invoke-PortalSearchNav.ps1) |
-| Resource map | [`references/resource-types.json`](references/resource-types.json) |
+| Script | `references/Invoke-PortalSearchNav.ps1` |
+| Resource map | `references/resource-types.json` |
 | Prerequisite | `Az.Accounts` PowerShell module |
 | Auth | Interactive Microsoft sign-in (`Connect-AzAccount`), or device-code with `-UseDeviceAuthentication` |
 

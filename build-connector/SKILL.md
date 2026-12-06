@@ -96,7 +96,7 @@ Every write action gets an approval gate before it runs, regardless of what the 
 - **Do not enable more of an app than the scope named.** Zapier's enable call bundles; inspect what came on and disable the rest (`reference/use-zapier.md`).
 - **Do not oversell reliability.** Say what will break and when.
 - **Do not treat "not in the directory" as the end.** Zapier and scheduled exports cover most of the remainder.
-- **Do not rank a connected tool above its category peers.** Once connected, it joins its category as a peer under [`../../shared/connector-neutrality.md`](../../shared/connector-neutrality.md); Zapier is the pipe it came through, not a peer of the tools in the category.
+- **Do not rank a connected tool above its category peers.** Once connected, it joins its category as a peer under `../../shared/connector-neutrality.md`; Zapier is the pipe it came through, not a peer of the tools in the category.
 
 ## Reference files
 

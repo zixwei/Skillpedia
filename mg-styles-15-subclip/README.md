@@ -18,7 +18,7 @@ Try asking:
 
 ## How it differs from similar skills
 
-- [video-shotcraft](../video-shotcraft) (same author) is about product promos built from real captures and named shot recipes. This skill is about visual styles.
+- video-shotcraft (same author) is about product promos built from real captures and named shot recipes. This skill is about visual styles.
 - [code-motion-styles](../code-motion-styles), [code-animation-styles-remotion](../code-animation-styles-remotion) and [ai-style-atlas](../ai-style-atlas) offer wide catalogs (16 to 86 looks) with a short prompt each. This skill goes deep instead: 15 styles, each with a complete film-length prompt, measurable signature techniques (curves, frame counts, layer structure) and a jury rubric with a review and revise loop.
 
 ## What changed from the original
@@ -29,15 +29,15 @@ Try asking:
 - Prompts are translated to plain English where the original had Chinese.
 - No upstream fonts, HDRI, textures, photos or demo media are included. The cover and examples are our own.
 
-See [LICENSE](LICENSE) for the original MIT license.
+See LICENSE for the original MIT license.
 
 <!-- examples:start -->
 
 ## Examples
 
-<p align="center"><a href="examples/mg-styles-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/mg-styles-15/mg-styles-reference.gif" alt="1. One seed in three styles: isometric, cyberpunk HUD, Bauhaus. HyperFrames layers, CC0 music, no AI model." width="480"></a><br><sub>1. One seed in three styles: isometric, cyberpunk HUD, Bauhaus. HyperFrames layers, CC0 music, no AI model. <a href="examples/mg-styles-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/mg-styles-15/mg-styles-reference.gif" alt="1. One seed in three styles: isometric, cyberpunk HUD, Bauhaus. HyperFrames layers, CC0 music, no AI model." width="480"><br><sub>1. One seed in three styles: isometric, cyberpunk HUD, Bauhaus. HyperFrames layers, CC0 music, no AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/mg-styles-contact-sheet.jpg" alt="2. One frame per second of the three styles, each a seekable HyperFrames layer. Rendered in code, no AI model." width="720"><br><sub>2. One frame per second of the three styles, each a seekable HyperFrames layer. Rendered in code, no AI model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of the three styles, each a seekable HyperFrames layer. Rendered in code, no AI model.</sub></p>
 
 <p align="center"><sub>Test outputs made with this skill in Subclip. Scenes rendered in code (HyperFrames Canvas2D), no image, video or audio model. Music: Happy Trance Plucked Arpeggiator by elaineaeris, Cyberpunk snippet by cabled_mess, 120 bpm ravish loop by waveplaySFX (all CC0, Freesound).</sub></p>
 

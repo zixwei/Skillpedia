@@ -41,5 +41,5 @@ Official docs:
 
 ## Chaining
 
-- Product-level patterns: [../SKILL.md](../SKILL.md)
-- Contact Center mobile scope: [../../contact-center/ios/SKILL.md](../../contact-center/ios/SKILL.md)
+- Product-level patterns: [../SKILL.md](../virtual-agent/SKILL.md)
+- Contact Center mobile scope: [../../contact-center/ios/SKILL.md](../contact-center/ios/SKILL.md)

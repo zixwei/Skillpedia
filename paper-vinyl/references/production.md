@@ -63,9 +63,9 @@ python scripts/render.py --preset control-room --mode proof --out ./control-proo
 python scripts/render.py --preset control-room --mode final --out ./control-film
 ```
 
-单轨模板为 24.5 秒、24 fps。Proof 输出 12 张关键帧和可编辑工程，preview 为 48% 尺寸，final 为 1608×1072。默认配乐在本地合成，低鼓、反拍和纸景共用 [节拍表](../assets/control_room_cues.py)。主文件为 `paper-vinyl.mp4`。
+单轨模板为 24.5 秒、24 fps。Proof 输出 12 张关键帧和可编辑工程，preview 为 48% 尺寸，final 为 1608×1072。默认配乐在本地合成，低鼓、反拍和纸景共用 节拍表。主文件为 `paper-vinyl.mp4`。
 
-换封套和材质时，复制 [control_room.json](../assets/control_room.json)，改 `title`、`artist_credit`、`materials` 或 `sans_font`，再用 `--config` 指向副本。改造源场景时，将 `control_room.py`、`control_room_cues.py` 和 `fonts/` 一起复制到项目，用 `--scene` 指向副本。
+换封套和材质时，复制 control_room.json，改 `title`、`artist_credit`、`materials` 或 `sans_font`，再用 `--config` 指向副本。改造源场景时，将 `control_room.py`、`control_room_cues.py` 和 `fonts/` 一起复制到项目，用 `--scene` 指向副本。
 
 换入有权使用的本地音频时，将完整混音从成片 0 秒导出，再用 `--soundtrack ./mix.wav`。在配置中添加 `onsets.kick` 和 `onsets.reply`，各含 32 个以成片 0 秒为起点的秒数。此预设以 1.107 秒为第一个拍位、以 `60/89` 秒为每拍的基准。曲速相差较大时，重排旋转、落针和收折，然后重新对照音轨。
 
@@ -94,7 +94,7 @@ python scripts/render.py --out ./my-film --tracks ./a.wav ./b.wav --track-starts
 
 ### 成片音轨对齐
 
-用 [check_audio_sync.py](../scripts/check_audio_sync.py) 对照有权使用的本地源文件和导出的 MP4。选开头、中段和后段几个辨识度高的瞬态。输入使用源文件的实际媒体时间，并按截取和放置的位置填写两个起点。
+用 check_audio_sync.py 对照有权使用的本地源文件和导出的 MP4。选开头、中段和后段几个辨识度高的瞬态。输入使用源文件的实际媒体时间，并按截取和放置的位置填写两个起点。
 
 ```sh
 python scripts/check_audio_sync.py --source ./track.m4a --film ./paper-vinyl.mp4 --media-in 18 --film-in 1.2 --anchors 19 24.5 31 --limit-ms 20

@@ -1,7 +1,7 @@
 # Agentic navigation results (Tier 2)
 
 Each row: a **fresh agent** was given the skill and one scenario `prompt` from
-[`cases.jsonl`](cases.jsonl), told to navigate **from SKILL.md only** (follow the documented
+`cases.jsonl`, told to navigate **from SKILL.md only** (follow the documented
 routing, no blind grep), and graded on whether it reached a correct, specific answer covering the
 scenario's `must_cover` points within ~2 hops.
 

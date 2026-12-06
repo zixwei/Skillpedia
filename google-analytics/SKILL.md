@@ -74,7 +74,7 @@ When you ask me to analyze Google Analytics data, I will:
 
 ## Common Metrics
 
-For detailed metric definitions and dimensions, see [REFERENCE.md](REFERENCE.md).
+For detailed metric definitions and dimensions, see REFERENCE.md.
 
 ### Traffic Metrics
 - Sessions, Users, New Users
@@ -98,7 +98,7 @@ For detailed metric definitions and dimensions, see [REFERENCE.md](REFERENCE.md)
 
 ## Analysis Examples
 
-For complete analysis patterns and use cases, see [EXAMPLES.md](EXAMPLES.md).
+For complete analysis patterns and use cases, see EXAMPLES.md.
 
 ## Scripts
 

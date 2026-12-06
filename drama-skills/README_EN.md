@@ -93,7 +93,7 @@ Each skill directory is standalone; link only the directories you need. `short-d
 
 </details>
 
-Skills are also listed on [ClawHub](https://clawhub.ai/) (manifest: [`.clawhub/publish.json`](.clawhub/publish.json)). The skills themselves use host-neutral skill names (such as `short-drama` and `short-drama-write`), while invocation prefixes differ by runtime: Claude Code uses `/short-drama`, Codex uses `$short-drama`, and other Agent Skill runtimes accept the plain skill name or natural language; examples below use `$`, so adapt or omit the prefix for your runtime.
+Skills are also listed on [ClawHub](https://clawhub.ai/) (manifest: `.clawhub/publish.json`). The skills themselves use host-neutral skill names (such as `short-drama` and `short-drama-write`), while invocation prefixes differ by runtime: Claude Code uses `/short-drama`, Codex uses `$short-drama`, and other Agent Skill runtimes accept the plain skill name or natural language; examples below use `$`, so adapt or omit the prefix for your runtime.
 
 > Release notes are in [CHANGELOG.md](CHANGELOG.md) and [Releases](https://github.com/zenstory-ai/drama-skills/releases); for existing projects, see [What do I do after upgrading?](#what-do-i-do-after-upgrading).
 
@@ -148,7 +148,7 @@ The excerpts below come from files in this repository and real runs ("…" marks
 
 ### What an episode looks like
 
-In the public sample [*Let You Run the Account*, EP001](examples/creator-first/EP001/), one shot is handled layer by layer across four documents. The script records only dramatic action and dialogue (translated):
+In the public sample *Let You Run the Account*, EP001, one shot is handled layer by layer across four documents. The script records only dramatic action and dialogue (translated):
 
 ```markdown
 [OS] Someone from another army unit: The Rocket Force? Four accounts, four followers between them, right?
@@ -262,7 +262,6 @@ Launch with one line inside your agent (Codex writes `$short-drama dashboard`):
 /short-drama dashboard
 ```
 
-<img src="docs/assets/dashboard-zh.png" alt="Storyboard view of the creator workspace: stage bar, four metrics checked against the rhythm target, a rhythm strip sized by duration and coloured by shot size, and shot cards" width="680">
 
 Runs natively on macOS, Linux, WSL, and Windows. The server runs in the background with `--detach` so its link stays live across your session; `--status` prints the active URL and `--stop` shuts it down. It listens on loopback only and never uploads project files.
 

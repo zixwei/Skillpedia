@@ -41,7 +41,7 @@
 | `<form action="target" method="POST">` | Cross-origin form submission |
 | `<input type="hidden">` | Pre-filled form parameters |
 | `document.getElementById().submit()` | Auto-submit on page load |
-| `<img src="target?action=delete">` | GET-based CSRF via image tag |
+| `<img>` | GET-based CSRF via image tag |
 
 ## OWASP Testing Guide
 

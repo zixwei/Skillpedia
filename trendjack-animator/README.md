@@ -10,7 +10,7 @@ A skill for AI agents working in [Subclip](https://subclip.app) that makes the a
 
 **Product in, vertical 9:16 ad out, as an editable Subclip timeline. No outside API keys, no scripts.**
 
-[Watch the silent preview](preview.mp4). The full capability reference video is `examples/capability-trending-animated-ad.mp4`.
+Watch the silent preview. The full capability reference video is `examples/capability-trending-animated-ad.mp4`.
 
 ```
 brief -> script -> audio first -> word timings -> shot plan -> plates -> stills -> clips -> captions -> QA
@@ -46,41 +46,41 @@ A 9-shot 15 second ad is roughly 3 plates, 9 stills and 7 clips plus one song or
 
 ## Examples
 
-<p align="center"><a href="examples/capability-trending-animated-ad.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/capability-trending-animated-ad.gif" alt="Capability reference: the drama song ad. Images: gpt-image-2. Video: p-video-2. Song: elevenlabs-music." width="480"></a><br><sub>Capability reference: the drama song ad. Images: gpt-image-2. Video: p-video-2. Song: elevenlabs-music. <a href="examples/capability-trending-animated-ad.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/capability-trending-animated-ad.gif" alt="Capability reference: the drama song ad. Images: gpt-image-2. Video: p-video-2. Song: elevenlabs-music." width="480"><br><sub>Capability reference: the drama song ad. Images: gpt-image-2. Video: p-video-2. Song: elevenlabs-music. Play with sound</sub></p>
 
-<p align="center"><a href="examples/format-product-song.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-product-song.gif" alt="Format 2, product song ad. Images: gpt-image-2. Video: p-video-2. Song: lyria-3-pro." width="480"></a><br><sub>Format 2, product song ad. Images: gpt-image-2. Video: p-video-2. Song: lyria-3-pro. <a href="examples/format-product-song.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-product-song.gif" alt="Format 2, product song ad. Images: gpt-image-2. Video: p-video-2. Song: lyria-3-pro." width="480"><br><sub>Format 2, product song ad. Images: gpt-image-2. Video: p-video-2. Song: lyria-3-pro. Play with sound</sub></p>
 
-<p align="center"><a href="examples/format-narrated-story.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-narrated-story.gif" alt="Format 3, narrated story ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice." width="480"></a><br><sub>Format 3, narrated story ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice. <a href="examples/format-narrated-story.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-narrated-story.gif" alt="Format 3, narrated story ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice." width="480"><br><sub>Format 3, narrated story ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice. Play with sound</sub></p>
 
-<p align="center"><a href="examples/format-3d-explainer.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-3d-explainer.gif" alt="Format 4, 3D explainer ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice." width="480"></a><br><sub>Format 4, 3D explainer ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice. <a href="examples/format-3d-explainer.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-3d-explainer.gif" alt="Format 4, 3D explainer ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice." width="480"><br><sub>Format 4, 3D explainer ad. Images: gpt-image-2. Video: p-video-2. Music: lyria-3-pro, local voice. Play with sound</sub></p>
 
-<p align="center"><a href="examples/format-skeleton-xray.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-skeleton-xray.gif" alt="Format 5, skeleton demo ad. Images: gpt-image-2. Video: p-video-2. Local voice, stock effects." width="480"></a><br><sub>Format 5, skeleton demo ad. Images: gpt-image-2. Video: p-video-2. Local voice, stock effects. <a href="examples/format-skeleton-xray.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-skeleton-xray.gif" alt="Format 5, skeleton demo ad. Images: gpt-image-2. Video: p-video-2. Local voice, stock effects." width="480"><br><sub>Format 5, skeleton demo ad. Images: gpt-image-2. Video: p-video-2. Local voice, stock effects. Play with sound</sub></p>
 
-<p align="center"><a href="examples/format-photoreal-clone.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-photoreal-clone.gif" alt="Format 6, photoreal clone ad. Images: gpt-image-2. Video: p-video-2. Reference and clone, local voice." width="480"></a><br><sub>Format 6, photoreal clone ad. Images: gpt-image-2. Video: p-video-2. Reference and clone, local voice. <a href="examples/format-photoreal-clone.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/trendjack-animator/format-photoreal-clone.gif" alt="Format 6, photoreal clone ad. Images: gpt-image-2. Video: p-video-2. Reference and clone, local voice." width="480"><br><sub>Format 6, photoreal clone ad. Images: gpt-image-2. Video: p-video-2. Reference and clone, local voice. Play with sound</sub></p>
 
-<p align="center"><img src="examples/format-drama-song-plates.jpg" alt="Format 1 plates, made before any scene still. Image: gpt-image-2." width="720"><br><sub>Format 1 plates, made before any scene still. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 1 plates, made before any scene still. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-drama-song-stills.jpg" alt="Format 1 stills, one per line. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 1 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 1 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
-<p align="center"><img src="examples/format-product-song-plates.jpg" alt="Format 2 plates, made before any scene still. Image: gpt-image-2." width="720"><br><sub>Format 2 plates, made before any scene still. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 2 plates, made before any scene still. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-product-song-stills.jpg" alt="Format 2 stills, one per line. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 2 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 2 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
-<p align="center"><img src="examples/format-narrated-story-plates.jpg" alt="Format 3 plates, made before any scene still. Image: gpt-image-2." width="720"><br><sub>Format 3 plates, made before any scene still. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 3 plates, made before any scene still. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-narrated-story-stills.jpg" alt="Format 3 stills, one per line. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 3 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 3 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
-<p align="center"><img src="examples/format-3d-explainer-plates.jpg" alt="Format 4 plates, made before any scene still. Image: gpt-image-2." width="720"><br><sub>Format 4 plates, made before any scene still. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 4 plates, made before any scene still. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-3d-explainer-stills.jpg" alt="Format 4 stills, one per line. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 4 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 4 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
-<p align="center"><img src="examples/format-skeleton-xray-plates.jpg" alt="Format 5 plates, made before any scene still. Image: gpt-image-2." width="720"><br><sub>Format 5 plates, made before any scene still. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 5 plates, made before any scene still. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-skeleton-xray-stills.jpg" alt="Format 5 stills, one per line. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 5 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 5 stills, one per line. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
-<p align="center"><img src="examples/format-photoreal-clone-plates.jpg" alt="Format 6 plates: reference creator and fan next to the new creator and lamp. Image: gpt-image-2." width="720"><br><sub>Format 6 plates: reference creator and fan next to the new creator and lamp. Image: gpt-image-2.</sub></p>
+<p align="center"><br><sub>Format 6 plates: reference creator and fan next to the new creator and lamp. Image: gpt-image-2.</sub></p>
 
-<p align="center"><img src="examples/format-photoreal-clone-stills.jpg" alt="Format 6 stills: reference shots next to clone shots. Image: gpt-image-2. Video: p-video-2." width="720"><br><sub>Format 6 stills: reference shots next to clone shots. Image: gpt-image-2. Video: p-video-2.</sub></p>
+<p align="center"><br><sub>Format 6 stills: reference shots next to clone shots. Image: gpt-image-2. Video: p-video-2.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for fictional products. Images: gpt-image-2 (Codex CLI). Video: p-video-2 and songs by Subclip models. Voices: local TTS.</sub></p>
 

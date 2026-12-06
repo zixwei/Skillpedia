@@ -2,7 +2,7 @@
 
 **原片**：NEON DRIVE · Midnight「霓虹夜驰 1986」 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 8.21 / 10
 
-**源码**：[demos/10-synthwave/](../demos/10-synthwave/)
+**源码**：demos/10-synthwave/
 
 ## 怎么用
 

@@ -2,7 +2,7 @@
 
 **原片**：Aurora — think in light「思考，自有光」 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 8.07 / 10
 
-**源码**：[demos/12-aurora-glass/](../demos/12-aurora-glass/)
+**源码**：demos/12-aurora-glass/
 
 ## 怎么用
 

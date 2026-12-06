@@ -1,12 +1,11 @@
 <div align="center">
-  <img src="assets/logo.svg" alt="PPT Agent Skill" width="120" />
 
   <h1>PPT Agent Skill</h1>
 
   <p><strong>World-class AI presentation generator</strong> · One sentence in, design-agency-quality deck out</p>
 
   <p>
-    <a href="README.md">中文文档</a> ·
+    中文文档 ·
     <a href="#-quick-start">Quick Start</a> ·
     <a href="https://akxan.github.io/ppt-agent-skill/">Live Gallery</a> ·
     <a href="#-style-gallery-26-styles">Gallery</a> ·
@@ -48,7 +47,6 @@
 ---
 
 <div align="center">
-  <img src="assets/hero-all.png" alt="26 Style Preview Gallery" width="100%" />
   <p><sub>26 world-class styles across 5 categories · Real 1280×720 reference mocks</sub></p>
 </div>
 
@@ -131,7 +129,6 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 ### Dark Professional (7 styles · `references/styles/dark.md`)
 
 <div align="center">
-  <img src="assets/hero-dark-professional.png" alt="7 Dark Professional Styles" width="100%" />
 </div>
 
 > Linear / Apple Hardware / Tom Ford / Cyberpunk 2077 / Y2K / Magnum etc.
@@ -149,7 +146,6 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 ### Light Premium (8 styles · `references/styles/light.md`)
 
 <div align="center">
-  <img src="assets/hero-light-premium.png" alt="8 Light Premium Styles" width="100%" />
 </div>
 
 > Apple / Anthropic / NYT Magazine / iOS 26 / Mayo Clinic / Suisse Int'l / Wedding invitations
@@ -168,7 +164,6 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 ### Vibrant (4 styles · `references/styles/vibrant.md`)
 
 <div align="center">
-  <img src="assets/hero-vibrant.png" alt="4 Vibrant Styles" width="100%" />
 </div>
 
 | ID | Inspiration | Best for |
@@ -181,7 +176,6 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 ### Cultural Oriental (3 styles · `references/styles/cultural.md`)
 
 <div align="center">
-  <img src="assets/hero-cultural-oriental.png" alt="3 Cultural Oriental Styles" width="80%" />
 </div>
 
 | ID | Inspiration | Best for |
@@ -193,7 +187,6 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 ### Natural / Retro (4 styles · `references/styles/natural.md`)
 
 <div align="center">
-  <img src="assets/hero-natural-retro.png" alt="4 Natural / Retro Styles" width="100%" />
 </div>
 
 | ID | Inspiration | Best for |
@@ -207,9 +200,9 @@ Five categories cover all typical commercial scenarios. Every mock is a real 128
 
 | Tier | Count | Charts | File |
 |------|-------|--------|------|
-| **Basic** | 8 | Progress bar · Compare bar · Ring chart · Sparkline · Waffle · KPI card · Metric row · Rating | [`charts/basic.md`](references/charts/basic.md) |
-| **Advanced** | 6 | Radar · Timeline · Funnel · Gauge · Grouped bar · Simple map | [`charts/advanced.md`](references/charts/advanced.md) |
-| **ECharts-grade** | 4 | World choropleth · Network graph · Sankey · Heatmap calendar | [`charts/complex.md`](references/charts/complex.md) |
+| **Basic** | 8 | Progress bar · Compare bar · Ring chart · Sparkline · Waffle · KPI card · Metric row · Rating | `charts/basic.md` |
+| **Advanced** | 6 | Radar · Timeline · Funnel · Gauge · Grouped bar · Simple map | `charts/advanced.md` |
+| **ECharts-grade** | 4 | World choropleth · Network graph · Sankey · Heatmap calendar | `charts/complex.md` |
 
 All implemented in pure HTML/CSS/SVG, **no JS runtime**, so shapes and numbers stay editable in the PPTX. All charts auto-adapt to the 26 styles via the standard CSS variables.
 
@@ -231,7 +224,6 @@ Detailed flow in [`SKILL.md`](SKILL.md).
 ## 🏗 System Architecture
 
 <div align="center">
-  <img src="assets/architecture.png" alt="System Architecture" width="100%" />
   <p><sub>3-tier architecture: User Entry / 6-Step Pipeline / Output Artifacts · 5 Reference Libraries injected at each step</sub></p>
 </div>
 
@@ -298,7 +290,7 @@ python3 scripts/smoke_test.py
 python3 scripts/smoke_test.py --export
 ```
 
-Export fidelity was verified for all 26 styles by rendering the PPTX in real PowerPoint and comparing against browser screenshots. When generating a deck you can also enable [strict mode](references/strict-mode.md), which runs `scripts/validate.py` after each step.
+Export fidelity was verified for all 26 styles by rendering the PPTX in real PowerPoint and comparing against browser screenshots. When generating a deck you can also enable strict mode, which runs `scripts/validate.py` after each step.
 
 ## 🌟 World-Class Benchmarks
 

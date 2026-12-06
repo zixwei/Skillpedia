@@ -79,5 +79,5 @@ All support `--help`, `--sample` and `--output json`.
 - [`references/level2_scoring_and_status.md`](references/level2_scoring_and_status.md) — phases, weights, POA&M rules, status, affirmations (9 sources)
 - [`references/scoping_and_providers.md`](references/scoping_and_providers.md) — asset categories, enclaves, ESPs and FedRAMP equivalency (6 sources)
 - [`references/rev2_rev3_and_levels.md`](references/rev2_rev3_and_levels.md) — why you score Rev 2, preparing for Rev 3, Levels 1 and 3 (7 sources)
-- [`assets/assessment.example.csv`](assets/assessment.example.csv), [`assets/poam.example.csv`](assets/poam.example.csv), [`assets/inventory.example.csv`](assets/inventory.example.csv) — input formats
+- `assets/assessment.example.csv`, `assets/poam.example.csv`, `assets/inventory.example.csv` — input formats
 - [`assets/assessment_readiness_signoff.md`](assets/assessment_readiness_signoff.md) — readiness sign-off before booking the assessment

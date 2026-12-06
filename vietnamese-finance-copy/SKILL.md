@@ -155,4 +155,4 @@ python skills/vietnamese-finance-copy/scripts/validate_copy.py transfer.md --doc
 - [references/financial-promotion.md](references/financial-promotion.md) — In-depth legal breakdown of consumer credit, securities solicitation, insurance disclosures, and crypto status.
 - [references/fintech-ekyc-vietqr.md](references/fintech-ekyc-vietqr.md) — VietQR guidelines, NFC CCCD chip reading prompts, and QĐ 2345 biometric step-up UX.
 - [references/qa-checklist.md](references/qa-checklist.md) — 12-point pre-publish review checklist for accountants and legal counsel.
-- [assets/hoa-don-gtgt.md.template](assets/hoa-don-gtgt.md.template) — Fully compliant electronic invoice template.
+- assets/hoa-don-gtgt.md.template — Fully compliant electronic invoice template.

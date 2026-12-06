@@ -65,7 +65,7 @@ Import finished operations with `import_ai_operation_to_timeline`. Check start, 
 
 ## Reference
 
-A finished example: [luthier-style-reference.mp4](examples/luthier-style-reference.mp4). A fictional luthier speaks to camera (Kling Avatar v2 with a local voice), one frame is picked, the seven slots are filled for an anime look, and the styled frame becomes a five-second anime clip (Seedance 2 at 720p). The same frame then appears as watercolour, paper cut and noir comic, ending on all four looks side by side. Stills: gpt-image-2 through the Codex CLI. The [contact sheet](examples/one-second-contact-sheet.jpg) shows one frame per second and [four-looks.jpg](examples/four-looks.jpg) shows the four styled stills.
+A finished example: luthier-style-reference.mp4. A fictional luthier speaks to camera (Kling Avatar v2 with a local voice), one frame is picked, the seven slots are filled for an anime look, and the styled frame becomes a five-second anime clip (Seedance 2 at 720p). The same frame then appears as watercolour, paper cut and noir comic, ending on all four looks side by side. Stills: gpt-image-2 through the Codex CLI. The contact sheet shows one frame per second and four-looks.jpg shows the four styled stills.
 
 ## Credit
 

@@ -20,10 +20,10 @@ self-contained HTML fragment that follows the talking-head-recut card-HTML contr
 
 | key       | file                                         | what it does                                            | best for                                |
 | --------- | -------------------------------------------- | ------------------------------------------------------- | --------------------------------------- |
-| `split`   | [layouts/split.html](layouts/split.html)     | 50/50 side-by-side (landscape) or top/bottom (portrait) | speaker + data equal weight             |
-| `stack`   | [layouts/stack.html](layouts/stack.html)     | video on top (~52%), card below                         | talking-head with summary card          |
-| `pip`     | [layouts/pip.html](layouts/pip.html)         | card fills canvas, video rounded PiP in corner          | content-heavy moment, speaker secondary |
-| `overlay` | [layouts/overlay.html](layouts/overlay.html) | video full-bleed, glass card floats on bottom           | cinematic / dramatic moments            |
+| `split`   | layouts/split.html     | 50/50 side-by-side (landscape) or top/bottom (portrait) | speaker + data equal weight             |
+| `stack`   | layouts/stack.html     | video on top (~52%), card below                         | talking-head with summary card          |
+| `pip`     | layouts/pip.html         | card fills canvas, video rounded PiP in corner          | content-heavy moment, speaker secondary |
+| `overlay` | layouts/overlay.html | video full-bleed, glass card floats on bottom           | cinematic / dramatic moments            |
 
 A layout is a **two-part recipe**: pick a `card.zone` value to put in
 `storyboard.json` AND author a GSAP tween for `#video-wrap` to its
@@ -36,16 +36,16 @@ exist in the real schema; the strict v3 schema only has `card.zone`.)
 
 | key          | file                                             | character                                            | accent    | suggested font      |
 | ------------ | ------------------------------------------------ | ---------------------------------------------------- | --------- | ------------------- |
-| `academic`   | [styles/academic.html](styles/academic.html)     | warm paper · grid · serif · blue highlight           | `#2557a7` | serif               |
-| `editorial`  | [styles/editorial.html](styles/editorial.html)   | cream · coral block · big italic quote               | `#ff3a2d` | Playfair-like serif |
-| `minimal`    | [styles/minimal.html](styles/minimal.html)       | pure black/white · huge type · generous space        | `#000`    | Inter               |
-| `spotlight`  | [styles/spotlight.html](styles/spotlight.html)   | dark purple gradient · glow · dramatic               | `#a78bfa` | sans                |
-| `geom`       | [styles/geom.html](styles/geom.html)             | chartreuse + hot pink + black collision              | `#d4ff00` | Inter bold          |
-| `whiteboard` | [styles/whiteboard.html](styles/whiteboard.html) | paper · Caveat handwriting · sketched borders        | `#ff6b35` | Caveat              |
-| `audit`      | [styles/audit.html](styles/audit.html)           | manila paper · justified serif · APPROVED stamp      | `#8b1d1d` | serif               |
-| `terminal`   | [styles/terminal.html](styles/terminal.html)     | dark · monospace · ASCII border · prompt cursor      | `#4ade80` | mono                |
-| `swiss`      | [styles/swiss.html](styles/swiss.html)           | white · Helvetica · strict double rules · red accent | `#e8190f` | Helvetica/Inter     |
-| `xhs`        | [styles/xhs.html](styles/xhs.html)               | cream + hot pink · chips · #hashtags · ❤️💬 row      | `#ff2e63` | sans                |
+| `academic`   | styles/academic.html     | warm paper · grid · serif · blue highlight           | `#2557a7` | serif               |
+| `editorial`  | styles/editorial.html   | cream · coral block · big italic quote               | `#ff3a2d` | Playfair-like serif |
+| `minimal`    | styles/minimal.html       | pure black/white · huge type · generous space        | `#000`    | Inter               |
+| `spotlight`  | styles/spotlight.html   | dark purple gradient · glow · dramatic               | `#a78bfa` | sans                |
+| `geom`       | styles/geom.html             | chartreuse + hot pink + black collision              | `#d4ff00` | Inter bold          |
+| `whiteboard` | styles/whiteboard.html | paper · Caveat handwriting · sketched borders        | `#ff6b35` | Caveat              |
+| `audit`      | styles/audit.html           | manila paper · justified serif · APPROVED stamp      | `#8b1d1d` | serif               |
+| `terminal`   | styles/terminal.html     | dark · monospace · ASCII border · prompt cursor      | `#4ade80` | mono                |
+| `swiss`      | styles/swiss.html           | white · Helvetica · strict double rules · red accent | `#e8190f` | Helvetica/Inter     |
+| `xhs`        | styles/xhs.html               | cream + hot pink · chips · #hashtags · ❤️💬 row      | `#ff2e63` | sans                |
 
 Choose by content tone, not by content type — `academic` works for finance
 too if the tone is reflective; `terminal` works for non-tech if the tone is
@@ -55,9 +55,9 @@ too if the tone is reflective; `terminal` works for non-tech if the tone is
 
 | key        | file                                         | character                                                    | when to skip                                     |
 | ---------- | -------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------ |
-| `clean`    | [frames/clean.html](frames/clean.html)       | no decoration; raw video                                     | default; safest                                  |
-| `hairline` | [frames/hairline.html](frames/hairline.html) | double-stroke + four-corner viewfinder ticks                 | over `overlay` layout (clashes with full-bleed)  |
-| `polaroid` | [frames/polaroid.html](frames/polaroid.html) | white photo frame + Caveat label + blue washi tape (no tilt) | over `overlay` layout; portrait PiP gets cramped |
+| `clean`    | frames/clean.html       | no decoration; raw video                                     | default; safest                                  |
+| `hairline` | frames/hairline.html | double-stroke + four-corner viewfinder ticks                 | over `overlay` layout (clashes with full-bleed)  |
+| `polaroid` | frames/polaroid.html | white photo frame + Caveat label + blue washi tape (no tilt) | over `overlay` layout; portrait PiP gets cramped |
 
 A frame is a decorative div that sits **next to** the `#video-wrap` inside
 the composition's `#stage`. It is one-time HTML (not animated), but you can

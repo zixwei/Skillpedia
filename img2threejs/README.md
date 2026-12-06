@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="112" height="104" alt="img2threejs logo" />
 
 # img2threejs
 
@@ -461,7 +460,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/minimax-logomark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/minimax-logomark.svg" />
-          <img alt="MiniMax" src="assets/sponsors/minimax-logomark.svg" width="72" height="60" />
         </picture>
       </a>
       <br /><sub><b>MiniMax</b></sub>
@@ -472,7 +470,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/atlas-cloud-logomark-white.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/atlas-cloud-logomark-black.svg" />
-          <img alt="Atlas Cloud" src="assets/sponsors/atlas-cloud-logomark-black.svg" width="72" height="67" />
         </picture>
       </a>
       <br /><sub><b>Atlas Cloud</b></sub>
@@ -483,7 +480,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/tripo-logomark-white.svg" />
           <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/tripo-logomark-black.svg" />
-          <img alt="Tripo" src="assets/sponsors/tripo-logomark-black.svg" width="68" height="68" />
         </picture>
       </a>
       <br /><sub><b>Tripo</b></sub>
@@ -494,7 +490,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/hyper3d-logomark-white.png" />
           <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/hyper3d-logomark-black.png" />
-          <img alt="Hyper3D" src="assets/sponsors/hyper3d-logomark-black.png" width="68" height="68" />
         </picture>
       </a>
       <br /><sub><b>Hyper3D</b></sub>
@@ -505,7 +500,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
 
 ### MiniMax
 
-<img alt="" src="assets/sponsors/minimax-logomark.svg" width="38" height="32" align="right" />
 
 **[MiniMax](https://platform.minimax.io/subscribe/token-plan)** is a global AI foundation model company founded in early 2022, committed to advancing the frontiers of AI towards AGI under the mission "Intelligence with Everyone." MiniMax has independently developed a family of multimodal foundation models with strong code and agent capabilities plus ultra-long context processing — spanning text, audio, image, video, and music. The same company publishes [MiniMax Code](https://code.minimax.io), [MiniMax Design](https://design.minimax.io/), [MiniMax Audio](https://www.minimax.io/audio) and [Talkie](https://www.talkie-ai.com/), and serves a token-plan API platform for developers and enterprises at <https://platform.minimax.io/subscribe/token-plan>. Check the token plan for budget-friendly access to the M3, M2.7, M2.5, H3, Speech 2.8 and Music 3.0 model families.
 
@@ -514,7 +508,6 @@ render-vs-reference pass and every material fit spends tokens. These four pay fo
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/atlas-cloud-logomark-white.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/atlas-cloud-logomark-black.svg" />
-  <img alt="" src="assets/sponsors/atlas-cloud-logomark-black.svg" width="38" height="36" align="right" />
 </picture>
 
 **[Atlas Cloud](https://www.atlascloud.ai/console/coding-plan)** is a full-modal AI inference
@@ -532,7 +525,6 @@ coding plan is the budget-friendly route to that API.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/tripo-logomark-white.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/tripo-logomark-black.svg" />
-  <img alt="" src="assets/sponsors/tripo-logomark-black.svg" width="38" height="38" align="right" />
 </picture>
 
 **[Tripo](https://www.tripo3d.ai/)** turns a prompt or a reference image into a production 3D asset:
@@ -552,7 +544,6 @@ gates a second read that one reference photograph cannot settle on its own.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sponsors/hyper3d-logomark-white.png" />
   <source media="(prefers-color-scheme: light)" srcset="assets/sponsors/hyper3d-logomark-black.png" />
-  <img alt="" src="assets/sponsors/hyper3d-logomark-black.png" width="38" height="38" align="right" />
 </picture>
 
 **[Hyper3D](https://hyper3d.ai/)** builds **Rodin**, which generates a 3D asset from a prompt or an

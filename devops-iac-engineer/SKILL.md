@@ -9,13 +9,13 @@ This Skill helps DevOps teams design, implement, and maintain cloud infrastructu
 
 ## Quick Navigation
 
-- **Terraform & IaC**: See [terraform.md](reference/terraform.md) for Terraform best practices and patterns
-- **Kubernetes & Containers**: See [kubernetes.md](reference/kubernetes.md) for container orchestration
-- **Cloud Platforms**: See [cloud_platforms.md](reference/cloud_platforms.md) for AWS, Azure, GCP guidance
-- **CI/CD Pipelines**: See [cicd.md](reference/cicd.md) for pipeline design and GitOps
-- **Observability**: See [observability.md](reference/observability.md) for monitoring and logging
-- **Security**: See [security.md](reference/security.md) for DevSecOps practices
-- **Templates & Tools**: See [templates.md](reference/templates.md) for ready-to-use templates
+- **Terraform & IaC**: See terraform.md for Terraform best practices and patterns
+- **Kubernetes & Containers**: See kubernetes.md for container orchestration
+- **Cloud Platforms**: See cloud_platforms.md for AWS, Azure, GCP guidance
+- **CI/CD Pipelines**: See cicd.md for pipeline design and GitOps
+- **Observability**: See observability.md for monitoring and logging
+- **Security**: See security.md for DevSecOps practices
+- **Templates & Tools**: See templates.md for ready-to-use templates
 
 ## Core Principles
 
@@ -53,7 +53,7 @@ When implementing infrastructure, follow this structured approach:
 
 4. **Implement Infrastructure**
    - Create modular, reusable IaC code
-   - Follow security best practices (see [security.md](reference/security.md))
+   - Follow security best practices (see security.md)
    - Implement proper state management and versioning
    - Use consistent naming and tagging conventions
    - Document code and create README files
@@ -121,9 +121,9 @@ When implementing infrastructure, follow this structured approach:
 
 ## Next Steps
 
-1. Start with [terraform.md](reference/terraform.md) if you're implementing infrastructure as code
-2. Use [kubernetes.md](reference/kubernetes.md) for container orchestration
-3. Reference [templates.md](reference/templates.md) for ready-to-use configurations
-4. Check [observability.md](reference/observability.md) to set up monitoring
+1. Start with terraform.md if you're implementing infrastructure as code
+2. Use kubernetes.md for container orchestration
+3. Reference templates.md for ready-to-use configurations
+4. Check observability.md to set up monitoring
 
 **Note**: Always verify current infrastructure state, security requirements, and compliance needs before implementing changes. This Skill provides frameworks and best practices but should be adapted to your organization's specific requirements.

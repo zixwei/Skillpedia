@@ -18,7 +18,7 @@ metadata:
 
 Run this check once per task, never per phase.
 
-Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. Do not start this skill without a triage verdict of `go` for the webchat pattern and a written auth hypothesis.
+Run rea-bridge-triage first. Do not start this skill without a triage verdict of `go` for the webchat pattern and a written auth hypothesis.
 
 ## When to use
 
@@ -52,7 +52,7 @@ Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. Do not s
    - IF a signature is present THEN pause and apply the `signature-and-captcha` skill before choosing.
 4. **Map the model catalog.** Find where the UI gets model names (models endpoint, bootstrap JSON, or bundle constants). Record per-model availability for your tier. Note guest-tier limits: a guest session may be locked to a single preview model with the picker sign-in-gated — in that case expose only the model that is actually servable, never the full UI list.
 5. **Check quota viability.** IF quota is < 50 msgs/day for the account tier THEN stop: not worth operating. Record the quota source (verified from UI/headers, or inferred).
-6. **Build the bridge.** Start from [bridge.py](../../templates/bridge-skeleton/bridge.py). Implement: `/v1/models` from the verified servable list, `/v1/chat/completions` translating request fields to the upstream payload, and SSE translation per [sse-translation](references/sse-translation.md). Keep the served `model` value from the upstream's own field, never from the request echo.
+6. **Build the bridge.** Start from bridge.py. Implement: `/v1/models` from the verified servable list, `/v1/chat/completions` translating request fields to the upstream payload, and SSE translation per [sse-translation](references/sse-translation.md). Keep the served `model` value from the upstream's own field, never from the request echo.
 7. **Choose the execution lane.**
    - Raw HTTP: replay the captured auth carrier; detect expiry (see thresholds) and re-auth only through a fresh, deliberate login.
    - Browser-driven: follow [browser-bridge](references/browser-bridge.md) — one warmed profile per account, drive the page's own send path, serialized queue.
@@ -73,7 +73,7 @@ Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. Do not s
 
 ## Dead ends
 
-- Replaying a captured per-message challenge parameter — it is single-use; the upstream demands a fresh one. See [dead-ends.jsonl](../../data/dead-ends.jsonl).
+- Replaying a captured per-message challenge parameter — it is single-use; the upstream demands a fresh one. See dead-ends.jsonl.
 - Listing every model the UI shows when your tier can serve only one — produces masking by catalog.
 - Re-logging in to "refresh" a working captured session — rotation can invalidate the stored credential.
 - Sharing one browser profile directory between two automation instances — corrupts the profile and mixes sessions.
@@ -81,10 +81,10 @@ Run [rea-bridge-triage](../../skills/rea-bridge-triage/SKILL.md) first. Do not s
 
 ## Verification gate
 
-- [ ] Read and apply [bridge-verification](../../skills/bridge-verification/SKILL.md).
-- [ ] Run [verify_bridge.py](../../tools/verify_bridge.py) against the running bridge: `python3 ../../tools/verify_bridge.py --base-url <bridge-url> --api-key <bridge-key>`.
+- [ ] Read and apply bridge-verification.
+- [ ] Run verify_bridge.py against the running bridge: `python3 ../../tools/verify_bridge.py --base-url <bridge-url> --api-key <bridge-key>`.
 - [ ] Result is PASS for every model you expose, including streaming, unique-prompt probes, and served-model checks.
-- [ ] Optionally sanity-check detection with [masking_simulator.py](../../tools/masking_simulator.py): your workflow must catch its lying mode.
+- [ ] Optionally sanity-check detection with masking_simulator.py: your workflow must catch its lying mode.
 - IF any check fails THEN do not call the bridge done, do not announce it, and record the failure mode.
 
 ## Guardrails

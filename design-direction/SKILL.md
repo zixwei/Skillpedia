@@ -21,7 +21,7 @@ Before designing for a specific brand, SDK, or event, use search to verify curre
 
 ## Design asset research
 
-Before finalizing the design direction, consult [Design Asset Directory](../../examples/design/design-assets-directory.md).
+Before finalizing the design direction, consult [Design Asset Directory](../examples/design/design-assets-directory.md).
 
 - Select actual, project-appropriate font families, color values, illustrations/icons and imagery, or identify concrete references to guide their creation.
 - Record exact asset names, source URLs, intended use, font weights, color values and the proposed loading/self-hosting approach.

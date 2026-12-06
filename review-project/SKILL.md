@@ -75,7 +75,7 @@ It reads the code, and runs the project's own commands to see the app. It writes
    - rank the strong ones first, then the optional ones, each by what it wins for its size, and give each its size in dev-days;
    - draw a mockup for an item that changes a screen, and a diagram where one shows a change to the code's structure.
 
-   Write it by [the kit](../method/references/artifacts.md), from [its template](../method/assets/review-report.html), to `docs/artifacts/NN-review-sprint-<n>.html`: `NN` the next free number in `docs/artifacts/`, and `<n>` the last closed sprint. A draft you go on from keeps its file. Then run `node <this skill's folder>/../method/scripts/wrap-artifact.mjs <the file>`, and fix each fault it names. Done when the wrap prints "no fault".
+   Write it by [the kit](../method/references/artifacts.md), from its template, to `docs/artifacts/NN-review-sprint-<n>.html`: `NN` the next free number in `docs/artifacts/`, and `<n>` the last closed sprint. A draft you go on from keeps its file. Then run `node <this skill's folder>/../method/scripts/wrap-artifact.mjs <the file>`, and fix each fault it names. Done when the wrap prints "no fault".
 4. **Picks.** Ask in plain text, since a dialog would cover the list, with the items as bullets, so that a bare number is always an option, and end your reply:
 
    ```

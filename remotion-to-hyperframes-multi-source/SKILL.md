@@ -46,6 +46,6 @@ Keep the code and let HyperFrames own the clock: it draws the frame for the time
 
 ## Media
 
-`<video class="clip" data-has-audio="true" src="assets/x.mp4" ...>`, or `muted` when it is silent. Nothing else is needed.
+`<video class="clip" data-has-audio="true" ...>`, or `muted` when it is silent. Nothing else is needed.
 
 In the final message, list each imported part with its level, what a person can change in Studio, and how the frame-by-frame comparison came out.

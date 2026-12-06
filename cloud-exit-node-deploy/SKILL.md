@@ -75,7 +75,7 @@ description: 在免卡云沙箱/容器平台上部署轻量网络出口节点（
 4. 通过该 socks 请求 IP 查询接口，核对出口 IP 与归属
 5. 两项目都过才算验收通过
 
-自动化验收脚本：[scripts/verify_node.py](scripts/verify_node.py)。用法：
+自动化验收脚本：scripts/verify_node.py。用法：
 
 ```bash
 python3 scripts/verify_node.py --host <host> --uuid <uuid> --xray /path/to/xray
@@ -118,5 +118,5 @@ python3 scripts/gen_qr.py --url "<vless链接>" --out node.png
 - [references/platforms.md](references/platforms.md) —— 平台评估矩阵与已实测结论
 - [references/auth-automation.md](references/auth-automation.md) —— 登录与 API 凭据自动化套路
 - [references/config-templates.md](references/config-templates.md) —— 服务端/客户端配置模板
-- [scripts/verify_node.py](scripts/verify_node.py) —— 端到端验收
-- [scripts/gen_qr.py](scripts/gen_qr.py) —— 二维码生成
+- scripts/verify_node.py —— 端到端验收
+- scripts/gen_qr.py —— 二维码生成

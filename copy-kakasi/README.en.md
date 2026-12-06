@@ -6,7 +6,7 @@
 
 > The skill's own instructions and reference docs (`SKILL.md`, `references/`) are written in Chinese. Claude follows them whatever language you talk to it in.
 
-▶ **Demo**: [demo.mp4](examples/demo.mp4) (30 s · 1080p · 9 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
+▶ **Demo**: demo.mp4 (30 s · 1080p · 9 MB) · **Tweet**: [https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
 
 ```
 source ─▶ cut into shots ─▶ pick shots, trim the song ─▶ grab first/last frames ─▶ face swap / mask and repaint (image model)
@@ -54,7 +54,7 @@ In Claude Code, say:
 
 The workflow has 4 checkpoints and stops at each one to show you the result. Once the final video is done you can comment per shot ("no talking in this shot", "the motion is too fast") and only those shots are redone.
 
-You can also run it by hand without Claude Code: the commands are in [SKILL.md](SKILL.md), and config templates are in [examples/minimal/](examples/minimal/).
+You can also run it by hand without Claude Code: the commands are in [SKILL.md](SKILL.md), and config templates are in examples/minimal/.
 
 ## Directory layout
 | Path | Contents |
@@ -73,4 +73,4 @@ python3 -m pytest tests
 ```
 
 ## License
-The code and docs of this skill are under [MIT](LICENSE). Third-party components are listed in [NOTICE.md](NOTICE.md).
+The code and docs of this skill are under MIT. Third-party components are listed in [NOTICE.md](NOTICE.md).

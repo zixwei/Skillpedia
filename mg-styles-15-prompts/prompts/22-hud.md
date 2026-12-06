@@ -2,7 +2,7 @@
 
 **原片**：隼眼-9 · 目标锁定 KESTREL-9 TARGET ACQUIRED · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 7.93 / 10
 
-**源码**：[demos/22-hud/](../demos/22-hud/)
+**源码**：demos/22-hud/
 
 ## 怎么用
 

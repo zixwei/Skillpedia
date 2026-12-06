@@ -98,5 +98,5 @@ FROM gcr.io/distroless/static-debian11
 
 ## Related Skills
 
-- [container-scanning](../../scanning/container-scanning/) - Vulnerability scanning
-- [kubernetes-hardening](../kubernetes-hardening/) - K8s security
+- container-scanning - Vulnerability scanning
+- kubernetes-hardening - K8s security

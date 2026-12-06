@@ -36,9 +36,9 @@ auditd answers **"who did what, and when?"** by hooking the kernel audit
 subsystem. It complements the other two compliance layers: file-hash drift
 (`linux-file-integrity`, AIDE) and benchmark scanning
 (`linux-benchmark-scanning`, OpenSCAP/Lynis). See
-[`../../docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md) and the
+`../../docs/multi-distro/plan.md` and the
 SELinux reference in
-[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md).
+[`../../07-security-and-hardening/linux-server-hardening/references/selinux-reference.md`](../linux-server-hardening/references/selinux-reference.md).
 
 <!-- dual-compat-start -->
 ## Use When

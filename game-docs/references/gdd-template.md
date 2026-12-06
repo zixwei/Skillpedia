@@ -2,7 +2,7 @@
 
 Copy this into `GDD.md` in the docs folder. The GDD is the game as a whole on about one page: why it exists, what it feels like, and a map of its features. A feature's rules and numbers belong in its `design.md`; the GDD gives a one-line summary and a link.
 
-Keep the headings `Feature index`, `Decisions` and `Change log` as written: the header links point at them. Add `· [Architecture](ARCHITECTURE.md)` to the header only once that file exists. Leave out a summary row or optional section that doesn't apply yet, with no note. Text in *italics* is guidance; don't copy it.
+Keep the headings `Feature index`, `Decisions` and `Change log` as written: the header links point at them. Add `· Architecture` to the header only once that file exists. Leave out a summary row or optional section that doesn't apply yet, with no note. Text in *italics* is guidance; don't copy it.
 
 ~~~markdown
 # <Title> — Game Design Document
@@ -39,8 +39,8 @@ Keep the headings `Feature index`, `Decisions` and `Change log` as written: the 
 
 | Feature | Status | Scope | Summary | Docs |
 |---|---|---|---|---|
-| Lane movement | implemented | MVP | Swipe between 3 lanes; jump and duck | [design](features/lane-movement/design.md) |
-| Combo | designed | MVP | Stunts fill a meter for a ×1–×5 multiplier; a hit resets it | [design](features/combo/design.md) |
+| Lane movement | implemented | MVP | Swipe between 3 lanes; jump and duck | design |
+| Combo | designed | MVP | Stunts fill a meter for a ×1–×5 multiplier; a hit resets it | design |
 | Leaderboard | idea | later | Weekly distance board | — |
 
 ## Milestones
@@ -70,4 +70,4 @@ Add these to the GDD, after Milestones, when the game needs them:
 - **Direction:** the rules every feature follows, one short paragraph each, only for what is decided: tone and narrative, art (style, palette, readability of danger and safety), audio, game feel (what a hit, a reward and a failure feel like), accessibility and localization.
 - **Game-level acceptance:** only criteria that span features ("a first-time player finishes a run in under 60 s without reading text"; "60 fps on <device>").
 
-Change-log lines stay one line per version, with the detail in the linked docs: `**0.2 (<date>):** combo designed ([combo](features/combo/design.md)); D-003 logged.`
+Change-log lines stay one line per version, with the detail in the linked docs: `**0.2 (<date>):** combo designed (combo); D-003 logged.`

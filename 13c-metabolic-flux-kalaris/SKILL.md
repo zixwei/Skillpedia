@@ -192,7 +192,7 @@ a measurement-determined exchange interval.
 `scripts/mfa.py` is the CLI. `scripts/_mfa_model.py` validates inputs and adapts them to
 the mfapy EMU simulator; `scripts/_mfa_fit.py` handles feasible flux coordinates,
 multistart optimization, diagnostic rank, and profile calculations.
-The engine is pinned in [assets/requirements.txt](assets/requirements.txt).
+The engine is pinned in assets/requirements.txt.
 
 The repository suite at `tests/13c-metabolic-flux/` checks the published reference,
 analytical split recovery and likelihood profiles, unresolved routes and exchange,
@@ -207,7 +207,7 @@ user's model or a measured advantage over any particular language model.
 - Matsuda et al. (2021), [mfapy: An open-source Python package for 13C-based metabolic flux analysis](https://doi.org/10.1016/j.mec.2021.e00177).
 - Antoniewicz, Kelleher, and Stephanopoulos (2007), [Elementary metabolite units (EMU): A novel framework for modeling isotopic distributions](https://doi.org/10.1016/j.ymben.2006.09.001).
 - The TCA network is adapted from mfapy's MIT-licensed example files; the attribution
-  and full notice are in [assets/mfapy-license.txt](assets/mfapy-license.txt).
+  and full notice are in assets/mfapy-license.txt.
 
 ## Agent operating procedure
 

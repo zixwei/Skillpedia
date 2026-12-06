@@ -487,8 +487,8 @@ groups:
 
 ## Related Skills
 
-- [rag-infrastructure](../../../infrastructure/local-ai/rag-infrastructure/) - Deploy robust RAG backends
-- [agent-observability](../agent-observability/) - Instrument requests, traces, and costs
-- [agent-evals](../agent-evals/) - Build repeatable eval suites
-- [ai-sre-incident-response](../ai-sre-incident-response/) - Incident response for quality regressions
-- [opentelemetry](../../observability/opentelemetry/) - Distributed tracing for RAG pipelines
+- rag-infrastructure - Deploy robust RAG backends
+- agent-observability - Instrument requests, traces, and costs
+- agent-evals - Build repeatable eval suites
+- ai-sre-incident-response - Incident response for quality regressions
+- opentelemetry - Distributed tracing for RAG pipelines

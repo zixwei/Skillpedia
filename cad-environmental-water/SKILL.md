@@ -11,7 +11,7 @@ unit schedules from **any working directory**, or revise existing water/wastewat
 ## Workflows (CWD-Independent Global CLI & MCP)
 
 1. **Parametric WWTP Hydraulic & Sludge Elevation Sheet (`.dxf` + `.png` + Steady-State Hydraulic Audit)**:
-   - Supply plant capacity (`capacity_m3_d`), process type (`A2/O`, `SBR`, `Oxidation Ditch`), ground elevation, receiving flood level, and unit water/bottom elevations (`units` & `sludge_units`), e.g. [wwtp_hydraulic_spec.json](../../examples/wwtp_hydraulic_spec.json).
+   - Supply plant capacity (`capacity_m3_d`), process type (`A2/O`, `SBR`, `Oxidation Ditch`), ground elevation, receiving flood level, and unit water/bottom elevations (`units` & `sludge_units`), e.g. wwtp_hydraulic_spec.json.
    - Run from any directory:
      `cad-skill generate-wwtp --spec <wwtp_hydraulic_spec.json> --out output/wwtp`
    - Automatically verifies positive steady-state gravity head drop (`Δh > 0`) downstream of lift pumps and outlet freeboard above design flood level; dynamic storm-surge backwater or network overflow routing emits `DYNAMIC_HYDRAULIC_MODEL_REQUIRED` directing engineers to EPA SWMM.
@@ -30,6 +30,6 @@ unit schedules from **any working directory**, or revise existing water/wastewat
 
 > Flat install (`.agents/skills/` or `~/.agents/skills/`): run `python scripts/sync_agent_skills.py --dest .agents/skills` (or `--global`) so `../../references/` & `../../examples/` rewrite to `../cad-operations/...`, or read packaged copies under `cad_skill_core/web_assets/docs_bundle/`.
 
-- [Parametric WWTP Example (`wwtp_hydraulic_spec.json`)](../../examples/wwtp_hydraulic_spec.json)
-- [Revision Tools](../../references/revision-tools.md)
-- [Review & Environment Guide](../../references/review-and-environment.md)
+- Parametric WWTP Example (`wwtp_hydraulic_spec.json`)
+- [Revision Tools](../references/revision-tools.md)
+- [Review & Environment Guide](../references/review-and-environment.md)

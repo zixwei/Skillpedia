@@ -41,9 +41,9 @@ No API keys, no outside AI services and no credits: the reference used no AI mod
 
 ## Examples
 
-<p align="center"><a href="examples/taste-skill-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/taste-skill/taste-skill-reference.gif" alt="1. SaaS explainer for a made-up product: one system, product UI as layers, one hero entrance, two dealt moments. No AI model." width="480"></a><br><sub>1. SaaS explainer for a made-up product: one system, product UI as layers, one hero entrance, two dealt moments. No AI model. <a href="examples/taste-skill-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/taste-skill/taste-skill-reference.gif" alt="1. SaaS explainer for a made-up product: one system, product UI as layers, one hero entrance, two dealt moments. No AI model." width="480"><br><sub>1. SaaS explainer for a made-up product: one system, product UI as layers, one hero entrance, two dealt moments. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/taste-skill-reference-sheet.jpg" alt="2. Contact sheet: one frame per second of the explainer, the frame review the agent reads. No AI model." width="720"><br><sub>2. Contact sheet: one frame per second of the explainer, the frame review the agent reads. No AI model.</sub></p>
+<p align="center"><br><sub>2. Contact sheet: one frame per second of the explainer, the frame review the agent reads. No AI model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip from code-rendered HyperFrames scenes, no AI model. Fonts Geist and Geist Mono (OFL). Sounds: ElectronicPerk1 and ElectronicPerk2 by aikighost (CC0, Freesound), Remotion mouse-click and page-turn, Subclip Short whoosh.</sub></p>
 

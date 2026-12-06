@@ -61,4 +61,4 @@ GitHub npx 的具体可用命令以该次 Release 回执中的实测结果为准
 
 旧版本从 [Releases](https://github.com/Agentchengfeng/chengfeng-videocut-skills/releases) 或固定提交查看。历史说明、迁移规划与当前已验证的发行范围分开，不自动迁移用户工程或安装。
 
-保留 [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md) 与 [CITATION.cff](CITATION.cff)。维护者：**成峰 / AI产品自由**。[GitHub](https://github.com/Agentchengfeng) · [X](https://x.com/chengfeng240928)。关注不是安装条件。
+保留 [LICENSE](LICENSE)、[NOTICE.md](NOTICE.md) 与 CITATION.cff。维护者：**成峰 / AI产品自由**。[GitHub](https://github.com/Agentchengfeng) · [X](https://x.com/chengfeng240928)。关注不是安装条件。

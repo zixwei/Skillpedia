@@ -36,4 +36,4 @@ Search order: establish a supported serial baseline → remove memory-infeasible
 
 ## Evidence
 
-Use [schema, deploy, merge, orchestrator, affinity, transport, qwen, steps, runner and modes](../../../references/evidence.md). The search table is engineering synthesis from those interfaces, not an upstream claim that every combination works.
+Use [schema, deploy, merge, orchestrator, affinity, transport, qwen, steps, runner and modes](../../references/evidence.md). The search table is engineering synthesis from those interfaces, not an upstream claim that every combination works.

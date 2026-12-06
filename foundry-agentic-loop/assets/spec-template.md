@@ -1,6 +1,6 @@
 # {Solution} — Specification
 
-> Last updated: {YYYY-MM-DD} · Scenario: {canvas scenario or n/a} · Deployment plan: [.azure/deployment-plan.md](../.azure/deployment-plan.md)
+> Last updated: {YYYY-MM-DD} · Scenario: {canvas scenario or n/a} · Deployment plan: .azure/deployment-plan.md
 
 ## 1. Summary
 

@@ -2,7 +2,7 @@
 
 **原片**：手作 HAND MADE · 1920×1080 · 24 fps · 10 秒 · AI 评审终评 8.07 / 10
 
-**源码**：[demos/05-cel-boil/](../demos/05-cel-boil/)
+**源码**：demos/05-cel-boil/
 
 ## 怎么用
 

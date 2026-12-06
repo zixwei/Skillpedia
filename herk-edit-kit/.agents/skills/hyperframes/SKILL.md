@@ -161,7 +161,7 @@ Sub-composition structure:
 </template>
 ```
 
-Load in root: `<div id="el-1" data-composition-id="my-comp" data-composition-src="compositions/my-comp.html" data-start="0" data-duration="10" data-track-index="1"></div>`
+Load in root: `<div id="el-1" data-composition-id="my-comp" data-composition- data-start="0" data-duration="10" data-track-index="1"></div>`
 
 ## Video and Audio
 

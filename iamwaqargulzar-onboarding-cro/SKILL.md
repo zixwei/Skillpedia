@@ -10,6 +10,6 @@ metadata:
 
 # Onboarding Cro
 
-This name moved. Load [`onboarding`](../onboarding/SKILL.md) and follow it, keeping the user's onboarding cro scope.
+This name moved. Load `onboarding` and follow it, keeping the user's onboarding cro scope.
 
 If `onboarding` is not installed, say so and suggest installing it.

@@ -17,7 +17,7 @@
 
 ## 逐帧查看混音里的频段变化
 
-要确认是低频抽空还是全曲变静，把从成片零秒开始的短混音交给 [measure_bands.py](../scripts/measure_bands.py)。填实际帧率，含前导静音的混音会保留这段静音。
+要确认是低频抽空还是全曲变静，把从成片零秒开始的短混音交给 measure_bands.py。填实际帧率，含前导静音的混音会保留这段静音。
 
 ```sh
 python scripts/measure_bands.py --mix ./aligned-mix.wav --fps 24 --out ./bands.csv

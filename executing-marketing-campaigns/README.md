@@ -34,38 +34,38 @@ marketing-skill/
 ## Quick Start
 
 ### 1. For Campaign Planning
-Start with [SKILL.md](SKILL.md) → [reference/campaigns.md](reference/campaigns.md)
+Start with [SKILL.md](SKILL.md) → reference/campaigns.md
 - Use the campaign development template for structured planning
 - Choose a campaign type (product launch, lead generation, retention, awareness)
 - Define objectives, audience, strategy, and success metrics
 
 ### 2. For Content Creation
-[reference/content.md](reference/content.md) → [reference/templates.md](reference/templates.md)
+reference/content.md → reference/templates.md
 - Review copywriting fundamentals and templates
 - Select the right template for your channel/format
 - Customize with your specific messaging and offers
 
 ### 3. For Social Media
-[reference/social_media.md](reference/social_media.md)
+reference/social_media.md
 - Find platform-specific best practices (LinkedIn, Twitter, Facebook, Instagram, YouTube)
 - Use the campaign framework for social planning
 - Reference metrics and targets by platform
 
 ### 4. For Email Marketing
-[reference/email.md](reference/email.md) → [reference/templates.md](reference/templates.md)
+reference/email.md → reference/templates.md
 - Choose email type (welcome, newsletter, promotional, nurture, re-engagement)
 - Use ready-to-use email templates
 - Apply segmentation and A/B testing best practices
 
 ### 5. For Analytics & Measurement
-[reference/analytics.md](reference/analytics.md)
+reference/analytics.md
 - Map your campaign to the marketing funnel
 - Define KPIs and success metrics
 - Set up proper tracking with UTM parameters
 - Create measurement dashboards
 
 ### 6. For Brand Consistency
-[reference/brand.md](reference/brand.md)
+reference/brand.md
 - Review voice and tone guidelines
 - Check visual branding standards
 - Ensure consistency across campaigns
@@ -149,7 +149,7 @@ This skill follows the Claude skills best practices:
 ### For Your Company
 Before using this skill, customize:
 
-1. **Brand Guidelines** ([reference/brand.md](reference/brand.md))
+1. **Brand Guidelines** (reference/brand.md)
    - Update brand voice and tone examples
    - Add color palette and typography
    - Update logo usage and style
@@ -159,19 +159,19 @@ Before using this skill, customize:
    - Use consistent naming for your audience types
    - Include your internal metrics and definitions
 
-3. **Audience Types** ([reference/campaigns.md](reference/campaigns.md))
+3. **Audience Types** (reference/campaigns.md)
    - Define your specific customer personas
    - List your key audience segments
    - Add role-specific messaging guidance
 
-4. **Success Metrics** ([reference/analytics.md](reference/analytics.md))
+4. **Success Metrics** (reference/analytics.md)
    - Set realistic targets for your industry/company
    - Define how you measure success
    - Specify your key reporting metrics
 
 ## Measurement & KPIs
 
-See [reference/analytics.md](reference/analytics.md) for:
+See reference/analytics.md for:
 - Marketing funnel stages and metrics
 - Essential KPIs for leadership reporting
 - Channel-specific KPIs (paid ads, email, social, content)
@@ -181,41 +181,41 @@ See [reference/analytics.md](reference/analytics.md) for:
 ## Common Marketing Workflows
 
 ### Workflow: Launch a Product
-1. Define campaign using [reference/campaigns.md](reference/campaigns.md) template
-2. Plan content across channels using [reference/social_media.md](reference/social_media.md) and [reference/email.md](reference/email.md)
-3. Create assets using [reference/content.md](reference/content.md) and [reference/templates.md](reference/templates.md)
-4. Set up tracking with [scripts/marketing_utils.py](scripts/marketing_utils.py)
-5. Define success metrics in [reference/analytics.md](reference/analytics.md)
+1. Define campaign using reference/campaigns.md template
+2. Plan content across channels using reference/social_media.md and reference/email.md
+3. Create assets using reference/content.md and reference/templates.md
+4. Set up tracking with scripts/marketing_utils.py
+5. Define success metrics in reference/analytics.md
 6. Execute and measure
 
 ### Workflow: Generate Leads
-1. Identify target audience in [reference/campaigns.md](reference/campaigns.md)
-2. Choose lead magnet using [reference/templates.md](reference/templates.md)
+1. Identify target audience in reference/campaigns.md
+2. Choose lead magnet using reference/templates.md
 3. Create landing page and forms
-4. Plan email nurture sequence in [reference/email.md](reference/email.md)
+4. Plan email nurture sequence in reference/email.md
 5. Set up conversion tracking
-6. Monitor performance using KPIs in [reference/analytics.md](reference/analytics.md)
+6. Monitor performance using KPIs in reference/analytics.md
 
 ### Workflow: Build Brand Awareness
-1. Define campaign strategy in [reference/campaigns.md](reference/campaigns.md)
-2. Plan content themes using [reference/content.md](reference/content.md)
-3. Create social media calendar in [reference/social_media.md](reference/social_media.md)
-4. Generate content using [reference/templates.md](reference/templates.md)
-5. Measure reach and engagement KPIs from [reference/analytics.md](reference/analytics.md)
+1. Define campaign strategy in reference/campaigns.md
+2. Plan content themes using reference/content.md
+3. Create social media calendar in reference/social_media.md
+4. Generate content using reference/templates.md
+5. Measure reach and engagement KPIs from reference/analytics.md
 
 ## Troubleshooting
 
 **Issue**: Marketing messages aren't resonating
-**Solution**: Review audience research in [reference/campaigns.md](reference/campaigns.md), test different value propositions using [reference/templates.md](reference/templates.md)
+**Solution**: Review audience research in reference/campaigns.md, test different value propositions using reference/templates.md
 
 **Issue**: Low email open rates
-**Solution**: Check subject line formulas in [reference/email.md](reference/email.md), test send times, review audience segmentation
+**Solution**: Check subject line formulas in reference/email.md, test send times, review audience segmentation
 
 **Issue**: Can't measure campaign impact
-**Solution**: Use UTM parameters from [scripts/marketing_utils.py](scripts/marketing_utils.py), implement conversion tracking in [reference/analytics.md](reference/analytics.md)
+**Solution**: Use UTM parameters from scripts/marketing_utils.py, implement conversion tracking in reference/analytics.md
 
 **Issue**: Campaigns not converting
-**Solution**: Review funnel stages in [reference/analytics.md](reference/analytics.md), use offer templates in [reference/templates.md](reference/templates.md), optimize CTA based on channel best practices
+**Solution**: Review funnel stages in reference/analytics.md, use offer templates in reference/templates.md, optimize CTA based on channel best practices
 
 ## Support & Questions
 
@@ -226,12 +226,12 @@ Each reference file includes:
 - Implementation guidance
 
 For questions about specific topics:
-- **Campaign strategy**: See [reference/campaigns.md](reference/campaigns.md)
-- **Writing and messaging**: See [reference/content.md](reference/content.md)
-- **Platform-specific tactics**: See [reference/social_media.md](reference/social_media.md)
-- **Email mechanics**: See [reference/email.md](reference/email.md)
-- **Measurement**: See [reference/analytics.md](reference/analytics.md)
-- **Brand standards**: See [reference/brand.md](reference/brand.md)
+- **Campaign strategy**: See reference/campaigns.md
+- **Writing and messaging**: See reference/content.md
+- **Platform-specific tactics**: See reference/social_media.md
+- **Email mechanics**: See reference/email.md
+- **Measurement**: See reference/analytics.md
+- **Brand standards**: See reference/brand.md
 
 ## Version History
 

@@ -71,7 +71,7 @@ Every recommendation carries four things:
 
 ## Step 5 — Draft the copy and the creative briefs
 
-Read [the shared voice profile](../../shared/voice-profile.md) before writing anything the owner's name goes on. If no profile exists, say so and ask for three ads or emails they liked rather than inventing a personality.
+Read [the shared voice profile](../shared/voice-profile.md) before writing anything the owner's name goes on. If no profile exists, say so and ask for three ads or emails they liked rather than inventing a personality.
 
 Follow `reference/ad_copy.md`. Draft three variants per ad, each testing one different thing, and say what each variant is testing. Three near-identical headlines teach nothing.
 

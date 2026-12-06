@@ -33,7 +33,7 @@ Use `blocked` when a declared dependency, authority, or safety condition prevent
 
 ## Portable format
 
-[`schema/control-artifact.json`](../schema/control-artifact.json) defines the interoperable JSON format. Validate an artifact without third-party dependencies:
+`schema/control-artifact.json` defines the interoperable JSON format. Validate an artifact without third-party dependencies:
 
 ```bash
 python3 scripts/validate_control_artifact.py path/to/control-artifact.json

@@ -8,7 +8,7 @@ metadata:
 
 # Architecture and search
 
-Use for source understanding or AI-generated engine design. Read [architecture and search dimensions](references/architecture.md), then the [evidence map](../../references/evidence.md).
+Use for source understanding or AI-generated engine design. Read [architecture and search dimensions](references/architecture.md), then the [evidence map](../references/evidence.md).
 
 Trace one concrete request through its chosen pipeline before generalizing. Record each stage's input/output contract, state owner, schedule unit, device, communication and terminal condition. Classify each candidate as an existing setting, implementation change or research extension.
 

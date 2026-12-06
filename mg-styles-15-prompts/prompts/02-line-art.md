@@ -2,7 +2,7 @@
 
 **原片**：ATELIER LINEA「一笔画 One Line」 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 7.64 / 10
 
-**源码**：[demos/02-line-art/](../demos/02-line-art/)
+**源码**：demos/02-line-art/
 
 ## 怎么用
 

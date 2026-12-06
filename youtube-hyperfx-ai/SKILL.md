@@ -170,7 +170,7 @@ For making or refreshing thumbnails, cloning the style of top-ranking thumbnails
 
 | When to hand off | Skill |
 | --- | --- |
-| Mining comments from YouTube videos for customer research | [`customer-research`](../customer-research) |
+| Mining comments from YouTube videos for customer research | `customer-research` |
 | Finding top YouTube videos by topic | Use `youtube_videos_search_top` directly |
 | Generating video content | [`video-generation`](../video-generation) |
 

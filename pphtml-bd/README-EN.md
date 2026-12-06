@@ -11,7 +11,6 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#3-claude-code-plugin)
 
-![Starting the slide show from the PowerPoint editor: every slide becomes a live web page in place (real screen recording)](assets/demo.gif)
 
 <sub>A real PowerPoint slide show recording. The decks shown are unofficial design homages with no relation to the companies named; all 18 are in [ppt-html-examples](https://github.com/Krocean/ppt-html-examples).</sub>
 
@@ -27,9 +26,8 @@ If it is useful to you, a GitHub ⭐ helps other people find it.
 
 **[▶ Live demo in your browser](https://krocean.github.io/ppt-html-examples/)** · [한국어](README.md) · [18 example decks](https://github.com/Krocean/ppt-html-examples) · [Install](#install) · [Changelog](CHANGELOG.md) · [How it works](references/how-it-works.md) · [Share your results](https://github.com/Krocean/PPHTML-BD/discussions)
 
-> **One .pptm for Windows and Mac.** Whether a deck is built on Windows or on a Mac, every HTML slide carries both the Windows host (a macro that hosts Edge) and the same page as a Microsoft 365 interactive content block. On real PowerPoint for Mac 16.115 and PowerPoint for Windows 16.0.20625, decks built on Windows ran live on the Mac and decks built on the Mac ran live on Windows. On a Mac, opening a `.pptm` asks once about macros: either answer works (when unsure, **Disable Macros**). After clicking into an HTML slide, press **Esc** once, then the arrow keys. The web version `.html` also opens on phones. **[Workshop example](examples/mac/Workshop-Mac.pptm)** · [Windows and Mac: compatibility and verification](references/mac-powerpoint.md)
+> **One .pptm for Windows and Mac.** Whether a deck is built on Windows or on a Mac, every HTML slide carries both the Windows host (a macro that hosts Edge) and the same page as a Microsoft 365 interactive content block. On real PowerPoint for Mac 16.115 and PowerPoint for Windows 16.0.20625, decks built on Windows ran live on the Mac and decks built on the Mac ran live on Windows. On a Mac, opening a `.pptm` asks once about macros: either answer works (when unsure, **Disable Macros**). After clicking into an HTML slide, press **Esc** once, then the arrow keys. The web version `.html` also opens on phones. **Workshop example** · [Windows and Mac: compatibility and verification](references/mac-powerpoint.md)
 
-![Starting the slide show on a plain slide: the slide burns away and a rocket lifts off in place (real screen recording)](assets/spacex.gif)
 
 <sub>Start the slide show on a plain slide: it burns away and a rocket lifts off right there. A real PowerPoint slide show recording. An unofficial design homage with no relation to SpaceX; get the deck from [ppt-html-examples](https://github.com/Krocean/ppt-html-examples).</sub>
 
@@ -57,7 +55,6 @@ It fits when people ask you for "a PowerPoint file" but you want the screen to b
 - One file, no server, no pop-ups or extra windows. Fonts are embedded, so the deck looks the same on a PC without them.
 - 23 example pages (cover, KPI, pricing, timeline, poll …) and 5 sequences to start from.
 
-[![The 23 example pages: cover, agenda, big number, KPI, pricing, timeline, comparison, poll and more](assets/templates/gallery.png)](assets/templates/gallery.png)
 
 <sub>The 23 bundled example pages (sample text is Korean). Click to enlarge. Every one of them is clickable and animated inside the slide show.</sub>
 
@@ -66,7 +63,6 @@ It fits when people ask you for "a PowerPoint file" but you want the screen to b
 - Follows a design-rules document such as `design.md`, or builds a new theme from a few values (`new-theme.ps1`).
 - 17 ready-made themes (cobalt, paper, ink, midnight, seoul …).
 
-[![The same KPI page in all 17 themes](assets/kit/themes.png)](assets/kit/themes.png)
 
 <sub>One page in all 17 themes. "Switch the theme to ink" is all it takes.</sub>
 
@@ -103,7 +99,7 @@ Details: [references/how-it-works.md](references/how-it-works.md).
 
 ### It contains a macro. Can I trust it?
 
-- The macro source is in [scripts/vba](scripts/vba) as plain text. Every deck gets the same code, and what it does is written down in [how it works](references/how-it-works.md) (Korean).
+- The macro source is in scripts/vba as plain text. Every deck gets the same code, and what it does is written down in [how it works](references/how-it-works.md) (Korean).
 - It does not change the registry, security settings or trusted locations, and it does not remove the block mark from files you received.
 - You do not have to enable the macro. In Microsoft 365 PowerPoint the HTML slides run as interactive content, and the web version `.html` built alongside opens in any browser.
 - Found a security problem? See [SECURITY.md](SECURITY.md).
@@ -210,7 +206,7 @@ The first time you ask it to build something, the agent asks **once**, before st
 - Yes: if the [GitHub CLI](https://cli.github.com/) (`gh`) is signed in, it stars with that account; otherwise it opens the repository page so you can press Star yourself.
 - No: it moves on and never asks again. **Everything works the same.**
 - Your answer is stored only on this PC, with a date, in `%LOCALAPPDATA%\ppt-html\star.json` (sent nowhere). Delete it to be asked again.
-- It never stars without your yes. What it does is in [scripts/star.ps1](scripts/star.ps1).
+- It never stars without your yes. What it does is in scripts/star.ps1.
 
 ## Opening a built file
 

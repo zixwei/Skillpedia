@@ -44,11 +44,11 @@ original's mix script.
 
 ## Examples
 
-<p align="center"><a href="examples/case-file-doc-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/case-file-doc/case-file-doc-reference.gif" alt="1. The Cooper File: a 58 s cold open on the 1971 Flight 305 hijacking, sourced to the National Archives. No AI model." width="480"></a><br><sub>1. The Cooper File: a 58 s cold open on the 1971 Flight 305 hijacking, sourced to the National Archives. No AI model. <a href="examples/case-file-doc-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/case-file-doc/case-file-doc-reference.gif" alt="1. The Cooper File: a 58 s cold open on the 1971 Flight 305 hijacking, sourced to the National Archives. No AI model." width="480"><br><sub>1. The Cooper File: a 58 s cold open on the 1971 Flight 305 hijacking, sourced to the National Archives. No AI model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/case-file-doc-reference-sheet.jpg" alt="2. One frame per second of The Cooper File: wall date, archive document, cork board, title. No AI model." width="720"><br><sub>2. One frame per second of The Cooper File: wall date, archive document, cork board, title. No AI model.</sub></p>
+<p align="center"><br><sub>2. One frame per second of The Cooper File: wall date, archive document, cork board, title. No AI model.</sub></p>
 
-<p align="center"><a href="examples/tejas-t3-code-excerpt.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/case-file-doc/tejas-t3-code-excerpt.gif" alt="3. By Tejas Makwana, made with the original case-file-doc skill: The T3 Code situation, first 66 s (x.com post)." width="480"></a><br><sub>3. By Tejas Makwana, made with the original case-file-doc skill: The T3 Code situation, first 66 s (x.com post). <a href="examples/tejas-t3-code-excerpt.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/case-file-doc/tejas-t3-code-excerpt.gif" alt="3. By Tejas Makwana, made with the original case-file-doc skill: The T3 Code situation, first 66 s (x.com post)." width="480"><br><sub>3. By Tejas Makwana, made with the original case-file-doc skill: The T3 Code situation, first 66 s (x.com post). Play with sound</sub></p>
 
 <p align="center"><sub>Examples 1 and 2 made with this skill in Subclip for 0 credits: HyperFrames scenes, local voice, CC0 sound by kkenny101, Qvantor, I.fekry and nvmbky (Freesound). Example 3 by Tejas Makwana with the original skill: x.com/makwanatejas170/status/2125608178385821824</sub></p>
 
@@ -59,7 +59,7 @@ original's mix script.
 The original repository states no license. The Subclip maintainers adapted it with full credit to Tejas
 Makwana, and permission from the author is being confirmed. The text here is written in new words; the
 original's scene templates, scripts and texture images are not copied (textures are made in code). The first
-example is an excerpt of Tejas Makwana's own film, shown with credit. See [LICENSE](LICENSE). The cover is
+example is an excerpt of Tejas Makwana's own film, shown with credit. See LICENSE. The cover is
 original artwork.
 
 ## Credits

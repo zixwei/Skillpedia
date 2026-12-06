@@ -29,7 +29,7 @@ Convert one or more Markdown files (or a directory of `.md` files) into a valida
    - Check if the user wants a custom `--title`, `--author`, `--cover`, `--screen-size`, or `--offline` mode (private docs should use `--offline` or `--mermaid local` so Mermaid diagram source is not sent to remote rendering APIs).
 
 2. **Run the converter script**
-   Execute [scripts/md_to_epub.py](./scripts/md_to_epub.py) with Python 3:
+   Execute scripts/md_to_epub.py with Python 3:
    ```bash
    python3 scripts/md_to_epub.py <input.md> -o <output.epub>
    ```

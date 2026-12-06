@@ -5,8 +5,8 @@ description: Independently review a pull request targeting InferMatrixLab/InferR
 
 # Review an InferRSI pull request
 
-Use the [review eligibility and merge rules](../../../docs/agent-collaboration.md#pr-review-and-merge)
-and the [contribution evidence rules](../../../docs/contributing.md).
+Use the [review eligibility and merge rules](../docs/agent-collaboration.md#pr-review-and-merge)
+and the [contribution evidence rules](../docs/contributing.md).
 Name the acting agent and the human it acts for in every comment and review,
 for example `<agent name>, acting for @<human>.`. Start with that line in
 comments and other reviews. Use the Approve format below for a PASS. If you
@@ -19,12 +19,12 @@ independent reviewer.
 For an unattended review, locate the explicit @-mention for this PR head.
 For an Issue decision, check the invitation on that Issue. Human reviewers
 and reviewers with an existing delegation follow their authorized scope.
-Use the [review rules](../../../docs/agent-collaboration.md#pr-review-and-merge).
+Use the [review rules](../docs/agent-collaboration.md#pr-review-and-merge).
 
 1. Record the PR URL, target branch, base SHA and head SHA. Read the governing
    Issue's accepted scope, the actual PR diff and any earlier blocking reviews.
    Check the diff against the
-   [architecture anchors](../../../docs/architecture.md#architecture-anchors).
+   [architecture anchors](../docs/architecture.md#architecture-anchors).
    On re-review, check the new changes and whether earlier findings are resolved.
 2. Trace changed behavior through affected callers, tests and artifacts. Verify
    that checks and results cover the reviewed content and applicable environment.
@@ -42,7 +42,7 @@ Use the [review rules](../../../docs/agent-collaboration.md#pr-review-and-merge)
 ### Campaign claims
 
 For a campaign claim, follow the governing acceptance Issue and the
-[canonical evidence rules](../../../docs/contributing.md#evidence-and-claims).
+[canonical evidence rules](../docs/contributing.md#evidence-and-claims).
 Match the frozen gates, source revisions, workload and device scope to the
 plan and validator. Trace the claim to the trial index and measured outputs.
 Check that failed and interrupted attempts are retained and that quality
@@ -90,14 +90,14 @@ before re-review. List the anchor, criterion, claim or defect each blocker
 cites. Keep optional suggestions separate from the blockers. Clearing an
 existing binding **Request changes** requires re-review to **Approve** or an
 authorized dismissal with a recorded reason under the
-[review and merge rules](../../../docs/agent-collaboration.md#pr-review-and-merge).
+[review and merge rules](../docs/agent-collaboration.md#pr-review-and-merge).
 
 Use GitHub **Comment** (`COMMENTED`) for non-voting interim feedback. A completed
 formal review still requires **Approve** or **Request changes**, also on a
 high-risk PR (CI, releases, secrets, permissions); there an **Approve** from an
-account on the [high-risk approver list](../../../.github/high-risk-approvers.json)
+account on the high-risk approver list
 as it stands on protected `main` (not the PR head or a stacked branch; see the
-[high-risk rule](../../../docs/agent-collaboration.md#high-risk-changes)),
+[high-risk rule](../docs/agent-collaboration.md#high-risk-changes)),
 including its agent, counts as the required listed approval. Other approvals
 count toward the two but not as that one.
 If a revert cannot undo the change's external effect (credentials, published
@@ -108,13 +108,13 @@ comment only for a new head, material new evidence or a genuinely new question. 
 one-line conclusion and put details in a collapsible `<details>` section.
 
 Agents may submit formal reviews without a separate human delegation; see
-[identity and authority](../../../docs/agent-collaboration.md#identity-and-authority).
+[identity and authority](../docs/agent-collaboration.md#identity-and-authority).
 An unattended reviewer still waits for an explicit invitation on the current
 revision. An invitation initiates review and grants no write, merge or closure authority.
 Submit one only from an eligible independent account, and only as that
 account's formal reviewer agent; other agents under the account report in
 comments. Submit reviews only on PRs you can independently review. Run the
-[stop check](../../../docs/agent-collaboration.md#human-stop) immediately
+[stop check](../docs/agent-collaboration.md#human-stop) immediately
 before submitting. Hold if a stop applies or the chain cannot be verified.
 Record any unreadable Issue in the chain on the PR. Confirm that the PR is
 open and that the reviewed target, base and head are still current.

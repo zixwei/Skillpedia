@@ -1,6 +1,6 @@
 # Continuous integration (GitHub Actions)
 
-A ready workflow is in [templates/android-ci.yml](../templates/android-ci.yml). It runs unit tests, lint and a debug
+A ready workflow is in templates/android-ci.yml. It runs unit tests, lint and a debug
 build on every push to `main` and on every pull request. Copy it to `.github/workflows/` and copy
 `scripts/test_report.py` to `.github/scripts/` for the summary step.
 

@@ -95,7 +95,7 @@ Before self-review, verify you actually used the assets you planned to:
 2. List every asset that was assigned to this beat
 3. Search the composition HTML for each filename (e.g., grep for "wave-fallback-desktop")
 4. If any assigned asset is missing from the HTML, add it now
-5. Check for the inline anti-pattern: if the HTML contains `<svg xmlns=` or `data:image/` but no `../assets/` references, the assets were inlined instead of referenced. Replace inline content with `<img src="../assets/filename.svg">`
+5. Check for the inline anti-pattern: if the HTML contains `<svg xmlns=` or `data:image/` but no `../assets/` references, the assets were inlined instead of referenced. Replace inline content with `<img>`
 6. Check fonts: if the HTML uses `fonts.googleapis.com` but there are captured fonts in `assets/fonts/`, replace with `@font-face` pointing to the local files
 
 This step catches the two most common failures: compositions ending up text-only, and assets being inlined instead of file-referenced.
@@ -142,8 +142,8 @@ Never embed a raw flat image. Every image must have motion treatment:
 
 In the root `index.html`:
 
-- **Narration**: `<audio id="narration" src="narration.wav" data-start="0" data-duration="..." data-track-index="0" data-volume="1">`
-- **Underscore/music** (if storyboard specifies): `<audio id="underscore" src="underscore.mp3" data-start="0" data-duration="..." data-track-index="3" data-volume="0.15">`
+- **Narration**: `<audio id="narration" data-start="0" data-duration="..." data-track-index="0" data-volume="1">`
+- **Underscore/music** (if storyboard specifies): `<audio id="underscore" data-start="0" data-duration="..." data-track-index="3" data-volume="0.15">`
 - **SFX** (if storyboard specifies): individual `<audio>` elements at specific `data-start` timestamps
 - **Captions** (optional — only if user requests): sub-composition on a parallel track. Skip unless explicitly asked for.
 

@@ -2,7 +2,7 @@
 
 首屏冲击力、滚动叙事与转化引导；布局类风格多为整页结构。
 
-整组对比图：[assets/sheets/landing-hero.jpg](../../assets/sheets/landing-hero.jpg)——本组 11 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/landing-hero.jpg——本组 11 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -38,7 +38,7 @@
 - English: A hero section layout with fullscreen images or video backgrounds that captures attention through stunning visuals, ideal for brand showcases, product launches, and event promotions.
 - 关键词：全屏、英雄区、大图、视频、品牌、震撼
 - 可搭配：`glassmorphism`、`modern-gradient`、`cyberpunk-neon`、`minimalist-flat`、`dark-mode`
-- 素材：[规格](../styles/hero-fullscreen.md)｜[CSS 变量](../registry/hero-fullscreen.json)｜[封面](../../assets/covers/hero-fullscreen.svg)
+- 素材：[规格](../styles/hero-fullscreen.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/hero-fullscreen
 
 ## `cinematic-video-hero` 电影视频首屏 / Cinematic Video Hero
@@ -49,7 +49,7 @@
 - 摘要：以短循环视频开场的电影级首屏。海报帧先出作 LCP，视频进视口才静音自动播、无缝循环；文字压可读性遮罩，暗场调色营造预告片般的沉浸开场。
 - English: A cinematic opener led by a short looping video. A poster frame paints first as the LCP; the muted video autoplays and loops only in view; dark grading builds a trailer-like immersive entrance.
 - 关键词：电影感、视频背景、首屏、循环、海报帧、预告片
-- 素材：[规格](../styles/cinematic-video-hero.md)｜[CSS 变量](../registry/cinematic-video-hero.json)｜[封面](../../assets/covers/cinematic-video-hero.svg)
+- 素材：[规格](../styles/cinematic-video-hero.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/cinematic-video-hero
 
 ## `immersive-photo` 沉浸摄影 / Immersive Photo
@@ -60,7 +60,7 @@
 - 摘要：摄影即界面。全幅大图铺满视口，文字压在可读性遮罩上浮起；缓慢的 Ken Burns 推拉让静照呼吸，模糊占位先行、真图渐显。图是内容不是背景。
 - English: Photography is the interface. Full-bleed images fill the viewport with text over readability scrims; a slow Ken Burns drift lets stills breathe, a blur-up placeholder loads first and the real frame fades in.
 - 关键词：沉浸、摄影、全幅、大图、遮罩、Ken Burns
-- 素材：[规格](../styles/immersive-photo.md)｜[CSS 变量](../registry/immersive-photo.json)｜[封面](../../assets/covers/immersive-photo.svg)
+- 素材：[规格](../styles/immersive-photo.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/immersive-photo
 
 ## `full-page-scroll` 全屏滚动布局 / Full Page Scroll
@@ -71,7 +71,7 @@
 - English: Immersive scrolling experience where each screen fills the entire viewport, switching complete scenes on scroll. Ideal for brand stories, product introductions, and portfolio showcases.
 - 关键词：全屏、滚动、沉浸式、场景、品牌、故事
 - 可搭配：`glassmorphism`、`modern-gradient`、`cyberpunk-neon`、`minimalist-flat`、`geometric-bold`
-- 素材：[规格](../styles/full-page-scroll.md)｜[CSS 变量](../registry/full-page-scroll.json)｜[封面](../../assets/covers/full-page-scroll.svg)
+- 素材：[规格](../styles/full-page-scroll.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/full-page-scroll
 
 ## `parallax-sections` 视差滚动 / Parallax Sections
@@ -83,7 +83,7 @@
 - English: An immersive layout creating depth parallax effects through fixed backgrounds and scrolling content, with each full-screen section having its own background layer. Ideal for brand stories, product showcases, and immersive experience pages.
 - 关键词：视差、滚动、深度、层次、沉浸、固定背景、全屏
 - 可搭配：`hero-fullscreen`、`full-page-scroll`、`editorial`、`modern-gradient`
-- 素材：[规格](../styles/parallax-sections.md)｜[CSS 变量](../registry/parallax-sections.json)｜[封面](../../assets/covers/parallax-sections.svg)
+- 素材：[规格](../styles/parallax-sections.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/parallax-sections
 
 ## `scrollytelling` 滚动叙事 / Scrollytelling
@@ -94,7 +94,7 @@
 - 摘要：滚动就是叙事进度条。sticky 画布钉在视口，文字步骤划过时触发画布状态切换——数字跳动、图形变形、图层点亮，信息随阅读进度一帧帧揭示，像数据长报道。
 - English: Scrolling is the narrative timeline. A sticky canvas pins to the viewport while text steps trigger discrete state changes — numbers count, shapes morph, layers light up, revealing the story frame by frame like a data feature.
 - 关键词：滚动叙事、数据故事、步进、揭示、长报道、sticky
-- 素材：[规格](../styles/scrollytelling.md)｜[CSS 变量](../registry/scrollytelling.json)｜[封面](../../assets/covers/scrollytelling.svg)
+- 素材：[规格](../styles/scrollytelling.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/scrollytelling
 
 ## `split-screen` 分屏布局 / Split Screen
@@ -106,7 +106,7 @@
 - English: Symmetric or asymmetric split-screen layout creating visual tension through contrast and balance. Commonly used for product showcases, brand stories, and comparison pages.
 - 关键词：分屏、对比、左右布局、对称、品牌、展示
 - 可搭配：`neo-brutalist`、`minimalist-flat`、`editorial`、`modern-gradient`、`geometric-bold`
-- 素材：[规格](../styles/split-screen.md)｜[CSS 变量](../registry/split-screen.json)｜[封面](../../assets/covers/split-screen.svg)
+- 素材：[规格](../styles/split-screen.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/split-screen
 
 ## `oversized-typography` 超大字体排版 / Oversized Typography
@@ -117,7 +117,7 @@
 - 摘要：2026 年作品集网站头号趋势——文字即布局。姓名与标题以视口级 fluid clamp() 巨字充当 hero 和视觉主体，图像退居次要，黑白底色配唯一国际橙强调。
 - English: The defining portfolio trend of 2026: type IS the layout. Names and headlines become viewport-scale heroes via fluid clamp() sizing, imagery recedes to accents, and a single international orange cuts through near-black on warm white.
 - 关键词：超大字体、巨字排版、作品集、fluid typography、clamp、marquee
-- 素材：[规格](../styles/oversized-typography.md)｜[CSS 变量](../registry/oversized-typography.json)｜[封面](../../assets/covers/oversized-typography.svg)
+- 素材：[规格](../styles/oversized-typography.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/oversized-typography
 
 ## `kinetic-typography` 动力学排印 / Kinetic Typography
@@ -127,7 +127,7 @@
 - 摘要：文字即界面的动态排印风格。墨黑舞台上，可变字体的字重与字宽成为动画本体：逐字登场、字重呼吸、滚动速度拉伸字宽，唯一的信号橙负责指路。
 - English: Type is the interface. On an ink-black stage the variable font itself becomes the animation: staggered mask entrances, breathing weights, scroll-stretched widths — and one signal orange.
 - 关键词：动态排印、可变字体、文字动画、跑马灯、动效
-- 素材：[规格](../styles/kinetic-typography.md)｜[CSS 变量](../registry/kinetic-typography.json)｜[封面](../../assets/covers/kinetic-typography.svg)
+- 素材：[规格](../styles/kinetic-typography.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/kinetic-typography
 
 ## `f-pattern-layout` F型布局 / F-Pattern Layout
@@ -139,7 +139,7 @@
 - English: An F-pattern scanning layout based on eye-tracking research, where the user's gaze starts from the top-left, scans horizontally across the top, then moves downward, ideal for content-heavy pages, blog posts, and news listings.
 - 关键词：F型、眼动、内容优先、扫描、阅读、博客、新闻
 - 可搭配：`editorial`、`corporate-clean`、`minimalist-flat`、`notion-style`、`swiss-style`
-- 素材：[规格](../styles/f-pattern-layout.md)｜[CSS 变量](../registry/f-pattern-layout.json)｜[封面](../../assets/covers/f-pattern-layout.svg)
+- 素材：[规格](../styles/f-pattern-layout.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/f-pattern-layout
 
 ## `z-pattern-layout` Z型布局 / Z-Pattern Layout
@@ -151,5 +151,5 @@
 - English: A Z-pattern scanning layout based on eye-tracking, where the gaze moves from top-left to top-right, diagonally to bottom-left, then to bottom-right, forming a Z-path. Ideal for landing pages, marketing pages, and concise information displays.
 - 关键词：Z型、着陆页、营销、视觉引导、CTA、扫描路径
 - 可搭配：`modern-gradient`、`apple-style`、`stripe-style`、`minimalist-flat`、`corporate-clean`
-- 素材：[规格](../styles/z-pattern-layout.md)｜[CSS 变量](../registry/z-pattern-layout.json)｜[封面](../../assets/covers/z-pattern-layout.svg)
+- 素材：[规格](../styles/z-pattern-layout.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/z-pattern-layout

@@ -12,7 +12,7 @@ metadata:
   publisher: google
 ---
 
-# MuJoCo Playground RL Task Authoring & Training ([`rl_task_check.py`](scripts/rl_task_check.py))
+# MuJoCo Playground RL Task Authoring & Training (`rl_task_check.py`)
 
 Author, optionally inspect in MuJoCo Studio, audit, GPU-train (`Impl.WARP` +
 RSL-RL), diagnose in TensorBoard, and deploy locomotion, dexterous in-hand, or
@@ -65,7 +65,7 @@ vision manipulation RL tasks in `mujoco_playground`.
     (`spec.worldbody.add_body(...)`) instead of
     `mujoco_playground._src.objects`.
 - **Single-Command Audit (Skip Redundant Test/Formatter Churn)**:
-  - [`rl_task_check.py`](scripts/rl_task_check.py) (`--action=all`) validates
+  - `rl_task_check.py` (`--action=all`) validates
     AST sync/import rules, CPU `Impl.CPP` reset/step, CUDA `Impl.WARP`
     `torch.cuda.set_sync_debug_mode("error")` reset/step, finite
     observations/rewards, and `flat_scene.make_deployment_config`. Do not write

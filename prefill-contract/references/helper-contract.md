@@ -1,6 +1,6 @@
 # Declared metadata/workspace helper
 
-[screen_prefill_metadata.py](../scripts/screen_prefill_metadata.py) adapts selected
+screen_prefill_metadata.py adapts selected
 source shape, metadata and mask-extent checks plus the
 [workspace formula](https://github.com/EricLBuehler/mistral.rs/blob/9459891e7697238225885518119682ac8209a612/mistralrs-paged-attn/src/metal/backend/paged_prefill.rs#L275-L349).
 It is newly authored Python support, **not** a Rust binding, complete native

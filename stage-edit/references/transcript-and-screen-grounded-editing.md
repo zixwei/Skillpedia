@@ -78,7 +78,7 @@ evidence in its time window.
 Keep existing takes that fit and preserve the start and end of each picture
 window. Use a matching voice pace measured from a saved take when available.
 Check remaining lines with `ovs narration fit --lines` as described in
-[audio guidance](../../video-studio/references/audio.md). Shorten the flagged
+audio guidance. Shorten the flagged
 lines only when the wording may change. Surface unresolved verbatim timing
 conflicts as estimated or measured. Verify the actual audio in the mix, and
 re-voice an overrun once within existing authority.

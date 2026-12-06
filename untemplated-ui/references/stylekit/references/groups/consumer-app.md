@@ -2,7 +2,7 @@
 
 高频使用的友好界面；状态颜色清晰、圆角与柔和阴影为主要语言。
 
-整组对比图：[assets/sheets/consumer-app.jpg](../../assets/sheets/consumer-app.jpg)——本组 9 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/consumer-app.jpg——本组 9 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -35,7 +35,7 @@
 - 摘要：温和友好的界面风格，柔和的阴影、圆润的边角、低饱和度的配色。适合消费类应用、社交产品、生活服务类 App。
 - English: Gentle and friendly interface style with soft shadows, rounded corners, and low-saturation colors. Ideal for consumer apps, social products, and lifestyle service apps.
 - 关键词：柔和、圆润、友好、消费类、App、社交、生活服务
-- 素材：[规格](../styles/soft-ui.md)｜[CSS 变量](../registry/soft-ui.json)｜[封面](../../assets/covers/soft-ui.svg)
+- 素材：[规格](../styles/soft-ui.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/soft-ui
 
 ## `claymorphism` 粘土拟态 / Claymorphism
@@ -46,7 +46,7 @@
 - 摘要：柔软的粘土质感设计，通过超大圆角、内外阴影组合和柔和渐变，创造出可爱的 3D 立体效果，适合儿童应用和趣味产品。
 - English: A soft clay-textured design that creates adorable 3D effects through extra-large border radii, combined inner and outer shadows, and gentle gradients, ideal for children's apps and playful products.
 - 关键词：粘土、3D、可爱、柔软、圆润、儿童、趣味
-- 素材：[规格](../styles/claymorphism.md)｜[CSS 变量](../registry/claymorphism.json)｜[封面](../../assets/covers/claymorphism.svg)
+- 素材：[规格](../styles/claymorphism.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/claymorphism
 
 ## `pastel-ui` 粉彩应用风 / Pastel App UI
@@ -57,7 +57,7 @@
 - 摘要：为手机应用设计的温柔粉彩界面，以暖奶油底色、淡紫、薄荷绿和珊瑚色建立轻松但清晰的社区与内容体验。
 - English: A mobile-first pastel interface for community and content apps, using warm cream, lilac, mint, butter yellow, and coral to create a friendly but legible experience.
 - 关键词：粉彩、手机应用、社区、柔和、高可读性、圆角卡片、快捷反馈
-- 素材：[规格](../styles/pastel-ui.md)｜[CSS 变量](../registry/pastel-ui.json)｜[封面](../../assets/covers/pastel-ui.svg)
+- 素材：[规格](../styles/pastel-ui.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/pastel-ui
 
 ## `kawaii-minimal` 可爱极简 / Kawaii Minimal
@@ -67,7 +67,7 @@
 - 摘要：融合日系可爱文化与极简设计的温柔风格。柔和的粉彩色系、圆润形状、轻盈留白和细腻的微交互，适合生活方式应用、儿童产品和创意工具。
 - English: A gentle style blending Japanese kawaii culture with minimalist design. Soft pastel palettes, rounded shapes, airy whitespace, and delicate micro-interactions, ideal for lifestyle apps, children's products, and creative tools.
 - 关键词：可爱、极简、粉彩、圆润、温柔、日系、卡哇伊
-- 素材：[规格](../styles/kawaii-minimal.md)｜[CSS 变量](../registry/kawaii-minimal.json)｜[封面](../../assets/covers/kawaii-minimal.svg)
+- 素材：[规格](../styles/kawaii-minimal.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/kawaii-minimal
 
 ## `soft-utility` 柔和工具风 / Soft Utility
@@ -78,7 +78,7 @@
 - 摘要：面向高频使用的手机工具 App，使用浅色背景、清晰状态色和柔和层级，在效率与亲和力之间取得平衡。
 - English: A soft utility style for frequently used mobile tools, balancing efficiency and warmth with calm surfaces, clear state colors, and friendly hierarchy.
 - 关键词：工具应用、手机应用、效率、状态色、柔和层级、高频使用
-- 素材：[规格](../styles/soft-utility.md)｜[CSS 变量](../registry/soft-utility.json)｜[封面](../../assets/covers/soft-utility.svg)
+- 素材：[规格](../styles/soft-utility.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/soft-utility
 
 ## `korean-minimal` 韩式极简 / Korean Minimal
@@ -88,7 +88,7 @@
 - 摘要：韩国极简设计美学，受K-beauty和韩国建筑影响。柔和的粉彩色调、大量留白、精致的圆角和克制的装饰。
 - English: Korean minimalist design aesthetic influenced by K-beauty and Korean architecture. Soft pastel tones, generous whitespace, refined rounded corners, and restrained ornamentation.
 - 关键词：韩式、极简、K-beauty、留白、粉彩、克制、精致
-- 素材：[规格](../styles/korean-minimal.md)｜[CSS 变量](../registry/korean-minimal.json)｜[封面](../../assets/covers/korean-minimal.svg)
+- 素材：[规格](../styles/korean-minimal.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/korean-minimal
 
 ## `material-design` 材料设计 / Material Design
@@ -99,7 +99,7 @@
 - 摘要：Google 推出的设计系统，基于纸张和墨水的隐喻，强调层次、动效、大胆色彩和响应式交互，是现代移动端设计的标准。
 - English: Google's design system based on the metaphor of paper and ink, emphasizing hierarchy, motion, bold colors, and responsive interactions -- the standard for modern mobile design.
 - 关键词：Material、Google、层次、动效、海拔、涟漪、卡片
-- 素材：[规格](../styles/material-design.md)｜[CSS 变量](../registry/material-design.json)｜[封面](../../assets/covers/material-design.svg)
+- 素材：[规格](../styles/material-design.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/material-design
 
 ## `fluent-design` 流利设计 / Fluent Design
@@ -110,7 +110,7 @@
 - 摘要：微软推出的设计系统，融合了光效、深度、动效、材质和缩放五大元素，打造自然直观的跨平台体验。
 - English: Microsoft's design system integrating five key elements -- light, depth, motion, material, and scale -- to create natural and intuitive cross-platform experiences.
 - 关键词：Fluent、微软、亚克力、Reveal、光效、深度、动效
-- 素材：[规格](../styles/fluent-design.md)｜[CSS 变量](../registry/fluent-design.json)｜[封面](../../assets/covers/fluent-design.svg)
+- 素材：[规格](../styles/fluent-design.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/fluent-design
 
 ## `neumorphism` 新拟物派 / Neumorphism
@@ -120,5 +120,5 @@
 - 摘要：柔和的内凹外凸立体效果，通过双重阴影模拟光源，浅色背景配同色系元素，营造精致的立体感。
 - English: Soft concave and convex 3D effects using dual shadows to simulate light sources. Light backgrounds with same-tone elements create a refined sense of depth.
 - 关键词：立体感、双重阴影、柔和、浅色系、内凹外凸
-- 素材：[规格](../styles/neumorphism.md)｜[CSS 变量](../registry/neumorphism.json)｜[封面](../../assets/covers/neumorphism.svg)
+- 素材：[规格](../styles/neumorphism.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/neumorphism

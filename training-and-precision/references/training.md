@@ -63,7 +63,7 @@ For checkpoint portability prefer a state-dict boundary and explicit target
 placement. Validate loaded parameter/optimizer/scaler/RNG state and resumed
 update behavior. Async save and custom storage formats have extra lifetime
 contracts; copying NPU tensors to CPU is not proof an asynchronous writer has
-finished. [Support workflows](../../../references/support-workflows.md) names
+finished. [Support workflows](../../torch-npu/references/support-workflows.md) names
 the inspected serialization boundary and the uninspected async-save details.
 
 The broad `transfer_to_npu` migration shim changes process-wide APIs and CUDA

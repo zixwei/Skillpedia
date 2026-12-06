@@ -20,7 +20,7 @@ Before writing any bypass, run the bundled Frida 17 diagnostic probe in spawn mo
 ```bash
 frida -U -f com.target.app -l skills/anti-analysis-bypass/scripts/frida17_anti_detect_probe.js
 ```
-Helper script: [frida17_anti_detect_probe.js](./scripts/frida17_anti_detect_probe.js)
+Helper script: frida17_anti_detect_probe.js
 
 Read the last 5 lines printed before exit:
 - `[ThreadSpawn] libsec.so!0x1a4c0` -> Dedicated background anti-Frida watchdog thread!

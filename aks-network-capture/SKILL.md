@@ -46,13 +46,13 @@ Run bundled scripts from the skill root only after this gate is satisfied.
 0. Check host capabilities, then complete [authorization and target binding](references/capture-authorization.md).
    Capture intent is not mutation consent. Stop for separate approval before
    any debug-container fallback.
-1. Install [Bash](scripts/setup-capture-configmap.sh) / [PowerShell](scripts/setup-capture-configmap.ps1).
-2. Capture nodes or pods with [Bash](scripts/create-capture.sh) / [PowerShell](scripts/create-capture.ps1).
-3. Generate traffic if approved with [Bash](scripts/generate-test-traffic.sh) / [PowerShell](scripts/generate-test-traffic.ps1).
-4. Retrieve the exact run with [Bash](scripts/retrieve-captures.sh) / [PowerShell](scripts/retrieve-captures.ps1).
-5. Gather Azure evidence with [Bash](scripts/collect-azure-network-info.sh) / [PowerShell](scripts/collect-azure-network-info.ps1).
+1. Install Bash / PowerShell.
+2. Capture nodes or pods with Bash / PowerShell.
+3. Generate traffic if approved with Bash / PowerShell.
+4. Retrieve the exact run with Bash / PowerShell.
+5. Gather Azure evidence with Bash / PowerShell.
 
-The ConfigMap runs [run-capture.sh](scripts/run-capture.sh) inside its pinned Linux image.
+The ConfigMap runs run-capture.sh inside its pinned Linux image.
 
 ## Error Handling
 

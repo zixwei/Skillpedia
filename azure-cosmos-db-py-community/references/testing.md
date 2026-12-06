@@ -497,4 +497,4 @@ async def test_with_factory(mock_cosmos_async):
 
 ## Complete Fixture File
 
-See [assets/conftest_template.py](../assets/conftest_template.py) for a application-specific starter conftest.py.
+See assets/conftest_template.py for a application-specific starter conftest.py.

@@ -129,7 +129,7 @@ Embed the SVG output directly in the HTML report. Annotate significant jumps wit
 
 ## HTML Presentation Template
 
-Use [templates/progress-presentation.html](../templates/progress-presentation.html) as a starting point. It provides:
+Use templates/progress-presentation.html as a starting point. It provides:
 
 - Clean, dark-themed styling suitable for research presentations
 - Responsive layout

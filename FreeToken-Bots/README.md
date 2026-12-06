@@ -156,7 +156,7 @@ opencode                           # /models：opencode/*-free（Zen 免费）�
 ftb run opencode -- run "解释这个仓库"   # 不改任何文件的方式（OPENCODE_CONFIG_CONTENT 注入）
 ```
 
-示例：[examples/opencode.json](examples/opencode.json)。
+示例：examples/opencode.json。
 
 ### Pi
 
@@ -166,7 +166,7 @@ ftb agent pi --apply               # 合并进 ~/.pi/agent/models.json（自动�
 pi --provider freetoken --model auto
 ```
 
-生成的 provider 用 `api: "openai-completions"`，所有模型 `cost` 都是 0。示例：[examples/pi-models.json](examples/pi-models.json)。
+生成的 provider 用 `api: "openai-completions"`，所有模型 `cost` 都是 0。示例：examples/pi-models.json。
 
 ### Codex CLI
 
@@ -207,9 +207,9 @@ ftb run aider      # = aider --model openai/auto --openai-api-base http://127.0.
 
 - Cline / Roo Code：设置 → API Provider 选 **OpenAI Compatible**，Base URL `http://127.0.0.1:8787/v1`，API Key `ftb-local`，Model ID `auto`。
 - Hermes Agent：`hermes model` 选自定义 OpenAI 兼容端点，填同样的地址和模型 `auto`（配置格式未在本机验证）。
-- 其他：`export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local`，模型填 `auto`；或 `ftb run <命令>`。示例：[examples/curl.sh](examples/curl.sh)、[examples/openai_sdk.py](examples/openai_sdk.py)。
+- 其他：`export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local`，模型填 `auto`；或 `ftb run <命令>`。示例：examples/curl.sh、examples/openai_sdk.py。
 
-**新增一个 Agent**：在 [freetoken_bots/agents.py](freetoken_bots/agents.py) 的 `AGENTS` 里加一条，路由和核心逻辑都不用动。
+**新增一个 Agent**：在 freetoken_bots/agents.py 的 `AGENTS` 里加一条，路由和核心逻辑都不用动。
 
 ## ftb delegate：让任何 Agent 用上 Zen 免费模型
 
@@ -278,7 +278,7 @@ ftb schedule --install launchd      # macOS
 
 ## 配置
 
-`ftb init` 生成 `~/.freetoken-bots/config.json`，只写想改的项也行（会和默认值合并）。完整默认值见 [examples/config.example.json](examples/config.example.json)。
+`ftb init` 生成 `~/.freetoken-bots/config.json`，只写想改的项也行（会和默认值合并）。完整默认值见 examples/config.example.json。
 
 | 键 | 默认 | 说明 |
 |---|---|---|

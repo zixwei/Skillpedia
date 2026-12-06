@@ -24878,7 +24878,7 @@ Map every location where user input enters and is rendered by the application:
   - HTML body: `<div>USER_INPUT</div>`
   - HTML attribute: `<input value="USER_INPUT">`
   - JavaScript string: `var x = 'USER_INPUT';`
-  - URL context: `<a href="USER_INPUT">`
+  - URL context: `<a>`
   - CSS context: `<div style="color: USER_INPUT">`
 
 ## Step 2: Reflected XSS Testing

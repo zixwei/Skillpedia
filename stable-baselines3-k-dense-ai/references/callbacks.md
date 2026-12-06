@@ -3,7 +3,7 @@
 Targets SB3 2.9.0. Sources: [callback guide and API](https://stable-baselines3.readthedocs.io/en/v2.9.0/guide/callbacks.html)
 and [released implementation](https://github.com/DLR-RM/stable-baselines3/blob/v2.9.0/stable_baselines3/common/callbacks.py).
 Examples are fragments requiring the model and environments named below; the
-complete tested pipeline is [train_rl_agent.py](../scripts/train_rl_agent.py).
+complete tested pipeline is train_rl_agent.py.
 
 ## Timing and callback state
 

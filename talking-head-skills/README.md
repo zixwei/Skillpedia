@@ -4,9 +4,8 @@
 
 Bring your own **fal** and **ElevenLabs** API keys. ElevenLabs clones the voice and speaks the script; MiniMax H3 uses the photos and speech to generate the on-camera performance. The rest of the film can be drawn as motion graphics and rendered locally.
 
-[![A generated presenter introduces one idea, followed by animated steps](showcase.gif)](examples/one-idea/film.mp4)
 
-[Watch the 11-second example with sound](examples/one-idea/film.mp4). One 5-second H3 request, then locally rendered motion graphics. The reference portrait is an AI-generated presenter and the voice is ElevenLabs' premade Sarah voice. H3 cost: **$0.30**, excluding speech and transcription. [Inputs, editable artwork and validation notes](examples/one-idea/README.md).
+Watch the 11-second example with sound. One 5-second H3 request, then locally rendered motion graphics. The reference portrait is an AI-generated presenter and the voice is ElevenLabs' premade Sarah voice. H3 cost: **$0.30**, excluding speech and transcription. [Inputs, editable artwork and validation notes](examples/one-idea/README.md).
 
 Early release: this sample verifies the real TTS → H3 → transcription → render path. Voice-clone creation and recovery are covered by mocked-provider tests; a fresh personal voice clone was not created for the sample. Review likeness and lip sync on your own material before publishing it.
 

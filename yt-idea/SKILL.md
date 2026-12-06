@@ -28,12 +28,12 @@ python3 "$YT_SKILL_DIR/ideascore.py" --idea "one line"   # score a single one
 1. Use the available voice profile or creator context (see the operating guide) - who the one viewer is, what the channel will not claim. An
    idea for the wrong audience scores well here and dies on upload.
 2. Never invent demand. This skill shapes an idea; it does not know your market. Pair it with
-   [$yt-viral](../yt-viral/SKILL.md), which reads what is actually working, before you commit a month to a theme.
+   $yt-viral, which reads what is actually working, before you commit a month to a theme.
 
 ## The move
 
 1. **Widen, then narrow.** From the niche, write 15 raw ideas fast - do not filter yet. Pull from:
-   the creator's own comments (the questions people already ask), [$yt-viral](../yt-viral/SKILL.md) outliers in the
+   the creator's own comments (the questions people already ask), $yt-viral outliers in the
    niche, the beginner mistakes in the topic, and the "X vs Y" the audience argues about.
 2. **Score all 15** through `ideascore.py`. It rates each on SEARCH, SPECIFIC, REACH and DURABLE and
    flags the weakest axis.

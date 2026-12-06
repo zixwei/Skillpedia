@@ -43,7 +43,7 @@ Load this file during the **Performance Tune** phase (Full mode) or **Verify** p
 
 | Requirement | Implementation |
 |-------------|----------------|
-| Critical CSS inline | Inline the CSS needed for above-the-fold content in a `<style>` tag in `<head>`. Load the rest asynchronously with `<link rel="stylesheet" media="print" onload="this.media='all'">` or via JS. Note: the `onload` handler is an inline event attribute — if the project has a strict CSP blocking inline scripts, use a preload pattern instead: `<link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">` with a `<noscript>` fallback, or load the stylesheet via a small external script. |
+| Critical CSS inline | Inline the CSS needed for above-the-fold content in a `<style>` tag in `<head>`. Load the rest asynchronously with `<link rel="stylesheet" media="print" onload="this.media='all'">` or via JS. Note: the `onload` handler is an inline event attribute — if the project has a strict CSP blocking inline scripts, use a preload pattern instead: `<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'">` with a `<noscript>` fallback, or load the stylesheet via a small external script. |
 | Defer non-critical JS | Use `<script defer>` for all non-critical JavaScript. Use `<script async>` only for independent analytics or third-party scripts |
 | Preload key resources | Add `<link rel="preload">` for the LCP image, critical font, and any above-the-fold resource discovered late by the browser |
 | Fetch priority | Set `fetchpriority="high"` on the LCP element (image or background). Set `fetchpriority="low"` on below-fold images and non-critical scripts |

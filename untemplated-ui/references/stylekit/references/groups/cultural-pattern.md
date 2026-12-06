@@ -2,7 +2,7 @@
 
 以传统纹样、节庆色彩为主视觉；需考虑文化语境的使用边界。
 
-整组对比图：[assets/sheets/cultural-pattern.jpg](../../assets/sheets/cultural-pattern.jpg)——本组 4 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/cultural-pattern.jpg——本组 4 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -31,7 +31,7 @@
 - 摘要：伊斯兰几何纹理设计风格，精密的几何镶嵌图案、阿拉伯式花纹、金色与深蓝的经典配色。
 - English: Islamic geometric pattern design style with precise tessellation patterns, arabesque motifs, and the classic pairing of gold and deep blue.
 - 关键词：伊斯兰、几何、镶嵌、阿拉伯、花纹、纹理
-- 素材：[规格](../styles/islamic-geometric.md)｜[CSS 变量](../registry/islamic-geometric.json)｜[封面](../../assets/covers/islamic-geometric.svg)
+- 素材：[规格](../styles/islamic-geometric.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/islamic-geometric
 
 ## `indian-festive` 印度节庆 / Indian Festive
@@ -42,7 +42,7 @@
 - 摘要：印度排灯节与色彩节的绚丽美学，丰富的金色装饰、宝石色调、曼荼罗纹饰。适合庆典、活动、生活方式品牌。
 - English: The dazzling aesthetics of Indian Diwali and Holi festivals, with rich gold ornamentation, jewel-tone palettes, and mandala motifs. Ideal for celebrations, events, and lifestyle brands.
 - 关键词：印度、排灯节、色彩节、曼荼罗、金色、宝石色、节庆
-- 素材：[规格](../styles/indian-festive.md)｜[CSS 变量](../registry/indian-festive.json)｜[封面](../../assets/covers/indian-festive.svg)
+- 素材：[规格](../styles/indian-festive.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/indian-festive
 
 ## `african-textile` 非洲纺织 / African Textile
@@ -53,7 +53,7 @@
 - 摘要：西非Kente布和Adire扎染为灵感的设计风格，大胆的几何编织图案、大地色与鲜明色彩的碰撞、手工质感。
 - English: Design style inspired by West African Kente cloth and Adire tie-dye, featuring bold geometric weave patterns, earth tones clashing with vivid colors, and handcrafted textures.
 - 关键词：非洲、Kente、编织、扎染、纺织、大地、手工
-- 素材：[规格](../styles/african-textile.md)｜[CSS 变量](../registry/african-textile.json)｜[封面](../../assets/covers/african-textile.svg)
+- 素材：[规格](../styles/african-textile.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/african-textile
 
 ## `cyber-chinese` 赛博中华风 / Cyber Chinese
@@ -64,5 +64,5 @@
 - 摘要：融合赛博朋克科技感与中华传统美学的设计风格，霓虹灯笼、数字山水、电路纹样与传统元素碰撞，创造东方未来主义的视觉体验。
 - English: A collision and fusion of traditional Chinese aesthetics with cyberpunk sci-fi -- vermilion and gold paired with neon blue-purple, dragon-phoenix seals intertwined with neon lanterns in a futuristic Eastern fantasy.
 - 关键词：赛博中华、霓虹灯笼、数字山水、东方未来、国潮、科技国风
-- 素材：[规格](../styles/cyber-chinese.md)｜[CSS 变量](../registry/cyber-chinese.json)｜[封面](../../assets/covers/cyber-chinese.svg)
+- 素材：[规格](../styles/cyber-chinese.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/cyber-chinese

@@ -493,6 +493,6 @@ fatigue_reduction:
 
 ## Related Skills
 
-- [prometheus-grafana](../prometheus-grafana/) - Monitoring setup
-- [incident-response](../../../security/operations/incident-response/) - Incident handling
-- [runbook-creation](../../../compliance/continuity/runbook-creation/) - Runbook creation
+- prometheus-grafana - Monitoring setup
+- incident-response - Incident handling
+- runbook-creation - Runbook creation

@@ -39,7 +39,7 @@ installed client before relying on `mysql`, `mysqldump`, or `mysqlbinlog`.
 On RHEL 9, MySQL and MariaDB **conflict** — you cannot install both (RHEL 9
 Recipe 39). Use the `svc_name`/`pkg_install` helpers from `common.sh` in
 `sk-*` scripts so one script runs on both families; see
-[`docs/multi-distro/plan.md`](../../docs/multi-distro/plan.md).
+`docs/multi-distro/plan.md`.
 
 > [GROUNDING-GAP: DB tuning/PITR — InnoDB tuning, binary logging and
 > point-in-time recovery are NOT in the corpus; grounded on official

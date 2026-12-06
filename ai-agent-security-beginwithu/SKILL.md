@@ -1245,9 +1245,9 @@ redis-cli KEYS "agent:killswitch:*" | xargs -r redis-cli DEL
 
 ## Related Skills
 
-- [llm-app-security](../llm-app-security/) - Application-layer LLM defenses
-- [threat-modeling](../../operations/threat-modeling/) - Structured risk analysis
-- [agent-observability](../../../devops/ai/agent-observability/) - Monitoring agent systems
-- [agent-evals](../../../devops/ai/agent-evals/) - Testing agent behavior
-- [audit-logging](../../../compliance/auditing/audit-logging/) - Compliance audit trails
-- [policy-as-code](../../../compliance/governance/policy-as-code/) - Automated policy enforcement
+- llm-app-security - Application-layer LLM defenses
+- threat-modeling - Structured risk analysis
+- agent-observability - Monitoring agent systems
+- agent-evals - Testing agent behavior
+- audit-logging - Compliance audit trails
+- policy-as-code - Automated policy enforcement

@@ -54,6 +54,6 @@ file and QA findings. Inspect delivered artifacts and report unverified checks.
 ## Terminal execution
 
 For a terminal-only workflow, read the [genmedia production-plan guide](../genmedia/references/production-plans.md)
-and copy this skill's [example stage plan](assets/plan.json). The guide describes
+and copy this skill's example stage plan. The guide describes
 explicit submission, state files and recovery. These examples are optional CLI
 resources; connected MCP hosts use native fal tools.

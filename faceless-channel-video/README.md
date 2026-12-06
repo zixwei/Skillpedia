@@ -48,7 +48,7 @@ Code scenes, local voice and catalog audio cost 0 credits. Paid steps are quoted
 
 ## Reference
 
-The [Pisa reference episode with sound](examples/pisa-reference.mp4) and its [one-frame-per-second sheet](examples/pisa-contact.jpg) were made by following the skill for 0 credits: why the Tower of Pisa still leans, three 10 second blocks (hook, turn, payoff), the tower's lean as the through-line, 15 sized shots in the editorial collage look, local voice that passed the pacing gate on every line. The [silent preview](preview.mp4) is the hero.
+The Pisa reference episode with sound and its one-frame-per-second sheet were made by following the skill for 0 credits: why the Tower of Pisa still leans, three 10 second blocks (hook, turn, payoff), the tower's lean as the through-line, 15 sized shots in the editorial collage look, local voice that passed the pacing gate on every line. The silent preview is the hero.
 
 ## Changes and what is not included
 
@@ -58,9 +58,9 @@ Modified for Subclip: every Higgsfield CLI call (presets, voices, `seed_audio`, 
 
 ## Examples
 
-<p align="center"><a href="examples/pisa-reference.mp4"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/faceless-channel-video/pisa-reference.gif" alt="1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model." width="480"></a><br><sub>1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model. <a href="examples/pisa-reference.mp4">Play with sound</a></sub></p>
+<p align="center"><img src="https://subclipweb.subclip.app/agent-skills/community-readme/faceless-channel-video/pisa-reference.gif" alt="1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model." width="480"><br><sub>1. Why Pisa still leans, 30 s, hook to payoff. Edited by Claude Opus 5.5 (claude-opus-5-5). Voice: Pocket TTS. No image model. Play with sound</sub></p>
 
-<p align="center"><img src="examples/pisa-contact.jpg" alt="2. One frame per second: 15 sized shots, editorial collage, the lean as through-line. Claude Opus 5.5, no image model." width="720"><br><sub>2. One frame per second: 15 sized shots, editorial collage, the lean as through-line. Claude Opus 5.5, no image model.</sub></p>
+<p align="center"><br><sub>2. One frame per second: 15 sized shots, editorial collage, the lean as through-line. Claude Opus 5.5, no image model.</sub></p>
 
 <p align="center"><sub>Made with this skill in Subclip for 0 credits by Claude Opus 5.5 (claude-opus-5-5) over MCP. HyperFrames code scenes, voice Eponine (Pocket TTS), Whisper captions. Music: Sleepy Upright Piano by blankie.rest (CC0). No image or video model.</sub></p>
 

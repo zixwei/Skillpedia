@@ -464,7 +464,7 @@ Reply "yes" and I'll start it. The **Code Analysis** button at the top right of 
 After consent, run `start.argv`. Add `--locale zh-CN` for Chinese or
 `--locale en` for English if needed. For a repository with several supported
 languages, select the adapter with `--language` as described in the
-[Code Analysis guide](../modules/code-analysis/docs/USAGE.md#agent-entry-and-investigation).
+Code Analysis guide.
 Share the printed local URL. The original architecture diagram appears first.
 Click **Code Analysis** (**架构诊断** in Chinese) to run analysis and open the
 component findings, radial star map, and Atlas 3D views.
@@ -721,7 +721,7 @@ artifact receipts are no longer current.
 
 For a requested diagnostic or structured handoff, derive the following details
 from the existing receipts. Ordinary user-facing replies follow
-[Output](../SKILL.md#output); this checklist is not a default chat response.
+[Output](../ORIGINAL-SKILL.md#output); this checklist is not a default chat response.
 
 ```text
 diagram_type: <actual diagram type>

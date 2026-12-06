@@ -5,10 +5,9 @@
 [🌐 Live demo](https://www.violin-ai.com) · [📝 Blog post](https://www.together.ai/blog/violin-open-source-translation-skill) · [📜 MIT License](https://github.com/shang-zhu/violin/blob/main/LICENSE)
 
 <p align="left">
-  <img src="assets/logo.png" alt="Violin logo" width="256">
 </p>
 
-<!-- ![demo](assets/outcome.png) -->
+<!--  -->
 
 Upload a video. Violin transcribes the speech, translates it, synthesizes a native-sounding voice-over in the target language, and remuxes it back into the video — fully aligned, with optional SRT subtitles.
 

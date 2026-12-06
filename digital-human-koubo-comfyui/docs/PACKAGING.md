@@ -4,7 +4,7 @@
 
 ## Five editing styles
 
-<p align="center"><img src="images/five-styles.jpg" width="820" alt="The five editing styles"></p>
+<p align="center"></p>
 
 | Style | Ratio | Length | Best for | Template |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 
 Style B has three caption intensities — **restrained / standard / lively**:
 
-<p align="center"><img src="images/huazi-presets.jpg" width="820" alt="Caption intensity presets"></p>
+<p align="center"></p>
 
 Style A learns only the *structure and editing grammar* of popular explainer channels. It never uses a real creator's face, voice, set or lines.
 
@@ -24,7 +24,7 @@ Style A learns only the *structure and editing grammar* of popular explainer cha
 
 We measured 25 videos frame by frame (shot detection, opening beats, on-screen text, sound) — full reports in [`references/research/`](../skills/digital-human-koubo/references/research/).
 
-<p align="center"><img src="images/creator-pacing.jpg" width="720" alt="Cuts per minute measured on 25 creator videos"></p>
+<p align="center"></p>
 
 **Rules distilled from the research** ([`packaging-playbook.md`](../skills/digital-human-koubo/references/packaging-playbook.md)):
 - Cut count can be low, but stimulation can't stop: in the first 30 s, something new every 3–5 s.
@@ -33,11 +33,11 @@ We measured 25 videos frame by frame (shot detection, opening beats, on-screen t
 - For a single-camera digital human, the cheapest pacing is **punch-in cuts** on sentence boundaries (1.0× / 1.18× / 1.32×).
 
 <div align="center">
-<a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4"><img src="gifs/packaging-gallery.gif" width="560"></a><br>
+<br>
 <b>Packaging component gallery</b> · 48 components · 2:40 · <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4">▶ Watch</a>
 </div>
 
-<p align="center"><img src="images/packaging-gallery.jpg" width="820" alt="Packaging component gallery"></p>
+<p align="center"></p>
 
 | Group | Components |
 |---|---|
@@ -60,11 +60,11 @@ Reference: [`references/packaging.md`](../skills/digital-human-koubo/references/
 
 ## Text behind the presenter
 
-<p align="center"><img src="images/text-behind-layers.jpg" width="760" alt="Original → person matte → original + big text + cut-out presenter"></p>
+<p align="center"></p>
 
 ```bash
 python3 scripts/cutout_video.py public/main.mp4 public/main_cut_s4.webm --from 17.2 --to 22.4   # matte only the seconds you need
 ```
 On Linux / Windows the matte comes from BiRefNet in ComfyUI; on macOS from Apple Vision. It works on **medium shots with headroom**. In a selfie close-up the person fills ~89 % of the frame and hides the text — the script warns above 60 %. Mark such segments `"shot": "depth"` and they are generated as medium shots.
 
-<p align="center"><img src="images/closeup-vs-medium.jpg" width="560" alt="Close-up (89%) hides the text, medium shot (57%) shows it"></p>
+<p align="center"></p>

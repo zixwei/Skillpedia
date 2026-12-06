@@ -95,7 +95,7 @@ package, API, command line or backend behavior is invented.
   to turn a claim into a falsifiable question and an artifact request.
 - Use [troubleshooting](references/troubleshooting.md) when a report, a proposed
   mechanism, supplied metadata and a qualification result are being conflated.
-- Run the offline [evidence-card auditor](scripts/audit_evidence_card.py) only
+- Run the offline evidence-card auditor only
   to screen a supplied JSON card. It authenticates no artifact or execution and
   always leaves qualification unadjudicated.
 

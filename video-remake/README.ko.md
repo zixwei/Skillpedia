@@ -79,7 +79,7 @@ Claude Code에서 이렇게 말합니다:
 
 먼저 영상 생성에 무엇을 쓸지 묻고 비트 대응표를 보여 줍니다. 그다음 캐릭터 설정 이미지, 키프레임, 완성본 세 지점에서 멈춰 결과를 보여 줍니다. 프로젝트마다 `board.html`(노드 그래프: 원본 프레임 → 키프레임 → 뎁스 맵 → 영상 구간 → 완성본) 한 페이지가 있어서, 노드별로 의견을 적고 내보내면 그 부분만 다시 만듭니다.
 
-Claude Code 없이 수동으로도 실행할 수 있습니다. 명령은 [SKILL.md](SKILL.md)에, 설정 템플릿은 [examples/minimal/](examples/minimal/)에 있습니다.
+Claude Code 없이 수동으로도 실행할 수 있습니다. 명령은 [SKILL.md](SKILL.md)에, 설정 템플릿은 examples/minimal/에 있습니다.
 
 ## 디렉터리 구조
 | 경로 | 내용 |
@@ -98,4 +98,4 @@ python3 -m pytest tests
 ```
 
 ## 라이선스
-코드와 문서는 [MIT](LICENSE)입니다. 서드파티 구성 요소는 [NOTICE.md](NOTICE.md)를 보세요.
+코드와 문서는 MIT입니다. 서드파티 구성 요소는 [NOTICE.md](NOTICE.md)를 보세요.

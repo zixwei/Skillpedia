@@ -146,7 +146,7 @@ yum install -y cmake gcc gcc-c++ \
 ### Required Credentials
 1. **Zoom Meeting SDK App** (Client ID & Secret) → [Create at Marketplace](https://marketplace.zoom.us/)
 2. **JWT Token** → Generate from Client ID/Secret
-3. **For External Meetings**: OBF token OR ZAK token → [Get via REST API](../references/bot-authentication.md)
+3. **For External Meetings**: OBF token OR ZAK token → Get via REST API
 4. **For Raw Recording**: Meeting Recording Token (optional) → [Get via API](https://developers.zoom.us/docs/meeting-sdk/apis/#operation/meetingLocalRecordingJoinToken)
 
 ## Quick Start
@@ -393,11 +393,11 @@ Extract Action Items → Generate Summary
 
 ### Authentication
 - **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
-- **[../references/bot-authentication.md](../references/bot-authentication.md)** - Bot token types (ZAK, OBF, JWT)
+- **../references/bot-authentication.md** - Bot token types (ZAK, OBF, JWT)
 
 ### Advanced Features
-- **[../references/breakout-rooms.md](../references/breakout-rooms.md)** - Programmatic breakout rooms
-- **[../references/ai-companion.md](../references/ai-companion.md)** - AI Companion controls
+- **../references/breakout-rooms.md** - Programmatic breakout rooms
+- **../references/ai-companion.md** - AI Companion controls
 
 ## Common Issues
 

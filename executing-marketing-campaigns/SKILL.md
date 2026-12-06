@@ -9,13 +9,13 @@ This Skill helps marketing teams plan campaigns, develop messaging, manage execu
 
 ## Quick Navigation
 
-- **Campaign Planning**: See [campaigns.md](reference/campaigns.md) for structured campaign development
-- **Content Creation**: See [content.md](reference/content.md) for copywriting guidelines and templates
-- **Social Media**: See [social_media.md](reference/social_media.md) for platform-specific strategies
-- **Email Marketing**: See [email.md](reference/email.md) for email templates and best practices
-- **Analytics & Measurement**: See [analytics.md](reference/analytics.md) for KPIs and reporting
-- **Brand Guidelines**: See [brand.md](reference/brand.md) for company voice and visual standards
-- **Templates & Tools**: See [templates.md](reference/templates.md) for ready-to-use templates
+- **Campaign Planning**: See campaigns.md for structured campaign development
+- **Content Creation**: See content.md for copywriting guidelines and templates
+- **Social Media**: See social_media.md for platform-specific strategies
+- **Email Marketing**: See email.md for email templates and best practices
+- **Analytics & Measurement**: See analytics.md for KPIs and reporting
+- **Brand Guidelines**: See brand.md for company voice and visual standards
+- **Templates & Tools**: See templates.md for ready-to-use templates
 
 ## Core Principles
 
@@ -51,7 +51,7 @@ When developing a marketing campaign, follow this structured approach:
 4. **Create Campaign Assets**
    - Refine messaging for each channel
    - Create copy, visuals, and interactive elements
-   - Ensure brand consistency (see [brand.md](reference/brand.md))
+   - Ensure brand consistency (see brand.md)
    - Develop email sequences, social posts, landing pages as needed
 
 5. **Plan Campaign Execution**
@@ -112,9 +112,9 @@ When developing a marketing campaign, follow this structured approach:
 
 ## Next Steps
 
-1. Start with [campaigns.md](reference/campaigns.md) if you're planning a new campaign
-2. Use [content.md](reference/content.md) for copywriting and messaging
-3. Reference [templates.md](reference/templates.md) for ready-to-use formats
-4. Check [analytics.md](reference/analytics.md) to set up measurement
+1. Start with campaigns.md if you're planning a new campaign
+2. Use content.md for copywriting and messaging
+3. Reference templates.md for ready-to-use formats
+4. Check analytics.md to set up measurement
 
 **Note**: Always verify current marketing performance, budget constraints, and competitive landscape before starting. This Skill provides frameworks and best practices but should be adapted to your company's specific situation.

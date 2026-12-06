@@ -34,7 +34,7 @@ If a tool is not found: in Hyper chat, find its toolkit id with `discover_toolki
 
 ## Out of scope — defer to other skills
 
-- **Organic TikTok posting** (videos, photos, carousels — no ad spend) → [`tiktok`](../tiktok).
+- **Organic TikTok posting** (videos, photos, carousels — no ad spend) → `tiktok`.
 - **Creative generation** (ad copy, images) → [`ad-creative-generation`](../ad-creative-generation); video creatives → [`video-generation`](../video-generation).
 - **Cross-platform campaign launches** → use this skill for TikTok, then invoke `meta-ads` / `google-ads` separately.
 

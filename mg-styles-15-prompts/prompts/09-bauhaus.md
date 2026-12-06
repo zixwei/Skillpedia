@@ -2,7 +2,7 @@
 
 **原片**：KONSTRUKTION · 20 SCHLÄGE「二十拍构成」 · 1920×1080 · 30 fps · 10 秒 · AI 评审终评 7.71 / 10
 
-**源码**：[demos/09-bauhaus/](../demos/09-bauhaus/)
+**源码**：demos/09-bauhaus/
 
 ## 怎么用
 

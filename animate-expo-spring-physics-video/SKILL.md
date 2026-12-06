@@ -7,7 +7,7 @@ description: Spring physics, overshoot, momentum and settle for Subclip motion l
 
 The original skill built animation in React Native and Expo: Reanimated worklets, Gesture Handler, Expo Router, haptics, UI-thread rules, Android elevation. **None of that applies to a video, so it was dropped.** What carries over is the physics: when to use a spring, how to tune it, how momentum should behave, and how to keep the result calm. This skill adds the Subclip way to build it.
 
-Shared values: [../references/video-motion-values.md](../references/video-motion-values.md). Decide whether to animate at all with the `animate` skill first.
+Shared values: ../references/video-motion-values.md. Decide whether to animate at all with the `animate` skill first.
 
 ## What was dropped, and why
 

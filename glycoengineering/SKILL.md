@@ -48,7 +48,7 @@ appropriate evidence and predictors; S/T enrichment does not identify the type.
 
 ## Local sequence analysis
 
-The standard-library helper [scripts/glycoengineering_tools.py](scripts/glycoengineering_tools.py)
+The standard-library helper scripts/glycoengineering_tools.py
 replaces copied snippets. Import it with this skill's `scripts/` directory on
 `PYTHONPATH`, or run Python from that directory. It accepts raw canonical
 20-amino-acid sequences, normalizes whitespace/case, and rejects FASTA headers,

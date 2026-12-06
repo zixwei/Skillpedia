@@ -15,7 +15,7 @@ whisper.cpp listens back to every segment ─▶ per-character timing ─▶ gen
 
 https://github.com/user-attachments/assets/b1b299ae-412f-4722-a6cc-b3edc19e1f8f
 
-▶ **Video**: plays above (540p) · sharper version [ep01.mp4](examples/ep01-moss-lora/ep01.mp4) (3:38 · 720p · 23 MB) · **Post**: [x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **Repo**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
+▶ **Video**: plays above (540p) · sharper version ep01.mp4 (3:38 · 720p · 23 MB) · **Post**: [x.com/MinLiBuilds/status/2114876477267386417](https://x.com/MinLiBuilds/status/2114876477267386417?s=20) · **Repo**: [github.com/limin112/min-skill/tree/main/skills/digital-human-koubo](https://github.com/limin112/min-skill/tree/main/skills/digital-human-koubo)
 
 ## What an episode looks like
 
@@ -43,10 +43,10 @@ my-episode/
 
 | | id | |
 |---|---|---|
-| <img src="assets/cast/moss_916.jpg" width="80"> | `moss` | photoreal lead host (MOSS-Image + the self-trained moss01 LoRA) |
-| <img src="assets/cast/oliver_916.jpg" width="80"> | `oliver` | British sidekick with black-rimmed glasses |
-| <img src="assets/cast/hoot_169.jpg" width="140"> | `hoot` | Pixar-style owl teaching assistant |
-| <img src="assets/cast/chibi_916.jpg" width="80"> | `chibi` | 2D anime chibi |
+|  | `moss` | photoreal lead host (MOSS-Image + the self-trained moss01 LoRA) |
+|  | `oliver` | British sidekick with black-rimmed glasses |
+|  | `hoot` | Pixar-style owl teaching assistant |
+|  | `chibi` | 2D anime chibi |
 
 New characters: generate first frames with `scripts/gen_image.py` and add them to `cast.json` (`references/new-avatar.md`).
 
@@ -82,6 +82,6 @@ Machine addresses and model paths live in the `h3` / `image` sections of `person
 | **H3 + Turbo, 8 steps · 480×864 · 7–9 s** | **~2–4.5 min** (two GPUs in parallel: 25 segments in ~45 min) |
 
 ## Credits and licenses
-- Forked from [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (MIT, see [LICENSE-upstream](LICENSE-upstream)): the caption-style template, 48 packaging components and the listen-back / alignment / voice-matching scripts come from upstream. This fork replaces the generation backend with local text-to-image + MiniMax H3, and adds the generic article template, declarative visuals, the character library, multiple characters and languages, two-GPU scheduling and mood presets for the score.
+- Forked from [andyhuo520/digital-human-koubo](https://github.com/andyhuo520/digital-human-koubo) (MIT, see LICENSE-upstream): the caption-style template, 48 packaging components and the listen-back / alignment / voice-matching scripts come from upstream. This fork replaces the generation backend with local text-to-image + MiniMax H3, and adds the generic article template, declarative visuals, the character library, multiple characters and languages, two-GPU scheduling and mood presets for the score.
 - Upstream's presenter images, style previews and packaging gallery show the original author's digital human and are not redistributed here, per upstream's NOTICE (see [assets/README.md](assets/README.md)).
 - Third-party components: [NOTICE.md](NOTICE.md). All characters are AI-generated fictional people; none depicts a real person or an existing IP. Videos are marked "AI generated".

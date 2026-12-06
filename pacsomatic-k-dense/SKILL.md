@@ -16,7 +16,7 @@ metadata:
 
 ## When to use
 
-Use [scripts/run_pacsomatic.py](scripts/run_pacsomatic.py) to prepare one matched
+Use scripts/run_pacsomatic.py to prepare one matched
 PacBio HiFi tumor/normal pair, generate a samplesheet and reproducible launch
 artifacts, and launch locally or submit the **Nextflow driver** to a scheduler.
 The pipeline realigns input BAMs; this helper targets unaligned HiFi BAMs and

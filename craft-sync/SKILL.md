@@ -48,8 +48,8 @@ A small file at the project root, **`design-sync.json`**, remembers what was las
 
 ## Import (code → design tool)
 
-1. **Detect** with [the signals](references/detect.md). Find the **source of truth for values** (the token source, not a generated output) and the **naming rule** the tool will use. **Two UI packages** → list both and ask which is the source.
-2. **Inventory, then stop.** Use [the inventory format](references/inventory.md):
+1. **Detect** with [the signals](../python-appservice-deploy/references/detect.md). Find the **source of truth for values** (the token source, not a generated output) and the **naming rule** the tool will use. **Two UI packages** → list both and ask which is the source.
+2. **Inventory, then stop.** Use [the inventory format](../webmcpify/references/inventory.md):
    - tokens by role, with counts and paths;
    - components (grouped with counts when there are more than about 15);
    - guideline docs;
@@ -80,7 +80,7 @@ If the tool has no guide yet, or the person never agreed to an import (or declin
 ## Export (design tool → code)
 
 1. **Read** the guide's values (adapter) and the code's values, by name.
-2. **Classify every name** with `design-sync.json` and [the diff format](references/export-diff.md):
+2. **Classify every name** with `design-sync.json` and the diff format:
    - **equal now** → in sync;
    - **guide changed** → propose;
    - **code changed** → offer to refresh the guide;

@@ -17,7 +17,7 @@ This skill collects **Vitis HLS dataflow** information (processes + channels) fr
 
 It is implemented by calling the script:
 
-- [run.sh](./hls-scripts/run.sh)
+- run.sh
 
 That script:
 - takes exactly **one argument**: `<component_location>`

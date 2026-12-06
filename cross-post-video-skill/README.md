@@ -19,7 +19,6 @@ npx skills add social-media-skills/cross-post-video-skill -g -a claude-code -y
 
 **Post it from your agent:** [make a free WoopSocial account](https://app.woopsocial.com/signup?utm_source=cross-post-video-skill&utm_medium=readme&utm_content=top) (2 social accounts, no card). TikTok, Reels and Shorts are 3 accounts: on the free plan the agent posts 2 and gives you a ready page to post the third by hand. Everything before the upload works without an account, and you can also post all of them by hand with nothing to sign up for.
 
-![The plan page for one NASA clip: the cover, then a card each for TikTok, Instagram Reels and YouTube Shorts with its own text, character count and settings](skills/cross-post-video-skill/examples/showcase.png)
 
 *From the example in [`examples/microgravity/`](skills/cross-post-video-skill/examples/microgravity/): a NASA clip about why astronauts exercise in space, planned for TikTok, Reels and Shorts. Every file in it was made by the skill's scripts. See [CREDITS](skills/cross-post-video-skill/examples/microgravity/CREDITS.md).*
 
@@ -90,11 +89,9 @@ clips/microgravity.mp4: 720x1280, 13.9 s, 29.97 fps, h264 yuv420p, aac 48000 Hz,
   YouTube Shorts: ok
 ```
 
-![Twelve frames of the clip with their times; a dashed box on each marks the middle 3:4 that Instagram's profile grid shows](skills/cross-post-video-skill/examples/microgravity/covers/microgravity-sheet.jpg)
 
 You pick a frame. The first choice here, 8.7 s, cut the astronaut's head off in the profile grid, so the example uses 12.2 s:
 
-![The chosen cover full screen, and next to it the 3:4 crop the profile grid shows](skills/cross-post-video-skill/examples/microgravity/covers/microgravity-grid.jpg)
 
 Then the agent writes the three texts and the job file, and runs the plan:
 

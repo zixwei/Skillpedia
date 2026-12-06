@@ -7,7 +7,7 @@ description: Make 3D stills, animation and video with vork. Use for rendering, a
 
 Start with `vork help`; use `vork init` for a new scene. Look up commands,
 fields and defaults there. For parallel MP4 export, follow `vork help render`
-and use the bundled [stitch script](scripts/chunk-export.py).
+and use the bundled stitch script.
 
 Primitive-only stills are technical renders: do not open either reference. This
 exception overrides the table. Otherwise read matching references before the first

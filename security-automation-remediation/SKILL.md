@@ -112,5 +112,5 @@ class S3Encryption(BaseResourceCheck):
 
 ## Related Skills
 
-- [github-actions](../../../devops/ci-cd/github-actions/) - CI/CD automation
-- [policy-as-code](../../../compliance/governance/policy-as-code/) - Policy enforcement
+- github-actions - CI/CD automation
+- policy-as-code - Policy enforcement

@@ -37,7 +37,7 @@ Slack uses its own markup syntax called **mrkdwn**, which differs from standard 
 
 - Do NOT use `**bold**` (double asterisks) — Slack uses `*bold*` (single asterisks)
 - Do NOT use `## headers` — Slack does not support Markdown headers. Use `*bold text*` on its own line instead.
-- Do NOT use `[text](url)` for links — Slack uses `<url|text>` format
+- Do NOT use  for links — Slack uses `<url|text>` format
 - Do NOT use `---` for horizontal rules — Slack does not render these
 
 ## Message Structure Guidelines

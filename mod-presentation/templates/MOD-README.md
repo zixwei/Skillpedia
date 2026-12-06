@@ -1,6 +1,5 @@
 # {Mod Name}
 
-![{Hero alt text}](docs/presentation/hero.png)
 
 **{One-line hook: what changes, for whom, in one sentence.}**
 
@@ -16,10 +15,8 @@
 
 | | |
 |---|---|
-| ![{Alt text}](docs/presentation/gallery-01.png) | ![{Alt text}](docs/presentation/gallery-02.png) |
 | {What this proves} | {What this proves} |
 
-![{Alt text}](docs/presentation/gallery-03.png)
 
 ## Features
 
@@ -50,7 +47,7 @@ the changelog.}
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md).
+See [../../repo-standardizer/templates/CHANGELOG.md](../../repo-standardizer/templates/CHANGELOG.md).
 
 ## Support
 

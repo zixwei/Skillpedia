@@ -158,7 +158,7 @@ opencode                           # /models: opencode/*-free (Zen gratuito) ou 
 ftb run opencode -- run "Explique este repositório"   # o jeito que não altera nenhum arquivo (injeção por OPENCODE_CONFIG_CONTENT)
 ```
 
-Exemplo: [examples/opencode.json](examples/opencode.json).
+Exemplo: examples/opencode.json.
 
 ### Pi
 
@@ -168,7 +168,7 @@ ftb agent pi --apply               # faz o merge em ~/.pi/agent/models.json (bac
 pi --provider freetoken --model auto
 ```
 
-O provider gerado usa `api: "openai-completions"`, e todos os modelos têm `cost` 0. Exemplo: [examples/pi-models.json](examples/pi-models.json).
+O provider gerado usa `api: "openai-completions"`, e todos os modelos têm `cost` 0. Exemplo: examples/pi-models.json.
 
 ### Codex CLI
 
@@ -209,9 +209,9 @@ ftb run aider      # = aider --model openai/auto --openai-api-base http://127.0.
 
 - Cline / Roo Code: Configurações → API Provider, escolha **OpenAI Compatible**, Base URL `http://127.0.0.1:8787/v1`, API Key `ftb-local`, Model ID `auto`.
 - Hermes Agent: em `hermes model`, escolha um endpoint personalizado compatível com OpenAI e informe o mesmo endereço e o modelo `auto` (o formato da configuração não foi verificado nesta máquina).
-- Outros: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` e use o modelo `auto`; ou `ftb run <comando>`. Exemplos: [examples/curl.sh](examples/curl.sh), [examples/openai_sdk.py](examples/openai_sdk.py).
+- Outros: `export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` e use o modelo `auto`; ou `ftb run <comando>`. Exemplos: examples/curl.sh, examples/openai_sdk.py.
 
-**Adicionar um agente**: acrescente uma entrada em `AGENTS` no arquivo [freetoken_bots/agents.py](freetoken_bots/agents.py); não é preciso mexer no roteador nem na lógica central.
+**Adicionar um agente**: acrescente uma entrada em `AGENTS` no arquivo freetoken_bots/agents.py; não é preciso mexer no roteador nem na lógica central.
 
 ## ftb delegate: modelos gratuitos do Zen para qualquer agente
 
@@ -280,7 +280,7 @@ Quando a varredura de uma plataforma falha, os modelos dela não são reportados
 
 ## Configuração
 
-`ftb init` gera `~/.freetoken-bots/config.json`; também dá para escrever só os itens que você quer mudar (eles são combinados com os valores padrão). Os valores padrão completos estão em [examples/config.example.json](examples/config.example.json).
+`ftb init` gera `~/.freetoken-bots/config.json`; também dá para escrever só os itens que você quer mudar (eles são combinados com os valores padrão). Os valores padrão completos estão em examples/config.example.json.
 
 | Chave | Padrão | Descrição |
 |---|---|---|

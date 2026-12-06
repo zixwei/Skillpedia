@@ -423,5 +423,5 @@ aws ec2 describe-vpn-connections \
 ## Related Skills
 
 - [zero-trust](../zero-trust/) - Modern access patterns
-- [ssl-tls-management](../ssl-tls-management/) - Certificate management
+- ssl-tls-management - Certificate management
 - [firewall-config](../firewall-config/) - Network access control

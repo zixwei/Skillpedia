@@ -104,7 +104,7 @@ Type classes (`print.css`): `.serif`, `.serif-fine`, `.grot`, `.grot-x` (compres
 `--band`), `.frame-none`; `.tablet` (a solid block of ink carrying the value in paper colour).
 
 A style adds its own parts without touching the kit. In a script the piece loads after `print.js`
-(`<script src="style.js"></script>`, a file in the piece's folder):
+(`<script></script>`, a file in the piece's folder):
 
 ```js
 Print.orn.seal = (o) => `<svg ...>`;                 // then <print-orn name="seal" size="60">

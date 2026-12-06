@@ -90,5 +90,5 @@ PREFS set oil-research --host <宿主> --text "<合并后的完整文字>"
 
 - [references/parallel-research.md](references/parallel-research.md)：`deep` 档并行调研时阅读，含正交切片原则、四条调度纪律、信源分级与子 Agent 提示词骨架。
 - [references/research-rubrics.md](references/research-rubrics.md)：锁定 4 类调研的必填决策维度、口径反事实核查清单与落盘 Markdown 报告骨架。
-- [scripts/preferences.py](scripts/preferences.py)：读写本机个人偏好文件，零第三方依赖。
-- [tests/test_preferences.py](tests/test_preferences.py)：偏好脚本回归测试，仅在修改脚本时运行。
+- scripts/preferences.py：读写本机个人偏好文件，零第三方依赖。
+- tests/test_preferences.py：偏好脚本回归测试，仅在修改脚本时运行。

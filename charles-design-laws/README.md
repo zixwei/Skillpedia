@@ -1,6 +1,5 @@
 # charles-design-laws
 
-![All 20 laws as before and after cards from my reel, each one a real screen fixed by one law](examples/laws.jpg)
 
 Makes the screens your agent builds easier to use: 20 design laws, as steps it follows whenever it designs or reviews
 a screen or a flow.
@@ -34,10 +33,10 @@ Nothing beyond your agent. To review a screen it didn't build, give it a screens
 
 ## Pairs with
 
-[charles-ux-animation](../../design/charles-ux-animation/) for how the screen moves and responds, and six more laws: Fitts's,
-Hick's, Miller's, Jakob's and Postel's laws and the Doherty threshold. [charles-unslop](../../design/charles-unslop/)
+charles-ux-animation for how the screen moves and responds, and six more laws: Fitts's,
+Hick's, Miller's, Jakob's and Postel's laws and the Doherty threshold. charles-unslop
 first if the screen looks AI-made, [charles-design-tips](../charles-design-tips/) for the type, colour and spacing
-fixes inside each part, and [charles-polish](../../design/charles-polish/) for the last pass on states and details.
+fixes inside each part, and charles-polish for the last pass on states and details.
 
 ## Credits
 

@@ -98,23 +98,23 @@ Paths resolve relative to `SKILL_DIR`. A mode selected while reading a reference
 
 | Condition | Required read | Return point |
 |---|---|---|
-| Before any engine command | Read [references/runtime.md](references/runtime.md) in full. | Stale-clone check, interpreter bootstrap, and trusted save/config resolution precede commands. |
-| Library search, feed, or queue intent | Read [references/library-queue.md](references/library-queue.md) in full. | Execute the selected offline fast path, then stop. |
-| First-run setup is required | Read [references/setup-wizard.md](references/setup-wizard.md) in full. | Evaluate all credential sources; complete the applicable host flow, then resume the original request route. |
-| Source repair requested or indicated by doctor | Read [references/setup-wizard.md](references/setup-wizard.md) in full. | Use the repair entry and applicable Manual Setup Guide subsection; preserve consent and host restrictions without restarting onboarding. |
-| Reddit session offer: first-run X answer, or the gate printed `REDDIT_OFFER` | Read [references/reddit-session.md](references/reddit-session.md) in full. | Ask once, then resume. |
-| Trending/discovery intent | Read [references/discovery.md](references/discovery.md) in full. | Run the complete host-judged protocol and relay its brief; skip ordinary topic planning, supplements, and synthesis. |
-| Ordinary topic research or source-health diagnosis | Read [references/research-runbook.md](references/research-runbook.md) in full. | Diagnose sources; stop after health-check-only guidance. For research, parse intent, run query quality/resolution/planning, execute the engine, and collect supplements. |
-| Before synthesizing ordinary or comparison research | Read [references/synthesis.md](references/synthesis.md) in full. | Synthesize grounded evidence (comparison bodies use the comparison template), then apply the root output laws and final checks. |
-| Explicit comparison intent | Read [references/comparison.md](references/comparison.md) in full. | Use comparison execution and its output exceptions before writing the comparison body. |
-| `--competitors` mode | Read [references/competitors.md](references/competitors.md) and [references/comparison.md](references/comparison.md) in full. | Use comparison execution and synthesis; preserve per-entity targeting. |
-| Hiring intent or an engine `## Hiring Signals`, `## Jobs Digest` or `## Patent Digest` block | Read [references/hiring-signals.md](references/hiring-signals.md) and [references/patent-signals.md](references/patent-signals.md) in full. | Apply the jobs lane and its scoped planning exception; in standard runs, apply each file's section rules. |
-| `--agent` mode or explicit machine-readable JSON | Read [references/agent-mode.md](references/agent-mode.md) in full. | Apply structured output without treating absent consent as permission. |
-| Recommendation intent | Read [references/recommendations.md](references/recommendations.md) in full. | Rank and render the recommended items before the footer/invitation. |
-| Identifiable product requires category peers | Read [references/category-peers.md](references/category-peers.md) in full. | Expand peers during Step 0.55 before planning. |
-| Grok Bot X lane | Read [references/grok-bot-x.md](references/grok-bot-x.md) in full. | Fetch and validate the X envelope before the research engine command. |
-| Follow-up on existing research | Read [references/followups.md](references/followups.md) in full. | Answer or re-render existing research; use the explicit cached drill/freshness/queue routes when requested. |
-| HTML/export intent | Read [references/save-html-brief.md](references/save-html-brief.md) in full. | Create the local artifact, then follow its access and explicit publishing choices. |
+| Before any engine command | Read references/runtime.md in full. | Stale-clone check, interpreter bootstrap, and trusted save/config resolution precede commands. |
+| Library search, feed, or queue intent | Read references/library-queue.md in full. | Execute the selected offline fast path, then stop. |
+| First-run setup is required | Read references/setup-wizard.md in full. | Evaluate all credential sources; complete the applicable host flow, then resume the original request route. |
+| Source repair requested or indicated by doctor | Read references/setup-wizard.md in full. | Use the repair entry and applicable Manual Setup Guide subsection; preserve consent and host restrictions without restarting onboarding. |
+| Reddit session offer: first-run X answer, or the gate printed `REDDIT_OFFER` | Read references/reddit-session.md in full. | Ask once, then resume. |
+| Trending/discovery intent | Read references/discovery.md in full. | Run the complete host-judged protocol and relay its brief; skip ordinary topic planning, supplements, and synthesis. |
+| Ordinary topic research or source-health diagnosis | Read references/research-runbook.md in full. | Diagnose sources; stop after health-check-only guidance. For research, parse intent, run query quality/resolution/planning, execute the engine, and collect supplements. |
+| Before synthesizing ordinary or comparison research | Read references/synthesis.md in full. | Synthesize grounded evidence (comparison bodies use the comparison template), then apply the root output laws and final checks. |
+| Explicit comparison intent | Read references/comparison.md in full. | Use comparison execution and its output exceptions before writing the comparison body. |
+| `--competitors` mode | Read [../openaeo/references/competitors.md](../openaeo/references/competitors.md) and references/comparison.md in full. | Use comparison execution and synthesis; preserve per-entity targeting. |
+| Hiring intent or an engine `## Hiring Signals`, `## Jobs Digest` or `## Patent Digest` block | Read references/hiring-signals.md and references/patent-signals.md in full. | Apply the jobs lane and its scoped planning exception; in standard runs, apply each file's section rules. |
+| `--agent` mode or explicit machine-readable JSON | Read references/agent-mode.md in full. | Apply structured output without treating absent consent as permission. |
+| Recommendation intent | Read references/recommendations.md in full. | Rank and render the recommended items before the footer/invitation. |
+| Identifiable product requires category peers | Read references/category-peers.md in full. | Expand peers during Step 0.55 before planning. |
+| Grok Bot X lane | Read references/grok-bot-x.md in full. | Fetch and validate the X envelope before the research engine command. |
+| Follow-up on existing research | Read references/followups.md in full. | Answer or re-render existing research; use the explicit cached drill/freshness/queue routes when requested. |
+| HTML/export intent | Read references/save-html-brief.md in full. | Create the local artifact, then follow its access and explicit publishing choices. |
 
 ## Dispatch before research
 

@@ -2,7 +2,7 @@
 
 商品陈列、价格层级与结账路径；图片占比与信任元素优先。
 
-整组对比图：[assets/sheets/ecommerce.jpg](../../assets/sheets/ecommerce.jpg)——本组 5 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
+整组对比图：assets/sheets/ecommerce.jpg——本组 5 条风格的封面拼图；部分封面内自带关键数值，可先看图再决定读哪条。
 
 先按下面的表筛出 1-2 条候选，再打开对应 `styles/slug.md` 读完整约束。列的含义：
 
@@ -32,7 +32,7 @@
 - 摘要：面向独立电商站的干净现代风格，以产品为核心，清晰的价格层级和流畅的购物转化路径。
 - English: A clean, modern aesthetic built for independent storefronts. Product-first layouts with clear pricing hierarchy and smooth conversion paths.
 - 关键词：电商、独立站、产品展示、购物车、DTC、Shopify
-- 素材：[规格](../styles/shopify-clean.md)｜[CSS 变量](../registry/shopify-clean.json)｜[封面](../../assets/covers/shopify-clean.svg)
+- 素材：[规格](../styles/shopify-clean.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/shopify-clean
 
 ## `luxury-retail` 奢品零售 / Luxury Retail
@@ -42,7 +42,7 @@
 - 摘要：高端零售与奢侈品牌风格，大面积留白搭配衬线字体，金色与大理石质感传递尊贵感。
 - English: Premium retail aesthetic with generous whitespace, serif typography, and gold-marble accents that communicate exclusivity and refinement.
 - 关键词：奢侈品、高端、品牌、零售、大留白、衬线
-- 素材：[规格](../styles/luxury-retail.md)｜[CSS 变量](../registry/luxury-retail.json)｜[封面](../../assets/covers/luxury-retail.svg)
+- 素材：[规格](../styles/luxury-retail.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/luxury-retail
 
 ## `fresh-market` 鲜活市集 / Fresh Market
@@ -52,7 +52,7 @@
 - 摘要：面向食品生鲜与有机品牌的电商风格，暖色调圆润卡片搭配自然纹理，传递新鲜与信任。
 - English: E-commerce style for food, grocery, and organic brands. Warm tones with rounded cards and natural textures convey freshness and trust.
 - 关键词：生鲜、食品、有机、电商、暖色、自然
-- 素材：[规格](../styles/fresh-market.md)｜[CSS 变量](../registry/fresh-market.json)｜[封面](../../assets/covers/fresh-market.svg)
+- 素材：[规格](../styles/fresh-market.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/fresh-market
 
 ## `luxe-lookbook` 奢华画册 / Luxe Lookbook
@@ -62,7 +62,7 @@
 - 摘要：时装屋数字旗舰的高级定制美学：瓷白底、墨黑字、一支哑光金；超大高对比 Didone 衬线做标题，通栏丝绸动态视频首屏，画册网格悬停揭图。留白即奢侈，克制即高级，数字如艺术品——像一家敢为一件大衣标价四千欧元的时装屋。
 - English: The couture aesthetic of a fashion maison's digital flagship: a porcelain ground, ink-noir type, one muted gold; oversized high-contrast Didone serif display, a full-bleed silk-motion film hero, and a lookbook grid with hover image reveals. Absence is the luxury, restraint is the polish, numerals become art -- a house that charges four thousand euros for a coat.
 - 关键词：奢华、时装、画册、高级定制、编辑排版、衬线、留白、瓷白、哑光金、极简奢侈、maison、lookbook
-- 素材：[规格](../styles/luxe-lookbook.md)｜[CSS 变量](../registry/luxe-lookbook.json)｜[封面](../../assets/covers/luxe-lookbook.svg)
+- 素材：[规格](../styles/luxe-lookbook.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/luxe-lookbook
 
 ## `tropical-paradise` 热带天堂 / Tropical Paradise
@@ -73,5 +73,5 @@
 - 摘要：热带度假风设计，棕榈叶、鲜艳花卉色彩、阳光沙滩的明快基调。适合旅游、度假村、生活方式和餐饮品牌。
 - English: Tropical resort-inspired design with palm leaves, vivid floral colors, and a bright sun-and-sand tone. Ideal for travel, resorts, lifestyle, and food-and-beverage brands.
 - 关键词：热带、天堂、棕榈、花卉、阳光、度假、明快
-- 素材：[规格](../styles/tropical-paradise.md)｜[CSS 变量](../registry/tropical-paradise.json)｜[封面](../../assets/covers/tropical-paradise.svg)
+- 素材：[规格](../styles/tropical-paradise.md)｜CSS 变量｜封面
 - 源页面：https://www.stylekit.top/zh/styles/tropical-paradise

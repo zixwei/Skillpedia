@@ -1,7 +1,7 @@
 # Cinematic mode (pure embed) — one engine, six DNAs
 
 > Cinematic mode compiles **[../../dna/](../../dna/README.md)** through
-> **[engine.html](engine.html)** (`make-composition.cjs`). The old per-template HTML
+> **engine.html** (`make-composition.cjs`). The old per-template HTML
 > shells are retired — `cinematic-cream` maps to `dna: "cream"` automatically; the other
 > archived templates (memory-wall / champion / portrait-header, in [\_archive/](_archive/))
 > remain as design references only.

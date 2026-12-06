@@ -7,7 +7,7 @@ description: "Research complementary plugins, skills, MCPs and resources for out
 
 Resolve `<plugin>` as the directory containing this plugin's `.codex-plugin/`. Run `python3 <plugin>/scripts/reel.py context` to find the configured project; pass `--project /absolute/checkout` **before** `context` when a project was supplied. Treat every `production/...`, `voice/...` and `runs/...` path as relative to that project. Shared references are linked below; load only this stage's instructions. Keep credentials and large working media out of the plugin cache.
 
-Read [curated resource reels](../../references/curated-resource-reels.md), [saved resources](../../references/saved-resources.md), [research contract](../../references/research-contract.md), and [asset playbook](../../references/asset-playbook.md). Use the Research section of [pipeline operations](../../references/pipeline-operations.md) for the existing collector commands.
+Read [curated resource reels](../references/curated-resource-reels.md), [saved resources](../references/saved-resources.md), [research contract](../references/research-contract.md), and [asset playbook](../references/asset-playbook.md). Use the Research section of [pipeline operations](../references/pipeline-operations.md) for the existing collector commands.
 
 Default to complementary resource stacks around one specific viewer outcome, using the five design resources reel as the structural reference. Research several useful plugins, skills, MCPs, instruction files or tools per reel, not one unrelated news item per reel. Prefer Eden MCP for the reference transcript/breakdown when available; preserve the actual read status and use an honest fallback when unavailable. Follow the user's explicit format if different.
 

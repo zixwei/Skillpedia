@@ -1,7 +1,7 @@
 # PHP Security Patching and Runtime Upgrades
 
 **Parent skill:** [linux-webstack](../SKILL.md)
-**Also load:** [linux-package-management](../../../01-provisioning-and-bootstrap/linux-package-management/SKILL.md)
+**Also load:** linux-package-management
 **Scope:** Debian/Ubuntu and RHEL-family PHP hosts; keep the installed serving branch patched, then stage and migrate applications to a newer minor branch.
 
 ## Operating rules

@@ -69,7 +69,7 @@ Run relevant parity/state checks, then interleave repeated baseline/candidate ru
 
 For a stronger diagnostic baseline, consider explicitly disabling quality-sensitive paths such as `STRATA_ROUTE_TAIL_SKIP=0` and `STRATA_PREFILL_CPU_SHARE=0`; record that this is a different baseline from upstream defaults. Controls such as `STRATA_IQ_MT_MIN=1`, `--prompt-cache 0`, `--adapt-swaps 0` and `--pcie-frac 0` can reduce sources of repeat-to-repeat variation, but do not prove bitwise equivalence across devices or different arithmetic paths.
 
-Use the [trial CSV contract](../../../references/trial-format.md) and [summarizer](../../../scripts/summarize_trials.py) only after the actual validator has assigned `quality_ok` and `valid`. Keep model, compiler and configuration metadata in the experiment manifest; do not turn a failed or truncated run into a winning throughput number.
+Use the trial CSV contract and summarizer only after the actual validator has assigned `quality_ok` and `valid`. Keep model, compiler and configuration metadata in the experiment manifest; do not turn a failed or truncated run into a winning throughput number.
 
 ## Recovery
 

@@ -141,24 +141,24 @@ metadata:
 
 | 脚本 | 用途 |
 | --- | --- |
-| [brand_ref.py](scripts/brand_ref.py) | 生成透明 Logo（深浅双版）与 `1280×720` 品牌参考卡 |
-| [extract_pptx.py](scripts/extract_pptx.py) | 拆解已有 `.pptx` 的文字、表格、演讲备注与去重嵌入图 |
-| [oiloil-image.mjs](scripts/oiloil-image.mjs) | 可选生图 CLI（Node 22+ 零依赖，支持 `--size`/`--ref`/`--background transparent`） |
-| [prepare_plate.py](scripts/prepare_plate.py) | 压缩 >2 MiB 参考图（`prepare-ref`）、提取无构图色卡（`style-swatch`）与拼总览图（`stitch`） |
-| [asset_sheet.py](scripts/asset_sheet.py) | 图生图素材：生成物件网格提示词（`prompt`）并切为透明 PNG（`slice`） |
-| [crop_asset.py](scripts/crop_asset.py) | 本地坐标裁切（仅限照片/截图/地图；返回 `bleed_edges`/`anchor_css`） |
+| brand_ref.py | 生成透明 Logo（深浅双版）与 `1280×720` 品牌参考卡 |
+| extract_pptx.py | 拆解已有 `.pptx` 的文字、表格、演讲备注与去重嵌入图 |
+| oiloil-image.mjs | 可选生图 CLI（Node 22+ 零依赖，支持 `--size`/`--ref`/`--background transparent`） |
+| prepare_plate.py | 压缩 >2 MiB 参考图（`prepare-ref`）、提取无构图色卡（`style-swatch`）与拼总览图（`stitch`） |
+| asset_sheet.py | 图生图素材：生成物件网格提示词（`prompt`）并切为透明 PNG（`slice`） |
+| crop_asset.py | 本地坐标裁切（仅限照片/截图/地图；返回 `bleed_edges`/`anchor_css`） |
 
 ### 还原、核验、导出与工作区连接
 
 | 脚本 | 用途 |
 | --- | --- |
-| [measure_slide_layout.py](scripts/measure_slide_layout.py) | 吸色、底图纹理判定与画布像素坐标骨架量测（16:9 / 3:4 / 9:16 / 1:1） |
-| [deck_shell.py](scripts/deck_shell.py) | 确定性组装无缝 HTML 舞台（16:9 / 3:4 / 9:16 / 1:1） |
-| [html_to_pptx.py](scripts/html_to_pptx.py) | HTML→原生 `.pptx` 编译器（0.5 pt/px，自动设尺寸与锁定 `<p:bg>`） |
-| [verify_deck.py](scripts/verify_deck.py) | `--skip-pptx` 快速 HTML 核验、`--slides` 增量核验与 HTML/PPTX 对比 |
-| [export_images.py](scripts/export_images.py) | 校验画幅与分辨率，导出 `dist/images/01..NN.png` 与 `dist/images.zip` |
-| [render_gradient.py](scripts/render_gradient.py) | 无色带平滑渐变底图生成（可选） |
-| [oiloil-connect.mjs](scripts/oiloil-connect.mjs) | 工作区文件夹连接器与本地 MCP stdio 服务（Node 22+ 零依赖） |
+| measure_slide_layout.py | 吸色、底图纹理判定与画布像素坐标骨架量测（16:9 / 3:4 / 9:16 / 1:1） |
+| deck_shell.py | 确定性组装无缝 HTML 舞台（16:9 / 3:4 / 9:16 / 1:1） |
+| html_to_pptx.py | HTML→原生 `.pptx` 编译器（0.5 pt/px，自动设尺寸与锁定 `<p:bg>`） |
+| verify_deck.py | `--skip-pptx` 快速 HTML 核验、`--slides` 增量核验与 HTML/PPTX 对比 |
+| export_images.py | 校验画幅与分辨率，导出 `dist/images/01..NN.png` 与 `dist/images.zip` |
+| render_gradient.py | 无色带平滑渐变底图生成（可选） |
+| oiloil-connect.mjs | 工作区文件夹连接器与本地 MCP stdio 服务（Node 22+ 零依赖） |
 
 ## 连接工作区（CLI 与 MCP stdio）
 

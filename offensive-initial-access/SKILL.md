@@ -260,11 +260,11 @@ For detailed information on EDR evasion techniques, including:
 - Persistence strategies
 - Event correlation evasion
 
-See the [EDR Evasion documentation](exploit/edr.md).
+See the EDR Evasion documentation.
 
 ### Windows Defender Bypass Techniques
 
-For detailed information on Windows Defender bypass techniques, including ASR bypasses and custom detection rules evasion, see the [EDR Evasion documentation](exploit/edr.md).
+For detailed information on Windows Defender bypass techniques, including ASR bypasses and custom detection rules evasion, see the EDR Evasion documentation.
 
 ## Hosting Payloads
 
@@ -328,7 +328,7 @@ For detailed information on Windows Defender bypass techniques, including ASR by
       - create a JavaScript `Blob` object holding raw file data
       - if operating on IE use `msSaveOrOpenBlob`
       - else, create a dynamic `<a style="display:none"></a>` HTML node
-      - invoke `URL.createObjectURL()` and set `<a href="...">`
+      - invoke `URL.createObjectURL()` and set `<a>`
       - set download name via `<a>.download`
       - programmatically click the anchor to trigger the download
     - use [detect-headless](https://github.com/infosimples/detect-headless) to identify sandboxes
@@ -756,7 +756,7 @@ For detailed information on shellcode loaders, techniques, and implementation, i
 - Methods to hide shellcode
 - Storage solutions (including Certificate Table approach)
 
-See the [Shellcode documentation](exploit/shellcode.md).
+See the Shellcode documentation.
 
 ### Formats
 
@@ -799,7 +799,7 @@ For detailed information on EDR evasion techniques, including:
 - Call stack obfuscation
 - DripLoader technique
 
-See the [EDR Evasion documentation](exploit/edr.md).
+See the EDR Evasion documentation.
 
 ## Emerging Initial-Access
 

@@ -4,7 +4,7 @@
 
 **一镜一镜重拍一段视频，只把演员换成你。** 一个 [Claude Code](https://claude.com/claude-code) Skill：构图、机位、动作、节奏、配乐都照原片，演员换成你本人、明确同意的成年人或 AI 虚构角色。目前在本地 MiniMax H3 + Codex（gpt-image）上跑通；换远程视频 API 同理，把首尾帧生成这一步换掉就行，仓库里暂未内置。
 
-▶ **演示**：[demo.mp4](examples/demo.mp4)（30 秒 · 1080p · 9 MB）· **推文**：[https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
+▶ **演示**：demo.mp4（30 秒 · 1080p · 9 MB）· **推文**：[https://x.com/MinLiBuilds/status/2118188301123514550](https://x.com/MinLiBuilds/status/2118188301123514550)
 
 ```
 原片 ─▶ 切镜头 ─▶ 选镜头、剪歌 ─▶ 取首尾帧 ─▶ 换脸 / 打码重画（图像模型）
@@ -52,7 +52,7 @@ python3 $S/doctor.py --h3                                                       
 
 全流程有 4 个检查点，每到一个就停下来给你看。成片后可以按镜头提意见（“这镜不要说话”“动作太快”），只重做那几个镜头。
 
-不用 Claude Code 也能手动跑，命令见 [SKILL.md](SKILL.md)，配置模板在 [examples/minimal/](examples/minimal/)。
+不用 Claude Code 也能手动跑，命令见 [SKILL.md](SKILL.md)，配置模板在 examples/minimal/。
 
 ## 目录结构
 | 路径 | 内容 |
@@ -71,4 +71,4 @@ python3 -m pytest tests
 ```
 
 ## 协议
-本 skill 的代码和文档用 [MIT](LICENSE)。第三方组件见 [NOTICE.md](NOTICE.md)。
+本 skill 的代码和文档用 MIT。第三方组件见 [NOTICE.md](NOTICE.md)。

@@ -11,7 +11,6 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#安装)
 
-![在 PowerPoint 编辑界面开始放映后，每一页幻灯片都变成原地运行的网页（真实录屏）](assets/demo.gif)
 
 <sub>这是真实的 PowerPoint 幻灯片放映录屏。画面中的演示文稿是非官方的设计致敬示例，与相关公司无关；全部 18 套在 [ppt-html-examples](https://github.com/Krocean/ppt-html-examples)。</sub>
 
@@ -29,7 +28,6 @@
 
 > **一个 `.pptm`，Windows 和 Mac 都能动。** 不管在 Windows 还是 Mac 上制作，每个 HTML 页都同时带有 Windows 运行部分（宏 + Edge）和 Mac / Microsoft 365 用的交互内容。在 Mac 上打开 `.pptm` 时会问一次是否启用宏，选哪个 HTML 页都能运行（不确定就选 **Disable Macros**）。点进 HTML 页之后，先按一次 **Esc** 再用方向键翻页。
 
-![在普通幻灯片上开始放映，幻灯片烧掉，火箭原地发射（真实录屏）](assets/spacex.gif)
 
 <sub>真实的 PowerPoint 放映录屏。非官方的设计致敬示例，与 SpaceX 无关。</sub>
 
@@ -51,11 +49,9 @@
 
 ## 里面有什么
 
-[![23 个示例页面：封面、目录、大数字、KPI、价格表、时间线、对比、投票等](assets/templates/gallery.png)](assets/templates/gallery.png)
 
 <sub>自带的 23 个示例页面（示例文字为韩文），点击看大图。每一页在放映中都能点、能动。</sub>
 
-[![同一个 KPI 页面套上 17 套主题](assets/kit/themes.png)](assets/kit/themes.png)
 
 <sub>同一页套上 17 套主题。说一句“主题换成 ink”就行。</sub>
 
@@ -119,7 +115,7 @@ git clone https://github.com/Krocean/PPHTML-BD.git "$env:USERPROFILE\.agents\ski
 
 ### 里面有宏，可以放心吗
 
-- 宏的源码以纯文本放在 [scripts/vba](scripts/vba)，每个文件里的代码都一样。
+- 宏的源码以纯文本放在 scripts/vba，每个文件里的代码都一样。
 - 不改注册表、安全设置和受信任位置，也不会替你解除收到文件上的锁定标记。
 - 不想启用宏也可以：Microsoft 365 PowerPoint 里 HTML 页以交互内容运行，一起生成的网页版 `.html` 用浏览器就能打开。
 - 发现安全问题请看 [SECURITY.md](SECURITY.md)。

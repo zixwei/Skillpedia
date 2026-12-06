@@ -8,7 +8,7 @@ fields outside the discussion are not listed.
 
 ## One shot through four documents: the storyboard traces back to the script, the look stays locked
 
-Origin: the [public sample `examples/creator-first/EP001`](../examples/creator-first/EP001/), written to the
+Origin: the public sample `examples/creator-first/EP001`, written to the
 current document format rules; it passes `creator_markdown_check.py`. The same shot,
 `SHOT-EP001-002`, is handled one layer at a time. The script only says what happens (translated):
 
@@ -227,8 +227,8 @@ In that v0.4.2 run, every episode candidate carried `source_ref` / `chapter_rang
 `creator_acceptance` set to `pending`; the current workflow writes a lightweight record with core fields such as
 `chapter_range` and `payoffs` and hands it to story development (`short-drama-develop`) for the creator to decide.
 Originals: [`triage.md`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/triage.md) ·
-[`adaptation-value.md`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/adaptation-value.md) ·
-[`episode-candidates.jsonl`](../evaluations/让你管账号/reference-run/项目开发/source-analysis/episode-candidates.jsonl)
+[`adaptation-value.md`](../skills/short-drama-novel-analyze/references/adaptation-value.md) ·
+`episode-candidates.jsonl`
 
 ## Source-setting checklist: every key novel fact names the episode and the shot that shows it
 
@@ -250,9 +250,9 @@ craft practice of establishing core premise bounds upfront rather than inventing
 > cannot be corrected — the moment he denies it, the granted ability fails for that performance. First in effect:
 > EP001 (first visible cost in EP007).
 
-Originals: [`creative-brief.md`](../evaluations/让你管账号/reference-run/项目开发/creative-brief.md) ·
-[`story-engine.md`](../evaluations/让你管账号/reference-run/项目开发/story-engine.md) ·
-[`episode-map.jsonl`](../evaluations/让你管账号/reference-run/项目开发/episode-map.jsonl)
+Originals: [`creative-brief.md`](../skills/short-drama-develop/assets/creative-brief.md) ·
+[`story-engine.md`](../skills/short-drama-develop/assets/story-engine.md) ·
+`episode-map.jsonl`
 
 ## Claims about models in the skills were checked against real generations first
 

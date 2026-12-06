@@ -43,16 +43,16 @@ od:
 ---
 # HTML PPT · 红琥珀警示
 
-A focused entry point into the [`html-ppt`](../html-ppt/SKILL.md) master skill that lands the user directly on the **`testing-safety-alert`** full-deck template.
+A focused entry point into the `html-ppt` master skill that lands the user directly on the **`testing-safety-alert`** full-deck template.
 
 ## When this card is picked
 
-The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `testing-safety-alert` (see the upstream [full-decks catalog](../html-ppt/references/full-decks.md) for screenshots and rationale).
+The Examples gallery wires "Use this prompt" to the example_prompt above. When you accept that prompt, this card is the right pick if the user wants exactly the visual identity of `testing-safety-alert` (see the upstream full-decks catalog for screenshots and rationale).
 
 ## How to author the deck
 
 1. **Read the master skill first.** All authoring rules live in
-   [`design-templates/html-ppt/SKILL.md`](../html-ppt/SKILL.md) — content/audience checklist,
+   `design-templates/html-ppt/SKILL.md` — content/audience checklist,
    token rules, layout reuse, presenter mode, the keyboard runtime, and the
    "never put presenter-only text on the slide" rule.
 2. **Start from the matching template folder:**
@@ -75,9 +75,9 @@ The Examples gallery wires "Use this prompt" to the example_prompt above. When y
      (`assets/fonts.css`, `assets/base.css`,
      `assets/animations/animations.css`, `assets/runtime.js`).
    - **Recipe B — inline:** read the same four files and replace each
-     `<link rel="stylesheet" href="../../../assets/...">` with a
+     `<link rel="stylesheet">` with a
      `<style>...</style>` containing the file's contents, and the
-     `<script src="../../../assets/runtime.js">` with a
+     `<script>` with a
      `<script>...</script>` containing `runtime.js`. Yields a single
      self-contained `index.html`.
    Either way, do not ship the upstream `../../../assets/...` URLs

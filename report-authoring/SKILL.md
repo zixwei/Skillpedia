@@ -19,7 +19,7 @@ Use this skill to convert reviewed assessment notes into a professional security
 
 ## Inputs
 
-Gather the canonical fields described in [the report data schema](../../templates/report-data.schema.json). Use [the example dataset](../../examples/report.example.json) only to understand the structure; it is fictional and must not be represented as a real assessment.
+Gather the canonical fields described in the report data schema. Use the example dataset only to understand the structure; it is fictional and must not be represented as a real assessment.
 
 Collect:
 
@@ -46,7 +46,7 @@ List the approved assets and exclusions precisely. State the assessment window a
 
 ### 4. Write each finding
 
-Use [the finding template](../../templates/finding-report.md). Every finding should include:
+Use [the finding template](../templates/finding-report.md). Every finding should include:
 
 - A unique, stable identifier and concise title.
 - Severity and confidence, with a justified scoring vector if CVSS is used.
@@ -67,7 +67,7 @@ Rank recommendations by demonstrated risk, exposure, exploitability, data sensit
 
 ### 6. Produce the canonical dataset
 
-Populate a JSON file following [report-data.schema.json](../../templates/report-data.schema.json). A minimal command-line export is:
+Populate a JSON file following report-data.schema.json. A minimal command-line export is:
 
 ```bash
 python scripts/report_builder.py \

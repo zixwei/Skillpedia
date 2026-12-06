@@ -3568,7 +3568,7 @@ zc 文件落点：硬编码密钥清单写入 `zc1/sensitive_report.json`、`zc2
 
 测试步骤：
 1. 在反编译产物搜索 `<web-view src=`，提取所有 H5 域名，对照小程序后台业务域名白名单确认是否一致。
-2. 搜索 `src="{{url}}"`、`src="{{param}}"`、`src="{{webUrl}}"` 等动态 src，识别 URL 来源：页面参数、全局 storage、服务端下发、分享 scene。
+2. 搜索 `src`、`src`、`src` 等动态 src，识别 URL 来源：页面参数、全局 storage、服务端下发、分享 scene。
 3. 搜索 `bindmessage`，识别 web-view 向小程序 postMessage 的处理逻辑，确认是否将 token、openid、phone 等敏感字段回传 H5。
 4. 检查 `onShareAppMessage`、`onShareTimeline`，识别分享 path 与 imageUrl 中是否携带 userId、orderId、fileId、token。
 5. 检查 `web-view` 页面是否使用 `wx.miniProgram.postMessage`、`wx.miniProgram.navigateTo`、`wx.miniProgram.switchTab` 实现 H5→小程序跳转。
@@ -4474,7 +4474,7 @@ zc 文件落点：H5 登录态绑定测试写入 `zc2/h5_session_binding.md`。
 ### 6.3 URL 参数注入 / 开放重定向 / XSS 到小程序 bridge
 
 测试步骤：
-1. web-view src 来自页面参数：`<web-view src="{{url}}">`。
+1. web-view src 来自页面参数：`<web-view>`。
 2. 构造分享链接 `?url=javascript:alert(1)` 或 `?url=https://evil.com`：
 
 ```javascript

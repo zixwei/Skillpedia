@@ -116,17 +116,17 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/scripts/isms_au
 
 ## Related Agents
 
-- [cs-compliance-officer](cs-compliance-officer.md) — Multi-framework orchestrator (routes here for ISO 27001 audit work)
-- [cs-soc2-auditor](cs-soc2-auditor.md) — SOC 2 Type II auditor (75% overlap with 27001)
-- [cs-aims-iso42001](cs-aims-iso42001.md) — ISO 42001 AIMS auditor (60% reuse from 27001)
-- [cs-dpo-gdpr](cs-dpo-gdpr.md) — GDPR DPO (Article 32 = 27001 Annex A overlap)
-- [cs-ciso-advisor](../../c-level-agents/agents/cs-ciso-advisor.md) — Executive cybersecurity strategy
+- [cs-compliance-officer](../../compliance-readiness/references/cs-compliance-officer.md) — Multi-framework orchestrator (routes here for ISO 27001 audit work)
+- [cs-soc2-auditor](../../soc2-audit-prep/references/cs-soc2-auditor.md) — SOC 2 Type II auditor (75% overlap with 27001)
+- [cs-aims-iso42001](../../aims-audit/references/cs-aims-iso42001.md) — ISO 42001 AIMS auditor (60% reuse from 27001)
+- [cs-dpo-gdpr](../../gdpr-audit-prep/references/cs-dpo-gdpr.md) — GDPR DPO (Article 32 = 27001 Annex A overlap)
+- cs-ciso-advisor — Executive cybersecurity strategy
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/SKILL.md)
-- Playbook: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/references/iso27001_audit_playbook.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/references/iso27001_audit_playbook.md)
-- Sibling command: [`/compliance-os:iso27001-audit-prep`](../skills/iso27001-audit-prep/SKILL.md)
+- Skill: ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/SKILL.md
+- Playbook: ${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/isms-audit-expert/references/iso27001_audit_playbook.md
+- Sibling command: `/compliance-os:iso27001-audit-prep`
 
 ---
 

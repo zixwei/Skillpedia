@@ -38,10 +38,10 @@ Use these verified pairings first before scanning the full catalog:
 ## Honesty, Provenance & Safety Rules
 
 - **Never fabricate verification.** Do not claim a font has full Ukrainian glyphs or a commercial license unless you actually inspected the license text and ran `scripts/check_glyphs.py` on the real font binary.
-- **Exclude Russian authorship, Cyrillicizations, rightsholders, and sources.** Check `exclusions[]` in [data/fonts.json](data/fonts.json) before recommending any font outside the catalog. Excluded families include ParaType/CSTM (`PT Sans`, `PT Serif`, `Roboto`, `Golos Text`), Cyreal / Alexei Vanyashin (`Montserrat`, `Nunito`, `Raleway`, `Lora`, `Playfair Display`, `Merriweather`, `Caveat`, `Amatic SC`, `Bad Script`, `Shantell Sans`), and other Russian authors/Cyrillicizers (`Manrope`, `JetBrains Mono`, `Fira Code`, `Martian Mono`, `Playpen Sans`, `Neucha`, `Marck Script`). Live websites can be audited with [Шрифторіз](https://shryftoriz.online/).
+- **Exclude Russian authorship, Cyrillicizations, rightsholders, and sources.** Check `exclusions[]` in data/fonts.json before recommending any font outside the catalog. Excluded families include ParaType/CSTM (`PT Sans`, `PT Serif`, `Roboto`, `Golos Text`), Cyreal / Alexei Vanyashin (`Montserrat`, `Nunito`, `Raleway`, `Lora`, `Playfair Display`, `Merriweather`, `Caveat`, `Amatic SC`, `Bad Script`, `Shantell Sans`), and other Russian authors/Cyrillicizers (`Manrope`, `JetBrains Mono`, `Fira Code`, `Martian Mono`, `Playpen Sans`, `Neucha`, `Marck Script`). Live websites can be audited with [Шрифторіз](https://shryftoriz.online/).
 - **Avoid lazy generic defaults.** Entries marked `avoid_as_generic_default: true` (`Inter`, `Open Sans`, `Arimo`, `Carlito`, `Tinos`, `Roboto Mono`, `Cousine`) are verified fallback workhorses, not creative first picks — prefer expressive Ukrainian or distinct international faces unless explicitly requested.
 - **Never use mirrors or aggregators.** Forbidden: VK, Archive.org, `ffont.ru`, `ofont.ru`, `dafontfree.io`, `befonts.com`, or random download portals. Also note that `getFrontend/ua-fonts-cdn` is a gallery preview mirror for 20 open-license Ukrainian fonts — for production self-hosting, always fetch from each font's canonical `sources[]`.
-- **Never set `verified_by_human: true`.** Only a human reviewer may set `verified_by_human: true` and `verified_date` in [data/fonts.json](data/fonts.json) after legal review.
+- **Never set `verified_by_human: true`.** Only a human reviewer may set `verified_by_human: true` and `verified_date` in data/fonts.json after legal review.
 - **If offline or blocked, state it plainly.** Ask the user to download the official archive and pass the local path to `scripts/check_glyphs.py`.
 
 ---
@@ -93,7 +93,7 @@ Ask **at most one** concise clarifying question if critical constraints (such as
 
 ### 3. Select Candidates from the Catalog
 
-Start from the **Quick-Pick Pairing Matrix** above or query [data/fonts.json](data/fonts.json) (`ukrainian_free`, `ukrainian_free_weights`, `global_non_russian`):
+Start from the **Quick-Pick Pairing Matrix** above or query data/fonts.json (`ukrainian_free`, `ukrainian_free_weights`, `global_non_russian`):
 
 - Filter to `status == "verified"` by default (skip the 10 `draft` Google Fonts with missing `Є І Ї Ґ`; only consider `Propysy` for school-notebook contexts while noting its missing capital `Ь`).
 - Skip `avoid_as_generic_default: true` unless explicitly requested.
@@ -102,7 +102,7 @@ Start from the **Quick-Pick Pairing Matrix** above or query [data/fonts.json](da
 
 ### 4. Fetch from Canonical Source Only
 
-Resolve font binaries strictly from `sources[]` in [data/fonts.json](data/fonts.json), in this priority order:
+Resolve font binaries strictly from `sources[]` in data/fonts.json, in this priority order:
 
 1. **`npm`** (`@fontsource/<pkg>`): install via `npm install @fontsource/<pkg>` and copy the WOFF2 files from `node_modules/@fontsource/<pkg>/files/`.
 2. **`github`** (pinned `repo`, `path`, and `ref`): fetch from the exact repository path:
@@ -115,7 +115,7 @@ Resolve font binaries strictly from `sources[]` in [data/fonts.json](data/fonts.
 
 Before integrating a font:
 - Open the actual `LICENSE`, `OFL.txt`, or EULA file from the **same canonical source** you fetched the font from.
-- Compare it against `license.spdx`, `license.commercial_use`, and `license.notes` in [data/fonts.json](data/fonts.json).
+- Compare it against `license.spdx`, `license.commercial_use`, and `license.notes` in data/fonts.json.
 - Respect special license rules:
   - **`CC-BY-ND-4.0` / `CC-BY-NC-ND-4.0`** (`Road UI`, `Road UA`, `Proba Nav2` [non-commercial only], `Kyiv*Type`, `NAMU`, `UAF Memory`, `DR Refunk FREE`): **do NOT modify or subset font files** — ship the original webfont binaries unchanged and include author attribution.
   - **`ukrainian_free_weights` / Demo cuts**: verify whether the free weight covers **Web (`@font-face`)** or Desktop-only (e.g., `Otoiwo Grotesk` Extra Light, `Epoch YP Demo`, `Vernyhora Demo`).
@@ -124,7 +124,7 @@ Before integrating a font:
 
 ### 6. Verify Glyphs on the Real Font File
 
-Run [scripts/check_glyphs.py](scripts/check_glyphs.py) on every font binary you plan to ship:
+Run scripts/check_glyphs.py on every font binary you plan to ship:
 
 ```bash
 python3 scripts/check_glyphs.py path/to/font.woff2
@@ -141,10 +141,10 @@ Required coverage:
 
 ### 7. Integrate with Proper Ukrainian Web Typography
 
-See [examples/ukrainian-typography.css](examples/ukrainian-typography.css). Always include:
+See examples/ukrainian-typography.css. Always include:
 1. **Self-hosted `@font-face` in WOFF2** with `font-display: swap;`.
 2. **`<html lang="uk">`** in document markup.
-3. **Fallback stack** from `fallback_stack` in [data/fonts.json](data/fonts.json).
+3. **Fallback stack** from `fallback_stack` in data/fonts.json.
 4. **Ukrainian typography in copy:** apostrophe `ʼ` (`U+02BC`, or `’` `U+2019` where verified binary lacks `U+02BC`), guillemets `«…»` (nested `„…“`), non-breaking spaces `&nbsp;` after single-letter prepositions (`у`, `в`, `і`, `й`, `з`, `о`, `я`) and before `—`, en-dash `–` for ranges (`2026–2027`).
 
 ### 8. Render Test

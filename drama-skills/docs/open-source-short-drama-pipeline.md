@@ -73,7 +73,7 @@ Then, in an agent, in an empty project folder (add your host's skill prefix when
 用 short-drama-write 写第 1 集：外卖员在高档餐厅被经理羞辱，亮出集团董事身份
 ```
 
-A complete public example of one episode, from script to prompts, is in [`examples/creator-first/EP001/`](../examples/creator-first/EP001/).
+A complete public example of one episode, from script to prompts, is in `examples/creator-first/EP001/`.
 
 ## Related
 

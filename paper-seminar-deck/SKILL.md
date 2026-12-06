@@ -22,12 +22,12 @@ Read the sibling references as needed:
 ## Workflow
 
 ### Step 1: Configure Deck Profile & Audit Paper Facts
-1. Load or initialize `deck_config.yaml` from [config/deck_config.example.yaml](config/deck_config.example.yaml) with the user's presenter name, affiliation, date, theme palette, optional school/lab logo, and template mode (`builtin` or `custom_pptx`). If the user supplied a custom `.pptx` template, inspect its slide/shape layout first:
+1. Load or initialize `deck_config.yaml` from config/deck_config.example.yaml with the user's presenter name, affiliation, date, theme palette, optional school/lab logo, and template mode (`builtin` or `custom_pptx`). If the user supplied a custom `.pptx` template, inspect its slide/shape layout first:
    ```bash
    python3 scripts/deck_engine.py --inspect-template <custom_template.pptx>
    ```
 2. Read the entire target paper (main text and appendix) plus any companion papers or user notes. Record numbered equations verbatim, datasets/backbones/metrics, hyperparameter selection criteria, ablations, and **fact-audit discrepancies** (main-text claims vs. appendix tables, undisclosed implementation details, citation mismatches). Verify acceptance tiers (e.g., Oral/Spotlight) and follow-up works before citing them.
-3. Crop figures, zoomed sub-panels (such as training diagrams), and full comparison tables at 300 DPI into `figs/` using [scripts/eq_assets.py](scripts/eq_assets.py). Crop complex numbered equations at **450 DPI** (transparent theme-tinted PNGs without trailing punctuation) and render derived stacked-fraction or counterfactual equations at **400 DPI** via `matplotlib` Computer Modern. Inspect crops and a stitched `_eq_preview.png` sheet through a read-only visual subagent to verify margins and extract normalized `[x0, y0, x1, y1]` callout coordinates.
+3. Crop figures, zoomed sub-panels (such as training diagrams), and full comparison tables at 300 DPI into `figs/` using scripts/eq_assets.py. Crop complex numbered equations at **450 DPI** (transparent theme-tinted PNGs without trailing punctuation) and render derived stacked-fraction or counterfactual equations at **400 DPI** via `matplotlib` Computer Modern. Inspect crops and a stitched `_eq_preview.png` sheet through a read-only visual subagent to verify margins and extract normalized `[x0, y0, x1, y1]` callout coordinates.
 - **Done when**: `deck_config.yaml` is populated, every figure/table/equation crop is verified clean, all paper claims and numbers are audited against the PDF, and predecessor lineage plus reverse experiment-to-story angles are documented.
 
 ### Step 2: Author Zero-Forward-Reference Slide Specification
@@ -40,7 +40,7 @@ Read the sibling references as needed:
 - **Done when**: Every math symbol and paper-specific acronym is defined at or before first appearance, every content slide title is a declarative takeaway (<= 44 Chinese chars), and zero meta-narrative or flagged clichés remain.
 
 ### Step 3: Build Reusable Generator, Lint & Render Locally
-1. Author a deterministic `build_deck.py` importing [scripts/deck_engine.py](scripts/deck_engine.py) and loading `deck_config.yaml`. Use shared `stage` functions for progressive callout groups so shared regions stay pixel-locked (`max_diff = 0`).
+1. Author a deterministic `build_deck.py` importing scripts/deck_engine.py and loading `deck_config.yaml`. Use shared `stage` functions for progressive callout groups so shared regions stay pixel-locked (`max_diff = 0`).
 2. Generate `.pptx`, run the automated linter + AI-flavor gate, and render `.pdf` + `1600×900` slide PNGs locally via LibreOffice + Poppler:
    ```bash
    python3 build_deck.py

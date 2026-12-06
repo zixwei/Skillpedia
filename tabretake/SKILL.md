@@ -106,7 +106,7 @@ Only a successful result describes the current run; failed runs may leave
 partial files. `schemaVersion` identifies the response format, not the CLI release.
 
 - `INVALID_CONFIG`: fix each `error.issues[].path` using the packaged
-  [JSON Schema](schemas/story.schema.json). The standalone `validate` command
+  JSON Schema. The standalone `validate` command
   returns an `errors` array for schema failures and an `error` object for file
   or JSON syntax failures. It does not verify selectors, login or media access.
 - `TARGET_NOT_FOUND`, `STEP_TIMEOUT`, `STEP_FAILED`: inspect `error.step.path`

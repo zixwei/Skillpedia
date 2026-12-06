@@ -2,7 +2,7 @@
 
 **原片**：soft.「Soft Landing 柔软着陆」 · 1920×1080 · 24 fps · 10 秒 · AI 评审终评 7.71 / 10
 
-**源码**：[demos/04-3d-render/](../demos/04-3d-render/)
+**源码**：demos/04-3d-render/
 
 ## 怎么用
 

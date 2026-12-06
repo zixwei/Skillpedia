@@ -167,7 +167,7 @@ Drop a finished `design.md` into the video project root and the theme is live.
 Writing a `design.md` from scratch takes some work, so I made one ahead of time and put it in this repo. It's called **Spec Mono**: pure black and white, the geometric, restrained, engineered look of SpaceX × Grok. It's done — use it as is.
 
 <!-- placeholder: drop the Spec Mono preview image at spec-mono/preview.png, then uncomment the line below -->
-<!-- ![Spec Mono preview](spec-mono/preview.png) -->
+<!--  -->
 
 Download to see complete design [视频组件库 v2 · 硅谷暗色科技风.pdf](https://github.com/user-attachments/files/27866436/v2.pdf)
 <img width="1020" height="1440" alt="视频组件库 v2 · 硅谷暗色科技风" src="https://github.com/user-attachments/assets/bef576da-73ba-4bad-a9c4-3c673e652eaa" />

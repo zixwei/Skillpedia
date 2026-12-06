@@ -34,7 +34,7 @@ older dependency stack; see the runtime reference for the verification boundary.
    LoadData infers column types and can otherwise turn `001` into `1`. Avoid surrounding
    whitespace in identifiers. TIFFs must be uint8 or uint16, single plane/series/resolution, and
    nonconstant. The helper rejects RGB, z-stacks, and float images rather than guessing channels.
-3. Use [assets/nuclei.cppipe](assets/nuclei.cppipe) as a starting pipeline: LoadData →
+3. Use assets/nuclei.cppipe as a starting pipeline: LoadData →
    IdentifyPrimaryObjects → intensity/size measurements → outline overlay → CSV export.
    The initial diameter range is 8–80 **pixels**, with global Otsu thresholding, no threshold
    smoothing, and border objects excluded. Calibrate this

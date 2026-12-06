@@ -158,7 +158,7 @@ opencode                           # /models：opencode/*-free（Zen 無料）�
 ftb run opencode -- run "このリポジトリを説明して"   # どのファイルも書き換えない方法（OPENCODE_CONFIG_CONTENT で注入）
 ```
 
-例：[examples/opencode.json](examples/opencode.json)。
+例：examples/opencode.json。
 
 ### Pi
 
@@ -168,7 +168,7 @@ ftb agent pi --apply               # ~/.pi/agent/models.json にマージ（自�
 pi --provider freetoken --model auto
 ```
 
-生成される provider は `api: "openai-completions"` を使い、すべてのモデルの `cost` は 0 です。例：[examples/pi-models.json](examples/pi-models.json)。
+生成される provider は `api: "openai-completions"` を使い、すべてのモデルの `cost` は 0 です。例：examples/pi-models.json。
 
 ### Codex CLI
 
@@ -209,9 +209,9 @@ ftb run aider      # = aider --model openai/auto --openai-api-base http://127.0.
 
 - Cline / Roo Code：設定 → API Provider で **OpenAI Compatible** を選び、Base URL `http://127.0.0.1:8787/v1`、API Key `ftb-local`、Model ID `auto`。
 - Hermes Agent：`hermes model` でカスタムの OpenAI 互換エンドポイントを選び、同じアドレスとモデル `auto` を入れます（設定の書式はこのマシンでは未検証です）。
-- そのほか：`export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` として、モデルに `auto` を指定します。または `ftb run <コマンド>`。例：[examples/curl.sh](examples/curl.sh)、[examples/openai_sdk.py](examples/openai_sdk.py)。
+- そのほか：`export OPENAI_BASE_URL=http://127.0.0.1:8787/v1 OPENAI_API_KEY=ftb-local` として、モデルに `auto` を指定します。または `ftb run <コマンド>`。例：examples/curl.sh、examples/openai_sdk.py。
 
-**Agent を追加するには**：[freetoken_bots/agents.py](freetoken_bots/agents.py) の `AGENTS` に 1 件足すだけです。ルーターにもコアのロジックにも手を入れる必要はありません。
+**Agent を追加するには**：freetoken_bots/agents.py の `AGENTS` に 1 件足すだけです。ルーターにもコアのロジックにも手を入れる必要はありません。
 
 ## ftb delegate：どの Agent からでも Zen の無料モデルを使う
 
@@ -280,7 +280,7 @@ ftb schedule --install launchd      # macOS
 
 ## 設定
 
-`ftb init` で `~/.freetoken-bots/config.json` を生成します。変えたい項目だけを書いても構いません（既定値とマージされます）。既定値の全体は [examples/config.example.json](examples/config.example.json) にあります。
+`ftb init` で `~/.freetoken-bots/config.json` を生成します。変えたい項目だけを書いても構いません（既定値とマージされます）。既定値の全体は examples/config.example.json にあります。
 
 | キー | 既定 | 説明 |
 |---|---|---|

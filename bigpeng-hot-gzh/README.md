@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="./SKILL.md"><img src="https://img.shields.io/badge/skill-bigpeng--hot--gzh-E23D2D?style=for-the-badge" alt="skill"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT"></a>
+  <img src="https://img.shields.io/badge/license-MIT-blue?style=for-the-badge" alt="MIT">
   <img src="https://img.shields.io/badge/for-WeChat%20公众号-07C160?style=for-the-badge" alt="WeChat">
 </p>
 
@@ -16,7 +16,7 @@
   <a href="#使用方法">用法</a> ·
   <a href="#安装">安装</a> ·
   <a href="#常见问题">FAQ</a> ·
-  <a href="examples/prompts.md">示例</a>
+  示例
 </p>
 
 ---
@@ -64,7 +64,7 @@
 
 对 Agent 说「用 bigpeng-hot-gzh」，再贴一段想法或草稿。它按不同公式出一组标题，并标一条首选。
 
-其他叫法见 [examples/prompts.md](examples/prompts.md)。
+其他叫法见 examples/prompts.md。
 
 ### 例子
 

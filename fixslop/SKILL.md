@@ -34,7 +34,7 @@ metadata:
   2. 不支持这个网站时用浏览器打开页面。能用用户已经登录的浏览器（比如 Claude in Chrome）就用它，从页面的 `<video>` 或网络请求里找视频地址，再用 `curl` / `ffmpeg` 下载。
   3. 平台要求登录、扫码或验证才给视频时，用用户已登录的浏览器可以；不要绕过登录、验证或付费墙。
   4. 还是拿不到：告诉用户卡在哪一步、平台返回了什么，再给最省事的取法：在 App 里保存到本地，或者从创作者后台导出原片。录屏也能用，但录制可能带来卡顿和音画偏移，报告里要标明。同时先做能做的，比如封面、标题和文案，并写明“正片没查”，不要把它写成对整条视频的结论。
-- **先判断视频类型**，按 [references/video-types.md](references/video-types.md) 从三个维度判断：内容（电商、剧情、口播数字人、舞蹈、MV、科普解说、动物、空镜，或混合）、画风（写实、3D 卡通、2D 卡通）、做法（多段拼接、动作迁移、换装、商品操作、图生视频、对口型、换物种、AI 配音）。按内容向用户要这个类型最需要的材料：电商要商品图（含面料细节）、模特图和标准搭配；剧情要剧本、角色设定图；也问有没有剪辑工程文件（剪映、CapCut）和发布平台。没有材料也照常进行，报告里写明没对照什么。
+- **先判断视频类型**，按 references/video-types.md 从三个维度判断：内容（电商、剧情、口播数字人、舞蹈、MV、科普解说、动物、空镜，或混合）、画风（写实、3D 卡通、2D 卡通）、做法（多段拼接、动作迁移、换装、商品操作、图生视频、对口型、换物种、AI 配音）。按内容向用户要这个类型最需要的材料：电商要商品图（含面料细节）、模特图和标准搭配；剧情要剧本、角色设定图；也问有没有剪辑工程文件（剪映、CapCut）和发布平台。没有材料也照常进行，报告里写明没对照什么。
 
 ## 流程
 
@@ -117,11 +117,11 @@ fixslop listen <video> -o <out> --scan <out>/scan.json --look <out>/look/look.js
 
 **先查接缝**：几乎所有 AI 视频都是多段生成拼起来的，接缝前后最容易换脸、换衣服、商品变样、扣件自己开合。按 video-types.md “做法”里“多段拼接”一行，在每个接缝和切点前后用 `compare` 并排比一次。
 
-**再查前置大类和核心大类**：按 [references/video-types.md](references/video-types.md) 用专门查法先查 K1 肢体与身体结构、K2 商品展示、K3 物理与常识、K4 声音与口型（视频里有相关内容就必查），再查这个类型的其他核心大类。
+**再查前置大类和核心大类**：按 references/video-types.md 用专门查法先查 K1 肢体与身体结构、K2 商品展示、K3 物理与常识、K4 声音与口型（视频里有相关内容就必查），再查这个类型的其他核心大类。
 
-然后按 [references/checklist.md](references/checklist.md) 的 7 类逐类通查，每一类有自己的检查方法。
+然后按 references/checklist.md 的 7 类逐类通查，每一类有自己的检查方法。
 
-**每个发现都要过 [references/video-types.md](references/video-types.md) 的四条门槛**才能算问题：正常观看看得出来、前提成立、不是正常剪辑或常规数值、新 Agent 复核过。每条问题都写 `gate` 记录，用 `fixslop gate problems.json` 检查，`--apply` 把没过的移进 `suspicions`（保留 id、说明和 `planned_severity`）；没过的只能写进 `suspicions` 或 `notes`。宁可少报，不要把正常的东西报成问题。
+**每个发现都要过 references/video-types.md 的四条门槛**才能算问题：正常观看看得出来、前提成立、不是正常剪辑或常规数值、新 Agent 复核过。每条问题都写 `gate` 记录，用 `fixslop gate problems.json` 检查，`--apply` 把没过的移进 `suspicions`（保留 id、说明和 `planned_severity`）；没过的只能写进 `suspicions` 或 `notes`。宁可少报，不要把正常的东西报成问题。
 
 **子 Agent 开不出来时**（比如提示同时运行的子 Agent 已满）：不要放弃复核。先做别的不需要子 Agent 的检查，等已开的子 Agent 结束后再开；需要好几个时一个一个开。等过之后仍然开不出来，问题照常写，`gate.review` 写 `"unavailable"`，`gate --apply` 会把它移进 `suspicions` 并保留原定级别；报告里这类怀疑按原定级别排在最前，回复用户时要明说“这几条致命 / 严重的发现还没复核”，不能让它们沉到底下。
 
@@ -135,18 +135,18 @@ fixslop listen <video> -o <out> --scan <out>/scan.json --look <out>/look/look.js
 6. **E 剪辑与包装**：看总览页的镜头顺序、时长和花字；逐页看 `cuts_*.jpg`。
 7. **R 参照不符**：对照用户给的剧本、商品图（没给就跳过）。
 
-找到问题后，用 `frames` 放大到具体帧号，确定起止帧和画面区域。每个问题写进 `<out>/problems.json`，格式见 [references/formats.md](references/formats.md)。
+找到问题后，用 `frames` 放大到具体帧号，确定起止帧和画面区域。每个问题写进 `<out>/problems.json`，格式见 references/formats.md。
 
 **已知盲区：** 画面边缘、被遮挡、只占画面几个百分点的小手和小脸，在高清帧里也容易漏看（真实测试中 8 处漏了 2 处）。报告里要写明这一点；用户在意时，对重点镜头用 `frames --step 6` 逐段放大再查一遍。
 
-同时记下所有**要保护的东西**：花字、字幕、平台 AI 标识、用户 logo 的位置，台词停顿和音乐节拍。见 [references/protect-verify.md](references/protect-verify.md)。
+同时记下所有**要保护的东西**：花字、字幕、平台 AI 标识、用户 logo 的位置，台词停顿和音乐节拍。见 references/protect-verify.md。
 
 ### 3. 报告和菜单
 
-报告是本地文件：写好 `problems.json` 后运行 `fixslop report <out>/problems.json`，生成 `<out>/report.html` 和内容相同的 `<out>/report.md`（字段和对话回复的格式见 [references/formats.md](references/formats.md) 的“给用户的报告”）。不要发布到网上，除非用户要求。
+报告是本地文件：写好 `problems.json` 后运行 `fixslop report <out>/problems.json`，生成 `<out>/report.html` 和内容相同的 `<out>/report.md`（字段和对话回复的格式见 references/formats.md 的“给用户的报告”）。不要发布到网上，除非用户要求。
 
-1. **定级和编号**：每个问题按 [references/video-types.md](references/video-types.md) 归入大类（K1–K9）并定严重程度，然后按严重程度排序（同一级里先按这个类型表里大类的列出顺序，再按大类编号，最后按显眼程度），再编号 P001、P002……之后的菜单、修复和交付都用这个编号。
-2. **菜单**：为每个问题从 [references/repairs.md](references/repairs.md) 生成：按规则过滤掉不适用的方案，列 2–4 个，每个写明预计效果、花费（免费，或付费重画几秒、约占整条重抽的百分之几，写 `regen_s`）、时长变化、副作用。项目里不写具体价格：每个人买的服务价格不同。
+1. **定级和编号**：每个问题按 references/video-types.md 归入大类（K1–K9）并定严重程度，然后按严重程度排序（同一级里先按这个类型表里大类的列出顺序，再按大类编号，最后按显眼程度），再编号 P001、P002……之后的菜单、修复和交付都用这个编号。
+2. **菜单**：为每个问题从 references/repairs.md 生成：按规则过滤掉不适用的方案，列 2–4 个，每个写明预计效果、花费（免费，或付费重画几秒、约占整条重抽的百分之几，写 `regen_s`）、时长变化、副作用。项目里不写具体价格：每个人买的服务价格不同。
    - **默认推荐效果最好的方案**，不是最便宜的。免费方案只有在能完全解决、又不带来新瑕疵时才推荐。付费方案写清楚要重画几秒，由用户决定。
    - 需要生成图片或视频的方案（L4、L5）要用用户自己的工具和接口。菜单里写明这一点，并问用户用什么：自己的 AI 视频或图片工具（`fixslop regen` 出片段和 `job.json`，生成后 `--import`），还是配好的 adapter。用户没有，就只推荐免费方案，把付费方案标成“需要你自己的生成工具”。
    - 推荐力度跟着严重程度走：致命和严重的问题，推荐效果最好的方案；一般问题，只推荐能完全修好的免费方案，否则推荐不修；轻微问题默认不修，只列出来。
@@ -171,7 +171,7 @@ fixslop listen <video> -o <out> --scan <out>/scan.json --look <out>/look/look.js
 
 ### 6. 交付
 
-先写 `accept.json`（每个修好的问题用了哪个方案、花费、盲评选了哪个字母和评语，格式见 [references/formats.md](references/formats.md)），再跑 `fixslop accept <out>/accept.json` 生成验收报告 `acceptance.html` 和 `acceptance.md`：修复前后对比、`verify` 的每项结果、盲评结论。它从 `verify` 的输出和盲评答案文件取结果。只有两种情况标“不能交付”并返回 1：`verify` 在这版母版上没通过，或盲评选了原片。还没跑 `verify`、重新 render 后没再跑 `verify`、缺盲评记录，都只标“可以交付（有提醒）”并写明该补跑什么；把提醒原样告诉用户，能补的先补上。然后按 [references/formats.md](references/formats.md) “对话里的回复”的格式告诉用户：每个编号用了什么方案、结果如何、盲评结论和花费；时长变化；校验结果（保留帧一致数、保护区域、音频）；没修的问题和剩余风险。交付文件是 `edits.json` 里的 `delivery`（mp4）；无损母版 `.mkv` 留作存档。
+先写 `accept.json`（每个修好的问题用了哪个方案、花费、盲评选了哪个字母和评语，格式见 references/formats.md），再跑 `fixslop accept <out>/accept.json` 生成验收报告 `acceptance.html` 和 `acceptance.md`：修复前后对比、`verify` 的每项结果、盲评结论。它从 `verify` 的输出和盲评答案文件取结果。只有两种情况标“不能交付”并返回 1：`verify` 在这版母版上没通过，或盲评选了原片。还没跑 `verify`、重新 render 后没再跑 `verify`、缺盲评记录，都只标“可以交付（有提醒）”并写明该补跑什么；把提醒原样告诉用户，能补的先补上。然后按 references/formats.md “对话里的回复”的格式告诉用户：每个编号用了什么方案、结果如何、盲评结论和花费；时长变化；校验结果（保留帧一致数、保护区域、音频）；没修的问题和剩余风险。交付文件是 `edits.json` 里的 `delivery`（mp4）；无损母版 `.mkv` 留作存档。
 
 ## 规则
 
@@ -182,13 +182,13 @@ fixslop listen <video> -o <out> --scan <out>/scan.json --look <out>/look/look.js
 - **你的视觉判断是第一轮检查。** 报告里说清楚哪些是你看出来的，重要的请用户自己确认。
 - **干净的报告不等于干净的视频。** 说明检查了哪些类别、哪些没查（比如没有剧本就没查 R 类）。
 - **不做：** 去除平台 AI 标识或他人水印、规避平台检测、用真实人物的脸换脸、处理用户无权编辑的视频。
-- **许可证：** 接入第三方模型前看 [references/repairs.md](references/repairs.md) 的许可证表；不能商用的只能由用户自己安装使用。
+- **许可证：** 接入第三方模型前看 references/repairs.md 的许可证表；不能商用的只能由用户自己安装使用。
 - 可变帧率的视频先转成固定帧率。
 
 ## 参考
 
-- [references/video-types.md](references/video-types.md)：按视频类型定检查重点、致命项和查法，以及严重程度怎么定级。准备和定位时先读。
-- [references/checklist.md](references/checklist.md)：8 类问题清单，每项怎么看出来、默认修法。定位时读。
-- [references/repairs.md](references/repairs.md)：修复工具箱、菜单规则、ffmpeg 配方、许可证。出菜单和修复时读。
-- [references/protect-verify.md](references/protect-verify.md)：花字、字幕、音乐、台词的保护和复检。修复前读。
-- [references/formats.md](references/formats.md)：`problems.json`、`edits.json` 格式。写文件时读。
+- references/video-types.md：按视频类型定检查重点、致命项和查法，以及严重程度怎么定级。准备和定位时先读。
+- references/checklist.md：8 类问题清单，每项怎么看出来、默认修法。定位时读。
+- references/repairs.md：修复工具箱、菜单规则、ffmpeg 配方、许可证。出菜单和修复时读。
+- references/protect-verify.md：花字、字幕、音乐、台词的保护和复检。修复前读。
+- references/formats.md：`problems.json`、`edits.json` 格式。写文件时读。

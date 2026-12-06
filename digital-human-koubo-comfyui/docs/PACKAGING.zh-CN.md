@@ -4,7 +4,7 @@
 
 ## 五种剪辑风格
 
-<p align="center"><img src="images/five-styles.jpg" width="820" alt="五种剪辑风格"></p>
+<p align="center"></p>
 
 | 风格 | 比例 | 时长 | 适合 | 模板 |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@
 
 风格 B 有三档花字强度：**克制 / 标准 / 热闹**。
 
-<p align="center"><img src="images/huazi-presets.jpg" width="820" alt="三档花字强度"></p>
+<p align="center"></p>
 
 风格 A 只学解说频道的**结构和剪辑语法**，不用真实创作者的脸、声音、布景和原话。
 
@@ -24,7 +24,7 @@
 
 逐帧拆了 25 支视频（镜头切分、开场逐拍、屏幕文字、声音），完整报告在 [`references/research/`](../skills/digital-human-koubo/references/research/)。
 
-<p align="center"><img src="images/creator-pacing.jpg" width="720" alt="25 支头部博主视频每分钟切数"></p>
+<p align="center"></p>
 
 **从研究里提炼的规则**（[`packaging-playbook.md`](../skills/digital-human-koubo/references/packaging-playbook.md)）：
 - 切数可以低，刺激不能断：前 30 秒每 3–5 秒要有一个新东西出现。
@@ -33,11 +33,11 @@
 - 单机位数字人最便宜的节奏来源：按句子边界跳切推近（1.0× / 1.18× / 1.32×）。
 
 <div align="center">
-<a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4"><img src="gifs/packaging-gallery.gif" width="560"></a><br>
+<br>
 <b>包装组件图鉴</b> · 48 个组件 · 2 分 40 秒 · <a href="https://github.com/andyhuo520/digital-human-koubo/releases/download/v1.0.0/packaging-gallery.mp4">▶ 播放</a>
 </div>
 
-<p align="center"><img src="images/packaging-gallery.jpg" width="820" alt="包装组件图鉴"></p>
+<p align="center"></p>
 
 | 分组 | 组件 |
 |---|---|
@@ -60,11 +60,11 @@
 
 ## 景深字：文字在人身后
 
-<p align="center"><img src="images/text-behind-layers.jpg" width="760" alt="原视频 → 人像遮罩 → 原视频 + 大字 + 人像"></p>
+<p align="center"></p>
 
 ```bash
 python3 scripts/cutout_video.py public/main.mp4 public/main_cut_s4.webm --from 17.2 --to 22.4   # 只抠用到的那几秒
 ```
 Linux / Windows 上遮罩来自 ComfyUI 里的 BiRefNet，macOS 上来自 Apple Vision。适合**中景、头顶留白**的画面。自拍特写里人占了约 89% 的画面，字会被挡住，脚本在超过 60% 时会提醒。把这类段落标成 `"shot": "depth"`，生成时就会出中景。
 
-<p align="center"><img src="images/closeup-vs-medium.jpg" width="560" alt="特写 89% 挡字，中景 57% 露字"></p>
+<p align="center"></p>
