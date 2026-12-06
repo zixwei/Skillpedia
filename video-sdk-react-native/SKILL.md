@@ -48,8 +48,8 @@ Use this skill for React Native apps that need fully custom video session experi
 ## Related Skills
 
 - [zoom-video-sdk](../video-sdk/SKILL.md)
-- [zoom-oauth](../../oauth/SKILL.md)
-- [zoom-general](../../general/SKILL.md)
+- [zoom-oauth](../oauth/SKILL.md)
+- [zoom-general](../general/SKILL.md)
 
 ## Documentation Index
 

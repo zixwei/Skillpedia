@@ -49,8 +49,8 @@ Use this skill for Flutter apps that build custom real-time video session experi
 ## Related Skills
 
 - [zoom-video-sdk](../video-sdk/SKILL.md)
-- [zoom-oauth](../../oauth/SKILL.md)
-- [zoom-general](../../general/SKILL.md)
+- [zoom-oauth](../oauth/SKILL.md)
+- [zoom-general](../general/SKILL.md)
 
 
 ## Merged from video-sdk/flutter/SKILL.md
