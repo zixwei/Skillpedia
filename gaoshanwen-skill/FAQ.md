@@ -281,7 +281,7 @@
 
 ## 找不到答案？
 
-- **Bug 报告**: [bug_report.md](../motion-skill/.github/ISSUE_TEMPLATE/bug_report.md)
+- **Bug 报告**: [bug_report.md](.github/ISSUE_TEMPLATE/bug_report.md)
 - **风格问题**: [style_issue.md](.github/ISSUE_TEMPLATE/style_issue.md)
 - **新示例提议**: [add_example.md](.github/ISSUE_TEMPLATE/add_example.md)
 - **一般问题**: [question.md](.github/ISSUE_TEMPLATE/question.md)

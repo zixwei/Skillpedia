@@ -13,20 +13,20 @@ Use this collection to prepare a dedicated engine, compare architectures or desi
 | Question | Route |
 |---|---|
 | Prepare a new model/hardware pair: discovery, reference selection, full weights and feasibility | [Model-aware preparation](references/model-aware-preparation.md) |
-| MiniMax-H3 native execution, component lifetimes and Apple Silicon feasibility | , including its source inventory and comparisons |
+| MiniMax-H3 native execution, component lifetimes and Apple Silicon feasibility | [h3.c residency audit](../audit-h3-runtime-residency/SKILL.md), including its source inventory and comparisons |
 | Compare graph, cache, lifetime, stop and completion contracts across source slices | [Cross-repository mechanisms](references/cross-repository-mechanisms.md) and [source scope](references/repository-source-scope.md) |
-| Strata heterogeneous MoE, CPU/GPU expert placement, memory and speculative execution |  |
-| vLLM token scheduling, KV/prefix reuse, execution/parallelism or model integration |  |
-| SGLang scheduling, Radix/HiCache, prefill/decode, parallel runtime or extensions |  |
-| SGLang-Omni pipelines, stage/scheduler ownership, streaming and transport |  |
-| vLLM-Omni model/deploy separation, AR/diffusion execution, stage transport and heterogeneous outputs |  |
+| Strata heterogeneous MoE, CPU/GPU expert placement, memory and speculative execution | [strata](../strata/SKILL.md) |
+| vLLM token scheduling, KV/prefix reuse, execution/parallelism or model integration | [vllm](../vllm/SKILL.md) |
+| SGLang scheduling, Radix/HiCache, prefill/decode, parallel runtime or extensions | [sglang](../inference-serving-sglang/SKILL.md) |
+| SGLang-Omni pipelines, stage/scheduler ownership, streaming and transport | [sglang-omni](../sglang-omni/SKILL.md) |
+| vLLM-Omni model/deploy separation, AR/diffusion execution, stage transport and heterogeneous outputs | [vllm-omni](../vllm-omni/SKILL.md) |
 
 ## Comparison procedure
 
 1. Fix the model/checkpoint/tokenizer, tasks/modalities, component graph, target hardware/memory, software and quality contract. Ask only for missing facts that alter a decision; otherwise state reversible assumptions. Do not infer architecture from a family name.
 2. Use ordinary `inferrsi find "QUESTION"` separately for each decision about the model,
    framework, task, modality or mechanism. For MiniMax-H3, follow the hit for the
-    to its
+   [h3.c audit](../audit-h3-runtime-residency/SKILL.md) to its
    model profile.
    For an unfamiliar model, derive the questions from its pinned model card and checkpoint.
    Open relevant hits at their returned revisions. Merge repeated owners at the same revision,
