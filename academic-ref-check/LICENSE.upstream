@@ -1,0 +1,120 @@
+meta-analysis-skill — Licensing
+===============================
+
+Copyright © 2026 Bo (O0000-code)
+
+This repository is DUAL-LICENSED, partitioned by file type: executable code
+is under the PolyForm Noncommercial License 1.0.0, and documentation /
+methodology content is under Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International (CC BY-NC-SA 4.0).
+
+This is a SOURCE-AVAILABLE project, NOT OSI-approved open source. The code
+license (PolyForm Noncommercial 1.0.0) is not on the OSI-approved list: it
+permits noncommercial use, modification, and redistribution, but prohibits
+commercial use. "Open" here means the source is public and forkable for
+noncommercial purposes — it does not mean unrestricted commercial reuse.
+
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-SA-4.0
+
+The SPDX expression above declares that the repository as a whole contains
+material under both licenses; it is NOT a statement that both licenses apply
+to every file. The authoritative rule is the file-type partition in sections
+1 and 2 below. When SPDX/REUSE tooling scans this repo, both identifiers
+resolve to the full texts under LICENSES/.
+
+-----------------------------------------------------------------------------
+1. Code — PolyForm Noncommercial License 1.0.0
+-----------------------------------------------------------------------------
+
+Covers all executable code and machine-consumed logic, including:
+
+  • skills/*/scripts/**            (Python, R, Node/JavaScript, shell)
+  • **/*.py   **/*.R   **/*.r   **/*.mjs   **/*.js   **/*.sh
+  • install.sh, setup.sh, doctor.py, and any CI / tooling scripts
+  • package.json / package-lock.json build manifests
+
+  Full text:       LICENSES/PolyForm-Noncommercial-1.0.0.txt
+  SPDX identifier: PolyForm-Noncommercial-1.0.0
+  Canonical URL:   https://polyformproject.org/licenses/noncommercial/1.0.0
+
+  Required Notice: Copyright © 2026 Bo (O0000-code) —
+  https://github.com/O0000-code/meta-analysis-skill
+
+  (The "Required Notice" line above is the plain-text notice the PolyForm
+  license asks you to carry forward when you redistribute the code.)
+
+-----------------------------------------------------------------------------
+2. Documentation & methodology content — CC BY-NC-SA 4.0
+-----------------------------------------------------------------------------
+
+Covers all prose, methodology, and machine-readable knowledge that is not
+executable code, including:
+
+  • **/*.md    (README, SKILL.md, CHANGELOG, CONTRIBUTING, THIRD_PARTY, …)
+  • skills/*/SKILL.md
+  • skills/*/references/**          (the 20+ SSOT methodology documents)
+  • decision-card templates and content-bearing YAML / JSON schemas
+  • assets/**                       (documentation figures authored here)
+
+  Full text:       LICENSES/CC-BY-NC-SA-4.0.txt
+  SPDX identifier: CC-BY-NC-SA-4.0
+  Canonical URL:   https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+-----------------------------------------------------------------------------
+3. Third-party material — governed by its own upstream licenses
+-----------------------------------------------------------------------------
+
+Neither license above applies to third-party material. Bundled runtime assets
+(React, Geist / Noto Sans SC fonts, …), installed dependencies (metafor,
+python-docx, playwright, …), and reproduced standardized instruments (RoB 2,
+PRISMA, AMSTAR 2, GRADE, …) each carry THEIR OWN license. See THIRD_PARTY.md
+for full attribution and per-instrument terms.
+
+In particular: the RoB 2 signaling questions reproduced verbatim in
+skills/review-methodology-foundations/references/SSOT-ROB-TOOL-MAPPING.md are
+© the RoB 2 authors and licensed CC BY-NC-ND 4.0 (official source:
+https://www.riskofbias.info/). They are reproduced verbatim for
+implementation fidelity under standard scholarly practice — see THIRD_PARTY.md
+§2.1.
+
+-----------------------------------------------------------------------------
+4. Shared intent of both licenses
+-----------------------------------------------------------------------------
+
+Both PolyForm Noncommercial 1.0.0 (code) and CC BY-NC-SA 4.0 (documentation):
+
+  • permit noncommercial use, study, and redistribution;
+  • permit modification and derivative works — fork-and-improve is allowed;
+  • prohibit commercial use;
+  • require attribution.
+
+CC BY-NC-SA additionally requires that derivatives of the documentation be
+shared under the same license (ShareAlike). Commercial licensing is available
+by separate agreement — contact the copyright holder.
+
+-----------------------------------------------------------------------------
+5. License history (forward-only switch)
+-----------------------------------------------------------------------------
+
+Earlier tagged releases of this repository were published under the MIT
+License. Recipients of those versions keep every right MIT already granted
+them for those versions — this switch is FORWARD-ONLY and applies to this and
+later versions. (MIT is irrevocable for versions already distributed under
+it; nothing here attempts to revoke it.)
+
+An earlier internal draft of the bundled skills carried a "CC BY-NC-ND 4.0 +
+Additional Restriction (redistribution only via the original author's
+channel)" notice. That notice is SUPERSEDED and removed. It was a
+non-standard custom license wearing the Creative Commons name (contrary to
+CC's naming and "no additional restrictions" policy, and therefore
+misleading), and its NoDerivatives term conflicted with the fork-and-improve
+goal of publishing this work. PolyForm Noncommercial already prohibits
+commercial use, so no extra anti-resale restriction is needed; CC BY-NC-SA
+replaces BY-NC-ND so that derivative documentation is explicitly permitted.
+
+-----------------------------------------------------------------------------
+
+Rule of thumb when a file's type is ambiguous: if a machine executes it, it
+is code (PolyForm NC); if a human or model reads it as knowledge, it is
+documentation (CC BY-NC-SA). In all cases the full texts under LICENSES/
+control over this summary.
