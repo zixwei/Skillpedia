@@ -11,7 +11,7 @@ fraction; Google Search ignores it (see `seo-geo`,
 
 Structure, in order: optional BOM; an **H1 with the site or project name**
 (the only required part); an optional `>` blockquote summary; optional prose;
-H2 sections that each hold a list of `[name](url)` links with optional
+H2 sections that each hold a list of `[name](#)` links with optional
 `: notes`. An `## Optional` section marks links an agent may skip. The file
 may live at `/llms.txt` or on a subpath.
 

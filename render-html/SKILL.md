@@ -254,7 +254,7 @@ Verdict rules:
 **Markdown subset** (chosen to match what ARIS workflows actually emit):
 
 - Headings `#`/`##`/`###`/`####` with auto-generated IDs for TOC
-- Paragraphs, bold `**x**`, italic `*x*` / `_x_`, inline code `` `x` ``, strikethrough `~~x~~`, links `[t](url)`, images `![a](url)`
+- Paragraphs, bold `**x**`, italic `*x*` / `_x_`, inline code `` `x` ``, strikethrough `~~x~~`, links `[t](#)`, images `![a](#)`
 - Unordered/ordered lists with 2-space nested indentation
 - Code blocks with optional language (` ```python `) — gets `<pre><code class="language-python">` for highlight.js
 - ASCII-art code blocks (heuristic: many box-drawing chars) → `<pre class="diagram">` with a distinct cream-yellow background

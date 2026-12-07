@@ -56,7 +56,7 @@ can fail the Accessibility category and still pass this audit.
 ### ARD catalog discovery order (gatherer `agentic/ard.js`)
 
 1. robots.txt `Agentmap: <url>` (first match, case-insensitive)
-2. `<link rel="ai-catalog" href="...">` in the DOM
+2. `<link rel="ai-catalog" href="#">` in the DOM
 3. HTTP `Link: <...>; rel="ai-catalog"` on the main document
 4. `/.well-known/ai-catalog.json`
 

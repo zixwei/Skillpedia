@@ -138,7 +138,7 @@ See [workflow.md](references/workflow.md#step-5-generate-images).
 
 ### Step 6: Finalize
 
-Insert `![description]({relative-path}/NN-{type}-{slug}.png)` after the corresponding paragraph (path relative to the article file, per Output Directory), then print the completion summary ([workflow.md](references/workflow.md#step-6-finalize)).
+Insert `![description](#)` after the corresponding paragraph (path relative to the article file, per Output Directory), then print the completion summary ([workflow.md](references/workflow.md#step-6-finalize)).
 
 ## Output Directory
 

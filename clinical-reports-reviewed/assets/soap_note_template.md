@@ -115,7 +115,7 @@
 [Modality] ([Date]): [Key findings]
 
 ### Other Diagnostic Tests
-[ECG, etc.]: [Results]
+ECG, etc.: [Results]
 
 ---
 

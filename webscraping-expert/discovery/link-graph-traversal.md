@@ -143,7 +143,7 @@ Do a breadth-first walk, but **score each link before queueing it** and only vis
 
 ### Scoring heuristics
 
-For each link `<a href="X">anchor text</a>` discovered:
+For each link `<a href="#">anchor text</a>` discovered:
 
 | Signal | Score | Detection |
 |---|---|---|

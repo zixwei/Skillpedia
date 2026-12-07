@@ -115,7 +115,7 @@ echo "📚 Reference: positioning + playbooks"
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cmo-advisor/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cmo-advisor/SKILL.md)
+- Skill: [../../cmo-advisor/SKILL.md](../../cmo-advisor/SKILL.md)
 - Voice spec: [../references/persona-voices.md](../../c-level-agents/references/persona-voices.md)
 
 ---
