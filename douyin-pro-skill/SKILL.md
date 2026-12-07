@@ -72,7 +72,7 @@ python3 "$SKILL_DIR/scripts/doctor.py"
 
 ## 操盘手自动连招（直接交付明天能拍的选题与脚本）
 
-完整交付模板见 [references/workflows.md](references/workflows.md)：
+完整交付模板见 references/workflows.md：
 
 - **连招 A · 起号抄爆款连招**（约 `$0.021`–`$0.030`）：
   1. 跑 `python3 "$SKILL_DIR/scripts/radar.py" --mode low-fan --limit 10` 捞高爆粉比低粉爆款；
@@ -121,9 +121,9 @@ python3 "$SKILL_DIR/scripts/creator_ops.py" preflight-publish --file ./demo.mp4 
 
 ## 参考文档
 
-- 官方 CLI v1.0.12 变更对照、BeatAPI 317 接口透明参考费率与路由策略：见 [references/cli-vs-api.md](references/cli-vs-api.md)
-- 5 大工作流与 3 大自动连招交付模板：见 [references/workflows.md](references/workflows.md)
-- 实测接口行为、字段坑点与兜底策略：见 [references/experience.md](references/experience.md)
+- 官方 CLI v1.0.12 变更对照、BeatAPI 317 接口透明参考费率与路由策略：见 references/cli-vs-api.md
+- 5 大工作流与 3 大自动连招交付模板：见 references/workflows.md
+- 实测接口行为、字段坑点与兜底策略：见 references/experience.md
 
 ## 安全与透明红线
 

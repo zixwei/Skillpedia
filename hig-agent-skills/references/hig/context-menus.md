@@ -38,7 +38,7 @@ In iOS/iPadOS, a menu can show a nearby preview. In some cases, people can tap t
 
 **iOS/iPadOS:** Give an item either a context or edit menu, never both, so people/system can distinguish intent. On iPadOS, long press or secondary click can reveal a menu in an empty area to create an object (Files uses a new folder).
 
-**macOS:** A context menu is also called a *contextual* menu. Use [`NSMenu.popUpContextMenu(_:with:for:)`](<https://developer.apple.com/documentation/appkit/nsmenu/popupcontextmenu(_:with:for:)>) to display one over a view for an event.
+**macOS:** A context menu is also called a *contextual* menu. Use [`NSMenu.popUpContextMenu(_:with:for:)`](https://developer.apple.com/documentation/appkit/nsmenu/popupcontextmenu\(_:with:for:\)) to display one over a view for an event.
 
 **visionOS:** Consider a context menu instead of a panel/inspector for frequent functionality. Generally keep its height within the window: system controls above/below (including window management and Share) can otherwise be obscured. Specialist apps may justify larger sophisticated menus; simple apps benefit from short, scannable ones.
 
@@ -46,4 +46,4 @@ In iOS/iPadOS, a menu can show a nearby preview. In some cases, people can tap t
 
 ## Resources
 
-[`contextMenu(menuItems:)`](<https://developer.apple.com/documentation/swiftui/view/contextmenu(menuitems:)>) (source metadata: deprecated) adds a menu to a view; [`UIContextMenuInteraction`](https://developer.apple.com/documentation/uikit/uicontextmenuinteraction) displays relevant actions. See [Menus](https://developer.apple.com/design/human-interface-guidelines/menus), [Edit menus](https://developer.apple.com/design/human-interface-guidelines/edit-menus), [Pop-up buttons](https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons), and [Pull-down buttons](https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons). Source: [Apple HIG — Context menus](https://developer.apple.com/design/human-interface-guidelines/context-menus), captured 2026-09-12.
+[`contextMenu(menuItems:)`](https://developer.apple.com/documentation/swiftui/view/contextmenu\(menuitems:\)) (source metadata: deprecated) adds a menu to a view; [`UIContextMenuInteraction`](https://developer.apple.com/documentation/uikit/uicontextmenuinteraction) displays relevant actions. See [Menus](https://developer.apple.com/design/human-interface-guidelines/menus), [Edit menus](https://developer.apple.com/design/human-interface-guidelines/edit-menus), [Pop-up buttons](https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons), and [Pull-down buttons](https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons). Source: [Apple HIG — Context menus](https://developer.apple.com/design/human-interface-guidelines/context-menus), captured 2026-09-12.

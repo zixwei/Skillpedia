@@ -140,7 +140,7 @@ Essential SEO checks for meta tags, canonical URLs, H1 headings, and indexing di
 - **Optimal:** 120-160 characters. Shorter is incomplete; longer gets truncated.
 
 #### core-canonical-present
-- **What it checks:** `<link rel="canonical" href="...">` exists
+- **What it checks:** `<link rel="canonical">` exists
 - **Fix:** Add a self-referencing canonical URL on every page
 
 #### core-canonical-valid
@@ -407,7 +407,7 @@ Analyzes internal and external links, anchor text, broken links, and link qualit
 - **Fix:** Ensure `#anchor` links have a matching `id` attribute on the target element.
 
 #### links-onclick
-- **Fix:** Use proper `<a href="...">` links instead of `onclick` handlers for navigation.
+- **Fix:** Use proper `<a>` links instead of `onclick` handlers for navigation.
 
 #### links-whitespace-href
 - **Fix:** Trim whitespace from href attribute values.
@@ -986,7 +986,7 @@ Analyzes text quality, readability, headings, and duplicate content.
 - **Fix:** Re-save the source as UTF-8 and serve `charset=utf-8`.
 
 #### content-unrendered-markup
-- **Warn:** Literal Markdown (`**bold**`, `[label](url)`) outside `code` and `pre`.
+- **Warn:** Literal Markdown (`**bold**`, ) outside `code` and `pre`.
 - **Fix:** Render the field to HTML before publishing.
 
 #### content-placeholder-text
@@ -1557,11 +1557,11 @@ Checks language declarations and multi-language hreflang implementation.
 
 #### i18n-hreflang
 - **What it checks:** Each `<link rel="alternate" hreflang>`. An empty value, a code that is not an ISO 639-1 language with an optional ISO 15924 script and ISO 3166-1 alpha-2 region (`en`, `en-GB`, `zh-Hant`, `zh-Hans-US`, in any case; numeric regions such as `es-419` are not hreflang codes), or a repeated code (`en-GB` and `en-gb` are one code) fails. A relative href, no self-reference, or no x-default among two or more annotations warns. A page with no hreflang link elements passes when the HTTP `Link` header declares hreflang. Otherwise it warns only when the page links to its own path under another locale prefix (`/en/docs/x` to `/fr/docs/x`) and its first path segment matches `<html lang>`. Hreflang in the XML sitemap is not read.
-- **Fix:** Add `<link rel="alternate" hreflang="xx" href="...">` for each language version. Include x-default.
+- **Fix:** Add `<link rel="alternate" hreflang="xx">` for each language version. Include x-default.
 
 #### i18n-hreflang-return-links
 - **What it checks:** Whether the page's own hreflang set contains an entry whose href is this page (same host and path). It does not fetch the targets. In a crawl, `crawl-hreflang-reciprocity` checks that targets annotate this page in return.
-- **Fix:** Add a `<link rel="alternate" hreflang="xx" href="...">` that points at the current page URL.
+- **Fix:** Add a `<link rel="alternate" hreflang="xx">` that points at the current page URL.
 
 #### i18n-hreflang-to-noindex
 - **What it checks:** This page declares hreflang link elements and also carries `noindex` in a `robots` or `googlebot` meta tag or the X-Robots-Tag header. Noindex hreflang targets are checked by `crawl-hreflang-to-noindex` in a crawl.

@@ -589,8 +589,7 @@ facial priors + a Transformer that predicts code *tokens* from the input, and a 
 regenerates the face FROM THE CODEBOOK ENTRIES -- "does not depend on feature fusion with low-quality
 cues." So the output face pixels come from a finite learned codebook, NOT from the input pixels:
 **the SynthID pixel-amplitude pattern physically cannot survive a codebook re-synthesis** -- a
-stronger scrub than low-strength img2img (which keeps ~85% of the latent). Fidelity knob `w` in
-[0,1]: higher w preserves identity but fuses MORE low-quality (input) cues (more watermark risk),
+stronger scrub than low-strength img2img (which keeps ~85% of the latent). Fidelity knob `w` in [0,1]: higher w preserves identity but fuses MORE low-quality (input) cues (more watermark risk),
 lower w leans on the codebook (cleaner scrub, identity drift) -- the same scrub-vs-fidelity tension,
 settled per-image by the oracle; there is likely a `w` that holds identity AND clears the oracle.
 

@@ -590,7 +590,7 @@ When proposing a rule change:
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the MIT License.
 
 You may use, copy, modify, merge, publish, and distribute this project under the terms of the license.
 

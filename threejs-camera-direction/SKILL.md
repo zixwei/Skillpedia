@@ -48,4 +48,4 @@ docking, staging, and debris. This skill owns how the scene is viewed and how
 camera modes hand off.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See LICENSE.

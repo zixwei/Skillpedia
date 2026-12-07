@@ -24,6 +24,6 @@ On macOS, secondary-clicking an app or game icon in the Dock reveals system-prov
 
 Dock menus are unsupported in iOS, iPadOS, tvOS, visionOS, and watchOS. iOS/iPadOS instead provide similar system and custom actions through [Home Screen quick actions](https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions), revealed by long-pressing an app icon on the Home Screen or in the Dock.
 
-Developer documentation: on `NSApplicationDelegate`, Swift [`applicationDockMenu(_: NSApplication) -> NSMenu?`](<https://developer.apple.com/documentation/appkit/nsapplicationdelegate/applicationdockmenu(_:)>); Objective-C `applicationDockMenu:`. It returns the app’s Dock menu.
+Developer documentation: on `NSApplicationDelegate`, Swift [`applicationDockMenu(_: NSApplication) -> NSMenu?`](https://developer.apple.com/documentation/appkit/nsapplicationdelegate/applicationdockmenu\(_:\)); Objective-C `applicationDockMenu:`. It returns the app’s Dock menu.
 
 Source: [Apple HIG — Dock menus](https://developer.apple.com/design/human-interface-guidelines/dock-menus), captured 2026-09-12.

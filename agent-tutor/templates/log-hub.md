@@ -10,7 +10,7 @@ tags: [learning, log]
 > [!info] HTML log mode
 > Today's entries live in `{{DATE}}.html` — this stub is only a signpost so the day shows up in Obsidian, which hides `.html` files unless the **HTML Reader** plugin is installed. Open the log with that plugin, or in any browser.
 
-**Open today's log:** [{{DATE}}.html]({{DATE}}.html)
+**Open today's log:** {{DATE}}.html
 
 **Entries:**
 - {{HH:MM}} — {{short title}} ({{type}})

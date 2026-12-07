@@ -374,7 +374,7 @@ javascript	:alert(1)
 jaVaScRiPt:alert(1)
 &#106;&#97;&#118;&#97;&#115;&#99;&#114;&#105;&#112;&#116;:alert(1)
 ` — 注入代码 _value_
-- `<a href="&#x6A;&#x61;&#x76;&#x61;&#x73;&#x63;&#x72;&#x69;&#x70;&#x74;:alert(1)">` — HTML标签/事件处理器 _tag_
+- `<a>` — HTML标签/事件处理器 _tag_
 - `click` — 注入代码 _value_
 - `</a>` — HTML标签/事件处理器 _tag_
 

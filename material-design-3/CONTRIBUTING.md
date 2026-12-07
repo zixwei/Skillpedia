@@ -125,4 +125,4 @@ Correctness issues are high priority.
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the repository’s [MIT License](LICENSE).
+By contributing, you agree that your contributions will be licensed under the repository’s MIT License.

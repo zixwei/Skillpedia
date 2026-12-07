@@ -53,4 +53,4 @@ tags: [{{subject-tag}}, {{topic-tags}}]
 
 ## 🌐 Sources
 <!-- Only when you verified time-sensitive facts with web search. One bullet per source. -->
-<!-- - [{{Title}}]({{url}}) — accessed {{DATE}} -->
+<!-- - {{Title}} — accessed {{DATE}} -->

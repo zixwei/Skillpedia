@@ -55,4 +55,4 @@ To position a block in a specific area of the screen, add CSS:
 
 ## Multiple blocks
 
-Add additional `<div data-composition-src="...">` siblings with non-overlapping or overlapping `data-start` values — each block's timeline is independent and seeked in sync by the runtime.
+Add additional `<div >` siblings with non-overlapping or overlapping `data-start` values — each block's timeline is independent and seeked in sync by the runtime.

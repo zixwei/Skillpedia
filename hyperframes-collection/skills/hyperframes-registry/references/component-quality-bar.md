@@ -40,7 +40,7 @@ shell like this or the audit invents defects.
 
 1. **Two shapes of item, two ways to mount.** If the file, with HTML comments stripped, contains a
    `data-composition-id`, it is a sub-composition: mount it with
-   `data-composition-src="..."` on a clip. If it does not, it is a snippet: paste it
+   `data-composition-src` on a clip. If it does not, it is a snippet: paste it
    inline inside a `class="clip"` div. Inlining a sub-composition nests a document in a document
    and renders black, which reads exactly like a dead item.
 2. **Use the item's own ground.** Take the background off its `demo.html` body rule. A snippet

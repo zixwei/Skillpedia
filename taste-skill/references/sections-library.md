@@ -780,14 +780,14 @@ frame keeps the section one screen; the contained poster then sits letterboxed o
 holding `<video class="frame__img" playsinline preload="none" poster="<the stand-in still>">`, the
 poster a stand-in photograph that already reads as the film's first frame (a game: the widest
 photograph of its setting; hardware: the same kind of machine at work). The play control is real or absent, never
-dead. With the file: `controls`, `preload="metadata"`, `<source src="assets/client/trailer.mp4"
+dead. With the file: `controls`, `preload="metadata"`, `<source src
 type="video/mp4">`, the client's poster. Without it: no `<source>` and no `controls` (a missing
 file or a dead control bar is a broken frame); a photograph poster covers the frame. A render
 still (only when the brief asks for 3D) is transparent, so the video
 also takes `.slot__poster` and page CSS `.frame > .frame__img.slot__poster { object-fit: contain }`
 (the kit's `cover` crops the still to a fragment of the product), the frame the world's or the
 page's dark ground, its stills made on that ground (`make-posters.mjs --grounds dark`: a light-ground still keeps a pale floor patch on dark). The play control is `<a
-class="ly-play" href="<the trailer's page the brief gives: the store page>"
+class="ly-play"
 aria-label="Watch the trailer">` with its `.ly-play__disc`: the `.frame` is a centring flex box, but system.css's rule `.frame > :not(canvas, .stage, .loop-pause, .frame__fx, .frame__img, [data-print], [data-scene], .print3d)` makes the
 control `position: relative`, so `.ly-play`'s `left` and `bottom` (`--s-6` each) move the disc 32px right and up of dead centre, not
 to a corner; page CSS `.frame > .ly-play { left: auto; bottom: auto }` centres it; with no such page,

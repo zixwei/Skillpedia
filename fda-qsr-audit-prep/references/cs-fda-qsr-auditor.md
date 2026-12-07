@@ -155,7 +155,7 @@ python ${CLAUDE_PLUGIN_ROOT}/skills/compliance-os/scripts/audit_simulator.py fda
 
 ## References
 
-- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md](${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md)
+- Skill: [${CLAUDE_PLUGIN_ROOT}/vendor/ra-qm-team/fda-consultant-specialist/SKILL.md](fda-consultant-specialist-SKILL.md)
 - Sibling command: [`/compliance-os:fda-qsr-audit-prep`](../SKILL.md)
 
 ---
