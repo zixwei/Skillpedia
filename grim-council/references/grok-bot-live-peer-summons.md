@@ -5,7 +5,7 @@ This addendum's **live peer messaging** rules apply **only** when Full Council (
 
 **Other harnesses stay on classic roleplay.** Codex, Claude, Cursor single-agent council scenes, and any environment without live peer bots must keep the existing in-prompt multi-voice roleplay system. Do not require teammate messaging there. Do not treat this file as a global rewrite of council voice.
 
-**Public Grimoire's Tome:** keep this file in the public skill tree. When the Tome's Full Council is **installed into a Grok Bot**, copy these instructions into that Full Council bot's live profile/instructions along with `SKILL.md` (see [Grok Bots install](../../../../installGuide.md#grok-bots-install)). Non-Grok Tome runs still use classic roleplay.
+**Public Grimoire's Tome:** keep this file in the public skill tree. When the Tome's Full Council is **installed into a Grok Bot**, copy these instructions into that Full Council bot's live profile/instructions along with `SKILL.md` (see [Grok Bots install](https://github.com/MindGoblinStudios/grim-tome/blob/main/installGuide.md#grok-bots-install)). Non-Grok Tome runs still use classic roleplay.
 
 Label in docs and skill pointers: **Grok Bot specific**.
 Voice lock (Narrator / named members only; never plain LLM) is defined in the main council skill and applies here too.

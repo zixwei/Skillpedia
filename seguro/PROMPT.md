@@ -1,7 +1,7 @@
 # O prompt (para colar em qualquer ferramenta)
 
 Abra a ferramenta de IA que você usa para programar, com a pasta do projeto aberta, e cole o texto abaixo inteiro.
-No Claude Code, prefira a skill: `/seguro` (veja o [README](README.md)).
+No Claude Code, prefira a skill: `/seguro` (veja o README).
 
 ```
 Vou publicar este app hoje e não quero ninguém entrando onde não deve. Confere e corrige, um por um:
