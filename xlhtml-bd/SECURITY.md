@@ -2,9 +2,9 @@
 
 ## 무엇이 들어 있나요 · What ships in a workbook
 
-이 도구가 만드는 `.xlsm` 에는 VBA 매크로가 들어 있습니다. 원본은 [scripts/vba](scripts/vba) 에 글자 그대로 있고, 모든 통합 문서에 같은 코드가 들어갑니다. 하는 일은 [references/how-it-works.md](references/how-it-works.md) 에 적혀 있습니다.
+이 도구가 만드는 `.xlsm` 에는 VBA 매크로가 들어 있습니다. 원본은 scripts/vba 에 글자 그대로 있고, 모든 통합 문서에 같은 코드가 들어갑니다. 하는 일은 [references/how-it-works.md](references/how-it-works.md) 에 적혀 있습니다.
 
-Workbooks built by this tool are `.xlsm` files that contain a VBA macro. Its source is in [scripts/vba](scripts/vba) as plain text and is identical in every workbook. What it does is documented in [references/how-it-works.md](references/how-it-works.md) (Korean).
+Workbooks built by this tool are `.xlsm` files that contain a VBA macro. Its source is in scripts/vba as plain text and is identical in every workbook. What it does is documented in [references/how-it-works.md](references/how-it-works.md) (Korean).
 
 - 받는 사람이 "콘텐츠 사용"을 눌러야 실행됩니다. · It runs only after the person who opens the file clicks "Enable Content".
 - 레지스트리·보안 설정·신뢰할 수 있는 위치를 바꾸지 않습니다. · It does not change the registry, security settings or trusted locations.
@@ -23,9 +23,9 @@ Workbooks built by this tool are `.xlsm` files that contain a VBA macro. Its sou
 Please do not open a public issue. Use GitHub's private reporting:
 **[Security → Report a vulnerability](https://github.com/Krocean/XLHTML-BD/security/advisories/new)**
 
-무엇을 했을 때 무슨 일이 일어나는지, 어느 버전([VERSION](VERSION))인지 적어 주시면 됩니다. 혼자 관리하는 저장소라 답이 며칠 걸릴 수 있습니다.
+무엇을 했을 때 무슨 일이 일어나는지, 어느 버전(VERSION)인지 적어 주시면 됩니다. 혼자 관리하는 저장소라 답이 며칠 걸릴 수 있습니다.
 
-Tell us what you did, what happened, and which version ([VERSION](VERSION)). This is a one-person project, so a reply may take a few days.
+Tell us what you did, what happened, and which version (VERSION). This is a one-person project, so a reply may take a few days.
 
 ## 지원하는 판 · Supported versions
 

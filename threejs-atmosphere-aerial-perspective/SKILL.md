@@ -48,4 +48,4 @@ perspective. Use `$threejs-volumetric-clouds` for weather-shaped cloud density,
 temporal cloud reconstruction, and cloud shadows.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE.upstream).

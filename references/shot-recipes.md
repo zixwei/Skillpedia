@@ -24,7 +24,7 @@ Use clear editorial framing and source attribution for obvious stat cards, colla
 
 See the packaged [Mobbin hook decision](https://github.com/Samin12/samin-reel-engine-plugin/blob/main/plugins/samin-reel-engine/examples/mobbin-hook.json) and [actual encoded phone-size frame](https://github.com/Samin12/samin-reel-engine-plugin/blob/main/plugins/samin-reel-engine/examples/mobbin-hook-frame.png) for a concrete hierarchy example. The still does not establish opening motion quality. Copy the hierarchy principle, not the claim, asset selection or unchanged hold length.
 
-Before polishing, run the [muted cold-view test](quality-procedure.md#first-frame-and-two-second-cold-view-test). If the viewer cannot identify subject, payoff and focal detail, simplify/reframe the hook before adding cuts or effects. More action alone does not repair unclear meaning, and no visual test guarantees retention or virality.
+Before polishing, run the muted cold-view test. If the viewer cannot identify subject, payoff and focal detail, simplify/reframe the hook before adding cuts or effects. More action alone does not repair unclear meaning, and no visual test guarantees retention or virality.
 
 Samin's default is a music-backed, visually active reel. Put the strongest relevant action and greatest useful visual variety in the **first 3–5 seconds**. Plan the opening separately before distributing assets across the rest of the reel. Start with the complete readable hook; use motion, detail/reframes, music and accents to emphasize its already visible meaning. Keep essential subject/payoff/context visible through the opening. Ordered reveals must not delay those essentials. This is not a demand for three unrelated clips or a transition on every word.
 
@@ -32,7 +32,7 @@ Prefer actual motion inside the B-roll: typing, scrolling to a relevant section,
 
 In the body, when a static proof image is the strongest source, normally add a **slow, directed zoom or reframe** instead of leaving it inert. Start around 1.00→1.03–1.08 scale over its 2–4-second shot, or move from source identity toward the relevant detail. These are starting ranges, not fixed requirements and do not override the opening's faster action rule. Keep required text, identity and qualifications inside the crop at both ends; inspect both encoded endpoints at phone size. Let a reveal settle before the important reading hold. For dense text, reduce or stop movement during reading rather than sacrificing legibility. Record an intentional still hold when motion would weaken the proof.
 
-Mark each shot's visual action and each opening focal change in the edit's `creative-review.json` (fields in [quality procedure](quality-procedure.md)). Maximize relevant visible action, not random movement. Never fabricate product behavior, fake scrolling/typing proof, flash unrelated assets, or speed up a measured demonstration without making the time compression clear.
+Mark each shot's visual action and each opening focal change in the edit's `creative-review.json` (fields in quality procedure). Maximize relevant visible action, not random movement. Never fabricate product behavior, fake scrolling/typing proof, flash unrelated assets, or speed up a measured demonstration without making the time compression clear.
 
 ## Pick a recipe
 

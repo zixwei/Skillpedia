@@ -9,14 +9,14 @@ Use the documentation in `references/` beside this skill. It ships with the inst
 
 | Topic | Entry point |
 |---|---|
-| Setup | [Quick start](references/quick-start.md) |
-| WebUI | [WebUI](references/webui.md) |
-| Provider setup | [Provider cookbook](references/provider-cookbook.md) |
-| Provider/model behavior | [Providers](references/providers.md) |
-| Exact fields and defaults | [Configuration](references/configuration.md) |
-| Chat apps and integrations | [Task guides](references/guides/README.md) |
-| Errors | [Troubleshooting](references/troubleshooting.md) |
-| Other topics | [Documentation index](references/README.md) |
+| Setup | Quick start |
+| WebUI | WebUI |
+| Provider setup | Provider cookbook |
+| Provider/model behavior | Providers |
+| Exact fields and defaults | Configuration |
+| Chat apps and integrations | Task guides |
+| Errors | Troubleshooting |
+| Other topics | Documentation index |
 
 Prefer documented WebUI steps when the setting has a graphical control, unless headless or config-file setup is requested. Configuration examples are partial snippets to merge unless stated otherwise.
 

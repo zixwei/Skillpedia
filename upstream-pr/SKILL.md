@@ -15,7 +15,7 @@ Upstream qm is shared with organizations other than yours, and anything pushed t
 permanent: it stays reachable by SHA in every clone and fork even after a deleted branch or
 a force-push. Treat a leak as unrecoverable and spend the effort before the push.
 
-See [`deploy/layers/README.md`](../../../deploy/layers/README.md) for the boundary, and the
+See `deploy/layers/README.md` for the boundary, and the
 `update-qm` skill for syncing the other direction.
 
 ## Where the branch will go

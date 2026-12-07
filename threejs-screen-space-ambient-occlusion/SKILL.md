@@ -35,4 +35,4 @@ Use `$threejs-image-pipeline` only when its depth/normal buffers or pass order
 must be coordinated with other image-space systems.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE.upstream).

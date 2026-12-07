@@ -952,7 +952,7 @@ Common shapes the bug takes — what you tried vs. where the member actually liv
 | `defaultVariant`, `variantGroupProperties` | `COMPONENT_SET` only | every other type |
 | `figma.createPage` | Design (`/design/`) and FigJam (`/board/`) | Slides (`/slides/`) — see Page Rules |
 
-Verify any member you're unsure about against [plugin-api-standalone.d.ts](plugin-api-standalone.d.ts) before using it. Names that "sound plausible" but aren't in the typings will always throw — the typings are the source of truth.
+Verify any member you're unsure about against plugin-api-standalone.d.ts before using it. Names that "sound plausible" but aren't in the typings will always throw — the typings are the source of truth.
 For `componentPropertyDefinitions`, checking only `node.type === 'COMPONENT'` is insufficient because variants have that type too. Resolve the owner first: keep a `COMPONENT_SET`, promote a variant `COMPONENT` to its parent set, keep a non-variant `COMPONENT`, and reject every other node type. See [component-patterns.md → Component-property owner narrowing](component-patterns.md#component-property-owner-narrowing) for the owner-narrowing rule.
 **Optional chaining (`?.`) does NOT defend against this.** The property access happens before `?.` is evaluated, so `node.children?.length` still throws on a `TEXT` node. The same applies to `try { node.fills }` — the access throws inside the try, which works for catching, but you should narrow up front instead.
 
@@ -978,7 +978,7 @@ v.dashPattern = [4, 8]
 node.customColor = '#ff0000'  // Error — not a real API property
 ```
 
-**How to avoid this**: Before setting any property, verify it exists on the node type by grepping [plugin-api-standalone.d.ts](plugin-api-standalone.d.ts). Property names that sound plausible but aren't in the typings will always throw.
+**How to avoid this**: Before setting any property, verify it exists on the node type by grepping plugin-api-standalone.d.ts. Property names that sound plausible but aren't in the typings will always throw.
 
 ## Resolve required targets before editing
 

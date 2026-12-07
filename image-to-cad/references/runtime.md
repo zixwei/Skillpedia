@@ -20,7 +20,7 @@ python3.11 -m venv .venv
 
 已验证环境为 macOS arm64 和 Python 3.11。Windows 上虚拟环境的解释器路径为 `.venv\Scripts\python.exe`，依赖和转换的实际运行仍需在目标环境验证。入口帮助应列出 `prepare`、`building`、`landscape`、`section`、`pen`。
 
-直接依赖是 NumPy、OpenCV Headless、Shapely、ezdxf、Pillow、pypdfium2 和 PyMuPDF。按 [requirements.txt](../requirements.txt) 安装固定版本，pip 会一并解析传递依赖。透视 PNG 回读渲染使用 PyMuPDF，其发行包注明 AGPL 3.0 或 Artifex 商业许可。
+直接依赖是 NumPy、OpenCV Headless、Shapely、ezdxf、Pillow、pypdfium2 和 PyMuPDF。按 requirements.txt 安装固定版本，pip 会一并解析传递依赖。透视 PNG 回读渲染使用 PyMuPDF，其发行包注明 AGPL 3.0 或 Artifex 商业许可。
 
 若目标机器离线，在能联网且与目标机使用相同操作系统、架构和 Python 版本的机器上先下载 wheels，再把 `wheelhouse/` 带到目标机器。
 
@@ -64,7 +64,7 @@ ln -s ../../skills/image-to-cad .agents/skills/image-to-cad
 
 全图使用 `crop_xyxy: [0, 0, width, height]`。墙体条目含 `id`、两个端点 `axis: [[x1, y1], [x2, y2]]` 和像素宽度 `width`。开口条目含 `id`、宿主墙 ID `wall`、沿轴起点量起的 `offset`、`length`、`kind` 和 `certainty`。开口类型为 `door`、`window`、`garage`、`passage` 或 `unresolved`。明确的平开门还需 `hinge: start|end` 和 `side: -1|1`。开向难辨时用 `unresolved`，并把 `certainty` 设为 `needs_confirmation`。顶层提供 `regularization` 和 `omitted` 数组记录规整与省略。
 
-完整示例见 [examples/apartment.json](../../../examples/apartment.json)，最小合成样例见 [examples/smoke.py](../../../examples/smoke.py)。核查原图中的开口和通行关系，保持未识别对象的可编辑边界。
+完整示例见 examples/apartment.json，最小合成样例见 examples/smoke.py。核查原图中的开口和通行关系，保持未识别对象的可编辑边界。
 
 可选的 `stairs` 数组绘制楼梯：每条含 `id`、`rect: [x1, y1, x2, y2]`、`treads`（踏步数）和 `direction`（`north`、`south`、`east`、`west`，指上行方向）。踏步线和带箭头的上行线画在 A-STAIR 图层，默认可见；墙体与洞口仍由 `walls`、`openings` 定义。
 
@@ -76,7 +76,7 @@ ln -s ../../skills/image-to-cad .agents/skills/image-to-cad
 
 先给出一套默认保留范围，指出辨认困难的对象和可达到的表达程度。用户可以增加指定构件或局部，再按原图整理路径。保留场地、步道两侧、入口缺口及主体内部主导形态。用途不明的色块按可见边界记录。裁切处保持断开，铺装、散点和纹理按确认范围取舍。
 
-布局含 `frame: [0, 0, width, height]` 和 `paths` 数组。路径含唯一 `id`、`layer`、`d`。路径命令以空格分隔，支持绝对坐标 `M x y`、`L x y`、`C x1 y1 x2 y2 x y` 和末尾的 `Z`。可用图层为 `L-SITE-EDGE`、`L-WALK`、`L-ZONE`、`L-PAVILION`、`L-FORM`、`L-AUX`、`L-STAIR`。完整示例见 [examples/garden.json](../../../examples/garden.json)，最小路径见 [examples/smoke.py](../../../examples/smoke.py)。
+布局含 `frame: [0, 0, width, height]` 和 `paths` 数组。路径含唯一 `id`、`layer`、`d`。路径命令以空格分隔，支持绝对坐标 `M x y`、`L x y`、`C x1 y1 x2 y2 x y` 和末尾的 `Z`。可用图层为 `L-SITE-EDGE`、`L-WALK`、`L-ZONE`、`L-PAVILION`、`L-FORM`、`L-AUX`、`L-STAIR`。完整示例见 examples/garden.json，最小路径见 examples/smoke.py。
 
 ```bash
 .venv/bin/python skills/image-to-cad/scripts/convert.py landscape --source reference.png --layout layout.json --output landscape-v1
