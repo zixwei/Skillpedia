@@ -147,7 +147,7 @@ extracted from a pre-trained EnCodec model (for more details on how to train suc
 Note that **we do NOT provide any of the datasets** used for training MusicGen.
 We provide a dummy dataset containing just a few examples for illustrative purposes.
 
-Please read first the [TRAINING documentation](./TRAINING.md), in particular the Environment Setup section.
+Please read first the [TRAINING documentation](docs/TRAINING.md), in particular the Environment Setup section.
 
 
 **Warning:** As of version 1.1.0, a few breaking changes were introduced. Check the [CHANGELOG.md](CHANGELOG.md)
@@ -180,7 +180,7 @@ dora grid musicgen.musicgen_melody_base_32khz --dry_run --init
 
 MusicGen's underlying dataset is an AudioDataset augmented with music-specific metadata.
 The MusicGen dataset implementation expects the metadata to be available as `.json` files
-at the same location as the audio files. Learn more in the [datasets section](./DATASETS.md).
+at the same location as the audio files. Learn more in the [datasets section](docs/DATASETS.md).
 
 
 ### Audio tokenizers
@@ -374,7 +374,7 @@ musicgen = audiocraft.models.MusicGen.get_pretrained('/checkpoints/my_audio_lm/'
 
 ### Learn more
 
-Learn more about AudioCraft training pipelines in the [dedicated section](./TRAINING.md).
+Learn more about AudioCraft training pipelines in the [dedicated section](docs/TRAINING.md).
 
 ## FAQ
 
