@@ -50,4 +50,4 @@ This skill owns reusable mesh emission. Use
 may then apply these geometry mechanisms.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE.upstream).

@@ -23,12 +23,12 @@ verifying a newly created asset from
 For the canonical MJCF authoring rules referenced below (§1–§8: coordinate
 frames, naming, groups `2`/`3`/`4`, hand-authored convex hulls & analytic
 primitives vs. `coacd` fallback, mass/inertia, contacts/joints, and PBR
-materials), consult [`rules/mujoco_asset_standards.md`][asset-standards].
+materials), consult `rules/mujoco_asset_standards.md`.
 
 > [!IMPORTANT]
 >
 > **Protect Your Context Window**:
-> * Read **only this `mujoco-audit/SKILL.md` upfront** (`1` `read_file` call). Do **NOT** read all of [`rules/mujoco_asset_standards.md`][asset-standards] upfront—first run `audit_scenarios.py` (§2) and consult [`rules/mujoco_asset_standards.md`][asset-standards] **only on demand** for the specific section(s) that fail.
+> * Read **only this `mujoco-audit/SKILL.md` upfront** (`1` `read_file` call). Do **NOT** read all of `rules/mujoco_asset_standards.md` upfront—first run `audit_scenarios.py` (§2) and consult `rules/mujoco_asset_standards.md` **only on demand** for the specific section(s) that fail.
 > * Do **NOT** read the `.py` implementation source of `scripts/audit_scenarios.py` or `../mujoco-showcase-shot/scripts/render_showcase_shot.py`—all CLI flags and Python return schemas are documented below.
 
 --------------------------------------------------------------------------------
@@ -60,7 +60,7 @@ Target(s) & optional notes:
         and `Known Issues / Custom Focus`), your
         `Parent Conversation ID: <parent_conv_id>`, and instructing the subagent
         to read this `mujoco-audit/SKILL.md` first (consulting
-        [`rules/mujoco_asset_standards.md`][asset-standards] only on demand if a check
+        `rules/mujoco_asset_standards.md` only on demand if a check
         fails).
     *   **When the subagent finishes**: Present the remediated asset path (or
         triage verdict), a concise summary of the findings/fixes, and the
@@ -111,7 +111,7 @@ prompt options (or natural-language instructions) directly to your execution:
 *   **`Articulations`**:
     *   **`Keep / Upgrade`** *(default)*: Preserve/fix existing joints, or split
         welded movable parts (drawers, doors, hinges, casters) into articulated
-        child bodies per [`rules/mujoco_asset_standards.md`][asset-standards] §7.2.
+        child bodies per `rules/mujoco_asset_standards.md` §7.2.
     *   **`Rigid-Only (0 DoF)`**: Treat the asset as a single rigid body (`0`
         internal DoF). Consolidate/bake any internal child bodies or unwanted
         joints into the single root `<body name="<asset_name>">` at
@@ -122,7 +122,7 @@ prompt options (or natural-language instructions) directly to your execution:
         mechanism (ratchet, release trigger, spring clutch) and `Depth != Fast`
         and `Articulations != Rigid-Only`, keep the clean direct-joint baseline
         in `<asset_name>/` and create `<asset_name>_mechanical/` per
-        [`rules/mujoco_asset_standards.md`][asset-standards] §7.2.
+        `rules/mujoco_asset_standards.md` §7.2.
     *   **`Skip`**: Only build/remediate the primary `<asset_name>/` bundle.
 *   **`Known Issues / Custom Focus`**:
     *   Whenever the user specifies a symptom, target mass/dimension, or focus
@@ -249,11 +249,11 @@ multi-material, or compliant/elastomeric objects:
 ## 3. The 7-Point Static & Structural Audit Checklist
 
 Alongside dynamic simulation, verify these 7 structural rules from
-[`rules/mujoco_asset_standards.md`][asset-standards] (many of which are automatically
+`rules/mujoco_asset_standards.md` (many of which are automatically
 checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
 
 1.  **Model & root body naming + zero transform
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §2.2 & §3.2)**: Verify
+    (`rules/mujoco_asset_standards.md` §2.2 & §3.2)**: Verify
     `spec.modelname` is a descriptive `snake_case` name (never `untitled` or a
     raw number), and verify there is a single top-level asset body in
     `spec.worldbody.bodies` with a descriptive `snake_case` name (never `root`,
@@ -263,7 +263,7 @@ checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
 2.  **Canonical orientation, real-world dimensions (`<mesh scale="..."/>`),
     sensible origin & bidirectional collision alignment
     (`UP_POSZ_FORWARD_POSX_RIGHT_NEGY`,
-    [`rules/mujoco_asset_standards.md`][asset-standards] §3.1 & §6.1)**:
+    `rules/mujoco_asset_standards.md` §3.1 & §6.1)**:
     *   **Real-world visual & dimension due diligence (reference product image,
         specs & `search_web`)**:
         *   **Visual Comparison against Reference Photo**: Whenever a real-world
@@ -403,12 +403,12 @@ checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
             mm}$, or volume loss $> 2\%$), flag and replace the collision hulls
             with clean natively authored $\le 64$-vertex convex parts.
 3.  **Semantic naming across all elements
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §2.2)**: Verify all bodies,
+    (`rules/mujoco_asset_standards.md` §2.2)**: Verify all bodies,
     geoms, joints, sites, meshes, and materials have descriptive `snake_case`
     names (no leading double-underscore placeholders like `__box_surface` or
     generic `visual_00` / `collision_00`).
 4.  **Group separation, zero visual mass & visible `rgba`
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §4.1–§4.3)**:
+    (`rules/mujoco_asset_standards.md` §4.1–§4.3)**:
     *   Visual geoms (`contype == 0 and conaffinity == 0`) are in `group="2"`
         with `density="0"` and `mass="0"`.
     *   Collision geoms (`contype > 0 or conaffinity > 0`) are in `group="3"`
@@ -417,7 +417,7 @@ checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
     *   Semantic affordance `<site>`s (when present) are in `group="4"` with
         visible `rgba` ($\alpha \in [0.25, 0.50]$).
 5.  **Mass, CoM, principal inertia & real-world product-weight due diligence
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §4.3)**:
+    (`rules/mujoco_asset_standards.md` §4.3)**:
     *   Verify total mass (`np.sum(model.body_mass[1:])`), effective hull
         density ($\rho_{\text{eff}} = m / V_{\text{hull}}$), per-hull density
         uniformity (`hull_density_cv`), and per-link `body_ipos` /
@@ -462,7 +462,7 @@ checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
             or full-pack weight yielding $\rho_{\text{eff}} > 1.5\text{
             g/cm}^3$).
 6.  **Contact, friction & joint parameters
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §7.1–§7.3)**:
+    (`rules/mujoco_asset_standards.md` §7.1–§7.3)**:
     *   Verify `condim` (`3`, `4`, or `6`) and `friction` (`[sliding, torsional,
         rolling]`) match the object's physical material and contact/rolling
         regime (e.g., `condim="4"` torsional friction for manipulation props so
@@ -480,7 +480,7 @@ checked by `audit_scenarios.validate_static_and_mesh_hygiene(xml_path)`):
         `frictionloss`, `stiffness`, and `solreflimit="0.005 1"` without
         self-collision lockup.
 7.  **PBR materials, multi-layer 2D texture maps & texture colorspaces
-    ([`rules/mujoco_asset_standards.md`][asset-standards] §4.4)**: Verify 2D
+    (`rules/mujoco_asset_standards.md` §4.4)**: Verify 2D
     basecolor/albedo textures specify `colorspace="sRGB"`, non-color 2D data
     maps (`role="normal"`, `role="roughness"`, `role="metallic"`,
     `role="occlusion"`, `role="orm"`) specify `colorspace="linear"`, and
@@ -657,7 +657,7 @@ When asked to **remediate / fix** an asset (not just detect):
     *   Run `audit_scenarios.py` (choosing `--scenarios=all` or a
         prompt-appropriate subset per §1) to establish the **Before** baseline.
 2.  **Remediate & Re-Decompose When Needed**:
-    *   Apply fixes following [`rules/mujoco_asset_standards.md`][asset-standards]
+    *   Apply fixes following `rules/mujoco_asset_standards.md`
         (§1–§8) and the 7-point checklist in §3 above.
     *   **Ensure the collision geometry serves the asset's function (§3.2)**:
         *   **Prefer hand-authored convex hulls and analytic primitives first**:
@@ -682,7 +682,7 @@ When asked to **remediate / fix** an asset (not just detect):
     *   If the object has a coupled passive mechanism (and the prompt does not
         request Fast or Rigid-Only mode), keep the direct-joint baseline in
         `<asset_name>/` and create `<asset_name>_mechanical/` per
-        [`rules/mujoco_asset_standards.md`][asset-standards] §7.2.
+        `rules/mujoco_asset_standards.md` §7.2.
 3.  **Verify After Remediation**:
     *   Re-run `scripts/audit_scenarios.py` via
         `uv run` on the remediated `model.xml` (plus any custom `MjSpec`
@@ -709,4 +709,3 @@ When asked to **remediate / fix** an asset (not just detect):
         skipped by Fast/Rigid-Only prompts), run
         [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md).
 
-[asset-standards]: ../../rules/mujoco_asset_standards.md

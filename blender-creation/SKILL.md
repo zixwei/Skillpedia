@@ -21,8 +21,8 @@ metadata:
 
 > [!IMPORTANT]
 >
-> **Companion to [`rules/mujoco_asset_standards.md`][asset-standards]**: Read
-> [`rules/mujoco_asset_standards.md`][asset-standards] first for the mandatory
+> **Companion to `rules/mujoco_asset_standards.md`**: Read
+> `rules/mujoco_asset_standards.md` first for the mandatory
 > MuJoCo coordinate frame (`UP_POSZ_FORWARD_POSX_RIGHT_NEGY`), SI unit rules,
 > group separation (`group="2"` visual, `group="3"` collision, `group="4"`
 > sites), and physics/audit requirements. This guide covers how to research,
@@ -56,7 +56,7 @@ By default, the skill executes the full end-to-end pipeline: auto-detected artic
 - **`Skip Physics Audit` / `Fast Audit`**: Skips the 10-scenario dynamic physics simulation suite in Step 7.3 (relying only on Step 7.1 static hygiene & collision alignment checks).
 
 1. **If you are the top-level / parent conversation**:
-   - Spawn a `self` subagent (`Model: "inherit"`) via `invoke_subagent` to build and verify the asset, passing all user-specified instructions, URLs, and overrides, `Parent Conversation ID: <parent_conv_id>`, and the target asset output parent directory, and instructing the subagent to read this `blender-creation` skill, [`rules/mujoco_asset_standards.md`][asset-standards], [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md), and [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md). Do **not** instruct the subagent to write scratch/intake files inside the parent conversation's `brain/<parent_conv_id>/` directory (macOS Seatbelt sandboxing blocks cross-conversation `brain/` access with `PermissionError`); let the subagent use its own `<ArtifactDir>/scratch/` and return the finished asset and preview paths.
+   - Spawn a `self` subagent (`Model: "inherit"`) via `invoke_subagent` to build and verify the asset, passing all user-specified instructions, URLs, and overrides, `Parent Conversation ID: <parent_conv_id>`, and the target asset output parent directory, and instructing the subagent to read this `blender-creation` skill, `rules/mujoco_asset_standards.md`, [`mujoco-audit/SKILL.md`](../mujoco-audit/SKILL.md), and [`mujoco-showcase-shot/SKILL.md`](../mujoco-showcase-shot/SKILL.md). Do **not** instruct the subagent to write scratch/intake files inside the parent conversation's `brain/<parent_conv_id>/` directory (macOS Seatbelt sandboxing blocks cross-conversation `brain/` access with `PermissionError`); let the subagent use its own `<ArtifactDir>/scratch/` and return the finished asset and preview paths.
    - **When the subagent finishes**: Follow **Step 7.6** ([`mujoco-studio-sidecar/SKILL.md`](../mujoco-studio-sidecar/SKILL.md)) in the top-level conversation to launch (or reuse) the MuJoCo Studio Web sidecar daemon (`studiod.py`) pointed at the finished asset directory (`--workspace_dir=<asset_dir>`) and verify `/_studio/status` (`"ok": true`, `"daemon_connected": true`). Launch `studiod.py` from the top-level conversation rather than inside the builder subagent so the background daemon is not reaped when the subagent exits. In your final response, first present the finished asset path, model summary (dimensions, mass, joints, visual/collision breakdown, audit status), side-by-side comparison, and turntable video (unless skipped via `Fast (No Turntable)`, briefly noting in a 1-line caption that the reel shows a full 360° textured visual spin followed by translucent physics collision hull inspection), and **place `MuJoCo Studio` (plus `http://127.0.0.1:<http_port>/` from `$SESSION_FILE` if the Node sidecar proxy is not active) as the very last item at the bottom of your response** so the interactive sidecar pill is never missed at the top.
 
 2. **If you are already the spawned Main Builder Subagent**:
@@ -496,4 +496,3 @@ Once the asset bundle (`<asset_dir>/model.xml`, `meshes/*.obj`, `textures/*.png`
    - Always include `MuJoCo Studio` (do not suppress it even if the host client does not auto-open `sidecar://` panes).
    - If no active Node sidecar discovery file is present (so the sidecar aux-pane proxy is not running on the user's client), also include the direct local WebViewer URL `[MuJoCo Studio Web](http://127.0.0.1:<http_port>/)` (using `http_port` from `$SESSION_FILE` / `/_studio/status`) right alongside it at the end so the user can open the interactive 3D viewer in one click.
 
-[asset-standards]: ../../rules/mujoco_asset_standards.md

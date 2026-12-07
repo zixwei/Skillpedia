@@ -155,7 +155,7 @@ rubrics only; they were not executed as agent or model evaluations.
 
 This five-row source map connects the [HF binding contract][HF],
 [vLLM Qwen3-Next contract][VL] and this [SGLang contract][SG]. Engine columns
-refer to their inspected CUDA-facing paths. The [bounded PPLX caller ledger][PC]
+refer to their inspected CUDA-facing paths. The bounded PPLX caller ledger
 adds the actual default-path body to the earlier HF caller-context scope;
 the earlier HF readset and its exclusions remain unchanged. State: candidate;
 native/model/quality/performance execution `not_run`; efficacy `not_evaluated`.
@@ -183,7 +183,6 @@ vendored here.
 [HF]: hf-qwen35-gdn-binding.md
 [VL]: vllm-gdn-causal-conv-contract.md
 [SG]: sglang-gdn-causal-conv-contract.md
-[PC]: pplx-gdn-caller-context.json
 [WC]: https://github.com/InferMatrixLab/system1-omni/blob/504b272c46dc1963f981c6bed9ef0c7ebdd40c69/src/models/clef/engine.py#L306-L395
 
 

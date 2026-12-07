@@ -77,7 +77,7 @@ Kind is a strong content signal. Override it only when the content disagrees, an
 
 ## Worked example
 
-[`assets/example-import-plantuml.html`](../assets/example-import-plantuml.html) redraws `scripts/fixtures/sample-sequence.puml` at `format=html`, `size=doc-inline`, `detail=balanced`, `audience=mixed`.
+`assets/example-import-plantuml.html` redraws `scripts/fixtures/sample-sequence.puml` at `format=html`, `size=doc-inline`, `detail=balanced`, `audience=mixed`.
 
 | Source | Output | Reason |
 |---|---|---|

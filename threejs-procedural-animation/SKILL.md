@@ -44,4 +44,4 @@ Use `$threejs-procedural-vfx` when the deliverable is primarily plasma, sparks,
 or effect pooling rather than object transform motion.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE.upstream).

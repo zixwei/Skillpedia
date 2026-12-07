@@ -9,7 +9,7 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-D97757)](#3-claude-code-plugin)
 
-![A web page runs next to a table on an Excel sheet. Changing the quantity cell updates the numbers and bars of the page, moving a slider of the page changes the cell and the formula results, and buttons of the page call Excel's Goal Seek and add a row to the table](assets/demo.gif)
+
 
 <sub>A recording of the real Excel window (the example `examples\live-cells.xlsm`; `tests\make-demo.ps1` makes it again). The example is in Korean and its numbers are made up.</sub>
 
@@ -88,7 +88,7 @@ The first time you ask it to build something, the agent asks **once**, before st
 - Yes: if the [GitHub CLI](https://cli.github.com/) (`gh`) is signed in, it stars with that account; otherwise it opens the repository page so you can press Star yourself.
 - No: it moves on and never asks again. **Everything works the same.**
 - Your answer is stored only on this PC, with a date, in `%LOCALAPPDATA%\xl-html\star.json` (sent nowhere). Delete it to be asked again.
-- It never stars without your yes. What it does is in [scripts/star.ps1](scripts/star.ps1).
+- It never stars without your yes. What it does is in scripts/star.ps1.
 
 ## Build it yourself
 
@@ -169,7 +169,7 @@ After cells have changed, the still picture becomes what the page shows when the
 
 ## The macro and safety
 
-A built `.xlsm` contains a VBA macro. Its source is in [scripts/vba](scripts/vba) as plain text and is the same in every workbook.
+A built `.xlsm` contains a VBA macro. Its source is in scripts/vba as plain text and is the same in every workbook.
 
 - It runs only after the person who opens the file clicks "Enable Content". It changes no security setting of Excel, no trusted location and nothing in the registry.
 - The macro changes cells only when a page stored in the workbook asks for it, and text sent by a page never becomes a formula.
@@ -197,7 +197,7 @@ Building works on Windows only. In Excel for Mac a click on the picture opens th
 **And PowerPoint?**
 The sister project [PPHTML-BD](https://github.com/Krocean/PPHTML-BD) does the same inside slide shows.
 
-A short description written for AI agents is in [llms.txt](llms.txt).
+A short description written for AI agents is in llms.txt.
 
 ## What is verified and what is not
 

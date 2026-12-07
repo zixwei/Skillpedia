@@ -19,7 +19,7 @@ python3.11 -m venv .venv
 
 The verified environment is macOS arm64 with Python 3.11. On Windows, the interpreter path is `.venv\Scripts\python.exe`. Verify dependencies and conversion on the target machine. The command help lists `prepare`, `building`, `landscape`, `section`, and `pen`.
 
-The direct dependencies are NumPy, OpenCV Headless, Shapely, ezdxf, Pillow, pypdfium2, and PyMuPDF. Install the versions in [requirements.txt](../requirements.txt). pip resolves their transitive dependencies. PyMuPDF renders the perspective PNG from DXF readback. Its distribution lists AGPL 3.0 or an Artifex commercial license.
+The direct dependencies are NumPy, OpenCV Headless, Shapely, ezdxf, Pillow, pypdfium2, and PyMuPDF. Install the versions in requirements.txt. pip resolves their transitive dependencies. PyMuPDF renders the perspective PNG from DXF readback. Its distribution lists AGPL 3.0 or an Artifex commercial license.
 
 For offline installation, download wheels on a connected machine with the same OS, architecture, and Python version. Copy `wheelhouse/` to the target machine.
 
@@ -65,7 +65,7 @@ sets `simplified_frame_match` to `false`.
 
 Set `crop_xyxy: [0, 0, width, height]` for the whole frame. Each wall has an `id`, two endpoints in `axis: [[x1, y1], [x2, y2]]`, and a pixel `width`. Each opening has an `id`, a host wall ID in `wall`, its distance from the start of the wall axis in `offset`, a `length`, a `kind`, and a `certainty` value. Opening kinds are `door`, `window`, `garage`, `passage`, and `unresolved`. A confirmed swing door also needs `hinge: start|end` and `side: -1|1`. If the swing is unclear, use `unresolved` and set `certainty` to `needs_confirmation`. Record regularization and omissions in the top-level arrays `regularization` and `omitted`.
 
-Check openings and circulation against the source. Preserve editable boundaries for unidentified objects. The full example is [examples/apartment.json](../../../examples/apartment.json); [examples/smoke.py](../../../examples/smoke.py) is a minimal synthetic layout.
+Check openings and circulation against the source. Preserve editable boundaries for unidentified objects. The full example is examples/apartment.json; examples/smoke.py is a minimal synthetic layout.
 
 An optional `stairs` array draws stair runs: each entry has an `id`, a
 `rect: [x1, y1, x2, y2]`, a `treads` count and a `direction` (`north`, `south`, `east` or
@@ -80,7 +80,7 @@ visible by default; walls and openings still come from `walls` and `openings`.
 
 Recommend a scope and explain which objects can be represented reliably. The user can add specific objects or areas. Interpret the paths against the source, keeping the site outline, both sides of paths, entrance gaps, and the main forms within structures. Record areas of uncertain use by their visible boundaries. Keep outlines open where the image crops them, and follow the agreed scope for paving marks, dots, and textures.
 
-The layout has `frame: [0, 0, width, height]` and a `paths` array. Each path has a unique `id`, a `layer`, and a `d` string. Separate commands and coordinates with spaces. Use absolute `M x y`, `L x y`, `C x1 y1 x2 y2 x y`, and a final `Z` to close a path. Supported layers are `L-SITE-EDGE`, `L-WALK`, `L-ZONE`, `L-PAVILION`, `L-FORM`, `L-AUX`, and `L-STAIR`. The full example is [examples/garden.json](../../../examples/garden.json); [examples/smoke.py](../../../examples/smoke.py) includes a minimal path.
+The layout has `frame: [0, 0, width, height]` and a `paths` array. Each path has a unique `id`, a `layer`, and a `d` string. Separate commands and coordinates with spaces. Use absolute `M x y`, `L x y`, `C x1 y1 x2 y2 x y`, and a final `Z` to close a path. Supported layers are `L-SITE-EDGE`, `L-WALK`, `L-ZONE`, `L-PAVILION`, `L-FORM`, `L-AUX`, and `L-STAIR`. The full example is examples/garden.json; examples/smoke.py includes a minimal path.
 
 ```bash
 .venv/bin/python skills/image-to-cad/scripts/convert.py landscape --source reference.png --layout layout.json --output landscape-v1

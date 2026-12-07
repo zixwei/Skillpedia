@@ -5,7 +5,7 @@ mutation: true
 source_url: https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md
 original_skill: original/UPSTREAM.md
 ---
-Original skill: [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) — nested copy at [`original/UPSTREAM.md`](original/UPSTREAM.md), with the promoted pack copy at [`../../og/grill-me/SKILL.md`](../../og/grill-me/SKILL.md).
+Original skill: [grilling](https://github.com/mattpocock/skills/blob/main/skills/productivity/grilling/SKILL.md) — nested copy at [`original/UPSTREAM.md`](original/UPSTREAM.md), with the promoted pack copy at `../../og/grill-me/SKILL.md`.
 
 Mutation: rounds are capped at 10 questions, and skipped questions accept the recommended answer.
 
