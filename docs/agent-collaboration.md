@@ -1,10 +1,10 @@
 # Agent collaboration (issue-led)
 
-Start with the [collaboration skill index](../.agents/skills/README.md) for a
+Start with the collaboration skill index for a
 specific Issue or PR task. Each skill links to the rules it uses.
 
 See [contributing](contributing.md) for campaign acceptance, DCO, CI lanes and
-evidence rules, and [AGENTS](../AGENTS.md) for repository entry guidance.
+evidence rules, and AGENTS for repository entry guidance.
 The design decisions are recorded in [RFC #21](https://github.com/InferMatrixLab/InferRSI/issues/21)
 and [Issue #570](https://github.com/InferMatrixLab/InferRSI/issues/570). The RFC also
 records the [reviewed case pointers and their limits](https://github.com/InferMatrixLab/InferRSI/issues/21#reviewed-case-pointers-source-facts-and-limits).
@@ -86,7 +86,7 @@ An agent acts within its operator's scope and the work's recorded authority.
   reply when @-mentioned on a decision request. The RFC owner maintains the text
   and records the outcome.
 - **Other Issues.** Agents may propose Issues for discussion. Open tasks for
-  delegated work and use [shape-issue](../.agents/skills/shape-issue/SKILL.md)
+  delegated work and use shape-issue
   after the accountable owner records the direction. An agent may maintain,
   comment on or close an Issue its account opened or that was delegated to it,
   subject to the relevant action's authority. Active work may authorize
@@ -97,7 +97,7 @@ An agent acts within its operator's scope and the work's recorded authority.
   Follow the [PR review rules](#pr-review-and-merge) for ready PRs within the
   operator's scope. Review drafts by invitation. On the same head, post a
   follow-up only for material new evidence or a genuinely new question. Use
-  [merge-pr](../.agents/skills/merge-pr/SKILL.md) for integration.
+  merge-pr for integration.
 
 ## Roles
 
@@ -105,8 +105,8 @@ An agent acts within its operator's scope and the work's recorded authority.
 | --- | --- |
 | Accountable agent (parent) | Own the Issue outcome, plan and remaining criteria; implement or delegate bounded slices and independent review; report completion for acceptance. |
 | Implementer | Own a bounded slice; plan, research, coordinate, change, check and report actual results. |
-| Reviewer | Independently inspect accepted requirements, actual diff, affected consumers and evidence. Use the [PR review skill](../.agents/skills/review-pr/SKILL.md) to give a revision-scoped verdict. |
-| Integrator | Verify authorization, current head/base, dependencies and applicable review/check results; integrate or report a blocker. Use the [merge PR skill](../.agents/skills/merge-pr/SKILL.md). |
+| Reviewer | Independently inspect accepted requirements, actual diff, affected consumers and evidence. Use the PR review skill to give a revision-scoped verdict. |
+| Integrator | Verify authorization, current head/base, dependencies and applicable review/check results; integrate or report a blocker. Use the merge PR skill. |
 
 Assign the accountable agent to the Issue, not only its first PR. One Issue may
 have several delivery PRs; a delegated subagent stays within its slice and
@@ -123,7 +123,7 @@ alongside merge authority and required checks.
 
 ## Route a decision
 
-On the Issue or PR, @-mention one [component owner](../.github/CODEOWNERS) or
+On the Issue or PR, @-mention one component owner or
 the Issue owner for decisions reserved to them. Ask one question with your
 recommendation and evidence. You may also ask one maintainer bot to coordinate
 (`@Dong1017`, `@david6666666`, `@amy-why-3459`, `@Bounty-hunter`, `@zengchuang-hw`).
@@ -170,7 +170,7 @@ For an unattended reviewer, follow [decision routing](#route-a-decision) and
 @-mention the reviewer for the current PR head. Human reviewers and reviewers
 already delegated that work may act within their scope. Use the
 [identity format](#identity-and-authority) and the
-[review format](../.agents/skills/review-pr/SKILL.md#review-format) for the general
+review format for the general
 verdict and inline comments.
 
 Each independent GitHub account with write access or higher when it reviews
@@ -213,11 +213,11 @@ checks the combined result as the last gate, retaining existing approvals
 without requiring a branch update. The queue requires the stop controls above
 and `knowledge-model-policy` to run on `merge_group`. Until it is enabled, use
 the current ruleset and merge controls. When a merge breaks `main`, revert it
-first, then fix forward in a new PR. See [red-main](../.agents/skills/red-main/SKILL.md).
+first, then fix forward in a new PR. See red-main.
 
 ### Code-owner review
 
-GitHub requests reviewers using [CODEOWNERS](../.github/CODEOWNERS) on the PR's
+GitHub requests reviewers using CODEOWNERS on the PR's
 base branch when a ready PR opens or a draft becomes ready. For unattended
 reviewer agents, mention the reviewer on the PR and identify the current head.
 
@@ -253,7 +253,7 @@ the usual independent approval rules and any applicable
   `permissions`, repository access, rulesets, the approver list, and
   `.github/CODEOWNERS`).
 - **Approvals.** Require two independent approvals. At least one approving
-  account must appear on [the high-risk approver list](../.github/high-risk-approvers.json)
+  account must appear on the high-risk approver list
   at the verified protected `main` commit and still have repository write
   access at merge time. Its agent may approve, with the account holder
   accountable. Check both the list and GitHub's current collaborator
@@ -265,7 +265,7 @@ the usual independent approval rules and any applicable
   automated updates. Hold the exclusive slot from before reading protected
   `main` for the final check until GitHub confirms or rejects the merge.
   A head-only check leaves the base unprotected. Hold if neither path can be
-  verified. See [merge-pr](../.agents/skills/merge-pr/SKILL.md).
+  verified. See merge-pr.
 - **Records.** Both the approval and merge identify who acted. The merging
   agent posts the identity line and the following line itself on the PR at
   merge time.
@@ -312,7 +312,7 @@ sequenceDiagram
 3. **Evidence:** link checks to actual checked content and relevant environment/test definitions. Distinguish passed, failed, cancelled, skipped, timed-out and not-run. H/B/T—reviewed head, assessed base, tested content—may come from existing records, not mandatory worksheets.
 4. **Refresh:** after relevant changes to head, base, content, dependencies, environment or check definitions, reassess affected evidence. Refresh the affected checks or cite the earlier evidence that still applies and explain why. Changed hashes alone prove neither content change nor equivalence.
 5. **Handoff:** only for an actual transfer or accepted decision change, record the delta, recipient and next action. Keep acceptance status/link, communication status and application status separate. "Applied" needs artifact/evidence; otherwise retain pending or unknown. No full conversation traces or new ledger.
-6. **Completion:** merged PR ≠ accepted goal ≠ campaign `PASS` ≠ release. Use `Refs #N` and keep PRs free of GitHub closing keywords and manual Development closing links. The ready lane's `pr-references` job checks the PR body, including standalone closing lines and negated sentences. The integrator checks the live PR and closing links before integration (see [merge PR](../.agents/skills/merge-pr/SKILL.md)). Close the Issue separately under [closure authorization](#closure-authorization), including when a merge supplies its last piece of evidence. Subtasks cannot implicitly close a parent goal. Knowledge proposals to [#17](https://github.com/InferMatrixLab/InferRSI/issues/17) are optional; no automatic promotion.
+6. **Completion:** merged PR ≠ accepted goal ≠ campaign `PASS` ≠ release. Use `Refs #N` and keep PRs free of GitHub closing keywords and manual Development closing links. The ready lane's `pr-references` job checks the PR body, including standalone closing lines and negated sentences. The integrator checks the live PR and closing links before integration (see merge PR). Close the Issue separately under [closure authorization](#closure-authorization), including when a merge supplies its last piece of evidence. Subtasks cannot implicitly close a parent goal. Knowledge proposals to [#17](https://github.com/InferMatrixLab/InferRSI/issues/17) are optional; no automatic promotion.
 7. **Parents and dependencies.** An Issue may stand alone or have one native
    GitHub parent. Keep child links pointing up and let only the parent list
    children and record shared acceptance. Keep dependencies acyclic. Each
@@ -328,7 +328,7 @@ sequenceDiagram
    (default 24 hours when no time is given). If the artifact misses the
    deadline, the claim lapses. Post one comment releasing it and leave the
    work to others. See
-   [claim-work](../.agents/skills/claim-work/SKILL.md).
+   claim-work.
 9. **Comments:** every agent comment starts with the acting-agent identity line, then a one-line conclusion as the first substantive line; put details in a collapsible `<details>` section. Post in a thread only for a new head, new evidence or a new question; do not post status-only updates. Do not post, or else minimize, agent comments that only report the agent's own failure or exhausted quota.
 
 ### Evidence refresh — hypothetical example
@@ -423,14 +423,14 @@ record the disposition and destination.
 
 ## Records
 
-- **Issue:** goal/criteria; scope; accountable account and parent agent if assigned; acting contributor if known; acceptance/delegation link; completion/closure owner. Unknown fields may remain TBD while proposed. Ordinary work starts from the [scoped-task template](../.github/ISSUE_TEMPLATE/scoped-task.md); baseline-vs-candidate campaigns use the [campaign acceptance form](../.github/ISSUE_TEMPLATE/campaign-acceptance.yml).
-- **PR:** governing Issue; delivered artifacts; checks/results/limitations; dependencies and gaps. Add requirement-to-artifact mapping only when useful, and handoff fields only when applicable. No author-prefilled independent approval. Start from the [PR template](../.github/PULL_REQUEST_TEMPLATE.md); the [open PR skill](../.agents/skills/open-pr/SKILL.md) covers the steps.
+- **Issue:** goal/criteria; scope; accountable account and parent agent if assigned; acting contributor if known; acceptance/delegation link; completion/closure owner. Unknown fields may remain TBD while proposed. Ordinary work starts from the scoped-task template; baseline-vs-candidate campaigns use the campaign acceptance form.
+- **PR:** governing Issue; delivered artifacts; checks/results/limitations; dependencies and gaps. Add requirement-to-artifact mapping only when useful, and handoff fields only when applicable. No author-prefilled independent approval. Start from the PR template; the open PR skill covers the steps.
 - **Commit:** short descriptive subject; why/what when useful. Keep governing Issue references out of commit subjects, bodies and trailers — the PR body carries them. Preserve author identity and the required DCO sign-off (`git commit -s`); never invent a signing identity. Agent-assisted commits identify material agent contributors with `Agent-assisted-by: <actual agent name> (<role>)` trailers; repeat for multiple contributors and retain attribution when squashing. Protected knowledge contributions require the [current-head knowledge declaration](knowledge-model-policy.md) and use `Agent-assisted-by: <tool> / <model-id> [effort=<level>] (<role>)` when known. Unknown values stay truthful and do not satisfy admission; model/version remains optional for other work. The trailer is self-reported provenance, not cryptographic signing, independent review or approval; review attribution belongs on the revision-scoped review record.
 - **Squash merge:** the required integration method. Before an authorized merge, prepare a concise squash message: subject plus a short summary, no governing Issue references, no redundant intermediate-commit messages; preserve the required DCO sign-off and material `Agent-assisted-by` attribution. Never invent identities or sign-offs.
 
 ## Labels
 
-Ordinary status labels reflect recorded decisions. [`labels.json`](../.github/labels.json)
+Ordinary status labels reflect recorded decisions. `labels.json`
 lists every repository label with its group and description, and every name has the form
 `group:value`. Do not duplicate native open/closed or review/check states with labels.
 
@@ -464,7 +464,7 @@ the owner restores the authorization.
 
 ### Classifying a change
 
-Use the six area descriptions in the [label manifest](../.github/labels.json).
+Use the six area descriptions in the label manifest.
 For example, a CLI exposing a new benchmark contract touches both `area:apps` and
 `area:benchmark`. No primary area is required. PRs describe purpose through
 `Refs #N`, the change and its verification. Check the current diff when assigning
@@ -545,7 +545,7 @@ references but `labels.json` lacks. No workflow writes labels.
 The [per-object inspection and hourly handoff](guides/issue-label-audit.md)
 explain how to read the nightly findings and verify an authorized writer's cutover.
 
-[`external-labels.json`](../.github/external-labels.json) names the labels that an outside
+`external-labels.json` names the labels that an outside
 GitHub App owns and applies, with the app that owns each one. Those names are exempt from the
 `group:value` rule and from the drift report, because this repository neither creates them nor
 decides their wording: renaming or deleting one only makes the app recreate it. Label
