@@ -108,7 +108,7 @@ python ${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cto-advisor/scripts/team_sca
 
 ## Related
 
-- Skill: [`cto-advisor`](${CLAUDE_PLUGIN_ROOT}/vendor/c-level-advisor/cto-advisor/SKILL.md)
+- Skill: [`cto-advisor`](../c-level-advisor/skills/cto-advisor/SKILL.md)
 - SLO: the `slo-architect` plugin
 
 ---

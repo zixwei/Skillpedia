@@ -34,7 +34,7 @@ Close with one sentence when you see:
 - A burst of PRs from one account in hours, each touching unrelated areas
 - Whitespace-only or rename-only changes during a points program
 
-Template: "Thanks for the effort here. This doesn't fit what the project needs right now, so I'm closing it. If you'd like to contribute, [these issues](link) are open and well scoped."
+Template: "Thanks for the effort here. This doesn't fit what the project needs right now, so I'm closing it. If you'd like to contribute, these issues are open and well scoped."
 
 ## Duplicates and claims
 
@@ -62,7 +62,7 @@ Keep these as GitHub saved replies so the hundredth answer is as kind as the fir
 - **Assigned elsewhere:** "Heads up: #N is assigned to @x. Please check with them on the issue before going further, so nobody's work is wasted."
 - **Merge main:** "This conflicts with a change that just landed. Could you merge `main` into your branch and push? Then I'll take another look."
 - **Screenshots:** "Could you add before/after screenshots (desktop and mobile)? It makes UI review much faster."
-- **Not right now:** "Thanks for this. It works, but it isn't something the project needs right now, so I'm closing it. [These issues](link) would be a great next pick."
+- **Not right now:** "Thanks for this. It works, but it isn't something the project needs right now, so I'm closing it. These issues would be a great next pick."
 - **Quality:** "Thanks for the effort. This needs more work than we can iterate on in review (X, Y). I'm closing it, and you're welcome to try another issue."
 
 ## After merging

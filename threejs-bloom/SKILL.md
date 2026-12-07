@@ -41,4 +41,4 @@ and LUTs. Load `$threejs-image-pipeline` only when bloom must be composed with
 several shared image-space systems.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE.upstream).

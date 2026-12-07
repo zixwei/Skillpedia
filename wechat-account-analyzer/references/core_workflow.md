@@ -232,7 +232,7 @@ python scripts/wechat_analyzer.py query --account_ids "账号ID"
 
 | 项目 | 内容 |
 |------|------|
-| 账号名称 | [{header.账号名}]({header.账号链接}) |
+| 账号名称 | [{header.账号名}](#) |
 | 公众号ID | {header.账号ID} |
 | 运营主体 | {header.认证信息}，为空时填"未认证" |
 | 账号简介 | {header.账号简介}，为空时填"无" |

@@ -138,7 +138,7 @@ For company-owned provisioning, the status response supplies `setup.tokenUrl`,
 `setup.submitUrl`, and `setup.installUrl`. They are stable authenticated QM entry
 links, not expiring tickets. Never invent URLs or mint launch tickets in the shell.
 
-On the web surface, post **[Set up Slack](setup.submitUrl)** once, using the returned
+On the web surface, post **Set up Slack** once, using the returned
 URL. The conversation renders one live checklist with all three links together in one message:
 **Create token**, **Submit token**, and **Add to Slack**, plus the instructional GIF.
 It checks progress in place without another assistant reply. Do not duplicate that
@@ -162,7 +162,7 @@ provisioning or create a duplicate. Retry the existing links or follow recovery 
 
 `installAvailable: true` without `setup` means the shared QM Slack app. In web chat, call
 the `card` tool with kind `add_to_slack` and reply with one short line. On other surfaces, link
-**[Add to Slack](installUrl)** using the returned `installUrl`. Do not name a workspace,
+**Add to Slack** using the returned `installUrl`. Do not name a workspace,
 mention unavailable setup, offer creating their own app, or use `createUrl`.
 
 Without managed installation, use the returned `createUrl` and the known dashboard's

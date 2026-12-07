@@ -65,7 +65,7 @@ OIL_MOTION_EFFECT="<当前 SKILL.md 所在的绝对目录>"
 
 3. **弹层必有动效**：**弹窗、抽屉、底部面板、菜单这类必须有动效的元素是基本要求，必须逐个深度检查并全部修到 ✗ 为 0**；其余按草稿逐条判断。
 4. **搜源码补盲区**：找出只在登录后或特定状态出现的弹层、列表增删、数字变化、页面切换，写进 `motion-plan.json`。
-5. **实现并验收**：优先用运行时 [assets/motion-kit.js](assets/motion-kit.js) 实现，最后跑 `--plan` 验收，交付说明附体检前后对比。
+5. **实现并验收**：优先用运行时 assets/motion-kit.js 实现，最后跑 `--plan` 验收，交付说明附体检前后对比。
 
 ## 主流程
 
@@ -111,7 +111,7 @@ node "$OIL_MOTION_EFFECT/scripts/spring.mjs" --tokens [--format css|tailwind|mot
 
 ### 3. 按效果库实现
 
-按要做的元素查 [references/patterns.md](references/patterns.md)（按外部动效站、GSAP、Motion、Codrops 的分类查找对应卡片见 [references/coverage.md](references/coverage.md)），只读用得到的那几张卡。每张卡给出目的、手感、参数、代码、常见错法和减少动态效果时的替代。重复出现的进出场、错峰、共享元素、裁切形变、数字滚动、滚动推进、按下反馈，优先用 [assets/motion-kit.js](assets/motion-kit.js)，见 [references/kit.md](references/kit.md)。实现时守住几条：
+按要做的元素查 [references/patterns.md](references/patterns.md)（按外部动效站、GSAP、Motion、Codrops 的分类查找对应卡片见 [references/coverage.md](references/coverage.md)），只读用得到的那几张卡。每张卡给出目的、手感、参数、代码、常见错法和减少动态效果时的替代。重复出现的进出场、错峰、共享元素、裁切形变、数字滚动、滚动推进、按下反馈，优先用 assets/motion-kit.js，见 [references/kit.md](references/kit.md)。实现时守住几条：
 
 - 只动 transform 和 opacity；动效从被操作的地方出发（设好 `transform-origin`）。
 - 业务状态立刻更新，不等动画播完；动画能被打断，新动画从当前位置接着走。

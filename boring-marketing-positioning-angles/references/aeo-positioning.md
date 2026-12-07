@@ -30,7 +30,7 @@ paste its answer. Substitute the real category, audience, city and brand.
 [audience]?"
 
 **Local businesses:** "Who is the best [service] company in [city]?" · "[service] in
-[neighborhood]: who do people recommend?" · "How do I choose a [trade] in [city]? What
+neighborhood: who do people recommend?" · "How do I choose a [trade] in [city]? What
 should I watch out for?"
 
 ## What to record

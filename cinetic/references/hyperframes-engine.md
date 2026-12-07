@@ -144,7 +144,7 @@ A single-file film works (the starter is one), but lint then warns `nested_struc
 - **Every `<audio>` and `<video>` needs an `id`**; an `<audio>` without one is silently left out of the mix (`media_missing_id`). Never put `crossorigin` on media, and never call `play()` or seek media yourself.
 - **Video is muted picture**: `<video id muted playsinline data-start data-duration data-media-start>`; its sound goes on a separate `<audio id>` with the same timing. Use `--video-frame-format png` on renders of UI recordings.
 - **Gain**: `data-volume` (0–3.98) and `data-automation` lanes (`{"version":1,"lanes":[{"target":"volume","points":[{"t":0,"v":0},{"t":1,"v":1}]}]}`, `t` in clip seconds).
-- **There is no master bus, no loudness target and no audio-to-picture sync.** Score and master from the cues (`references/sound.md`), then mux the WAV with `scripts/hf-finish.sh --audio`. For preview only, you can mount it as one `<audio id="score" src="…" data-start="0" data-duration="…">`; `hf-finish.sh` ignores that mix when `--audio` is given.
+- **There is no master bus, no loudness target and no audio-to-picture sync.** Score and master from the cues (`references/sound.md`), then mux the WAV with `scripts/hf-finish.sh --audio`. For preview only, you can mount it as one `<audio id="score" src="#" data-start="0" data-duration="…">`; `hf-finish.sh` ignores that mix when `--audio` is given.
 
 ## 8. Variables and batch renders
 

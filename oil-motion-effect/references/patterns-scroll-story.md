@@ -1,6 +1,6 @@
 # 滚动叙事与固定舞台动效
 
-主入口：[patterns.md](patterns.md)。落地页、品牌页、产品发布页的滚动驱动叙事专用卡片；全部基于 [assets/motion-kit.js](../assets/motion-kit.js) 的 `scrub`、`segment`、`ease`、`lerp`、`flip` 与 `morphClip` 实现，支持随时停手、往回滚原路倒放和「减少动态效果」静态定格。
+主入口：[patterns.md](patterns.md)。落地页、品牌页、产品发布页的滚动驱动叙事专用卡片；全部基于 assets/motion-kit.js 的 `scrub`、`segment`、`ease`、`lerp`、`flip` 与 `morphClip` 实现，支持随时停手、往回滚原路倒放和「减少动态效果」静态定格。
 
 ## 目录
 

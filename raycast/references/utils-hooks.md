@@ -198,7 +198,7 @@
 - [API 1.54.0] `showToast` while window closed (hotkey launch) → shown as HUD.
 - [API 1.50.0] global `Preferences.<CommandName>` / `Arguments.<CommandName>` types from `raycast-env.d.ts`; `disabledByDefault` commands; `icon@dark.png` auto dark variant; raw colors auto-contrast-adjusted (opt-out).
 - [API 1.49.0] `launchCommand` inter-extension + `fallbackText`.
-- [API 1.44.0] `closeMainWindow({ popToRootType: PopToRootType.Immediate | Suspended })`; `file`/`directory` preference types; `getFrontmostApplication`; Dropdown/Submenu support `onSearchTextChange/isLoading/throttle/filtering`; Detail markdown `![](${Icon.X})` and asset filenames.
+- [API 1.44.0] `closeMainWindow({ popToRootType: PopToRootType.Immediate | Suspended })`; `file`/`directory` preference types; `getFrontmostApplication`; Dropdown/Submenu support `onSearchTextChange/isLoading/throttle/filtering`; Detail markdown `![](#)` and asset filenames.
 - [API 1.43.0] ActionPanel `autoFocus` action; `Form.FilePicker`; async entry points for view/menu-bar commands warn.
 - [API 1.42.0] `launchCommand` (e.g. refresh menu-bar from view command); background interval min 10s.
 - [API 1.41.0] List `filtering={{ keepSectionOrder: true }}`; `onSelectionChange` type is `string | null`.

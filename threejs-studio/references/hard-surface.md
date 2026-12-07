@@ -75,4 +75,4 @@
     effects out of the installed model root or mark them for export exclusion.
 
 
-Adapted from Vibe3D (MIT), commit d8f86a02469eb862220c2fa4b2bb1fe4d03b41a3. LumosLab replaced the upstream-only checker command. Numerical clearances above are examples for the upstream metre-scale kit; use the current model's units and intended manufacturing gaps. See [license](licenses/vibe3d.txt).
+Adapted from Vibe3D (MIT), commit d8f86a02469eb862220c2fa4b2bb1fe4d03b41a3. LumosLab replaced the upstream-only checker command. Numerical clearances above are examples for the upstream metre-scale kit; use the current model's units and intended manufacturing gaps. See license.

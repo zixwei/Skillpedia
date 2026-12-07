@@ -127,7 +127,7 @@ pass that resolves placeholders in previously written posts:
 1. Read every previously written post in `cluster-<slug>/`.
 2. Search for `[INTERNAL-LINK: <anchor> -> <expected-filename.md>]` markers
    that match the just-written filename.
-3. Replace each match with a real markdown link: `[<anchor>](<filename.md>)`.
+3. Replace each match with a real markdown link: `[<anchor>](<#>)`.
 4. If no planned marker exists, do not edit automatically. Emit a proposed
    diff for user approval instead.
 
