@@ -15,7 +15,6 @@ tags: [learning, dashboard]
 
 | Progress | Completion | Reviews due |
 |---|---|---|
-| ![]({{subject}}/assets/progress.svg) | ![]({{subject}}/assets/completion.svg) | ![]({{subject}}/assets/forecast.svg) |
 
 ## 📚 Active subjects
 

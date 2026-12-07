@@ -226,4 +226,4 @@ Before wiring an inbound or outbound binary path on a real surface, check the pl
 | Returning binary in the tool response | Bloated context, some runtimes reject | Upload, return `{ key, url }` |
 | Assuming `passthroughBinaryImages` feeds tools | Tools still get only `$fromAI` params | Use the upload-and-pass-key pattern |
 | Default HTTP timeout on a slow generation endpoint | Call aborts mid-job, agent gets nothing | Bump `options.timeout` past expected duration |
-| Embedding video as `![]()` | Broken thumbnail on most surfaces | Use `[title](url)` link form for video |
+| Embedding video as `![]()` | Broken thumbnail on most surfaces | Use  link form for video |

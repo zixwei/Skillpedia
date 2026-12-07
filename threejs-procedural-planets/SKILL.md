@@ -53,4 +53,4 @@ body, and `$threejs-atmosphere-aerial-perspective` for scattering independent
 of planet generation. This skill owns the coupled planetary surface.
 
 
-Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See [LICENSE](LICENSE).
+Source: Scott Sun, MIT. Adapted by LumosLab: example assets remain linked to pinned upstream source; skill instructions and references are bundled. See LICENSE.

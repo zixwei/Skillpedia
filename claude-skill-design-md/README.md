@@ -126,7 +126,7 @@ The included `templates/showcase.html` ships with neutral placeholder content (a
 
 ## License
 
-Apache 2.0 — see [LICENSE](LICENSE).
+Apache 2.0 — see LICENSE.
 
 You can use, modify, fork, and redistribute this skill freely, including for commercial work. If you ship a derivative, keep the attribution.
 

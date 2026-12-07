@@ -104,7 +104,7 @@ The paired skill should explain:
 
 ### Optional Host Integration
 
-- Optional WebMCP host/browser/agent and annotation integration: see [Workbench Artifact](../../workbench-artifact/SKILL.md#optional-webmcp-host-bridge); keep file sync independent.
+- Optional WebMCP host/browser/agent and annotation integration: see [Workbench Artifact](../../grim-dev-workbench-artifact/SKILL.md#optional-webmcp-host-bridge); keep file sync independent.
 
 ### Current Workbenches
 - Workbench Artifact: `skills/artifacts/workbench-artifact/SKILL.md` plus `skills/artifacts/workbench-artifact/artifact/`

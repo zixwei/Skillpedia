@@ -673,7 +673,7 @@ Referer: http://target.com
 <iframe src="http://target.com" referrerpolicy="no-referrer">
 
 # sandbox属性
-<iframe sandbox="allow-scripts" src="...">` — 参数与载荷内容 _value_
+<iframe sandbox="allow-scripts">` — 参数与载荷内容 _value_
 
 **Flash/SWF**
 > Flash控制Referer

@@ -387,7 +387,7 @@ to 4.5 because every section was text beside one picture and nothing answered th
   deals `bleed`, `trio`, `strip`, `pair`, `wall` or `story` (below). Rooms keep their own grid.
 - **One display-type moment** (dealt `address|name`): `address` sets the street and district large (no street in the brief: the
   district alone, never an invented street, `copy.md`) right under the visit section's h2 ("Find us" at the page's h2 size, so the heading scale holds):
-  `<p class="type-moment"><a href="<map search>">Mill Street, Leith</a></p>`, page CSS
+  `<p class="type-moment"><a>Mill Street, Leith</a></p>`, page CSS
   `.type-moment { font: var(--display-weight) clamp(48px, 7vw, 104px)/1.02 var(--font-display);
   letter-spacing: -0.03em }`, one or two lines on the `.wrap`'s left line, the drawn underline on
   hover; `name` makes the
@@ -620,8 +620,8 @@ short page is for a place whose frames, counted as in Plan and length, total und
 
 - **UI** (`cards.md`): paste `assets/ui/<name>/fragment.html` into the slot its recipe gives and
   rewrite every name, number, subject and logo, and a loop's arriving text in `data-ui-opts` (its
-  `meta.json` `edit`). A pasted `<img src="assets/ui/icons/x.svg">` is the kit's sample mark: write
-  each as the client's tool, `<img data-icon="<id>" src="assets/icons/<id>.svg" alt="">`, and
+  `meta.json` `edit`). A pasted `<img>` is the kit's sample mark: write
+  each as the client's tool, `<img data-icon="<id>" alt="">`, and
   `icons.mjs scan --colour` fetches it. The product UI section shows the product's own subject, never a stand-in
   fragment. `data-ui-load` shows the kit's sample text: drafts only. None on gaming.
 - **Diagram cards** (`diagrams.md`): when the point is how things connect; tech 0 to 2 with pulses,

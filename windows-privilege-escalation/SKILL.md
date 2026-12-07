@@ -19,12 +19,12 @@ Before going deep, consider loading:
 
 ### Advanced Reference
 
-Also load [TOKEN_POTATO_TRICKS.md](./TOKEN_POTATO_TRICKS.md) when you need:
+Also load [TOKEN_POTATO_TRICKS.md](../windows-privilege-escalation-attack-playbook/TOKEN_POTATO_TRICKS.md) when you need:
 - Detailed Potato family comparison (JuicyPotato → GodPotato evolution)
 - OS-version-specific exploit selection
 - Required privileges and protocol details per variant
 
-Also load [UAC_BYPASS_METHODS.md](./UAC_BYPASS_METHODS.md) when you need:
+Also load [UAC_BYPASS_METHODS.md](../windows-privilege-escalation-attack-playbook/UAC_BYPASS_METHODS.md) when you need:
 - UAC bypass technique matrix (fodhelper, eventvwr, sdclt, etc.)
 - Auto-elevate binary abuse
 - Mock trusted directory tricks

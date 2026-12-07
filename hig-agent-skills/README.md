@@ -58,7 +58,7 @@ There is no onboarding website, browser intake, dashboard or setup server. The a
 Use apple-hig to review the navigation and accessibility of this iOS app.
 ```
 
-The agent loads 16 foundations, relevant platform/device and component references, and one hop of related guidance. The [routing helper](scripts/hig_route.py) resolves literal matches; the agent passes any explicit topic exclusions separately. File-only hosts follow the same protocol manually. Setup/help questions do not load the corpus.
+The agent loads 16 foundations, relevant platform/device and component references, and one hop of related guidance. The routing helper resolves literal matches; the agent passes any explicit topic exclusions separately. File-only hosts follow the same protocol manually. Setup/help questions do not load the corpus.
 
 Answers quote the operative source clause before applying it, preserving conditions, recommendation strength and exact specifications. Ordinary guidance never starts enforcement.
 

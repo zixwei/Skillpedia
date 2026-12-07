@@ -4,7 +4,7 @@
 
 The documented path for Zoom MCP is a **General app** using **user-level OAuth**.
 Each user authorizes with their own Zoom account, and the resulting bearer token is passed by
-the bundled connector in [`.mcp.json`](../../../.mcp.json).
+the bundled connector in `.mcp.json`.
 
 ## Step 1: Create a General App with User-Level OAuth
 
@@ -199,4 +199,4 @@ ZOOM_DOCS_MCP_ACCESS_TOKEN=your_docs_access_token
 ZOOM_REFRESH_TOKEN=your_refresh_token
 ```
 
-See also: [../../oauth/SKILL.md](../../oauth/SKILL.md)
+See also: [../oauth/SKILL.md](../oauth/SKILL.md)
