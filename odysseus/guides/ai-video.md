@@ -1,0 +1,189 @@
+# AI video guide
+
+Video models can make shots nobody could film: the past, the impossible, places you can't reach. Used carelessly they make the same glossy, floaty, forgettable video everyone else makes, cost a lot of credits, and drift faces from shot to shot. This guide covers when to use them, the still-first workflow, prompts, keeping characters consistent, what models do badly, credits, fixing shots, joining them, sound, and the rules, at three levels. Read `guides/no-slop.md` alongside it, `guides/models.md` for notes on the current tools (refreshed monthly), and `guides/characters.md` for keeping people the same.
+
+```sh
+node scripts/make.mjs --video script.txt --style <slug> --character card.txt --light "..." --shape 9:16 --cost 140 --tries 3 --out prompts.md
+node scripts/make.mjs --lint "the motion prompt"         # checks a prompt for what models do badly
+node scripts/camera.mjs --say "MCU, low, slow push in"   # one camera sentence
+```
+
+<!-- contents -->
+**Contents:** When to use a video model · Still first, then motion · Writing the motion prompt · Keeping characters consistent · What models do badly · Credits · Fixing a shot · Joining shots · Sound · Rules and disclosure · No slop with video models · Check before the edit · Stage gates for realistic AI video · Levels
+<!-- /contents -->
+
+## When to use a video model
+
+Use the cheapest way that keeps the promise (see `guides/plan.md`):
+
+| Use a video model for | Use something else for |
+|---|---|
+| History you can't film, fantasy, the impossible, scale (a city flooding, a planet forming) | Words, charts, maps and diagrams (code: exact and free) |
+| A short atmospheric shot between filmed or drawn parts | Your face and your hands (film them: trusted and consistent) |
+| A camera move through a picture you already made | Long dialogue scenes (lip sync and faces drift) |
+| Background plates behind real foregrounds | Anything with readable text, logos or exact numbers |
+
+## Still first, then motion
+
+The most reliable workflow is image to video:
+
+1. **Make the start still** in the style (from the library prompt), with the character card and the light card. Choose and approve it as a picture: size, angle, faces, hands, light.
+2. **Animate it** with a short motion prompt: the camera move and one action.
+3. **Review at full size,** frame by frame at the start and the end, where models go wrong most.
+
+Text-only video is fine for tests; for anything that must match other shots, start from an approved still. Approve stills before you spend credits on motion.
+
+`make.mjs --video` writes both prompts for every shot of a board script. The still prompt holds the style, the framing without moves, the character card (only in shots with a person) and the light card. The motion prompt holds one camera sentence, the action and "keep the style, the face, the clothes and the light". It also counts clips and credits.
+
+## Writing the motion prompt
+
+One shot, one camera move, one action, in plain words:
+
+```
+The camera pushes in slowly. The man lifts the cup to his mouth and stops. The steam rises.
+Keep the style, the face, the clothes and the light of the start frame.
+```
+
+- **Camera first,** then the subject's one action, then what else moves (steam, leaves, water), then what stays.
+- **Say what does not change:** "the background stays the same street", "the camera does not move".
+- **Short:** under about 60 words. The look is already in the start still.
+- **No hype words** ("cinematic, epic, 8k, masterpiece"): they pull every shot toward the same average look.
+- **Describe instead of naming artists.**
+- **Put unwanted things in the negative prompt** when the model has one; in the main prompt "no rain" can produce rain.
+
+`make.mjs --lint` flags hype words, more than one camera move, several actions in sequence, negatives, requests for text or logos, moves models fake badly, crowds, detailed hand work and named artists.
+
+### A labelled shot sheet for every clip
+
+Turn the idea into labelled parts before writing the prompt, so none is forgotten and each clip of a set is written the same way. Keep it as `shots.json` (or a table) in the project:
+
+- **scene:** the set (from `assets/sets/`), the time of day, the light.
+- **character:** the card from the bible, pasted word for word, and the reference sheet as an image.
+- **action:** one action, and what is in hand (a product named exactly as in the script).
+- **camera:** the shot size and one move, or locked off.
+- **timing:** the length, and on which second the action lands.
+- **negative:** what must not appear; it goes in the tool's negative field, not in the motion prompt.
+
+Then write each motion prompt from its fields, in plain words (`make.mjs --lint` checks it).
+
+## Keeping characters consistent
+
+Faces and clothes drifting between shots is the biggest problem with video models.
+
+- **A character card:** one fixed sentence (age, build, face, hair, clothes, one detail) pasted word for word into every still with that person.
+- **Reference pictures:** a front, three-quarter and profile picture of the character, made once and given to the model as references wherever it accepts them.
+- **The face in the start still.** Make sure the face is right in the still; models keep a face they are given far better than one they invent.
+- **Few characters, simple clothes.** One or two people per shot; solid colours over patterns.
+- **Hide what drifts:** silhouettes, backs of heads, hands, wide shots and shadows carry story without a face.
+- **Same light, same lens** in a scene; a change of light changes faces.
+
+## What models do badly
+
+| Weak spot | Work around it |
+|---|---|
+| Hands doing detailed work | Frame wider, cut to your own filmed hands |
+| Text, signs and logos | Add them in the edit or in code |
+| Fast or complex camera moves (orbits, whip pans, dolly zooms) | Slow simple moves; make fast ones in the edit |
+| Several people interacting | One or two people, simple action |
+| Physics (liquids, cloth, collisions) over many seconds | Short clips, cut on the action |
+| Long clips | Several short clips joined on action |
+| Exact facts (the right uniform, the right ship) | Check against the fact sheet; regenerate or cut |
+| Mouths and lip sync | Voice over pictures, not on-camera speech |
+
+## Credits
+
+- **Pilot one shot first:** the hardest one. If it fails three times, change the shot, not the prompt.
+- **Plan for tries:** about two per still and three per clip until your own numbers say otherwise. `make.mjs --video --cost --tries` and `brief.mjs --budget` add it up.
+- **Draft cheaply:** low resolution and short clips while choosing; full quality only for the shots in the cut.
+- **Don't queue while deciding.** Each queued clip spends credits before you have judged the last one.
+- **Upscale last,** once, after the edit is locked.
+
+## Fixing a shot
+
+- **Wrong from the first frame:** fix the start still, not the motion prompt.
+- **Good start, bad end:** trim; most clips have two good seconds.
+- **One bad moment:** cut away to a reaction or detail and back.
+- **Small flaws:** mask and patch in the edit, or cover with a caption only if the caption belongs there.
+- **Still wrong after three tries:** change the shot (a wider size, a different angle, a still with a camera move).
+
+## Joining shots
+
+- **End frame to start frame:** use the last frame of one clip as the start still of the next for a continuous move.
+- **Cut on action:** end a clip in the middle of a movement and start the next shot in the same movement.
+- **Match the colour** of all clips to one hero shot: `grade.mjs --match` (see `guides/colour.md`).
+- **One frame rate** for the whole video; convert all clips to it.
+
+## Sound
+
+Model audio is usually thin or wrong. Plan the sound separately (`guides/sound.md`): voice, music, and effects added in the edit, with room tone and ambience under every shot.
+
+## Rules and disclosure
+
+- **Label realistic AI content.** YouTube asks creators to disclose realistic altered or synthetic content, and TikTok and Meta label AI content. Read each platform's current rule.
+- **No real people's likenesses** without permission, and no AI pictures of real events passed off as records (`guides/research.md`).
+- **No copyrighted characters,** logos or a living artist's recognisable style.
+- **Generated pictures and clips carry hidden marks.** Most image and video models stamp an invisible watermark or a content record (such as SynthID or C2PA) that platforms can read, so assume they know it is AI. A film drawn in code or rendered in Blender has no such mark, which is one more reason the free ways suit a channel; it is not a way round the rules: realistic content still needs its label, and copied or mass-made work is still not paid.
+- **Mass-made, near-identical AI videos** are not paid on YouTube ("inauthentic content"). AI as a tool inside a real process is fine; AI as the whole process is not what people watch (`guides/lifecycle.md` stage 0).
+
+## No slop with video models
+
+- No slow push in on every shot, no floating weightless camera.
+- No glossy, over-sharp, over-saturated default look; choose a style and grade it.
+- No drifting faces between shots: use cards, references and approved stills.
+- No warped hands, melting backgrounds or garbled signs left in the cut.
+- No model audio left as the soundtrack.
+- No AI shot where a filmed or drawn one would be better and cheaper.
+
+## Check before the edit
+
+1. Every start still approved as a picture.
+2. `make.mjs --lint` shows no problems in the motion prompts you used.
+3. Faces, clothes and light match across shots.
+4. Hands, text, edges and backgrounds checked frame by frame.
+5. Credits spent are within the budget, with 20% left.
+6. AI content labelled where the platform asks.
+
+## Stage gates for realistic AI video
+
+For any AI video of a person doing real work (a repair, a build, a recipe, a craft), one rule sits above the rest: **the viewer can tell what changed, who changed it and how it happened.** A plain shot of someone doing the work convincingly beats a cinematic shot with a missing step. The model fills in everything you leave out (the face, the room, the tools, the order of the steps, the light) with the average of every AI video: golden light, a clean person posing, a wall that crumbles at a touch, a tool from nowhere. So decide it all first, and ask of every picture and clip: *if a real person did this and a phone propped up nearby filmed it, what would we see?*
+
+Each stage ends with a check; do not start the next stage until it passes.
+
+1. **Plan before you generate.** What the video is, who it is for, the one feeling it leaves. Write the real process first, including setup, fastening, drying and checks wherever they change the result, in the order a tradesperson would use: fix the cause, not only the surface; clear or cover the area before spraying; pull old nails before new board goes on; the right tool, held the way people hold it. A beat sheet, one line per shot: what is in the hands, where it came from, where it goes next. Real effort: walls do not fall at a touch, results take many strokes, the mess grows and never resets. AI only for shots you cannot film or draw; text, logos, numbers and charts go in the edit. *Check: a stranger reads the beat sheet and says "yes, that's how it really happens".*
+2. **Lock the character and the world.** A character card (face shape, eyes, hair and parting, skin, body, outfit, one detail such as hoops or a scar) pasted word for word; front, three-quarter and profile references given on every still; a location card (walls, floor, fixtures, window, light source) pasted every time; a kit list with a home for every tool (the tote by the door, the bucket by the wall, gloves and mask in the clean kit), so tools come out of the kit and go back to it. Dirty jobs get work clothes, and the dirt fits the job (white dust for drywall, wet patches for plumbing). *Check: someone could recognise the person and the room from the cards alone.*
+3. **Stills first, always.** Every start still made fresh from the references with the best image model to hand, never an edit of an edit (each edit drifts the face). Plain prompts: plain light (a ceiling bulb, an overcast window, a work light), sweat, flyaway hair, pores, cords, offcuts, footprints, a handmade result a little uneven; a focused or tired face, never a pose. Never write phone, camera or tripod in a still prompt: the model draws them. End a realistic still with "Real unedited photo, plain light, ordinary colours, mild noise. Fills the entire frame edge to edge, no border." `make.mjs --lint "..." --still` checks it. *Check, the face gate:* `gate.mjs face still.png ref.jpg` puts the still beside the references; same face, hair and body? five fingers and a real grip? no border, rounded frame or warped corner? Then all the stills on one sheet: the same room (a new angle that looks like another room is cut), the same outfit, dirt and progress only moving forward. **No clip until every still passes and the maker says the face is theirs.**
+4. **Motion prompts.** One clip, one camera move and one action, under 60 words, in the order camera, action, what else moves, what stays: "The camera stays still. She scrapes the wet drywall off the studs in slow, heavy strokes; chunks fall onto the drop cloth. Keep the same face, hair, clothes, room and light as the start frame." "Left hand steadies the square while the right hand draws one line" is easier to make and to check than "measure and cut the board". Slow, simple moves, an angle a person could set up, the point of contact in frame; one or two people; unwanted things in the negative field. Animate the hardest shot first and approve it before the rest. *Check: `make.mjs --lint` finds no hype words, no list of actions, no text or logos.*
+5. **Check every clip frame by frame.** `gate.mjs clip clip.mp4` lays it out at 4 frames a second. Cut or retake on: face drift, an extra person or stray hand, melting, a pop-in, floating, fake contact, a pose snap or a look at the camera, wrong physics, a glossy look, a change before the tool arrives. Then watch it at normal speed, pausing where the tool touches the material: is the grip right, does the other hand steady the piece, does the material change only after the action? Small pauses and re-grips stay. Keep the two good seconds. Three failed tries: change the shot (wider, another angle, hide the hands), never a fourth rewording. State the price before every retake.
+6. **Edit for a human feel.** The hook in the first second: the result or the problem, with the person visible. The pace of a real timelapse: the first stroke or cut at normal speed so the viewer learns the movement, the repeated middle at 2 to 8 times with light motion blur (`setpts`, `tmix`), back to normal speed when the technique changes, for a check or a fix, and an ending at real speed on the finished job. Waiting (glue, plaster, paint) shows the application, then a caption with the real wait ("4 hours later"). Speed only after the clip has been reviewed at normal speed; speed never hides a broken motion. Hard cuts, rhythm that varies, the end frame of one clip leading into the next (the last frame as the next start still, or Extend), tools where they were left. Colour matched to one hero clip; plain light, ordinary colours, very light grain (`noise=alls=2` at 4K), a slight hand drift, no movie grade. One frame rate; 2160x3840 for a vertical 4K export. `gate.mjs cut a.mp4 b.mp4` shows both sides of a cut: same outfit and dirt, the object facing the same way, the same stage of work or a time jump a viewer can account for.
+7. **Sound.** Never the model's own audio. A voice in short plain lines, loud and clear; room tone under every shot; real tool sounds (sanding, scraping, drilling, a tool set down) landing when and where the action happens.
+8. **Final check: would anyone comment "AI"?** A frame strip of the whole video with the face checked against the reference on every frame of the person. Watch once muted at normal speed: can you follow the work from setup to result? Once as a stranger scrolling, with sound. Once at publishing speed: are the important actions still visible? Cover the captions: could this frame come from any other AI video? Then it is not specific enough. Check every caption and label separately. The thumbnail is a real frame with the face visible and the text clear of it. Label AI where the platform asks. **The last test:** could someone who has never done this job explain the order of the work from the video? If they can only describe the result, find the missing shot.
+
+### A shot brief for every clip
+
+`gate.mjs brief` prints the form; fill one per clip in `shots.md`, and `gate.mjs briefs shots.md` checks that every part is there, each clip has one main action, and each start carries on from the last end.
+
+```
+## Shot 04
+Starting state: Unmarked board flat on the bench. Same rolled denim sleeves and square as the last clip.
+Visible action: Left hand holds the square against the board edge. Right hand draws one line, then lifts the pencil.
+Ending state: One line is visible. The board stays in place.
+Camera and pace: Fixed overhead view at normal speed. Both hands and the pencil tip stay in frame.
+Reject if: The line appears ahead of the pencil, the square shifts without being moved, or the sleeves change.
+```
+
+Track the object from brief to brief: marks, holes, screws, scraps, wet surfaces, clamps and debris carry forward, and every new change needs a visible cause or a labelled time jump.
+
+### Hard rules
+
+- No clip before the face is approved, and no still made from another still.
+- No skipped step, impossible grip or object that changes by itself left in: regenerate the shot, or film that insert on a phone with matching framing when it keeps failing. Never hide it with speed.
+- No hype words in prompts. When in doubt about a frame, cut it.
+- The price is stated before every spend.
+
+## Levels
+
+**First video.** Use the model for two or three shots only, each from an approved still, one move and one action each. Everything else filmed or drawn in code.
+
+**Getting good.** A character card and a light card for every scene, prompts from `make.mjs --video`, linted, a pilot of the hardest shot, drafts at low resolution, colour matched to one hero shot.
+
+**Pro.** Reference sheets per character, shot lists that hide what drifts, end-frame to start-frame continuity, a measured record of tries and credits per kind of shot, and AI shots that sit unnoticed between filmed and drawn ones.

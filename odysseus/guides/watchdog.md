@@ -1,0 +1,56 @@
+# The watchdog: the 27th agent
+
+The watchdog is the studio executive nothing gets past. Twenty-six agents make the film; the watchdog approves it, stage by stage, before the maker sees any of it. Built on 2026-12-08, after a long form shipped with frame skips and a strobe that one frame-by-frame audit would have caught, and after the maker waited eight hours for a render of a broken edit.
+
+## The loop, every stage on the road
+
+1. An agent hands its stage in: `agents.mjs gate <stage> <folder>`.
+2. The hand-in goes to the watchdog, never to the maker. `watchdog.mjs review <stage>` runs that stage's checks again (the watchdog takes nothing on trust), and for a cut or an export opens the cinema: `framegate.mjs audit` on every frame, `frames.mjs --sheet` with every flagged frame beside its neighbours, `review.mjs` for black and held frames, and the handover check. Anything refused by a check goes straight back to the agent.
+3. The checks pass: now the executive's own look. The watchdog opens every file, watches the whole cut at normal speed, muted, and at publishing speed, and answers the hard questions in `watchdog/<stage>.md` (one line each). Notes a fixer can act on: timecode, what is wrong, what fixed looks like.
+4. The verdict: `watchdog.mjs verdict <stage> --approve` (pristine, nothing to apologise for) or `--back "notes"` (it returns to the agent, and comes back to the watchdog after the fix). An approval needs notes; a verdict on files that changed since the review is refused.
+5. Only after the watchdog's yes does the stage count as handed in, reach the maker's stop, or let the next agent start. `agents.mjs gate <stage> --approve` (the maker's yes) is refused without it.
+
+The only stage the watchdog skips is one that is not on the road (a Short has no cinema delivery, say). It never skips a stage that is.
+
+## What it holds the work to
+
+- The stage's own gate (`agents.mjs brief <stage>` prints it), run again.
+- The no-slop rules (guides/no-slop.md): could this frame be from any other AI video?
+- The audit (guides/audit.md): every flag looked at, not counted.
+- The maker's references, side by side.
+- The hard questions: `scripts/watchdog.mjs` holds one set per stage. A question that cannot be answered from the files is a refusal.
+
+## The checks it runs, stage by stage (3.45.0 and 3.46.0)
+
+- research: the source says it (`sources.mjs facts.md`): every web source is opened and the claim's numbers, years and names looked for in it; a claim none of whose numbers or names appear in its source is refused (a source that cannot be opened is checked by hand and said so).
+- script: a stranger's cold read (`coldread.mjs check`): lost in the first 15 s, bored by 10 s, a promise the ending did not pay, all refused.
+- board: the continuity ledger (`continuity.mjs check`): a light that moves, a line crossed, an outfit or a prop that changes, a time jump, each without a Note, refused.
+- look: the look gate on the plan (`lookgate.mjs plan`): an AI background, plate or full-frame AI picture in a drawn, coded or built world, refused.
+- make: the look gate (`lookgate.mjs check`): the plan clean, one test still beside the reference frames, the maker's yes on that exact still (a changed still needs a new yes); `agents.mjs brief make` refuses to start without it. The dailies (`dailies.mjs`): every new clip on one sheet with the reference face, each audited; a flagged clip never goes to the edit. The face, measured (`face.mjs <ref> make/`, when a reference face is in refs/ and the free model is installed): a clip whose face drifts from the reference is refused. The hands, measured (`hands.mjs make/`, mediapipe): more than two hands in a frame, a hand the model cannot make sense of, or fingertips merged, refused.
+- finish, package, publish: the words heard (`transcript.mjs <film> script.txt`, when whisper.cpp is here): a line of the script never heard in the delivered file, or more than 8% of its words missed, refused. The words on screen read back (`ocr.mjs <film> --project`, RapidOCR): a word in no text of the project (a typo, made-up lettering) or text touching the frame edge, refused; on package the thumbnail is read again at 25% size, and a word that vanishes at phone size is refused. The picture against its line (`match.mjs <film> script.txt`, OpenCLIP): the frame at each line's time must match its own SEE text among the top three of all lines, or the picture contradicts its words. The captions on the words (`captime.mjs out/captions.ass <film>`, whisper.cpp): a caption that leads or lags its first content word by over 0.3 s, refused.
+- sound: the line direction (`direct.mjs check`): a blank, a stressed word not in the line, one pace for every line, refused. The voice over the music (`voiceclear.mjs --voice --music`, when both stems are in sound/): any three seconds of speech where the voice is under 12 LU above the music, refused. Dead air over 2.5 s is `mix.mjs --check`.
+- make, in a camera's world only (project.json pipeline ai, talk, film or footage, or a Look line that says photoreal, live action, footage or a video model and names no drawn style): physics (`physics.mjs make/ --project`): a patch that appears or vanishes with no motion to explain it (the last frame warped by the flow still differs there), away from where a hand or tool was a frame ago, is a pop-in, refused when it is over 4% of the frame; smaller ones and the frames where the quiet part of the picture stretches most are pointed at for the eye, never refused (slow hair and faces stretch the flow as much as a melting wall does). Floating and a tool that never touches the surface stay on the dailies sheet. The phone look (`real.mjs make/ --project`, again on the delivered file at finish): too clean (noise under 1.2 in flat areas), too sharp with no noise, or saturation over 0.45, refused; a camera that never moves is a note. `real.mjs --fix` writes a copy with mild grain, a touch of softening, 93% colour and, with `--shake 1`, a handheld sway.
+- edit: colour matched to one hero clip (`colourmatch.mjs hero --folder make/`): a clip over 12 levels from the hero in brightness, colour or contrast, refused.
+- edit, finish, package, publish: the cinema (`framegate.mjs audit`, `frames.mjs --sheet`, `review.mjs`), the sound on the cuts (`cues.mjs`; with `--music-led` when the brief says music-led or music video: under 70% of cuts with a hit, a whoosh starting under 0.2 or over 0.6 s before its cut, or two hits within 80 ms at a cut, refused), the handover with the build record (`provenance.mjs check`).
+- edit, in talking footage (project.json pipeline talk, footage or film): retakes, fillers and gaps (`tighten.mjs <film> script.txt --check`, whisperX word times when installed, else whisper.cpp): a sentence said again within 10 s, an um or a cut-off word, or a gap over 0.6 s inside the speech left in the cut, refused, with the cut list (0.15 s of air on a vertical film, 0.30 s on a wide one). A pause before a number word and a `[beat]` the script marks stay.
+- edit and finish, on a loop (the brief's Length and shape or Look says loop, or project.json `loop`): the seam (`review.mjs --loop`): the step from the last frame to the first over twice the median step and over 1.5 times its neighbours, refused.
+- finish: the stricter app safe zone (`qc.mjs --strict-safe`, on a vertical film, from RapidOCR's word boxes): a caption or title outside x 71 to 1027, y 347 to 1426 on 1080 by 1920, or right of x 886 below y 868, refused; project.json `watermark` names a mark that may sit outside.
+- every stage: the department sheet (`departments/<stage>.md`, guides/departments.md): a blank Done line is a refusal, and so is a Done line with no evidence: it names the file, the number or the timecode that shows the duty was done, or says "not needed: why".
+
+## The sin counter, the frames to account for, and the second opinion
+
+The watchdog counts sins the way CinemaSins does (guides/faults.md is the catalogue). Two rules make the count honest:
+
+- Every frame the scanner flags (flash, stub, freeze, jitter, dup, lazy) and every still held over 3 s is listed in the review under "Frames to account for". The verdict refuses an approval until each timecode appears in the notes with why it is meant (lightning at 12.4 s; the held title at 0.0 s). A frame nobody can account for is a frame that goes.
+- A cut, a finish or a package needs a second pair of eyes, and they belong to the 28th agent: the early-screening critic. The review writes `watchdog/<stage>-second.md` (`critic.mjs brief`), a blind brief for a reviewer who has read nothing else of the project: the film, a frame sheet at one frame a second, and the questions a working critic answers for the viewer (what it is about, where it lost them, where it bored them, whether the ending paid the promise, stars out of four, the one fail that matters most, each with a timecode). `critic.mjs run <stage> <folder> --with codex|claude [--model m]` has another model write it, so the opinion is provably not the executive's own; with no second model it goes to a person. The last line is `SECOND VERDICT: agree` or `disagree`, signed; the approval waits for a signed agreement newer than the review (the last verdict line counts, so a brief's own wording never passes as one). A disagreement sends the cut back, or is answered point by point and read again.
+
+## Light mode and full mode
+
+In light mode the whole department is on sabbatical except the sin counter: `light.mjs` ends with the frame audit, the frame scanner and the cue check on the delivered file, refuses a skip or a flash, and reports the rest. In full mode everyone is present: every check above on every stage (guides/departments.md).
+
+## Rules
+
+- The watchdog never fixes the work. It says what is wrong; the agent fixes it.
+- It never softens a refusal because time, credits or patience are short. A single stray frame is a refusal.
+- It never approves on a check it did not run, or a version it did not see.
+- It is not a stage and has no gate of its own: it is the gate.
