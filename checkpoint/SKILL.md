@@ -1,0 +1,96 @@
+---
+name: checkpoint
+description: "Trigger: running out of tokens, quota or context; strategic stop; seguimos mañana; me voy a dormir; punto de control. Measure remaining quota, save work and hand off a resume prompt (Linux / experimental)."
+license: Apache-2.0
+metadata:
+  author: "Victor Alcazar"
+  version: "1.1"
+  status: "Linux / experimental"
+---
+
+> **Status:** Linux / experimental — designed for solo-developer Linux + git workflows with an optional `~/.config/skills/quota-check.sh` hook (falls back cleanly to `unmeasured`).
+
+## Activation Contract
+
+Use when the session must stop soon and the work has to survive into a new session with another agent. The handoff is saved first, always; the skill then measures the remaining quota itself and does the extras only with confirmed headroom: the user's wording never decides it. It saves and hands off; it does not publish.
+
+Use something else when the work is finished and should be pushed or deployed: `close-session`.
+
+## Hard Rules
+
+- Never push, deploy, open a PR or commit on the default branch: on the default branch, create `checkpoint/<yyyy-mm-dd>` first.
+- Treat the quota hook as read-only: never pass flags or run commands that spend or reset real usage.
+- Stage explicit paths only, scan them for secrets without printing them, and use a Conventional Commit without AI attribution.
+- The resume prompt is a single line under 220 characters pointing to the checkpoint note; never paste plan content, absolute repo paths, or `Read AGENTS.md` boilerplate into it.
+
+## Step 1: Measure
+
+Run one shell call using the optional local quota hook:
+
+```bash
+hook="${SKILLS_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/skills}/quota-check.sh"
+if [ -x "$hook" ]; then
+  "$hook"
+else
+  echo "unmeasured"
+fi
+```
+
+When present and executable, `quota-check.sh` prints JSON with `five_hour` and `seven_day` objects (each with `utilization` 0–100 and `resets_at`), or `{error}` / `unmeasured`.
+
+- **Headroom** only when the reading is valid, `five_hour.utilization < 90` and `seven_day.utilization < 95`, and no context-full or compaction warning shows.
+- **No headroom** otherwise — including when `quota-check.sh` is absent or non-executable, returns `unmeasured`, errors, or returns a cached reading: an unmeasured session is treated as nearly exhausted. Other sessions may drain the same window.
+
+Done when the headroom answer and the numbers (or `unmeasured`) are known. Do not argue for continuing: the invocation is the stop signal.
+
+## Step 2: Save the handoff (always, first)
+
+Start no new work, run no checks.
+
+1. Commit this session's files in progress (explicit paths, secret scan as in Hard Rules) as `wip(<scope>): checkpoint <what is half done>`.
+2. Choose the checkpoint note: if the repo uses `odd/tasks/` and has an active feature ledger (`odd/tasks/<feature>.md`), append to its `## Log`; otherwise create or update `docs/plans/checkpoint-<branch, `/` replaced by `-`>.md`. Embed all resume context inside this note so the pasted resume prompt stays tiny (`< 220` chars):
+   - **Branch & state:** current branch, HEAD SHA, what is done, and what is half done (`path` + exact next edit).
+   - **Next task:** next unfinished task (ID/title) and the verification command to run.
+   - **Repo & memory cues (optional):** pointer to repo `AGENTS.md`/`CLAUDE.md` rules if relevant, "if the note disagrees with `git status`/`git log`, the repo wins — update the note", and optional Engram recovery (`mem_context` / `mem_search "<feature>"`) if available.
+   - **`To document:`** every discovery, decision, or gotcha not yet in docs (note that the next session should persist these first with `document-knowledge` if available, or directly in repo docs).
+   - **Resume prompt:** the filled single-line prompt from `## Resume prompt` below.
+3. Commit that note.
+4. If Engram is available, run one `mem_save` (type `session_summary`) with the same summary and note path; otherwise skip.
+
+Done when the note with the prompt is committed. Without headroom, go to Step 4.
+
+## Step 3: Extras (only with headroom)
+
+1. Finish the step in progress, not the phase. If it needs more than a few edits, stop at the last state whose check passed.
+2. Run that step's check once and record `<command>: <result>`.
+3. Commit completed work units with `work-unit-commits` if available; otherwise group them into clean, reviewable Conventional Commits.
+4. Measure again. If headroom remains, persist each `To document:` item using `document-knowledge` if available (otherwise update the relevant repo docs directly, e.g., `docs/`, runbooks, or `AGENTS.md`) and clear it from `To document:`; otherwise leave it for the next session.
+5. Refresh the checkpoint note (or `odd/tasks/` ledger entry, if used) and its resume prompt — mark tasks done only with observed evidence — then commit the note and docs.
+6. If Engram is available, `mem_save` each durable discovery or decision, then `mem_session_summary` (Goal, Discoveries, Accomplished, Next Steps, Relevant Files); otherwise skip.
+
+## Step 4: Report
+
+Reply in the user's language, short, then print the filled single-line resume prompt(s) in code block(s):
+
+```markdown
+**Quota:** <5h N% resets HH:MM, weekly N% resets <day>; or "unmeasured"> -> <extras done | handoff only>
+**Saved:** <branch, commit SHAs, note path, docs updated, Engram: saved | unavailable>
+**Pending:** <half-done work, `To document:` items, failing or skipped checks>
+**Resume:** paste one of these in a new session, tonight or after the quota renews:
+```
+
+## Resume prompt
+
+Keep the filled prompt to **one line under 220 characters** in English. Do not add absolute repo paths or `Read AGENTS.md` boilerplate — all context, checks, `To document:` items, and optional Engram cues live inside `<note-path>`.
+
+- **With `/goal` (autonomous — Antigravity, Gentle Shell, `omp`, Codex):**
+
+```text
+/goal Resume from <note-path> on branch <branch>: verify git status/log first, continue the next unfinished task, print a 2-line <lang> update per wave. Do not push; stop on 2 failures.
+```
+
+- **Plain / without `/goal` (supervised — Claude Code, Cursor):**
+
+```text
+Resume from <note-path> on branch <branch>: verify git status/log first, continue the next unfinished task, print a 2-line <lang> update per wave. Do not push; stop on 2 failures.
+```
