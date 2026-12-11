@@ -7,6 +7,7 @@ import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { marked } from 'marked';
 import { CATEGORIES_YML_PATH, skillMdPath } from '../../lib/site-paths.mjs';
+import { sanitizeHtml } from '../../lib/sanitize-html.mjs';
 
 export async function getStaticPaths() {
   const skills = await getCollection('skills');
@@ -32,9 +33,11 @@ const category = resolveCategory({
 // limit in the content-layer data store). Read the body from disk and
 // render it here with `marked`. Code blocks render without syntax
 // highlighting (no expressive-code), but stay readable and searchable.
+// `marked` does not sanitize: skill bodies are community content, so the
+// HTML is sanitized before it is injected with set:html.
 const raw = readFileSync(skillMdPath(entry.id), 'utf8');
 const body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
-const bodyHtml = marked.parse(body);
+const bodyHtml = sanitizeHtml(marked.parse(body));
 ---
 
 <StarlightPage
@@ -44,20 +47,29 @@ const bodyHtml = marked.parse(body);
     editUrl: norm.editUrl,
   }}
 >
-  <div data-pagefind-filter="category" data-pagefind-filter-value={category} style="display: none;">
-    {category}
+  {/*
+    data-pagefind-body: index only the skill content, not the Starlight
+    sidebar/header. Because skill pages carry this marker, Pagefind also
+    skips the /skills/N/ listing pages the batch script copies along
+    (they have no marker).
+  */}
+  <div data-pagefind-body>
+    <div data-pagefind-meta="title" style="display: none;">{norm.title}</div>
+    <div data-pagefind-filter="category" data-pagefind-filter-value={category} style="display: none;">
+      {category}
+    </div>
+    <p>
+      <a href={categoryUrl(category)}>Category: {category}</a>
+      {
+        norm.tags.length > 0 && (
+          <span>
+            {' · '}Tags: {norm.tags.join(', ')}
+          </span>
+        )
+      }
+    </p>
+    <div set:html={bodyHtml} />
   </div>
-  <p>
-    <a href={categoryUrl(category)}>Category: {category}</a>
-    {
-      norm.tags.length > 0 && (
-        <span>
-          {' · '}Tags: {norm.tags.join(', ')}
-        </span>
-      )
-    }
-  </p>
-  <div set:html={bodyHtml} />
   <hr />
   <p>
     <a href={norm.editUrl}>Improve this skill on GitHub</a>
