@@ -9,6 +9,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { createResolver, validateCategories, extractTags, extractCategory } from '../src/lib/categorize.mjs';
+import { isCandidateSkillDir, EXCLUDED_TEMPLATE_DIRS } from '../src/lib/skill-dirs.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const SITE_DIR = join(SCRIPT_DIR, '..');
@@ -22,7 +23,10 @@ const topN = (map, n) =>
 async function main() {
   const entries = await readdir(REPO_ROOT, { withFileTypes: true });
   const skillDirs = entries
-    .filter((e) => e.isDirectory() && !e.name.startsWith('.') && e.name !== 'site' && e.name !== 'node_modules')
+    .filter((e) => e.isDirectory() && isCandidateSkillDir(e.name))
+    .map((e) => e.name);
+  const excludedPresent = entries
+    .filter((e) => e.isDirectory() && EXCLUDED_TEMPLATE_DIRS.includes(e.name))
     .map((e) => e.name);
 
   let total = 0;
@@ -129,7 +133,11 @@ async function main() {
   const uncat = resolvedCategories.get('uncategorized') ?? 0;
 
   console.log('Skillpedia frontmatter audit');
-  console.log(`  skill directories: ${total}`);
+  console.log(`  candidate root directories: ${total}`);
+  console.log(
+    `  skills (count standard: root dir + parseable SKILL.md, templates excluded): ${total - missingSkillMd - unparseable}`,
+  );
+  console.log(`  excluded template dirs present: ${excludedPresent.join(', ') || 'none'}`);
   console.log(`  missing SKILL.md: ${missingSkillMd}`);
   console.log(`  wrong-case skill.md: ${wrongCase}`);
   console.log(`  unparseable frontmatter: ${unparseable}`);
