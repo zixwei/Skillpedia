@@ -1,0 +1,22 @@
+# Human risk reviews for skills, read by scripts/build-api.mjs.
+#
+# A skill NOT listed here is published in api/index.json with
+# `risk: unreviewed`. That is a default meaning nobody has reviewed it.
+# It is NOT a review conclusion.
+#
+# Frontmatter `risk:` values written by contributors (seen in the
+# 2026-12-11 census: critical, safe, offensive, unknown, none) are
+# published as `declaredRisk` only and never count as a review.
+#
+# The MCP server (packages/skillpedia-mcp) never returns script file
+# contents. For `unreviewed` and `high` skills it also says the scripts
+# must be checked by a human before anyone fetches them.
+#
+# Format (the build fails on a malformed entry or an unknown slug):
+#   reviews:
+#     <slug>:                # exact directory name, case-sensitive
+#       risk: low            # low | medium | high
+#       reviewedBy: zixwei   # GitHub username of the reviewer
+#       reviewedAt: 2026-12-11
+#       note: one line, optional
+reviews: {}
