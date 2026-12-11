@@ -1,6 +1,6 @@
 ---
 name: design-md-snowflake
-description: Snowflake DESIGN.md design specification: An analysis of Snowflake's design language — a bright enterprise site on white and cool-grey bands, where one sky blue carries every primary action, highlighted headline line and link, heavy Texta... Use when building a UI in the Snowflake style.
+description: "Snowflake DESIGN.md design specification: An analysis of Snowflake's design language — a bright enterprise site on white and cool-grey bands, where one sky blue carries every primary action, highlighted headline line and link, heavy Texta... Use when building a UI in the Snowflake style."
 ---
 
 # Snowflake DESIGN.md

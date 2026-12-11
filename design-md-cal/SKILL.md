@@ -1,6 +1,6 @@
 ---
 name: design-md-cal
-description: Cal DESIGN.md design specification: A clean, calendar-software-first interface anchored on white canvas with black primary CTAs and custom Cal Sans display typography. The system reads as friendly modern SaaS — generous whitespace, s... Use when building a UI in the Cal style.
+description: "Cal DESIGN.md design specification: A clean, calendar-software-first interface anchored on white canvas with black primary CTAs and custom Cal Sans display typography. The system reads as friendly modern SaaS — generous whitespace, s... Use when building a UI in the Cal style."
 ---
 
 # Cal DESIGN.md

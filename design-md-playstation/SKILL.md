@@ -1,6 +1,6 @@
 ---
 name: design-md-playstation
-description: Playstation DESIGN.md design specification: | A three-surface marketing system organized around alternating black, white, and PlayStation Blue chapters that scroll past the viewer like a console launch trailer. Each section has a single edit... Use when building a UI in the Playstation style.
+description: "Playstation DESIGN.md design specification: | A three-surface marketing system organized around alternating black, white, and PlayStation Blue chapters that scroll past the viewer like a console launch trailer. Each section has a single edit... Use when building a UI in the Playstation style."
 ---
 
 # Playstation DESIGN.md

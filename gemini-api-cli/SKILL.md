@@ -1,6 +1,6 @@
 ---
 name: gemini-api-cli
-description: Use when an agent needs Gemini multimodal abilities from the shell: generate or edit images, audio, music, video, transcribe recordings, analyze files, or run a managed agent. Needs a Gemini API key.
+description: "Use when an agent needs Gemini multimodal abilities from the shell: generate or edit images, audio, music, video, transcribe recordings, analyze files, or run a managed agent. Needs a Gemini API key."
 ---
 来源:https://github.com/google-gemini/gemini-api-cli (2026-11-24 ET 核实, stars 1,664, 语言 Go, 许可证 Apache-2.0, 上游提交 52636d1). 帖子来源:https://x.com/0xjackkk/status/2125052495596859770 (@0xjackkk, 2026-11-23 ET).
 

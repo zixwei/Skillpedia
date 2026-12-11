@@ -1,6 +1,6 @@
 ---
 name: veo-video-prompting
-description: Veo video prompting guide: 14-component prompt structure, vocabulary reference.
+description: "Veo video prompting guide: 14-component prompt structure, vocabulary reference."
 ---
 
 # VEO 3.1 / VEO 3 — Prompting Guide

@@ -1,0 +1,66 @@
+name: Deploy Skillpedia site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '*/SKILL.md'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - '*/SKILL.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install dependencies
+        working-directory: site
+        run: npm ci
+      - name: Audit frontmatter
+        working-directory: site
+        run: npm run audit:check
+      - name: Build site
+        working-directory: site
+        env:
+          NODE_OPTIONS: --max-old-space-size=8192
+        run: npm run build
+      - name: Build metrics
+        run: |
+          echo "dist size:"; du -sh site/dist
+          echo "dist files:"; find site/dist -type f | wc -l
+      - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

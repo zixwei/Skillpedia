@@ -1,6 +1,6 @@
 ---
 name: design-md-loom
-description: Loom DESIGN.md design specification: An analysis of Loom's design language — a friendly, video-first SaaS system built on crisp white paper, a single confident cobalt blue, and oversized pillowy rounded surfaces. Charlie Display sets... Use when building a UI in the Loom style.
+description: "Loom DESIGN.md design specification: An analysis of Loom's design language — a friendly, video-first SaaS system built on crisp white paper, a single confident cobalt blue, and oversized pillowy rounded surfaces. Charlie Display sets... Use when building a UI in the Loom style."
 ---
 
 # Loom DESIGN.md

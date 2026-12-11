@@ -1,6 +1,6 @@
 ---
 name: creative-intake
-description: Creative brief intake: 7 required questions (purpose, audience, platform, tone, references, outcome, constraints), conversational technique.
+description: "Creative brief intake: 7 required questions (purpose, audience, platform, tone, references, outcome, constraints), conversational technique."
 ---
 
 # Creative Intake

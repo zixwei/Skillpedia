@@ -1,6 +1,6 @@
 ---
 name: ai-data-analysis
-description: Analyze data with AI and build no-code apps (vibe coding): let AI describe the data first, then ask questions and verify each finding; prototype an app, test, iterate, and deploy against real scenarios. Use when analyzing a dataset, researching a topic, or building a small app without writing code.
+description: "Analyze data with AI and build no-code apps (vibe coding): let AI describe the data first, then ask questions and verify each finding; prototype an app, test, iterate, and deploy against real scenarios. Use when analyzing a dataset, researching a topic, or building a small app without writing code."
 ---
 
 # AI Data Analysis and No-Code App Building

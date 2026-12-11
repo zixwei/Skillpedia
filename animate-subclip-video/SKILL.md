@@ -1,6 +1,6 @@
 ---
 name: animate-subclip-video
-description: Build one animation for a Subclip project, deciding in the order that makes it feel right: should it move at all, what is its purpose, which tool, which properties, which curve and duration, how it exits. Use when asked to animate a layer, title, lower third, caption, overlay or transition, or to add motion to a clip. For critique use review-animations; for a whole-project audit use improve-animations.
+description: "Build one animation for a Subclip project, deciding in the order that makes it feel right: should it move at all, what is its purpose, which tool, which properties, which curve and duration, how it exits. Use when asked to animate a layer, title, lower third, caption, overlay or transition, or to add motion to a clip. For critique use review-animations; for a whole-project audit use improve-animations."
 ---
 
 # Animate

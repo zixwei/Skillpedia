@@ -1,6 +1,6 @@
 ---
 name: design-md-midjourney
-description: Midjourney DESIGN.md design specification: An analysis of Midjourney's design language — a two-faced system: a midnight-indigo landing page set in JetBrains Mono under a warped ASCII-art wordmark, with color-coded glass pill buttons, and a... Use when building a UI in the Midjourney style.
+description: "Midjourney DESIGN.md design specification: An analysis of Midjourney's design language — a two-faced system: a midnight-indigo landing page set in JetBrains Mono under a warped ASCII-art wordmark, with color-coded glass pill buttons, and a... Use when building a UI in the Midjourney style."
 ---
 
 # Midjourney DESIGN.md

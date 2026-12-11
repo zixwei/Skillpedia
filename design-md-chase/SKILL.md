@@ -1,6 +1,6 @@
 ---
 name: design-md-chase
-description: Chase DESIGN.md design specification: An inspired interpretation of Chase's design language — a high-trust consumer-banking system built on a single saturated Chase Blue, a deliberately separate "open an account" green, and Open Sans h... Use when building a UI in the Chase style.
+description: "Chase DESIGN.md design specification: An inspired interpretation of Chase's design language — a high-trust consumer-banking system built on a single saturated Chase Blue, a deliberately separate \"open an account\" green, and Open Sans h... Use when building a UI in the Chase style."
 ---
 
 # Chase DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-aljazeera
-description: Aljazeera DESIGN.md design specification: An analysis of Al Jazeera's design language — a hard-news editorial system built on flat white paper and dense Roboto headline stacks, signed by one saturated orange used as logo block and section-... Use when building a UI in the Aljazeera style.
+description: "Aljazeera DESIGN.md design specification: An analysis of Al Jazeera's design language — a hard-news editorial system built on flat white paper and dense Roboto headline stacks, signed by one saturated orange used as logo block and section-... Use when building a UI in the Aljazeera style."
 ---
 
 # Aljazeera DESIGN.md

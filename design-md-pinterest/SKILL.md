@@ -1,6 +1,6 @@
 ---
 name: design-md-pinterest
-description: Pinterest DESIGN.md design specification: | A photography-first discovery system organized around the Pinterest Red CTA, the masonry pin grid, and a soft warm-cream chrome that gets out of the imagery's way. The home page is a content-disc... Use when building a UI in the Pinterest style.
+description: "Pinterest DESIGN.md design specification: | A photography-first discovery system organized around the Pinterest Red CTA, the masonry pin grid, and a soft warm-cream chrome that gets out of the imagery's way. The home page is a content-disc... Use when building a UI in the Pinterest style."
 ---
 
 # Pinterest DESIGN.md

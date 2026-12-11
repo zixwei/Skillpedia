@@ -1,9 +1,10 @@
-<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/init/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
-
 ---
 name: init-pipecat
 description: Scaffold a new Pipecat project with guided setup
 ---
+
+<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/init/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
+
 
 Scaffold a new Pipecat project by collecting configuration from the user and running `pipecat init` in non-interactive mode.
 

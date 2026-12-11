@@ -1,6 +1,6 @@
 ---
 name: design-md-dribbble
-description: Dribbble DESIGN.md design specification: An analysis of Dribbble's design language — a white, gallery-first marketplace set in Mona Sans, where near-black ink pills carry every action, a single pink marks search and highlighted words, lil... Use when building a UI in the Dribbble style.
+description: "Dribbble DESIGN.md design specification: An analysis of Dribbble's design language — a white, gallery-first marketplace set in Mona Sans, where near-black ink pills carry every action, a single pink marks search and highlighted words, lil... Use when building a UI in the Dribbble style."
 ---
 
 # Dribbble DESIGN.md

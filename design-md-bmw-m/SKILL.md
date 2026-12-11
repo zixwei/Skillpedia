@@ -1,6 +1,6 @@
 ---
 name: design-md-bmw-m
-description: Bmw-m DESIGN.md design specification: A motorsport-engineering interface anchored on a near-black canvas with white BMW Type Next Latin display headlines in confident UPPERCASE. The brand carries no decorative voltage — its energy come... Use when building a UI in the Bmw-m style.
+description: "Bmw-m DESIGN.md design specification: A motorsport-engineering interface anchored on a near-black canvas with white BMW Type Next Latin display headlines in confident UPPERCASE. The brand carries no decorative voltage — its energy come... Use when building a UI in the Bmw-m style."
 ---
 
 # Bmw-m DESIGN.md

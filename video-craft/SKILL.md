@@ -1,6 +1,6 @@
 ---
 name: video-craft
-description: What makes a video good: hooks, pacing, hierarchy, type, motion, captions, audio, platform norms and a pre-publish check.
+description: "What makes a video good: hooks, pacing, hierarchy, type, motion, captions, audio, platform norms and a pre-publish check."
 ---
 
 # video-craft

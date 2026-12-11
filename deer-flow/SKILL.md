@@ -1,6 +1,6 @@
 ---
 name: deer-flow
-description: ByteDance DeerFlow deep-research agent platform + skill set: 23 public skills (deep research, consulting-grade reports, data analysis, PPT/video/podcast generation) + 4 maintainer skills, plus an HTTP API. Use for deep research and report generation.
+description: "ByteDance DeerFlow deep-research agent platform + skill set: 23 public skills (deep research, consulting-grade reports, data analysis, PPT/video/podcast generation) + 4 maintainer skills, plus an HTTP API. Use for deep research and report generation."
 license: MIT
 ---
 来源:https://github.com/bytedance/deer-flow (2026-11-19 ET 核实,上游提交 5bb4da9,85,539 stars,许可证 MIT).X @RachidSettas 2026-11-19 帖子推荐,用户 2026-11-19 下令入库(原定只收 consulting-analysis 子目录,用户同日改令整个装).

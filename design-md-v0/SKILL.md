@@ -1,6 +1,6 @@
 ---
 name: design-md-v0
-description: V0 DESIGN.md design specification: An analysis of v0's design language — a near-monochrome product site on an off-white canvas, where a single prompt box carries the home page, Geist headlines run with tight negative tracking, every... Use when building a UI in the V0 style.
+description: "V0 DESIGN.md design specification: An analysis of v0's design language — a near-monochrome product site on an off-white canvas, where a single prompt box carries the home page, Geist headlines run with tight negative tracking, every... Use when building a UI in the V0 style."
 ---
 
 # V0 DESIGN.md

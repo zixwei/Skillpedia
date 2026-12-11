@@ -1,6 +1,6 @@
 ---
 name: design-md-binance
-description: Binance DESIGN.md design specification: A confident financial-platform interface anchored on a deep near-black canvas, where Binance's iconic yellow (#FCD535) carries every primary CTA, brand accent, and value-claim moment. Type runs Bin... Use when building a UI in the Binance style.
+description: "Binance DESIGN.md design specification: A confident financial-platform interface anchored on a deep near-black canvas, where Binance's iconic yellow (#FCD535) carries every primary CTA, brand accent, and value-claim moment. Type runs Bin... Use when building a UI in the Binance style."
 ---
 
 # Binance DESIGN.md

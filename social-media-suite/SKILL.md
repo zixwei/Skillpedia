@@ -1,6 +1,6 @@
 ---
 name: social-media-suite
-description: Social media management suite built with Claude Code primitives: 11 agents, 9 skills, 7 hooks, 5 playbooks for planning, brand voice, review and publishing. Use when managing social content end to end.
+description: "Social media management suite built with Claude Code primitives: 11 agents, 9 skills, 7 hooks, 5 playbooks for planning, brand voice, review and publishing. Use when managing social content end to end."
 license: 无 LICENSE 文件
 ---
 来源:https://github.com/idapixl/social-media-suite (2026-11-19 ET 核实,上游提交 d571cea,12 stars,无 LICENSE 文件).X @RachidSettas 2026-11-19 帖子推荐,用户 2026-11-19 下令入库.

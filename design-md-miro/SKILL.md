@@ -1,6 +1,6 @@
 ---
 name: design-md-miro
-description: Miro DESIGN.md design specification: Miro presents itself as the AI-powered visual workspace through a confident, almost playful brand voice — anchored by its signature canary yellow ({colors.brand-yellow}) wordmark over white canvas,... Use when building a UI in the Miro style.
+description: "Miro DESIGN.md design specification: Miro presents itself as the AI-powered visual workspace through a confident, almost playful brand voice — anchored by its signature canary yellow ({colors.brand-yellow}) wordmark over white canvas,... Use when building a UI in the Miro style."
 ---
 
 # Miro DESIGN.md

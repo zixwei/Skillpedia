@@ -1,6 +1,6 @@
 ---
 name: cinematic-video-conventions
-description: Cinematic video conventions: 2.39:1 framing, 24fps, shot duration, color grade profiles, layered audio, score selection.
+description: "Cinematic video conventions: 2.39:1 framing, 24fps, shot duration, color grade profiles, layered audio, score selection."
 ---
 
 # Cinematic Video Pipeline

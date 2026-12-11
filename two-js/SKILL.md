@@ -1,6 +1,6 @@
 ---
 name: two-js
-description: Use when drawing 2D vector animation on the web: shapes, paths, and scenes rendered to SVG, Canvas, or WebGL.
+description: "Use when drawing 2D vector animation on the web: shapes, paths, and scenes rendered to SVG, Canvas, or WebGL."
 ---
 来源:https://github.com/jonobr1/two.js (2026-11-15 ET 核实,stars 8,736,语言 JavaScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

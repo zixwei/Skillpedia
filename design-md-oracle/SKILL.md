@@ -1,6 +1,6 @@
 ---
 name: design-md-oracle
-description: Oracle DESIGN.md design specification: An analysis of Oracle's design language — an enterprise system built on a warm neutral ladder rather than a colour palette. Six numbered greys carry almost every surface, a single dark charcoal car... Use when building a UI in the Oracle style.
+description: "Oracle DESIGN.md design specification: An analysis of Oracle's design language — an enterprise system built on a warm neutral ladder rather than a colour palette. Six numbered greys carry almost every surface, a single dark charcoal car... Use when building a UI in the Oracle style."
 ---
 
 # Oracle DESIGN.md

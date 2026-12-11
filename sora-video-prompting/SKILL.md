@@ -1,6 +1,6 @@
 ---
 name: sora-video-prompting
-description: Sora 2 prompting craft: prose+cinematography+action-beats template, advanced fields (lenses, filtration, grade), color palette technique.
+description: "Sora 2 prompting craft: prose+cinematography+action-beats template, advanced fields (lenses, filtration, grade), color palette technique."
 ---
 
 # Sora 2 — Prompting Guide

@@ -1,6 +1,6 @@
 ---
 name: design-md-notion
-description: Notion DESIGN.md design specification: Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-n... Use when building a UI in the Notion style.
+description: "Notion DESIGN.md design specification: Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-n... Use when building a UI in the Notion style."
 ---
 
 # Notion DESIGN.md

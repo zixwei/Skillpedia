@@ -1,6 +1,6 @@
 ---
 name: design-md-circleci
-description: Circleci DESIGN.md design specification: An analysis of CircleCI's design language — a cool-grey developer-platform system that alternates pale #f4f6f9 bands with deep navy panels, sets light-weight Inter headlines against oversized Space... Use when building a UI in the Circleci style.
+description: "Circleci DESIGN.md design specification: An analysis of CircleCI's design language — a cool-grey developer-platform system that alternates pale #f4f6f9 bands with deep navy panels, sets light-weight Inter headlines against oversized Space... Use when building a UI in the Circleci style."
 ---
 
 # Circleci DESIGN.md

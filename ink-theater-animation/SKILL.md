@@ -1,6 +1,6 @@
 ---
 name: ink-theater-animation
-description: Ink-theater explainer animation method: concept-to-metaphor generator (action/object/mascot), archetypes, strict color grammar.
+description: "Ink-theater explainer animation method: concept-to-metaphor generator (action/object/mascot), archetypes, strict color grammar."
 ---
 
 # Ink Theater — hand-drawn "moving art" (creative skill)

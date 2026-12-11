@@ -1,6 +1,6 @@
 ---
 name: talking-head-generation
-description: AI talking-head generation (SadTalker/MuseTalk): expression scale, still mode, preprocess, audio-first workflow.
+description: "AI talking-head generation (SadTalker/MuseTalk): expression scale, still mode, preprocess, audio-first workflow."
 ---
 
 # Talking Head Generation Usage for OpenMontage

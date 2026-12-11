@@ -1,6 +1,6 @@
 ---
 name: design-reference-galleries
-description: Before designing, study real work in reference galleries: fonts on Fontshare, motion on 60fps, CTA sections, landing pages, font pairings, and design systems. Use when the user asks for design ideas, or before starting any page, brand, or UI design.
+description: "Before designing, study real work in reference galleries: fonts on Fontshare, motion on 60fps, CTA sections, landing pages, font pairings, and design systems. Use when the user asks for design ideas, or before starting any page, brand, or UI design."
 ---
 
 # Design Reference Galleries - Study Before Designing

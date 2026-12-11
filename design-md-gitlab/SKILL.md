@@ -1,6 +1,6 @@
 ---
 name: design-md-gitlab
-description: Gitlab DESIGN.md design specification: An analysis of GitLab's design language — a square-cornered, near-black and off-white enterprise system that alternates graphite bands with paper-white pricing grids, sets everything in GitLab Sans... Use when building a UI in the Gitlab style.
+description: "Gitlab DESIGN.md design specification: An analysis of GitLab's design language — a square-cornered, near-black and off-white enterprise system that alternates graphite bands with paper-white pricing grids, sets everything in GitLab Sans... Use when building a UI in the Gitlab style."
 ---
 
 # Gitlab DESIGN.md

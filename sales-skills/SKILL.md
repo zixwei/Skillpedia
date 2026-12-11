@@ -1,6 +1,6 @@
 ---
 name: sales-skills
-description: Thirty-one agent skills for outbound sales: finding leads, verifying them, writing cold email that gets replies, and keeping a sending domain alive. Use when doing outbound sales.
+description: "Thirty-one agent skills for outbound sales: finding leads, verifying them, writing cold email that gets replies, and keeping a sending domain alive. Use when doing outbound sales."
 license: MIT
 ---
 来源:https://github.com/manypicom/sales-skills (2026-11-19 ET 核实,上游提交 6ac9a24,4 stars,许可证 MIT).X @RachidSettas 2026-11-19 帖子推荐,用户 2026-11-19 下令入库.

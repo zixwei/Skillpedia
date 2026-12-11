@@ -1,6 +1,6 @@
 ---
 name: history-shorts-prompt
-description: Make a faceless AI history/biography vertical Short with Claude Code. A complete guiding prompt (English + Chinese versions): act as animation director, production designer and continuity supervisor; confirm story, protagonist, audience, duration and language first; lock a Production Bible (protagonist/style/scene/camera); run a 6-step pipeline (script, storyboard, image prompts, video prompts, voiceover, visual continuity check). Format 9:16, 30-90 seconds, 10-15 shots, 4-8 seconds each, one subtitle line per shot (max 8 words), 24fps. Use when making a vertical history/biography short video.
+description: "Make a faceless AI history/biography vertical Short with Claude Code. A complete guiding prompt (English + Chinese versions): act as animation director, production designer and continuity supervisor; confirm story, protagonist, audience, duration and language first; lock a Production Bible (protagonist/style/scene/camera); run a 6-step pipeline (script, storyboard, image prompts, video prompts, voiceover, visual continuity check). Format 9:16, 30-90 seconds, 10-15 shots, 4-8 seconds each, one subtitle line per shot (max 8 words), 24fps. Use when making a vertical history/biography short video."
 ---
 
 # History Shorts Prompt

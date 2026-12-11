@@ -1,6 +1,6 @@
 ---
 name: claude-recap
-description: Build a Spotify Wrapped / YouTube Recap style "Claude Recap" of someone's year with Claude, as tap-through story cards. Covers Chat, Code or both: counts real Claude Code activity from its local logs and pulls highlights from chat history and memory. From Claude chat it first asks which scope the person wants; from Claude Code it does a Code-only recap. Use when asked for a Claude Recap, Claude Wrapped, a year in review with Claude, or stats on how they used Claude this year.
+description: "Build a Spotify Wrapped / YouTube Recap style \"Claude Recap\" of someone's year with Claude, as tap-through story cards. Covers Chat, Code or both: counts real Claude Code activity from its local logs and pulls highlights from chat history and memory. From Claude chat it first asks which scope the person wants; from Claude Code it does a Code-only recap. Use when asked for a Claude Recap, Claude Wrapped, a year in review with Claude, or stats on how they used Claude this year."
 ---
 
 # Claude Recap

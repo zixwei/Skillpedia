@@ -1,6 +1,6 @@
 ---
 name: design-md-openai
-description: Openai DESIGN.md design specification: An editorial, library-like marketing system anchored on a near-monochrome stage — black ink, paper white, and a single soft-gray utility surface — that lets full-bleed photography and gradient-mesh... Use when building a UI in the Openai style.
+description: "Openai DESIGN.md design specification: An editorial, library-like marketing system anchored on a near-monochrome stage — black ink, paper white, and a single soft-gray utility surface — that lets full-bleed photography and gradient-mesh... Use when building a UI in the Openai style."
 ---
 
 # Openai DESIGN.md

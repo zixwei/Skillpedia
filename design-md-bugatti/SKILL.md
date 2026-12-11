@@ -1,6 +1,6 @@
 ---
 name: design-md-bugatti
-description: Bugatti DESIGN.md design specification: An austere luxury-automotive interface that uses near-pure black canvas, white uppercase letterspaced display, and full-bleed automotive photography as the only voltage. The system runs three custo... Use when building a UI in the Bugatti style.
+description: "Bugatti DESIGN.md design specification: An austere luxury-automotive interface that uses near-pure black canvas, white uppercase letterspaced display, and full-bleed automotive photography as the only voltage. The system runs three custo... Use when building a UI in the Bugatti style."
 ---
 
 # Bugatti DESIGN.md

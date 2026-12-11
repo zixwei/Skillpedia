@@ -1,6 +1,6 @@
 ---
 name: defect-fixing-verification-loop
-description: Fixing and verification loop for a discovered defect population: preparation (Phase 2), fixing (Phase 3), and final check (Phase 4), starting from the derivation handoff package. Fixes the pass definition, material specs, and design gate before any change is made.
+description: "Fixing and verification loop for a discovered defect population: preparation (Phase 2), fixing (Phase 3), and final check (Phase 4), starting from the derivation handoff package. Fixes the pass definition, material specs, and design gate before any change is made."
 ---
 
 # Defect Fixing and Verification Loop: A Systematic Procedure

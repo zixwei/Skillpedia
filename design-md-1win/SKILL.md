@@ -1,6 +1,6 @@
 ---
 name: design-md-1win
-description: 1win DESIGN.md design specification: An analysis of 1win's design language — a near-black crypto casino and sportsbook built on Inter at heavy weights, where a vivid green action color and an electric blue secondary carry every CTA ac... Use when building a UI in the 1win style.
+description: "1win DESIGN.md design specification: An analysis of 1win's design language — a near-black crypto casino and sportsbook built on Inter at heavy weights, where a vivid green action color and an electric blue secondary carry every CTA ac... Use when building a UI in the 1win style."
 ---
 
 # 1win DESIGN.md

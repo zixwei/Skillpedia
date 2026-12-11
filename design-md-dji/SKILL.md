@@ -1,6 +1,6 @@
 ---
 name: design-md-dji
-description: Dji DESIGN.md design specification: An analysis of DJI's design language — a product-photography showroom for drones and cameras, where full-bleed studio renders sit in square, gutter-separated tiles on a white canvas, every action i... Use when building a UI in the Dji style.
+description: "Dji DESIGN.md design specification: An analysis of DJI's design language — a product-photography showroom for drones and cameras, where full-bleed studio renders sit in square, gutter-separated tiles on a white canvas, every action i... Use when building a UI in the Dji style."
 ---
 
 # Dji DESIGN.md

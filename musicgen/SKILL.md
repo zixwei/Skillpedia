@@ -1,6 +1,6 @@
 ---
 name: musicgen
-description: Use when generating music or sound from text (or text + melody) with MusicGen: BGM, jingles, or sound beds for video.
+description: "Use when generating music or sound from text (or text + melody) with MusicGen: BGM, jingles, or sound beds for video."
 ---
 来源:https://github.com/facebookresearch/audiocraft (MusicGen, 2026-11-24 ET 核实, stars 23,951, 语言 Python, 许可证 MIT, 上游提交 896ec7c). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

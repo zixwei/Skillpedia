@@ -1,6 +1,6 @@
 ---
 name: design-md-mistral.ai
-description: Mistral.ai DESIGN.md design specification: Mistral AI brands itself with a singular signature — atmospheric sunset gradients (mustard, orange, deep red) layered over photography of mountains, plus a horizontal "sunset stripe" bar that close... Use when building a UI in the Mistral.ai style.
+description: "Mistral.ai DESIGN.md design specification: Mistral AI brands itself with a singular signature — atmospheric sunset gradients (mustard, orange, deep red) layered over photography of mountains, plus a horizontal \"sunset stripe\" bar that close... Use when building a UI in the Mistral.ai style."
 ---
 
 # Mistral.ai DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-replicate
-description: Replicate DESIGN.md design specification: | Replicate's marketing surfaces pair the warm-cream developer-tools aesthetic of an indie ML playground with a confident hot-orange brand accent and a signature display typeface (rb-freigeist-neue... Use when building a UI in the Replicate style.
+description: "Replicate DESIGN.md design specification: | Replicate's marketing surfaces pair the warm-cream developer-tools aesthetic of an indie ML playground with a confident hot-orange brand accent and a signature display typeface (rb-freigeist-neue... Use when building a UI in the Replicate style."
 ---
 
 # Replicate DESIGN.md

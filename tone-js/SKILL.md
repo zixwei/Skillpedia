@@ -1,6 +1,6 @@
 ---
 name: tone-js
-description: Use when synthesizing or scheduling sound in the browser: synths, samplers, effects, transport-synced music, or interactive audio.
+description: "Use when synthesizing or scheduling sound in the browser: synths, samplers, effects, transport-synced music, or interactive audio."
 ---
 来源:https://github.com/Tonejs/Tone.js (2026-11-24 ET 核实, stars 14,946, 语言 TypeScript, 许可证 MIT, 上游提交 b48d299, 默认分支 dev). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

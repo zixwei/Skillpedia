@@ -1,6 +1,6 @@
 ---
 name: design-md-wired
-description: Wired DESIGN.md design specification: An inspired interpretation of Wired's design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall nar... Use when building a UI in the Wired style.
+description: "Wired DESIGN.md design specification: An inspired interpretation of Wired's design language — a flagship technology-magazine brand whose surface is a strict editorial duet of stark black wordmark on white canvas, anchored by a tall nar... Use when building a UI in the Wired style."
 ---
 
 # Wired DESIGN.md

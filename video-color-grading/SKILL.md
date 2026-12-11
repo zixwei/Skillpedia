@@ -1,6 +1,6 @@
 ---
 name: video-color-grading
-description: Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone line, color spaces.
+description: "Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone line, color spaces."
 ---
 
 # Color Grading for Video Production

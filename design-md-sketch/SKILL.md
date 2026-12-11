@@ -1,6 +1,6 @@
 ---
 name: design-md-sketch
-description: Sketch DESIGN.md design specification: An analysis of Sketch's design language — a calm, designer-first Mac brand that sets Reckless serif headlines over Inter on soft grey canvases, uses glossy black pills with pastel gradient halos fo... Use when building a UI in the Sketch style.
+description: "Sketch DESIGN.md design specification: An analysis of Sketch's design language — a calm, designer-first Mac brand that sets Reckless serif headlines over Inter on soft grey canvases, uses glossy black pills with pastel gradient halos fo... Use when building a UI in the Sketch style."
 ---
 
 # Sketch DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: claude-trading-skills
-description: tradermonty/claude-trading-skills - equity investing and trading process skills: market regime, breadth, screeners, technical analysis, position sizing, trade journal and post-mortem, with workflows and human decision gates. No signals, no order placement.
+description: "tradermonty/claude-trading-skills - equity investing and trading process skills: market regime, breadth, screeners, technical analysis, position sizing, trade journal and post-mortem, with workflows and human decision gates. No signals, no order placement."
 license: MIT
 ---
 来源:https://github.com/tradermonty/claude-trading-skills (2026-11-19 ET 核实,上游提交 e31f799,MIT).Trendshift 2026-11-14 每日榜发现,用户 2026-11-19 09:19 ET 点头入库.

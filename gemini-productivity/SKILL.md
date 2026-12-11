@@ -1,6 +1,6 @@
 ---
 name: gemini-productivity
-description: Get more done with Google AI tools: Gems (personalized assistants with fixed instructions and resources), NotebookLM (source-grounded Q&A over your documents), and Gemini in Google Workspace (Docs, Sheets, Slides, Meet, Chat sidebar), plus Google Vids and AppSheet. Google-platform only. Use when working inside Google Workspace or when you need an assistant that remembers your instructions and sources.
+description: "Get more done with Google AI tools: Gems (personalized assistants with fixed instructions and resources), NotebookLM (source-grounded Q&A over your documents), and Gemini in Google Workspace (Docs, Sheets, Slides, Meet, Chat sidebar), plus Google Vids and AppSheet. Google-platform only. Use when working inside Google Workspace or when you need an assistant that remembers your instructions and sources."
 ---
 
 # Gemini Productivity (Google 平台专属)

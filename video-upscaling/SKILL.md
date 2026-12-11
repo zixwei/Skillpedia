@@ -1,6 +1,6 @@
 ---
 name: video-upscaling
-description: Upscaling craft: Real-ESRGAN model selection, when to upscale, denoise settings, face enhancement.
+description: "Upscaling craft: Real-ESRGAN model selection, when to upscale, denoise settings, face enhancement."
 ---
 
 # Upscaling Usage for OpenMontage

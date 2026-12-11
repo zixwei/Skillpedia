@@ -1,6 +1,6 @@
 ---
 name: design-md-prisma
-description: Prisma DESIGN.md design specification: An analysis of Prisma's design language — a bright white developer-platform site built from soft-cornered white cards on a paper-grain canvas, near-black pill CTAs, Sora display type over Inter bod... Use when building a UI in the Prisma style.
+description: "Prisma DESIGN.md design specification: An analysis of Prisma's design language — a bright white developer-platform site built from soft-cornered white cards on a paper-grain canvas, near-black pill CTAs, Sora display type over Inter bod... Use when building a UI in the Prisma style."
 ---
 
 # Prisma DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-oura
-description: Oura DESIGN.md design specification: An analysis of Oura's design language — a warm-paper wellness system that pairs a high-contrast Editorial serif with a quiet grotesque sans, wraps every surface in a cream-and-earth palette drawn f... Use when building a UI in the Oura style.
+description: "Oura DESIGN.md design specification: An analysis of Oura's design language — a warm-paper wellness system that pairs a high-contrast Editorial serif with a quiet grotesque sans, wraps every surface in a cream-and-earth palette drawn f... Use when building a UI in the Oura style."
 ---
 
 # Oura DESIGN.md

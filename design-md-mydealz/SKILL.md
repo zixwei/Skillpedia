@@ -1,6 +1,6 @@
 ---
 name: design-md-mydealz
-description: Mydealz DESIGN.md design specification: An analysis of mydealz's design language — a high-density German deals-community system built on a confident brand green, where a stacked white-card feed carries thousands of deals and every card w... Use when building a UI in the Mydealz style.
+description: "Mydealz DESIGN.md design specification: An analysis of mydealz's design language — a high-density German deals-community system built on a confident brand green, where a stacked white-card feed carries thousands of deals and every card w... Use when building a UI in the Mydealz style."
 ---
 
 # Mydealz DESIGN.md

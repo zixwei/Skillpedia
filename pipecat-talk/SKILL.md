@@ -1,9 +1,10 @@
-<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/talk/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
-
 ---
 name: talk
 description: Start a voice conversation using the Pipecat MCP server
 ---
+
+<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/talk/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
+
 
 Start a voice conversation using the Pipecat MCP server.
 

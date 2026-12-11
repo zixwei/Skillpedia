@@ -1,6 +1,6 @@
 ---
 name: design-md-voltagent
-description: Voltagent DESIGN.md design specification: An inspired interpretation of Voltagent's design language — a developer-focused AI agent engineering platform whose surface is an unrelenting near-black canvas broken only by a single electric-gree... Use when building a UI in the Voltagent style.
+description: "Voltagent DESIGN.md design specification: An inspired interpretation of Voltagent's design language — a developer-focused AI agent engineering platform whose surface is an unrelenting near-black canvas broken only by a single electric-gree... Use when building a UI in the Voltagent style."
 ---
 
 # Voltagent DESIGN.md

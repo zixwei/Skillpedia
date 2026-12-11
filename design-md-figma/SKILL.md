@@ -1,6 +1,6 @@
 ---
 name: design-md-figma
-description: Figma DESIGN.md design specification: A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pur... Use when building a UI in the Figma style.
+description: "Figma DESIGN.md design specification: A confident black-and-white editorial frame interrupted by oversized, hand-cut pastel color blocks. The marketing canvas is rigorously monochrome — figmaSans variable type, pure white surfaces, pur... Use when building a UI in the Figma style."
 ---
 
 # Figma DESIGN.md

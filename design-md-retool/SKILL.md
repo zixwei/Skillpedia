@@ -1,6 +1,6 @@
 ---
 name: design-md-retool
-description: Retool DESIGN.md design specification: An analysis of Retool's design language — a warm charcoal-and-bone site with light Saans headlines, Px Grotesk labels, bone pill buttons, hairline grids, a bone prompt box in the hero, and iridesce... Use when building a UI in the Retool style.
+description: "Retool DESIGN.md design specification: An analysis of Retool's design language — a warm charcoal-and-bone site with light Saans headlines, Px Grotesk labels, bone pill buttons, hairline grids, a bone prompt box in the hero, and iridesce... Use when building a UI in the Retool style."
 ---
 
 # Retool DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-intercom
-description: Intercom DESIGN.md design specification: An editorial customer-service marketing canvas built around a soft cream-white ground, charcoal type set in Saans (Intercom's proprietary geometric sans), and a single confident Fin Orange (#ff5600... Use when building a UI in the Intercom style.
+description: "Intercom DESIGN.md design specification: An editorial customer-service marketing canvas built around a soft cream-white ground, charcoal type set in Saans (Intercom's proprietary geometric sans), and a single confident Fin Orange (#ff5600... Use when building a UI in the Intercom style."
 ---
 
 # Intercom DESIGN.md

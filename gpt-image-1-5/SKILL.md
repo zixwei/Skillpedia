@@ -1,6 +1,6 @@
 ---
 name: gpt-image-1-5
-description: Generate and edit images with OpenAI GPT Image 1.5 through the OpenAI Images API: text-to-image, edit with reference images, inpainting with a mask, multi-image compositing, and style transfer. Use when the user asks to generate, create, edit, modify, or update an image with GPT Image 1.5.
+description: "Generate and edit images with OpenAI GPT Image 1.5 through the OpenAI Images API: text-to-image, edit with reference images, inpainting with a mask, multi-image compositing, and style transfer. Use when the user asks to generate, create, edit, modify, or update an image with GPT Image 1.5."
 ---
 
 # GPT Image 1.5 - Image Generation and Editing

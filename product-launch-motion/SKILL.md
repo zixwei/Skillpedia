@@ -1,6 +1,6 @@
 ---
 name: product-launch-motion
-description: Direct and build a Dribbble-level product launch film from code in Subclip: one shape that never cuts, springs, blur swaps, a cursor that drives every change, beat-synced sound, plus 68 named scene types, recipes, easings and camera moves as editable HyperFrames or Remotion layers. Use when asked for a launch video, product film, UI motion reel, feature announcement or animated brand sting.
+description: "Direct and build a Dribbble-level product launch film from code in Subclip: one shape that never cuts, springs, blur swaps, a cursor that drives every change, beat-synced sound, plus 68 named scene types, recipes, easings and camera moves as editable HyperFrames or Remotion layers. Use when asked for a launch video, product film, UI motion reel, feature announcement or animated brand sting."
 ---
 
 # Product launch motion

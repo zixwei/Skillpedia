@@ -1,6 +1,6 @@
 ---
 name: grok-video-prompting
-description: Grok Imagine video prompting guide: reference-image placeholders, identity and product carryover.
+description: "Grok Imagine video prompting guide: reference-image placeholders, identity and product carryover."
 ---
 
 # Grok Prompting

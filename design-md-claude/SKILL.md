@@ -1,6 +1,6 @@
 ---
 name: design-md-claude
-description: Claude DESIGN.md design specification: A warm-canvas editorial interface for Anthropic's Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code edi... Use when building a UI in the Claude style.
+description: "Claude DESIGN.md design specification: A warm-canvas editorial interface for Anthropic's Claude product. The system anchors on a tinted cream canvas with serif display headlines, warm coral CTAs, and dark navy product surfaces (code edi... Use when building a UI in the Claude style."
 ---
 
 # Claude DESIGN.md

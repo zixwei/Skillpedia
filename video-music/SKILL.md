@@ -1,6 +1,6 @@
 ---
 name: video-music
-description: Background music for video: BPM selection by video type, instrumental requirements, ducking levels, prompt fragments.
+description: "Background music for video: BPM selection by video type, instrumental requirements, ducking levels, prompt fragments."
 ---
 
 # Music Generation Usage for OpenMontage

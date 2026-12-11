@@ -1,6 +1,6 @@
 ---
 name: design-md-tesla
-description: Tesla DESIGN.md design specification:  Use when building a UI in the Tesla style.
+description: "Tesla DESIGN.md design specification:  Use when building a UI in the Tesla style."
 ---
 
 # Tesla DESIGN.md

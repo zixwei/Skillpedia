@@ -1,6 +1,6 @@
 ---
 name: design-md-bmw
-description: Bmw DESIGN.md design specification: BMW's corporate site — distinct from BMW M's motorsport-bombastic variant, this is a measured and settled corporate-automotive interface. On a light (cream-tinted white) canvas, BMW corporate blue... Use when building a UI in the Bmw style.
+description: "Bmw DESIGN.md design specification: BMW's corporate site — distinct from BMW M's motorsport-bombastic variant, this is a measured and settled corporate-automotive interface. On a light (cream-tinted white) canvas, BMW corporate blue... Use when building a UI in the Bmw style."
 ---
 
 # Bmw DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: video-editing
-description: Editorial decisions for talking-head video: what to cut, pacing, filler removal, structure of the final edit.
+description: "Editorial decisions for talking-head video: what to cut, pacing, filler removal, structure of the final edit."
 ---
 
 # Video Editing Skill

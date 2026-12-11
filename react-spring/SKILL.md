@@ -1,6 +1,6 @@
 ---
 name: react-spring
-description: Use when animating React UI with spring physics: fades, mounts, gestures, scroll-linked motion, or React Three Fiber animation.
+description: "Use when animating React UI with spring physics: fades, mounts, gestures, scroll-linked motion, or React Three Fiber animation."
 ---
 来源:https://github.com/pmndrs/react-spring (2026-11-24 ET 核实, stars 29,326, 语言 TypeScript, 许可证 MIT, 上游提交 13aacc5, 默认分支 next). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

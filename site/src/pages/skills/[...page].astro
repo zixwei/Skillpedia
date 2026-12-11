@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill } from '../../lib/skills';
+import type { Page } from 'astro';
+
+export async function getStaticPaths({ paginate }) {
+  const skills = await getCollection('skills');
+  const items = skills
+    .map((entry) => normalizeSkill(entry.id, entry.data))
+    .sort((a, b) => a.title.localeCompare(b.title));
+  return paginate(items, { pageSize: 100 });
+}
+
+const { page } = Astro.props as { page: Page<any> };
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Browse skills — Skillpedia</title>
+  </head>
+  <body>
+    <main style="max-width: 880px; margin: 0 auto; padding: 48px 24px; font-family: system-ui, sans-serif;">
+      <h1>Browse skills</h1>
+      <p>
+        {page.total.toLocaleString()} skills · page {page.currentPage} of{' '}
+        {page.lastPage}
+      </p>
+      <ul>
+        {
+          page.data.map((skill) => (
+            <li>
+              <a href={skill.url}>{skill.title}</a>
+              {skill.description && <span> — {skill.description}</span>}
+            </li>
+          ))
+        }
+      </ul>
+      <p>
+        {page.url.prev && <a href={page.url.prev}>← Previous</a>}
+        {' '}
+        {page.url.next && <a href={page.url.next}>Next →</a>}
+      </p>
+      <p>
+        <a href="/Skillpedia/">← Home</a>
+      </p>
+    </main>
+  </body>
+</html>

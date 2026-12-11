@@ -1,6 +1,6 @@
 ---
 name: lume
-description: Use when building 3D scenes with HTML: 3D elements as HTML tags, CSS-like styling, and WebGL rendering in the browser.
+description: "Use when building 3D scenes with HTML: 3D elements as HTML tags, CSS-like styling, and WebGL rendering in the browser."
 ---
 来源:https://github.com/lume/lume (2026-11-15 ET 核实,stars 1,549,语言 TypeScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

@@ -1,6 +1,6 @@
 ---
 name: ui-perspective-shots
-description: Make a launch video and a set of stills that show a product's real UI on a tilted plane, with depth of field, light falloff and a live, moving interface. Captures the running app's DOM and CSS, frames it with a 3D camera and renders frame by frame. Use when asked for perspective shots, tilted or angled UI shots, launch or announcement videos of a screen or feature, macro pans across UI, or "shots like these" with dark, angled product references. Triggers on: perspective shot, tilted UI, angled screenshot, isometric UI, launch video, announcement video, feature video, social stills, macro pan, depth of field UI, product shots.
+description: "Make a launch video and a set of stills that show a product's real UI on a tilted plane, with depth of field, light falloff and a live, moving interface. Captures the running app's DOM and CSS, frames it with a 3D camera and renders frame by frame. Use when asked for perspective shots, tilted or angled UI shots, launch or announcement videos of a screen or feature, macro pans across UI, or \"shots like these\" with dark, angled product references. Triggers on: perspective shot, tilted UI, angled screenshot, isometric UI, launch video, announcement video, feature video, social stills, macro pan, depth of field UI, product shots."
 ---
 
 # UI Perspective Shots

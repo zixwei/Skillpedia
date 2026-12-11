@@ -1,6 +1,6 @@
 ---
 name: aeo-magicstone
-description: Use when designing, implementing, or measuring Answer Engine Optimization (AEO) for AI answers, citations, generative search, or agent-readable web content. Do not use this as a general SEO audit or CMS operations guide; route those parts to seo-audit or the relevant platform skill. Evidence-disciplined methodology: no tactic is treated as a universal ranking or citation guarantee.
+description: "Use when designing, implementing, or measuring Answer Engine Optimization (AEO) for AI answers, citations, generative search, or agent-readable web content. Do not use this as a general SEO audit or CMS operations guide; route those parts to seo-audit or the relevant platform skill. Evidence-disciplined methodology: no tactic is treated as a universal ranking or citation guarantee."
 license: MIT
 compatibility: Requires access to the target site or content for implementation and verification; bundled scripts use Python 3.9+ standard library only.
 metadata:

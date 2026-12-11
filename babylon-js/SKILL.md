@@ -1,6 +1,6 @@
 ---
 name: babylon-js
-description: Use when building 3D rendering and animation on the web: scenes, cameras, lights, materials, physics, and game-like 3D apps.
+description: "Use when building 3D rendering and animation on the web: scenes, cameras, lights, materials, physics, and game-like 3D apps."
 ---
 来源:https://github.com/BabylonJS/Babylon.js (2026-11-15 ET 核实,stars 26,368,语言 TypeScript,许可证 Apache-2.0).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

@@ -1,6 +1,6 @@
 ---
 name: ltx-iclora-utils
-description: LTX-2.3/2.5 IC-LoRA and LoRA utility graphs: motion transfer from a reference clip, motion-guided i2v, LTX-2.5 effects, plus official templates for subtitle and watermark removal, archival restoration, style transitions, generic IC-LoRA and ID-LoRA (identity). Use for clip-in, clip-out repair and effects on LTX.
+description: "LTX-2.3/2.5 IC-LoRA and LoRA utility graphs: motion transfer from a reference clip, motion-guided i2v, LTX-2.5 effects, plus official templates for subtitle and watermark removal, archival restoration, style transitions, generic IC-LoRA and ID-LoRA (identity). Use for clip-in, clip-out repair and effects on LTX."
 ---
 
 # ltx-iclora-utils

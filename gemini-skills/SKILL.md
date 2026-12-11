@@ -1,6 +1,6 @@
 ---
 name: gemini-skills
-description: Gemini API skills: build apps with the Gemini API, call it from the shell with gemini-api, build Live API realtime apps, or make Omni Flash video. Read the sub-skill SKILL.md for the task.
+description: "Gemini API skills: build apps with the Gemini API, call it from the shell with gemini-api, build Live API realtime apps, or make Omni Flash video. Read the sub-skill SKILL.md for the task."
 ---
 来源:https://github.com/google-gemini/gemini-skills (2026-11-24 ET 核实, stars 4,673, 许可证 Apache-2.0, 上游提交 c4d0c62). 帖子来源:https://x.com/0xjackkk/status/2125052495596859770 (@0xjackkk, 2026-11-23 ET).
 

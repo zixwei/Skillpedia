@@ -1,6 +1,6 @@
 ---
 name: design-md-lovable
-description: Lovable DESIGN.md design specification:  Use when building a UI in the Lovable style.
+description: "Lovable DESIGN.md design specification:  Use when building a UI in the Lovable style."
 ---
 
 # Lovable DESIGN.md

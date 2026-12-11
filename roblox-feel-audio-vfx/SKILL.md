@@ -27,7 +27,7 @@ sources:
   - original (feel checklist and budgets are judgment, not measured)
   - original field notes (2026-10 to 2026-11)
   - RoDesigner tool guide (`design_guide` topic `tools`), kit pack list and rodesigner.com (read 2026-11-30)
-  - RoDesigner kit pack `fx`, release 0.1.76: `docs/FX.md` section 0.1 and the function list of `FxLayers` (read 2026-12-02, not run by us); two engine measurements relayed by RoDesigner the same day (a streak's axis under `VelocityParallel`, a flash cut by the floor)
+  - "RoDesigner kit pack `fx`, release 0.1.76: `docs/FX.md` section 0.1 and the function list of `FxLayers` (read 2026-12-02, not run by us); two engine measurements relayed by RoDesigner the same day (a streak's axis under `VelocityParallel`, a flash cut by the floor)"
 ---
 
 # Game feel: audio, effects, lighting

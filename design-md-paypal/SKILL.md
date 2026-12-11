@@ -1,6 +1,6 @@
 ---
 name: design-md-paypal
-description: Paypal DESIGN.md design specification: An analysis of PayPal's design language — a monochrome-first marketing system where black ink and white canvas carry colossal PayPal Pro headlines at weight 900, and color arrives as full-bleed sur... Use when building a UI in the Paypal style.
+description: "Paypal DESIGN.md design specification: An analysis of PayPal's design language — a monochrome-first marketing system where black ink and white canvas carry colossal PayPal Pro headlines at weight 900, and color arrives as full-bleed sur... Use when building a UI in the Paypal style."
 ---
 
 # Paypal DESIGN.md

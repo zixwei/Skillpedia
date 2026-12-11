@@ -1,6 +1,6 @@
 ---
 name: design-md-jobright
-description: Jobright DESIGN.md design specification: An analysis of Jobright's design language — an AI job-hunting platform built on an energetic spring-mint green against black and white, with pale-mint section bands carrying the page rhythm. Bold c... Use when building a UI in the Jobright style.
+description: "Jobright DESIGN.md design specification: An analysis of Jobright's design language — an AI job-hunting platform built on an energetic spring-mint green against black and white, with pale-mint section bands carrying the page rhythm. Bold c... Use when building a UI in the Jobright style."
 ---
 
 # Jobright DESIGN.md

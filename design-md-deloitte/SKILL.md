@@ -1,6 +1,6 @@
 ---
 name: design-md-deloitte
-description: Deloitte DESIGN.md design specification: An inspired interpretation of Deloitte's design language — a conservative global-consultancy system built on charcoal navigation, photographic hero scrims, an Open Sans single-family typographic la... Use when building a UI in the Deloitte style.
+description: "Deloitte DESIGN.md design specification: An inspired interpretation of Deloitte's design language — a conservative global-consultancy system built on charcoal navigation, photographic hero scrims, an Open Sans single-family typographic la... Use when building a UI in the Deloitte style."
 ---
 
 # Deloitte DESIGN.md

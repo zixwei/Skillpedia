@@ -1,6 +1,6 @@
 ---
 name: design-md-raycast
-description: Raycast DESIGN.md design specification: | Raycast's marketing system reads like an extended product screenshot. The chrome IS the in-product chrome at marketing scale: pure-near-black canvas, hairline 1px borders, command-palette-style c... Use when building a UI in the Raycast style.
+description: "Raycast DESIGN.md design specification: | Raycast's marketing system reads like an extended product screenshot. The chrome IS the in-product chrome at marketing scale: pure-near-black canvas, hairline 1px borders, command-palette-style c... Use when building a UI in the Raycast style."
 ---
 
 # Raycast DESIGN.md

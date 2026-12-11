@@ -1,6 +1,6 @@
 ---
 name: design-md-starbucks
-description: Starbucks DESIGN.md design specification:  Use when building a UI in the Starbucks style.
+description: "Starbucks DESIGN.md design specification:  Use when building a UI in the Starbucks style."
 ---
 
 # Starbucks DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: hyperframes-motion-layers
-description: Build editable HyperFrames motion graphics layers in Subclip, built into the AI Editor: animated titles, kinetic text, charts, maps, word-by-word captions, device scenes and overlays written as validated HTML, CSS, GSAP and Lottie. Use when a creator asks for HyperFrames, GSAP, Lottie or HTML animation, or for new motion graphics with no engine named.
+description: "Build editable HyperFrames motion graphics layers in Subclip, built into the AI Editor: animated titles, kinetic text, charts, maps, word-by-word captions, device scenes and overlays written as validated HTML, CSS, GSAP and Lottie. Use when a creator asks for HyperFrames, GSAP, Lottie or HTML animation, or for new motion graphics with no engine named."
 ---
 
 # HyperFrames motion layers

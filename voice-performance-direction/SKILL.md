@@ -1,6 +1,6 @@
 ---
 name: voice-performance-direction
-description: Directing AI narration: voice performance plans (intent, pacing profile, energy curve, pause policy), per-provider notes, delivery cues.
+description: "Directing AI narration: voice performance plans (intent, pacing profile, energy curve, pause policy), per-provider notes, delivery cues."
 ---
 
 # Voice Performance Director

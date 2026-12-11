@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill, categoryUrl } from '../../../lib/skills';
+import { createResolver } from '../../../lib/categorize.mjs';
+import yaml from 'js-yaml';
+import { readFileSync } from 'node:fs';
+import { CATEGORIES_YML_PATH } from '../../../lib/site-paths.mjs';
+import type { Page } from 'astro';
+
+export async function getStaticPaths({ paginate }) {
+  const skills = await getCollection('skills');
+  const categories = yaml.load(
+    readFileSync(CATEGORIES_YML_PATH, 'utf8'),
+  ).categories;
+  const { resolveCategory } = createResolver(categories);
+
+  const byCategory = new Map();
+  for (const entry of skills) {
+    const norm = normalizeSkill(entry.id, entry.data);
+    const cat = resolveCategory({
+      frontmatterCategory: norm.category,
+      tags: norm.tags,
+      slug: norm.slug,
+      name: norm.title,
+      description: norm.description,
+    });
+    if (!byCategory.has(cat)) byCategory.set(cat, []);
+    byCategory.get(cat).push(norm);
+  }
+
+  const paths = [];
+  for (const [name, items] of byCategory) {
+    items.sort((a, b) => a.title.localeCompare(b.title));
+    paths.push(
+      ...paginate(items, {
+        params: { name },
+        pageSize: 100,
+      }),
+    );
+  }
+  return paths;
+}
+
+const { page } = Astro.props as { page: Page<any> };
+const name = Astro.params.name;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Category: {name} — Skillpedia</title>
+  </head>
+  <body>
+    <main style="max-width: 880px; margin: 0 auto; padding: 48px 24px; font-family: system-ui, sans-serif;">
+      <h1>Category: {name}</h1>
+      <p>
+        {page.total.toLocaleString()} skills · page {page.currentPage} of{' '}
+        {page.lastPage}
+      </p>
+      <ul>
+        {
+          page.data.map((skill) => (
+            <li>
+              <a href={skill.url}>{skill.title}</a>
+              {skill.description && <span> — {skill.description}</span>}
+            </li>
+          ))
+        }
+      </ul>
+      <p>
+        {page.url.prev && <a href={page.url.prev}>← Previous</a>}
+        {' '}
+        {page.url.next && <a href={page.url.next}>Next →</a>}
+      </p>
+      <p>
+        <a href="/Skillpedia/category/">← All categories</a>
+      </p>
+    </main>
+  </body>
+</html>

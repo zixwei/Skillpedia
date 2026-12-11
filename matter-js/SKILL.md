@@ -1,6 +1,6 @@
 ---
 name: matter-js
-description: Use when adding 2D rigid-body physics to a web page or game: gravity, collisions, constraints, ragdolls, soft bodies, or mouse interaction.
+description: "Use when adding 2D rigid-body physics to a web page or game: gravity, collisions, constraints, ragdolls, soft bodies, or mouse interaction."
 ---
 来源:https://github.com/liabru/matter-js (2026-11-24 ET 核实, stars 18,674, 语言 JavaScript, 许可证 MIT, 上游提交 b8ee71c, 默认分支 master). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

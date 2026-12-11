@@ -1,6 +1,6 @@
 ---
 name: design-md-nuxt
-description: Nuxt DESIGN.md design specification: An analysis of Nuxt's design language — a dark-native developer site on near-black neutrals, where Outfit display headlines, a single mint-green accent and hairline-ringed panels frame code windows... Use when building a UI in the Nuxt style.
+description: "Nuxt DESIGN.md design specification: An analysis of Nuxt's design language — a dark-native developer site on near-black neutrals, where Outfit display headlines, a single mint-green accent and hairline-ringed panels frame code windows... Use when building a UI in the Nuxt style."
 ---
 
 # Nuxt DESIGN.md

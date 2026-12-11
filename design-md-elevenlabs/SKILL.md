@@ -1,6 +1,6 @@
 ---
 name: design-md-elevenlabs
-description: Elevenlabs DESIGN.md design specification: A voice-AI brand whose marketing surfaces read like a quietly editorial print magazine. The base canvas is off-white (`#f5f5f5`) holding warm near-black ink (`#292524`); the brand voltage is photog... Use when building a UI in the Elevenlabs style.
+description: "Elevenlabs DESIGN.md design specification: A voice-AI brand whose marketing surfaces read like a quietly editorial print magazine. The base canvas is off-white (`#f5f5f5`) holding warm near-black ink (`#292524`); the brand voltage is photog... Use when building a UI in the Elevenlabs style."
 ---
 
 # Elevenlabs DESIGN.md

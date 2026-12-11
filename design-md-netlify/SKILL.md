@@ -1,6 +1,6 @@
 ---
 name: design-md-netlify
-description: Netlify DESIGN.md design specification: An analysis of Netlify's design language — a warm off-white canvas of large rounded white stages, near-black Systemia headlines set tight, one electric-cyan pill for every primary action, IBM Plex... Use when building a UI in the Netlify style.
+description: "Netlify DESIGN.md design specification: An analysis of Netlify's design language — a warm off-white canvas of large rounded white stages, near-black Systemia headlines set tight, one electric-cyan pill for every primary action, IBM Plex... Use when building a UI in the Netlify style."
 ---
 
 # Netlify DESIGN.md

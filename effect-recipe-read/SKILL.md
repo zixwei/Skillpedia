@@ -1,6 +1,6 @@
 ---
 name: effect-recipe-read
-description: Reverse-engineer a video effect into a reusable JSON recipe: a local Qwen3-VL 8B reads START/MIDDLE/END frames of a reference clip and writes the end-frame and motion prompts, then an open LTX-2 + Qwen edit graph applies the recipe to the user's photo (forkfield). Use for "make this effect with my photo" from a reference clip.
+description: "Reverse-engineer a video effect into a reusable JSON recipe: a local Qwen3-VL 8B reads START/MIDDLE/END frames of a reference clip and writes the end-frame and motion prompts, then an open LTX-2 + Qwen edit graph applies the recipe to the user's photo (forkfield). Use for \"make this effect with my photo\" from a reference clip."
 ---
 
 # effect-recipe-read

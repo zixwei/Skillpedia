@@ -1,6 +1,6 @@
 ---
 name: claude-bughunter
-description: elementalsouls/Claude-BugHunter - 83 bug bounty and external red-team skills plus 15 slash commands: hunt-* vulnerability classes built from disclosed HackerOne reports, enterprise platform attack chains, recon and OSINT, validation, report writing and evidence hygiene. Authorized targets only.
+description: "elementalsouls/Claude-BugHunter - 83 bug bounty and external red-team skills plus 15 slash commands: hunt-* vulnerability classes built from disclosed HackerOne reports, enterprise platform attack chains, recon and OSINT, validation, report writing and evidence hygiene. Authorized targets only."
 license: MIT (code), CC-BY-4.0 (content)
 ---
 来源:https://github.com/elementalsouls/Claude-BugHunter (2026-11-19 ET 核实,上游提交 0e70a02,代码 MIT,内容 CC BY 4.0).Trendshift 2026-11-16 每日榜发现,用户 2026-11-19 09:19 ET 点头入库.

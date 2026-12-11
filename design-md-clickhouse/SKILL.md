@@ -1,6 +1,6 @@
 ---
 name: design-md-clickhouse
-description: Clickhouse DESIGN.md design specification: A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers car... Use when building a UI in the Clickhouse style.
+description: "Clickhouse DESIGN.md design specification: A high-performance database interface anchored on near-pure black canvas with electric yellow as the brand voltage. White typography in confident sans, yellow CTAs, and yellow-text stat numbers car... Use when building a UI in the Clickhouse style."
 ---
 
 # Clickhouse DESIGN.md

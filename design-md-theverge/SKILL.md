@@ -1,6 +1,6 @@
 ---
 name: design-md-theverge
-description: Theverge DESIGN.md design specification:  Use when building a UI in the Theverge style.
+description: "Theverge DESIGN.md design specification:  Use when building a UI in the Theverge style."
 ---
 
 # Theverge DESIGN.md

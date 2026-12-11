@@ -1,6 +1,6 @@
 ---
 name: grok-bot-token-saver
-description: Use when a bot team wastes context or quota on long histories: chief/worker routing, short role cards, archivist handoffs and reviving a long chat into a fresh one (Chakhdz/grok-bot-token-saver).
+description: "Use when a bot team wastes context or quota on long histories: chief/worker routing, short role cards, archivist handoffs and reviving a long chat into a fresh one (Chakhdz/grok-bot-token-saver)."
 ---
 > Source: https://github.com/Chakhdz/grok-bot-token-saver @fe82eb2 (MIT, see LICENSE.upstream). Installed unmodified on 2026-11-01.
 

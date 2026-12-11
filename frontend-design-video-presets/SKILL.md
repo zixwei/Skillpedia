@@ -1,6 +1,6 @@
 ---
 name: frontend-design-video-presets
-description: Visual direction for page-rendered video: design presets, type, palette, layout and motion. Read as needed before writing index.html.
+description: "Visual direction for page-rendered video: design presets, type, palette, layout and motion. Read as needed before writing index.html."
 ---
 
 # frontend-design

@@ -1,6 +1,6 @@
 ---
 name: design-md-lamborghini
-description: Lamborghini DESIGN.md design specification:  Use when building a UI in the Lamborghini style.
+description: "Lamborghini DESIGN.md design specification:  Use when building a UI in the Lamborghini style."
 ---
 
 # Lamborghini DESIGN.md

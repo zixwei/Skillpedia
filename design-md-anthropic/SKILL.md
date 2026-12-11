@@ -1,6 +1,6 @@
 ---
 name: design-md-anthropic
-description: Anthropic DESIGN.md design specification: An analysis of Anthropic's design language — a quiet, editorial research-lab site on warm ivory paper, where a sans-bold lead phrase runs straight into a serif sentence, every control is a small oa... Use when building a UI in the Anthropic style.
+description: "Anthropic DESIGN.md design specification: An analysis of Anthropic's design language — a quiet, editorial research-lab site on warm ivory paper, where a sans-bold lead phrase runs straight into a serif sentence, every control is a small oa... Use when building a UI in the Anthropic style."
 ---
 
 # Anthropic DESIGN.md

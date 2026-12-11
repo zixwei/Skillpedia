@@ -1,6 +1,6 @@
 ---
 name: gbro-collage-broll
-description: Turn a roughly 5 second voiceover line, opinion or abstract idea into a premium editorial halftone paper-collage B-roll clip inside Subclip. Use when the creator says "collage b-roll", "paper collage", "halftone collage", "collage style visuals for this script", or wants one sentence turned into a single visual metaphor. Three approval gates: metaphor first, then a colored collage still, then an assemble-from-empty animation, so credits are only spent on approved ideas.
+description: "Turn a roughly 5 second voiceover line, opinion or abstract idea into a premium editorial halftone paper-collage B-roll clip inside Subclip. Use when the creator says \"collage b-roll\", \"paper collage\", \"halftone collage\", \"collage style visuals for this script\", or wants one sentence turned into a single visual metaphor. Three approval gates: metaphor first, then a colored collage still, then an assemble-from-empty animation, so credits are only spent on approved ideas."
 ---
 
 # Collage B-roll (Subclip edition)

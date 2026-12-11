@@ -1,6 +1,6 @@
 ---
 name: design-md-zapier
-description: Zapier DESIGN.md design specification: An inspired interpretation of Zapier's design language — a workflow-automation platform whose surface combines warm-cream neutrals (`#fffefb` canvas, `#f8f4f0` soft cream) with deep coffee ink (`#2... Use when building a UI in the Zapier style.
+description: "Zapier DESIGN.md design specification: An inspired interpretation of Zapier's design language — a workflow-automation platform whose surface combines warm-cream neutrals (`#fffefb` canvas, `#f8f4f0` soft cream) with deep coffee ink (`#2... Use when building a UI in the Zapier style."
 ---
 
 # Zapier DESIGN.md

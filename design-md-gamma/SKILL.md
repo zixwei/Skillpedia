@@ -1,6 +1,6 @@
 ---
 name: design-md-gamma
-description: Gamma DESIGN.md design specification: An analysis of Gamma's design language — a dreamlike presentation-tool brand that travels from a starry navy night through bright sky gradients to a dusk footer, set in rounded ES Build display typ... Use when building a UI in the Gamma style.
+description: "Gamma DESIGN.md design specification: An analysis of Gamma's design language — a dreamlike presentation-tool brand that travels from a starry navy night through bright sky gradients to a dusk footer, set in rounded ES Build display typ... Use when building a UI in the Gamma style."
 ---
 
 # Gamma DESIGN.md

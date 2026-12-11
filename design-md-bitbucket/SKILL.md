@@ -1,6 +1,6 @@
 ---
 name: design-md-bitbucket
-description: Bitbucket DESIGN.md design specification: An analysis of Bitbucket's design language — Atlassian's code-hosting product told on a bright white canvas in one saturated blue, with soft-geometric Charlie Display headlines, pill-shaped CTAs, a... Use when building a UI in the Bitbucket style.
+description: "Bitbucket DESIGN.md design specification: An analysis of Bitbucket's design language — Atlassian's code-hosting product told on a bright white canvas in one saturated blue, with soft-geometric Charlie Display headlines, pill-shaped CTAs, a... Use when building a UI in the Bitbucket style."
 ---
 
 # Bitbucket DESIGN.md

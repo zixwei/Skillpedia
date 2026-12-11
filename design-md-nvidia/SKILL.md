@@ -1,6 +1,6 @@
 ---
 name: design-md-nvidia
-description: Nvidia DESIGN.md design specification: | An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single,... Use when building a UI in the Nvidia style.
+description: "Nvidia DESIGN.md design specification: | An engineering-grade marketing system organized around two surface modes — a deep black canvas for hero and footer chapters and a flat paper-white canvas for body content — connected by a single,... Use when building a UI in the Nvidia style."
 ---
 
 # Nvidia DESIGN.md

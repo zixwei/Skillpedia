@@ -1,6 +1,6 @@
 ---
 name: prompting-advanced
-description: Advanced prompting techniques: prompt chaining, chain-of-thought, tree-of-thoughts, meta-prompting, role prompts, and zero/one/few-shot. Use when a single prompt is not enough, when reasoning quality matters, or when output format needs to be locked down with examples.
+description: "Advanced prompting techniques: prompt chaining, chain-of-thought, tree-of-thoughts, meta-prompting, role prompts, and zero/one/few-shot. Use when a single prompt is not enough, when reasoning quality matters, or when output format needs to be locked down with examples."
 ---
 
 # Advanced Prompting

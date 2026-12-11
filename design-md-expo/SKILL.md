@@ -1,6 +1,6 @@
 ---
 name: design-md-expo
-description: Expo DESIGN.md design specification: A React Native developer-platform whose marketing site reads like a quietly-confident infrastructure brand. The base canvas is pure white with a soft sky-blue gradient atmospheric wash behind the h... Use when building a UI in the Expo style.
+description: "Expo DESIGN.md design specification: A React Native developer-platform whose marketing site reads like a quietly-confident infrastructure brand. The base canvas is pure white with a soft sky-blue gradient atmospheric wash behind the h... Use when building a UI in the Expo style."
 ---
 
 # Expo DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-stripe
-description: Stripe DESIGN.md design specification: An inspired interpretation of Stripi's design language — a financial-infrastructure brand built on a deep navy ink, an electric indigo primary, and a recurring atmospheric gradient mesh that occupi... Use when building a UI in the Stripe style.
+description: "Stripe DESIGN.md design specification: An inspired interpretation of Stripi's design language — a financial-infrastructure brand built on a deep navy ink, an electric indigo primary, and a recurring atmospheric gradient mesh that occupi... Use when building a UI in the Stripe style."
 ---
 
 # Stripe DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-framer
-description: Framer DESIGN.md design specification: A confident dark-canvas builder marketing site that treats the page like a working artboard — pure black surfaces, white display type set in GT Walsheim Medium with aggressive negative tracking, an... Use when building a UI in the Framer style.
+description: "Framer DESIGN.md design specification: A confident dark-canvas builder marketing site that treats the page like a working artboard — pure black surfaces, white display type set in GT Walsheim Medium with aggressive negative tracking, an... Use when building a UI in the Framer style."
 ---
 
 # Framer DESIGN.md

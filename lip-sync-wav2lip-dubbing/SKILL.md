@@ -1,6 +1,6 @@
 ---
 name: lip-sync-wav2lip-dubbing
-description: Lip-sync craft for dubbing/audio replacement: Wav2Lip model selection, face padding, photo-vs-video input rules.
+description: "Lip-sync craft for dubbing/audio replacement: Wav2Lip model selection, face padding, photo-vs-video input rules."
 ---
 
 # Lip Sync Usage for OpenMontage

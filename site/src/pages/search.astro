@@ -1,0 +1,56 @@
+---
+import yaml from 'js-yaml';
+import { readFileSync } from 'node:fs';
+import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
+
+// Search page. Pagefind is generated at build time into
+// /Skillpedia/pagefind/; the UI is loaded at runtime so this page itself
+// is excluded from the search index. Category filters come from the
+// same categories.yml the build uses, so they never drift.
+const categories = yaml.load(
+  readFileSync(CATEGORIES_YML_PATH, 'utf8'),
+).categories;
+const filterValues = Object.fromEntries(
+  [...categories.map((c) => c.name), 'uncategorized'].map((n) => [n, n]),
+);
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Search — Skillpedia</title>
+    <link href="/Skillpedia/pagefind/pagefind-ui.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main style="max-width: 880px; margin: 0 auto; padding: 48px 24px; font-family: system-ui, sans-serif;">
+      <h1>Search skills</h1>
+      <div id="search"></div>
+      <p><a href="/Skillpedia/">← Home</a></p>
+    </main>
+    <script src="/Skillpedia/pagefind/pagefind-ui.js" type="text/javascript"></script>
+    <script type="text/javascript" define:vars={{ filterValues }}>
+      window.addEventListener('DOMContentLoaded', () => {
+        new PagefindUI({
+          element: '#search',
+          showSubResults: true,
+          showImages: false,
+          filters: { category: filterValues },
+          // Search covers both Pagefind indexes (the full 16,573-skill
+          // corpus is split in two because a single Pagefind run OOMs
+          // on this 6GB VM; see scripts/build-pagefind-batches.mjs).
+          mergeIndex: [{ bundlePath: '/Skillpedia/pagefind-2/' }],
+          // Result URLs are recorded relative to the site root
+          // (/skills/<slug>/); prefix the /Skillpedia base so links
+          // work on GitHub Pages.
+          processResult: (result) => {
+            if (result.url && !result.url.startsWith('/Skillpedia/')) {
+              result.url = '/Skillpedia' + result.url;
+            }
+            return result;
+          },
+        });
+      });
+    </script>
+  </body>
+</html>

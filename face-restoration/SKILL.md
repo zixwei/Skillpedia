@@ -1,6 +1,6 @@
 ---
 name: face-restoration
-description: Face restoration for degraded footage: CodeFormer vs GFPGAN, fidelity trade-offs, restore-before-enhance ordering.
+description: "Face restoration for degraded footage: CodeFormer vs GFPGAN, fidelity trade-offs, restore-before-enhance ordering."
 ---
 
 # Face Restoration Usage for OpenMontage

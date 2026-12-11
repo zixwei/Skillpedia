@@ -1,6 +1,6 @@
 ---
 name: design-md-slack
-description: Slack DESIGN.md design specification: An inspired interpretation of Slacc's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The syst... Use when building a UI in the Slack style.
+description: "Slack DESIGN.md design specification: An inspired interpretation of Slacc's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The syst... Use when building a UI in the Slack style."
 ---
 
 # Slack DESIGN.md

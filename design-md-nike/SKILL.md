@@ -1,6 +1,6 @@
 ---
 name: design-md-nike
-description: Nike DESIGN.md design specification: | A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-... Use when building a UI in the Nike style.
+description: "Nike DESIGN.md design specification: | A photography-first commerce system built on extreme typographic contrast — towering uppercase Futura display lockups burned into editorial campaign imagery, sitting above a dense, neutral, near-... Use when building a UI in the Nike style."
 ---
 
 # Nike DESIGN.md

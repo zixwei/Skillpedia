@@ -1,6 +1,6 @@
 ---
 name: muselink-remote-access
-description: Give Muse live access to your own Windows, Linux, or macOS machines through the MuseLink desktop app: authorize folders, connect over Tailscale or a Cloudflare tunnel, then let Muse search, read, write, and run approved commands on those machines. Use when the user asks Muse to work with files or commands on their own computer.
+description: "Give Muse live access to your own Windows, Linux, or macOS machines through the MuseLink desktop app: authorize folders, connect over Tailscale or a Cloudflare tunnel, then let Muse search, read, write, and run approved commands on those machines. Use when the user asks Muse to work with files or commands on their own computer."
 ---
 
 # MuseLink - Remote Computer Access for Muse

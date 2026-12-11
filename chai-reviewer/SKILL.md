@@ -1,6 +1,6 @@
 ---
 name: chai-reviewer
-description: Critique quality framework (CHAI: Accurate/Complete/Constructive): findings must cite artifacts, scan for pattern-mates, propose concrete fixes.
+description: "Critique quality framework (CHAI: Accurate/Complete/Constructive): findings must cite artifacts, scan for pattern-mates, propose concrete fixes."
 ---
 
 # Reviewer — Meta Skill

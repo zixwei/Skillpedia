@@ -1,9 +1,10 @@
-<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/deploy/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
-
 ---
 name: deploy-pipecat-cloud
 description: Deploy an agent to Pipecat Cloud
 ---
+
+<!-- PROVENANCE (system note, 2026-09-30): read-only import from pipecat-ai/skills (official Pipecat skills marketplace), skills/deploy/SKILL.md. License: BSD-2-Clause. Safety-scanned 2026-09-30: markdown only, no scripts, no exfiltration/injection patterns. -->
+
 
 Deploy an agent to Pipecat Cloud. This skill walks through the full deployment process interactively, confirming each step with the user.
 

@@ -1,6 +1,6 @@
 ---
 name: design-md-uber
-description: Uber DESIGN.md design specification: An inspired interpretation of Uber's design language — a transportation-and-delivery super-app brand whose web surface is a black-and-white duet, framed by a custom geometric display sans, accented... Use when building a UI in the Uber style.
+description: "Uber DESIGN.md design specification: An inspired interpretation of Uber's design language — a transportation-and-delivery super-app brand whose web surface is a black-and-white duet, framed by a custom geometric display sans, accented... Use when building a UI in the Uber style."
 ---
 
 # Uber DESIGN.md

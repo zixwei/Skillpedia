@@ -1,6 +1,6 @@
 ---
 name: design-md-posthog
-description: Posthog DESIGN.md design specification: | A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engine... Use when building a UI in the Posthog style.
+description: "Posthog DESIGN.md design specification: | A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engine... Use when building a UI in the Posthog style."
 ---
 
 # Posthog DESIGN.md

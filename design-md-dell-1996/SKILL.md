@@ -1,6 +1,6 @@
 ---
 name: design-md-dell-1996
-description: Dell-1996 DESIGN.md design specification: An inspired interpretation of Dell.com's 1996 design language — a catalog-era enterprise web design built around a literal black page frame, vivid flat color-block "ribbon cards" tinted in sage, sa... Use when building a UI in the Dell-1996 style.
+description: "Dell-1996 DESIGN.md design specification: An inspired interpretation of Dell.com's 1996 design language — a catalog-era enterprise web design built around a literal black page frame, vivid flat color-block \"ribbon cards\" tinted in sage, sa... Use when building a UI in the Dell-1996 style."
 ---
 
 # Dell-1996 DESIGN.md

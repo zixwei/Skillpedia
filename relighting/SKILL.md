@@ -1,6 +1,6 @@
 ---
 name: relighting
-description: Relight a still (change light direction, colour, time of day, or match a plate) with open-weights models: Qwen-Image-Edit 2509 relight, FLUX.2 Klein + normal-map lights (motionfield), or the Comfy-Org portrait relighting template. Stills only; animate afterwards with image-to-video. Use before video when lighting must match across shots.
+description: "Relight a still (change light direction, colour, time of day, or match a plate) with open-weights models: Qwen-Image-Edit 2509 relight, FLUX.2 Klein + normal-map lights (motionfield), or the Comfy-Org portrait relighting template. Stills only; animate afterwards with image-to-video. Use before video when lighting must match across shots."
 ---
 
 # relighting

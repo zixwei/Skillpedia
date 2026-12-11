@@ -1,6 +1,6 @@
 ---
 name: design-md-nerdwallet
-description: Nerdwallet DESIGN.md design specification: An analysis of NerdWallet's design language — a personal-finance comparison platform built almost entirely from one deep green and a ladder of mints beneath it. Editorial pages open on a green grad... Use when building a UI in the Nerdwallet style.
+description: "Nerdwallet DESIGN.md design specification: An analysis of NerdWallet's design language — a personal-finance comparison platform built almost entirely from one deep green and a ladder of mints beneath it. Editorial pages open on a green grad... Use when building a UI in the Nerdwallet style."
 ---
 
 # Nerdwallet DESIGN.md

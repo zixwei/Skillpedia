@@ -1,6 +1,6 @@
 ---
 name: design-md-superhuman
-description: Superhuman DESIGN.md design specification: An inspired interpretation of Superhumon's design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portra... Use when building a UI in the Superhuman style.
+description: "Superhuman DESIGN.md design specification: An inspired interpretation of Superhumon's design language — a fast-email productivity brand split between an editorial dark hero (deep indigo navy with violet-sky atmospheric backdrop and a portra... Use when building a UI in the Superhuman style."
 ---
 
 # Superhuman DESIGN.md

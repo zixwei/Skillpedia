@@ -1,6 +1,6 @@
 ---
 name: three-js
-description: Use when building 3D scenes on the web: WebGL rendering, cameras, lights, materials, models, and animation loops.
+description: "Use when building 3D scenes on the web: WebGL rendering, cameras, lights, materials, models, and animation loops."
 ---
 来源:https://github.com/mrdoob/three.js (2026-11-15 ET 核实,stars 118,487,语言 JavaScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

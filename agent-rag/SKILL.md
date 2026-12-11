@@ -1,6 +1,6 @@
 ---
 name: agent-rag
-description: Build and use AI agents and RAG: agent = base model + tools + reasoning loop, ReAct (Think/Act/Observe), four tool types, multi-agent collaboration, and RAG (retrieve, augment, generate) with grounding to verifiable sources. Includes Google Cloud Agent Search and Gemini Enterprise CX notes. Use when building an agent, connecting AI to live data, or reducing hallucinations with retrieval.
+description: "Build and use AI agents and RAG: agent = base model + tools + reasoning loop, ReAct (Think/Act/Observe), four tool types, multi-agent collaboration, and RAG (retrieve, augment, generate) with grounding to verifiable sources. Includes Google Cloud Agent Search and Gemini Enterprise CX notes. Use when building an agent, connecting AI to live data, or reducing hallucinations with retrieval."
 ---
 
 # Agents and RAG

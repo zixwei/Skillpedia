@@ -1,6 +1,6 @@
 ---
 name: design-md-tailwindcss
-description: Tailwindcss DESIGN.md design specification: An analysis of Tailwind CSS's design language — a white drafting sheet ruled with almost invisible lines, huge tightly tracked Inter headlines, ghosted utility classes in Plex Mono between the line... Use when building a UI in the Tailwindcss style.
+description: "Tailwindcss DESIGN.md design specification: An analysis of Tailwind CSS's design language — a white drafting sheet ruled with almost invisible lines, huge tightly tracked Inter headlines, ghosted utility classes in Plex Mono between the line... Use when building a UI in the Tailwindcss style."
 ---
 
 # Tailwindcss DESIGN.md

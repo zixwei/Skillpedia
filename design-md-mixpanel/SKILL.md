@@ -1,6 +1,6 @@
 ---
 name: design-md-mixpanel
-description: Mixpanel DESIGN.md design specification: An analysis of Mixpanel's design language — a pale, hairline-ruled analytics brand set in Garnett, with graphite and soft-grey pill buttons, prismatic violet-to-coral light behind the product, and... Use when building a UI in the Mixpanel style.
+description: "Mixpanel DESIGN.md design specification: An analysis of Mixpanel's design language — a pale, hairline-ruled analytics brand set in Garnett, with graphite and soft-grey pill buttons, prismatic violet-to-coral light behind the product, and... Use when building a UI in the Mixpanel style."
 ---
 
 # Mixpanel DESIGN.md

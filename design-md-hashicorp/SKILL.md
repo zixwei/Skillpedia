@@ -1,6 +1,6 @@
 ---
 name: design-md-hashicorp
-description: Hashicorp DESIGN.md design specification: An enterprise-infrastructure marketing canvas built around a near-black ground (#000000) and a system of per-product accent colors — Terraform purple, Vault yellow, Consul pink, Waypoint cyan, Vagr... Use when building a UI in the Hashicorp style.
+description: "Hashicorp DESIGN.md design specification: An enterprise-infrastructure marketing canvas built around a near-black ground (#000000) and a system of per-product accent colors — Terraform purple, Vault yellow, Consul pink, Waypoint cyan, Vagr... Use when building a UI in the Hashicorp style."
 ---
 
 # Hashicorp DESIGN.md

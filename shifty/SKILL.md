@@ -1,6 +1,6 @@
 ---
 name: shifty
-description: Use when tweening values with easing: smooth interpolation between numbers, colors, and object properties in JS/TS.
+description: "Use when tweening values with easing: smooth interpolation between numbers, colors, and object properties in JS/TS."
 ---
 来源:https://github.com/jeremyckahn/shifty (2026-11-15 ET 核实,stars 1,578,语言 TypeScript,许可证 MIT (package.json license 字段, 2026-11-15 核实)).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

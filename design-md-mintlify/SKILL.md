@@ -1,6 +1,6 @@
 ---
 name: design-md-mintlify
-description: Mintlify DESIGN.md design specification: Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense dev... Use when building a UI in the Mintlify style.
+description: "Mintlify DESIGN.md design specification: Mintlify presents documentation infrastructure with a dual-mode aesthetic — atmospheric sky-gradient marketing heroes (cloud illustration backdrops, soft cream-to-blue washes) paired with dense dev... Use when building a UI in the Mintlify style."
 ---
 
 # Mintlify DESIGN.md

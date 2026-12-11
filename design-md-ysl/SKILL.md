@@ -1,6 +1,6 @@
 ---
 name: design-md-ysl
-description: Ysl DESIGN.md design specification: An analysis of Saint Laurent's design language — a severe black-on-white luxury storefront where the interface all but disappears behind photography, set entirely in small uppercase Helvetica, with... Use when building a UI in the Ysl style.
+description: "Ysl DESIGN.md design specification: An analysis of Saint Laurent's design language — a severe black-on-white luxury storefront where the interface all but disappears behind photography, set entirely in small uppercase Helvetica, with... Use when building a UI in the Ysl style."
 ---
 
 # Ysl DESIGN.md

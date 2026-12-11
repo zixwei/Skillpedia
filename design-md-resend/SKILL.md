@@ -1,6 +1,6 @@
 ---
 name: design-md-resend
-description: Resend DESIGN.md design specification: | Resend's marketing surfaces sit on a near-pure black canvas with off-white text and a single signature color — the deep editorial-serif Domaine Display headline mark — that gives an otherwise uti... Use when building a UI in the Resend style.
+description: "Resend DESIGN.md design specification: | Resend's marketing surfaces sit on a near-pure black canvas with off-white text and a single signature color — the deep editorial-serif Domaine Display headline mark — that gives an otherwise uti... Use when building a UI in the Resend style."
 ---
 
 # Resend DESIGN.md

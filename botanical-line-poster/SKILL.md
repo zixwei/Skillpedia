@@ -1,6 +1,6 @@
 ---
 name: botanical-line-poster
-description: Turn a photo into a 3:4 vertical diptych poster: real photo on top, Japanese minimalist botanical-guide poster below, flat color blocks plus fine black line drawing, Swiss grid plus wabi-sabi. Use when redrawing a photo as a botanical illustration poster.
+description: "Turn a photo into a 3:4 vertical diptych poster: real photo on top, Japanese minimalist botanical-guide poster below, flat color blocks plus fine black line drawing, Swiss grid plus wabi-sabi. Use when redrawing a photo as a botanical illustration poster."
 ---
 来源:转写, 无上游仓库.原文帖子 https://x.com/xiaoxiaodong/status/2124431187116716443 (@xiaoxiaodong, 2026-11-22 ET), 提示词为帖子原文逐字收录, 未改写.作者的方法论提示见下"作者方法论"一节.
 

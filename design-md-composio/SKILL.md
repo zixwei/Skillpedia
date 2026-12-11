@@ -1,6 +1,6 @@
 ---
 name: design-md-composio
-description: Composio DESIGN.md design specification: A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#0007cd`). The page floor is near-bla... Use when building a UI in the Composio style.
+description: "Composio DESIGN.md design specification: A developer-tools brand for AI-agent tool integration whose marketing surfaces lean into a dark, technical aesthetic with a single deep-electric-blue voltage (`#0007cd`). The page floor is near-bla... Use when building a UI in the Composio style."
 ---
 
 # Composio DESIGN.md

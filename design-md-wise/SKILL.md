@@ -1,6 +1,6 @@
 ---
 name: design-md-wise
-description: Wise DESIGN.md design specification: An inspired interpretation of Wise's design language — a global money-transfer brand whose surface combines an unusually heavy near-black display sans (weight 900 at 64–126 px) with a vivid lime-gr... Use when building a UI in the Wise style.
+description: "Wise DESIGN.md design specification: An inspired interpretation of Wise's design language — a global money-transfer brand whose surface combines an unusually heavy near-black display sans (weight 900 at 64–126 px) with a vivid lime-gr... Use when building a UI in the Wise style."
 ---
 
 # Wise DESIGN.md

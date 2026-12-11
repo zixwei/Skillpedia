@@ -1,6 +1,6 @@
 ---
 name: synthetic-consumer-research
-description: Run a synthetic consumer survey with LLM personas and score it with Semantic Similarity Rating (SSR), the method from "LLMs Reproduce Human Purchase Intent" (arXiv 2510.08338). Use when someone wants to test a product idea, concept, landing page, ad, price or feature on simulated customers before real research: purchase intent, Likert survey simulation, concept testing, market research with AI, "would people buy this", "survey 200 synthetic customers", or comparing two product concepts.
+description: "Run a synthetic consumer survey with LLM personas and score it with Semantic Similarity Rating (SSR), the method from \"LLMs Reproduce Human Purchase Intent\" (arXiv 2510.08338). Use when someone wants to test a product idea, concept, landing page, ad, price or feature on simulated customers before real research: purchase intent, Likert survey simulation, concept testing, market research with AI, \"would people buy this\", \"survey 200 synthetic customers\", or comparing two product concepts."
 ---
 
 # Synthetic consumer research with Semantic Similarity Rating
