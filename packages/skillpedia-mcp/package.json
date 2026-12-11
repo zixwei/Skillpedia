@@ -1,0 +1,47 @@
+{
+  "name": "skillpedia-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server (stdio) for Skillpedia, the free skill library for agents: search and read 16k+ SKILL.md skills, verified by sha256.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "bin": {
+    "skillpedia-mcp": "bin/skillpedia-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/server.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node bin/skillpedia-mcp.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "minisearch": "^7.2.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "skills",
+    "agents",
+    "skillpedia"
+  ],
+  "homepage": "https://zixwei.github.io/Skillpedia/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zixwei/Skillpedia.git",
+    "directory": "packages/skillpedia-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/zixwei/Skillpedia/issues"
+  }
+}
