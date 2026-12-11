@@ -20,6 +20,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
+import { isCandidateSkillDir } from './skill-dirs.mjs';
 
 const LOADER_DIR = dirname(fileURLToPath(import.meta.url));
 const SITE_DIR = join(LOADER_DIR, '..', '..');
@@ -31,14 +32,9 @@ export function skillLoader() {
     load: async ({ store, parseData, generateDigest, logger }) => {
       store.clear();
       const entries = await readdir(REPO_ROOT, { withFileTypes: true });
+      // Count standard: see src/lib/skill-dirs.mjs (templates excluded).
       const skillDirs = entries
-        .filter(
-          (e) =>
-            e.isDirectory() &&
-            !e.name.startsWith('.') &&
-            e.name !== 'site' &&
-            e.name !== 'node_modules',
-        )
+        .filter((e) => e.isDirectory() && isCandidateSkillDir(e.name))
         .map((e) => e.name);
 
       let loaded = 0;
