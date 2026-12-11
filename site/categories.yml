@@ -105,8 +105,6 @@ categories:
 overrides:
   "27-recovery-readiness": cloud-devops
   "29-secret-rotation-review": security
-  "_selftest": data-ai
-  "_template": data-ai
   "abort-template": security
   "acceptance-orchestrator": development
   "access": security
