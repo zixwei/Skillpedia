@@ -1,0 +1,48 @@
+name: skillpedia-mcp tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/skillpedia-mcp/**'
+      - 'site/src/lib/api-index.mjs'
+      - '.github/workflows/mcp.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'packages/skillpedia-mcp/**'
+      - 'site/src/lib/api-index.mjs'
+      - '.github/workflows/mcp.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [20, 22]
+    steps:
+      # Sparse checkout: the 16k skill directories are not needed here.
+      # site/src/lib is checked out for the API contract test.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            packages/skillpedia-mcp
+            site/src/lib
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+          cache-dependency-path: packages/skillpedia-mcp/package-lock.json
+      - name: Install dependencies
+        working-directory: packages/skillpedia-mcp
+        run: npm ci
+      - name: Test
+        working-directory: packages/skillpedia-mcp
+        run: npm test
+      - name: Package contents
+        working-directory: packages/skillpedia-mcp
+        run: npm pack --dry-run
