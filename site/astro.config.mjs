@@ -1,25 +1,5 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import rehypeSanitize, { defaultSchema } from 'rehype-sanitize';
-
-// Keep Starlight's TOC anchor ids and code highlighting working while
-// sanitizing user-supplied skill Markdown (skills are community content).
-const sanitizeSchema = {
-  ...defaultSchema,
-  attributes: {
-    ...defaultSchema.attributes,
-    // Allow id/class on headings and code blocks for anchors + highlighting.
-    h1: [...(defaultSchema.attributes?.h1 ?? []), 'id'],
-    h2: [...(defaultSchema.attributes?.h2 ?? []), 'id'],
-    h3: [...(defaultSchema.attributes?.h3 ?? []), 'id'],
-    h4: [...(defaultSchema.attributes?.h4 ?? []), 'id'],
-    h5: [...(defaultSchema.attributes?.h5 ?? []), 'id'],
-    h6: [...(defaultSchema.attributes?.h6 ?? []), 'id'],
-    code: [...(defaultSchema.attributes?.code ?? []), 'className'],
-    pre: [...(defaultSchema.attributes?.pre ?? []), 'className'],
-    span: [...(defaultSchema.attributes?.span ?? []), 'className'],
-  },
-};
 
 export default defineConfig({
   site: 'https://zixwei.github.io',
@@ -57,9 +37,9 @@ export default defineConfig({
       // both indexes via PagefindUI mergeIndex.
       pagefind: false,
       customCss: ['./src/styles/custom.css'],
-      markdown: {
-        rehypePlugins: [[rehypeSanitize, sanitizeSchema]],
-      },
+      // Skill bodies (community content) never go through Starlight's
+      // Markdown pipeline: they are rendered with `marked` and sanitized in
+      // src/pages/skills/[slug].astro via src/lib/sanitize-html.mjs.
     }),
   ],
 });
