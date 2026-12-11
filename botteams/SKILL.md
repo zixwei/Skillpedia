@@ -1,6 +1,6 @@
 ---
 name: botteams
-description: Use when the user wants a ready-made Grok Bot team or single-bot setup (15 teams, 60 bots from botteams.io / ellelion/botteams): browse teams/ and bots/, pick one, and use its installer prompt.
+description: "Use when the user wants a ready-made Grok Bot team or single-bot setup (15 teams, 60 bots from botteams.io / ellelion/botteams): browse teams/ and bots/, pick one, and use its installer prompt."
 ---
 > Source: https://github.com/ellelion/botteams @e478f8d (MIT, see LICENSE.upstream). Installed unmodified on 2026-11-01; upstream README is README.upstream.md.
 

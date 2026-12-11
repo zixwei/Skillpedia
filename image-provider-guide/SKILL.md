@@ -1,6 +1,6 @@
 ---
 name: image-provider-guide
-description: Choosing image providers: AI generation (FLUX, Grok, GPT Image, Recraft, local SD) vs stock, cost/speed/best-for.
+description: "Choosing image providers: AI generation (FLUX, Grok, GPT Image, Recraft, local SD) vs stock, cost/speed/best-for."
 ---
 
 # Image Provider Usage for OpenMontage

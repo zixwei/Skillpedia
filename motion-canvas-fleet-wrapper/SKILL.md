@@ -1,6 +1,6 @@
 ---
 name: motion-canvas-fleet-wrapper
-description: Use when making explanatory animations with code: diagrams, math, code walkthroughs, and animated explainers rendered as video.
+description: "Use when making explanatory animations with code: diagrams, math, code walkthroughs, and animated explainers rendered as video."
 ---
 来源:https://github.com/motion-canvas/motion-canvas (2026-11-15 ET 核实,stars 19,919,语言 TypeScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

@@ -1,6 +1,6 @@
 ---
 name: design-md-renault
-description: Renault DESIGN.md design specification: | Renault's web presence pairs the freshly-modernised Renault diamond (the 2021 flat-line rhombus mark) with a stark black-and-white canvas, a signature Sunlight Yellow accent, and the proprietary... Use when building a UI in the Renault style.
+description: "Renault DESIGN.md design specification: | Renault's web presence pairs the freshly-modernised Renault diamond (the 2021 flat-line rhombus mark) with a stark black-and-white canvas, a signature Sunlight Yellow accent, and the proprietary... Use when building a UI in the Renault style."
 ---
 
 # Renault DESIGN.md

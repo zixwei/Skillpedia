@@ -1,6 +1,6 @@
 ---
 name: hairline
-description: Hairline line-animation skills (2 skills): draw a new isometric line figure that answers the pointer (hairline-create), or rebuild an existing SVG as a Hairline figure (hairline-adopt). Use when making interactive line animations or isometric line diagrams.
+description: "Hairline line-animation skills (2 skills): draw a new isometric line figure that answers the pointer (hairline-create), or rebuild an existing SVG as a Hairline figure (hairline-adopt). Use when making interactive line animations or isometric line diagrams."
 license: MIT
 ---
 

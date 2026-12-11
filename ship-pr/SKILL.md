@@ -1,6 +1,6 @@
 ---
 name: ship-pr
-description: Take every branch of work from this session from "built" to "merged into main and proven there". Reviews each branch once with fresh reviewers (skipped when the head is already reviewed and stamped), one batched fix, one local CI run on the exact head, catches up with main, opens or updates the PRs, merges bottom-up only after local CI on that head is green, verifies each merge actually reached main, moves tracker tickets to In Review, cleans up, and ends with one plain status block. Use when the owner types /ship-pr, or says "merge", "merge it", "ship it", "raise the PR", or when a build has finished and its PR is not open yet. Started without a typed "merge" or /ship-pr it runs as `/ship-pr pr`: it stops after the PRs are open.
+description: "Take every branch of work from this session from \"built\" to \"merged into main and proven there\". Reviews each branch once with fresh reviewers (skipped when the head is already reviewed and stamped), one batched fix, one local CI run on the exact head, catches up with main, opens or updates the PRs, merges bottom-up only after local CI on that head is green, verifies each merge actually reached main, moves tracker tickets to In Review, cleans up, and ends with one plain status block. Use when the owner types /ship-pr, or says \"merge\", \"merge it\", \"ship it\", \"raise the PR\", or when a build has finished and its PR is not open yet. Started without a typed \"merge\" or /ship-pr it runs as `/ship-pr pr`: it stops after the PRs are open."
 ---
 
 # Ship PR

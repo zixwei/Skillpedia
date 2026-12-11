@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill, categoryUrl } from '../../lib/skills';
+import { createResolver } from '../../lib/categorize.mjs';
+import yaml from 'js-yaml';
+import { readFileSync } from 'node:fs';
+import { CATEGORIES_YML_PATH } from '../../lib/site-paths.mjs';
+
+const skills = await getCollection('skills');
+const categories = yaml.load(
+  readFileSync(CATEGORIES_YML_PATH, 'utf8'),
+).categories;
+const { resolveCategory } = createResolver(categories);
+
+const counts = new Map();
+for (const entry of skills) {
+  const norm = normalizeSkill(entry.id, entry.data);
+  const cat = resolveCategory({
+    frontmatterCategory: norm.category,
+    tags: norm.tags,
+    slug: norm.slug,
+    name: norm.title,
+    description: norm.description,
+  });
+  counts.set(cat, (counts.get(cat) ?? 0) + 1);
+}
+const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Categories — Skillpedia</title>
+  </head>
+  <body>
+    <main style="max-width: 880px; margin: 0 auto; padding: 48px 24px; font-family: system-ui, sans-serif;">
+      <h1>Categories</h1>
+      <p>{skills.length.toLocaleString()} skills across {sorted.length} categories.</p>
+      <ul>
+        {
+          sorted.map(([name, n]) => (
+            <li>
+              <a href={categoryUrl(name)}>
+                {name} ({n.toLocaleString()})
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p><a href="/Skillpedia/">← Home</a></p>
+    </main>
+  </body>
+</html>

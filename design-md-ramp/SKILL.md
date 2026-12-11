@@ -1,6 +1,6 @@
 ---
 name: design-md-ramp
-description: Ramp DESIGN.md design specification: An analysis of Ramp's design language — a quiet, near-monochrome finance system on white and warm stone surfaces, set entirely in one regular-weight grotesque, where a single acid-lime fill marks e... Use when building a UI in the Ramp style.
+description: "Ramp DESIGN.md design specification: An analysis of Ramp's design language — a quiet, near-monochrome finance system on white and warm stone surfaces, set entirely in one regular-weight grotesque, where a single acid-lime fill marks e... Use when building a UI in the Ramp style."
 ---
 
 # Ramp DESIGN.md

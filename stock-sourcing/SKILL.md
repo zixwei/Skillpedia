@@ -1,6 +1,6 @@
 ---
 name: stock-sourcing
-description: Stock media sourcing: Pexels vs Pixabay provider guide, query construction, license awareness, rate limits.
+description: "Stock media sourcing: Pexels vs Pixabay provider guide, query construction, license awareness, rate limits."
 ---
 
 # Stock Sourcing Usage for OpenMontage

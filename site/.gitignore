@@ -1,0 +1,4 @@
+# Astro build outputs and dependencies — never commit.
+node_modules/
+dist/
+.astro/

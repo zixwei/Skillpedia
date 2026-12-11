@@ -1,6 +1,6 @@
 ---
 name: design-md-supabase
-description: Supabase DESIGN.md design specification: An inspired interpretation of Supabaze's design language — an open-source database platform built on a clean white-and-near-black system with a single signature emerald-green CTA, a custom humanist... Use when building a UI in the Supabase style.
+description: "Supabase DESIGN.md design specification: An inspired interpretation of Supabaze's design language — an open-source database platform built on a clean white-and-near-black system with a single signature emerald-green CTA, a custom humanist... Use when building a UI in the Supabase style."
 ---
 
 # Supabase DESIGN.md

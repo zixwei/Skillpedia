@@ -1,6 +1,6 @@
 ---
 name: antigravity-proxy-launcher
-description: Fix Antigravity sign-in failing with "There was an unexpected issue setting up your account" / `Post "https://oauth2.googleapis.com/token": dial tcp ...:443: connectex` on Windows, by launching Antigravity through a VBS that injects proxy environment variables into its process tree only. Use when Antigravity login, token refresh or agent requests time out while a local proxy (Clash, v2rayN, ...) is running.
+description: "Fix Antigravity sign-in failing with \"There was an unexpected issue setting up your account\" / `Post \"https://oauth2.googleapis.com/token\": dial tcp ...:443: connectex` on Windows, by launching Antigravity through a VBS that injects proxy environment variables into its process tree only. Use when Antigravity login, token refresh or agent requests time out while a local proxy (Clash, v2rayN, ...) is running."
 ---
 
 # Antigravity Proxy Launcher

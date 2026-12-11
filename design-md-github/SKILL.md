@@ -1,6 +1,6 @@
 ---
 name: design-md-github
-description: Github DESIGN.md design specification: An analysis of GitHub's design language — a graph-paper marketing site that frames every page in hairline grid columns, switches between a white light theme (home, pricing) and a pure-black dark th... Use when building a UI in the Github style.
+description: "Github DESIGN.md design specification: An analysis of GitHub's design language — a graph-paper marketing site that frames every page in hairline grid columns, switches between a white light theme (home, pricing) and a pure-black dark th... Use when building a UI in the Github style."
 ---
 
 # Github DESIGN.md

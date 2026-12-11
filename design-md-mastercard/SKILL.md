@@ -1,6 +1,6 @@
 ---
 name: design-md-mastercard
-description: Mastercard DESIGN.md design specification:  Use when building a UI in the Mastercard style.
+description: "Mastercard DESIGN.md design specification:  Use when building a UI in the Mastercard style."
 ---
 
 # Mastercard DESIGN.md

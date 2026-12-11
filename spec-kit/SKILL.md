@@ -1,6 +1,6 @@
 ---
 name: spec-kit
-description: Spec-Driven Development (SDD): 规格是源头, 代码是规格的生成物. /speckit.specify 把想法变成带验收标准的结构化规格, /speckit.plan 生成合宪的技术方案、数据模型与契约, /speckit.tasks 导出可并行执行的任务清单; 宪法九条与模板门禁保证规格精确、可测、可生成. Use when building a feature or a new app with an AI coding agent and the spec, not the code, should be the source of truth.
+description: "Spec-Driven Development (SDD): 规格是源头, 代码是规格的生成物. /speckit.specify 把想法变成带验收标准的结构化规格, /speckit.plan 生成合宪的技术方案、数据模型与契约, /speckit.tasks 导出可并行执行的任务清单; 宪法九条与模板门禁保证规格精确、可测、可生成. Use when building a feature or a new app with an AI coding agent and the spec, not the code, should be the source of truth."
 license: MIT
 metadata:
   author: github

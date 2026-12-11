@@ -1,6 +1,6 @@
 ---
 name: bg-removal
-description: Background removal craft: model selection (u2net vs u2net_human_seg), alpha matting for fine edges, asset-prep workflow.
+description: "Background removal craft: model selection (u2net vs u2net_human_seg), alpha matting for fine edges, asset-prep workflow."
 ---
 
 # Background Removal Usage for OpenMontage

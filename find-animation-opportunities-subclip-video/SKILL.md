@@ -1,6 +1,6 @@
 ---
 name: find-animation-opportunities-subclip-video
-description: Sweep a Subclip project for moments that do not move but should, and reject everything that should not. Read-only: it proposes motion with exact values and does not edit. Use when asked "what could be animated here?", "make this feel more alive", or "where does this edit feel flat".
+description: "Sweep a Subclip project for moments that do not move but should, and reject everything that should not. Read-only: it proposes motion with exact values and does not edit. Use when asked \"what could be animated here?\", \"make this feel more alive\", or \"where does this edit feel flat\"."
 ---
 
 # Find animation opportunities

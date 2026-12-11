@@ -1,6 +1,6 @@
 ---
 name: design-md-opencode.ai
-description: Opencode.ai DESIGN.md design specification: | A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a m... Use when building a UI in the Opencode.ai style.
+description: "Opencode.ai DESIGN.md design specification: | A terminal-native marketing system rendered entirely in Berkeley Mono — every word on the page, from the hero headline down to the footer fine print, is monospaced. The page itself reads like a m... Use when building a UI in the Opencode.ai style."
 ---
 
 # Opencode.ai DESIGN.md

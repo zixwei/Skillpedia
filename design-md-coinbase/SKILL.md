@@ -1,6 +1,6 @@
 ---
 name: design-md-coinbase
-description: Coinbase DESIGN.md design specification: An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (`#0052ff`) is the single brand... Use when building a UI in the Coinbase style.
+description: "Coinbase DESIGN.md design specification: An institutional-grade crypto exchange whose marketing surfaces read like a quietly-confident financial-services brand. The base canvas is pure white; Coinbase Blue (`#0052ff`) is the single brand... Use when building a UI in the Coinbase style."
 ---
 
 # Coinbase DESIGN.md

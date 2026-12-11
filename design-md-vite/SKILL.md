@@ -1,6 +1,6 @@
 ---
 name: design-md-vite
-description: Vite DESIGN.md design specification: An analysis of Vite's design language — a dark, ruled marketing page where a near-black canvas is sliced into hairline-framed cells, a grainy electric-violet texture carries every moment of color,... Use when building a UI in the Vite style.
+description: "Vite DESIGN.md design specification: An analysis of Vite's design language — a dark, ruled marketing page where a near-black canvas is sliced into hairline-framed cells, a grainy electric-violet texture carries every moment of color,... Use when building a UI in the Vite style."
 ---
 
 # Vite DESIGN.md

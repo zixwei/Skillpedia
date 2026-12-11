@@ -1,0 +1,44 @@
+---
+title: Contributing
+description: How to contribute a skill to Skillpedia.
+---
+
+# Contributing
+
+Skillpedia is the free skill library for agents. Contributions are welcome.
+
+## Adding a skill
+
+1. Create a directory at the repository root named by the skill's slug
+   (lowercase, words separated by hyphens, e.g. `my-new-skill/`).
+2. Add a `SKILL.md` inside it with YAML frontmatter at the top:
+
+```yaml
+---
+name: My New Skill
+description: One sentence saying what this skill does and when to use it.
+tags: [coding, testing]
+category: coding
+---
+```
+
+- `name` and `description` are required.
+- `tags` is a list of short keywords (or a comma-separated string).
+- `category` is optional; if it names a category in `site/categories.yml`
+  it is used, otherwise the category is derived from tags and the slug.
+
+3. Write the skill body as clear, self-contained instructions an agent can
+   follow directly, with an example where it helps.
+4. Open a pull request. The site audit runs on every PR and fails only on
+   duplicate slugs or unparseable frontmatter.
+
+## Improving a skill
+
+Edit the skill's `SKILL.md` in place and open a pull request. Every skill
+page links to its edit URL on GitHub.
+
+## Categories
+
+Categories are curated in `site/categories.yml`. If a batch of new skills
+does not fit any existing category, propose a new entry there (with tags
+and/or slug prefixes) in the same pull request.

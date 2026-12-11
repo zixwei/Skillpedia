@@ -1,0 +1,92 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill, categoryUrl } from '../lib/skills';
+import { createResolver } from '../lib/categorize.mjs';
+import yaml from 'js-yaml';
+import { readFileSync } from 'node:fs';
+import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
+
+const skills = await getCollection('skills');
+const categories = yaml.load(
+  readFileSync(CATEGORIES_YML_PATH, 'utf8'),
+).categories;
+const { resolveCategory } = createResolver(categories);
+
+const counts = new Map();
+for (const entry of skills) {
+  const norm = normalizeSkill(entry.id, entry.data);
+  const cat = resolveCategory({
+    frontmatterCategory: norm.category,
+    tags: norm.tags,
+    slug: norm.slug,
+    name: norm.title,
+    description: norm.description,
+  });
+  counts.set(cat, (counts.get(cat) ?? 0) + 1);
+}
+const topCategories = [...counts.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .slice(0, 12);
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Skillpedia — The Free Skill Library for Agents</title>
+    <meta
+      name="description"
+      content="Skillpedia is the free skill library for agents: searchable, categorized, reusable skills."
+    />
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; background: #0b1f3a; color: #f5f2e8; }
+      main { max-width: 880px; margin: 0 auto; padding: 64px 24px; }
+      h1 { font-size: 3rem; margin: 0 0 8px; }
+      p.lede { font-size: 1.25rem; color: #c9a45c; margin: 0 0 32px; }
+      .count { font-size: 1.1rem; margin-bottom: 32px; }
+      .count strong { font-size: 1.6rem; color: #fff; }
+      .actions a { display: inline-block; margin-right: 12px; padding: 10px 18px; border-radius: 8px; background: #c9a45c; color: #0b1f3a; font-weight: 700; text-decoration: none; }
+      .actions a.secondary { background: transparent; color: #f5f2e8; border: 1px solid #c9a45c; }
+      h2 { margin-top: 48px; }
+      ul.cats { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+      ul.cats a { display: block; padding: 8px 14px; border: 1px solid #3a5a8a; border-radius: 999px; color: #f5f2e8; text-decoration: none; }
+      ul.cats a:hover { border-color: #c9a45c; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Skillpedia</h1>
+      <p class="lede">The free skill library for agents.</p>
+      <p class="count">
+        <strong>{skills.length.toLocaleString()}</strong> skills, free to
+        read, reuse and improve.
+      </p>
+      <div class="actions">
+        <a href="/Skillpedia/search/">Search skills</a>
+        <a class="secondary" href="/Skillpedia/category/">Browse categories</a>
+      </div>
+      <h2>Top categories</h2>
+      <ul class="cats">
+        {
+          topCategories.map(([name, n]) => (
+            <li>
+              <a href={categoryUrl(name)}>
+                {name} ({n.toLocaleString()})
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p style="margin-top: 48px; color: #9db4d4;">
+        Skillpedia is open source. Skills live in the
+        <a
+          style="color: #c9a45c;"
+          href="https://github.com/zixwei/Skillpedia"
+        >
+          zixwei/Skillpedia
+        </a>
+        repository; contributions are welcome.
+      </p>
+    </main>
+  </body>
+</html>

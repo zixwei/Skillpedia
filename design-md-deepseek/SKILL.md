@@ -1,6 +1,6 @@
 ---
 name: design-md-deepseek
-description: Deepseek DESIGN.md design specification: An analysis of DeepSeek's design language — a quiet research-lab front door built around one glass prompt box floating in a pale blue sky, thin geometric Montserrat headlines over DM Sans interface... Use when building a UI in the Deepseek style.
+description: "Deepseek DESIGN.md design specification: An analysis of DeepSeek's design language — a quiet research-lab front door built around one glass prompt box floating in a pale blue sky, thin geometric Montserrat headlines over DM Sans interface... Use when building a UI in the Deepseek style."
 ---
 
 # Deepseek DESIGN.md

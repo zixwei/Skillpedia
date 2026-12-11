@@ -1,6 +1,6 @@
 ---
 name: skill-creator-pipeline
-description: Authoring agent skills with discipline: skill-type selection, teach-thinking-not-doing, self-evaluation rubrics, pitfalls.
+description: "Authoring agent skills with discipline: skill-type selection, teach-thinking-not-doing, self-evaluation rubrics, pitfalls."
 ---
 
 # Skill Creator — Meta Skill

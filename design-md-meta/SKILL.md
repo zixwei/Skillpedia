@@ -1,6 +1,6 @@
 ---
 name: design-md-meta
-description: Meta DESIGN.md design specification: Meta's design system spans hardware commerce (Quest VR, Ray-Ban Meta AI glasses) and brand surfaces with a confident product-merchandising voice. The system pairs a stark white canvas with full-ble... Use when building a UI in the Meta style.
+description: "Meta DESIGN.md design specification: Meta's design system spans hardware commerce (Quest VR, Ray-Ban Meta AI glasses) and brand surfaces with a confident product-merchandising voice. The system pairs a stark white canvas with full-ble... Use when building a UI in the Meta style."
 ---
 
 # Meta DESIGN.md

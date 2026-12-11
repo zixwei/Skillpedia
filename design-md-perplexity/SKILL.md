@@ -1,6 +1,6 @@
 ---
 name: design-md-perplexity
-description: Perplexity DESIGN.md design specification: An analysis of Perplexity's design language — a near-white answer engine run from a quiet left rail, where a deep teal-navy ink replaces black, translucent ink tints draw every hairline and tonal f... Use when building a UI in the Perplexity style.
+description: "Perplexity DESIGN.md design specification: An analysis of Perplexity's design language — a near-white answer engine run from a quiet left rail, where a deep teal-navy ink replaces black, translucent ink tints draw every hairline and tonal f... Use when building a UI in the Perplexity style."
 ---
 
 # Perplexity DESIGN.md

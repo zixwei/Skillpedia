@@ -1,6 +1,6 @@
 ---
 name: design-md-nintendo-2001
-description: Nintendo-2001 DESIGN.md design specification: An analysis of Nintendo.com's 2001 design language — a brushed-periwinkle "console chrome" interface where every panel is a beveled metal plate, navigation glows amber over a halftone-dotted carbon... Use when building a UI in the Nintendo-2001 style.
+description: "Nintendo-2001 DESIGN.md design specification: An analysis of Nintendo.com's 2001 design language — a brushed-periwinkle \"console chrome\" interface where every panel is a beveled metal plate, navigation glows amber over a halftone-dotted carbon... Use when building a UI in the Nintendo-2001 style."
 ---
 
 # Nintendo-2001 DESIGN.md

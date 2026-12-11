@@ -1,6 +1,6 @@
 ---
 name: marketingskills-53
-description: Marketing skills for AI agents (53 skills): CRO, copywriting, SEO, ads, analytics, pricing, retention, growth engineering. Use when doing marketing work with an AI coding agent.
+description: "Marketing skills for AI agents (53 skills): CRO, copywriting, SEO, ads, analytics, pricing, retention, growth engineering. Use when doing marketing work with an AI coding agent."
 license: MIT
 ---
 来源:https://github.com/coreyhaines31/marketingskills (2026-11-19 ET 核实,上游提交 5b2b400,61,552 stars,许可证 MIT).X @RachidSettas 2026-11-19 帖子推荐,用户 2026-11-19 下令入库.

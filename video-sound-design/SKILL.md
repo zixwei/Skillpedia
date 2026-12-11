@@ -1,6 +1,6 @@
 ---
 name: video-sound-design
-description: Video sound design: dialogue/music/SFX level targets, ducking, voice EQ and compression, LUFS loudness standards.
+description: "Video sound design: dialogue/music/SFX level targets, ducking, voice EQ and compression, LUFS loudness standards."
 ---
 
 # Sound Design for Video Production

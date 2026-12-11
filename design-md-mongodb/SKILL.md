@@ -1,6 +1,6 @@
 ---
 name: design-md-mongodb
-description: Mongodb DESIGN.md design specification: MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature gr... Use when building a UI in the Mongodb style.
+description: "Mongodb DESIGN.md design specification: MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with bright MongoDB green ({colors.brand-green}) CTAs paired with stark white documentation surfaces. The signature gr... Use when building a UI in the Mongodb style."
 ---
 
 # Mongodb DESIGN.md

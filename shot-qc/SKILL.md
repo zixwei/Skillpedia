@@ -1,6 +1,6 @@
 ---
 name: shot-qc
-description: Model-free quality control for rendered shots and final cuts using ffprobe/ffmpeg measurements: duration, aspect, audio present, frozen frames, black frames, hard-cut count, flicker, soft (blurry) frames and clipped highlights/shadows, with a 0-100 score. Use after every video render and before delivery; numbers override VLM descriptions.
+description: "Model-free quality control for rendered shots and final cuts using ffprobe/ffmpeg measurements: duration, aspect, audio present, frozen frames, black frames, hard-cut count, flicker, soft (blurry) frames and clipped highlights/shadows, with a 0-100 score. Use after every video render and before delivery; numbers override VLM descriptions."
 ---
 
 # shot-qc

@@ -1,6 +1,6 @@
 ---
 name: video-stitching
-description: Assembling clips into unified video: stitching decision tree, continuity at boundaries, audio crossfades.
+description: "Assembling clips into unified video: stitching decision tree, continuity at boundaries, audio crossfades."
 ---
 
 # Video Stitching Strategy Skill

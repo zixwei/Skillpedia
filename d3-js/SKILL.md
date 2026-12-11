@@ -1,6 +1,6 @@
 ---
 name: d3-js
-description: Use when building custom data visualizations in the browser: charts, maps, graphs, or data-driven DOM updates with full control.
+description: "Use when building custom data visualizations in the browser: charts, maps, graphs, or data-driven DOM updates with full control."
 ---
 来源:https://github.com/d3/d3 (2026-11-24 ET 核实, stars 113,999, 语言 JavaScript, 许可证 ISC, 上游提交 7b634fc, 版本 v7.9.2). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

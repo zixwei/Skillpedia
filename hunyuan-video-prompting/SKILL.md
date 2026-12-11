@@ -1,6 +1,6 @@
 ---
 name: hunyuan-video-prompting
-description: Hunyuan video prompting guide: model-specific prompt craft.
+description: "Hunyuan video prompting guide: model-specific prompt craft."
 ---
 
 # HunyuanVideo 1.5 — Prompting Guide

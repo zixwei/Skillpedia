@@ -1,6 +1,6 @@
 ---
 name: design-md-ollama
-description: Ollama DESIGN.md design specification: | An almost defiantly minimal documentation-first system that treats the home page like a Markdown README — paper-white canvas, 36px center-aligned heading, a single black pill CTA, an inline termi... Use when building a UI in the Ollama style.
+description: "Ollama DESIGN.md design specification: | An almost defiantly minimal documentation-first system that treats the home page like a Markdown README — paper-white canvas, 36px center-aligned heading, a single black pill CTA, an inline termi... Use when building a UI in the Ollama style."
 ---
 
 # Ollama DESIGN.md

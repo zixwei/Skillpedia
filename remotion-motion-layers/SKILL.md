@@ -1,6 +1,6 @@
 ---
 name: remotion-motion-layers
-description: Build editable Remotion layers in Subclip, built into the AI Editor: animated titles, charts, globe and flat maps, 3D scenes, device frames and overlays written as React and TSX with typed props and frame-driven motion. Use when a creator asks for Remotion, React or TSX, picks a Remotion template, or edits an existing Remotion layer.
+description: "Build editable Remotion layers in Subclip, built into the AI Editor: animated titles, charts, globe and flat maps, 3D scenes, device frames and overlays written as React and TSX with typed props and frame-driven motion. Use when a creator asks for Remotion, React or TSX, picks a Remotion template, or edits an existing Remotion layer."
 ---
 
 # Remotion motion layers

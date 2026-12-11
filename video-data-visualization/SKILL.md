@@ -1,6 +1,6 @@
 ---
 name: video-data-visualization
-description: Data visualization for video: chart-type decision tree, animation sequencing, label placement, data density.
+description: "Data visualization for video: chart-type decision tree, animation sequencing, label placement, data density."
 ---
 
 # Data Visualization Strategy Skill

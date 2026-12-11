@@ -1,6 +1,6 @@
 ---
 name: ecc
-description: affaan-m/ECC - engineering skills and language rules for coding agents around a fixed loop: plan, test, implement, review, verify, remember, improve. Covers TDD, research, security, docs, frontend, data, ML and ops. Use for any software engineering task when a matching sub-skill exists.
+description: "affaan-m/ECC - engineering skills and language rules for coding agents around a fixed loop: plan, test, implement, review, verify, remember, improve. Covers TDD, research, security, docs, frontend, data, ML and ops. Use for any software engineering task when a matching sub-skill exists."
 license: MIT
 ---
 来源:https://github.com/affaan-m/ECC (2026-11-19 ET 核实,上游提交 3f14a10,MIT).Trendshift 2026-11-15 每日榜发现,用户 2026-11-19 09:19 ET 点头入库.

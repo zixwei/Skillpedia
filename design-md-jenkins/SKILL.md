@@ -1,6 +1,6 @@
 ---
 name: design-md-jenkins
-description: Jenkins DESIGN.md design specification: An analysis of Jenkins's design language — a plain, document-first open-source site on white, framed by a charcoal top bar and a saturated cerulean footer, where a Georgia serif wordmark and the bu... Use when building a UI in the Jenkins style.
+description: "Jenkins DESIGN.md design specification: An analysis of Jenkins's design language — a plain, document-first open-source site on white, framed by a charcoal top bar and a saturated cerulean footer, where a Georgia serif wordmark and the bu... Use when building a UI in the Jenkins style."
 ---
 
 # Jenkins DESIGN.md

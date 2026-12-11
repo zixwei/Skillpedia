@@ -1,6 +1,6 @@
 ---
 name: konva
-description: Use when building interactive canvas graphics: design editors, whiteboards, diagrams, and touch-friendly canvas apps.
+description: "Use when building interactive canvas graphics: design editors, whiteboards, diagrams, and touch-friendly canvas apps."
 ---
 来源:https://github.com/konvajs/konva (2026-11-15 ET 核实,stars 14,973,语言 TypeScript,许可证 MIT (LICENSE 文件, 2026-11-15 核实)).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

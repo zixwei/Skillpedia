@@ -1,6 +1,6 @@
 ---
 name: design-md-airtable
-description: Airtable DESIGN.md design specification: A sober, editorial workflow-software interface anchored on white canvas and dark-ink type, where brand voltage comes from full-bleed signature cards in coral, dark green, peach, and dark navy that... Use when building a UI in the Airtable style.
+description: "Airtable DESIGN.md design specification: A sober, editorial workflow-software interface anchored on white canvas and dark-ink type, where brand voltage comes from full-bleed signature cards in coral, dark green, peach, and dark navy that... Use when building a UI in the Airtable style."
 ---
 
 # Airtable DESIGN.md

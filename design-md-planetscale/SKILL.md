@@ -1,6 +1,6 @@
 ---
 name: design-md-planetscale
-description: Planetscale DESIGN.md design specification: An analysis of PlanetScale's design language — a database site typeset like a plain-text manual, with one 16px monospace size on off-white, one-pixel boxes, ASCII diagrams and dotted rules, orange... Use when building a UI in the Planetscale style.
+description: "Planetscale DESIGN.md design specification: An analysis of PlanetScale's design language — a database site typeset like a plain-text manual, with one 16px monospace size on off-white, one-pixel boxes, ASCII diagrams and dotted rules, orange... Use when building a UI in the Planetscale style."
 ---
 
 # Planetscale DESIGN.md

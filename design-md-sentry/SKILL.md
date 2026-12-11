@@ -1,6 +1,6 @@
 ---
 name: design-md-sentry
-description: Sentry DESIGN.md design specification: An inspired interpretation of Sentri's design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personal... Use when building a UI in the Sentry style.
+description: "Sentry DESIGN.md design specification: An inspired interpretation of Sentri's design language — a developer-tools brand built on a deep purple-violet midnight canvas, electric lime accents, and a slightly subversive illustrated personal... Use when building a UI in the Sentry style."
 ---
 
 # Sentry DESIGN.md

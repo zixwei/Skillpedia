@@ -1,6 +1,6 @@
 ---
 name: design-md-storybook
-description: Storybook DESIGN.md design specification: An analysis of Storybook's design language — a developer-tool site that opens on a midnight-navy home page lit by pink, orange and blue glows, then switches to bright white catalog and documentatio... Use when building a UI in the Storybook style.
+description: "Storybook DESIGN.md design specification: An analysis of Storybook's design language — a developer-tool site that opens on a midnight-navy home page lit by pink, orange and blue glows, then switches to bright white catalog and documentatio... Use when building a UI in the Storybook style."
 ---
 
 # Storybook DESIGN.md

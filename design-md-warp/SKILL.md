@@ -1,6 +1,6 @@
 ---
 name: design-md-warp
-description: Warp DESIGN.md design specification: An inspired interpretation of Warp's design language — an agentic terminal-and-development-environment brand whose surface is a warm near-charcoal canvas (a tint warmer than pure black), broken onl... Use when building a UI in the Warp style.
+description: "Warp DESIGN.md design specification: An inspired interpretation of Warp's design language — an agentic terminal-and-development-environment brand whose surface is a warm near-charcoal canvas (a tint warmer than pure black), broken onl... Use when building a UI in the Warp style."
 ---
 
 # Warp DESIGN.md

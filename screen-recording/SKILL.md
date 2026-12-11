@@ -1,6 +1,6 @@
 ---
 name: screen-recording
-description: Screen recording craft for tutorials: resolution strategy, cursor treatment, zoom transitions, speed ramps, dead-air removal.
+description: "Screen recording craft for tutorials: resolution strategy, cursor treatment, zoom transitions, speed ramps, dead-air removal."
 ---
 
 # Screen Recording Pipeline

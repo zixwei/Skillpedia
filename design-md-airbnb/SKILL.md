@@ -1,6 +1,6 @@
 ---
 name: design-md-airbnb
-description: Airbnb DESIGN.md design specification: A warm, generous consumer marketplace anchored on a clean white canvas and Airbnb Rausch (#ff385c), the single brand voltage that carries every primary CTA, search-button orb, and rating dot. Type... Use when building a UI in the Airbnb style.
+description: "Airbnb DESIGN.md design specification: A warm, generous consumer marketplace anchored on a clean white canvas and Airbnb Rausch (#ff385c), the single brand voltage that carries every primary CTA, search-button orb, and rating dot. Type... Use when building a UI in the Airbnb style."
 ---
 
 # Airbnb DESIGN.md

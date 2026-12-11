@@ -1,6 +1,6 @@
 ---
 name: design-md-ferrari
-description: Ferrari DESIGN.md design specification: A luxury-automotive brand whose marketing surfaces read as cinematic editorial. The base canvas is **near-black** (`#181818`) holding pure white display type; white-canvas bands appear only inside... Use when building a UI in the Ferrari style.
+description: "Ferrari DESIGN.md design specification: A luxury-automotive brand whose marketing surfaces read as cinematic editorial. The base canvas is **near-black** (`#181818`) holding pure white display type; white-canvas bands appear only inside... Use when building a UI in the Ferrari style."
 ---
 
 # Ferrari DESIGN.md

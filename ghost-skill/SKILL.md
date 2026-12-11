@@ -1,6 +1,6 @@
 ---
 name: ghost
-description: Human writing engine — defeat AI detectors (GPTZero, Originality.ai, Turnitin, ZeroGPT, CopyLeaks) by producing text that reads as undeniably human. Use for any output that must pass as human-authored: reports, essays, articles, emails, social posts, creative writing, academic work, or any text where "sounds like AI" is unacceptable. Provides both upfront writing rules (inject into generation) and post-processing rewrite passes (apply to existing AI drafts).
+description: "Human writing engine — defeat AI detectors (GPTZero, Originality.ai, Turnitin, ZeroGPT, CopyLeaks) by producing text that reads as undeniably human. Use for any output that must pass as human-authored: reports, essays, articles, emails, social posts, creative writing, academic work, or any text where \"sounds like AI\" is unacceptable. Provides both upfront writing rules (inject into generation) and post-processing rewrite passes (apply to existing AI drafts)."
 sources: compiled-from-public-research-2024-2026
 report_count: 1
 ---

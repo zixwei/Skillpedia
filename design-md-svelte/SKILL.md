@@ -1,6 +1,6 @@
 ---
 name: design-md-svelte
-description: Svelte DESIGN.md design specification: An analysis of Svelte's design language — a quiet, editorial framework site on near-white paper, where DM Serif Display headlines and Georgia prose read like a printed manual, Fira Sans runs the in... Use when building a UI in the Svelte style.
+description: "Svelte DESIGN.md design specification: An analysis of Svelte's design language — a quiet, editorial framework site on near-white paper, where DM Serif Display headlines and Georgia prose read like a printed manual, Fira Sans runs the in... Use when building a UI in the Svelte style."
 ---
 
 # Svelte DESIGN.md

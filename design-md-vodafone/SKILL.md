@@ -1,6 +1,6 @@
 ---
 name: design-md-vodafone
-description: Vodafone DESIGN.md design specification: An inspired interpretation of Vodafone's design language — a telecom super-brand whose web surface alternates between editorial photography hero bands with massive uppercase display headlines and c... Use when building a UI in the Vodafone style.
+description: "Vodafone DESIGN.md design specification: An inspired interpretation of Vodafone's design language — a telecom super-brand whose web surface alternates between editorial photography hero bands with massive uppercase display headlines and c... Use when building a UI in the Vodafone style."
 ---
 
 # Vodafone DESIGN.md

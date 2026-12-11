@@ -1,6 +1,6 @@
 ---
 name: design-md-langchain
-description: Langchain DESIGN.md design specification: An analysis of LangChain's design language — a near-black engineering site lit in pale ice blue, where ultra-light TWK Lausanne headlines meet a monospaced Aeonik Mono voice for every button, link... Use when building a UI in the Langchain style.
+description: "Langchain DESIGN.md design specification: An analysis of LangChain's design language — a near-black engineering site lit in pale ice blue, where ultra-light TWK Lausanne headlines meet a monospaced Aeonik Mono voice for every button, link... Use when building a UI in the Langchain style."
 ---
 
 # Langchain DESIGN.md

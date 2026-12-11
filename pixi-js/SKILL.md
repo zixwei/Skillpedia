@@ -1,6 +1,6 @@
 ---
 name: pixi-js
-description: Use when building 2D web graphics, games, ads, or interactive canvases with WebGL/WebGPU: sprites, textures, filters, masks, text.
+description: "Use when building 2D web graphics, games, ads, or interactive canvases with WebGL/WebGPU: sprites, textures, filters, masks, text."
 ---
 来源:https://github.com/pixijs/pixijs (2026-11-24 ET 核实, stars 48,886, 语言 TypeScript, 许可证 MIT, 上游提交 16011d7, 默认分支 dev). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

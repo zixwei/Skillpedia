@@ -1,6 +1,6 @@
 ---
 name: design-md-docker
-description: Docker DESIGN.md design specification: An analysis of Docker's design language — a warm off-white developer site that alternates near-black and electric-blue bands with rounded 48px tops, sets everything in GT Planar and GT Standard wit... Use when building a UI in the Docker style.
+description: "Docker DESIGN.md design specification: An analysis of Docker's design language — a warm off-white developer site that alternates near-black and electric-blue bands with rounded 48px tops, sets everything in GT Planar and GT Standard wit... Use when building a UI in the Docker style."
 ---
 
 # Docker DESIGN.md

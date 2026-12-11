@@ -1,6 +1,6 @@
 ---
 name: design-md-threads
-description: Threads DESIGN.md design specification: An analysis of Threads's design language — a monochrome, content-first social shell set in the platform system face on white, where a black pill-cornered Log in button, hairline-divided post rows i... Use when building a UI in the Threads style.
+description: "Threads DESIGN.md design specification: An analysis of Threads's design language — a monochrome, content-first social shell set in the platform system face on white, where a black pill-cornered Log in button, hairline-divided post rows i... Use when building a UI in the Threads style."
 ---
 
 # Threads DESIGN.md

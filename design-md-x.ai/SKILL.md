@@ -1,6 +1,6 @@
 ---
 name: design-md-x.ai
-description: X.ai DESIGN.md design specification: An inspired interpretation of xAI's design language — Elon Musk's frontier-AI company whose web surface is a strict near-black canvas broken only by white pill outlines, occasional warm sunset / du... Use when building a UI in the X.ai style.
+description: "X.ai DESIGN.md design specification: An inspired interpretation of xAI's design language — Elon Musk's frontier-AI company whose web surface is a strict near-black canvas broken only by white pill outlines, occasional warm sunset / du... Use when building a UI in the X.ai style."
 ---
 
 # X.ai DESIGN.md

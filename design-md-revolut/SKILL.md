@@ -1,6 +1,6 @@
 ---
 name: design-md-revolut
-description: Revolut DESIGN.md design specification: | Revolut's marketing surfaces pair a stark black canvas with the brand's cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated product colours — teal, light-blue, deep pink,... Use when building a UI in the Revolut style.
+description: "Revolut DESIGN.md design specification: | Revolut's marketing surfaces pair a stark black canvas with the brand's cobalt-violet (`#494fdf`) and a wide accent palette of deep, fully-saturated product colours — teal, light-blue, deep pink,... Use when building a UI in the Revolut style."
 ---
 
 # Revolut DESIGN.md

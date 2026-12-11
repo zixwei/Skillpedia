@@ -1,6 +1,6 @@
 ---
 name: design-md-mercury
-description: Mercury DESIGN.md design specification: An analysis of Mercury's design language — a fintech system that moves between a deep ink-violet night world on the homepage and a pale, near-white light world on its product and pricing pages, hel... Use when building a UI in the Mercury style.
+description: "Mercury DESIGN.md design specification: An analysis of Mercury's design language — a fintech system that moves between a deep ink-violet night world on the homepage and a pale, near-white light world on its product and pricing pages, hel... Use when building a UI in the Mercury style."
 ---
 
 # Mercury DESIGN.md

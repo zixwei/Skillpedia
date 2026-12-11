@@ -1,6 +1,6 @@
 ---
 name: fable-5.2-3d-animations
-description: 3D Style Atlas with Fable 5.2: 100 Three.js animation styles in 13 families plus 100 art styles, each with a copy-ready prompt that gives Claude the full style source, the render kit and the sound kit. Use when making a 3D animation or art-styled scene with Fable 5.2 / Claude, or when a 3D animation style or art look is needed. No build step, no npm packages, three.js core only.
+description: "3D Style Atlas with Fable 5.2: 100 Three.js animation styles in 13 families plus 100 art styles, each with a copy-ready prompt that gives Claude the full style source, the render kit and the sound kit. Use when making a 3D animation or art-styled scene with Fable 5.2 / Claude, or when a 3D animation style or art look is needed. No build step, no npm packages, three.js core only."
 ---
 
 # fable-5.2-3d-animations

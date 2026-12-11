@@ -1,6 +1,6 @@
 ---
 name: motion-react
-description: Use when adding motion to a web page or React app: transitions, layout animations, gestures, and scroll-linked animation.
+description: "Use when adding motion to a web page or React app: transitions, layout animations, gestures, and scroll-linked animation."
 ---
 来源:https://github.com/motiondivision/motion (2026-11-15 ET 核实,stars 35,204,语言 TypeScript,许可证 MIT (LICENSE.md, 2026-11-15 核实)).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

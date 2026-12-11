@@ -1,6 +1,6 @@
 ---
 name: social-media-research-skills
-description: Social media research skills for AI agents (13 skills): find outlier posts, mine comments, tear down creators and competitors, analyze ad libraries, discover trends, prospect influencers, produce social listening briefs. Use when doing social media research with an AI coding agent.
+description: "Social media research skills for AI agents (13 skills): find outlier posts, mine comments, tear down creators and competitors, analyze ad libraries, discover trends, prospect influencers, produce social listening briefs. Use when doing social media research with an AI coding agent."
 license: MIT
 ---
 

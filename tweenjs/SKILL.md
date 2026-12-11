@@ -1,6 +1,6 @@
 ---
 name: tweenjs
-description: Use when sequencing tweens in order: chained animations, delays, calls, and eased property changes, especially in CreateJS projects.
+description: "Use when sequencing tweens in order: chained animations, delays, calls, and eased property changes, especially in CreateJS projects."
 ---
 来源:https://github.com/CreateJS/TweenJS (2026-11-15 ET 核实,stars 3,560,语言 JavaScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

@@ -1,6 +1,6 @@
 ---
 name: design-md-webflow
-description: Webflow DESIGN.md design specification: An inspired interpretation of Webflow's design language — a visual web development platform whose surface contrasts a deep near-black `#080808` primary against a generous white canvas, broken by a... Use when building a UI in the Webflow style.
+description: "Webflow DESIGN.md design specification: An inspired interpretation of Webflow's design language — a visual web development platform whose surface contrasts a deep near-black `#080808` primary against a generous white canvas, broken by a... Use when building a UI in the Webflow style."
 ---
 
 # Webflow DESIGN.md

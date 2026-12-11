@@ -1,6 +1,6 @@
 ---
 name: muse-agent-operations-kit
-description: Hand this operations kit to Muse and let it install its own operating system: inventory the mechanisms already running, adopt a self-improvement loop with acceptance-first checks, and periodically prune mechanisms by effect versus cost. Use when setting up a Muse that should maintain itself, or when its rules and workflows have grown messy.
+description: "Hand this operations kit to Muse and let it install its own operating system: inventory the mechanisms already running, adopt a self-improvement loop with acceptance-first checks, and periodically prune mechanisms by effect versus cost. Use when setting up a Muse that should maintain itself, or when its rules and workflows have grown messy."
 ---
 
 # Muse Agent Operations Kit - Self-Installing Operating System

@@ -1,6 +1,6 @@
 ---
 name: design-md-squareup
-description: Squareup DESIGN.md design specification: An inspired interpretation of Square's design language — a humanistic commerce platform that pairs a custom high-contrast display serif with confident geometric sans typography, anchored by Square... Use when building a UI in the Squareup style.
+description: "Squareup DESIGN.md design specification: An inspired interpretation of Square's design language — a humanistic commerce platform that pairs a custom high-contrast display serif with confident geometric sans typography, anchored by Square... Use when building a UI in the Squareup style."
 ---
 
 # Squareup DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: scroll-video
-description: Transforma qualquer vídeo em fundo de landing page que anda conforme a pessoa rola a página (tour de apartamento, carro passando, produto girando). Converte o vídeo com ffmpeg (computador + celular + capas), monta a página com o motor scroll-video.js (zero dependências) e testa. Use quando o usuário digitar /scroll-video, pedir "vídeo no scroll", "vídeo que anda com o scroll", "scroll scrubbing", "landing estilo Apple/arquiteto/carro com vídeo", ou mandar um vídeo para virar landing page. Também serve sem vídeo: busca um no Pexels.
+description: "Transforma qualquer vídeo em fundo de landing page que anda conforme a pessoa rola a página (tour de apartamento, carro passando, produto girando). Converte o vídeo com ffmpeg (computador + celular + capas), monta a página com o motor scroll-video.js (zero dependências) e testa. Use quando o usuário digitar /scroll-video, pedir \"vídeo no scroll\", \"vídeo que anda com o scroll\", \"scroll scrubbing\", \"landing estilo Apple/arquiteto/carro com vídeo\", ou mandar um vídeo para virar landing page. Também serve sem vídeo: busca um no Pexels."
 ---
 
 # Scroll Video

@@ -1,6 +1,6 @@
 ---
 name: responsible-ai
-description: Use AI responsibly: verify outputs, check for hallucinations, protect private and sensitive data, watch for bias, keep a human in the loop, and disclose AI use. Use whenever AI output goes into a decision, a publication, or anywhere other people will rely on it.
+description: "Use AI responsibly: verify outputs, check for hallucinations, protect private and sensitive data, watch for bias, keep a human in the loop, and disclose AI use. Use whenever AI output goes into a decision, a publication, or anywhere other people will rely on it."
 ---
 
 # Responsible AI Use

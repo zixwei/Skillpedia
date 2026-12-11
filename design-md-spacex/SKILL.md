@@ -1,6 +1,6 @@
 ---
 name: design-md-spacex
-description: Spacex DESIGN.md design specification: An inspired interpretation of Spasex's design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and... Use when building a UI in the Spacex style.
+description: "Spacex DESIGN.md design specification: An inspired interpretation of Spasex's design language — a mission-oriented aerospace brand built on pure black canvas, full-bleed photographic and video heroes of rockets and Mars landscapes, and... Use when building a UI in the Spacex style."
 ---
 
 # Spacex DESIGN.md

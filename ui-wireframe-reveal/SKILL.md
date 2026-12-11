@@ -1,6 +1,6 @@
 ---
 name: ui-wireframe-reveal
-description: Render an 8-second UI reveal clip purely in code, no Blender and no AI video credits: a wireframe draws itself, rises as glass, and lands as the finished UI, rendered frame by frame in headless Chrome at 1920x1080 and 60 fps. Use when the user wants a product UI reveal video made from a Figma frame or a screenshot.
+description: "Render an 8-second UI reveal clip purely in code, no Blender and no AI video credits: a wireframe draws itself, rises as glass, and lands as the finished UI, rendered frame by frame in headless Chrome at 1920x1080 and 60 fps. Use when the user wants a product UI reveal video made from a Figma frame or a screenshot."
 ---
 
 # UI Wireframe Reveal - Code-Rendered UI Clip

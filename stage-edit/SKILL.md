@@ -1,6 +1,6 @@
 ---
 name: stage-edit
-description: Work on real footage with ffmpeg: trim, join, reframe, mix, burn subtitles, overlay, extract frames.
+description: "Work on real footage with ffmpeg: trim, join, reframe, mix, burn subtitles, overlay, extract frames."
 ---
 
 # stage-edit

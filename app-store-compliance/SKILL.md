@@ -1,6 +1,6 @@
 ---
 name: app-store-compliance
-description: mjmirza/app-store-compliance - App Store and Google Play rejection-avoidance playbook: documented rejection patterns with guideline citations, detection and fixes, regulatory deadlines, and a pre-submission audit. Use before submitting or updating any iOS or Android app.
+description: "mjmirza/app-store-compliance - App Store and Google Play rejection-avoidance playbook: documented rejection patterns with guideline citations, detection and fixes, regulatory deadlines, and a pre-submission audit. Use before submitting or updating any iOS or Android app."
 license: LicenseRef-OpenRoots-ORA-2.3
 ---
 来源:https://github.com/mjmirza/app-store-compliance (2026-11-19 ET 核实,上游提交 d2156ba,版本 2.4.0).Trendshift 2026-11-18 每日榜发现,用户 2026-11-19 09:19 ET 点头入库.

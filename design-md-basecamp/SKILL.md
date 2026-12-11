@@ -1,6 +1,6 @@
 ---
 name: design-md-basecamp
-description: Basecamp DESIGN.md design specification: An analysis of Basecamp's design language — a plain-spoken, document-like marketing system built on a rotating pastel canvas, a single blue action colour, and a yellow marker-pen highlight that doe... Use when building a UI in the Basecamp style.
+description: "Basecamp DESIGN.md design specification: An analysis of Basecamp's design language — a plain-spoken, document-like marketing system built on a rotating pastel canvas, a single blue action colour, and a yellow marker-pen highlight that doe... Use when building a UI in the Basecamp style."
 ---
 
 # Basecamp DESIGN.md

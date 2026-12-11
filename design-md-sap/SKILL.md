@@ -1,6 +1,6 @@
 ---
 name: design-md-sap
-description: Sap DESIGN.md design specification: An analysis of SAP's design language — an enterprise system that keeps almost everything on white and spends its structure on two greys and one blue. The chrome is deliberately quiet, a 60px light-... Use when building a UI in the Sap style.
+description: "Sap DESIGN.md design specification: An analysis of SAP's design language — an enterprise system that keeps almost everything on white and spends its structure on two greys and one blue. The chrome is deliberately quiet, a 60px light-... Use when building a UI in the Sap style."
 ---
 
 # Sap DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-ghost
-description: Ghost DESIGN.md design specification: An analysis of Ghost's design language — a confident open-source publishing brand set in bold Inter, moving through white, slate, navy and near-black bands, with small black 6px buttons, a per-page... Use when building a UI in the Ghost style.
+description: "Ghost DESIGN.md design specification: An analysis of Ghost's design language — a confident open-source publishing brand set in bold Inter, moving through white, slate, navy and near-black bands, with small black 6px buttons, a per-page... Use when building a UI in the Ghost style."
 ---
 
 # Ghost DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-runwayml
-description: Runwayml DESIGN.md design specification:  Use when building a UI in the Runwayml style.
+description: "Runwayml DESIGN.md design specification:  Use when building a UI in the Runwayml style."
 ---
 
 # Runwayml DESIGN.md

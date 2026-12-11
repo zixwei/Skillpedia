@@ -1,6 +1,6 @@
 ---
 name: design-md-minimax
-description: Minimax DESIGN.md design specification: MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (oran... Use when building a UI in the Minimax style.
+description: "Minimax DESIGN.md design specification: MiniMax presents itself as a premium AI infrastructure brand through a striking duality — bold black-pill CTAs and stark white canvas for marketing, paired with vibrant gradient product cards (oran... Use when building a UI in the Minimax style."
 ---
 
 # Minimax DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-kraken
-description: Kraken DESIGN.md design specification:  Use when building a UI in the Kraken style.
+description: "Kraken DESIGN.md design specification:  Use when building a UI in the Kraken style."
 ---
 
 # Kraken DESIGN.md

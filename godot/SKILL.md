@@ -1,6 +1,6 @@
 ---
 name: godot
-description: Use when making game animation: 2D/3D games, AnimationPlayer, tweens, cutscenes, and exported games.
+description: "Use when making game animation: 2D/3D games, AnimationPlayer, tweens, cutscenes, and exported games."
 ---
 来源:https://github.com/godotengine/godot (2026-11-15 ET 核实,stars 120,199,语言 C++,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

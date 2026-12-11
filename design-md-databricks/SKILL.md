@@ -1,6 +1,6 @@
 ---
 name: design-md-databricks
-description: Databricks DESIGN.md design specification: An analysis of Databricks's design language — an enterprise data platform site that alternates white and warm-stone bands with deep navy-teal sections, sets everything in DM Sans with DM Mono eyebr... Use when building a UI in the Databricks style.
+description: "Databricks DESIGN.md design specification: An analysis of Databricks's design language — an enterprise data platform site that alternates white and warm-stone bands with deep navy-teal sections, sets everything in DM Sans with DM Mono eyebr... Use when building a UI in the Databricks style."
 ---
 
 # Databricks DESIGN.md

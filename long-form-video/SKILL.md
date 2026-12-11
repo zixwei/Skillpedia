@@ -1,6 +1,6 @@
 ---
 name: long-form-video
-description: Long-form YouTube craft (8-15 min): 30-second cliff, pattern interrupts, retention targets, chapters, narration pace.
+description: "Long-form YouTube craft (8-15 min): 30-second cliff, pattern interrupts, retention targets, chapters, narration pace."
 ---
 
 # Long-Form Video Pipeline (10+ Minutes)

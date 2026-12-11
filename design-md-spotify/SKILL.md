@@ -1,6 +1,6 @@
 ---
 name: design-md-spotify
-description: Spotify DESIGN.md design specification:  Use when building a UI in the Spotify style.
+description: "Spotify DESIGN.md design specification:  Use when building a UI in the Spotify style."
 ---
 
 # Spotify DESIGN.md

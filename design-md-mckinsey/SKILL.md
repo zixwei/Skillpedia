@@ -1,6 +1,6 @@
 ---
 name: design-md-mckinsey
-description: Mckinsey DESIGN.md design specification: An analysis of McKinsey & Company's design language — a flagship consulting brand built on a stark editorial foundation of light-weight oversized McKinsey Sans headlines, full-bleed photography, an... Use when building a UI in the Mckinsey style.
+description: "Mckinsey DESIGN.md design specification: An analysis of McKinsey & Company's design language — a flagship consulting brand built on a stark editorial foundation of light-weight oversized McKinsey Sans headlines, full-bleed photography, an... Use when building a UI in the Mckinsey style."
 ---
 
 # Mckinsey DESIGN.md

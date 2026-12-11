@@ -1,6 +1,6 @@
 ---
 name: nd-interrupt-budget
-description: Govern every unprompted nudge, reminder, or check-in a host or agent sends to the person. Use when an agent, companion app, scheduler, or ambient sensor can speak without being asked: stay silent by default, spend a daily budget the person set, keep each nudge to one sentence with a Not now, and never repeat, never interrupt a declared quiet mode.
+description: "Govern every unprompted nudge, reminder, or check-in a host or agent sends to the person. Use when an agent, companion app, scheduler, or ambient sensor can speak without being asked: stay silent by default, spend a daily budget the person set, keep each nudge to one sentence with a Not now, and never repeat, never interrupt a declared quiet mode."
 ---
 
 # Interrupt Budget — consent before attention

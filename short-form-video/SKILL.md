@@ -1,6 +1,6 @@
 ---
 name: short-form-video
-description: Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strategy, hooks, captions.
+description: "Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strategy, hooks, captions."
 ---
 
 # Short-Form Video Pipeline (TikTok / Reels / Shorts)

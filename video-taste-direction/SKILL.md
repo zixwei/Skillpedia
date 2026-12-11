@@ -1,6 +1,6 @@
 ---
 name: video-taste-direction
-description: Video taste direction: design reads, taste dials (visual variance/motion intensity/information density), anti-patterns, quality gates.
+description: "Video taste direction: design reads, taste dials (visual variance/motion intensity/information density), anti-patterns, quality gates."
 ---
 
 # Taste Direction - Meta Skill

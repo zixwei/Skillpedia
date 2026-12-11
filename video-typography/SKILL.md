@@ -1,6 +1,6 @@
 ---
 name: video-typography
-description: Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline.
+description: "Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline."
 ---
 
 # Typography for Video Production

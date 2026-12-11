@@ -1,6 +1,6 @@
 ---
 name: design-md-algolia
-description: Algolia DESIGN.md design specification: An analysis of Algolia's design language — a midnight-navy enterprise SaaS system that alternates deep #000033 bands with pale grey content sections, sets every headline in tightly tracked Sora, an... Use when building a UI in the Algolia style.
+description: "Algolia DESIGN.md design specification: An analysis of Algolia's design language — a midnight-navy enterprise SaaS system that alternates deep #000033 bands with pale grey content sections, sets every headline in tightly tracked Sora, an... Use when building a UI in the Algolia style."
 ---
 
 # Algolia DESIGN.md

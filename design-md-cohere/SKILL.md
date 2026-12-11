@@ -1,6 +1,6 @@
 ---
 name: design-md-cohere
-description: Cohere DESIGN.md design specification: Cohere's 2026 web system is a controlled enterprise AI interface built from stark white editorial space, deep green-black product bands, soft mineral surfaces, rounded media cards, and a distinctiv... Use when building a UI in the Cohere style.
+description: "Cohere DESIGN.md design specification: Cohere's 2026 web system is a controlled enterprise AI interface built from stark white editorial space, deep green-black product bands, soft mineral surfaces, rounded media cards, and a distinctiv... Use when building a UI in the Cohere style."
 ---
 
 # Cohere DESIGN.md

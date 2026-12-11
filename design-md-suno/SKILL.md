@@ -1,6 +1,6 @@
 ---
 name: design-md-suno
-description: Suno DESIGN.md design specification: An analysis of Suno's design language — a dark, listening-room interface where ivory pill buttons and a light Editorial New serif sit on near-black, cover art supplies the color, and grainy gold, r... Use when building a UI in the Suno style.
+description: "Suno DESIGN.md design specification: An analysis of Suno's design language — a dark, listening-room interface where ivory pill buttons and a light Editorial New serif sit on near-black, cover art supplies the color, and grainy gold, r... Use when building a UI in the Suno style."
 ---
 
 # Suno DESIGN.md

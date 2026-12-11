@@ -1,6 +1,6 @@
 ---
 name: design-md-huggingface
-description: Huggingface DESIGN.md design specification: An analysis of Hugging Face's design language — a white, developer-dense hub built from Tailwind grays, where black pill and rounded-rectangle buttons carry every action, repository names are set i... Use when building a UI in the Huggingface style.
+description: "Huggingface DESIGN.md design specification: An analysis of Hugging Face's design language — a white, developer-dense hub built from Tailwind grays, where black pill and rounded-rectangle buttons carry every action, repository names are set i... Use when building a UI in the Huggingface style."
 ---
 
 # Huggingface DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: fxtwitter
-description: Read an X post in full via FxTwitter (FxEmbed): full text, direct image/video links, likes and view counts. This is the fleet's primary X reader — numbers used in research must come from Fx, never from a paraphrase.
+description: "Read an X post in full via FxTwitter (FxEmbed): full text, direct image/video links, likes and view counts. This is the fleet's primary X reader — numbers used in research must come from Fx, never from a paraphrase."
 ---
 
 # FxTwitter:读 X 帖子(主力)

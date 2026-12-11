@@ -1,6 +1,6 @@
 ---
 name: app-launch-video
-description: Produce Apple-keynote-style launch, promo and feature-announcement films for any app (iOS, Android, web, desktop, SaaS) using the app's REAL UI components recreated in code and animated with Remotion, spring-physics morphs, synced spatial sound design and multi-format export (16:9, 9:16, 1:1). Covers the whole pipeline: story, storyboard with automated QA, motion system, sound, frame-level QA, loudness and delivery. Use this whenever the user wants a promo video, launch video, app trailer, product reveal, "coming soon" teaser, App Store / social ad, motion storyboard, or wants to animate their app's screens, cards, widgets, Live Activities or icon — even if they never say "Remotion" or "video".
+description: "Produce Apple-keynote-style launch, promo and feature-announcement films for any app (iOS, Android, web, desktop, SaaS) using the app's REAL UI components recreated in code and animated with Remotion, spring-physics morphs, synced spatial sound design and multi-format export (16:9, 9:16, 1:1). Covers the whole pipeline: story, storyboard with automated QA, motion system, sound, frame-level QA, loudness and delivery. Use this whenever the user wants a promo video, launch video, app trailer, product reveal, \"coming soon\" teaser, App Store / social ad, motion storyboard, or wants to animate their app's screens, cards, widgets, Live Activities or icon — even if they never say \"Remotion\" or \"video\"."
 ---
 
 # App Launch Video

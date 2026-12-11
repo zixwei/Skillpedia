@@ -1,6 +1,6 @@
 ---
 name: scene-detection
-description: Scene detection craft: PySceneDetect detector selection, threshold tuning, hard cuts vs fades.
+description: "Scene detection craft: PySceneDetect detector selection, threshold tuning, hard cuts vs fades."
 ---
 
 # Scene Detection Usage for OpenMontage

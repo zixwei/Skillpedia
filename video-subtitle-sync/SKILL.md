@@ -1,6 +1,6 @@
 ---
 name: video-subtitle-sync
-description: Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability.
+description: "Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability."
 ---
 
 # Subtitle Sync Skill

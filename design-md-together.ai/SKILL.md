@@ -1,6 +1,6 @@
 ---
 name: design-md-together.ai
-description: Together.ai DESIGN.md design specification: An inspired interpretation of Together AI's design language — an AI infrastructure platform whose surface alternates between near-black hero bands (with a three-color orange-magenta-periwinkle grad... Use when building a UI in the Together.ai style.
+description: "Together.ai DESIGN.md design specification: An inspired interpretation of Together AI's design language — an AI infrastructure platform whose surface alternates between near-black hero bands (with a three-color orange-magenta-periwinkle grad... Use when building a UI in the Together.ai style."
 ---
 
 # Together.ai DESIGN.md

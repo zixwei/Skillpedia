@@ -1,6 +1,6 @@
 ---
 name: agent-capability-extension
-description: Protocol for agents extending their own capabilities: gap classification, ad-hoc script guardrails (idempotent, logged, disclosed).
+description: "Protocol for agents extending their own capabilities: gap classification, ad-hoc script guardrails (idempotent, logged, disclosed)."
 ---
 
 # Capability Extension Protocol

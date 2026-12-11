@@ -1,6 +1,6 @@
 ---
 name: seedance-video-prompting
-description: Seedance video prompting guide: multi-shot generation, camera direction, lip-sync from dialogue.
+description: "Seedance video prompting guide: multi-shot generation, camera direction, lip-sync from dialogue."
 ---
 
 # Seedance 2.0 — Prompting Guide

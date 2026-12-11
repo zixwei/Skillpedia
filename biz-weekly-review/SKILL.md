@@ -1,6 +1,6 @@
 ---
 name: biz-weekly-review
-description: When the person asks for a weekly review, a look back at the week, or what they shipped, run a short business-coach review from the "Finished this week" list and the open tasks: motion vs action, concentrate forces, four zones, never miss twice. Output is at most three commitments and one hard recommendation, never an options list.
+description: "When the person asks for a weekly review, a look back at the week, or what they shipped, run a short business-coach review from the \"Finished this week\" list and the open tasks: motion vs action, concentrate forces, four zones, never miss twice. Output is at most three commitments and one hard recommendation, never an options list."
 ---
 
 # Weekly review — a coach, not a scoreboard

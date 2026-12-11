@@ -1,6 +1,6 @@
 ---
 name: design-md-shopify
-description: Shopify DESIGN.md design specification: An inspired interpretation of Shopifi's design language — a cinematic commerce platform that runs two parallel design tracks. The marketing-hero and product-narrative pages live on near-black canva... Use when building a UI in the Shopify style.
+description: "Shopify DESIGN.md design specification: An inspired interpretation of Shopifi's design language — a cinematic commerce platform that runs two parallel design tracks. The marketing-hero and product-narrative pages live on near-black canva... Use when building a UI in the Shopify style."
 ---
 
 # Shopify DESIGN.md

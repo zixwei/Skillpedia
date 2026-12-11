@@ -1,6 +1,6 @@
 ---
 name: vxtwitter
-description: Backup X reader via vxTwitter (BetterTwitFix): full text, media direct links, likes/replies/retweets. It has NO view counts and its metrics use a different counting basis — never mix vx numbers with Fx numbers.
+description: "Backup X reader via vxTwitter (BetterTwitFix): full text, media direct links, likes/replies/retweets. It has NO view counts and its metrics use a different counting basis — never mix vx numbers with Fx numbers."
 ---
 
 # vxTwitter:读 X 帖子(备用)

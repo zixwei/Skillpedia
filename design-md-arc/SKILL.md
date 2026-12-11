@@ -1,6 +1,6 @@
 ---
 name: design-md-arc
-description: Arc DESIGN.md design specification: An analysis of Arc's design language — a single-page farewell letter that opens on a near-black band of handwritten signatures, tears along a scalloped edge into a white page, and sets soft Exposur... Use when building a UI in the Arc style.
+description: "Arc DESIGN.md design specification: An analysis of Arc's design language — a single-page farewell letter that opens on a near-black band of handwritten signatures, tears along a scalloped edge into a white page, and sets soft Exposur... Use when building a UI in the Arc style."
 ---
 
 # Arc DESIGN.md

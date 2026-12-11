@@ -1,6 +1,6 @@
 ---
 name: flux-image-gen
-description: FLUX image generation for video frames: resolution constraints (multiples of 16, 4MP cap), batch strategy, consistency.
+description: "FLUX image generation for video frames: resolution constraints (multiples of 16, 4MP cap), batch strategy, consistency."
 ---
 
 # Image Generation Usage for OpenMontage

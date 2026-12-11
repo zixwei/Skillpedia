@@ -1,6 +1,6 @@
 ---
 name: react-frontend-skills
-description: Production-grade React frontend skills: React 19, Next.js 16, TypeScript 7, Tailwind v4, shadcn/ui, testing, data, UI, and architecture. Use the sub-skill SKILL.md for the task, and run the detect CLI to check dependency versions.
+description: "Production-grade React frontend skills: React 19, Next.js 16, TypeScript 7, Tailwind v4, shadcn/ui, testing, data, UI, and architecture. Use the sub-skill SKILL.md for the task, and run the detect CLI to check dependency versions."
 ---
 来源:https://github.com/PyModel/react-frontend-skills (2026-11-24 ET 核实, stars 45, 许可证 MIT, 上游提交 85f6b47). 帖子来源:https://x.com/awe0_io/status/2125162708991619193 (@awe0_io, 2026-11-24 ET).
 

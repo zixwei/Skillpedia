@@ -1,6 +1,6 @@
 ---
 name: multi-gpu-dispatch
-description: Spread a production across several GPUs or ComfyUI servers: round-robin shots across server URLs with a stdlib dispatcher, or install ComfyUI-Distributed (parallel workers and tiles) or raylight (split one large model across GPUs with FSDP/xDiT). Use when one GPU is too slow or too small for the plan.
+description: "Spread a production across several GPUs or ComfyUI servers: round-robin shots across server URLs with a stdlib dispatcher, or install ComfyUI-Distributed (parallel workers and tiles) or raylight (split one large model across GPUs with FSDP/xDiT). Use when one GPU is too slow or too small for the plan."
 ---
 
 # multi-gpu-dispatch

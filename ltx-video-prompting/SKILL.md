@@ -1,6 +1,6 @@
 ---
 name: ltx-video-prompting
-description: LTX video prompting guide: model-specific prompt craft for short-clip generation.
+description: "LTX video prompting guide: model-specific prompt craft for short-clip generation."
 ---
 
 # LTX-2 — Prompting Guide

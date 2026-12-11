@@ -1,6 +1,6 @@
 ---
 name: motion-polish
-description: Entry point for eight motion craft skills for Subclip projects: animate, animate-expo (spring physics), animation-performance, animation-vocabulary, find-animation-opportunities, improve-animations, remove-animations, review-animations. Use for animating video layers, keyframes, text and transitions, or judging and simplifying existing motion.
+description: "Entry point for eight motion craft skills for Subclip projects: animate, animate-expo (spring physics), animation-performance, animation-vocabulary, find-animation-opportunities, improve-animations, remove-animations, review-animations. Use for animating video layers, keyframes, text and transitions, or judging and simplifying existing motion."
 ---
 
 # Motion polish

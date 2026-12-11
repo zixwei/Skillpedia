@@ -1,6 +1,6 @@
 ---
 name: broll-planning
-description: B-roll planning: stock vs AI-generated decision matrix, search-query construction, footage quality evaluation.
+description: "B-roll planning: stock vs AI-generated decision matrix, search-query construction, footage quality evaluation."
 ---
 
 # B-Roll Planning for OpenMontage

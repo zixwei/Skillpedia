@@ -1,6 +1,6 @@
 ---
 name: design-md-sanity
-description: Sanity DESIGN.md design specification:  Use when building a UI in the Sanity style.
+description: "Sanity DESIGN.md design specification:  Use when building a UI in the Sanity style."
 ---
 
 # Sanity DESIGN.md

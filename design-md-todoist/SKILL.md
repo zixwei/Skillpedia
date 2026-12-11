@@ -1,6 +1,6 @@
 ---
 name: design-md-todoist
-description: Todoist DESIGN.md design specification: An analysis of Todoist's design language — a calm, warm productivity brand on an off-white page, with Graphik semibold headlines, Inter copy, a single tactile red action with a peach lip, pastel ti... Use when building a UI in the Todoist style.
+description: "Todoist DESIGN.md design specification: An analysis of Todoist's design language — a calm, warm productivity brand on an off-white page, with Graphik semibold headlines, Inter copy, a single tactile red action with a peach lip, pastel ti... Use when building a UI in the Todoist style."
 ---
 
 # Todoist DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: rife
-description: Use when interpolating video frames to raise frame rate or make slow motion: 2X/4X/16X interpolation between frames or images.
+description: "Use when interpolating video frames to raise frame rate or make slow motion: 2X/4X/16X interpolation between frames or images."
 ---
 来源:https://github.com/hzwer/ECCV2022-RIFE (2026-11-24 ET 核实, stars 5,723, 语言 Python, 许可证 MIT, 上游提交 5d8adbd). 帖子来源:https://x.com/okapi_fukugyo/status/2125013131554660780 (@okapi_fukugyo, 2026-11-23 ET).
 

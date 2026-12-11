@@ -1,6 +1,6 @@
 ---
 name: x-oembed
-description: Last-resort X reader via X's official public oEmbed endpoint: returns only the post text and the author, nothing else. Use only when Fx, vxTwitter and Jina Reader all fail.
+description: "Last-resort X reader via X's official public oEmbed endpoint: returns only the post text and the author, nothing else. Use only when Fx, vxTwitter and Jina Reader all fail."
 ---
 
 # X oEmbed:读 X 帖子(最后堡垒)

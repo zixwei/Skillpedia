@@ -1,6 +1,6 @@
 ---
 name: defect-discovery
-description: Systematic procedure for discovering latent defects in an existing codebase: produce the evidence-linked defect population (findings plus explicit non-coverage) a fix program can act on. Phase 1 (derivation) of a four-phase procedure, with diff-review and full-codebase inspection modes.
+description: "Systematic procedure for discovering latent defects in an existing codebase: produce the evidence-linked defect population (findings plus explicit non-coverage) a fix program can act on. Phase 1 (derivation) of a four-phase procedure, with diff-review and full-codebase inspection modes."
 ---
 
 # Defect Discovery: A Systematic Procedure

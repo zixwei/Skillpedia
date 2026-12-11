@@ -1,6 +1,6 @@
 ---
 name: design-md-apple
-description: Apple DESIGN.md design specification: A photography-first interface that turns marketing into a museum gallery. Edge-to-edge product tiles alternate light and dark canvases, framed by SF Pro Display headlines with negative letter-spaci... Use when building a UI in the Apple style.
+description: "Apple DESIGN.md design specification: A photography-first interface that turns marketing into a museum gallery. Edge-to-edge product tiles alternate light and dark canvases, framed by SF Pro Display headlines with negative letter-spaci... Use when building a UI in the Apple style."
 ---
 
 # Apple DESIGN.md

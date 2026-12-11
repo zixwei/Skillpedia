@@ -1,6 +1,6 @@
 ---
 name: design-md-character
-description: Character DESIGN.md design specification: An analysis of Character.AI's design language — a quiet zinc-grey product shell where a single near-black pill carries every call to action, a rounded white sign-up card floats over a faded charact... Use when building a UI in the Character style.
+description: "Character DESIGN.md design specification: An analysis of Character.AI's design language — a quiet zinc-grey product shell where a single near-black pill carries every call to action, a rounded white sign-up card floats over a faded charact... Use when building a UI in the Character style."
 ---
 
 # Character DESIGN.md

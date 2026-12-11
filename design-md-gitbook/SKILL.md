@@ -1,6 +1,6 @@
 ---
 name: design-md-gitbook
-description: Gitbook DESIGN.md design specification: An analysis of GitBook's design language — a bright, paper-white documentation brand where warm near-black pill buttons do the work, a single hot orange marks the key phrase of each headline, every... Use when building a UI in the Gitbook style.
+description: "Gitbook DESIGN.md design specification: An analysis of GitBook's design language — a bright, paper-white documentation brand where warm near-black pill buttons do the work, a single hot orange marks the key phrase of each headline, every... Use when building a UI in the Gitbook style."
 ---
 
 # Gitbook DESIGN.md

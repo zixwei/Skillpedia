@@ -1,6 +1,6 @@
 ---
 name: genai-strategy
-description: Put generative AI to work strategically: the four uses (Create, Summarize, Discover, Automate), top-down plus bottom-up adoption, the six-step integration plan, measuring impact in three steps, data quality foundations, the ML lifecycle, and the one-second rule for judging what AI can do. Use when deciding where AI fits, planning adoption, or judging whether a task is suitable for AI.
+description: "Put generative AI to work strategically: the four uses (Create, Summarize, Discover, Automate), top-down plus bottom-up adoption, the six-step integration plan, measuring impact in three steps, data quality foundations, the ML lifecycle, and the one-second rule for judging what AI can do. Use when deciding where AI fits, planning adoption, or judging whether a task is suitable for AI."
 ---
 
 # Generative AI Strategy

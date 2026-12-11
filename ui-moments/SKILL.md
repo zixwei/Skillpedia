@@ -1,6 +1,6 @@
 ---
 name: ui-moments
-description: Open-source UI interaction and motion gallery with 232 live examples (52 original controls, 12 click feedbacks, 164 loading animations): browse, copy the standalone HTML or React code, or hand the recreate prompt to an AI coding assistant. Use when the user wants a UI micro-interaction, loading animation, or toggle/switch/slider control for a page or video UI.
+description: "Open-source UI interaction and motion gallery with 232 live examples (52 original controls, 12 click feedbacks, 164 loading animations): browse, copy the standalone HTML or React code, or hand the recreate prompt to an AI coding assistant. Use when the user wants a UI micro-interaction, loading animation, or toggle/switch/slider control for a page or video UI."
 ---
 
 # UI Moments · 界面图鉴

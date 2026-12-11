@@ -1,6 +1,6 @@
 ---
 name: design-md-palantir
-description: Palantir DESIGN.md design specification: Palantir is enterprise software for governments, defense organizations, and industrial operators that ship software with consequence. The visual system is unapologetically editorial — declarative m... Use when building a UI in the Palantir style.
+description: "Palantir DESIGN.md design specification: Palantir is enterprise software for governments, defense organizations, and industrial operators that ship software with consequence. The visual system is unapologetically editorial — declarative m... Use when building a UI in the Palantir style."
 ---
 
 # Palantir DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-monday
-description: Monday DESIGN.md design specification: An inspired interpretation of monday.com's design language — a bright, status-driven Work OS aesthetic that pairs heavy Poppins display type and tight negative tracking with an electric-indigo prim... Use when building a UI in the Monday style.
+description: "Monday DESIGN.md design specification: An inspired interpretation of monday.com's design language — a bright, status-driven Work OS aesthetic that pairs heavy Poppins display type and tight negative tracking with an electric-indigo prim... Use when building a UI in the Monday style."
 ---
 
 # Monday DESIGN.md

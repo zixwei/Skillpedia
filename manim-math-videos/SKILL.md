@@ -1,6 +1,6 @@
 ---
 name: manim-math-videos
-description: Use when animating math formulas and graphics with Python: explanatory math videos, formula derivations, and precise geometric animation.
+description: "Use when animating math formulas and graphics with Python: explanatory math videos, formula derivations, and precise geometric animation."
 ---
 来源:https://github.com/ManimCommunity/manim (2026-11-15 ET 核实,stars 42,554,语言 Python,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

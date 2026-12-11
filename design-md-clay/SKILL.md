@@ -1,6 +1,6 @@
 ---
 name: design-md-clay
-description: Clay DESIGN.md design specification: A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-colo... Use when building a UI in the Clay style.
+description: "Clay DESIGN.md design specification: A vibrant claymation-meets-data interface for Clay.com (GTM data-orchestration platform). Anchors on white canvas with dark-navy primary CTAs, custom rounded display type, and saturated single-colo... Use when building a UI in the Clay style."
 ---
 
 # Clay DESIGN.md

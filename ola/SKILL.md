@@ -1,6 +1,6 @@
 ---
 name: ola
-description: Use when a number on screen should move smoothly instead of jumping: counters, prices, progress, and live values.
+description: "Use when a number on screen should move smoothly instead of jumping: counters, prices, progress, and live values."
 ---
 来源:https://github.com/franciscop/ola (2026-11-15 ET 核实,stars 1,843,语言 JavaScript,许可证 MIT).帖子来源:https://x.com/feljoy_ix/status/2121787138455040333 (@Feljoy_ix,2026-11-14 21:07 ET).
 

@@ -1,6 +1,6 @@
 ---
 name: standup-summary
-description: Build a verified, plain-English standup summary of what the user did in a given window (default: today). Pulls PRs from GitHub and issue activity from the issue tracker (Linear in the examples) and verifies every item before including it. Use whenever the user says "standup", "my standup update", "what did I do today", "what did I do this week", "what did I ship", "summary of my PRs", "summary of my tickets", "recap my work", or asks for a status update of their own recent activity, even without the word summary.
+description: "Build a verified, plain-English standup summary of what the user did in a given window (default: today). Pulls PRs from GitHub and issue activity from the issue tracker (Linear in the examples) and verifies every item before including it. Use whenever the user says \"standup\", \"my standup update\", \"what did I do today\", \"what did I do this week\", \"what did I ship\", \"summary of my PRs\", \"summary of my tickets\", \"recap my work\", or asks for a status update of their own recent activity, even without the word summary."
 ---
 
 # Standup Summary

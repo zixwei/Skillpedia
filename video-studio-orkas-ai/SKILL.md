@@ -1,6 +1,6 @@
 ---
 name: video-studio-orkas-ai
-description: Make a whole video from one request: gather material, produce, check and deliver. Read first for a new video or script request.
+description: "Make a whole video from one request: gather material, produce, check and deliver. Read first for a new video or script request."
 ---
 
 # video-studio

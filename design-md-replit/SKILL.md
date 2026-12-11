@@ -1,6 +1,6 @@
 ---
 name: design-md-replit
-description: Replit DESIGN.md design specification: An analysis of Replit's design language — a warm creation-tool brand set in tightly tracked Replit Diatype on cream, with a glowing prompt box, orange 8px actions, peach and coral bento tiles, huge... Use when building a UI in the Replit style.
+description: "Replit DESIGN.md design specification: An analysis of Replit's design language — a warm creation-tool brand set in tightly tracked Replit Diatype on cream, with a glowing prompt box, orange 8px actions, peach and coral bento tiles, huge... Use when building a UI in the Replit style."
 ---
 
 # Replit DESIGN.md

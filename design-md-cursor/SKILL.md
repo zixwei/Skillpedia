@@ -1,6 +1,6 @@
 ---
 name: design-md-cursor
-description: Cursor DESIGN.md design specification: An AI-first code editor whose marketing site reads like a quietly-confident developer-tools brand with a warm-cream editorial canvas (`#f7f7f4`) instead of the typical dark IDE atmosphere. Near-bla... Use when building a UI in the Cursor style.
+description: "Cursor DESIGN.md design specification: An AI-first code editor whose marketing site reads like a quietly-confident developer-tools brand with a warm-cream editorial canvas (`#f7f7f4`) instead of the typical dark IDE atmosphere. Near-bla... Use when building a UI in the Cursor style."
 ---
 
 # Cursor DESIGN.md

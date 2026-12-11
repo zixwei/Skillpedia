@@ -1,6 +1,6 @@
 ---
 name: video-storytelling
-description: Explainer-video narrative craft: the explainer arc template with timestamps, hooks, tension gaps, aha moments.
+description: "Explainer-video narrative craft: the explainer arc template with timestamps, hooks, tension gaps, aha moments."
 ---
 
 # Storytelling & Narrative Structure for Explainer Videos

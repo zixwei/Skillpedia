@@ -1,6 +1,6 @@
 ---
 name: design-md-gemini
-description: Gemini DESIGN.md design specification: An analysis of Gemini's design language — a signed-out AI chat shell on warm off-white, where a white left rail, one floating white prompt pill and a soft sky-blue glow carry the whole page, every... Use when building a UI in the Gemini style.
+description: "Gemini DESIGN.md design specification: An analysis of Gemini's design language — a signed-out AI chat shell on warm off-white, where a white left rail, one floating white prompt pill and a soft sky-blue glow carry the whole page, every... Use when building a UI in the Gemini style."
 ---
 
 # Gemini DESIGN.md

@@ -1,6 +1,6 @@
 ---
 name: design-md-vercel
-description: Vercel DESIGN.md design specification: An inspired interpretation of Vercel's design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas, broken at hero scale by a multi-color mesh grad... Use when building a UI in the Vercel style.
+description: "Vercel DESIGN.md design specification: An inspired interpretation of Vercel's design language — a developer-platform brand whose surface is a stark black-and-ink duet on near-white canvas, broken at hero scale by a multi-color mesh grad... Use when building a UI in the Vercel style."
 ---
 
 # Vercel DESIGN.md
