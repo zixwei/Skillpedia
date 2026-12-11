@@ -22,9 +22,11 @@ export interface Resolver {
 
 export declare function createResolver(
   categories: CategoryRule[],
+  overrides?: Record<string, string>,
 ): Resolver;
 export declare function validateCategories(
   categories: CategoryRule[],
+  overrides?: Record<string, string>,
 ): string[];
 export declare function extractTags(
   data: Record<string, unknown>,

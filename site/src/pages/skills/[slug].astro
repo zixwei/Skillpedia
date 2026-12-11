@@ -16,10 +16,13 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const norm = normalizeSkill(entry.id, entry.data);
-const categories = yaml.load(
+const categoriesYml = yaml.load(
   readFileSync(CATEGORIES_YML_PATH, 'utf8'),
-).categories;
-const { resolveCategory } = createResolver(categories);
+);
+const { resolveCategory } = createResolver(
+  categoriesYml.categories,
+  categoriesYml.overrides,
+);
 const category = resolveCategory({
   frontmatterCategory: norm.category,
   tags: norm.tags,

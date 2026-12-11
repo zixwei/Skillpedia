@@ -7,10 +7,13 @@ import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 
 const skills = await getCollection('skills');
-const categories = yaml.load(
+const categoriesYml = yaml.load(
   readFileSync(CATEGORIES_YML_PATH, 'utf8'),
-).categories;
-const { resolveCategory } = createResolver(categories);
+);
+const { resolveCategory } = createResolver(
+  categoriesYml.categories,
+  categoriesYml.overrides,
+);
 
 const counts = new Map();
 for (const entry of skills) {

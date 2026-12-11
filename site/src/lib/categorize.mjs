@@ -106,8 +106,17 @@ export function extractCategory(data) {
 
 /**
  * @param {Array<{name: string, tags?: string[], prefixes?: string[], tokens?: string[], aliases?: string[]}>} categories
+ * @param {Record<string, string>} [overrides] explicit slug -> category map
+ *   for skills no rule matches; consulted only after every rule misses, so
+ *   a later rule or frontmatter category wins over a stale override
  */
-export function createResolver(categories) {
+export function createResolver(categories, overrides = {}) {
+  const overrideMap = new Map(
+    Object.entries(overrides ?? {}).map(([slug, cat]) => [
+      String(slug).toLowerCase(),
+      String(cat).toLowerCase(),
+    ]),
+  );
   const known = new Set(categories.map((c) => c.name));
   // Frontmatter category values are free-form; `aliases` maps observed
   // values (lowercased) to a curated category key.
@@ -132,8 +141,9 @@ export function createResolver(categories) {
    *   2. a tag intersecting any category's tag list
    *   3. a slug prefix (batch markers like `muse300-`, `dayan-`)
    *   4. a whole slug token (hyphen-separated word) in a category's list
-   *   5. a description keyword (`descKeywords`) — last resort only
-   *   6. "uncategorized"
+   *   5. a description keyword (`descKeywords`)
+   *   6. an explicit per-slug override from categories.yml `overrides`
+   *   7. "uncategorized"
    * @param {{ frontmatterCategory?: string, tags?: string[], slug: string, name?: string, description?: string }} input
    */
   function resolveCategory({ frontmatterCategory, tags = [], slug, name, description }) {
@@ -184,6 +194,8 @@ export function createResolver(categories) {
         }
       }
     }
+    const override = overrideMap.get(lowerSlug);
+    if (override && known.has(override)) return override;
     return UNCATEGORIZED;
   }
 
@@ -196,7 +208,7 @@ export function createResolver(categories) {
  * category with neither tags, prefixes nor tokens.
  * @param {Array<{name: string, tags?: string[], prefixes?: string[], tokens?: string[], aliases?: string[]}>} categories
  */
-export function validateCategories(categories) {
+export function validateCategories(categories, overrides = {}) {
   const errors = [];
   const seen = new Set();
   const seenAliases = new Map();
@@ -226,6 +238,11 @@ export function validateCategories(categories) {
         errors.push(`alias "${a}" maps to both "${seenAliases.get(key)}" and "${c.name}"`);
       }
       seenAliases.set(key, c.name);
+    }
+  }
+  for (const [slug, cat] of Object.entries(overrides ?? {})) {
+    if (!seen.has(String(cat).toLowerCase())) {
+      errors.push(`override "${slug}" names unknown category "${cat}"`);
     }
   }
   return errors;

@@ -9,10 +9,13 @@ import type { Page } from 'astro';
 
 export async function getStaticPaths({ paginate }) {
   const skills = await getCollection('skills');
-  const categories = yaml.load(
+  const categoriesYml = yaml.load(
     readFileSync(CATEGORIES_YML_PATH, 'utf8'),
-  ).categories;
-  const { resolveCategory } = createResolver(categories);
+  );
+  const { resolveCategory } = createResolver(
+    categoriesYml.categories,
+    categoriesYml.overrides,
+  );
 
   const byCategory = new Map();
   for (const entry of skills) {

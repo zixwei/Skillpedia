@@ -42,8 +42,8 @@ async function main() {
     await readFile(join(SITE_DIR, 'categories.yml'), 'utf8'),
   );
   const categories = categoriesYml?.categories ?? [];
-  const catErrors = validateCategories(categories);
-  const { resolveCategory } = createResolver(categories);
+  const catErrors = validateCategories(categories, categoriesYml?.overrides);
+  const { resolveCategory } = createResolver(categories, categoriesYml?.overrides);
 
   for (const dir of skillDirs) {
     const lower = dir.toLowerCase();
