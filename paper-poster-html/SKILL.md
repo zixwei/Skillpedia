@@ -7,7 +7,7 @@ allowed-tools: Bash(*), Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, AskU
 
 # Paper Poster (HTML): measurement-gated poster generation
 
-> **Before each reviewer slot**, follow Selectable Reviewers:
+> **Before each reviewer slot**, follow [Selectable Reviewers](../shared-references/reviewer-backends.md):
 > resolve invocation → `.aris/reviewer.json` → Claude Code default (Codex MCP)
 > with `reviewer_route.py` through the canonical helper resolver, preserving this
 > slot's tier, fresh contexts, source/image inputs and deterministic gates.
@@ -309,7 +309,7 @@ phase; enables compact-recovery resume.
 
 ## Review tracing
 
-Save every codex reviewer call's trace per `shared-references/review-tracing.md` to
+Save every codex reviewer call's trace per `../shared-references/review-tracing.md` to
 `.aris/traces/paper-poster-html/<date>_run<NN>/` (audit + final threads, raw responses).
 
 ## Output contract
