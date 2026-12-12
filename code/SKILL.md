@@ -1,4 +1,5 @@
 ---
+name: code
 description: Send code changes from the current session to OpenAI Codex CLI for review. Codex reviews the diff for bugs, security, performance, and quality.
 ---
 

@@ -1,5 +1,6 @@
 ---
 name: source_verification
+description: Verify dates, entities, and source-to-claim attribution against original documents, binding each claim to its URL and supporting passage and labeling unresolved evidence.
 ---
 
 # Verify dates, entities and source-to-claim attribution

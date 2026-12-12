@@ -1,4 +1,5 @@
 ---
+name: plan
 description: Send the current plan to OpenAI Codex CLI for iterative review. Claude and Codex go back-and-forth until Codex approves the plan.
 ---
 

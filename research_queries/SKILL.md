@@ -1,5 +1,6 @@
 ---
 name: research_queries
+description: Decompose research questions into targeted, verifiable search queries, treating snippets as leads and reading promising pages for full-source evidence.
 ---
 
 # Decompose research questions into verifiable search queries
