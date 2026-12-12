@@ -1,0 +1,124 @@
+# Curate the film from rendered evidence
+
+Use this review when choosing a direction, reducing a rough cut, or replacing work the viewer rejected. Judge the film against its brief, viewing conditions and observed preferences. Keep the decisions local to that context; a preferred palette, camera or material does not become a universal rule.
+
+## Calibrate before judging
+
+For an open brief, apply the [whole-film check](art-direction.md#keep-accents-in-proportion) before borrowing from earlier character films. Record where an optional flourish changes the reading of the scene. Cut it when it simply repeats a familiar cartoon reaction.
+
+The [LOSS positive feedback record](feedback/loss-film.json) binds the owner's explicit praise of the complete film to the original MP4 hash. The derived preview and the assistant's observations have separate scopes. For analogous mathematical showcases, use [mathematical spectacle](mathematical-spectacle.md) to reproduce the underlying relationships, not the sample's specific glyphs, colors or shot sequence.
+
+The [Cloud Nine feedback record](feedback/cloud-nine.json) documents a high rating for the finished character film. A useful question for a new brief is whether [changing the lead](../resources/techniques/elastic-character-performance/references/character-direction.md#follow-a-change-of-lead) would reveal something the actor cannot show alone. Try a version that stays with the actor. Choose the stronger performance for this subject. Leave the original cast, palette, camera path and punchline with the original film.
+
+The [rejected character follow-up](feedback/character-follow-up.json) sets a boundary on that lesson. The owner preferred the earlier film as a whole and did not name a cause. For a new character, compare the strongest acting passage in each cut at the same viewing size. Record the specific change in intention or consequence you can see. Use the [performance comparison](../resources/techniques/elastic-character-performance/references/character-direction.md#test-the-lead-through-the-climax) when the supporting action seems stronger than the lead.
+
+Record the user's accepted and rejected examples with the scope of their feedback. Separate an explicit preference from your explanation of it. Approval of a complete film does not approve every shot, and rejection does not condemn every technique it contains. When no examples are available, use the brief and label your aesthetic assumptions.
+
+Write the experience the audience should have in one sentence. Use the project’s [visual direction](art-direction.md) to judge framing, material, typography, motion and sound together. Give each proposed shot a job in that change: introduce, demonstrate, complicate, compare, resolve or deliberately pause. A purely sensory film can use tension, contrast and release as its jobs. Do not substitute an effect count for an editorial purpose.
+
+## Calibrate continuous sensory work
+
+For a positively judged continuous study, separate the owner's preference from the proposed explanation of it. Compare the visible relationships: focal stability, changes in negative space, persistent object motion, depth and light response, and the development of the complete passage. Preserve the exact feedback and reference-specific evidence in private working records. Publish transferable direction without the source identity or time map.
+
+Treat one composition as one example. Simple repeated forms, a held viewpoint, generous empty space or sustained motion can make a strong picture when their relationships develop. Assess the actual result before requiring extra geometry, scene changes, labels or a faster pace. Use the abstract-field package's light-and-occlusion method when that relationship suits a new brief; redesign its subject and motion.
+
+For sensory commissions, name the perceptual contribution. For a named topic or product, separately check whether its distinguishing action remains recognizable. Positive reference feedback does not accept a newly generated film, and a technical pass does not supply its missing aesthetic or playback review.
+
+## Apply the visual-showcase standard
+
+For a fast, fluid spectacle promo, use [the good/bad comparison and review procedure](spectacle-promos.md). Reject recurring corner labels, explanatory subtitle/voice layers and catalog-shaped scene plans that conflict with this brief. Inspect explanatory content anywhere in the frame; moving it from a subtitle into the composition does not change its role.
+
+Check speed through the sequence's progression and fluidity through actual joins. Preserve a trackable focal relationship, action or direction while giving new changes a clear result. Higher frame rate, a smooth interpolation function, effect counts and a completed coverage ledger cannot establish those qualities.
+
+The [2026-12-09 owner feedback record](feedback/grammar-of-light.json) binds the rejected five-minute film and its derivative preview to their hashes and exact feedback. It supersedes the earlier author's keep decisions as evidence of taste acceptance. Its specific criticisms inform comparable visual showcases; no numeric score or rejection of every constituent technique is inferred.
+
+The [print-bloom feedback record](feedback/print-bloom.json) binds the owner's rejection of its appearance, persistent background and missed Fable direction to the full film and derived preview. For comparable requests for changing visual worlds, compose the environment with the subject and inspect their material, scale and spatial relationships at each transition. Replacing code over the same decorated backdrop does not establish the requested contrast. The folding helper retains only its separately verified geometry scope; neither that result nor exact-output checks approve this film.
+
+The [OPEN / JUNCTION v2 negative example](feedback/open-junction-v2.json) records the owner's rejection of a material-heavy open-source promo. Its generated backgrounds, repeated name bands and generic source planes remained interchangeable despite more assets and faster cuts. Treat that diagnosis as assistant analysis, separately from the exact owner verdict. Review the subject's actual action, hierarchy and relationship across cuts; texture, shot, project and BPM counts are inventory, not evidence of taste. A shot's planned purpose cannot serve as its observed Keep reason. Do not carry this film or its derivatives into a positive showcase.
+
+
+The [UNFINISHED UNITY negative example](feedback/grand-unification.json) records the rejection of a mathematically correct but visually generic science showcase. Compare the actual decoded pictures: small glossy primitive-like objects, flat color swaps, repeated braid imagery and an icon/title ending. The diagnostic is not a ban on tubes, rings or simple forms. Ask whether the visible action would still identify the subject with its labels removed, whether the material treatment is deliberately composed, and whether the ending grows out of the earlier relationships. Test competing short passages before expanding a direction; a previous narrow frame-review pass is not an aesthetic endorsement.
+
+The [RESONANCE negative example](feedback/resonance.json) records the owner's explicit findings of stiff movement, lack of liveliness, an unreadable music theme and intersecting geometry. Its earlier frame reviewers recognized instruments and matched circles but missed the absence of musical development and actual solid collisions. Instrument recognition, aligned cut contours and repaired visibility cannot close theme, expressive motion or spatial-interaction review. Keep those narrow observations historical; they do not support a whole-film recommendation without the relevant dynamic evidence.
+
+## Act on explicit rejection
+
+Bind explicit owner feedback to the exact encoded artifact and preserve the original wording separately from reviewer explanations. Remove a rejected complete film from recommended and promotional placements; keep an authorized archive clearly labeled as a negative example when useful. Do not relabel the unchanged artifact as accepted because its rendering, geometry, encoding or delivery checks pass. A replacement needs new rendered evidence and a new review. Publication authorization and aesthetic judgment remain separate. Rejection of one film does not invalidate every tool, medium, palette or composition it uses.
+
+For a rejected gallery range, identify its inclusive starting image against the displayed order and enumerate every affected asset. Bind each file to its version and hash; do not silently extend the feedback to preceding works or the techniques behind it. Rebuild the composition as a whole. Deleting headlines, enlarging a small diagram or recoloring the same layout is not evidence that the visual problem is resolved. Review both each replacement and the sequence at the intended mobile width; repeated staging, weak contrast or decorative motion may survive a reduction in copy.
+
+For narrated explainers, the [p2mcp negative example](feedback/p2mcp-explainer.json) distinguishes accurate protocol diagrams from cinematic expression and a generated voice from an auditioned performance. Use the [animated-slide-deck diagnostic](explainer-production.md#reject-the-animated-slide-deck-failure), compare the hardest short passage muted and with an auditioned take, and judge the actual expressive progression. This case also records a prior release that bypassed the existing gate: pending complete playback or required listening prohibits public publication, even when encoding and sampled-frame checks pass. When the owner says not to publish, withdraw the public media itself as well as recommendation placements; do not publish a new negative-example media release.
+
+The [voice casting promo](feedback/voice-casting.json) repeated the childish treatment in a brief that never requested a cartoon. Judge the premise as well as the drawings. Mute the opening and climax and identify the likely audience from the staging, reactions and timing. Then listen without pictures and identify what changes between the voices. If the joke still depends on childlike reactions, rebuild the scene before changing its palette.
+
+For cute-character requests, the [Chinese tongue-twister negative example](feedback/chinese-nailed-it.json) records the owner's rejection of a childish visual treatment while explicitly allowing cuteness and anime. Apply that preference to analogous work for this owner. Rebuild the cast, scene and visual material together; avoid preserving the rejected animal-lesson construction under different colors. When real materials or textures are requested, inspect and use actual image assets in the composition. Earlier AI frame approval remains historical evidence and cannot override the owner's rejection.
+
+The subsequent [last-change-at-dawn negative example](feedback/last-change-at-dawn.json) records a different failure: the owner rejected slideshow-like anime portrait staging, insufficient appeal and mouth/speech mismatch. Retain anime and photographic media where suitable, while requiring an actual articulated or skeletal performance and speech-driven mouth shapes for the requested replacement. The prior asset-based candidate is now rejected; material presence, readable captions and a timed reveal do not close those character-animation requirements.
+
+## Review meaning, picture and type
+
+Apply [the expression review](expression-review.md) to each included shot. In the existing reason, sample observations and issues, address its contribution, focal hierarchy and the purpose of every retained text layer; record deliberate text absence as well. Remove empty slogans, repeated technical labels and redundant dialogue. Recompose after deletion, and let a failed dimension trigger rework even when the other dimensions are polished.
+
+The [ten-panel feedback record](feedback/screenshot-review.json) applies to the pictured treatments. Do not infer whole-film identities, timestamps, motion quality or listening findings from that collage. Preserve abstract and sensory expression when the actual event earns its place.
+
+## Make decisions on pictures
+
+Render the uncertain action, its settled pose and the handoff to the next shot. Review the encoded result at its intended display size. Use these questions to locate a problem and choose a concrete response.
+
+| Criterion | Evidence to inspect | Rework or removal trigger |
+| --- | --- | --- |
+| Purpose | Describe what changes for the viewer before and after this shot. | The shot repeats an existing contribution without adding useful emphasis or rhythm. |
+| Hierarchy | Check when and where attention arrives in the passage. Inspect critical details at delivery size. | Texture, background or simultaneous motion hides the intended action. |
+| Construction | Follow attachments, edges, marks, occlusion and lighting through the largest movement. | An unexplained discontinuity breaks the material or geometry the film asks the viewer to believe. Clearly authored impossibility can be intentional. |
+| Identity | Compare outgoing and incoming frames and the motion between meaningful states. | The focal object disappears, resets or changes position without an understandable handoff. A deliberate rupture needs a clear editorial job. |
+| Rhythm | Watch the sequence at normal speed, including its quiet intervals. | A cut prevents recognition, a hold adds no tension or information, or repeated equal beats flatten the intended progression. |
+
+Keep a fixed viewpoint, rich texture or rapid montage when it earns its place. Remove a choice because of its observed effect in this film, not because its category appears on a blacklist.
+
+## Inspect what the 3D image actually contributes
+
+- **Material coherence:** inspect whether thickness, density, occlusion and illumination form one readable material at delivery size. Separate meshes and extra shaders are implementation details, not evidence of a coherent surface. Rework a material-led shot whose dominant reading remains a primitive with an unrelated line layer.
+- **Discovery with scale:** name the new structure, relationship or deliberate sensory contribution that a close-up reveals. Enlarging the same under-resolved surface does not justify a material-inspection shot.
+- **Visible continuity:** inspect the transition without explanatory copy. Stable vertex IDs or shared parameters do not establish a perceptible relationship when recognizable features disappear.
+- **Meaningful assembly:** inspect the final grouping at its smallest intended viewing size. State the new relation or overall image created by the combination. Repetition that loses the material identity and leaves only an undifferentiated dot pattern needs rework when the film promises richer composition.
+
+These are observation questions, not a ban on primitives, centered staging, quiet shots or simple endings. Judge their contribution to the actual brief.
+
+## Compare, then subtract
+
+For an uncertain decision, render alternatives that differ in one important choice, at comparable size and duration. Compare them before reading their implementation labels. Inspect the pictures muted, then judge their relationship with sound; keep sound level comparable across alternatives. Prefer the version whose intended subject, change and emotional direction can be described more clearly. Record the visible reason; “more advanced,” “more effects” and “more professional” are not observations. Use an independent reviewer when available and give them the brief and artifacts without the author's preferred answer.
+
+Make a second cut with the suspect shot or effect removed. Compare the neighboring handoff and the entire passage. Keep the element if removing it loses a necessary idea, contrast, anticipation or release. Delete it if the shorter passage is stronger. Rework it if its job matters but its execution fails. A beautiful isolated frame may still be the wrong frame for the film.
+
+Use exactly these decisions in the shot record:
+
+- **Keep:** name the contribution and cite reviewed rendered evidence.
+- **Rework:** name the failure, the intended correction and the new evidence needed. Keep it out of a release candidate until reviewed again.
+- **Delete:** remove it from the final plan; record why when that decision teaches a reusable lesson.
+
+Resolve disagreements by identifying the disputed observation and rendering a comparison. Do not average opinions into a beauty score. Keep uncertainty visible when the available evidence does not resolve it.
+
+## Require a complete decision for positive delivery
+
+Keep visual direction, expression or body performance, technical correctness, encoded-frame inspection, complete normal-speed playback and requested listening as distinct findings. A successful narrow check cannot promote any other scope. Reviewers closing a local issue must name it and leave the whole-film decision open unless they actually reviewed it.
+
+A film qualifies for positive delivery or recommendation only when its visual target and performance have passed, the actual final encoded version has received complete playback, required sound has been heard, and no included shot has an open rework item. Pending required review means unfinished. A machine-checkable record can validate evidence declarations; it cannot supply the missing artistic judgment or playback.
+
+Apply this decision before expanding an uncertain visual direction and again before positive delivery. Use independent creative review when available, giving the reviewer the brief and artifacts before the author's test results or preferred answer. Continue authorized production without asking for another user approval. An explicitly requested rough preview remains a preview; renaming a rejected result does not make it an accepted substitute.
+
+## Bind the decision to the deliverable
+
+Record the encoded artifact, reviewer, brief, calibration, comparison and subtraction findings. Cover every shot ID in the final production plan with a decision, a reason and timestamped image evidence. Mark problems open until their corrections have been reviewed. A deleted shot must leave the final plan; changing its label alone does not remove it.
+
+Keep three review scopes separate: selected encoded frames, complete normal-speed playback, and listening to the full sound mix. Frame inspection can finish while playback or listening remains pending. Report that scope accurately. A contact sheet does not complete a playback review; audio metadata and waveform inspection do not complete a listening review.
+
+The checker ships with the single-entry director package. From that package's root, run:
+
+```bash
+node scripts/check-curation.mjs --plan /absolute/project/plan.json \
+  --review /absolute/project/curation.json --video /absolute/project/film.mp4
+```
+
+In the full repository, `node tools/check-curation.mjs` calls the same implementation; pass the same `--plan`, `--review` and `--video` arguments.
+
+Use [the record example](curation-record.example.json) for the data shape. Replace its illustrative observations with actual findings. The checker verifies coverage, explicit decisions, resolved issues and truthful review-method declarations. When `--video` is supplied it also binds the record to the file's SHA-256. It does not inspect visual quality, establish that a reviewer acted honestly, or authorize publication. Continue an already authorized delivery after the applicable checks; no additional approval ceremony is introduced.
