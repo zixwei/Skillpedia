@@ -1,5 +1,6 @@
 ---
 name: space_live_data
+description: Choose between static and fullstack live-data patterns when building Spaces, reading changing workspace files at view time via a server action instead of baking data in.
 ---
 
 # Build Spaces with Live Data

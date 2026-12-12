@@ -1,5 +1,6 @@
 ---
 name: opencode_delegation
+description: Delegate tasks to the OpenCode LXC, choosing the plan-restricted agent for research-only work and build-auto for runs that may build or change things.
 ---
 
 # Delegate to the OpenCode LXC

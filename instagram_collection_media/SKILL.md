@@ -1,5 +1,6 @@
 ---
 name: instagram_collection_media
+description: Fetch and read images from the designated Instagram saved collection when the user says items were added, judging content from the fetched images rather than captions or metadata.
 ---
 
 # Fetch Instagram Collection Images

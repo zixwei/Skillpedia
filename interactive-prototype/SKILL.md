@@ -58,7 +58,7 @@ The host's MCP starters server exposes these via `mcp__starters__copy_starter`. 
 | `browser_window.jsx` | Web app inside a browser frame — URL bar, tabs. |
 | `design_canvas.jsx` (DesignCanvas) | Laying out 2+ static screens side-by-side for comparison. |
 
-The DesignCanvas wrapper is already present in fresh projects (see [skills/frontend-design/SKILL.md](../frontend-design/SKILL.md) and the project's `index.html`). Add additional `<DCArtboard>` children to the existing `<DCSection>` to lay multiple flows side-by-side.
+The DesignCanvas wrapper is already present in fresh projects (see the project's `index.html`). Add additional `<DCArtboard>` children to the existing `<DCSection>` to lay multiple flows side-by-side.
 
 ## Build process
 

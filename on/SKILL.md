@@ -1,5 +1,5 @@
 ---
-name: on
+name: "on"
 description: "Required for EVERY task that changes project code, tests, or config: the main session plans and verifies, haiku-coder executes, sonnet-dev takes escalations. Manual: /orchestrator:on <task>."
 argument-hint: "[budget=<N>k] <task description>"
 ---

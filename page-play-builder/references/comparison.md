@@ -8,7 +8,7 @@ The user wants to create a vs page, competitor comparison page, or alternative/a
 
 **Required input**: your product's positioning + the competitor name(s). If either is missing, stop and ask — do not invent either → **NEEDS_INPUT**.
 
-**Scope/gap**: [competitor-analysis](../../competitor-analysis/SKILL.md) *researches* competitors (SERP, gaps, positioning); this mode *produces* the published page from that research. For a *generated set* of comparison pages at scale, use the **programmatic** mode's Comparisons playbook — see [programmatic.md](programmatic.md).
+**Scope/gap**: [competitor-analysis](../../iamwaqargulzar-competitor-analysis/SKILL.md) *researches* competitors (SERP, gaps, positioning); this mode *produces* the published page from that research. For a *generated set* of comparison pages at scale, use the **programmatic** mode's Comparisons playbook — see [programmatic.md](programmatic.md).
 
 ## Play (run in order)
 

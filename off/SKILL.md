@@ -1,5 +1,5 @@
 ---
-name: off
+name: "off"
 description: Turn off orchestration mode for the rest of this session. Only used when the user types /orchestrator:off.
 disable-model-invocation: true
 ---

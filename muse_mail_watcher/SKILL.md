@@ -1,5 +1,6 @@
 ---
 name: muse_mail_watcher
+description: Watch for new Muse Mail from specific senders with a lightweight polling Hook, waking only on new arrivals so INTAKE_REVIEW letters are not missed.
 ---
 
 # Muse Mail Sender Watcher

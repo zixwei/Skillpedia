@@ -1,5 +1,6 @@
 ---
 name: pending_box
+description: "Format and handling rules for the Pending Box file: one canonical table-format file where entries are written on the spot and deleted when resolved."
 ---
 
 # Pending Box （保留箱） Format and Procedure
