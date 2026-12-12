@@ -303,4 +303,4 @@ Automated security checks on every PR: secret scanning (TruffleHog), dependency 
 | senior-secops | Defensive security operations — monitoring, incident response, SIEM configuration |
 | senior-security | Security policy and governance — frameworks, risk registers, compliance |
 | `dependency-auditor` (engineering-advanced-skills plugin) | Deep supply chain security — SBOMs, license compliance, transitive risk |
-| [code-reviewer](../alirezarezvani-code-reviewer/SKILL.md) | Code review practices — includes security review checklist |
+| [code-reviewer](../aicodedecode-code-reviewer/SKILL.md) | Code review practices — includes security review checklist |
