@@ -2,8 +2,7 @@
   "name": "skillpedia-mcp",
   "version": "0.1.0",
   "description": "Read-only MCP server (stdio) for Skillpedia, the free skill library for agents: search and read 16k+ SKILL.md skills, verified by sha256.",
-  "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "skillpedia-mcp": "bin/skillpedia-mcp.mjs"
