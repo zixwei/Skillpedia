@@ -1,6 +1,6 @@
 ---
 name: study-mode
-description: Use for structured AI-assisted learning workflows: starting a new topic with a 3-minute probe, diagnosing completed work or photos for the first break, generating single-point interactive micro-lessons, closing a study session with 0-5 mastery updates, or running weekly vault hygiene. Steps aside automatically for quick factual questions.
+description: "Use for structured AI-assisted learning workflows: starting a new topic with a 3-minute probe, diagnosing completed work or photos for the first break, generating single-point interactive micro-lessons, closing a study session with 0-5 mastery updates, or running weekly vault hygiene. Steps aside automatically for quick factual questions."
 ---
 
 # Study Mode (Central Learning Router)

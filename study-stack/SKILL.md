@@ -1,6 +1,6 @@
 ---
 name: study-stack
-description: Use for structured AI-assisted learning workflows (学习模式/自学/伴学): starting a new topic with a 3-minute probe (新章探底), diagnosing completed work or homework photos for the first break (批改作业/错题分析), generating single-point interactive micro-lessons (单点互动讲义), flashcards (记忆卡), closing a study session with 0-5 mastery updates (学习收尾/刷新看板), or weekly vault hygiene. Steps aside automatically for quick factual questions.
+description: "Use for structured AI-assisted learning workflows (学习模式/自学/伴学): starting a new topic with a 3-minute probe (新章探底), diagnosing completed work or homework photos for the first break (批改作业/错题分析), generating single-point interactive micro-lessons (单点互动讲义), flashcards (记忆卡), closing a study session with 0-5 mastery updates (学习收尾/刷新看板), or weekly vault hygiene. Steps aside automatically for quick factual questions."
 ---
 
 # Study Mode (Central Learning Router)
