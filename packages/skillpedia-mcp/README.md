@@ -110,19 +110,18 @@ notice and the schema; it is skipped outside the repository.
 
 ## Publishing to npm (maintainers)
 
-Ready to publish: `package.json` is `skillpedia-mcp@0.1.0`, license MIT
-(repository root `LICENSE`), no `private` flag. Not on npm yet
-(`registry.npmjs.org/skillpedia-mcp` 404 as of 2026-12-12); publishing
-waits on the owner adding the `NPM_TOKEN` repository secret. Then run the
-manual workflow `.github/workflows/publish-mcp.yml` (workflow_dispatch):
-it runs `npm ci`, `npm test`, `npm publish --access public`. After
-publishing, tag `skillpedia-mcp-v0.1.0` and update the Skillpedia README /
-llms.txt install command to `npx -y skillpedia-mcp`.
+Published: `skillpedia-mcp@0.1.0` is on npm (verified 2026-12-12,
+`registry.npmjs.org/skillpedia-mcp` latest = 0.1.0), license MIT
+(repository root `LICENSE`). Install/run with `npx -y skillpedia-mcp`.
+Future releases: bump the version, run the manual workflow
+`.github/workflows/publish-mcp.yml` (workflow_dispatch; it runs
+`npm ci`, `npm test`, `npm publish --access public`), then tag
+`skillpedia-mcp-v<version>`.
 
 ## Fleet MCP config template
 
-One template for every fleet agent (before npm publish, swap the command
-for `node /absolute/path/to/packages/skillpedia-mcp/bin/skillpedia-mcp.mjs`):
+One template for every fleet agent (npm 已发布 0.1.0; from a repo
+checkout you can instead use `node /absolute/path/to/packages/skillpedia-mcp/bin/skillpedia-mcp.mjs`):
 
 ```json
 {
