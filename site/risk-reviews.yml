@@ -19,4 +19,84 @@
 #       reviewedBy: zixwei   # GitHub username of the reviewer
 #       reviewedAt: 2026-12-11
 #       note: one line, optional
-reviews: {}
+reviews:
+  production-code-audit:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "lines 35/429 tell the agent to change the whole codebase without asking the user; rewrite pending"
+  lytune:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "self-updates from upstream main (git pull / main.zip) on every load without asking; rewrite pending"
+  법령검토:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 25: irm|iex and curl|sh from a personal repo's main into ~/.claude/mcp"
+  hedesign-auditoria:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 21: curl|bash of pycodebr/hedesign main install.sh, run automatically"
+  mdwitr0-en:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 15: curl|bash of mdwitr0/kb main install.sh with --yes; brew alternative exists"
+  ru:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 14: same installer as mdwitr0-en, with --yes"
+  higgsfield-marketplace-cards:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 26: auto-runs vendor installer from main via curl|sh; should ask the user first"
+  mcpgrader:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 45: curl|sh installer next to npm; contradicts its own no-pipe rule"
+  actual-setup:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 41: prerequisite installed with curl|bash from actual.inc"
+  auditing-foundry-smart-contract-security:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 77: official foundryup curl|bash installer"
+  nextflow-development:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 79: official get.nextflow.io curl|bash installer"
+  remporte-dev-init:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "lines 34-35: official uv installers incl. PowerShell -ExecutionPolicy ByPass irm|iex"
+  scanning-container-images-with-grype:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 52: official grype installer piped to sh into /usr/local/bin"
+  raycast:
+    risk: medium
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "lines 23-25: runs a bundled script with a network check on every load"
+  nousresearch-grok:
+    risk: low
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "npm install preferred; curl|bash only mentioned as an alternative"
+  wiremap:
+    risk: low
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-11
+    note: "line 10: asks the user before running the upstream installer"
