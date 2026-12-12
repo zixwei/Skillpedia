@@ -110,20 +110,31 @@ notice and the schema; it is skipped outside the repository.
 
 ## Publishing to npm (maintainers)
 
-Not published yet. `package.json` has `"private": true` and
-`"license": "UNLICENSED"` on purpose, so `npm publish` refuses until the
-owner decides. Steps:
+Ready to publish: `package.json` is `skillpedia-mcp@0.1.0`, license MIT
+(repository root `LICENSE`), no `private` flag. Not on npm yet
+(`registry.npmjs.org/skillpedia-mcp` 404 as of 2026-12-12); publishing
+waits on the owner adding the `NPM_TOKEN` repository secret. Then run the
+manual workflow `.github/workflows/publish-mcp.yml` (workflow_dispatch):
+it runs `npm ci`, `npm test`, `npm publish --access public`. After
+publishing, tag `skillpedia-mcp-v0.1.0` and update the Skillpedia README /
+llms.txt install command to `npx -y skillpedia-mcp`.
 
-1. The owner chooses a license (the repository has no LICENSE file yet), sets
-   `"license"` accordingly, adds a `LICENSE` file here, and removes
-   `"private": true`.
-2. Check the name is free: `npm view skillpedia-mcp` should return a 404.
-   If it is taken, use a scope such as `@zixwei/skillpedia-mcp` (then the
-   command becomes `npx -y @zixwei/skillpedia-mcp`).
-3. The owner logs in with their own npm account: `npm login` (2FA
-   recommended). Nobody else's login state is assumed.
-4. From `packages/skillpedia-mcp/`: `npm ci && npm test && npm pack --dry-run`
-   (check only `bin/`, `src/`, `README.md`, `package.json` are listed).
-5. `npm publish` (add `--access public` for a scoped name).
-6. Tag the release in git (`skillpedia-mcp-v0.1.0`) and update the Skillpedia
-   README / llms.txt with the install command.
+## Fleet MCP config template
+
+One template for every fleet agent (before npm publish, swap the command
+for `node /absolute/path/to/packages/skillpedia-mcp/bin/skillpedia-mcp.mjs`):
+
+```json
+{
+  "mcpServers": {
+    "skillpedia": {
+      "command": "npx",
+      "args": ["-y", "skillpedia-mcp"],
+      "env": {
+        "SKILLPEDIA_BASE_URL": "https://zixwei.github.io/Skillpedia/",
+        "SKILLPEDIA_INDEX_TTL_HOURS": "24"
+      }
+    }
+  }
+}
+```
