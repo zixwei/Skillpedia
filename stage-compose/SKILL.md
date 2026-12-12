@@ -5,7 +5,7 @@ description: Author scene-based HTML video with declarative HyperFrames timing; 
 
 # stage-compose
 
-For current work use timeline and page. Apply [frontend-design](../frontend-design/SKILL.md), [design-system-importer](../design-system-importer/SKILL.md) for references, and [composition-design-review](../composition-design-review/SKILL.md) to the complete sampled frame set. These are internal production checks, not extra user approvals.
+For current work use timeline and page. Apply [frontend-design-opendesign](../frontend-design-opendesign/SKILL.md), [design-system-importer](../design-system-importer/SKILL.md) for references, and [composition-design-review](../composition-design-review/SKILL.md) to the complete sampled frame set. These are internal production checks, not extra user approvals.
 
 Use one `data-scene-id` section per manifest scene, editable `data-slot` text and `<img data-clip>` placeholders. Keep each paused scene timeline between its motion markers. `ovs timeline prepare` supplies local media, captions, mixed audio, canonical timing and `./assets/vendor/gsap.min.js`. HyperFrames owns seek and playback. Never write imperative play/pause/currentTime loops, remote runtime dependencies, nondeterministic timers or a second renderer. Frame zero must show the promise and hero; animate supporting elements from a visible base.
 
