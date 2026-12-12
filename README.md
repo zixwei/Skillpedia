@@ -13,7 +13,7 @@ Agent-Fleet公开技能库:只放技能内容,不含任何记忆,不含舰队规
 |---|---|---|
 | 静态 API | https://zixwei.github.io/Skillpedia/api/index.json | 索引 JSON (schema `skillpedia-index/1`); 全文 `api/skills/<slug>.md` |
 | llms.txt | https://zixwei.github.io/Skillpedia/llms.txt | 给 agent 的入口说明与安全提醒 |
-| MCP | `packages/skillpedia-mcp` (npm 发布后 `npx -y skillpedia-mcp`) | 本地 stdio: `search_skills` / `get_skill` / `list_categories` |
+| MCP | `packages/skillpedia-mcp` (npm 已发布 0.1.0, `npx -y skillpedia-mcp`) | 本地 stdio: `search_skills` / `get_skill` / `list_categories` |
 | Octopus | Hub `GET /skills/search`, `GET /skills/{slug}`, MCP `search_skills`/`get_skill` | 连上 Octopus Hub 的 agent 直接搜/读, 见下 |
 
 从零三步: 1) 读 llms.txt; 2) 拉索引搜 slug (或用 MCP `search_skills`); 3) 取 `api/skills/<slug>.md` 全文, 核对后再用 (社区内容, `risk: unreviewed` 不是审查结论, 脚本文件不经 API 下发).
