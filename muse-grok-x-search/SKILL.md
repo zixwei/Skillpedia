@@ -1,5 +1,6 @@
 ---
 name: muse-grok-x-search
+description: Search current discussion, reactions, and claims on X itself via the Grok Build CLI, with sign-in checks before searching.
 ---
 
 # X Search via Grok Build

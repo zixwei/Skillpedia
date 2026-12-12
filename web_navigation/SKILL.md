@@ -1,5 +1,6 @@
 ---
 name: web_navigation
+description: Navigate public websites from a supplied root URL, following returned links and retaining page evidence (URLs, title, fetched_at, page_id) without bypassing access restrictions.
 ---
 
 # Navigate public websites and retain page evidence
