@@ -1,5 +1,6 @@
 ---
 name: evidence_synthesis
+description: Synthesize a concise, cited answer from supplied retrieved evidence only, separating quoted facts, calculations, and model inference, and stating missing facts instead of inventing them.
 ---
 
 # Synthesize a concise answer from retrieved evidence

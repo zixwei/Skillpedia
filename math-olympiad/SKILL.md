@@ -1,6 +1,6 @@
 ---
 name: math-olympiad
-description: 
+description: Solve math olympiad problems with stripped-thinking verification, general-lemma extraction, and honest abstention when no confident proof exists.
 ---
 
 # Math Olympiad Solver

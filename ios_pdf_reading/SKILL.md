@@ -1,5 +1,6 @@
 ---
 name: ios_pdf_reading
+description: Read iOS Safari or Shortcuts PDFs with PyMuPDF instead of poppler, which silently drops Japanese glyphs from their non-embedded CID fonts.
 ---
 
 # Read iOS-Generated PDFs

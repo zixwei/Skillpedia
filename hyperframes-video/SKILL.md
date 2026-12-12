@@ -9,7 +9,7 @@ description: Use when a bot needs to make a short video locally from HTML (anima
 - 依赖与授权:在本地把 HTML 渲成 MP4,不上传,不付费.不要跑 `publish`,`cloud`,`auth`,`billing` 等正文列出的命令,也不要配置 HeyGen 付费能力或 API 密钥.若素材改用 muse2api,账户顺序和付费批准以该技能为准.
 - 输入 / 输出 / 入口:正文中的 `$HF`(node 22 与 `hyperframes@0.8.226`):init,lint,check,snapshot,render.输出 MP4.子技能里的 `npx hyperframes` 改用 `$HF`.
 - 未知:2026-11-01 只在当时那台机器上验证过入门草稿.其他环境有没有 node 22,npx 和 ffprobe,未知.
-- 库内子技能:[hyperframes/SKILL.md](../hyperframes/SKILL.md),[hyperframes-cli/SKILL.md](../hyperframes-cli/SKILL.md),[hyperframes-registry/SKILL.md](../hyperframes-registry/SKILL.md),[media-use/SKILL.md](../media-use/SKILL.md).缺失依赖:node,hyperframes 包与 ffprobe 不在本仓库.本文件不是自足渲染环境.
+- 库内子技能:[hyperframes/SKILL.md](../hyperframes/SKILL.md),[hyperframes-cli/SKILL.md](../hyperframes-cli-scaffold/SKILL.md),[hyperframes-registry/SKILL.md](../hyperframes-registry/SKILL.md),[media-use/SKILL.md](../media-use-hyperframes/SKILL.md).缺失依赖:node,hyperframes 包与 ffprobe 不在本仓库.本文件不是自足渲染环境.
 - 环境不符:请总协调安排具备这些命令的成员执行.读到方法不等于已经渲染成功.
 
 # HyperFrames (HTML → MP4, local)

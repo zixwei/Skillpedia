@@ -1,5 +1,6 @@
 ---
 name: 21st-dev
+description: Search, preview, and retrieve production-ready React components, templates, shadcn themes, and SVG logos from the 21st.dev registry via its CLI.
 ---
 
 # 21st.dev — UI component registry skill

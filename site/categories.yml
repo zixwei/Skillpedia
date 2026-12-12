@@ -105,11 +105,14 @@ categories:
 overrides:
   "27-recovery-readiness": cloud-devops
   "29-secret-rotation-review": security
+  "DSD변환": compliance-legal
+  "DSD초안": compliance-legal
   "abort-template": security
   "acceptance-orchestrator": development
   "access": security
   "access-control": security
   "accessibility-review-wcag": design-media
+  "accessibility-wcag": design-media
   "accesslint-diff": design-media
   "accesslint-scan": design-media
   "accint-commitments": data-ai
@@ -265,13 +268,16 @@ overrides:
   "c64-asm": development
   "cache-lifecycle": cloud-devops
   "caching-strategies": cloud-devops
+  "cadre-reponse": business-operations
   "calc-toolkit": finance
   "calcom": productivity
+  "calibrate": development
   "calibrate-serving-simulation": science-engineering
   "calibrate-spectral-wavelength": science-engineering
   "camera-control": design-media
   "camera-lens-lut": design-media
   "cancel-ralph": productivity
+  "candidature": business-operations
   "canopy-part-title": design-media
   "cantera": science-engineering
   "capa-officer-aicodedecode": compliance-legal
@@ -287,6 +293,7 @@ overrides:
   "card-scout": finance
   "card-ship": business-operations
   "card-sort-analysis": design-media
+  "cartable": productivity
   "case-review": security
   "catalog-collect": research
   "category-narrative-mapper": marketing
@@ -318,6 +325,7 @@ overrides:
   "checkpoint-promotion": data-ai
   "checkpoint-recovery-consistency": cloud-devops
   "chibi-character-sheet": design-media
+  "chiffrage": business-operations
   "chokepoint-check": research
   "cine-director": design-media
   "claim-work": development
@@ -356,6 +364,7 @@ overrides:
   "comp-analysis": finance
   "compare-macro-history": finance
   "compiler-and-export": development
+  "component-craft": design-media
   "component-styling": development
   "compound-ecosystem": data-ai
   "comprehensive-review-full-review": development
@@ -451,6 +460,7 @@ overrides:
   "deployment-validation-config-validate": cloud-devops
   "desk-open": productivity
   "devlet-arsivleri-soykutugu": research
+  "dfm-review": science-engineering
   "dgii-ecf-rd": compliance-legal
   "diagnose-optical-discrepancies": science-engineering
   "diagnosing-bugs": development
@@ -463,6 +473,7 @@ overrides:
   "digital-eguide": design-media
   "dip_buy_decision_skill": finance
   "directory-requests": research
+  "disable-routing": data-ai
   "disaster-recovery-catastrophic": cloud-devops
   "discord": marketing
   "discover-plugins": data-ai
@@ -491,8 +502,6 @@ overrides:
   "drawio-export": design-media
   "drawn-eyes": design-media
   "driver-diagnostics": cloud-devops
-  "DSD변환": compliance-legal
-  "DSD초안": compliance-legal
   "dse-loop": science-engineering
   "dub": marketing
   "dwarfstar": data-ai
@@ -550,6 +559,7 @@ overrides:
   "fetch-country-brief": research
   "fetch-news-digest": research
   "ffmpeg": development
+  "fichier-impose": business-operations
   "figure-description": science-engineering
   "file-organizer": productivity
   "file-upload": security
@@ -576,6 +586,8 @@ overrides:
   "flyio": cloud-devops
   "focused-fix": development
   "follow-up": marketing
+  "force-model": data-ai
+  "force-parent": data-ai
   "forecast": business-operations
   "forecast-accuracy-review": data-ai
   "fork-point": research
@@ -674,6 +686,7 @@ overrides:
   "hermoso-setup-check": cloud-devops
   "hf-mem-gpu-fit": data-ai
   "hicks-law": design-media
+  "hierarchy-and-scale": design-media
   "high_quality_compounder_finder_skill": finance
   "hindsight-local": data-ai
   "hindsight-recall": data-ai
@@ -738,6 +751,7 @@ overrides:
   "internet-court": finance
   "invention-structuring": business-operations
   "ipados": design-media
+  "ipqc-toolkit": security
   "iso42001-specialist__2": compliance-legal
   "jakobs-law": design-media
   "jam": productivity
@@ -771,6 +785,8 @@ overrides:
   "kobrax": science-engineering
   "konva": design-media
   "kv-cache-optimization": data-ai
+  "lagune-charter": security
+  "lagune-plan": security
   "landie3310-bot-dark-mode": development
   "landie3310-bot-getting-started": design-media
   "landie3310-bot-macos": design-media
@@ -796,9 +812,11 @@ overrides:
   "linear": productivity
   "linear-algebra": science-engineering
   "link-check": productivity
+  "linkage-synthesis": science-engineering
   "linkdr": marketing
   "linkerd-patterns": cloud-devops
   "list": development
+  "list-models": data-ai
   "listicle": marketing
   "lithos-metal": development
   "live-artifact": data-ai
@@ -823,6 +841,8 @@ overrides:
   "love2d-core": development
   "low-hanging-fruit-finder": business-operations
   "lower-thirds-skills": design-media
+  "lpbf-defect-prediction": science-engineering
+  "lpbf-superres": science-engineering
   "m0": data-ai
   "m0-remember": data-ai
   "macos": security
@@ -842,8 +862,11 @@ overrides:
   "match-prediction": data-ai
   "mathguard": data-ai
   "mcm-figure-style": development
+  "mechanics-visuals": science-engineering
   "meihua": design-media
+  "meltpool-geometry": science-engineering
   "melty-mashups": development
+  "memoire-technique": business-operations
   "mercury": finance
   "merge": development
   "mermaid-diagram": development
@@ -858,6 +881,7 @@ overrides:
   "microcontrollers": science-engineering
   "microservices-patterns": development
   "microsoft-store-publisher": cloud-devops
+  "microtypography": design-media
   "migliora": development
   "migrate": development
   "migrate-create": development
@@ -1067,6 +1091,13 @@ overrides:
   "posthog": data-ai
   "posting-run-preflight": marketing
   "postmortem-5-whys": business-operations
+  "potato-blindspots": productivity
+  "potato-delusional": productivity
+  "potato-no-patch": productivity
+  "potato-plain-first": productivity
+  "potato-reframe": productivity
+  "potato-restate": productivity
+  "potato-save-skill": data-ai
   "poteto-help-devin": productivity
   "power-bi-dax-optimization": data-ai
   "power-bi-performance-troubleshooting": data-ai
@@ -1141,11 +1172,13 @@ overrides:
   "reconciliation": finance
   "recovery-plan": cloud-devops
   "red-main": development
+  "redaction-section": business-operations
   "redaktura": design-media
   "redline-presubmit": development
   "redpolitika": design-media
   "reentrancy": security
   "reference": productivity
+  "refine": development
   "reflect-reassessment": business-operations
   "reflect-six-month": data-ai
   "reflect-skill-edits": data-ai
@@ -1154,6 +1187,7 @@ overrides:
   "regression-suite": development
   "regret-minimization": research
   "rehabilitation-analyzer": science-engineering
+  "relecture-ao": business-operations
   "relion": science-engineering
   "remember": productivity
   "remote-gpu-trainer": cloud-devops
@@ -1182,10 +1216,17 @@ overrides:
   "roadmap-update": business-operations
   "robius-event-action": development
   "robius-widget-patterns": development
+  "rocketsmith": science-engineering
   "roguelike": design-media
   "root-cause-analysis-blameless-postmortem": cloud-devops
   "roundup-setup": productivity
   "router": design-media
+  "router-feedback": data-ai
+  "router-models": data-ai
+  "router-off": data-ai
+  "router-on": data-ai
+  "router-session": data-ai
+  "router-status": data-ai
   "ruflo-doctor": cloud-devops
   "ruflo-status": cloud-devops
   "run": cloud-devops
@@ -1215,6 +1256,9 @@ overrides:
   "scrolltrigger-experiences": design-media
   "scvelo-kinetic-genes": science-engineering
   "search-console-wins": marketing
+  "sec-check": security
+  "sec-fix": security
+  "sec-web3-move": security
   "sec_filing_question_answer_skill": compliance-legal
   "secret-scan": security
   "sector_rotation_radar_skill": finance
@@ -1265,6 +1309,7 @@ overrides:
   "shifty": development
   "shippo": finance
   "shop": marketing
+  "shopping-aggregator": productivity
   "short-drama-director": design-media
   "show-me-your-work": business-operations
   "signal-write": data-ai
@@ -1309,6 +1354,7 @@ overrides:
   "socratic-tutor-janestreet": productivity
   "soft-skill": design-media
   "source_verification": research
+  "soutenance": business-operations
   "spacing-and-density": design-media
   "spacing-system": design-media
   "sparse-computation": data-ai
@@ -1348,6 +1394,7 @@ overrides:
   "story-readiness": development
   "storytelling": design-media
   "strata": data-ai
+  "stress-field-surrogate": science-engineering
   "striking": marketing
   "style-fusion-prompter": design-media
   "sublinear-core": data-ai
@@ -1393,6 +1440,7 @@ overrides:
   "theme-detector": finance
   "theme_heat_tracker_skill": marketing
   "theming-system": design-media
+  "thermal-fluids-calc": science-engineering
   "thick-client": security
   "think-tank": business-operations
   "tidy": development
@@ -1405,6 +1453,7 @@ overrides:
   "token-check": data-ai
   "token-efficiency-general-principles": data-ai
   "tokenization-sentencepiece": data-ai
+  "tolerance-stackup": science-engineering
   "tool-discovery": development
   "topical-map": marketing
   "torchtitan": data-ai
@@ -1433,6 +1482,8 @@ overrides:
   "tvos": development
   "tweenjs": development
   "twilio": cloud-devops
+  "typeface-anatomy": design-media
+  "typeface-pairing": design-media
   "typeform": cloud-devops
   "ubench-bug-hunter": development
   "uber-direct": cloud-devops
@@ -1440,6 +1491,7 @@ overrides:
   "umap-learn-overview": data-ai
   "unauthorized-access-common-services": security
   "uncertainty-quantification": research
+  "unforce-model": data-ai
   "unifi-protect": cloud-devops
   "unprompted-a11y": design-media
   "unrestraint-packs": security
@@ -1493,6 +1545,7 @@ overrides:
   "vietnamese-government-public-service": compliance-legal
   "virtualized-protectors": security
   "visionos": design-media
+  "visuels": business-operations
   "vizcom": design-media
   "vodcut": design-media
   "voice-performance-direction": design-media
@@ -1522,6 +1575,7 @@ overrides:
   "weightloss-analyzer": productivity
   "well-architected-review": cloud-devops
   "wellally-tech": productivity
+  "wellwelwel-writer": marketing
   "whiteboard": productivity
   "why-till3005": research
   "wifi-wireless": security

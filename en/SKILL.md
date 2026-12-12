@@ -1,5 +1,6 @@
 ---
 name: en
+description: "English compatibility entry for the Universal Exam Cram Coach: loads the exam-cram orchestrator plus exactly one needed subskill, with English-only output."
 ---
 
 # Universal Exam Cram Coach — English Compatibility Entry

@@ -19,4 +19,4 @@ For a performance number, run the full procedure with the [benchmark-checklist](
 
 You skipped this when the evidence behind a number has no run count, no spread, or no named limiter, or when the time saved is larger than the time the changed piece took.
 
-Distinct from [Prove It Works](../principle-prove-it-works/SKILL.md), which checks that an output is real. This checks that a measured number means what you say it means.
+Distinct from [Prove It Works](../principle-prove-it-works-detailed/SKILL.md), which checks that an output is real. This checks that a measured number means what you say it means.
