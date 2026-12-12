@@ -31,7 +31,7 @@ What keywords is [competitor URL] ranking for that I should target?
 - **Writes**: a user-facing research deliverable and reusable summary.
 - **Promotes**: durable keyword priorities, competitor facts, and pending strategy decisions to `memory/hot-cache.md`, `memory/open-loops.md`, and `memory/research/`.
 - **Done when**: every shortlisted keyword carries volume + difficulty + intent, each with source ref, observation time/window, market/language, and evidence label; an applicable missing value is `Unknown` with its gap reason, never N/A; keywords are grouped into pillar + cluster hubs; and the deliverable names at least 3 prioritized Quick Win / Growth / GEO opportunities.
-- **Primary next skill**: [competitor-analysis](../competitor-analysis/SKILL.md) when the keyword set is ready for market comparison.
+- **Primary next skill**: [competitor-analysis](../iamwaqargulzar-competitor-analysis/SKILL.md) when the keyword set is ready for market comparison.
 
 ### Handoff Summary
 
@@ -103,7 +103,7 @@ Write path: `memory/research/keyword-research/YYYY-MM-DD-<topic>.md`; promote du
 
 ## Next Best Skill
 
-Primary: [competitor-analysis](../competitor-analysis/SKILL.md). Also: [content-gap-analysis](../content-gap-analysis/SKILL.md) and [serp-analysis](../serp-analysis/SKILL.md).
+Primary: [competitor-analysis](../iamwaqargulzar-competitor-analysis/SKILL.md). Also: [content-gap-analysis](../content-gap-analysis/SKILL.md) and [serp-analysis](../serp-analysis/SKILL.md).
 
 ## Helper notes
 

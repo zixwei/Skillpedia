@@ -94,4 +94,4 @@ This skill encodes the conventions in place when it was written. If the user is 
 - tools/gen-themes.mjs — palette generator.
 - [.claude/skills/verify-with-playwright/SKILL.md](../verify-with-playwright/SKILL.md) — capture chrome evidence.
 - [.claude/skills/cuj-guardian/SKILL.md](../cuj-guardian/SKILL.md) — gate before approving any UI PR.
-- [skills/frontend-design/SKILL.md](../frontend-design/SKILL.md) — the product skill that governs *user-generated* designs in the canvas; this dev-time skill is its mirror for *the host app's chrome*.
+- [skills/frontend-design/SKILL.md](../frontend-design-anthropic/SKILL.md) — the product skill that governs *user-generated* designs in the canvas; this dev-time skill is its mirror for *the host app's chrome*.
