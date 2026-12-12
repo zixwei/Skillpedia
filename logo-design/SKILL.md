@@ -35,6 +35,8 @@ describe what the kit would contain.
 
 ## Tools in this skill
 
+> Note (2026-12-11, Skillpedia library copy): the 9 Python scripts were removed from this copy per the library text-only ingestion rule; fetch them from the upstream logo-design skill if needed. The SVG library, references and templates remain in this copy.
+
 All scripts are dependency-free Python 3 and live in the `scripts/` folder next to this SKILL.md (in Claude Code
 that is `${CLAUDE_SKILL_DIR}/scripts/`; in other agents, use the folder this skill was loaded from). Run them with
 `python3` and the full path, e.g.
