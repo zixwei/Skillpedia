@@ -1,6 +1,6 @@
 ---
 name: aesthetic-reserve
-description: zixwei 的公共审美储备库: 已定稿的配图与设计规则加好设计拆解, 做图, 做帖, 做教程, 做空间前先查这里找风格与规格.
+description: "zixwei 的公共审美储备库: 已定稿的配图与设计规则加好设计拆解, 做图, 做帖, 做教程, 做空间前先查这里找风格与规格."
 ---
 
 # 审美储备 (Aesthetic Reserve)
