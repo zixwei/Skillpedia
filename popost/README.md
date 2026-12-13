@@ -52,4 +52,4 @@ The canvas editor is maintained in `packages/canvas-editor`; its build is publis
 
 From the repository root run `npm run check`, `npm run build` and `npm run build:skill`; packaging is checked with `npm run release:check`. Tests use in-memory API fixtures and do not establish real model quality or live billing. Rendering tests require local Chrome/Chromium. In the repository, `skills/popost/SOURCE-MANIFEST.sha256` verifies tracked source and resources (excluding this README and the manifest); it is not part of the npm package.
 
-License scope is defined by [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES); this update does not change licensing.
+License scope is defined by LICENSE and THIRD_PARTY_NOTICES; this update does not change licensing.

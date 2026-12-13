@@ -1,6 +1,6 @@
 # Result and Recipe Card
 
-成品加配方卡教程 · [Instructions](SKILL.md) · [Metadata](template.json)
+成品加配方卡教程 · [Instructions](SKILL.md) · Metadata
 
 <img src="https://static.popost.ai/template-covers/71c4dfaf272f7bbc2501d7874fd616591002946ee9481c6e7d7dc07c66c7cfa1.webp" width="180" alt="Animated cover">
 

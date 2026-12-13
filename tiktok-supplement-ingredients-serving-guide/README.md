@@ -1,6 +1,6 @@
 # Supplement Ingredients and Serving Guides
 
-营养品配方与用量图解 · [Instructions](SKILL.md) · [Metadata](template.json)
+营养品配方与用量图解 · [Instructions](SKILL.md) · Metadata
 
 <img src="https://static.popost.ai/templates/tiktok-supplement-ingredients-serving-guide/cover-8ecd75aa1584.webp" width="180" alt="Animated cover">
 
