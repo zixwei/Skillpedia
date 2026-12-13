@@ -109,15 +109,15 @@ v3.3 的灵感来自 [**PaperOrchestra**](https://arxiv.org/abs/2604.05018)（So
 
 | 产出物 | 说明 |
 |---|---|
-| [完稿论文（英文）](examples/showcase/full_paper_apa7.pdf) | APA 7.0 格式，LaTeX 编译 |
-| [完稿论文（中文）](examples/showcase/full_paper_zh_apa7.pdf) | 中文版，APA 7.0 |
-| [学术诚信报告 — 审稿前](examples/showcase/integrity_report_stage2.5.pdf) | Stage 2.5：标出 15 条有问题的引用（8 条书目错误、6–8 条疑似虚构）+ 3 个统计错误 |
-| [学术诚信报告 — 最终](examples/showcase/integrity_report_stage4.5.pdf) | Stage 4.5：确认零回归 |
-| [同行评审第一轮](examples/showcase/stage3_review_report.pdf) | Journal-Fit Reviewer + 3 审查者 + 魔鬼代言人 |
-| [再审](examples/showcase/stage3prime_rereview_report.pdf) | 修订后验证审查 |
-| [同行评审第二轮](examples/showcase/stage3_review_report_r2.pdf) | 跟踪审查 |
-| [回复审查意见](examples/showcase/response_to_reviewers_r2.pdf) | 逐点回复 |
-| [出版后审计报告](examples/showcase/post_publication_audit_2026-03-09.pdf) | 另行用 Claude Code + WebSearch 审计全部引用：经过 3 轮学术诚信审查后，最后 68 条引用中仍有 21 条有问题 |
+| 完稿论文（英文） | APA 7.0 格式，LaTeX 编译 |
+| 完稿论文（中文） | 中文版，APA 7.0 |
+| 学术诚信报告 — 审稿前 | Stage 2.5：标出 15 条有问题的引用（8 条书目错误、6–8 条疑似虚构）+ 3 个统计错误 |
+| 学术诚信报告 — 最终 | Stage 4.5：确认零回归 |
+| 同行评审第一轮 | Journal-Fit Reviewer + 3 审查者 + 魔鬼代言人 |
+| 再审 | 修订后验证审查 |
+| 同行评审第二轮 | 跟踪审查 |
+| 回复审查意见 | 逐点回复 |
+| 出版后审计报告 | 另行用 Claude Code + WebSearch 审计全部引用：经过 3 轮学术诚信审查后，最后 68 条引用中仍有 21 条有问题 |
 
 ---
 
