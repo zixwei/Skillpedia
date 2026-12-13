@@ -22,7 +22,7 @@
   - `.tex` → `% REVIEWER:` line comments above relevant lines, optional `changes`-package markup (`_REVIEWED.tex`).
 - For Markdown / RTF / HTML / ODT / Pages / Google Docs / Jupyter / plain text: structured review only (with location markers like "section 3, paragraph 2").
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md). Multi-mode workflows and the presentation-feedback mode added in [v0.5.0](../../CHANGELOG.md#050--2026-05-12); multi-format anchored annotations (PDF, PPTX native comments, LaTeX) in [v0.7.0](../../CHANGELOG.md#070--2026-05-12).
+**Introduced in:** v0.1.0. Multi-mode workflows and the presentation-feedback mode added in v0.5.0; multi-format anchored annotations (PDF, PPTX native comments, LaTeX) in v0.7.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -43,11 +43,11 @@ The skill is intentionally not deferential. It is calibrated to give the kind of
 
 For `.pdf` input: sticky-note comments + highlights at the located text + strikethrough where a wording change is suggested. For `.pptx`: native PowerPoint comments anchored per-slide and per-shape. For `.tex`: `% REVIEWER:` line comments above each relevant line.
 
-See [`examples/peer-review/`](../../examples/peer-review/) for a worked sample.
+See [`examples/`](examples/) for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`manuscript-drafter`** — Submit your manuscript-drafter output to peer-review for a pre-submission audit before sending to a journal.
 - **`reviewer-response`** — When you receive an R&R, this skill's output structure (categorized issues + line-anchored comments) maps directly to reviewer-response's intake.
