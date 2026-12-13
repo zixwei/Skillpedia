@@ -41,7 +41,7 @@ Goal: a clear, honest picture of how the agent behaves on the selected tests.
   show representative evaluator feedback and the earliest relevant wrong turn from the trajectory.
   Group repeated failures by mechanism and link remaining cases. Do not fill gaps the trajectory
   does not show. For held-out or final evidence, report permitted assessment summaries; content
-  inspection follows the [isolated review boundary](../../improve/references/review-change.md).
+  inspection follows the [isolated review boundary](../../relai-ai-improve/references/review-change.md).
 - Mention every test `summarize.py` reports as unfrozen or changed since frozen.
 
 ## Approach

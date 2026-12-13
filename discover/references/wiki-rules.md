@@ -32,7 +32,7 @@ updates and run `check_wiki.py` after managed wiki changes.
 
 When new knowledge conflicts with an existing page and the applicable agreement leaves the
 decision unresolved, or before reducing or retiring coverage outside existing authorization.
-For consequential open questions, follow the shared [unfinished-decision and review guidance](../../start/template/README.md#working-with-the-user):
+For consequential open questions, follow the shared [unfinished-decision and review guidance](../../relai-ai-start/template/README.md#working-with-the-user):
 bring relevant questions forward for resolution or explicit deferral, including nonblocking ones.
 
 ## Approach

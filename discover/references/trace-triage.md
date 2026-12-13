@@ -2,8 +2,8 @@
 
 Use when exhaustive reading is not justified by the question, scale or budget. Reuse suitable
 project tooling or choose an approach that preserves trace references, coverage and failures.
-The optional LLM-based [triage example](../../../examples/triage.py), with
-[judge.py](../../../examples/judge.py) beside it, can be copied to `relai/bin/` and adapted or
+The optional LLM-based triage example, with
+judge.py beside it, can be copied to `relai/bin/` and adapted or
 replaced in the project's language (if `examples/` is not installed, fetch it as the project
 contract's *Checkers* section says). Its three lanes are a useful starting point, not mandatory
 categories:
@@ -72,7 +72,7 @@ Read the source trace before promoting a lead to a feedback item, risk or test p
 relevant passages in context; do not infer what an omitted section contains. For coverage gaps,
 verify representative traces before proposing tests. For recurring or co-occurring signals,
 use checked excerpts and [wiki evidence rules](wiki-rules.md) before raising confidence or
-proposing [compound tests](../../eval/references/hardening.md).
+proposing [compound tests](../../relai-ai-eval/references/hardening.md).
 
 Inspect a justified sample in full across relevant task types, flagged and apparently successful
 runs to look for misses. Choose its size and strata for the decision; this does not require
