@@ -22,7 +22,7 @@ Every page is **Claude underneath, Chinese on top**:
 
 ## Workflow
 
-1. **Choose theme and level** — see [references/fusion-levels.md](references/fusion-levels.md). If the user didn't say:
+1. **Choose theme and level** — see references/fusion-levels.md. If the user didn't say:
    - the product UI itself (app, dashboard, chat) → `dianmo`;
    - any website — portals, shop/brand sites, portfolios, résumés, editorial, **and the marketing/landing page of an AI or software product** → `tihua` (an embedded app demo on that page still reads well: app components stay calm at every level);
    - event or campaign pages → `changjuan`.
@@ -31,16 +31,16 @@ Every page is **Claude underneath, Chinese on top**:
    - Theme by subject: literature, history, calligraphy, tea, art, writing tools → `ink`; ceramics, craft, quiet lifestyle, academic, "bookish but airy" → `song`; brands wanting crisp decoration, museums, gifts → `qinghua`; Spring Festival and other festivals, openings, celebrations → `festive`; palace/heritage brands, premium gifts, formal collections → `imperial`; cultural tourism, Silk Road, mineral-colour brands, museum education → `dunhuang`. Festive, imperial and Dunhuang are strong flavours — use them only when the subject asks for them, never as a default.
 2. **Start from a template if one fits** — `assets/templates/` (`shop.html` brand/venue site with menu and booking form, `resume.html` printable CV, `product.html` AI-product landing page with live chat demo, `dashboard.html` admin/analytics back office with charts and an assistant column, `exhibit.html` exhibition/museum page with halls, timeline and booking, `festival.html` Spring Festival / campaign page with couplet hero, schedule and tickets). Copy it with the css/ and js/ folders, fix the `../css/` `../js/` paths, then edit the content — don't rebuild the layout. Head script and icon sprite are already inlined.
 3. **Read only what you need**:
-   - [references/claude-base.md](references/claude-base.md) — always.
+   - references/claude-base.md — always.
    - references/site.md — any website: page skeleton, nav, footer, forms, pricing, FAQ, timeline, icons, dark-mode toggle, print.
    - references/app.md — for AI products, chat UIs, dashboards, anything app-like.
-   - [references/themes/](references/themes/) — the chosen theme only.
+   - references/themes/ — the chosen theme only.
    - references/atoms.md — markup and rules for every Chinese component.
-   - [references/frameworks.md](references/frameworks.md) — the project uses React, Vue, Next.js, Nuxt, Svelte, Tailwind or a component library: where files go, head script, `Guofeng.observe()` on route change, Tailwind layer + token map.
-   - [references/motion.md](references/motion.md) — whenever the page animates (every site page does): which motion per level, hero choreography, timing tokens, adding your own.
+   - references/frameworks.md — the project uses React, Vue, Next.js, Nuxt, Svelte, Tailwind or a component library: where files go, head script, `Guofeng.observe()` on route change, Tailwind layer + token map.
+   - references/motion.md — whenever the page animates (every site page does): which motion per level, hero choreography, timing tokens, adding your own.
    - references/copywriting.md — when writing Chinese UI text, headlines or verse.
-   - [references/palette.md](references/palette.md) and [references/fonts.md](references/fonts.md) — when choosing extra colours or loading fonts.
-   - [references/classes.md](references/classes.md) — the complete class list; check it before inventing a class.
+   - references/palette.md and references/fonts.md — when choosing extra colours or loading fonts.
+   - references/classes.md — the complete class list; check it before inventing a class.
 4. **Copy the assets into the project, don't retype them** (in a framework project follow frameworks.md instead of the plain-HTML steps):
    - CSS in this order: `claude-base.css` → `claude-app.css` (only if app components are used) → `guofeng.css` → `themes/<theme>.css` → your `site.css`.
    - `assets/js/head.js` **inline in `<head>`** (no-JS safety + dark mode before paint).
@@ -49,7 +49,7 @@ Every page is **Claude underneath, Chinese on top**:
    - For a single-file page, inline everything in that order.
 5. **Build with the classes** (`.c-*` Claude + site kit + app kit, `.gf-*` Chinese atoms). Write only what is genuinely page-specific — in `css/site.css` or one `<style>` block after the skill CSS (templates use the `<style>` block; either is fine) — with **semantic tokens only** (`var(--surface-0)`, `var(--text-2)`, `var(--accent)`, `var(--gf-seal)` …) — never raw hex — so theme, level and dark mode keep working. Any input that submits on Enter keeps the IME guard (built in for `.c-composer` and `<form>`).
 6. **Look at it.** Open the page in a browser and screenshot each section, light and dark. `assets/showcase.html` shows every component under every theme/level (`#ink/tihua/light` in the URL) — compare against it. If you have no browser, say so plainly and at least verify every class you used appears in classes.md or your site.css.
-7. **Check before finishing** — run [references/checklist.md](references/checklist.md): three looks (light, dark, 375px), the counts (primary buttons, accent, seals, patterns, showpiece motion), level/theme fit, tokens-only CSS, contrast ≥ 4.5:1, `prefers-reduced-motion`, print if it's a document. Tell the user the theme and level you chose and anything you couldn't verify.
+7. **Check before finishing** — run references/checklist.md: three looks (light, dark, 375px), the counts (primary buttons, accent, seals, patterns, showpiece motion), level/theme fit, tokens-only CSS, contrast ≥ 4.5:1, `prefers-reduced-motion`, print if it's a document. Tell the user the theme and level you chose and anything you couldn't verify.
 
 ## Restraint rules (what keeps it Claude, not 廉价国潮)
 

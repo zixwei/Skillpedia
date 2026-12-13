@@ -32,7 +32,7 @@ How to design each test for the `eval` skill, whose Rules bind; this adds the me
   code, requirements and prior decisions, including a proposed criterion's applicability. Batch related
   questions in manageable groups, recommendation first, with each independent decision in a
   separate prompt or labeled row, as the
-  [shared user-interaction guidance](../../start/template/README.md#working-with-the-user) describes.
+  [shared user-interaction guidance](../../relai-ai-start/template/README.md#working-with-the-user) describes.
 - Whether an ambiguous change request updates an existing test or needs a new one.
 
 ## Approach
@@ -63,7 +63,7 @@ Ask of each criterion: could two correct replies differ in how they satisfy it?
 
 Consider the expected repeated cost of agent execution and grading before committing to a test
 portfolio. Use representative records or an authorized pilot and the
-[shared resource policy](../../start/template/README.md#resources-and-expectations).
+[shared resource policy](../../relai-ai-start/template/README.md#resources-and-expectations).
 Reuse deterministic processing and shared evidence extraction where useful. Separate criteria
 need distinguishable scores and feedback, but need not duplicate model work. Use only relevant
 judge context when meaningful pass/fail examples validate that reduction; retain inspectable
@@ -85,7 +85,7 @@ Sort the dimensions the log and feedback suggest:
 - **Candidate**: the log or feedback suggests a useful expectation whose authority or applicability
   remains ambiguous. Investigate the sources, then ask about consequential unresolved choices.
   Keep consequential unresolved expectations as
-  [open questions](../../start/template/README.md#working-with-the-user) until settled; do not use
+  [open questions](../../relai-ai-start/template/README.md#working-with-the-user) until settled; do not use
   them as mandatory passing conditions.
 - **Unsupported**: there is no reliable expected behavior or source of truth. Do not evaluate it.
 
@@ -95,7 +95,7 @@ and handle changing expected values under [validity across runs](#validity-acros
 
 ### Validity across runs
 
-Apply the shared [reproducible-task rule](../../start/template/README.md#fixed-rules).
+Apply the shared [reproducible-task rule](../../relai-ai-start/template/README.md#fixed-rules).
 Identify dependencies that could change the scenario's meaning, correct answer or claimed
 challenge between trials, such as time, policy revisions, external data or service behavior.
 Record relevant assumptions and how they are controlled or checked in the existing scenario
@@ -121,12 +121,12 @@ Investigate feasible approaches before recommending one:
 
 At the existing harness or scenario checkpoint, surface uncovered choices that materially
 change realism, coverage, participant compatibility, maintenance effort or cost. Use the shared
-[user-interaction guidance](../../start/template/README.md#working-with-the-user): present the
+[user-interaction guidance](../../relai-ai-start/template/README.md#working-with-the-user): present the
 evidence, feasible alternatives, consequences and a recommendation; carry prior decisions forward
 and pause only dependent work. Recording a choice does not replace asking about it.
 
 Derive changing expected answers from the instantiated scenario and give judges those facts
-through their declared evidence inputs ([Scores](../../start/template/docs/files.md#scores)).
+through their declared evidence inputs (Scores).
 Keep hidden keys outside the evaluated agent's readable boundary. A rubric should explain how
 to use the facts rather than embed a stale answer or independently interpret today's date.
 
@@ -151,7 +151,7 @@ inconsistently. Resolve discrepancies using established authority and recorded d
 
 When a consequential ambiguity remains, ask the coding agent's user with the conflicting
 expectations, their consequence and a recommendation, following the
-[shared question timing](../../start/template/README.md#working-with-the-user). Ask immediately
+[shared question timing](../../relai-ai-start/template/README.md#working-with-the-user). Ask immediately
 when valid scoring or acceptance depends on the answer; otherwise raise it at the next review
 checkpoint, before freezing or relying on the affected measurement. Pause only dependent work.
 Existing frozen evaluators require controlled repair; preserve their original results.
@@ -166,7 +166,7 @@ evidence or an unexercised challenge must remain distinguishable from a violatio
 
 ### Feedback the agent's owner can act on
 
-Follow the shared [feedback contract](../../start/template/docs/files.md#feedback) for code checks
+Follow the shared feedback contract for code checks
 and judges. Make requirement sources available in the evaluator's inputs or packaged rubric;
 a link the grader cannot access is insufficient context.
 
