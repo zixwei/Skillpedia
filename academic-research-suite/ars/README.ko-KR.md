@@ -110,15 +110,15 @@ v3.3은 [**PaperOrchestra**](https://arxiv.org/abs/2604.05018) (Song, Song, Pfis
 
 | 산출물 | 설명 |
 |---|---|
-| [Final Paper (EN)](examples/showcase/full_paper_apa7.pdf) | APA 7.0 형식, LaTeX 컴파일 |
-| [Final Paper (ZH)](examples/showcase/full_paper_zh_apa7.pdf) | 중국어 버전, APA 7.0 |
-| [Integrity Report — Pre-Review](examples/showcase/integrity_report_stage2.5.pdf) | Stage 2.5: 문제 있는 참고문헌 15건(서지 오류 8건, 날조 의심 6~8건) + 통계 오류 3건 지적 |
-| [Integrity Report — Final](examples/showcase/integrity_report_stage4.5.pdf) | Stage 4.5: 회귀 없음 확인 |
-| [Peer Review Round 1](examples/showcase/stage3_review_report.pdf) | Journal-Fit Reviewer + 리뷰어 3명 + Devil's Advocate |
-| [Re-Review](examples/showcase/stage3prime_rereview_report.pdf) | 수정 후 검증 |
-| [Peer Review Round 2](examples/showcase/stage3_review_report_r2.pdf) | 후속 심사 |
-| [Response to Reviewers](examples/showcase/response_to_reviewers_r2.pdf) | 항목별 저자 응답 |
-| [Post-Publication Audit Report](examples/showcase/post_publication_audit_2026-03-09.pdf) | Claude Code + WebSearch로 별도 수행한 전체 참고문헌 감사: 3회의 무결성 점검 후에도 최종 참고문헌 68건 중 21건에 문제가 남아 있음 |
+| Final Paper (EN) | APA 7.0 형식, LaTeX 컴파일 |
+| Final Paper (ZH) | 중국어 버전, APA 7.0 |
+| Integrity Report — Pre-Review | Stage 2.5: 문제 있는 참고문헌 15건(서지 오류 8건, 날조 의심 6~8건) + 통계 오류 3건 지적 |
+| Integrity Report — Final | Stage 4.5: 회귀 없음 확인 |
+| Peer Review Round 1 | Journal-Fit Reviewer + 리뷰어 3명 + Devil's Advocate |
+| Re-Review | 수정 후 검증 |
+| Peer Review Round 2 | 후속 심사 |
+| Response to Reviewers | 항목별 저자 응답 |
+| Post-Publication Audit Report | Claude Code + WebSearch로 별도 수행한 전체 참고문헌 감사: 3회의 무결성 점검 후에도 최종 참고문헌 68건 중 21건에 문제가 남아 있음 |
 
 ---
 
