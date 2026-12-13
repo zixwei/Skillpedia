@@ -106,7 +106,7 @@ Recommended first fault models:
 ## Backend Checks
 
 Run Core smoke, load, control-plane latency, and standalone log scans from the
-[backend regression tools](../../../../tools/README.md). Use the browser or
+backend regression tools. Use the browser or
 Debug Chat gates below for user-facing latency.
 
 ## Debug Chat Load And Fake Provider Baseline

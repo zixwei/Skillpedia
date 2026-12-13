@@ -366,7 +366,7 @@ If the page fails, revise the HTML before presenting it.
 
 ## Design Requirements
 
-Read [`prompts/styles/_design.md`](./prompts/styles/_design.md) for Clockless tokens and
+Read `prompts/styles/_design.md` for Clockless tokens and
 apply them by default.
 
 General requirements:
@@ -423,7 +423,7 @@ exports into the model unnecessarily.
 
 ## Source Prompts
 
-The source prompts under [`prompts/sources/`](./prompts/sources/) contain export steps and
+The source prompts under `prompts/sources/` contain export steps and
 content-specific analysis guidance. Use the closest one, then roll it up to
 the use-case taxonomy above:
 
@@ -448,7 +448,7 @@ the use-case taxonomy above:
 If no prompt fits, proceed from `prompts/sources/default.md` and the user's
 brief.
 
-Style prompts under [`prompts/styles/`](./prompts/styles/) define reusable page
+Style prompts under `prompts/styles/` define reusable page
 systems such as `Timeline Story`, `Map Atlas`, `Network Map`, `Lesson Lab`,
 `Keepsake 3D Rhythm`, `Global Travel Map`,
 `Ops Console`, `Soft SaaS Console`, `Kami Longform Reader`, `Terminal CLI`,

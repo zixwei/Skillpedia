@@ -783,7 +783,7 @@ npx ruflo@latest hooks worker status
 
 ## Intelligence System (RuVector)
 
-V3 includes the RuVector Intelligence System (measured numbers: see [audit](docs/reviews/intelligence-system-audit-2026-05-29.md) + [`scripts/benchmark-intelligence.mjs`](scripts/benchmark-intelligence.mjs)):
+V3 includes the RuVector Intelligence System (measured numbers: see audit + [`scripts/benchmark-intelligence.mjs`](scripts/benchmark-intelligence.mjs)):
 - **SONA**: Self-Optimizing Neural Architecture (measured 0.0043ms/adapt, target <0.05ms met)
 - **MoE**: Mixture of Experts for specialized routing (gate converges — confidence 0.13→0.88 after rewards)
 - **HNSW**: measured ~1.9x at N=20k, ~3.2x–4.7x at N=5k vs brute force (recall@10 ~0.99); ANN wins above the crossover, ruvector NAPI backend (WASM not active on test host)
@@ -823,7 +823,7 @@ Features:
 
 ## V3 Performance Targets
 
-> Source of truth: [`docs/reviews/intelligence-system-audit-2026-05-29.md`](docs/reviews/intelligence-system-audit-2026-05-29.md) + [`scripts/benchmark-intelligence.mjs`](scripts/benchmark-intelligence.mjs). Numbers below are measured unless marked "target/unverified".
+> Source of truth: `docs/reviews/intelligence-system-audit-2026-05-29.md` + [`scripts/benchmark-intelligence.mjs`](scripts/benchmark-intelligence.mjs). Numbers below are measured unless marked "target/unverified".
 
 | Metric | Measured / Target | Status |
 |--------|-------------------|--------|
@@ -1442,7 +1442,7 @@ The 3-criteria AND-gate from ADR-150 review-round-1: `quality > 2% AND cost < 1%
 
 ### Cross-references
 
-- [ADR-150](v3/docs/adr/ADR-150-metaharness-integration-surfaces.md) — decision + implementation notes
+- ADR-150 — decision + implementation notes
 - [Issue #2399](https://github.com/ruvnet/ruflo/issues/2399) — phase tracker
 - [Research gist](https://gist.github.com/ruvnet/19d166ff9acf368c9da4172d91ac9113) — graded evidence
 - Upstream: `github.com/ruvnet/agent-harness-generator`

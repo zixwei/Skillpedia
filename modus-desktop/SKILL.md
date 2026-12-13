@@ -9,10 +9,10 @@ description: 理解、开发或排查 Modus Manager 桌面应用，包括 modus 
 
 | 任务 | 入口 |
 | --- | --- |
-| CLI 找不到应用、首次安装或打开失败 | [desktop.py](../../src/modus/cli_commands/desktop.py) 的 `launch` 和 `_install_bundled_app` |
+| CLI 找不到应用、首次安装或打开失败 | desktop.py 的 `launch` 和 `_install_bundled_app` |
 | 项目知识目录扫描、筛选和 Markdown 预览 | 桌面前端的 `src/views/ModusKnowledge.tsx` → `src/lib/tauri.ts` → 后端 `src-tauri/src/commands/knowledge.rs`。命令在 `src-tauri/src/lib.rs` 注册 |
 | 技能安装、同步或项目工作区 | 从桌面 `src/App.tsx` 找路由，经 `src/lib/tauri.ts` 核对 IPC，在 `src-tauri/src/commands/` 和 `src-tauri/src/core/` 定位实现 |
-| 原生构建、签名与分发 | [构建说明](../../scripts/README.md#macos-桌面发行包)、[构建脚本](../../scripts/build-macos-wheel.sh)、[wheel 构建钩子](../../hatch_build.py) |
+| 原生构建、签名与分发 | 构建说明、构建脚本、wheel 构建钩子 |
 
 ## 关键行为
 
@@ -23,4 +23,4 @@ description: 理解、开发或排查 Modus Manager 桌面应用，包括 modus 
 ## 按变更验收
 
 - 改知识页时，在 `integrations/desktop/` 运行 `npm test -- src/views/ModusKnowledge.test.tsx`，核对新用户选目录、重开恢复索引、扫描失败保留上次结果和预览响应。改扫描与读取时，运行 `cargo test --locked --manifest-path src-tauri/Cargo.toml --lib commands::knowledge::tests`，核对扫描边界和读取限制。
-- 改启动与打包时，从仓库根目录按[构建说明](../../scripts/README.md#macos-桌面发行包)生成桌面 wheel。验证归档内容，在隔离的工具环境验证首次解包和再次打开，区分真实安装分支与复用本机已有应用的分支。报告中分别写清构建、启动、签名公证和发布各自的验证结果。
+- 改启动与打包时，从仓库根目录按构建说明生成桌面 wheel。验证归档内容，在隔离的工具环境验证首次解包和再次打开，区分真实安装分支与复用本机已有应用的分支。报告中分别写清构建、启动、签名公证和发布各自的验证结果。
