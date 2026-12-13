@@ -21,4 +21,4 @@ python ../../scripts/run_refinement.py \
 The resulting fraction estimates for each structure are written out, and the full experimental overlay is modeled in `_refinement.png`.
 
 ### Visual Validation
-![XRD Refinement Fit](refinement_results/CaNi(PO3)4_800_240_Ca(OH)2_(NH4)2HPO4_NiO/CaNi(PO3)4_800_240_Ca(OH)2_(NH4)2HPO4_NiO_refinement.png)
+XRD Refinement Fit

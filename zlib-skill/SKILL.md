@@ -67,7 +67,7 @@ Check login state only with `auth status --json`; never open or print the config
 
 ## When Something Does Not Work
 
-Read [references/troubleshooting.md](references/troubleshooting.md) only when setup, login,
+Read references/troubleshooting.md only when setup, login,
 search, source access, or download fails. Give the user a short explanation and the next useful
 action. Never report “downloaded” unless a file was actually saved and verified.
 

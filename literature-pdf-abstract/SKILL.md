@@ -5,7 +5,7 @@ description: Extract traceable metadata and abstract-level notes from local PDF 
 
 # PDF First Pages and Abstracts
 
-Read [shared contract](../../references/shared-contract.md) and record schema. This module handles PDF evidence, not Zotero metadata screening or WoS citation analysis.
+Read shared contract and record schema. This module handles PDF evidence, not Zotero metadata screening or WoS citation analysis.
 
 1. Run `ingest.py --input INPUT --output OUTPUT --backend pdfium`. Check actual page counts and text quality.
 2. Find the article page rather than assuming PDF page 1; publisher/ResearchGate covers may precede it. Render ambiguous pages with render_pages.py; use OCR only when needed and compare author affiliations visually.
