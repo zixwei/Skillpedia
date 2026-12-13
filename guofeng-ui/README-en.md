@@ -38,29 +38,29 @@ https://github.com/user-attachments/assets/45320cd7-cd98-4aa2-8159-1ef65ef7dcde
 Same components; switch the theme, the fusion level or light/dark. Page sources live in `examples/` and `assets/templates/`.
 
 <p align="center">
-  <img src="docs/gallery/landing-dark.png" width="100%" alt="Ink · handscroll: AI product landing page (dark)">
+  <i>[image: Ink · handscroll: AI product landing page (dark)]</i>
   <br><sub><b>Ink · handscroll</b> — AI product landing page (dark), the app mounted over distant mountains</sub>
 </p>
 
 <table>
 <tr>
-<td width="50%"><img src="docs/gallery/dunhuang-dark.png" alt="Dunhuang · handscroll: online exhibition"><br><sub><b>Dunhuang · handscroll</b> — online cultural exhibition</sub></td>
-<td width="50%"><img src="docs/gallery/gift-shop-dark.png" alt="Imperial · painting: gift boxes"><br><sub><b>Imperial · painting</b> — heritage gift shop</sub></td>
+<td width="50%"><i>[image: Dunhuang · handscroll: online exhibition]</i><br><sub><b>Dunhuang · handscroll</b> — online cultural exhibition</sub></td>
+<td width="50%"><i>[image: Imperial · painting: gift boxes]</i><br><sub><b>Imperial · painting</b> — heritage gift shop</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/festival.png" alt="Festive · handscroll: Spring Festival page"><br><sub><b>Festive · handscroll</b> — Spring Festival campaign</sub></td>
-<td width="50%"><img src="docs/gallery/writer.png" alt="Ink · dot: AI writing workspace"><br><sub><b>Ink · dot</b> — AI writing workspace</sub></td>
+<td width="50%"><i>[image: Festive · handscroll: Spring Festival page]</i><br><sub><b>Festive · handscroll</b> — Spring Festival campaign</sub></td>
+<td width="50%"><i>[image: Ink · dot: AI writing workspace]</i><br><sub><b>Ink · dot</b> — AI writing workspace</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/journal.png" alt="Song · painting: craftsman's journal"><br><sub><b>Song · painting</b> — craftsman's journal</sub></td>
-<td width="50%"><img src="docs/gallery/pricing.png" alt="Qinghua · painting: SaaS pricing"><br><sub><b>Qinghua · painting</b> — SaaS pricing page</sub></td>
+<td width="50%"><i>[image: Song · painting: craftsman's journal]</i><br><sub><b>Song · painting</b> — craftsman's journal</sub></td>
+<td width="50%"><i>[image: Qinghua · painting: SaaS pricing]</i><br><sub><b>Qinghua · painting</b> — SaaS pricing page</sub></td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="docs/gallery/mobile-landing.png" width="30%" alt="Phone: AI product landing">
-  <img src="docs/gallery/mobile-dunhuang.png" width="30%" alt="Phone: Dunhuang">
-  <img src="docs/gallery/mobile-festival.png" width="30%" alt="Phone: Spring Festival">
+  <i>[image: Phone: AI product landing]</i>
+  <i>[image: Phone: Dunhuang]</i>
+  <i>[image: Phone: Spring Festival]</i>
   <br><sub>375px phone width</sub>
 </p>
 
@@ -69,27 +69,27 @@ Same components; switch the theme, the fusion level or light/dark. Page sources 
 <br>
 <table>
 <tr>
-<td width="50%"><img src="docs/gallery/landing-desk.png" alt="AI product landing: the mounted app"><br><sub>AI product landing — the mounted app</sub></td>
-<td width="50%"><img src="docs/gallery/dunhuang.png" alt="Dunhuang, light"><br><sub>Dunhuang, light mural texture</sub></td>
+<td width="50%"><i>[image: AI product landing: the mounted app]</i><br><sub>AI product landing — the mounted app</sub></td>
+<td width="50%"><i>[image: Dunhuang, light]</i><br><sub>Dunhuang, light mural texture</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/gift-shop.png" alt="Imperial, light"><br><sub>Imperial, light</sub></td>
-<td width="50%"><img src="docs/gallery/festival-dark.png" alt="Festive, dark"><br><sub>Festive, dark</sub></td>
+<td width="50%"><i>[image: Imperial, light]</i><br><sub>Imperial, light</sub></td>
+<td width="50%"><i>[image: Festive, dark]</i><br><sub>Festive, dark</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/writer-dark.png" alt="Writing workspace, dark"><br><sub>Writing workspace, dark</sub></td>
-<td width="50%"><img src="docs/gallery/teahouse-dark.png" alt="Ink · painting: teahouse site"><br><sub>Template <code>shop.html</code> — teahouse (dark)</sub></td>
+<td width="50%"><i>[image: Writing workspace, dark]</i><br><sub>Writing workspace, dark</sub></td>
+<td width="50%"><i>[image: Ink · painting: teahouse site]</i><br><sub>Template <code>shop.html</code> — teahouse (dark)</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/exhibit.png" alt="Qinghua · painting: museum exhibition"><br><sub>Template <code>exhibit.html</code> — museum exhibition</sub></td>
-<td width="50%"><img src="docs/gallery/product.png" alt="AI product landing page"><br><sub>Template <code>product.html</code> — AI product landing</sub></td>
+<td width="50%"><i>[image: Qinghua · painting: museum exhibition]</i><br><sub>Template <code>exhibit.html</code> — museum exhibition</sub></td>
+<td width="50%"><i>[image: AI product landing page]</i><br><sub>Template <code>product.html</code> — AI product landing</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/dashboard.png" alt="Store admin dashboard"><br><sub>Template <code>dashboard.html</code> — store admin</sub></td>
-<td width="50%"><img src="docs/gallery/resume.png" alt="Printable résumé"><br><sub>Template <code>resume.html</code> — printable résumé</sub></td>
+<td width="50%"><i>[image: Store admin dashboard]</i><br><sub>Template <code>dashboard.html</code> — store admin</sub></td>
+<td width="50%"><i>[image: Printable résumé]</i><br><sub>Template <code>resume.html</code> — printable résumé</sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="docs/gallery/chat-dark.png" alt="Chat UI, dark"><br><sub>Example <code>chat</code> — chat UI (dark)</sub></td>
+<td width="50%"><i>[image: Chat UI, dark]</i><br><sub>Example <code>chat</code> — chat UI (dark)</sub></td>
 <td width="50%"></td>
 </tr>
 </table>
@@ -98,7 +98,7 @@ Same components; switch the theme, the fusion level or light/dark. Page sources 
 ## Highlights
 
 <p align="center">
-  <img src="docs/readme/layers-en.svg" width="100%" alt="Five layers: claude-base, claude-app, guofeng, theme, your page — Claude underneath, Chinese on top">
+  <i>[image: Five layers: claude-base, claude-app, guofeng, theme, your page — Claude underneath, Chinese on top]</i>
 </p>
 
 <table>

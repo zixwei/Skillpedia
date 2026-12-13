@@ -55,10 +55,10 @@ versecut gallery --project mv --frame 30 --out-dir gallery
 ## 核心文件清单
 
 - 发布与持续集成：根 package.json、[Skill 自带 MIT LICENSE](../LICENSE)、[三平台 CI 与单独的 Remotion 集成任务](https://github.com/suozi44/versecut/blob/main/.github/workflows/ci.yml)。
-- 入口与模型：CLI、严格分镜与节拍绑定、通用 I/O、媒体与帧时钟验证、项目初始化、环境证明与对比、[本文档](README.md)。
-- 音频：歌词无损导入、`FFT/和声/WAV`、真实声学事件、核拍试听、拟音母带、LUFS/真峰值/AAC 互相关、带来源校验的视频混封。
-- 渲染：项目挂载、画幅转换与缓存键、原生 WebSocket、CDP 浏览器、分块调度与续渲、Worker 编码、画廊、可选 Remotion 打包/导出。
-- 门禁与审片：摄影机、`人声/声学同步`、真实 DOM 布局、逐帧节奏、`有声代理/接触表/原帧`。
+- 入口与模型：[CLI](cli.mjs)、[严格分镜与节拍绑定](schema/validate-storyboard.mjs)、[通用 I/O](utils/io.mjs)、[媒体与帧时钟验证](utils/media.mjs)、[项目初始化](utils/init.mjs)、[环境证明与对比](utils/doctor.mjs)、[本文档](README.md)。
+- 音频：[歌词无损导入](audio/lyrics-parser.mjs)、[FFT/和声/WAV](audio/dsp.mjs)、[真实声学事件](audio/beat-events.mjs)、[核拍试听](audio/beat-click.mjs)、[拟音母带](audio/foley-mixer.mjs)、[LUFS/真峰值/AAC 互相关](audio/loudness-offset.mjs)、[带来源校验的视频混封](audio/mux-master.mjs)。
+- 渲染：[项目挂载、画幅转换与缓存键](render/project.mjs)、[原生 WebSocket](render/websocket.mjs)、[CDP 浏览器](render/browser.mjs)、[分块调度与续渲](render/chunk-renderer.mjs)、[Worker 编码](render/chunk-worker.mjs)、[画廊](render/gallery-builder.mjs)、[可选 Remotion 打包/导出](render/remotion.mjs)。
+- 门禁与审片：[摄影机](gates/camera-lint.mjs)、[人声/声学同步](gates/sync-lint.mjs)、[真实 DOM 布局](gates/layout-lint.mjs)、[逐帧节奏](gates/rhythm-lint.mjs)、[有声代理/接触表/原帧](gates/review-prep.mjs)。
 - 测试：[歌词与 Schema](https://github.com/suozi44/versecut/blob/main/tests/v3/lyrics-schema.test.mjs)、[声学](https://github.com/suozi44/versecut/blob/main/tests/v3/acoustics.test.mjs)、[门禁](https://github.com/suozi44/versecut/blob/main/tests/v3/gates.test.mjs)、[CLI](https://github.com/suozi44/versecut/blob/main/tests/v3/cli.test.mjs)、[完整媒体端到端](https://github.com/suozi44/versecut/blob/main/tests/v3/render-e2e.test.mjs)、[原创人声与临时 HTML 夹具](https://github.com/suozi44/versecut/blob/main/tests/v3/fixture.mjs)、[跨版本启动器](https://github.com/suozi44/versecut/blob/main/tests/v3/run-suite.mjs)、[真实 Remotion 宿主测试](https://github.com/suozi44/versecut/blob/main/tests/v3/optional-remotion.mjs)。
 
 ### 当前运行契约
@@ -94,7 +94,7 @@ versecut align --apply --project mv --input alignment.v1.json --confirm --json
 
 预检同时校验实际音频 SHA-256、片段边界、行 ID、原文和起止时间。成功预检**退出 1**，返回 `applied: false, requiresConfirmation: true`；审阅 `upgraded`、`lineLevel` 和候选的 `unresolved[]` 后，才可显式 `--confirm`。确认成功退出 0，其他错误拒绝写入。完整匹配的行写入 `words[]`；部分匹配或仅有行时间的行保留行级（移除这些行的旧词级标记），未出现在候选中的行不动。漏词、越界、倒序和无可靠结束时间都不插值：`unmatched` 的两端为 `null`。确认后先验证整份分镜再原子替换，绝不改动原声。
 
-本地适配器 仅按调用方明确提供的可信可执行文件和 argv 读取 JSON stdout；核心不发现、不安装、不下载模型。工具失败不回退为成功。离线精度门禁与固定参考时间见[对齐基准](https://github.com/suozi44/versecut/blob/main/evals/alignment/benchmark.v1.json)。
+[本地适配器](audio/alignment/local-adapter.mjs) 仅按调用方明确提供的可信可执行文件和 argv 读取 JSON stdout；核心不发现、不安装、不下载模型。工具失败不回退为成功。离线精度门禁与固定参考时间见[对齐基准](https://github.com/suozi44/versecut/blob/main/evals/alignment/benchmark.v1.json)。
 
 
 ### 剪辑交接、npm 预检与本地 MCP
