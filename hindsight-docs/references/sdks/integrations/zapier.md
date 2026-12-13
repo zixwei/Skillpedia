@@ -36,7 +36,7 @@ Every Hindsight operation is a plain REST call, so you can drive it from Zapier'
   - Recall — `https://api.hindsight.ai/v1/default/banks/<bank>/memories/recall`
   - Reflect — `https://api.hindsight.ai/v1/default/banks/<bank>/reflect`
 - **Headers:** `Authorization: Bearer hsk_...` and `Content-Type: application/json`
-- **Body:** the JSON payload for the operation — see the [API Reference](../../openapi.json) for the exact fields.
+- **Body:** the JSON payload for the operation — see the API Reference for the exact fields.
 
 For self-hosted, swap the host for your own instance URL; drop the `Authorization` header if it runs without auth.
 

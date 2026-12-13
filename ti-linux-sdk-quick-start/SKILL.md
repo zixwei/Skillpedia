@@ -42,7 +42,7 @@ Ask them together, once. Do not infer answers from directory names or earlier se
    the board guide; if unsure, leave it open and research it with the docs MCP before choosing
    boot binaries (it decides which `tiboot3` file is used).
 
-Record the answers in a copy of [assets/target-profile.yaml](assets/target-profile.yaml).
+Record the answers in a copy of assets/target-profile.yaml.
 Profile contract (user-chosen values only; SOC, PLATFORM, ARCH, U-Boot machine, DTB prefix and
 toolchain are NOT stored, they are read from the SDK):
 

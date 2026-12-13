@@ -6,9 +6,7 @@ to a human only where a site demands a CAPTCHA it cannot clear, a government ID,
 fax.
 
 <p align="center">
-  <img src="assets/unbroker.png"
-       alt="unbroker: autonomous removal pipeline (exposure field, the loop, ledger, re-scan horizon)"
-       width="720">
+  unbroker: autonomous removal pipeline (exposure field, the loop, ledger, re-scan horizon)
 </p>
 
 ## About

@@ -23,7 +23,7 @@ Our resulting dendritic morphology directly reproduces key qualitative metrics i
 
 Below is the expected canonical Dendrite Growth behavior output produced by our NumPy script:
 
-![Dendrite Growth](dendrite.gif)
+Dendrite Growth
 
 ## Implementation Note: Numerical Stability
 

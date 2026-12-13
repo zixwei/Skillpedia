@@ -16,7 +16,7 @@
   <a href="#使用">使用</a> •
   <a href="#动效分类">分类</a> •
   <a href="https://joepui.github.io/motion-ref-skill/">在线预览</a> •
-  <a href="README.md">English</a>
+  English
 </p>
 
 ---

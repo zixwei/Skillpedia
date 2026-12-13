@@ -164,7 +164,7 @@ Equivalent module form: `python -m convert_anything <command> ...`.
 
 ## Bundled script
 
-- [scripts/convert.py](scripts/convert.py) — self-contained wrapper that forwards
+- scripts/convert.py — self-contained wrapper that forwards
   arguments to the bundled `convert_anything.cli`.
 - `scripts/convert_anything/` — complete runtime copy, kept in sync with the
   repository package so `npx skills add` installs a working skill.

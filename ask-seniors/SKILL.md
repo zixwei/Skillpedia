@@ -50,7 +50,7 @@ Run only when the user invokes this skill. The seniors are strong models from di
 
 ## References
 
-- [pool example](references/pool.example.tsv): default public panel (1 model per provider); customize via `/setup-skills` -> `~/.config/skills/seniors-pool.tsv`.
+- pool example: default public panel (1 model per provider); customize via `/setup-skills` -> `~/.config/skills/seniors-pool.tsv`.
 - [packet](references/packet.md): packet schema (`standard` ~1k tokens; `deep` 3–4k token evidence-first dossier).
 - [prompt](references/prompt.md): blind reviewer instructions.
 - [setup](references/setup.md): `/setup-skills`, pool lookup, `--depth`/`--with-repo`, per-backend logins, and `bwrap` jail.

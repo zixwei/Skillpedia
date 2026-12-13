@@ -11,7 +11,7 @@ Record the delay from an input to the first visible response, from contact to th
 
 When a key sticks after focus changes, touch selects the wrong tile, or a resized viewport shifts hit targets, use [input and viewport playtests / 输入与视口验收](references/input-and-viewport.md).
 
-Use [the feel helpers](helpers/spring.js) in the existing update loop. `stepSpring({value, velocity}, target, frequencyHz, dtSeconds)` integrates a critically damped spring in seconds. Apply it to recoil, UI travel or camera offset. Keep the collision shape and simulation position authoritative.
+Use the feel helpers in the existing update loop. `stepSpring({value, velocity}, target, frequencyHz, dtSeconds)` integrates a critically damped spring in seconds. Apply it to recoil, UI travel or camera offset. Keep the collision shape and simulation position authoritative.
 
 ```js
 const jump = createInputBuffer(0.1);

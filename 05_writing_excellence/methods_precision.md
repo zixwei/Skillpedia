@@ -265,7 +265,7 @@ Include at the end of the Methods section:
 For interview and focus-group studies the methods-precision standard shifts to the qualitative
 contract: tradition + version, sample logic justified in the tradition's terms, the piloted
 guide, transcription conventions, codebook, and trustworthiness evidence — the full checklist
-is [`../../research_paper_writing/07_SECTION_GUIDES/14_interviews_and_qualitative_methods.md`](../../research_paper_writing/07_SECTION_GUIDES/14_interviews_and_qualitative_methods.md)
+is `../../research_paper_writing/07_SECTION_GUIDES/14_interviews_and_qualitative_methods.md`
 and `../11_interview_excellence/`.
 
 ## 8. Methods Length and Detail Calibration
