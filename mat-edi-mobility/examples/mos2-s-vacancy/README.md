@@ -29,7 +29,7 @@ are from that run.
 - **Concentrations:** `defect_conc = 1e12` cm^-2, `carrier_conc = 1e10` cm^-2
   (2D densities, reference-aligned). Mobility scales as $1/$`defect_conc`.
 
-All input decks are in [`../../resources/inputs/`](../../resources/inputs/).
+All input decks are in `../../resources/inputs/`.
 
 ## Steps and expected outputs
 
