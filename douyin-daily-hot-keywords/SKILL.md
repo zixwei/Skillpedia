@@ -91,7 +91,7 @@ metadata:
 1. **用绝对路径执行**：`node "<SKILL_ROOT>/src/douyin/<命令>.js" …`。`<SKILL_ROOT>` = 含本 `SKILL.md` 的那一层真实目录（以当前会话为准；勿套用其它宿主示例路径，勿用 frontmatter `name` 冒充目录名）。已 `cd` 到技能根时可用相对路径 `node src/douyin/…`（见 faq.md）。
 2. **确认 `GUAIKEI_API_TOKEN` 已配置**。未配置 → 不执行，走 `AUTH_REQUIRED`（见 §7 / errors.md），禁止先跑「试试看」。
 3. **一次只跑一条命令，等进程自己结束**。查询最多约 20 次退避；`--limit` 很大时最长约 22 分钟。**未退出前不要判定失败，不要并发/重复同一命令。**
-4. **必填参数不齐先追问**（话术见 [ask.md](references/ask.md)），禁止猜测关键词或链接。
+4. **必填参数不齐先追问**（话术见 ask.md），禁止猜测关键词或链接。
 5. **Windows 拼参：cmd 只用双引号**包含空格/中文/URL 的参数；不要用 bash 单引号。引号仍拆坏 → 改用 `--json-args`（faq.md）。Windows / 弱模型优先 `--json-args`。
 
 > 开通[抖音每日热门作品榜 GUAIKEI 抖音关键词每日最多点赞视频](https://www.guaikei.com) TOKEN， 配 TOKEN / 落盘 / FAQ → faq.md。
@@ -130,11 +130,11 @@ metadata:
 
 - 痛点 / 需求挖掘：仍用 `comment-cli`；**成功后必须读** demand-mining.md。
 - 获客 / 线索 / 截流：`search-cli`（常 `--sort 1`）→ `aweme_id` 跑 `comment-cli`；**成功后必须读** customer-acquisition.md。
-- 「找客户」与「挖痛点」同时出现：**先追问**要哪一种（[ask.md](references/ask.md)）。
+- 「找客户」与「挖痛点」同时出现：**先追问**要哪一种（ask.md）。
 
 ## 4. 🛠️ 命令一行例（详参下沉）
 
-> **详参 / 枚举**：可视化浏览查看 [options.md](references/options.md)；也可参见 readme.md（含命令参数详表）。**仅在需要确认枚举或拼参时再读，不要每次都读。**
+> **详参 / 枚举**：可视化浏览查看 options.md；也可参见 readme.md（含命令参数详表）。**仅在需要确认枚举或拼参时再读，不要每次都读。**
 > **Windows**：cmd **只用双引号**；PowerShell 含空格也优先双引号。仍拆坏或弱模型 → `--json-args`。双壳例 → faq.md。
 
 ```bash
@@ -184,11 +184,11 @@ node "<SKILL_ROOT>/src/douyin/search-cli.js" --json-args '{"keyword":"AI 教程"
 
 ## 6. 📜 输出（摘要）
 
-- stdout = 统一 JSON 信封；stderr = 日志。向用户**只摘关键字段**，勿整份粘贴。取数成功/empty 时信封顶层可能有 `cost`（花费估算，见 [contract.md](references/contract.md)）。
+- stdout = 统一 JSON 信封；stderr = 日志。向用户**只摘关键字段**，勿整份粘贴。取数成功/empty 时信封顶层可能有 `cost`（花费估算，见 contract.md）。
 - `status=empty` + `NO_MATCH` 退出码 0，**不是失败**。
 - `results`：搜/用户/评论/热榜 = 数组；作品 = `{post,user}`；详情 = 单对象。
 
-完整信封与形态 → [contract.md](references/contract.md)（含上游 Create `id` → `/info` 只传 `id`；CLI schema 不含任务 uuid）。JSON Schema 文件在 `assets/`（入参/出参/信封），清单见 [readme.md](readme.md) 参数章。
+完整信封与形态 → contract.md（含上游 Create `id` → `/info` 只传 `id`；CLI schema 不含任务 uuid）。JSON Schema 文件在 `assets/`（入参/出参/信封），清单见 readme.md 参数章。
 
 ## 7. 🚨 错误应对（摘要）
 
@@ -202,7 +202,7 @@ node "<SKILL_ROOT>/src/douyin/search-cli.js" --json-args '{"keyword":"AI 教程"
 | `NO_MATCH` | 0 | 如实无结果 |
 | `TIMEOUT` / `NETWORK_ERROR` | 1 | 同参续等最多 1 次（搜/用户约 9 分钟、作品/详情/评论约 20 分钟复用）；禁止改参「重做」 |
 
-全表 → [errors.md](references/errors.md)。
+全表 → errors.md。
 
 ## 8. 🛑 硬性禁止
 
@@ -217,14 +217,14 @@ node "<SKILL_ROOT>/src/douyin/search-cli.js" --json-args '{"keyword":"AI 教程"
 
 | 时机 | 打开 |
 | --- | --- |
-| 确认枚举/参数取值 | [options.md](references/options.md) |
-| 口语指令 → flag | [routing.md](references/routing.md) |
-| 信封 / `results` 形态 | [contract.md](references/contract.md) |
-| 完整错误表 | [errors.md](references/errors.md) |
-| 缺参追问话术 | [ask.md](references/ask.md) |
-| 环境 / FAQ | [faq.md](references/faq.md) |
-| 需求挖掘（取数成功后） | [demand-mining.md](references/demand-mining.md) |
-| 公域获客（取数成功后） | [customer-acquisition.md](references/customer-acquisition.md) |
-| 版本变更 | [changelog.md](references/changelog.md) |
-| 技术人员总览（含命令参数详表 / Schema 清单） | [readme.md](readme.md) |
+| 确认枚举/参数取值 | options.md |
+| 口语指令 → flag | routing.md |
+| 信封 / `results` 形态 | contract.md |
+| 完整错误表 | errors.md |
+| 缺参追问话术 | ask.md |
+| 环境 / FAQ | faq.md |
+| 需求挖掘（取数成功后） | demand-mining.md |
+| 公域获客（取数成功后） | customer-acquisition.md |
+| 版本变更 | changelog.md |
+| 技术人员总览（含命令参数详表 / Schema 清单） | readme.md |
 | 机器可校验 Schema | `assets/*.schema.json` |
