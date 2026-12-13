@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-en.svg" alt="Company Starter for OpenBot: independent team blueprint with 12 profiles and 12 skills" width="100%"></p>
+<p align="center"><b>Company Starter for OpenBot: independent team blueprint with 12 profiles and 12 skills</b></p>
 
 <h1 align="center">Company Starter for OpenBot</h1>
 
@@ -21,7 +21,7 @@ A new OpenBot agent has a workspace and a conversation, but a business also need
 
 OpenBot provides the actual agent sessions, queues, communication and mobile/desktop transport. The starter provides the team design, instructions and local files. No second agent runtime is installed.
 
-![Team architecture](assets/team-en.svg)
+Team architecture
 
 ## Quick start
 
@@ -59,7 +59,7 @@ python3 route.py "SEO research"
 
 The example path is the usual shared location on a Unix-like host; use the actual writable shared path on your installation (on Windows, adapt the shell, Python executable and path). The preview does not write files; the scaffold creates missing files and preserves existing ones. It **does not** register profiles, configure credentials, connect the phone or run schedules. Return to Option A for native provisioning.
 
-![Onboarding lifecycle](assets/onboarding-en.svg)
+Onboarding lifecycle
 
 ## Meet the team
 
@@ -86,15 +86,15 @@ After the default readiness report, the owner can choose additional roles (finan
 
 Imagine a client asks for a campaign, a landing page, short video and a distribution plan. JARVIS assigns work, ATHENA supplies approved context, specialists produce drafts, SENTINEL reviews evidence and the owner approves external actions. This is an illustrative target workflow, not a recorded production run.
 
-![Campaign workflow](assets/campaign-en.svg)
+Campaign workflow
 
-Every task has an ID, owner, allowed context, expected output, acceptance criteria, budget and evidence. By default JARVIS limits parallel tasks to three and delegation depth to two. The local bilingual router is advisory: ambiguous briefs return to JARVIS, which resolves dependencies. See [task protocol](TASK_PROTOCOL.md), [router](route.py) and [workflow recipes](WORKFLOWS.md).
+Every task has an ID, owner, allowed context, expected output, acceptance criteria, budget and evidence. By default JARVIS limits parallel tasks to three and delegation depth to two. The local bilingual router is advisory: ambiguous briefs return to JARVIS, which resolves dependencies. See [task protocol](TASK_PROTOCOL.md), router and [workflow recipes](WORKFLOWS.md).
 
 ## Memory and handoffs
 
 The scaffold makes human-readable records. It does not silently import chat history, provide automatic synchronization or enforce permissions.
 
-![Memory architecture](assets/memory-en.svg)
+Memory architecture
 
 ```text
 company/
@@ -165,6 +165,6 @@ python3 -m unittest discover -s tests -v
 
 Run this inside the extension directory. These checks cover local scaffolding, preservation, symlinks, role contracts and advisory routing, not a live OpenBot installation.
 
-[Starter skill](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Team manifest](team.json) · [Security](SECURITY.md) · Core workspace
+[Starter skill](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · Team manifest · [Security](SECURITY.md) · Core workspace
 
 <p align="center"><b>One prompt. A whole team. A workspace that remembers.</b><br>Built independently by <a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="LICENSE.upstream">MIT</a></p>

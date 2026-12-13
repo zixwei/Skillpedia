@@ -1,0 +1,68 @@
+/*
+ * 青花 Blue-and-white — porcelain white ground, cobalt in two washes, scrolling vine,
+ * fret borders, roundel medallions. Crisper and more decorative than Song.
+ * Load after claude-base.css and guofeng.css.
+ */
+[data-gf-theme="qinghua"] {
+  --accent: var(--gf-qinghua);
+  --accent-hover: #16315f;
+  --on-accent: #fdfdfb;
+  --font-display: var(--gf-font-song);
+  --font-accent: var(--gf-font-kai);
+  --gf-seal: var(--gf-qinghua);          /* reign-mark style: seals in cobalt, not red */
+  --gf-seal-ink: #fdfdfb;
+  --gf-pattern-color: var(--gf-qinghua-dan);
+  --gf-mount: #e8ecef;
+  --gf-mount-edge: rgb(30 63 122 / 0.22);
+  --gf-roller: #2b3550;
+  --gf-roller-cap: #c9d2e0;
+  --gf-mountain-1: #8ea3c4;
+  --gf-mountain-2: #3f5b8f;
+  --gf-texture-kind: none;
+  --gf-texture-image: none;            /* porcelain is smooth: no paper grain */
+}
+
+[data-gf-theme="qinghua"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: var(--gf-ciba);
+  --surface-1: #eef1f0;
+  --surface-2: #e4e9ee;
+  --surface-raised: #fdfdfb;
+  --line: #dce2e8;
+  --line-strong: #c2cbd6;
+  --text-1: #18233a;
+  --text-2: #3b4660;
+  --text-3: #5e6880;
+  --primary: #18233a;
+  --on-primary: var(--gf-ciba);
+  --focus: var(--gf-qinghua);
+  --tint: 24 35 58;
+}
+
+[data-gf-theme="qinghua"][data-mode="dark"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #0f1420;
+  --surface-1: #141b2a;
+  --surface-2: #1b2436;
+  --surface-raised: #172030;
+  --line: rgb(214 225 245 / 0.1);
+  --line-strong: rgb(214 225 245 / 0.2);
+  --text-1: #e6ecf6;
+  --text-2: #b4c0d6;
+  --text-3: #92a0b8;
+  --primary: #e6ecf6;
+  --on-primary: #0f1420;
+  --focus: #e6ecf6;
+  --tint: 230 236 246;
+  --gf-mount: #1f2a3f;
+  --gf-pattern-color: #6f8cc4;
+}
+
+[data-gf-theme="qinghua"][data-mode="dark"] {
+  --accent: #8aa6dc;
+  --accent-hover: #a8bfe8;
+  --on-accent: #0f1420;
+  --gf-seal: #8aa6dc;
+  --gf-seal-ink: #0f1420;
+}
+
+/* vessels drawn in cobalt on porcelain white */
+[data-gf-theme="qinghua"] .gf-vessel { --v-line: color-mix(in srgb, var(--accent) 75%, var(--text-1)); --v-deco: var(--accent); }

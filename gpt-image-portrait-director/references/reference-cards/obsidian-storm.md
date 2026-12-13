@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![黑曜石风暴 · 随包原图](../../assets/references/obsidian-storm.webp)
+黑曜石风暴 · 随包原图
 
 ## 可见特征
 

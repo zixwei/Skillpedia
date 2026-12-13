@@ -34,7 +34,7 @@ uv run --locked --extra test python -m modus --help
 
 ## 完整检查
 
-提交前运行 [贡献指南中的完整检查](../../../../CONTRIBUTING.md#本地开发)。此处只维护按契约选测试的方法，避免多处命令清单逐渐分叉。
+提交前运行 贡献指南中的完整检查。此处只维护按契约选测试的方法，避免多处命令清单逐渐分叉。
 
 依赖改动同步 `pyproject.toml`/`uv.lock` 并审查约束。mypy strict frontier、fixtures 排除、pytest markers 等以 pyproject 为主，不维护第二套工具版本。
 
@@ -48,4 +48,4 @@ wheel 将 schemas 打包到 `modus/_bundled/schemas`；source 包保留源码、
 
 CI 定义 Linux 3.11–3.14，以及 macOS/Windows 最低与最高版本；Linux 3.14 执行静态/类型/分发检查。本地结果只代表实际 OS、Python、可用工具链与运行命令，不等于矩阵已通过。
 
-DSH 原生插件独立运行 Node.js 检查；源码入口、真实 CLI 测试与隔离安装要求见 [DSH 贡献与验证](../../../../integrations/dsh/architecture.md#贡献与验证)。Python 测试不能替代该插件的运行时验证。
+DSH 原生插件独立运行 Node.js 检查；源码入口、真实 CLI 测试与隔离安装要求见 DSH 贡献与验证。Python 测试不能替代该插件的运行时验证。

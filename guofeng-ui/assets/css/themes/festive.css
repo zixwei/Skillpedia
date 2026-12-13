@@ -1,0 +1,67 @@
+/*
+ * 年画 Festive — New-Year print red and gold on warm paper: couplets, 福 squares,
+ * paper-cut window flowers, lanterns. Loud by nature, so the Claude layer keeps it readable:
+ * red is the accent and the seal, never the page.
+ * Load after claude-base.css and guofeng.css.
+ */
+[data-gf-theme="festive"] {
+  --accent: #b5222a;                     /* 大红, deepened a step so it reads as text on every surface */
+  --accent-hover: #a51f25;
+  --on-accent: #fff8ee;
+  --font-display: var(--gf-font-song);
+  --font-accent: var(--gf-font-seal);    /* Ma Shan Zheng: upright brush, reads like a couplet */
+  --gf-seal: var(--gf-dahong);
+  --gf-seal-ink: #fff3e2;
+  --gf-pattern-color: var(--gf-dahong);
+  --gf-mount: #e9cfa8;
+  --gf-mount-edge: rgb(160 40 30 / 0.3);
+  --gf-roller: #6b1d16;
+  --gf-roller-cap: var(--gf-jinse);
+  --gf-mountain-1: #d9a58a;
+  --gf-mountain-2: #a04a3a;
+  --gf-texture-kind: xuan;
+  --gf-festive-gold: var(--gf-jinse);    /* couplet characters, lantern caps */
+}
+
+[data-gf-theme="festive"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #fbf4e6;
+  --surface-1: #f6e9d3;
+  --surface-2: #efdcc0;
+  --surface-raised: #fffaf1;
+  --line: #ecd8bc;
+  --line-strong: #dcc09c;
+  --text-1: #2a1411;
+  --text-2: #55302a;
+  --text-3: #74493f;
+  --primary: var(--gf-yinhong);
+  --on-primary: #fff3e2;
+  --focus: var(--gf-dahong);
+  --tint: 90 30 24;
+}
+
+[data-gf-theme="festive"][data-mode="dark"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #1d0f0d;
+  --surface-1: #261410;
+  --surface-2: #321b16;
+  --surface-raised: #2b1713;
+  --line: rgb(255 220 190 / 0.1);
+  --line-strong: rgb(255 220 190 / 0.2);
+  --text-1: #f8eadb;
+  --text-2: #dfc4ad;
+  --text-3: #bc9c85;
+  --primary: #f8eadb;
+  --on-primary: #1d0f0d;
+  --focus: #f8eadb;
+  --tint: 248 234 219;
+  --gf-mount: #3a1f19;
+  --gf-pattern-color: #e2564a;
+}
+
+[data-gf-theme="festive"][data-mode="dark"] {
+  --accent: #f07a6a;
+  --accent-hover: #f69a8c;
+  --on-accent: #1d0f0d;
+  --gf-seal: #c4302a;
+  --gf-seal-ink: #fff3e2;
+  --gf-festive-gold: #e6c26a;
+}

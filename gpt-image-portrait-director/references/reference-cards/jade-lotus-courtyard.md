@@ -4,7 +4,7 @@
 
 [月光在花间沉睡](moonlight-sleeps-among-flowers.md)
 
-![翡翠色的梦境正在生长](../../assets/references/jade-lotus-courtyard.webp)
+翡翠色的梦境正在生长
 
 ## 成片特征
 

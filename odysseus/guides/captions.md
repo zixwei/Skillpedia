@@ -49,9 +49,9 @@ Each style is also in the library with a picture, so it can be found and ranked 
 
 Pick by the kind of video (see `guides/editing.md`) and the style of the film, not by what is trending. A cartoon story with karaoke captions, or a podcast clip with film subtitles, both look wrong. Use the brand's font and colour with `--font` and `--accent`. `--demo` shows every style on a real frame of your video before you choose:
 
-![The six caption styles on a vertical frame, in the safe band above the bottom third](finish/captions-vertical.jpg)
+The six caption styles on a vertical frame, in the safe band above the bottom third
 
-![The six caption styles on a wide frame](finish/captions-wide.jpg)
+The six caption styles on a wide frame
 
 ### Styles that come from the film
 
