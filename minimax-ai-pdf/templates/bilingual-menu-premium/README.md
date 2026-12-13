@@ -87,7 +87,7 @@ re-skins):
 
 ## 5. Skeleton
 
-See `skeleton.html` (~210 lines self-contained, embedded
+See [`skeleton.html`](skeleton.html) (~210 lines self-contained, embedded
 `<style>`, all real content stubbed as `<!-- PLACEHOLDER -->`).
 
 **Quick start**:

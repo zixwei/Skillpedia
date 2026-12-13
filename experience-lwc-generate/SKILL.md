@@ -163,7 +163,7 @@ Local Dev commands install just-in-time on first run. They are long-running proc
 - [references/lwc-best-practices.md](references/lwc-best-practices.md) — high-signal rules and anti-patterns
 - [references/scoring-and-testing.md](references/scoring-and-testing.md) — 165-point scoring rubric across 8 categories
 - [references/jest-testing.md](references/jest-testing.md) — Jest unit test patterns and async rendering helpers
-- `references/slds-blueprints.json` — machine-readable SLDS component blueprints
+- [references/slds-blueprints.json](references/slds-blueprints.json) — machine-readable SLDS component blueprints
 - [references/cli-commands.md](references/cli-commands.md) — SF CLI commands for LWC development
 
 ### Accessibility / performance / state
