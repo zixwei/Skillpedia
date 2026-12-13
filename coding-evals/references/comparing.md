@@ -28,7 +28,7 @@ agent does on the team's work and what it gets wrong, and later runs reuse it. W
 compare one change against it: a model, a version, or a setup (below). Comparing other
 agents works the same way, with the extra care in *Comparing agents* below. Run each
 version as `relai/docs/harbor.md` describes, with `-a <agent> -m <model>`, the agent's recorded
-version (the [Harbor notes](../../eval/references/harbor-notes.md) say how), its credential, each
+version (the [Harbor notes](../../relai-ai-eval/references/harbor-notes.md) say how), its credential, each
 task's network setting, and each version's runs in their own directory under `relai/work/runs/`.
 Score the judges, then `summarize.py` each run; when comparing, pass the baseline with `--baseline`.
 
@@ -120,7 +120,7 @@ setup's workspace files with one added Dockerfile line and carries the trusted `
 and `tests/setup/` snapshots: installation is excluded, but later edits or deletion by the agent
 remain visible in the diff and scope checks. The script also copies the setup's listed skills
 there; pass each to the runner (Harbor: `--skill <dir>`,
-[Harbor notes](../../eval/references/harbor-notes.md)). Run the copies in place of the tasks.
+[Harbor notes](../../relai-ai-eval/references/harbor-notes.md)). Run the copies in place of the tasks.
 
 An edited setup gets a new digest and new copies. The tasks are not re-frozen or reviewed
 again, because their request, checks and grading did not change. `summarize.py` pairs each
@@ -137,7 +137,7 @@ to it.
 Before comparing, confirm from a trial that the agent loaded the setup's files and skills, and
 that a bare variant loaded none: agents differ, and one may reach a file only through an import
 or link. When the run record does not show which files loaded, check the agent's own log where
-it keeps one (the [Harbor notes](../../eval/references/harbor-notes.md)). A setup the agent never
+it keeps one (the [Harbor notes](../../relai-ai-eval/references/harbor-notes.md)). A setup the agent never
 reads measures nothing. Run the same agent and attempts, and compare task by task.
 
 Grade every setup of a task on the same criteria, settled before freezing (a later rubric change
