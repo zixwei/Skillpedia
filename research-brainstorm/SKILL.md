@@ -173,7 +173,7 @@ Save the brainstorm to `brainstorm_<topic>.md`:
 
 ## Handoffs
 
-Part of the research-co-pilot skill network. See `docs/skill-network.md` for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
+Part of the research-co-pilot skill network. See [`docs/skill-network.md`](../../docs/skill-network.md) for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
 
 **Lifecycle position:** Ideation — the usual entry point of a project.
 
@@ -189,7 +189,7 @@ Part of the research-co-pilot skill network. See `docs/skill-network.md` for the
 - **Claude Code:** once the user picks their top 1-3 questions, offer to invoke `Skill(literature-review)` to check novelty, then `Skill(methodology-advisor)` to design (ask before each).
 - **claude.ai:** advise "run /lit-review on your top question next to check it's not already settled."
 
-**Vault** (see `docs/research-vault.md`):
+**Vault** (see [`docs/research-vault.md`](../../docs/research-vault.md)):
 - *Read at intake:* usually nothing (entry point), but check `facts` in case a project already exists.
 - *Write at output:* when the user picks a direction, seed initial `facts` (e.g., `target_topic`, working `language`) and add key terms to `glossary.md`. Register any "needs a literature check" items in `open-questions.md` for the lit-review stage.
 

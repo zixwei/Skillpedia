@@ -16,7 +16,7 @@
 
 - `grant_<funder>_<section>.md` (or a combined proposal document) with: fit-check note at the top (2-3 sentences on whether the project fits the scheme honestly) / the drafted section(s) / `[CITATION NEEDED]` / `[PRELIMINARY DATA NEEDED]` / `[REVIEWER CONCERN UNADDRESSED]` indices / word/page counts vs. target.
 
-**Introduced in:** v0.2.0.
+**Introduced in:** [v0.2.0](../../CHANGELOG.md#020--2026-05-10).
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -38,11 +38,11 @@ It is opinionated about overpromising. Grants that claim to "revolutionize the f
 4. **Approach (~9 pp):** per aim — rationale (with preliminary data plot referenced), design, methods at reviewer-judgment depth, expected outcomes for each possible result, pitfalls + alternative approaches named explicitly (a strength, not a weakness).
 5. **[REVIEWER CONCERN UNADDRESSED]** markers for two anticipated concerns the user should pre-empt.
 
-See `examples/grant-writer/` for a worked sample.
+See [`examples/grant-writer/`](../../examples/grant-writer/) for a worked sample.
 
 ## Composes well with
 
-*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`research-brainstorm`** — Brainstorm shapes the Specific Aims (each aim should be defensible as one of the strongest candidates from the brainstorm).
 - **`methodology-advisor`** — Approach section sourced directly from the methodology document.

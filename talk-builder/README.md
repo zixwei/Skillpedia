@@ -18,7 +18,7 @@
 - `talk_<short_title>_<minutes>min.md` with: take-home message (one sentence) / beat-by-beat arc with timing / per-slide content (visual, on-slide text, speaker script, anticipated reaction, transition) / opening hook / closing / **3-5 backup slides for anticipated Q&A** / rehearsal plan (5 passes) / delivery notes / acknowledgments / paper / code links.
 - Optional deck stub in Marp / Quarto / reveal.js / Beamer based on platform preference.
 
-**Introduced in:** v0.4.0.
+**Introduced in:** [v0.4.0](../../CHANGELOG.md#040--2026-05-10).
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -42,11 +42,11 @@ It refuses the most common talk-design failure modes: paper-recited-aloud, slide
 6. **Rehearsal plan** (5 passes: solo timing, solo recorded, friendly audience, hostile audience, final timing the day before).
 7. **Marp stub** as `talk.md` you can open in Marp and present from.
 
-See `examples/talk-builder/` for a worked sample including the Marp stub.
+See [`examples/talk-builder/`](../../examples/talk-builder/) for a worked sample including the Marp stub.
 
 ## Composes well with
 
-*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`manuscript-drafter`** — The paper is usually the input; both skills should reference the same take-home message.
 - **`peer-review`** in `--presentation` mode — submit your drafted slides to peer-review for a pre-conference critique.

@@ -18,7 +18,7 @@
 
 - `manuscript_<section>_<topic>.md` with: voice profile (extracted from existing prose) at top / ideation outline (each item tagged `[PULLED]`, `[RESTRUCTURED]`, or `[NEW]`) / the drafted section(s) / `[CITATION NEEDED]` index / `[LITERATURE NEEDED]` index / source map / word-count-vs-cap table / content cut for length log / register-audit log / voice-consistency-check log.
 
-**Introduced in:** v0.1.0. Comprehensively overhauled in v0.8.0 based on direct feedback from a senior reviewer: voice preservation (F1), hard word budgets (F2), academic register enforcement (F3), literature-ground every new idea (F4), two-pass ideation-then-prose workflow (F5), language-aware drafting (F6).
+**Introduced in:** [v0.1.0](../../CHANGELOG.md). Comprehensively overhauled in [v0.8.0](../../CHANGELOG.md#080--2026-05-12) based on direct feedback from a senior reviewer: voice preservation (F1), hard word budgets (F2), academic register enforcement (F3), literature-ground every new idea (F4), two-pass ideation-then-prose workflow (F5), language-aware drafting (F6).
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -39,11 +39,11 @@ It is not a substitute for the senior author's prose pass. Treat the output as a
 3. **The drafted Discussion** (~1500 words, in Hebrew, matching the voice profile) with `[CITATION NEEDED]` markers inline where applicable.
 4. **Logs:** word count vs. cap (target 1000-1800, cap 2200) — under cap, no cuts. Register audit log: no banned everyday-Hebrew patterns survived. Voice consistency log: 3 random new paragraphs sampled vs. 3 random existing paragraphs — indistinguishable to a careful reader.
 
-See `examples/manuscript-drafter/` for a worked sample.
+See [`examples/manuscript-drafter/`](../../examples/manuscript-drafter/) for a worked sample.
 
 ## Composes well with
 
-*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`literature-review`** — Pulls forward the synthesis into the related-work section.
 - **`methodology-advisor`** — Methods section sourced verbatim where possible.
