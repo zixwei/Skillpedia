@@ -7,8 +7,8 @@ description: 面向主流 AI Agents（Claude Code、Codex、Antigravity、Cursor
 
 Use this skill when the user wants to automate video editing, generate editable JianYing Pro / CapCut drafts, or manipulate timeline media assets in Python across major AI Agents (Claude Code, Codex, Antigravity, Cursor, Trae, OpenCode).
 
-Agent execution playbook: [docs/agent-playbook.md](docs/agent-playbook.md)
-Minimal command SOP: [docs/minimal-command-sop.md](docs/minimal-command-sop.md)
+Agent execution playbook: docs/agent-playbook.md
+Minimal command SOP: docs/minimal-command-sop.md
 Natural language usage guide: [usage.md](usage.md)
 Draft inspector CLI:
 `python <SKILL_ROOT>/scripts/draft_inspector.py list --limit 20`
@@ -30,16 +30,16 @@ For generic editing requests, always follow the "Quick Edit Runtime Template" an
 
 Read the individual rule files for specific tasks and constraints:
 
-- [rules/setup.md](rules/setup.md) - **Mandatory** initialization code for all scripts (supports all major Agent directories).
-- [rules/core.md](rules/core.md) - Core operations: Saving, Exporting, and Draft management.
-- [rules/cli.md](rules/cli.md) - CLI contracts and machine-readable output conventions.
-- [rules/media.md](rules/media.md) - Importing assets & **AI Video Analysis Optimization (30m/360p)**.
-- [rules/text.md](rules/text.md) - Adding Subtitles, Text, and Captions.
-- [rules/keyframes.md](rules/keyframes.md) - **Advanced**: Adding Keyframe animations.
-- [rules/effects.md](rules/effects.md) - Searching for and applying Filters, Effects, and Transitions.
-- [rules/recording.md](rules/recording.md) - Screen Recording & Smart Zoom automation.
-- [rules/web-vfx.md](rules/web-vfx.md) - Advanced: Web-to-Video generation.
-- [rules/generative.md](rules/generative.md) - Chain of Thought for generative editing.
+- rules/setup.md - **Mandatory** initialization code for all scripts (supports all major Agent directories).
+- rules/core.md - Core operations: Saving, Exporting, and Draft management.
+- rules/cli.md - CLI contracts and machine-readable output conventions.
+- rules/media.md - Importing assets & **AI Video Analysis Optimization (30m/360p)**.
+- rules/text.md - Adding Subtitles, Text, and Captions.
+- rules/keyframes.md - **Advanced**: Adding Keyframe animations.
+- rules/effects.md - Searching for and applying Filters, Effects, and Transitions.
+- rules/recording.md - Screen Recording & Smart Zoom automation.
+- rules/web-vfx.md - Advanced: Web-to-Video generation.
+- rules/generative.md - Chain of Thought for generative editing.
 - [rules/audio-voice.md](rules/audio-voice.md) - Edge TTS Voiceover & Local BGM sourcing.
 
 ## 🎯 Agent Quick Routing

@@ -30,7 +30,7 @@ This project is solo-maintained ([GOVERNANCE.md](GOVERNANCE.md)). The 7-day ackn
 
    | Severity | Definition | Response |
    |---|---|---|
-   | **Critical** | Exploitable on a default install path: credential exposure, or data leaving the machine beyond the [docs/DATA_FLOWS.md](docs/DATA_FLOWS.md) map | Best-effort target 14 days; GitHub security advisory published with the fix |
+   | **Critical** | Exploitable on a default install path: credential exposure, or data leaving the machine beyond the docs/DATA_FLOWS.md map | Best-effort target 14 days; GitHub security advisory published with the fix |
    | **High** | Integrity-gate bypass or prompt injection that reaches gate decisions on a default path | Fix in the next release; best-effort target 30 days; advisory published with the fix |
    | **Moderate / Low** | Hardening of opt-in paths, defense-in-depth, issues requiring unusual configuration | Scheduled into ordinary release work; no target date promised |
 
@@ -43,7 +43,7 @@ The following are in scope for security reports:
 
 - **Prompt injection** — inputs that cause agents to bypass IRON RULE constraints, integrity gates, or ethics protocols
 - **Credential leakage** — configurations or agent behaviors that expose API keys (`ARS_CROSS_MODEL`, Semantic Scholar API key, etc.)
-- **Data exfiltration** — agent behaviors that send user research data to unintended external services. The *intended* network touchpoints and local stores are mapped in [docs/DATA_FLOWS.md](docs/DATA_FLOWS.md); anything beyond that map is report-worthy.
+- **Data exfiltration** — agent behaviors that send user research data to unintended external services. The *intended* network touchpoints and local stores are mapped in docs/DATA_FLOWS.md; anything beyond that map is report-worthy.
 - **Integrity gate bypass** — inputs that skip Stage 2.5 or Stage 4.5 blocking checks
 
 The following are **out of scope**:

@@ -58,6 +58,6 @@ python3 skills/diagram-design-cn/scripts/reading_check.py 图.html --width 360 -
 
 需要滚动阅读版时加 `-o 图-reading.html`；输出包装和最小显示宽度，保留 SVG 几何、内容、字号和颜色，源文件不改。滚动容器会裁切 SVG 边界外的内容，包装须按实际边界预留空间；检查结果中的 `clippedElements` 必须为空，横向内容须能滚动到达，顶部/底部文字不能被截断。此检查覆盖元素布局边界，不代表滤镜、标记等全部绘制效果已验证；复核桌面与目标窄屏的实际观感。
 
-字体内嵌依赖见 [requirements-fonts.txt](../scripts/requirements-fonts.txt)，PNG 导出与阅读测量依赖见 [requirements-browser.txt](../scripts/requirements-browser.txt)，并需可用的 Chrome/Chromium。按实际使用的功能安装依赖。
+字体内嵌依赖见 requirements-fonts.txt，PNG 导出与阅读测量依赖见 requirements-browser.txt，并需可用的 Chrome/Chromium。按实际使用的功能安装依赖。
 
 最终审核仍包括内容事实、真正的背景对比度、截断/遮挡和交付尺寸。

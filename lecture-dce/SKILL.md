@@ -13,7 +13,7 @@ Vérifie l'accès aux commandes ainsi qu'aux fichiers à lire et écrire. Si une
 
 Avant la première commande, lance `remporte --version` : il faut Remporte CLI 1.1.1 ou plus récent. S'il manque, propose la mise en route de Remporte et attends la fin de l'installation. S'il est plus ancien, propose `uv tool install --upgrade remporte`, attends l'accord de l'utilisateur, puis reprends. Pas encore de dossier : demande à l'utilisateur de fournir le DCE.
 
-Applique la procédure commune [lecture du DCE](../../references/lecture-dce.md), en deux temps :
+Applique la procédure commune lecture du DCE, en deux temps :
 
 1. l'index et le tri des lots ; puis annonce ce que dit le DCE, propose une date interne trois jours ouvrés avant la remise et fais choisir les lots à l'utilisateur, sans choisir à sa place, même pour un marché non alloti ; enregistre son choix avec `remporte lots choisir --lots "<lots>" --par "<nom>"` ;
 2. l'analyse de chaque lot retenu, un lot à la fois ; puis ouvre le rapport (`remporte lots rapport --ouvrir`) et présente les questions à l'acheteur de chaque lot, prêtes à envoyer.

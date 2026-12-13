@@ -190,7 +190,7 @@ SELECT COUNT(*) AS total_rows FROM {target_catalog_pattern}.{domain}.{table_name
 ```
 
 To verify data presence use the row count above.
-For row-level inspection of a prior version, obtain break-glass approval first — see [Raw Data Egress Policy](../../../README.md#raw-data-egress-policy).
+For row-level inspection of a prior version, obtain break-glass approval first — see Raw Data Egress Policy.
 
 **Restore to a prior version** (from `manifest.source_metadata.version_history.restore_query`):
 

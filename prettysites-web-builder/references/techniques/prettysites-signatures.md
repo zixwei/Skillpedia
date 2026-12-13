@@ -181,5 +181,5 @@ The `js` class means the content stays visible if scripts fail.
 ## 10. Mobile media framing
 
 - Set `object-position` per breakpoint so the subject stays in frame: `object-position: 70% 50%` on phones when the subject sits right of centre.
-- Prefer a separate 9:16 crop for phones (`<source media="(max-width: 860px)" src="hero-vertical.mp4">`) over squeezing a 16:9 clip.
+- Prefer a separate 9:16 crop for phones (`<source media="(max-width: 860px)" src``="hero-vertical.mp4">`) over squeezing a 16:9 clip.
 - Put a gradient fade (`linear-gradient(to top, var(--bg) 55%, transparent)`) behind bottom-anchored text when media extends under it.

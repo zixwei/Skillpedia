@@ -87,7 +87,7 @@ SKILL.md 只写主路径：选模版 → 跑 `format.py` → 得 `article.html`�
 
 - 所有样式 inline（微信编辑器兼容）。
 - **正文不含文章标题**：`article.md` 的第一个 `#`（h1）在转换时被跳过，标题在公众号后台单独填，正文不重复。
-- 配图标记 `![类型：描述](placeholder)` 保留为 `<img>` 标签，待 images skill 替换。
+- 配图标记 `![类型：描述]``(placeholder)` 保留为 `<img>` 标签，待 images skill 替换。
 - 同目录存在 **`closing.md`** 时会追加到文末；`closing.md` 自己的首个 `#` 会保留，**只有 `article.md` 的首个 `#`** 被当作文章标题跳过。
 - **预格式化**（中英文间加空格、ASCII 引号转「」、合并空行）只作用于正文文字：围栏代码块、行内代码、链接/图片目标、`{embed:…}`、原生 HTML 标签与裸 URL 原样保留，行内代码内容做 HTML 转义。不需要时加 `--no-preformat`。
 - 表格支持 `|:---:|` 这类对齐行。

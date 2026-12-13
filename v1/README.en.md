@@ -2,7 +2,7 @@
 
 # 10RemoteHub 1.0 Source Guide
 
-Version 1.0 is a Rust + Tauri rewrite of 10RemoteHub. For user installation, permissions, privacy, and known limitations, see the [root README](../README.en.md); installers are published on [GitHub Releases](https://github.com/yizhixiaoheigou/10RemoteHub/releases).
+Version 1.0 is a Rust + Tauri rewrite of 10RemoteHub. For user installation, permissions, privacy, and known limitations, see the [root README](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/README.en.md); installers are published on [GitHub Releases](https://github.com/yizhixiaoheigou/10RemoteHub/releases).
 
 ## Repository Layout
 
@@ -26,14 +26,14 @@ Module responsibilities and core architectural invariants are documented in [ARC
 
 ## Developer Entry Points
 
-- Environment, tests, packaging, third-party notices, and PR checklist: [CONTRIBUTING.en.md](../CONTRIBUTING.en.md)
+- Environment, tests, packaging, third-party notices, and PR checklist: [CONTRIBUTING.en.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/CONTRIBUTING.en.md)
 - Four remote categories, voice protocols, and hardware test matrix: [docs/REMOTE-TYPES.en.md](docs/REMOTE-TYPES.en.md)
 - Feature parity with 0.3.1 (Chinese): [docs/PARITY-0.3.1.md](docs/PARITY-0.3.1.md)
 - Copy & ablation constraints (Chinese): [docs/COPY-AND-ABLATION.md](docs/COPY-AND-ABLATION.md)
 - AI CLI & troubleshooting workflow: [SKILL.en.md](SKILL.en.md)
-- Changelog (Chinese): [CHANGELOG.md](../CHANGELOG.md)
+- Changelog (Chinese): [CHANGELOG.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/CHANGELOG.md)
 
-Standard verification: run `cargo test --workspace` in `v1/`, and `pnpm test` + `pnpm build` in `apps/desktop/`. Detailed dependency setup and packaging commands are maintained exclusively in [CONTRIBUTING.en.md](../CONTRIBUTING.en.md).
+Standard verification: run `cargo test --workspace` in `v1/`, and `pnpm test` + `pnpm build` in `apps/desktop/`. Detailed dependency setup and packaging commands are maintained exclusively in [CONTRIBUTING.en.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/CONTRIBUTING.en.md).
 
 ## Verification Boundaries
 

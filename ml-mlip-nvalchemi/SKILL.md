@@ -122,7 +122,7 @@ guard for every neighbor hook in fixed relaxation, inflight relaxation and
 batch MD. Changes to cell, PBC or atom partition trigger a complete allocation
 refresh; ordinary fixed-cell steps retain their buffers. Installed packages
 are unchanged. MACE inflight stays available after opt-in, and FairChem builds its own graph
-without this hook. See the [exposure and timing report](../../docs/verification/nvalchemi-neighbor-cache.md).
+without this hook. See the exposure and timing report.
 
 The separate upstream inactive-output defect can still return live energies
 inconsistent with frozen coordinates after convergence. MatGL inflight remains

@@ -19,7 +19,7 @@ returns `max(exit_codes)`, prints a one-line summary per check.
 
 ## Algorithm
 
-Implementation: [`scripts/health.mjs`](../../scripts/health.mjs).
+Implementation: `scripts/health.mjs`.
 
 1. Spawn all four subcheck scripts in parallel (`Promise.all` over `child_process.spawn`).
 2. Each subcheck emits `--format json`; parse and capture exit code.

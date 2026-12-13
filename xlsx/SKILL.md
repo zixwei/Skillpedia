@@ -27,7 +27,7 @@ never evaluates them.
 > numbers belong only in the **Assumptions** block (inputs the user
 > can flip to re-run the model). When in doubt, write the formula.
 > Full convention in §5 and
-> [`docs/conventions-guide.md`](docs/conventions-guide.md) §4.
+> `docs/conventions-guide.md` §4.
 >
 > **❌ The most common anti-pattern.** Loading a workbook with pandas,
 > computing derived columns in Python (`df["total"] = df["a"] + df["b"]`,
@@ -44,7 +44,7 @@ never evaluates them.
 
 ## Operational rules — read before doing anything
 
-> **1. Match user query against [`docs/pitfalls-index.md`](docs/pitfalls-index.md)
+> **1. Match user query against `docs/pitfalls-index.md`
 > FIRST.** It contains 8 production-ready **canonical query templates**
 > (X1–X8), each with a `Match signatures` block (sample queries) and a
 > complete executable prompt that already encodes Formula-first, recalc
@@ -85,7 +85,7 @@ never evaluates them.
 > plausible. **Write the full row count, even if it takes minutes.**
 > If write throughput is the real bottleneck, switch the writer
 > (xlsxwriter §3.3, or `Workbook(write_only=True)` streaming pattern
-> in [`docs/advanced-reference.md`](docs/advanced-reference.md) §6),
+> in `docs/advanced-reference.md` §6),
 > never the sample size.
 
 > **5. Summaries must be Excel-native — pivot tables or `=SUMIFS` /
@@ -140,11 +140,11 @@ never evaluates them.
 > raw worksheet XML scanner. If JSON returns `scanner: "raw_xml_fallback"` with
 > `status: success` / `errors_found`, treat it as authoritative and do not
 > retry blindly. Use the `compatibility_hint` field to decide whether to avoid
-> downstream openpyxl rewrites. Details in [`docs/recalc-guide.md`](docs/recalc-guide.md) §10.
+> downstream openpyxl rewrites. Details in `docs/recalc-guide.md` §10.
 
 For deeper material — creation and edit recipes, recalc internals,
 financial-model conventions, large-file alternatives — see
-[`docs/`](docs/).
+`docs/`.
 
 ---
 
@@ -202,7 +202,7 @@ input file is too big for pandas to hold in memory. **Never use
 Five subsections, one per library. Each entry is a minimum viable
 example plus a short note. Deeper recipes — full styling, conditional
 formatting, charts, edit gotchas — live in
-[`docs/create-edit-guide.md`](docs/create-edit-guide.md).
+`docs/create-edit-guide.md`.
 
 ### 3.1 pandas — tabular read / write (default)
 
@@ -264,7 +264,7 @@ the whole point of formula-first. If `E2` had been written as the
 literal `=148*27*0.85`, this edit would have left ARR stale.
 `data_only=True` is **read-only safe only** — saving such a workbook
 permanently replaces every formula with its cached value. See
-[`docs/create-edit-guide.md`](docs/create-edit-guide.md) §7.
+`docs/create-edit-guide.md` §7.
 
 ### 3.3 xlsxwriter — write-only throughput
 
@@ -337,7 +337,7 @@ If `status == "errors_found"`, the JSON includes an `error_summary`
 keyed by error marker with up to 20 locations per marker. For the full
 JSON schema, the seven error markers, the macro install path, the
 cross-platform timeout wrapper, and the AF_UNIX sandbox shim, see
-[`docs/recalc-guide.md`](docs/recalc-guide.md).
+`docs/recalc-guide.md`.
 
 ### 4.2 `xlcalculator` / `formulas` — pure-Python fallback
 
@@ -346,7 +346,7 @@ to [`xlcalculator`](https://github.com/bradbase/xlcalculator) or
 [`formulas`](https://github.com/vinci1it2000/formulas). Neither
 supports array formulas, pivot tables, or custom functions — for
 delivery, always rerun `recalc.py` on a host with LibreOffice. Limits
-in [`docs/recalc-guide.md`](docs/recalc-guide.md) §8.
+in `docs/recalc-guide.md` §8.
 
 ---
 
@@ -363,7 +363,7 @@ values stay readable. **Whenever you can express a value as a formula
 referencing other cells, do so** — never paste a pre-computed total /
 average / ratio / growth rate as a literal number. Hard-coded numbers
 belong only in the leading Assumptions block (full rationale in
-[`docs/conventions-guide.md`](docs/conventions-guide.md) §4).
+`docs/conventions-guide.md` §4).
 
 ### 5.1 Professional font and zero formula errors
 
@@ -382,7 +382,7 @@ must pass `scripts/recalc.py` with `total_errors == 0` before delivery.
 | Yellow (fill) | `FFFF00` | `255,255,0` background | Critical assumptions awaiting review | Coloring every cell yellow drowns out the cells that need review |
 
 Black-first ordering matches the reviewer's scan order — see
-[`docs/conventions-guide.md`](docs/conventions-guide.md) §1 for the
+`docs/conventions-guide.md` §1 for the
 rationale. Three- and six-digit hex are equivalent (`#000` ≡ `#000000`);
 both `openpyxl` and `xlsxwriter` accept either form.
 
@@ -400,7 +400,7 @@ both `openpyxl` and `xlsxwriter` accept either form.
 
 Sample headers: `ARR (¥mm)` / `Tokens (bn)` / `MAU (mm)` /
 `Token unit price 1.2x`. Full hardcode-source grammar and five worked
-examples in [`docs/conventions-guide.md`](docs/conventions-guide.md) §3.
+examples in `docs/conventions-guide.md` §3.
 
 ### 5.4 Preserve existing templates
 

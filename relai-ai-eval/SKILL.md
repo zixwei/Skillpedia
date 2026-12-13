@@ -6,13 +6,13 @@ description: Build and run evaluations for an AI agent or LLM application, inclu
 # Build and run evals
 
 Inspect existing tests, runners and results first. Read the relevant terms and guarantees in
-`relai/README.md`, or the bundled [contract](../start/template/README.md#terms) when absent.
+`relai/README.md`, or the bundled contract when absent.
 Use the [start skill](../start/SKILL.md)
 when RELAI's managed artifacts are needed, not to replace working evaluation infrastructure.
-Choose the work needed for the request under the [shared scope guidance](../start/template/README.md).
+Choose the work needed for the request under the shared scope guidance.
 The methods below are starting points, not a required full journey.
 For unsuitable or failing supplied code, use the shared
-[adaptation guidance](../start/template/README.md#adapting-supplied-implementations).
+adaptation guidance.
 
 When building or running evals, the goal is that each important behavior has a test that fails
 when the agent lacks it and passes when it has it, runs the real agent under relevant operating
@@ -20,12 +20,12 @@ conditions, and was reviewed and frozen before its first run;
 and the user has honest numbers on how the agent does on those tests.
 
 Across Build and Run, maintain knowledge for future usefulness under the
-[shared policy](../start/template/README.md#maintain-useful-knowledge), respecting read-only work.
+shared policy, respecting read-only work.
 Useful discoveries can update existing records without reproducing a wiki or board checklist.
 
 ## Choose the work
 
-Apply the shared [purpose guidance](../start/template/README.md#establish-the-purpose) before
+Apply the shared purpose guidance before
 selecting scenarios or designing measurements, for both agent-specific and agent-neutral work.
 Comparison setup alone does not establish the user's intended decision or outcome priorities.
 
@@ -112,7 +112,7 @@ filenames are not required.
 
 Use the start, scenario approval and grader preview as the usual build checkpoints (or combine
 approvals when the user chose one sitting below). Consequential blockers follow the
-[shared question timing](../start/template/README.md#working-with-the-user); continue independent
+shared question timing; continue independent
 work. Skip any
 question that the request, `relai/decisions.md`, the wiki or an agreement already answers. At the
 start, ask together only what is still open:
@@ -121,7 +121,7 @@ start, ask together only what is still open:
   run or benchmark: run the `discover` skill first (recommend this, more strongly when traces of
   real runs exist), build from risks read in the code now ([test-design](references/test-design.md),
   *Hard cases*), or test one behavior the user names.
-- **Purpose and preferences** still open under the shared [purpose guidance](../start/template/README.md#establish-the-purpose):
+- **Purpose and preferences** still open under the shared purpose guidance:
   what the work should help decide or learn, relevant case selection and difficulty, and outcome
   priorities such as success, cost or latency. Recommend an approach and explain its consequences.
   Same-model versus as-deployed options answer comparison setup, not these questions. Resolve
@@ -132,7 +132,7 @@ start, ask together only what is still open:
   unsuitable defaults within scope; pause only work depending on an unresolved guarantee.
 - On first use, the harness questions still open ([harness](references/harness.md), *Ask the user*).
 - **How involved to be**, when nothing says
-  ([delegated approvals](../start/template/README.md#working-with-the-user)): approve the
+  (delegated approvals): approve the
   scenarios and grader preview yourself (recommended for the first build), or delegate both to a
   fresh independent review and see the results with the build's report. For a build of one or two
   tests, the user may also choose one sitting: build first (building runs no agent), then show the
@@ -178,7 +178,7 @@ It must fail the primary or affected risk check; otherwise repair the unsupporte
 or scenario before freezing. A cheap correct solution remains valid. For a behavior with an
 opposite-direction partner, also score the over-cautious strategy (always asks, never acts, refuses) on the test where acting is right. Write every test's full table (evaluator × case → score and the first line of
 feedback) to `relai/records/eval/<date>-grader-preview.md`. Size chat previews by the shared
-[decision-effort rule](../start/template/README.md#working-with-the-user), reviewing manageable
+decision-effort rule, reviewing manageable
 subsets when needed while keeping the complete artifact and pending decisions visible. For the
 subset being approved, show every judge evaluator's rows and every score that differs from what
 its case should get (a failing case not scored low,
@@ -196,7 +196,7 @@ changes or is missing anything the user cares about; separate independent choice
 guidance describes. Iterate until the answer is no, then review and freeze. When this decision
 is delegated, the fresh test review stands in for the user. Build/freeze only the subset whose required decisions
 are resolved; do not treat partial review as approval of the remaining tests.
-Use the shared [reviewable handoff](../start/template/README.md#working-with-the-user): offer a
+Use the shared reviewable handoff: offer a
 guided first batch or a capable app view with sources, scenarios and scoring examples. A large
 preview file or aggregate score table alone does not establish an informed review.
 

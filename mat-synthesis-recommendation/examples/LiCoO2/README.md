@@ -68,5 +68,5 @@ Well-synthesized LiCoO2 typically shows:
 
 ## Related Skills
 
-- Calculate intercalation voltage: [mat-intercalation-voltage](../../mat-intercalation-voltage/SKILL.md)
-- Check phase stability: [mat-stability](../../mat-stability/SKILL.md)
+- Calculate intercalation voltage: [mat-intercalation-voltage](../../../mat-intercalation-voltage/SKILL.md)
+- Check phase stability: [mat-stability](../../../mat-stability/SKILL.md)

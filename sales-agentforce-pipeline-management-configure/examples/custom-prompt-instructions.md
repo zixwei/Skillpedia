@@ -313,5 +313,5 @@ This creates consistency between what stages mean and what the agent looks for.
 ## Further Reading
 
 - [Field Completion Prompt Templates](../references/field-completion-prompt-template.md) - For custom field prompts
-- [Stage Descriptions](../assets/stage-descriptions/) - MEDDIC, BANT, SPICED stage definitions
+- [Stage Descriptions](../references/opportunity-stages.md) - MEDDIC, BANT, SPICED stage definitions
 - [Salesforce Agentforce Documentation](https://help.salesforce.com/s/articleView?id=sf.agentforce.htm)

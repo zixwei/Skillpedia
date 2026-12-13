@@ -15,7 +15,7 @@ reviewed_through: <commit you explored>
 - [Product](product.md): who uses it, what it promises, and what it does not do.
 - [Architecture](architecture.md): parts, state ownership, key flows, and failure handling.
 - [Process](process.md): how to build, test, release, and deploy.
-- [Decisions](decisions/): cold history of choices, superseded rules, and rejected options (skip on routine tasks unless tracing reasons or conflicts).
+- Decisions: cold history of choices, superseded rules, and rejected options (skip on routine tasks unless tracing reasons or conflicts). <!-- Link to an existing decisions owner, or create one only when justified; otherwise remove this route. -->
 - [Gotchas](gotchas.md): traps and temporary workarounds that have already cost time.
 - [Glossary](glossary.md): project terms a newcomer would misread.
 

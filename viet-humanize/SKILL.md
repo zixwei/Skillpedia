@@ -73,6 +73,6 @@ Câu trả lời ngắn chỉ cần đọc rà. Không có công cụ thì đố
 
 Đưa đúng sản phẩm người dùng cần. Không mặc định kèm bảng dấu hiệu hoặc giải thích quy trình. Chỉ ghi chú thay đổi đáng kể, chỗ chưa chắc hoặc giới hạn kiểm tra khi cần. Nếu chỉ được nhờ kiểm tra, nhận xét chứ chưa sửa.
 
-Tra [ví dụ và ngoại lệ](references/patterns-full.md) khi cần cân nhắc cách sửa; tra [nguồn](references/sources.md) khi cần biết căn cứ. Không cần đọc tài liệu nghiên cứu để dùng skill.
+Tra ví dụ và ngoại lệ khi cần cân nhắc cách sửa; tra nguồn khi cần biết căn cứ. Không cần đọc tài liệu nghiên cứu để dùng skill.
 
 Skill không phụ thuộc một mô hình cụ thể, không chấm tác giả là người hay AI và không hứa vượt detector. Điểm quét thấp không chứng minh văn hay hoặc đúng. Khi bảo trì, đồng bộ các nguyên tắc này với `AGENTS.md` và README.

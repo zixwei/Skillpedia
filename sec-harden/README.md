@@ -22,7 +22,7 @@ Not covered: vulnerabilities in application or contract code (use `sec-audit`), 
 
 ## Sources
 CIS Benchmarks (AWS Foundations v3.0.0/v5.0.0, GCP Foundations v3.0.0/v4.0.0, Alibaba Cloud Foundation v2.0.0, Docker v1.6.0, Kubernetes v1.9.0, EKS v1.5.0, GKE v1.6.0); NIST SP 800-190, 800-53 Rev. 5, 800-57, 800-61r3, 800-92, 800-34; OWASP Cheat Sheets, MASVS, Top 10 CI/CD Security Risks; Kubernetes Pod Security Standards; SLSA; OpenSSF Scorecard; AWS/GCP Well-Architected security pillars and the providers' security documentation; Docker, Cargo and GitHub documentation; Security Alliance (SEAL) Frameworks, SEAL 911 and Safe Harbor; CCSS; Stellar developer documentation and SEPs; public incident post-mortems (Ronin, Harmony, Multichain, Nomad, Wintermute, Bybit, Radiant, Ledger Connect Kit, Curve/Balancer DNS, BadgerDAO and others).
-Items cite standards by name and number only; nothing is copied. Source accuracy notes are kept in [docs/sec-harden-coverage.md](../../../docs/sec-harden-coverage.md).
+Items cite standards by name and number only; nothing is copied. Source accuracy notes are kept in docs/sec-harden-coverage.md.
 
 ## Required tools
 None. Python 3 (standard library) renders the reports.

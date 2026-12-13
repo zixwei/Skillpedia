@@ -652,7 +652,7 @@ xcopy /Y /D "$(SolutionDir)SDK\$(PlatformTarget)\bin\*.*" "$(OutDir)"
 1. Verify JWT token is correctly generated with SDK Key and Secret
 2. Check token expiration time (iat and exp)
 3. Ensure meeting number in JWT matches meeting number in join request
-4. See [authorization.md](../../references/authorization.md) for JWT generation
+4. See authorization.md for JWT generation
 
 #### Error: Join returns SDKERR_INVALID_PARAMETER
 

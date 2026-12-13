@@ -37,7 +37,7 @@ this loop apply its own patch (the self-acquittal failure mode):
   layers.** What IS fully closed: the *accidental / in-flow* self-acquittal — this skill
   has no `Write`/`Edit` and no apply step, so an honest run cannot slip into editing the
   corpus. Defense-in-depth: install the
-  [`corpus_write_guard`](../../templates/claude-hooks/corpus_write_guard.json) PreToolUse
+  `corpus_write_guard` PreToolUse
   hook (like `meta_logging.json`), which DENIES the common Bash shell-writes (`>`, `tee`,
   `sed -i`, `cp`/`mv`, `touch`, `open(...,'w')`) to corpus paths. **This is a blacklist,
   NOT a complete sandbox** — a *deliberately* obscured Bash write (`git apply`, `patch`,

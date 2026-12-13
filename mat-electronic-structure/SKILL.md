@@ -31,7 +31,7 @@ To calculate the electronic band structure of a crystalline material, revealing 
 
 Start with a relaxed crystalline structure in CIF or POSCAR format. You can:
 
-- Search Materials Project using the [`base.search_materials_project_by_formula`](../../src/mcp_server/base_server.py) tool
+- Search Materials Project using the `base.search_materials_project_by_formula` tool
 - Use a structure from previous calculations
 - Create a structure manually using pymatgen or ASE
 

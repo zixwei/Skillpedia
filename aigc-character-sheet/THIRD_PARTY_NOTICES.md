@@ -17,7 +17,7 @@ references/character-structure.md、makeup-adaptation.md、design-contract.md �
 
 references/integrated-prompts.md 保留并改写原 examples/real-cases.md 的四份完整案例：唐风、窗边、校园露齿与校园自然状态。已删除所有手写作者署名要求，将闭眼/偏头部分调整为当前的正头直视，不复制第三方参考图片。原案例和改写版的验证状态分别说明，不冒充本轮已生成图像。
 
-参考图库的初轮视觉观察仍见 [references/source-analysis.md](references/source-analysis.md)，不声称获得图库原始 prompt。
+参考图库的初轮视觉观察仍见 references/source-analysis.md，不声称获得图库原始 prompt。
 
 
 ## 本项目后续固化内容

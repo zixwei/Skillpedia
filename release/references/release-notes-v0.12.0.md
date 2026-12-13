@@ -71,7 +71,7 @@ A separate PR changed both Mermaid and Graphviz diagrams to render by default in
 
 ### Markdown Image Rendering
 
-Markdown `![alt](path)` syntax was silently treated as plain text — the `!` character wasn't in the inline scanner, so images never rendered. They do now. Local image paths are proxied through the existing `/api/image` endpoint, and relative paths resolve correctly when annotating files outside the project root.
+Markdown `![alt]``(path)` syntax was silently treated as plain text — the `!` character wasn't in the inline scanner, so images never rendered. They do now. Local image paths are proxied through the existing `/api/image` endpoint, and relative paths resolve correctly when annotating files outside the project root.
 
 Clicking any rendered image opens a full-screen lightbox with the alt text as a caption. Press Escape or click the backdrop to dismiss.
 

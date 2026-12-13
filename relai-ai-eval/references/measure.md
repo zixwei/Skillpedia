@@ -19,7 +19,7 @@ Goal: a clear, honest picture of how the agent behaves on the selected tests.
 
 - Before dependent selection or instrumentation, reuse or establish the intended decision,
   case distribution and relevant outcome priorities under the shared
-  [purpose guidance](../../start/template/README.md#establish-the-purpose). Capture the metrics
+  purpose guidance. Capture the metrics
   that decision needs, with explicit boundaries and missing-data limits; reporting available
   scores alone does not establish that the intended question was answered.
 - Pick the smallest selection that answers the question, and enough attempts per test to tell a
@@ -31,7 +31,7 @@ Goal: a clear, honest picture of how the agent behaves on the selected tests.
   [harbor-notes](harbor-notes.md). Pass only required variables, and judge trials by their result
   files, never by exit status.
 - Use a representative prior trial, or a pilot when needed, to estimate batch duration and cost.
-  Apply the [shared resource policy](../../start/template/README.md#resources-and-expectations)
+  Apply the shared resource policy
   when feasibility, a binding limit or a proposed follow-up affects the decision.
 - Never change the agent or the tests while measuring. If a test looks broken, say so; fixing it
   is Build mode's job and follows the *Frozen tests* rule.
@@ -53,7 +53,7 @@ A simulation is a targeted measurement, not a default step after every change.
 - Reuse tests that already cover the behavior, preferring ones the change updated. Name the exact
   tests and attempts before running.
 - Before execution, check relevant validity conditions under the shared
-  [reproducible-task rule](../../start/template/README.md#fixed-rules), including restrictions
+  reproducible-task rule, including restrictions
   that could be crossed during a batch. Use existing integration guards and recorded conditions;
   do not infer validity from a frozen digest or successful grading. Report affected measurements
   separately as the integration's error or validity mechanism requires.

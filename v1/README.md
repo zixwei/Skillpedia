@@ -2,7 +2,7 @@
 
 # 10RemoteHub 1.0 源码导航
 
-1.0 是 Rust + Tauri 重写版，当前为 `1.0.0` 正式版。用户使用、安装、权限、隐私和已知限制统一看[根目录 README](../README.md)；安装包从 [GitHub Releases](https://github.com/yizhixiaoheigou/10RemoteHub/releases) 获取。
+1.0 是 Rust + Tauri 重写版，当前为 `1.0.0` 正式版。用户使用、安装、权限、隐私和已知限制统一看[根目录 README](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/README.md)；安装包从 [GitHub Releases](https://github.com/yizhixiaoheigou/10RemoteHub/releases) 获取。
 
 ## 源码目录
 
@@ -26,12 +26,12 @@
 
 ## 开发入口
 
-- 环境、测试、打包、第三方许可和贡献要求：[CONTRIBUTING.md](../CONTRIBUTING.md)。
+- 环境、测试、打包、第三方许可和贡献要求：[CONTRIBUTING.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/CONTRIBUTING.md)。
 - 四类遥控器、语音格式与各平台实测状态：[docs/REMOTE-TYPES.md](docs/REMOTE-TYPES.md)。
 - 与 0.3.1 的功能对照和尚未移植项：[docs/PARITY-0.3.1.md](docs/PARITY-0.3.1.md)。
 - 不再迁移的旧实现与文案约束：[docs/COPY-AND-ABLATION.md](docs/COPY-AND-ABLATION.md)。
 - AI 使用 CLI 和脱敏诊断的完整步骤：[SKILL.md](SKILL.md)。
-- 用户可见版本变化：[CHANGELOG.md](../CHANGELOG.md)。
+- 用户可见版本变化：[CHANGELOG.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/CHANGELOG.md)。
 
 常规验证是在 `v1/` 执行 `cargo test --workspace`，并在 `apps/desktop/` 执行 `pnpm test` 与 `pnpm build`。具体依赖安装和打包命令只在 `CONTRIBUTING.md` 维护。
 
@@ -39,4 +39,4 @@
 
 自动化默认使用临时配置和模拟设备，不接管 USB、不安装驱动、不改变真实音频路由，也不向前台发送按键。离屏或模拟通过不等于实机通过；硬件结论必须写进 `docs/REMOTE-TYPES.md`，功能缺口写进 `docs/PARITY-0.3.1.md`。
 
-需要安装或排障时回到[根目录 README](../README.md)。不要把 0.3.x 的 `desktop/` 文档当作 v1 的操作步骤。
+需要安装或排障时回到[根目录 README](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/README.md)。不要把 0.3.x 的 `desktop/` 文档当作 v1 的操作步骤。

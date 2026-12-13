@@ -396,7 +396,7 @@ Extract Action Items → Generate Summary
 - **[references/linux-reference.md](references/linux-reference.md)** - Dependencies, CMake, Docker, troubleshooting
 
 ### Authentication
-- **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
+- **../references/authorization.md** - SDK JWT generation
 - **../references/bot-authentication.md** - Bot token types (ZAK, OBF, JWT)
 
 ### Advanced Features
