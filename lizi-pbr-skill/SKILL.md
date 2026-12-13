@@ -49,11 +49,11 @@ from pbr_core import auto_fix_uv_real_world_scale, apply_lookdev_shading_hygiene
 
 ## 渐进式参考库（按需加载，勿全量预读）
 
-- **Cycles 5.2.1 API、3-Tier UV 矩阵、Socket `identifier`、着色卫生与 10+6 避坑红线**：[01_cycles_52_api_and_pitfalls.md](./references/01_cycles_52_api_and_pitfalls.md)
-- **混合资产实扫协议、双轨联网物理/艺术家配方调研、6 波段 Cauchy 色散与微尺度库**：[02_physical_optical_database.md](./references/02_physical_optical_database.md)
-- **Cycles 5.2.1 商业着色模式、遮罩布尔代数与 16 大节点拓扑字典**：[03_cycles_shader_patterns_and_mask_algebra.md](./references/03_cycles_shader_patterns_and_mask_algebra.md)
-- **12 大商业级材质家族配方卡、12 项反 CG 鉴证红线、8 类多缺陷栈与 0–3 档旧化**：[04_commercial_material_recipes.md](./references/04_commercial_material_recipes.md)
-- **真实世界材质摩擦学与空间磨损热点图谱（Phase 1.5 必读！）**：[05_wear_tribology_and_spatial_zones.md](./references/05_wear_tribology_and_spatial_zones.md)
+- **Cycles 5.2.1 API、3-Tier UV 矩阵、Socket `identifier`、着色卫生与 10+6 避坑红线**：01_cycles_52_api_and_pitfalls.md
+- **混合资产实扫协议、双轨联网物理/艺术家配方调研、6 波段 Cauchy 色散与微尺度库**：02_physical_optical_database.md
+- **Cycles 5.2.1 商业着色模式、遮罩布尔代数与 16 大节点拓扑字典**：03_cycles_shader_patterns_and_mask_algebra.md
+- **12 大商业级材质家族配方卡、12 项反 CG 鉴证红线、8 类多缺陷栈与 0–3 档旧化**：04_commercial_material_recipes.md
+- **真实世界材质摩擦学与空间磨损热点图谱（Phase 1.5 必读！）**：05_wear_tribology_and_spatial_zones.md
 - **端到端 `material_spec.json` 范例**：[spec_automotive_obsidian.json](./examples/spec_automotive_obsidian.json)、[spec_horology_titanium_watch.json](./examples/spec_horology_titanium_watch.json)、[spec_cosmetic_glass_bottle.json](./examples/spec_cosmetic_glass_bottle.json)
 
 ---
@@ -107,8 +107,8 @@ from pbr_core import auto_fix_uv_real_world_scale, apply_lookdev_shading_hygiene
 
 1. **仓库离线内置核心（`~73 MB`，`assets/manifest.json` v1.1.0，100% 离线可用）**：
    - **4 套真实 Poly Haven CC0 棚拍 HDRI（`assets/hdri/`）**：`neutral_softbox`（`studio_small_09`, EXR 18 EVs, 默认灰阶）、`high_contrast_strip`（`monochrome_studio_04`, HDR, 默认 `hdri_contrast=1.25`）、`soft_wrap`（`studio_small_08`, EXR 17 EVs）、`commercial_beauty`（`wooden_studio_19`, HDR D65, 彩色）。
-   - **25 张无缝 2K CC0 通用微缺陷与微结构贴图（`assets/textures/imperfections/`）**：全部 `Non-Color`、纯 `0.0` 黑底零灰雾，三层优先级解析：**① 用户覆写 `assets/textures/custom/<slot_name>.*`**（见 [assets/textures/custom/README.md](./assets/textures/custom/README.md)）→ **② 内置 25-Map CC0 库** → **③ Cycles 5.2.1 100% 程序化兜底**。其中 `edge_wear_grunge` / `impact_chips_dents` / `chip_breakup` 强制走连续 3D `OBJECT_BOX`！
-2. **运行时按需 Poly Haven CC0 实扫 PBR 缓存（`assets/textures/cache/`，已 `.gitignore`，仅跟踪 [assets/textures/cache/README.md](./assets/textures/cache/README.md)）**：
+   - **25 张无缝 2K CC0 通用微缺陷与微结构贴图（`assets/textures/imperfections/`）**：全部 `Non-Color`、纯 `0.0` 黑底零灰雾，三层优先级解析：**① 用户覆写 `assets/textures/custom/<slot_name>.*`**（见 assets/textures/custom/README.md）→ **② 内置 25-Map CC0 库** → **③ Cycles 5.2.1 100% 程序化兜底**。其中 `edge_wear_grunge` / `impact_chips_dents` / `chip_breakup` 强制走连续 3D `OBJECT_BOX`！
+2. **运行时按需 Poly Haven CC0 实扫 PBR 缓存（`assets/textures/cache/`，已 `.gitignore`，仅跟踪 assets/textures/cache/README.md）**：
    - 遇到真实有机/实扫基材（胡桃木/橡木/玫瑰木实木、胶合板、比利时亚麻、声学织物、丝绒、头层真皮、粗陶/石膏、石材、混凝土）时，Phase 2 通过 [fetch_cc0_assets.py](./scripts/fetch_cc0_assets.py) 自动按需下载完整 1K/2K/4K CC0 PBR 贴图集（`Diffuse` `sRGB`、`nor_gl` OpenGL `+Y` `Non-Color`、`Rough` `Non-Color`、`Displacement` `Non-Color` + 含真实米制 `tile_size_m` 的 `meta.json`），重复调用秒级零网络命中缓存。
    - **Builder 集成**：`pbr_core.resolve_polyhaven_pbr_set(...)` 响应 `material_spec.json` 中的 `"polyhaven_texture_id"` / `"polyhaven_search"` / `"polyhaven_res"` / `"tile_size_m"`，并在指定 `base_color_linear`/`base_color_srgb` 时自动执行无损乘色改色（`HueSaturation` + `Mix(RGBA, MULTIPLY)`）。
    - **反假程序化硬红线**：**凡 Poly Haven 实扫贴图可用时，严禁用裸 `ShaderNodeTexWave` 斑马条纹冒充真实硬木/胶合板，或用平滑噪声冒充编织织物！**
@@ -147,13 +147,13 @@ Phase 0 (场景体检 + 3D 邻接遥测 + 3-Tier UV 诊断 + 着色卫生)
 
 ### Phase 1 & 1.5：零件分型 BOM + 空间磨损区自主分析（MANDATORY）
 1. **结构分块 BOM**：按真实工程材质分槽（支持 **`target_assignments: [{"object": "...", "slot": 0}]`**），依据**简单提示词自动驾驶决策矩阵**自动确定 `wear_tier`、`studio_rig`、材质家族、变体、`scratch_profile` 与 Poly Haven 实扫贴图集。
-2. **Phase 1.5 空间磨损区分析（先读 [05_wear_tribology_and_spatial_zones.md](./references/05_wear_tribology_and_spatial_zones.md)！）**：
+2. **Phase 1.5 空间磨损区分析（先读 05_wear_tribology_and_spatial_zones.md！）**：
    - **严禁全模型均匀撒划痕/噪点！** 结合 `bbox_min/max/center` 与 `adjacent_parts` 为 `wear_tier >= 1` 零件规划 **`wear_zones`**，并明确保留 `>=80%`（T1）/ `55–75%`（T2）/ `30–50%`（T3）结构遮蔽纯净区：
      - **7 大 `zone_type`**：`proximity_part`、`hotspot_sphere`、`convex_edge`、`concave_crevice`、`height_gradient`、`height_band`、`gravity_up`。
      - **6 大摩擦学 `effect`**：`burnish_shine`、`plastic_scuff_whiten`（暗 ABS 与 T0–T2 强制 `0.0` 粉笔发白，纯靠掠射降糙 `-0.10..-0.16` + `8–20 µm` 内凹细沟）、`edge_chip_metal`（v1.3 自动经 `Raw Convex Edge` 凸边门控 + 3D 连续打散 + `0.485..0.515` 极窄薄唇）、`linear_scratches`（**织物禁用！**）、`crevice_dust_grime`（零镜面 `Diffuse BSDF`）、`fabric_nap_pilling`（**零硬划痕！**）。
 
 ### Phase 2：未知材质双轨联网调研 + 实扫 PBR 按需拉取（HARD REQUIREMENT）
-1. **双轨联网调研**（凡遇预置未严格覆盖材质必须运行 `search_web` 并落盘 `research_sources`，详见 [02_physical_optical_database.md](./references/02_physical_optical_database.md)）：
+1. **双轨联网调研**（凡遇预置未严格覆盖材质必须运行 `search_web` 并落盘 `research_sources`，详见 02_physical_optical_database.md）：
    - **物理光学轨**：`refractiveindex.info` $(n,k)$ / $n_d,V_d$ → `physicallybased.info` → ISO $R_a\to r$ / 真实纱径与微孔 mm 尺度 / 官网实拍；
    - **3D 艺术家配方轨**：同步核查 Blender Cycles / 物理写实渲染社区的商业着色技巧。
 2. **有机/自然基材实扫拉取**：凡涉及真实实木、胶合板面板、亚麻/织物/声学布、丝绒、真皮、石材、粗陶/灰泥，直接调用 `fetch_cc0_assets.py --search` / `--auto-fetch`（或在 `material_spec.json` 中写 `"polyhaven_texture_id"` / `"polyhaven_search"`），落盘 `specs/material_bom.json` 与 `specs/material_spec.json`（常规电介质线性 Albedo 严格约束 `[0.020, 0.85]`；特例：`crinkle_enamel` 放行 `0.014`，`optical_black_baffle` 放行 `0.008`）。
@@ -178,7 +178,7 @@ Phase 0 (场景体检 + 3D 邻接遥测 + 3-Tier UV 诊断 + 着色卫生)
 3. **参数化构建**（[pbr_builders.py](./scripts/pbr_builders.py)）：
    - **MCP**：`build_materials_from_json("specs/material_spec.json", wear_tier_override=None, custom_texture_dir=None)`
    - **CLI**：`blender --background <scene.blend> --python scripts/pbr_builders.py -- --spec specs/material_spec.json --wear-tier 2`
-   - **12 大材质家族 Slug**（完整升级变体见 [04_commercial_material_recipes.md](./references/04_commercial_material_recipes.md)）：`precision_metal` | `automotive_paint` | `electronics_backplate` | `optical_glass_liquid` | `diamond_gemstone` | `subsurface_organic` | `rubber_road_water` | `leather_fabric` | `packaging_decal` | `screen_emissive_powder` | `architecture_mineral_wood` | `stylized_commercial_pbr`。
+   - **12 大材质家族 Slug**（完整升级变体见 04_commercial_material_recipes.md）：`precision_metal` | `automotive_paint` | `electronics_backplate` | `optical_glass_liquid` | `diamond_gemstone` | `subsurface_organic` | `rubber_road_water` | `leather_fabric` | `packaging_decal` | `screen_emissive_powder` | `architecture_mineral_wood` | `stylized_commercial_pbr`。
 
 ### Phase 5：自动化反 CG Lint + `Solo` 双遮罩 + `QA 6A` 盲测 → `V3` 锁定与 `SUB 3C` 交接
 调用 [pbr_lint_and_solo.py](./scripts/pbr_lint_and_solo.py)（GPU 渲染走 PID 可重入 `GpuCyclesMutex`）：
@@ -191,7 +191,7 @@ Phase 0 (场景体检 + 3D 邻接遥测 + 3-Tier UV 诊断 + 着色卫生)
 
 ## 12 项反 CG 鉴证红线速查表（12-Point Anti-CG Forensic Guardrails，Skill `v1.3`）
 
-> 面向商业微距质检提炼的 12 条通用工程铁律（详细节点实现见 [04_commercial_material_recipes.md](./references/04_commercial_material_recipes.md)）：
+> 面向商业微距质检提炼的 12 条通用工程铁律（详细节点实现见 04_commercial_material_recipes.md）：
 
 | # | 对应缺陷与题材 | Skill `v1.3` 强制工程规范 | 自动哨兵 / 触发参数 |
 |---:|---|---|---|
@@ -269,4 +269,4 @@ Phase 0 (场景体检 + 3D 邻接遥测 + 3-Tier UV 诊断 + 着色卫生)
   ]
 }
 ```
-完整字段参见 [examples/](./examples/) 三份标杆样例与 [pbr_builders.py](./scripts/pbr_builders.py)。
+完整字段参见 examples/ 三份标杆样例与 [pbr_builders.py](./scripts/pbr_builders.py)。
