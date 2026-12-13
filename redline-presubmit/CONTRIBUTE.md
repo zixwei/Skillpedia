@@ -47,7 +47,7 @@ You need two builds of d8:
 | a fuzzing d8 at your revision (`$REDLINE_D8`) | everyday checks, the shell, sessions |
 | a fuzzing d8 with known bugs (`$D8_BUGS`) | the overfitting audit (section 3.7) |
 
-To make a d8 with known bugs, follow the [redline-bug-reinjection](skills/redline-bug-reinjection/SKILL.md) skill. It reverts fixes on a recent revision, because an older revision does not have `v8_redline`.
+To make a d8 with known bugs, follow the redline-bug-reinjection skill. It reverts fixes on a recent revision, because an older revision does not have `v8_redline`.
 
 `experimental/redline/BUILD.gn` compiles Redline with `-Werror` and strict warnings, for example `-Wconversion`, `-Wshadow` and `-Wold-style-cast`.
 The build fails on every warning. Format and lint your files with these commands:
@@ -1018,15 +1018,15 @@ Compare each one with origin/main too:
 | Coverage | Redline and Fuzzilli on the same d8 with the same flags, without seeds | Redline reaches more coverage. |
 
 These comparisons take many hours, and small differences in the setup change the result.
-The [redline-ab-testing](skills/redline-ab-testing/SKILL.md) skill gives the setups, the scripts and the rules.
-The [redline-bug-reinjection](skills/redline-bug-reinjection/SKILL.md) skill shows how to make a d8 with one known bug.
+The redline-ab-testing skill gives the setups, the scripts and the rules.
+The redline-bug-reinjection skill shows how to make a d8 with one known bug.
 Keep the results in your own notes, not in the repository.
 
 ---
 
 ## 11. Checklist for a CL
 
-The [redline-presubmit](skills/redline-presubmit/SKILL.md) skill turns this
+The [redline-presubmit](SKILL.md) skill turns this
 checklist into commands and a report.
 
 - [ ] `autoninja -C out/redline redline` builds without a warning.
