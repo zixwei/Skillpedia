@@ -23,7 +23,7 @@ venv/run cpu python ../../scripts/run_gcmc_sweep.py \
 
 ### Composition vs Chemical Potential
 
-![GCMC Sweep Analysis](gcmc_sweep_analysis.png)
+GCMC Sweep Analysis
 
 **Key transition points at T=300K:**
 - μ = 2.0 eV → 10% Ag

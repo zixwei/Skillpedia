@@ -22,7 +22,7 @@ We successfully executed a full NVT -> NVE coexistence sequence using `MACE-OMAT
 
 Following 100 ps of NVE evaluation, the temperature cleanly isolated at **~910.85 K**. The MLIP successfully predicted the experimental melting point within 15% error, indicating powerful qualitative accuracy without explicit parameterization for high temperatures.
 
-![Temperature Eq Profile](temperature_profile.png)
+Temperature Eq Profile
 
 #### Visualizing Coexistence
 
@@ -36,4 +36,4 @@ These are visual snapshots of the sequence progression showing the solid structu
 
 | 1. Interface | 2. Post-NVT Equil (1074K) | 3. Post-NVE Coexistence (910K) |
 |---|---|---|
-| ![Initial](interface_structure.png) | ![NVT](nvt_structure.png) | ![NVE](coexistence_structure.png) |
+| Initial | NVT | NVE |

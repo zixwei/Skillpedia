@@ -24,7 +24,7 @@ venv/run cpu python ../../scripts/run_gcmc_sweep.py \
 
 ### Composition vs Chemical Potential and Phase Diagram
 
-<img src="mu_vs_composition.png" alt="GCMC Sweep Analysis" width="50%"/> <img src="phase_diagram.png" alt="Phase Diagram" width="44%"/>
+GCMC Sweep Analysis Phase Diagram
 
 **Key transition points at T=300K:**
 - There is a clear discontinuity in composition between 0.55 and 1.0, indicating a miscibility gap. Note that for `phase_diagram.png`, you can sample at more temperatures to get the complete miscibility gap.

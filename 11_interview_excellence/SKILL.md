@@ -96,4 +96,4 @@ DESIGN ──▶ GUIDE ──▶ SAMPLING ──▶ CONDUCTING ──▶ ANALYSI
 
 *All module sources verified December 2026 against live URLs and doi.org; see
 each module's Verified sources section. The verification trail is in
-[research_paper_writing/09_SOURCE_VERIFICATION/](../../research_paper_writing/09_SOURCE_VERIFICATION/).*
+research_paper_writing/09_SOURCE_VERIFICATION/.*

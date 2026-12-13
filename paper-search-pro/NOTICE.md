@@ -37,7 +37,7 @@ FutureHouse's paper-qa project.
 | **Repository** | <https://github.com/Future-House/paper-qa> |
 | **License** | Apache License 2.0 |
 | **License copy** | [`scripts/vendored/LICENSE-paperqa.txt`](scripts/vendored/LICENSE-paperqa.txt) |
-| **Modifications log** | [`scripts/vendored/README-vendored.md`](scripts/vendored/README-vendored.md) |
+| **Modifications log** | `scripts/vendored/README-vendored.md` |
 | **Reviewed at** | main branch as of 2026-05-19 |
 
 The combined work is licensed under the Apache License 2.0. The vendored
