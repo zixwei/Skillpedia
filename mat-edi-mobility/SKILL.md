@@ -101,7 +101,7 @@ S UPFs are used as `Mo.upf` and `S.upf`. QE 7.5 must be built with Wannier90.
 > **QE 7.5 + EDI v2.0** (repo `main` @ `41fed72`) with **PseudoDojo NC-SR v0.5 PBE stringent**
 > pseudopotentials. The `venv/run cpu` commands apply only to the Python
 > parser scripts. Reference input decks for every step are in
-> [`resources/inputs/`](resources/inputs/). Replace `<ranks>` with your MPI rank
+> `resources/inputs/`. Replace `<ranks>` with your MPI rank
 > count; `mpirun -np` and `srun -n` are interchangeable. Set `pseudo_dir` in each
 > deck to your UPF directory (the decks use `./pseudo/`).
 
