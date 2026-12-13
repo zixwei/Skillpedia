@@ -19,7 +19,7 @@
 - Figures saved as PDF / PNG.
 - Cleaned data saved as Parquet (preserves dtypes) when applicable.
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md).
+**Introduced in:** v0.1.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -35,11 +35,11 @@ It is not a substitute for an applied statistician on edge cases (non-standard h
 
 **Output:** `analysis_study2.md` covering data inspection (missingness, dtypes, head sample shown to user), EDA, baseline OLS (which the user had), the appropriate mixed-effects model (`lme4::lmer` or `statsmodels.MixedLM`) with `(1 | school/classroom)` random intercepts, diagnostics (residual checks, ICC, model comparison via likelihood-ratio), effect sizes with 95% CIs, sensitivity analyses (with/without outliers, alternative random-effect specification, robust SEs), and an honest discussion of what changes from the user's original OLS-only result.
 
-See [`examples/data-analysis/`](../../examples/data-analysis/) for a worked sample.
+See [`examples/`](examples/) for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`methodology-advisor`** — The Analysis Plan section of a methodology document is direct input here. The Creative AI / ML / Big Data section often suggests modeling extensions data-analysis can execute.
 - **`data-cruncher` subagent** — For heavy computation (many model variants, sensitivity grids, simulation-based power, cross-validation), data-analysis spawns the data-cruncher subagent to work in isolation.

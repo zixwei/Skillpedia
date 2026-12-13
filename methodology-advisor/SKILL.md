@@ -291,7 +291,7 @@ If the user has already committed to a design that doesn't fit their question, s
 
 ## Handoffs
 
-Part of the research-co-pilot skill network. See [`docs/skill-network.md`](../../docs/skill-network.md) for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
+Part of the research-co-pilot skill network. See [`docs/skill-network.md`](docs/skill-network.md) for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
 
 **Lifecycle position:** Design — after the literature review, before ethics review and data collection.
 
@@ -311,7 +311,7 @@ Part of the research-co-pilot skill network. See [`docs/skill-network.md`](../..
 - **Claude Code:** on completion, offer to invoke `Skill(ethics-committee)` for a pre-IRB audit (ask first). Offer `Skill(survey-design)` if an instrument is needed.
 - **claude.ai:** advise "run /ethics next for a pre-submission audit" rather than auto-chaining.
 
-**Vault** (see [`docs/research-vault.md`](../../docs/research-vault.md)):
+**Vault** (see [`docs/research-vault.md`](docs/research-vault.md)):
 - *Read at intake:* the gap from `bibliography.md` / lit-review; existing `facts` and `glossary.md`.
 - *Write at output:* deposit the project's anchor **facts** — `sample_size` (recruited, with justification), `preregistration` link, `time_range`, target paradigm — each with provenance; append design decisions (e.g., "DiD over cross-sectional, because…") to `decisions.md`; add operationalizations to `glossary.md`.
 - *Flag-on-write:* if you'd set a fact that already exists with a different value, surface it rather than overwrite.
