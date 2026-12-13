@@ -126,7 +126,7 @@ venv/run mlip python skills/ml-committee-uncertainty/scripts/run_committee_infer
 
 ## Results
 
-Full numerical output: [`uncertainty_summary.json`](uncertainty_summary.json)
+Full numerical output: `uncertainty_summary.json`
 
 ### Committee training performance
 

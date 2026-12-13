@@ -49,7 +49,7 @@ compatibility: >-
 
 ### Stage 3：素材生成与平台资产准备
 1. 生成 **16:9 横版主视觉图**（无文字、无水印、画面中心留白克制，适配竖屏羽化拼接）与 **1:1 方形图标**（高对比度单主体，无多余小字）。
-2. 使用 Node DSP + `ffmpeg` 离线物理声学合成 **4~6 组逼真短交互音效 MP3**（2~17 KB，如选子、落子、吃子、错按、将军、胜利），参考 references/sfx-synthesis-guide.md 与 [scripts/synth_sfx_demo.mjs](scripts/synth_sfx_demo.mjs)。
+2. 使用 Node DSP + `ffmpeg` 离线物理声学合成 **4~6 组逼真短交互音效 MP3**（2~17 KB，如选子、落子、吃子、错按、将军、胜利），参考 references/sfx-synthesis-guide.md 与 scripts/synth_sfx_demo.mjs。
 3. 将 `16:9 主图`、`1:1 图标` 与 `sfx/*.mp3` 放入 `upload-assets/` 并 `push`，通过一次平台 `reply` 并行完成：
    - 查询实际 `DATABASE_TYPE` 并开通 MySQL（`rds_mysql`）；
    - 按 9:16 背景图流程提取 `PrimaryColor` → 拼接 1440×2560 竖屏背景 → 上传获取 `CardBackgroundUrl`；
@@ -98,5 +98,5 @@ compatibility: >-
 - references/sfx-synthesis-guide.md — 物理声学合成逼真短音效与预缓存播放方案
 - references/publish-and-troubleshooting.md — CLI 常用命令、配额管理与高频报错排障清单
 - references/multi-agent-orchestration.md — 多 Agent（如 DeepSeek Harness）并发批量生产编排、`feed-card.json` / `basic-info.json` 标准模板与 v1.1 防踩坑铁律
-- [scripts/audit-card.mjs](scripts/audit-card.mjs) — 15 项红线一键自动化总控审计脚本（支持单卡与批量目录）
-- [scripts/synth_sfx_demo.mjs](scripts/synth_sfx_demo.mjs) — 可直接运行的实木/机械/古琴短音效合成脚本
+- scripts/audit-card.mjs — 15 项红线一键自动化总控审计脚本（支持单卡与批量目录）
+- scripts/synth_sfx_demo.mjs — 可直接运行的实木/机械/古琴短音效合成脚本

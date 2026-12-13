@@ -13,7 +13,7 @@ Vérifie l'accès aux commandes ainsi qu'aux fichiers à lire et écrire. Si une
 
 Avant la première commande, lance `remporte --version` : il faut Remporte CLI 1.1.1 ou plus récent. S'il manque, propose la mise en route de Remporte et attends la fin de l'installation. S'il est plus ancien, propose `uv tool install --upgrade remporte`, attends l'accord de l'utilisateur, puis reprends.
 
-Applique la procédure commune de [relecture du mémoire](../../references/relecture-ao.md) pour le mémoire terminé. Pour une étape (analyse, plan, pièces, mémoire) avant que la suivante ne parte, applique la procédure de [relecture d'une étape](../../references/relecture-etape.md). Pour le dossier entier, une fois les pièces produites et avant l'export, applique la procédure de [contrôle de cohérence](../../references/coherence-dossier.md).
+Applique la procédure commune de relecture du mémoire pour le mémoire terminé. Pour une étape (analyse, plan, pièces, mémoire) avant que la suivante ne parte, applique la procédure de relecture d'une étape. Pour le dossier entier, une fois les pièces produites et avant l'export, applique la procédure de contrôle de cohérence.
 
 Confie la relecture du mémoire et des étapes à l'agent spécialisé `relecteur`, et le contrôle de cohérence à l'agent spécialisé `controleur-coherence`. S'ils sont indisponibles, transmets la procédure et le dossier à un sous-agent générique si l'environnement en propose un. Sinon, relis toi-même, et dis à l'utilisateur que la relecture se fait dans la même conversation que la rédaction.
 
