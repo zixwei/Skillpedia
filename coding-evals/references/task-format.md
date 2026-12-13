@@ -1,7 +1,7 @@
 # The agent-neutral task format
 
 Write each task from the contract in `relai/docs/files.md` (*An agent-neutral coding task*). The
-plugin ships only the [verifier](../verifier/): `coding_checks.py` and `test.sh`, copied into each
+plugin ships only the verifier: `coding_checks.py` and `test.sh`, copied into each
 task's `tests/`, used as they are unless adapted under [checks](checks.md) (*Adapting the
 verifier*).
 Record each verifier copy's source and adaptations using the
@@ -124,7 +124,7 @@ legitimate solution passes. Before freezing, collect evidence for all three:
   randomness and initialization state in fixtures. Where ordering matters, ensure timestamps and
   insertion order express the intended scenario; do not impose an order the request leaves open.
   For dependencies that can change task validity between runs, apply
-  [validity across runs](../../eval/references/test-design.md#validity-across-runs).
+  [validity across runs](../../relai-ai-eval/references/test-design.md#validity-across-runs).
   Preview process judges on synthetic run records that satisfy and violate each applicable rule,
   keeping the final output identical where possible. For a required lint run after edits, include
   a successful run, a skipped run and a run followed by another relevant edit. Also check a
@@ -200,7 +200,7 @@ the image, so restricting rarely breaks a task; the agent-environment
 [validation](#validation), run with the task's network setting, shows it. `check_task.py` flags
 only `public = true` with an open network; a fix in a published release is yours to spot. To restrict, set `[agent] network_mode = "no-network"`, or
 `"allowlist"` with `allowed_hosts` for a dependency mirror; Harbor lets an installed agent reach
-its model host (the [Harbor notes](../../eval/references/harbor-notes.md)). Server-side web tools
+its model host (the [Harbor notes](../../relai-ai-eval/references/harbor-notes.md)). Server-side web tools
 run at the model provider, past any network limit; restricting the network also switches them off
 (the Harbor notes). On an open network every compared agent uses the same web-tool setting. On an open network, still read the trajectories of surprising
 passes for a fetched fix.
