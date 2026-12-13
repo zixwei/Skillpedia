@@ -1,0 +1,382 @@
+{
+ "id": "unha-de-atelie",
+ "titulo": "Unha de Ateliê",
+ "sobretitulo": "Mapa do funil · v3",
+ "subtitulo": "Oferta direta + order bump + 3 upsells, cada um com seu downsell. Checkout Naut (Pix e cartão).",
+ "cor": "#FF9EC4",
+ "cor_escura": "#A3164F",
+ "largura": 2900,
+ "altura": 1120,
+ "kpis": [
+  [
+   "Entrada",
+   "R$ 14,90 / 29,90"
+  ],
+  [
+   "Valor médio (estimativa)",
+   "≈ R$ 49"
+  ],
+  [
+   "CPA de equilíbrio",
+   "≈ R$ 48"
+  ]
+ ],
+ "rodape": "Taxas de aceite e valores são suposições de mercado, não promessa. Trocar pelos números reais na 1ª semana.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio Meta",
+   "desc": "3 ângulos: economia, os 3 erros, a unha camada por camada"
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Reels e Stories",
+   "desc": "processo real, sem depoimento"
+  },
+  {
+   "id": "lp",
+   "t": "p",
+   "x": 420,
+   "y": 520,
+   "k": "lp",
+   "cta": "QUERO APRENDER",
+   "rosa": 1,
+   "nome": "Página de vendas",
+   "preco": [
+    "R$ 14,90",
+    "r:R$ 29,90"
+   ],
+   "desc": "“Unha de salão, feita pelas suas mãos.” Meta: 5 a 15% clicam"
+  },
+  {
+   "id": "clique",
+   "t": "a",
+   "x": 630,
+   "y": 520,
+   "c": "#8B5CF6",
+   "ic": "seta",
+   "nome": "Clicou no plano"
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 830,
+   "y": 520,
+   "k": "ck",
+   "cta": "PAGAR AGORA",
+   "tag": "+ bump R$ 9,90",
+   "nome": "Checkout Naut",
+   "desc": "Pix ou cartão · Caderno de Decorações: 30 decorações passo a passo"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 1050,
+   "y": 520,
+   "c": "#20B26B",
+   "ic": "din",
+   "nome": "Compra aprovada"
+  },
+  {
+   "id": "up1",
+   "t": "p",
+   "x": 1370,
+   "y": 440,
+   "k": "up",
+   "cta": "SIM, QUERO",
+   "rosa": 1,
+   "num": "Upsell 1",
+   "nome": "Ateliê Lucrativo",
+   "preco": [
+    "R$ 47"
+   ],
+   "desc": "monte o espaço, cobre certo e faça a cliente voltar"
+  },
+  {
+   "id": "down1",
+   "t": "p",
+   "x": 1370,
+   "y": 800,
+   "k": "down",
+   "cta": "QUERO O ESSENCIAL",
+   "num": "Downsell 1",
+   "nome": "Lucrativo Essencial",
+   "preco": [
+    "R$ 19,90"
+   ],
+   "desc": "só a calculadora de preço, roteiros de WhatsApp e agenda"
+  },
+  {
+   "id": "up2",
+   "t": "p",
+   "x": 1670,
+   "y": 440,
+   "k": "up",
+   "cta": "SIM, QUERO",
+   "rosa": 1,
+   "num": "Upsell 2",
+   "nome": "Fotos que Vendem",
+   "preco": [
+    "R$ 37"
+   ],
+   "desc": "fotografe as unhas no celular e monte um Instagram que atrai clientes"
+  },
+  {
+   "id": "down2",
+   "t": "p",
+   "x": 1670,
+   "y": 800,
+   "k": "down",
+   "cta": "QUERO OS MODELOS",
+   "num": "Downsell 2",
+   "nome": "Pacote de Modelos",
+   "preco": [
+    "R$ 17"
+   ],
+   "desc": "só os 30 modelos de post e stories prontos para editar"
+  },
+  {
+   "id": "up3",
+   "t": "p",
+   "x": 1970,
+   "y": 440,
+   "k": "up",
+   "cta": "SIM, QUERO",
+   "rosa": 1,
+   "num": "Upsell 3",
+   "nome": "Fibra e Acrygel",
+   "preco": [
+    "R$ 67"
+   ],
+   "desc": "as duas técnicas que mais pedem no salão, do zero"
+  },
+  {
+   "id": "down3",
+   "t": "p",
+   "x": 1970,
+   "y": 800,
+   "k": "down",
+   "cta": "QUERO SÓ A FIBRA",
+   "num": "Downsell 3",
+   "nome": "Só Fibra de Vidro",
+   "preco": [
+    "R$ 27"
+   ],
+   "desc": "a técnica de fibra sozinha, mesmo passo a passo"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 2290,
+   "y": 520,
+   "k": "obg",
+   "cta": "ACESSAR AULA 1",
+   "rosa": 1,
+   "nome": "Obrigado + acesso",
+   "desc": "resumo do que comprou, e-mail de acesso, WhatsApp de suporte"
+  },
+  {
+   "id": "mem",
+   "t": "p",
+   "x": 2570,
+   "y": 330,
+   "k": "mem",
+   "cta": "ÁREA DE MEMBROS",
+   "nome": "Área de membros Naut",
+   "desc": "Método 3 Camadas + tudo o que comprou no funil"
+  },
+  {
+   "id": "email",
+   "t": "c",
+   "x": 2570,
+   "y": 700,
+   "ic": "mail",
+   "nome": "E-mails pós-compra",
+   "desc": "D+0 · D+2 kit · D+5 foto · D+10 upsell que recusou · D+14 depoimento"
+  },
+  {
+   "id": "clube",
+   "t": "c",
+   "x": 2780,
+   "y": 900,
+   "ic": "clube",
+   "nome": "Clube do Ateliê",
+   "preco": [
+    "r:R$ 27/mês"
+   ],
+   "desc": "futuro · lista de espera"
+  },
+  {
+   "id": "retarg",
+   "t": "c",
+   "x": 630,
+   "y": 880,
+   "ic": "ret",
+   "nome": "Retargeting 7 dias",
+   "desc": "não tenho jeito · não sei o que comprar · garantia de 15 dias"
+  },
+  {
+   "id": "recup",
+   "t": "c",
+   "x": 1050,
+   "y": 880,
+   "ic": "wa",
+   "nome": "Recuperação de Pix",
+   "desc": "WhatsApp e SMS da Naut: 15 min, 2 h e 24 h"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "lp"
+  ],
+  [
+   "ig",
+   "lp"
+  ],
+  [
+   "lp",
+   "clique"
+  ],
+  [
+   "clique",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "pagou",
+   "v"
+  ],
+  [
+   "compra",
+   "up1"
+  ],
+  [
+   "up1",
+   "up2",
+   "+ R$ 47",
+   "v"
+  ],
+  [
+   "up1",
+   "down1",
+   "",
+   "n"
+  ],
+  [
+   "down1",
+   "up2",
+   "+ R$ 19,90",
+   "v",
+   -12
+  ],
+  [
+   "down1",
+   "up2",
+   "",
+   "n",
+   12
+  ],
+  [
+   "up2",
+   "up3",
+   "+ R$ 37",
+   "v"
+  ],
+  [
+   "up2",
+   "down2",
+   "",
+   "n"
+  ],
+  [
+   "down2",
+   "up3",
+   "+ R$ 17",
+   "v",
+   -12
+  ],
+  [
+   "down2",
+   "up3",
+   "",
+   "n",
+   12
+  ],
+  [
+   "up3",
+   "obg",
+   "+ R$ 67",
+   "v"
+  ],
+  [
+   "up3",
+   "down3",
+   "",
+   "n"
+  ],
+  [
+   "down3",
+   "obg",
+   "+ R$ 27",
+   "v",
+   -12
+  ],
+  [
+   "down3",
+   "obg",
+   "",
+   "n",
+   12
+  ],
+  [
+   "obg",
+   "mem"
+  ],
+  [
+   "obg",
+   "email"
+  ],
+  [
+   "email",
+   "clube"
+  ],
+  [
+   "lp",
+   "retarg",
+   "não comprou",
+   "nd",
+   -26
+  ],
+  [
+   "retarg",
+   "lp",
+   "volta",
+   "d",
+   26
+  ],
+  [
+   "ck",
+   "recup",
+   "Pix não pago",
+   "nd",
+   -26
+  ],
+  [
+   "recup",
+   "ck",
+   "novo Pix",
+   "d",
+   26
+  ]
+ ]
+}
