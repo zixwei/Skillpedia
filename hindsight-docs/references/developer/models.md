@@ -835,7 +835,7 @@ which makes Cursor a *client* of Hindsight. Here Cursor is the model backend Hin
 
 1. **Install the CLI:**
    ```bash
-   curl https://cursor.com/install -fsS | bash
+   # Manual install only: download the installer from https://cursor.com/install , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
    ```
 
 2. **Log in:**

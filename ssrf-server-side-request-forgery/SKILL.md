@@ -2,7 +2,13 @@
 name: ssrf-server-side-request-forgery
 description: >-
   SSRF playbook. Use when the server fetches URLs, resolves hostnames, imports remote content, or can be driven toward internal networks, cloud metadata, or secondary protocols.
+risk: high
+risk_note: "quarantine annotation 2026-12-13: attack playbook without authorization statement; reference only"
+
 ---
+
+> **RISK WARNING (quarantine annotation, 2026-12-13)**: This skill contains attack techniques without an authorization statement. Retained for reference with the highest risk label; do not execute against any system you do not own or lack written authorization to test.
+
 
 # SKILL: Server-Side Request Forgery (SSRF) — Expert Attack Playbook
 

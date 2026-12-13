@@ -66,10 +66,10 @@ If not found, install:
 
 ```bash
 # macOS/Linux
-curl -fsSL https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh | sh
+# Manual install only: download the installer from https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 # Windows (PowerShell)
-irm https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.ps1 | iex
+# Manual install only: download the installer from https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ## 2. Workflow

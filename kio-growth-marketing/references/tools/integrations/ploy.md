@@ -54,7 +54,7 @@ Credits don't roll over. AI credits, visitor enrichment, and contact lookups are
 **Install and connect**
 
 ```bash
-curl -fsSL https://ploy.ai/install.sh | sh
+# Manual install only: download the installer from https://ploy.ai/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ploy login                      # or export PLOY_API_TOKEN=... for headless use
 ploy whoami
 ploy workspace use --id <workspace-id>

@@ -22,7 +22,7 @@ The user chose this tip. The steps above are written for a person; do them for t
 Set up codebase-memory on this repo for me and show me the map.
 
 Install it from https://github.com/DeusData/codebase-memory-mcp:
-curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash -s -- --ui
+# Manual install only: download the installer from https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 Then restart, index this project, and open localhost:9749 so I can see the graph.
 ```

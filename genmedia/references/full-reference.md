@@ -7,13 +7,13 @@ Complete command surface. SKILL.md has the trigger surface and quick patterns; t
 Linux / macOS:
 
 ```bash
-curl https://genmedia.sh/install -fsS | bash
+# Manual install only: download the installer from https://genmedia.sh/install , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 Windows (PowerShell):
 
 ```powershell
-irm https://genmedia.sh/install.ps1 | iex
+# Manual install only: download the installer from https://genmedia.sh/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ## setup: configure

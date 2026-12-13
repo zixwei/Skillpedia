@@ -100,12 +100,12 @@ Install script alternatives:
 
 ```bash
 # macOS / Linux
-curl -fsSL https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh | sh
+# Manual install only: download the installer from https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ```powershell
 # Windows PowerShell
-irm https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.ps1 | iex
+# Manual install only: download the installer from https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 Pass `--no-browser` to either installer to skip Chromium installation. This installer flag is separate from the `scrape --no-browser` mode. If `install.sh` falls back to pip, pass `--local` to request a user install.

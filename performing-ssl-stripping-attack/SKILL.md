@@ -29,7 +29,13 @@ mitre_attack:
 - T1557
 - T1071
 - T1573
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 # Performing SSL Stripping Attack
 
 ## When to Use
