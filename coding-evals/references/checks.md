@@ -3,7 +3,7 @@
 The plugin's [verifier library](../verifier/coding_checks.py) implements the standard code checks;
 each takes the evaluator id declared in `task.toml`. The shared judges, and any check the team wants
 on every task, are shared evaluators under `relai/evaluators/<id>/` (the eval skill's
-[shared evaluators](../../eval/references/shared-evaluators.md)): written once, copied into each
+[shared evaluators](../../relai-ai-eval/references/shared-evaluators.md)): written once, copied into each
 task's `tests/`, and changed in one place. A fact the workspace or recording settles is code; meaning
 with many valid phrasings is a judge.
 
