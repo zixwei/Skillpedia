@@ -12,7 +12,7 @@ For a water surface without glass, use [water surface production](water-surface.
 
 ## Render a short test
 
-Run [the launcher](../scripts/render-rain.py) from this technique's package root with Python 3, G++ with C++17 and OpenMP, FFmpeg with libx264, and ffprobe. [Sound](../scripts/rain_ambience.py) additionally needs NumPy and SciPy. Use locally available, authorized material and fresh output paths. No plate is bundled.
+Run the launcher from this technique's package root with Python 3, G++ with C++17 and OpenMP, FFmpeg with libx264, and ffprobe. Sound additionally needs NumPy and SciPy. Use locally available, authorized material and fresh output paths. No plate is bundled.
 
 ```bash
 python3 scripts/render-rain.py station.mp4 beads.mp4 --seconds 3 --width 640 --rain 0.65
@@ -36,7 +36,7 @@ When `--waves` is enabled, a fixed set of directional waves advances at gravity-
 
 ## Check the mechanism
 
-The [renderer](../scripts/rain.cpp) advances beads on a flat pane at 96 steps per second. A varying pinning threshold delays sliding. Contact combines approximate volumes. Fast beads stretch and shed a fading track. A swept arc clears the same state that shades the glass. The separate rain bed follows overall conditions and does not synchronize individual taps to every bead.
+The renderer advances beads on a flat pane at 96 steps per second. A varying pinning threshold delays sliding. Contact combines approximate volumes. Fast beads stretch and shed a fading track. A swept arc clears the same state that shades the glass. The separate rain bed follows overall conditions and does not synchronize individual taps to every bead.
 
 1. Inspect a lit bead at delivery size. Its surface slope should invert a recognizable patch of the current scene. A blurred duplicate of the whole frame inside every bead loses this detail. Use water index 1.333 and linear light. Keep a sharp copy of the environment for refraction while defocusing the distance.
 2. Follow one merge through adjacent frames. A bead should gather smaller neighbours, accelerate and leave a narrowing wake. For an abrupt reset, check simulation time and seed. Render from frame zero before trimming a later interval.

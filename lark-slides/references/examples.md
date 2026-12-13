@@ -176,4 +176,4 @@ xmllint --noout presentation.xml
 
 ### 真实示例
 
-- [slides_demo.xml](slides_demo.xml) 提供了更完整的页面示例，包含 `theme`、渐变填充、图片、图标和备注内容。
+- `slides_demo.xml` 提供了更完整的页面示例，包含 `theme`、渐变填充、图片、图标和备注内容。

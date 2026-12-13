@@ -366,4 +366,4 @@
 - [xml-schema-quick-ref.md](xml-schema-quick-ref.md)
 - [slides_xml_schema_definition.xml](slides_xml_schema_definition.xml)
 - [examples.md](examples.md)
-- [slides_demo.xml](slides_demo.xml)
+- `slides_demo.xml`

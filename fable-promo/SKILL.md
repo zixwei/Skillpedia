@@ -28,7 +28,7 @@ A substitution test is required: cover the title and ask whether the principal v
 
 For a music theme, identify the rhythm, phrase, performance response or change of feeling the viewer can actually follow through those transformations. Musical objects and note symbols establish a category; they do not by themselves establish that relationship. Apply the [RESONANCE rejection](../motion-skills/references/feedback/resonance.json) and the music-specific checks in [local motion and sound](references/rhythm-and-continuity.md#local-motion-and-sound).
 
-For mathematical, proportion-led or recursive subjects, read [ratio-driven montage](references/ratio-driven-montage.md). Declare the mathematical relation and its visible cut anchors separately. Let the relation survive changes of contour, topology, composition and material. Use the [ratio geometry helper](scripts/ratio-geometry.mjs) for golden division, a golden logarithmic spiral or an authored golden-angle disk arrangement when those constructions serve the subject.
+For mathematical, proportion-led or recursive subjects, read [ratio-driven montage](references/ratio-driven-montage.md). Declare the mathematical relation and its visible cut anchors separately. Let the relation survive changes of contour, topology, composition and material. Use the ratio geometry helper for golden division, a golden logarithmic spiral or an authored golden-angle disk arrangement when those constructions serve the subject.
 
 ## Prove the visual worlds before expanding
 
@@ -60,7 +60,7 @@ Use [composition and implementation](references/composition-and-implementation.m
 
 Examples of **relationships**, not a scene menu: stable point identity can preserve a product contour; a semantic map can expose how its components connect; a process trace can explain where it comes from; typography can become the final readable articulation. Select only mechanisms supported by the topic. No particular child, effect count, media sequence or renderer is compulsory.
 
-The neutral [registration study](assets/templates/reference.svg) explains correspondence across media. Its contour, palette and arrangement must not become a production template. The optional [match-cut helper](scripts/match-cut.mjs) provides timing lookup and similarity registration for caller-authored shots and landmarks; it contains no built-in film or subject.
+The neutral [registration study](assets/templates/reference.svg) explains correspondence across media. Its contour, palette and arrangement must not become a production template. The optional match-cut helper provides timing lookup and similarity registration for caller-authored shots and landmarks; it contains no built-in film or subject.
 
 ## Review, export and deliver
 

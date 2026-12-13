@@ -1,0 +1,3 @@
+{"ts": "2000-01-01T00:00:00Z", "domain": "example-domain", "source": "example-source", "user_correction": null, "outcome": "verified", "detail": "Synthetic source check."}
+{"ts": "2000-01-01T00:00:00Z", "domain": "example-domain", "source": "example-source", "user_correction": null, "outcome": "dead", "detail": "Synthetic retired source."}
+{"ts": "2000-01-01T00:00:00Z", "domain": "example-domain", "source": "example-source", "user_correction": null, "outcome": "coverage_gap", "gap_reason": "session-gated-unattended", "detail": "Synthetic login handoff received no operator response."}

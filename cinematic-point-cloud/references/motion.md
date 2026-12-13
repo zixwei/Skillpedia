@@ -75,7 +75,7 @@ A spatially varying rotation can make subregions move differently while preservi
 
 Store each sample's immutable rest position `p0` and stable ID. Choose an origin `c` and a unit axis `n`. Derive its axial coordinate `s = dot(p0-c, n)` and radial component `r = p0-c-s*n` once. Evaluate `p(t) = c + s*n + rotateAroundAxis(r, n, envelope(t)*profile(s))` from absolute time. The profile may be smooth or piecewise; its boundaries follow the intended structure. A temporary effect uses a bounded envelope that reaches zero at the declared rest endpoints.
 
-Use [axialDeform](../scripts/rest-deformation.mjs) with the immutable `[x, y, z]`, `origin`, `axis`, an `angle` in radians, and a pure `profile(s)`. The helper normalizes a nonzero axis and returns a new coordinate. Supply `angle = amplitude * envelope(time)` from absolute time; retain IDs alongside the coordinates. It does not transform normals or solve elasticity.
+Use axialDeform with the immutable `[x, y, z]`, `origin`, `axis`, an `angle` in radians, and a pure `profile(s)`. The helper normalizes a nonzero axis and returns a new coordinate. Supply `angle = amplitude * envelope(time)` from absolute time; retain IDs alongside the coordinates. It does not transform normals or solve elasticity.
 
 Derive band membership from rest coordinates. Do not assign a sample to a new band from its deformed position or apply each frame's rotation on top of the previous frame. Those choices can create drift, seam changes and frame-rate dependence. If two regions need different pivots or translations, declare them explicitly and retain ownership through the transition.
 
@@ -94,7 +94,7 @@ w[i,j] = g[i,j] / max(1, sum_k(g[i,k]))
 P_i(t) = P0[i] + sum_j(w[i,j] * D_j(t))
 ```
 
-Use `localControlDeform(rest, {controls, pinned})` from [rest-deformation.mjs](../scripts/rest-deformation.mjs). Each control supplies `center`, `radius` and `displacement`; retain IDs outside the coordinate helper. A pinned point returns its rest coordinate. Evaluate weights from the rest pose, not the preceding frame or deformed position. Changing the influence centers requires an explicit authoring decision.
+Use `localControlDeform(rest, {controls, pinned})` from `rest-deformation.mjs`. Each control supplies `center`, `radius` and `displacement`; retain IDs outside the coordinate helper. A pinned point returns its rest coordinate. Evaluate weights from the rest pose, not the preceding frame or deformed position. Changing the influence centers requires an explicit authoring decision.
 
 Because the weights are nonnegative and sum to at most one, displacement cannot exceed the largest supplied control-displacement magnitude. This bounds movement only. It does not preserve topology, prevent intersections, conserve volume or keep an opening visible. Inspect required gaps and contacts separately; a dark patch does not establish a geometric hole.
 

@@ -27,7 +27,7 @@ Do not directly fill the sample text slots or copy its title sequence. If soft r
 
 ## Workflow
 
-For 播客预告 or a text-led interview, read [interview windows](references/interview-windows.md). Keep speaker identity and pauses intact. Use [turnWindow](scripts/turn-window.mjs) to move a margin independently of the text when that helps the exchange.
+For 播客预告 or a text-led interview, read [interview windows](references/interview-windows.md). Keep speaker identity and pauses intact. Use turnWindow to move a margin independently of the text when that helps the exchange.
 
 For 插画叙事 or words sharing a story with a drawn character, compose with `elastic-character-performance` and read [illustrated essays](../elastic-character-performance/references/illustrated-essays.md). Let the image supply an observable situation or action and the wording add context, qualification or a changed interpretation. Use [phrase activation and picture ownership](references/reflective-subtitle-collage.md#activate-phrases-without-moving-the-reading-path) to manage pending/current/context text, stable shaping and subject clearance; choose one attention owner per interval.
 
@@ -93,7 +93,7 @@ Inspect the neutral [text composition](assets/templates/reference.svg) and [timi
 
 ## Reusable module
 
-[scripts/type-motion.mjs](scripts/type-motion.mjs) exports pure timing and Canvas2D text helpers. It has no package imports.
+`scripts/type-motion.mjs` exports pure timing and Canvas2D text helpers. It has no package imports.
 
 | Function | Inputs and result |
 | --- | --- |
@@ -107,7 +107,7 @@ These defaults reproduce one technical study. Set relevant options explicitly fo
 
 The default font family is DejaVu Sans with common sans-serif fallbacks. Load an appropriate font before drawing. Blur uses the Canvas2D `filter` property; verify that the chosen rendering context implements it. Coordinates use the caller's current context transform.
 
-The [text-field module](scripts/local-text-field.mjs) adds `createTextFieldRenderer`, `prepareTextFieldState`, `sampleTextField` and `cellNoise`. It operates on already shaped source images; it does not choose copy, lay out text or simulate physical glass. Read the [field contract](references/local-text-fields.md) before use, inspect the [neutral diagram](assets/templates/local-text-fields.svg), and use the [runnable study](assets/text-field-study.html) to examine local replacement and displacement separately. Keep its example copy and composition out of production defaults.
+The text-field module adds `createTextFieldRenderer`, `prepareTextFieldState`, `sampleTextField` and `cellNoise`. It operates on already shaped source images; it does not choose copy, lay out text or simulate physical glass. Read the [field contract](references/local-text-fields.md) before use, inspect the [neutral diagram](assets/templates/local-text-fields.svg), and use the [runnable study](assets/text-field-study.html) to examine local replacement and displacement separately. Keep its example copy and composition out of production defaults.
 
 ## Acceptance
 

@@ -61,7 +61,7 @@ venv/run cpu python skills/chem-nmr-predict/examples/ethyl_acetate_ethanol_cdcl3
 | [input_configs.yaml](input_configs.yaml) | All `predict_nmr.py` arguments, including defaults |
 | [literature_cdcl3.csv](literature_cdcl3.csv) | Experimental CDCl3 signals used as reference |
 | [comparison.csv](comparison.csv) | Per-signal comparison, with line count, line spacing and integral measured from the `.xy` spectrum |
-| [nmr_vs_literature.png](nmr_vs_literature.png) (`.svg`) | Predicted spectra with the experimental shifts marked |
+| `nmr_vs_literature.png` (`.svg`) | Predicted spectra with the experimental shifts marked |
 
 The script ran without errors. SPINUS returned 8 H atoms for ethyl acetate and 5 H atoms
 for ethanol, which has 6 H. The missing proton is the OH (see Discussion).
@@ -144,7 +144,7 @@ independent test sets:
   2D molfile with or without H, or 3D ETKDG conformers from different random seeds,
   returned the same shifts for both compounds.
 
-![Predicted spectra with experimental shifts marked](nmr_vs_literature.png)
+Predicted spectra with experimental shifts marked
 
 *Predicted 400 MHz spectra (blue) with the experimental CDCl3 shifts of Fulmer et al.
 2010 (orange dashed lines). The hollow marker is the ethanol OH signal, which SPINUS does

@@ -41,7 +41,7 @@ Render the outgoing composition into a clean offscreen surface. Apply a short sa
 
 Use one operation per boundary unless a second operation has a distinct role. Hold a resolved incoming image after the transition. A material can evolve within a passage while its framing remains steady; a camera jump is a separate editorial decision.
 
-The package's [slice relay helper](../scripts/slice-relay.mjs) implements the directional strip operation for Canvas2D sources. It does not generate geometry, infer cuts, supply a camera or implement tile mirroring. Read its exports and the calling contract below before use.
+The package's slice relay helper implements the directional strip operation for Canvas2D sources. It does not generate geometry, infer cuts, supply a camera or implement tile mirroring. Read its exports and the calling contract below before use.
 
 ## Call the strip helper
 

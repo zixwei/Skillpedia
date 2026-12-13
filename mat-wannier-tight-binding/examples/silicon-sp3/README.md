@@ -62,7 +62,7 @@ The modern Wigner–Seitz interpolation comparison spans **380 points × 8 bands
 
 Small differences include text-file rounding. This is a **same-model regression**, not a comparison against independent DFT eigenvalues. For DFT accuracy, use off-mesh calculations and converge mesh, windows and the target observable as described in the skill.
 
-![Python and Wannier90 interpolation of the silicon model](silicon_tb_bands.png)
+Python and Wannier90 interpolation of the silicon model
 
 [Download the vector plot](silicon_tb_bands.svg).
 

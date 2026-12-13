@@ -59,7 +59,7 @@ python scripts/render_html_to_mp4.py --studio-dir assets/templates/html-studio -
 
 1. **Execution Environment**:
    - **Local Machine / Cloud Sandbox**: Run the Python CLI scripts directly! Uses Playwright Chromium (`ffmpeg` + `playwright` + `numpy`) when available, and automatically switches to built-in `Pillow` + `FFmpeg` when headless Chromium isn't installed.
-   - **Google Colab / Cloud Linux VM**: Use [lytune_colab.ipynb](./lytune_colab.ipynb) or [scripts/colab_ui.py](./scripts/colab_ui.py) (Gradio Web Studio). Auto-enables `--no-sandbox` on Linux/Colab, locks `channel="chromium"` (`chrome-for-testing`) + `VK_ICD_FILENAMES` Vulkan GPU rasterization on T4/L4, detects CUDA GPU (`float16`) for `faster-whisper`, encodes with `h264_nvenc`, streams `ALL (110 Variants -> ZIP)` batch builds, shows a live GPU/pipeline log, and handles large MP4/ZIP uploads (`max_file_size="2gb"` + streaming Gofile fallback fixing HTTP `413 File Too Large`).
+   - **Google Colab / Cloud Linux VM**: Use [lytune_colab.ipynb](./lytune_colab.ipynb) or `scripts/colab_ui.py` (Gradio Web Studio). Auto-enables `--no-sandbox` on Linux/Colab, locks `channel="chromium"` (`chrome-for-testing`) + `VK_ICD_FILENAMES` Vulkan GPU rasterization on T4/L4, detects CUDA GPU (`float16`) for `faster-whisper`, encodes with `h264_nvenc`, streams `ALL (110 Variants -> ZIP)` batch builds, shows a live GPU/pipeline log, and handles large MP4/ZIP uploads (`max_file_size="2gb"` + streaming Gofile fallback fixing HTTP `413 File Too Large`).
    - **Zero-Install Browser Studio**: Use `docs/index.html` (GitHub Pages) for pure client-side `Canvas2D` + WebAudio + `MediaRecorder` rendering to PNG frames and MP4/WebM videos using the user's own GPU/CPU.
    - **Modular React Video Codebase**: Copy and render `assets/templates/remotion-starter/` via Remotion.
 
@@ -296,7 +296,7 @@ For React/TypeScript video codebases instead of HTML5 Studio, use `assets/templa
 | Resource | Purpose |
 | :--- | :--- |
 | [lytune_colab.ipynb](./lytune_colab.ipynb) | Ready-to-run Google Colab notebook (CUDA Whisper + Vulkan/NVENC + Gradio UI) |
-| [scripts/colab_ui.py](./scripts/colab_ui.py) | Gradio 4/5/6 Web Studio (110 variants / ALL->ZIP, 40 themes, 8 FX, live logs, 413 Gofile fallback) |
+| `scripts/colab_ui.py` | Gradio 4/5/6 Web Studio (110 variants / ALL->ZIP, 40 themes, 8 FX, live logs, 413 Gofile fallback) |
 | [docs/index.html](./docs/index.html) | Browser-based Canvas2D + WebAudio + MediaRecorder generator (GitHub Pages) |
 | [references/architecture.md](./references/architecture.md) | `song_manifest.json` contract & pipeline architecture |
 | [references/visual-direction-matrix.md](./references/visual-direction-matrix.md) | Mapping song mood/BPM/genre to variants, palettes & FX |
