@@ -80,7 +80,7 @@ description: |
 7. 受众、体裁、平台与交互残留。
 8. 来源、引用与事实一致性。
 
-语体只调整触发阈值和改写幅度，不关闭整个模式族。准备诊断或改写时读 [`references/pattern-catalog.md`](references/pattern-catalog.md)；保护条件拿不准时读 [`references/editing-boundaries.md`](references/editing-boundaries.md)。
+语体只调整触发阈值和改写幅度，不关闭整个模式族。准备诊断或改写时读 `references/pattern-catalog.md`；保护条件拿不准时读 `references/editing-boundaries.md`。
 
 ### 3. 重建信息架构
 
@@ -95,7 +95,7 @@ description: |
 
 不要默认摘要。独立事实、限定、例子、反例、评价或证据均须保留；只有用户明确要求精简、压缩或缩短时，才可实质压缩。
 
-显眼的对称骨架要重建，不做同义换壳；真实引语、固定表述或改变外壳会造成歧义时保留。具体骨架、断言强度和拆并规则以 [`references/pattern-catalog.md`](references/pattern-catalog.md) 为唯一权威。
+显眼的对称骨架要重建，不做同义换壳；真实引语、固定表述或改变外壳会造成歧义时保留。具体骨架、断言强度和拆并规则以 `references/pattern-catalog.md` 为唯一权威。
 
 ### 4. 按简体中文重写
 
@@ -132,12 +132,12 @@ description: |
 
 ## 按需参考
 
-- 诊断任何 AI 高频写作症状：读 [`references/pattern-catalog.md`](references/pattern-catalog.md)。
-- 判断受保护结构、术语、引语、列表、标点或事实边界：读 [`references/editing-boundaries.md`](references/editing-boundaries.md)。
-- 品牌广告与自媒体难分，或处理品牌文案：读 [`references/brand-voice.md`](references/brand-voice.md)。
-- 体育术语、技术缩写、人物昵称或美妆成分可能受影响：读 [`references/whitelists.md`](references/whitelists.md)。
-- 首次执行或拿不准真人、学术、敏感信息边界：读 [`references/examples.md`](references/examples.md)，不要复制示例句式。
-- 平台语体会改变判断：读 [`references/platform-patterns.md`](references/platform-patterns.md)。
+- 诊断任何 AI 高频写作症状：读 `references/pattern-catalog.md`。
+- 判断受保护结构、术语、引语、列表、标点或事实边界：读 `references/editing-boundaries.md`。
+- 品牌广告与自媒体难分，或处理品牌文案：读 `references/brand-voice.md`。
+- 体育术语、技术缩写、人物昵称或美妆成分可能受影响：读 `references/whitelists.md`。
+- 首次执行或拿不准真人、学术、敏感信息边界：读 `references/examples.md`，不要复制示例句式。
+- 平台语体会改变判断：读 `references/platform-patterns.md`。
 
 ## 输出契约
 
