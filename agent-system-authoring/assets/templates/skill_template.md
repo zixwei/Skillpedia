@@ -13,7 +13,7 @@ State the domain scope, prerequisites, and exact output contract concisely (keep
 
 ## Routing & Stop Gates
 - **Quick path**: Handle focused single-artifact requests directly via Steps 1–3 below.
-- **Deep workflow**: For multi-stage or multi-session work, read [references/workflow_guide.md](references/workflow_guide.md) first and maintain pointer-only state files rather than duplicating prose.
+- **Deep workflow**: For multi-stage or multi-session work, read references/workflow_guide.md first and maintain pointer-only state files rather than duplicating prose.
 - **Find facts first, then stop on ambiguity**: Inspect the workspace to gather technical facts before asking questions. When product decisions remain open or edits are destructive, present a concise plan with recommended defaults and wait for user approval before mutating files.
 
 ## Guardrails
@@ -42,5 +42,5 @@ A task is complete only when verification exits `0`. Report concisely:
 - **Residual risks**: open assumptions, skipped checks, or edge cases requiring user sign-off.
 
 ## References
-- [references/workflow_guide.md](references/workflow_guide.md) — Detailed domain rules, edge cases, and examples.
-- [references/checklist.md](references/checklist.md) — Concrete acceptance checks and failure modes.
+- references/workflow_guide.md — Detailed domain rules, edge cases, and examples.
+- references/checklist.md — Concrete acceptance checks and failure modes.

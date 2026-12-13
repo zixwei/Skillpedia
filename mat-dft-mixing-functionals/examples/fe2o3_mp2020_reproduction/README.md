@@ -65,7 +65,7 @@ venv/run cpu python skills/mat-dft-mixing-functionals/scripts/apply_correction.p
     skills/mat-dft-mixing-functionals/examples/fe2o3_mp2020_reproduction/FeS2_mp-226.cif --energy -73.03390479
 ```
 
-The full output is in [`apply_correction_output.txt`](apply_correction_output.txt).
+The full output is in `apply_correction_output.txt`.
 
 ### 2. Check which models need the correction
 
@@ -76,7 +76,7 @@ venv/run cpu python skills/mat-dft-mixing-functionals/scripts/check_compatibilit
 venv/run cpu python skills/mat-dft-mixing-functionals/scripts/check_compatibility.py --name MACE-MATPES-R2SCAN-0
 ```
 
-The full output is in [`check_compatibility_output.txt`](check_compatibility_output.txt).
+The full output is in `check_compatibility_output.txt`.
 
 ## Results
 

@@ -50,14 +50,14 @@ Your objective is to improve listing visibility in Google Maps and Local Search,
 
 Consult these resources as needed during execution:
 
-- **Auditing & Scoring**: [references/audit-rubric.md](references/audit-rubric.md) — 100-point rubric breakdown.
-- **Category Strategy**: [references/category-guide.md](references/category-guide.md) — Primary & secondary category selection.
-- **Compliance Rules**: [references/policy-guardrails.md](references/policy-guardrails.md) — Google content guidelines & safety checks.
-- **Business Description**: [templates/business-description.md](templates/business-description.md) — 750-character structured template.
-- **Posts Calendar**: [templates/30-day-posts-calendar.md](templates/30-day-posts-calendar.md) — 10-post monthly calendar with CTAs.
-- **Review Replies**: [templates/review-reply-bank.md](templates/review-reply-bank.md) — Positive, neutral, and critical reply formulas.
-- **Photo Standards**: [templates/photo-checklist.md](templates/photo-checklist.md) — Shot list, dimensions, and upload cadences.
-- **Categories Cheat Sheet**: [templates/categories-cheat-sheet.md](templates/categories-cheat-sheet.md) — Sector-by-sector category pairings.
+- **Auditing & Scoring**: references/audit-rubric.md — 100-point rubric breakdown.
+- **Category Strategy**: references/category-guide.md — Primary & secondary category selection.
+- **Compliance Rules**: references/policy-guardrails.md — Google content guidelines & safety checks.
+- **Business Description**: templates/business-description.md — 750-character structured template.
+- **Posts Calendar**: templates/30-day-posts-calendar.md — 10-post monthly calendar with CTAs.
+- **Review Replies**: templates/review-reply-bank.md — Positive, neutral, and critical reply formulas.
+- **Photo Standards**: templates/photo-checklist.md — Shot list, dimensions, and upload cadences.
+- **Categories Cheat Sheet**: templates/categories-cheat-sheet.md — Sector-by-sector category pairings.
 
 ---
 

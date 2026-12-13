@@ -24,7 +24,7 @@ This skill targets Payload integrations and Admin UI. Do not reskin a public-fac
 
 ## Establish the actual Payload surface
 
-Read [version-compatibility.md](references/version-compatibility.md) and select the Payload 3 or 4 path before choosing APIs or proposing replacements. Keep an existing project on its current major; never treat this skill as permission to migrate v3 to v4.
+Read version-compatibility.md and select the Payload 3 or 4 path before choosing APIs or proposing replacements. Keep an existing project on its current major; never treat this skill as permission to migrate v3 to v4.
 
 1. Identify installed/resolved versions of `payload`, `@payloadcms/ui`, and related packages. Check the lockfile when manifest ranges are ambiguous. For a new project, use the version specified by the user or chosen template. If neither establishes a version, resolve that choice before relying on version-specific APIs; do not silently default to the newest beta. Do not use a nearby monorepo's current APIs as proof of what another app supports.
 2. Read the project's Payload development skill if provided. In an installed app, look for `node_modules/payload/skills/payload/SKILL.md`; in a Payload checkout, inspect `packages/payload/skills/payload/SKILL.md`. These are optional sources, not installation prerequisites. If absent, continue with the installed packages and official version-appropriate documentation; do not require a separate checkout or another skill.
@@ -41,7 +41,7 @@ Treat alternate views of a collection as one family, including multiple custom v
 
 ## Build or extend with Payload
 
-Read [review-checklist.md](references/review-checklist.md) as implementation guidance before writing the relevant part of the feature, then use it to verify completed work. It is not only a final audit.
+Read review-checklist.md as implementation guidance before writing the relevant part of the feature, then use it to verify completed work. It is not only a final audit.
 
 - **Choose components before recreating them.** Identify the requested journey and relevant host patterns: layout, navigation, actions, data displays, overlays, feedback, and any forms. For each custom UI or integration you are about to add, look for a suitable public Payload component, hook, utility, or composition. Check its installed types and a working consumer before using it. Keep this mapping lightweight; it need not become a separate document or approval step.
 - **Choose the integration layer early.** Establish client/server boundaries, Admin registration, providers, routing, access, and state ownership. Use form-bound fields for document data and appropriate controlled primitives for independent state. Avoid building a parallel Admin shell, form system, modal stack, or theme layer that the host already supplies.
@@ -52,7 +52,7 @@ Read [review-checklist.md](references/review-checklist.md) as implementation gui
 
 ## Review existing work or completed slices
 
-Read [review-checklist.md](references/review-checklist.md). Start with the complete user journey: how users enter the feature, understand its hierarchy, navigate between views, act on content, receive feedback, and leave or recover. Then trace components, styling, providers, and server boundaries.
+Read review-checklist.md. Start with the complete user journey: how users enter the feature, understand its hierarchy, navigate between views, act on content, receive feedback, and leave or recover. Then trace components, styling, providers, and server boundaries.
 
 Give these areas equal consideration where present:
 

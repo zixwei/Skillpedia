@@ -5,7 +5,7 @@ description: Export existing PDF, Zotero, or WoS records to Excel and CSV while 
 
 # Literature Table Export
 
-Read [shared contract](../../references/shared-contract.md). Use the spreadsheet skill when generating workbooks.
+Read shared contract. Use the spreadsheet skill when generating workbooks.
 
 Use prepare_export.py --input STRUCTURED_JSON_OR_WOS_DIRECTORY --output OUTPUT to normalize records into tables.json and CSV files. Supported inputs are library.json, screening-records.json and a WoS analysis directory. Preserve evidence scope and null values; do not write summaries for records only screened by title.
 

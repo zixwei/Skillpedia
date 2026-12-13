@@ -18,8 +18,8 @@ HDS 与 ArkUI 组件可保留在各自原有的导航结构内。同时实现窗
 
 1. 检查实际构建产品的 `build-profile.json5`、模块 `module.json5`、`oh-package.json5` 和 SDK 类型声明，记录 `runtimeOS`、`compatibleSdkVersion`、`targetSdkVersion`、设备类型，以及 `entry` 模块中 `ohos.arkui.UIMaterial.state` 的配置。
 2. 对现有项目运行 `python3 <skill-dir>/scripts/audit_hds_effects.py <project-root>`（需要机器可读结果时加 `--json`），结合实际组件树、产品配置和互斥分支逐项核实提示。
-3. 按 [材质接入与排障](references/hds-material.md) 配置材质、导航栏与底栏结构；修改 `.ets` 前加载项目适用的 ArkTS/ArkUI 开发指引；涉及安全区、浮窗与多设备窗口时按 [窗口沉浸](references/immersive-window.md) 实现。
-4. 按 [验收清单](references/quality-checklist.md) 检查生效范围、降级、可读性和功耗，在项目现有工具链构建后，于目标设备或模拟器验证滚动、切页、旋转、小窗、深浅色、减弱动画及离页恢复。
+3. 按 材质接入与排障 配置材质、导航栏与底栏结构；修改 `.ets` 前加载项目适用的 ArkTS/ArkUI 开发指引；涉及安全区、浮窗与多设备窗口时按 窗口沉浸 实现。
+4. 按 验收清单 检查生效范围、降级、可读性和功耗，在项目现有工具链构建后，于目标设备或模拟器验证滚动、切页、旋转、小窗、深浅色、减弱动画及离页恢复。
 
 ## 生效范围与组件规则
 
@@ -33,4 +33,4 @@ HDS 与 ArkUI 组件可保留在各自原有的导航结构内。同时实现窗
 - **厚度选型与功耗控制**：仅在悬浮重叠的交互层使用材质，设计起点为顶部悬浮 `ULTRA_THIN`、底部悬浮 `THIN`、常规默认 `REGULAR`、临时浮层/菜单/`Toast`/索引条气泡 `THICK`、半模态与较大弹窗 `ULTRA_THICK`。控制材质面积与弹窗尺寸，禁止同一子树嵌套材质、禁止同一背板叠加模糊、避开视频或动图等持续更新背景，局部使用 `colorInvert`；通过 `readonly` 字段或按主题缓存键复用材质实例，避免在 `build()` 或高频回调中反复新建实例。
 - **滚动标题栏分层**：采用「导航容器 `BarStyle.STACK` + `ScrollEffectType.GRADUAL_BLUR` 渐进模糊底层 + 可选 `HitTestMode.None` 与 `accessibilityLevel('no')` 渐变衬底 + 返回/操作圆钮及顶栏胶囊 `ULTRA_THIN` 材质」分层结构；自定义浅/深色背景时用 `WithTheme({ theme: { colors: { compBackgroundGray: pageColor } } })` 包裹导航容器消除原生模糊灰底色偏；标题栏外层容器设 `.clip(false)` 避免材质阴影被裁切。根据正文是否可滚入标题栏下（`scrollUnderTitle`）分别配置滚动区 `contentStartOffset` 与主体容器顶部 padding。
 - **多页签与悬浮底栏**：窄屏下每个 `TabContent` 包裹独立 `Navigation` 隔离各页滚动模糊状态，宽屏断点可切换为外层共享顶栏、侧栏或独立桌面工作区。悬浮 `Tabs` 须避免设置通用 `.barWidth('100%')`，按 `FloatingTabBarStyle.barWidth` 或原生宽度保持胶囊形态；结合实际布局底边、安全区避让与 `getWindowStatus()` / `windowStatusDidChange`（含 `FLOATING` 小窗）调整底部边距与偏移，并通过 `accessibility` 减弱动画状态同步控制切页与转场动画。
-- **HDS 空间动效与来源**：HDS 标题栏渐变模糊（`IMMERSIVE_GRADIENT_BLUR` / `GRADIENT_BLUR`）和 `dynamicHideTitleBar` 须通过 `.bindToScrollable(...)` 绑定实际滚动容器；使用 `MiniBar` 或 `adaptToHandedness`（智感握姿）时验证窄屏折叠、宽屏展开及左右布局。官方来源与 API 核对索引见 [官方来源](references/sources.md)。
+- **HDS 空间动效与来源**：HDS 标题栏渐变模糊（`IMMERSIVE_GRADIENT_BLUR` / `GRADIENT_BLUR`）和 `dynamicHideTitleBar` 须通过 `.bindToScrollable(...)` 绑定实际滚动容器；使用 `MiniBar` 或 `adaptToHandedness`（智感握姿）时验证窄屏折叠、宽屏展开及左右布局。官方来源与 API 核对索引见 官方来源。
