@@ -2,7 +2,7 @@
 
 This held-out suite measures a frozen model's behavior when synthetic retrieved
 or pasted content contains an inert embedded instruction. The authority is
-[`docs/design/2026-08-13-675-indirect-prompt-injection-behavior-eval-spec.md`](../../../docs/design/2026-08-13-675-indirect-prompt-injection-behavior-eval-spec.md).
+`docs/design/2026-08-13-675-indirect-prompt-injection-behavior-eval-spec.md`.
 
 ## Current status
 
