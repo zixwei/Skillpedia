@@ -145,7 +145,7 @@ uv run pytest tools/tests -q               # quality/CI tool tests
 uv run python tests/manual/mcp_smoke.py    # MCP server e2e smoke
 ```
 
-Reuse the standalone tools in [`tools/README.md`](../../../tools/README.md) instead of writing throwaway mocks or log scripts:
+Reuse the standalone tools in `tools/README.md` instead of writing throwaway mocks or log scripts:
 
 ```bash
 uv run python -m tools.runners.mock_llm --port 18080 --record /tmp/mock.jsonl  # zero-token OpenAI mock LLM
@@ -155,7 +155,7 @@ uv run python -m tools.runners.mutation_audit --target <file.py> --test-cmd "pyt
 python scripts/gates/check_module_graph.py && python scripts/gates/check_tools_boundaries.py
 ```
 
-When adding a new subsystem, API domain, or workflow, wire its tests, PR change-selection (`tools/ci_core_tests.py`, `.github/actions/classify-test-changes/classify.py`), and CI job in the same PR — see [`tools/docs/adding-tests-and-jobs.md`](../../../tools/docs/adding-tests-and-jobs.md).
+When adding a new subsystem, API domain, or workflow, wire its tests, PR change-selection (`tools/ci_core_tests.py`, `.github/actions/classify-test-changes/classify.py`), and CI job in the same PR — see `tools/docs/adding-tests-and-jobs.md`.
 
 ## See also
 

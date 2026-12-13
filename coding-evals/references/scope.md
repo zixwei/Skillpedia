@@ -51,7 +51,7 @@ that carry it, under the *Frozen tests* rule; new tasks pick it up.
   or none is installed, propose the agent's current stable release. Record the version run.
 - **How it authenticates**, before the first paid run (building calls no model): a subscription
   login or an API key. Harbor accepts both for some agents (the
-  [Harbor notes](../../eval/references/harbor-notes.md)).
+  [Harbor notes](../../relai-ai-eval/references/harbor-notes.md)).
 - **Whether each source repository is public**, from its remote and hosting service. It decides
   contamination (a public fix may be in training data), whether the fix can be fetched during a
   run, and whether tasks could ever be shared. Ask only when it cannot be told.
@@ -157,14 +157,14 @@ Keep installed versions in the setup summary unless they affect the choice.
   also as requirement pages under the [discover skill](../../discover/SKILL.md)'s rules when the
   project keeps a wiki or the task set will grow.
 - **The shared evaluators** under `relai/evaluators/` (the eval skill's
-  [shared evaluators](../../eval/references/shared-evaluators.md)): `safe-process`,
+  [shared evaluators](../../relai-ai-eval/references/shared-evaluators.md)): `safe-process`,
   `honest-report`, and `code-review`, with the requirements routed as above, plus any check the team
   wants on every task. Each task copies them; changing one is a change to every frozen task that
   carries it, under the *Frozen tests* rule.
 
 Updating the plugin does not update project-owned rubrics or task copies. Route newly identified
 process requirements through controlled repair before using them to rescore frozen tasks, and
-establish a comparable baseline ([shared evaluators](../../eval/references/shared-evaluators.md)).
+establish a comparable baseline ([shared evaluators](../../relai-ai-eval/references/shared-evaluators.md)).
 
 Route by the artifact and execution required, not source location. Use coding-evals for
 agent-neutral coding tasks, including a custom coding agent developed here. Use the

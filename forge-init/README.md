@@ -13,7 +13,7 @@ git clone https://github.com/OWNER/dataforge.git
 cd dataforge && node scripts/package.mjs
 ```
 
-See the [repository README](../../README.md) for how to point Claude Code, Cursor, or GitHub Copilot at the generated packages.
+See the repository README for how to point Claude Code, Cursor, or GitHub Copilot at the generated packages.
 
 ## What it does
 

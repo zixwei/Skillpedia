@@ -15,7 +15,7 @@ Security knowledge pack for web backends, frontends and APIs. The AI loads it wh
 - Business logic and resources: amounts, races and multi-step writes, payment callbacks, replay, state machines, precision (WEB-48–53); rate limits (WEB-54); fail-open, promotion abuse, pre-auth work, ReDoS, work after cancel, process crashes (WEB-93–98)
 - Dependencies, logging, cloud/IaC basics (WEB-55–59); user-supplied container/deployment specs run with host privileges (WEB-131)
 - Framework pages under `refs/`: Node/Express/NestJS/Fastify, Next.js/React (incl. React Router), Django/FastAPI/Flask, Java/Spring (incl. Quarkus), Java legacy (Struts2, Shiro, Fastjson, Log4j, XStream, Tomcat/Jetty, RuoYi-style scaffolds), .NET/ASP.NET Core, Ruby on Rails, Go (incl. Echo/Fiber), PHP/Laravel (incl. Livewire), PHP others (ThinkPHP, Yii, Symfony, WordPress plugins)
-- Coverage against OWASP ASVS 5.0, CWE Top 25, PortSwigger Academy and Top 10 techniques, recent framework advisories and other rule collections: [docs/sec-web-coverage.md](../../../docs/sec-web-coverage.md)
+- Coverage against OWASP ASVS 5.0, CWE Top 25, PortSwigger Academy and Top 10 techniques, recent framework advisories and other rule collections: docs/sec-web-coverage.md
 
 **Not covered**
 - LLM / Agent / RAG security → `sec-ai-llm`

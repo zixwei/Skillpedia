@@ -12,7 +12,7 @@ persists the audit record to memory so drift over time is visible.
 
 ## Algorithm
 
-Implementation: [`scripts/oia-audit.mjs`](../../scripts/oia-audit.mjs).
+Implementation: `scripts/oia-audit.mjs`.
 
 1. Run `harness oia-manifest <path>` — Open Infrastructure Architecture
    layer alignment (L1-L9).

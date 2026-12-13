@@ -18,7 +18,7 @@ aggregate-trend signal.
 
 ## Algorithm
 
-Implementation: [`scripts/anomaly.mjs`](../../scripts/anomaly.mjs).
+Implementation: `scripts/anomaly.mjs`.
 
 1. Read all `session-*` records from `cost-tracking` namespace.
 2. Filter to `--since` window (default: all-time).

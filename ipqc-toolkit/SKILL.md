@@ -33,7 +33,7 @@ description: "IPQC 网络工具箱（Agent Skill）：零外部依赖的 IP 核�
 | `purity` | IP 纯净度查询 | 用户想看出口 IP 评分、风控分档、网络类型、原生/广播对比与扣分原因 | 0–100 纯净度分、风险分档、ASN、地理、同段污染与扣分明细 |
 | `blacklist` | 九家黑名单查询 | 用户想排查 IP 是否进入邮件、攻击、代理滥用或 Tor 出口黑名单 | 离线情报 + 9 家实时 DNSBL 按 4 类分组的逐家结果 |
 
-> 当用户追问“为什么这么判”“为什么经常返回无法确认”或想了解四关方法论与数据源局限时，再读取 `"$SKILL_DIR/references/residential-ip.md"`（即 [references/residential-ip.md](./references/residential-ip.md)）。
+> 当用户追问“为什么这么判”“为什么经常返回无法确认”或想了解四关方法论与数据源局限时，再读取 `"$SKILL_DIR/references/residential-ip.md"`（即 references/residential-ip.md）。
 
 ### 默认全面体检原则
 

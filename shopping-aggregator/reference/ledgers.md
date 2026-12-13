@@ -3,8 +3,8 @@
 This document defines the run DATA a shopping run writes into the buyer's PRIVATE companion: the two
 append-only ledgers, the rebuildable cache, and how the companion is kept private.
 Configuration (the profile, the source registry, forwarder rate tables and checkout runners) is
-defined in [CONFIG.md](../../../CONFIG.md). Every companion path is a node of
-[layout.json](../../../layout.json), one tree with a description on every node; code names the node
+defined in CONFIG.md. Every companion path is a node of
+layout.json, one tree with a description on every node; code names the node
 and the tree decides the path.
 
 | Place | Node | Path | Holds |
@@ -49,7 +49,7 @@ A profile says where a person lives and what they pay for, so it belongs in a PR
 
 The companion's `.gitignore` is generated from layout.json: transient files, and the secrets whose node says `track: local` (`secrets/tools.env`). Everything else, the billing address and every data node included, is versioned, because an ignored data file would never reach the companion's history; the doctor probes one path per node to prove both. An ignore rule does not stop an explicit `git add`. A credential committed to the PRIVATE companion stays in that history, so rotating it means replacing the credential itself. No tool here echoes a secret value.
 
-`secrets/billing-address.json` is the declared secret `billing_address` ([CONFIG.md](../../../CONFIG.md)), tracked deliberately in the PRIVATE companion. It is a JSON object with the closed set of string fields `first`, `last`, `street1`, `street2`, `city`, `state`, `zip`, `country` and `phone`: the address the payment card is registered at, which is not necessarily the ship-to. No script of this skill reads it. Its reader is a separate checkout tool (gpu-stock-monitor `astral5090-autocart.py`), which finds the companion through `SHOPPING_AGGREGATOR_CONFIG` only and stops when the variable or the file is missing. A profile never holds this address.
+`secrets/billing-address.json` is the declared secret `billing_address` (CONFIG.md), tracked deliberately in the PRIVATE companion. It is a JSON object with the closed set of string fields `first`, `last`, `street1`, `street2`, `city`, `state`, `zip`, `country` and `phone`: the address the payment card is registered at, which is not necessarily the ship-to. No script of this skill reads it. Its reader is a separate checkout tool (gpu-stock-monitor `astral5090-autocart.py`), which finds the companion through `SHOPPING_AGGREGATOR_CONFIG` only and stops when the variable or the file is missing. A profile never holds this address.
 
 ## Storage Lifecycle
 

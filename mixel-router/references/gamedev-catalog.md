@@ -6,7 +6,7 @@ Resolve paths starting with `skills/` in the upstream dispatcher from the instal
 `mixel-router/library/` folder. Follow your game's locked engine version and Mixel's
 export, sandbox and authorization rules when applying an example.
 
-[Engine and task dispatcher](../library/router/SKILL.md) · [Version support](../library/docs/VERSION-SUPPORT.md) · [Apache license](../library/LICENSE) · [Copyright notice](../library/NOTICE)
+[Engine and task dispatcher](../library/router/SKILL.md) · Version support · Apache license · Copyright notice
 
 ## disciplines
 

@@ -36,7 +36,7 @@ cross a subprocess boundary. Two supported paths instead:
 
 ## Algorithm
 
-Implementation: [`scripts/gepa.mjs`](../../scripts/gepa.mjs).
+Implementation: `scripts/gepa.mjs`.
 
 1. `import('@metaharness/darwin/gepa')`; on MODULE_NOT_FOUND fall back to a
    one-time `npm install --prefix ~/.ruflo/darwin-cache-<pin>` and import

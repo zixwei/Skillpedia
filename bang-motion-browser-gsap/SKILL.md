@@ -370,7 +370,7 @@ bagian 1 dan 1b. Ringkasnya:
    memintanya. Tanpa Node: buka `?debug=1`, scrub manual, screenshot.
 6. **Serahkan sebagai SATU `index.html` yang bisa diklik dua kali.** Output
    akhir tidak boleh butuh server/Node: CSS dan JS ditulis INLINE di dalam
-   berkas (module lokal `<script type="module" src="…">` diblokir CORS saat
+   berkas (module lokal `<script type="module" src``="…">` diblokir CORS saat
    dibuka lewat `file://`, module inline tidak), library dari CDN, aset
    (ikon/gambar) relatif di folder yang sama. Server no-cache
    (`scripts/serve.py`) hanya alat KERJA saat mengedit, bukan syarat

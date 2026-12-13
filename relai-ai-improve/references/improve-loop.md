@@ -156,7 +156,7 @@ the evidence.
    probe, not the objective; aim at the scenario.
    When feedback is unclear, consequential or inconsistent, trace the criterion to its requirement
    and inspect the evaluator implementation as needed, using permitted development evidence.
-   Follow [eval's conflict guidance](../../eval/references/test-design.md#checking-compatible-criteria);
+   Follow [eval's conflict guidance](../../relai-ai-eval/references/test-design.md#checking-compatible-criteria);
    inspect favorable grades too when evidence suggests a mismatch. Keep this investigation targeted
    and respect protected-evidence boundaries.
 4. **Alternatives.** Consider changes across the surfaces that shape behavior: context and memory,

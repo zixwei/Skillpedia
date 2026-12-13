@@ -5,7 +5,7 @@ investigation step can be retrieved and understood independently of the source c
 preceding steps.
 
 The original corpus materials in this directory, including the curated examples,
-are available under the [MIT License](LICENSE). Third-party materials remain
+are available under the [MIT License](../LICENSE). Third-party materials remain
 subject to their original license terms.
 
 ## Contents

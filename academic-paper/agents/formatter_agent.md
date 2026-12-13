@@ -647,8 +647,8 @@ Step 6: Package Output
 | `**bold**` | `\textbf{bold}` | |
 | `*italic*` | `\textit{italic}` | |
 | `> blockquote` | `\begin{quote}...\end{quote}` | Used for long quotes (>=40 words) |
-| `[text](url)` | `\href{url}{text}` | Requires `hyperref` package |
-| `![caption](path)` | `\begin{figure}...\end{figure}` | With `\caption{}` and `\label{}` |
+| `[text]``(url)` | `\href{url}{text}` | Requires `hyperref` package |
+| `![caption]``(path)` | `\begin{figure}...\end{figure}` | With `\caption{}` and `\label{}` |
 | Markdown table | `\begin{tabular}...\end{tabular}` | Use `booktabs` for aesthetics |
 | `(Author, Year)` | `\citep{AuthorYear}` | Parenthetical -> `\citep` |
 | `Author (Year)` | `\citet{AuthorYear}` | Narrative -> `\citet` |

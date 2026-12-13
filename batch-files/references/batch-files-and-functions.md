@@ -179,7 +179,7 @@
 ## Elevated Privileges
 
 - **Check Elevation** — Multiple techniques: (1) `OPENFILES >NUL 2>&1` — fails if not elevated, but `OPENFILES` is 64-bit only and fails in 32-bit processes on 64-bit Windows. (2) `CACLS "%SYSTEMROOT%\system32\config\system"` — check errorlevel; works if CACLS is available. (3) Most reliable: `WHOAMI /Groups | FIND "12288" >NUL` — works correctly regardless of 32/64-bit process. Detect 32-bit process on 64-bit Windows: if `PROCESSOR_ARCHITEW6432` is set (equals AMD64), it is a 32-bit process in 64-bit OS.
-- **Set Elevation (UAC Prompt)** — Create a temporary VBScript on-the-fly: `Set UAC = CreateObject("Shell.Application")` then `UAC.ShellExecute "%~snx0", "%*", "%~sdp0", "runas", 1`. This restarts the batch file with elevated privileges. Variables are lost on restart (new process), so test elevation first thing. PowerShell check: `[Security.Principal.WindowsPrincipal]([Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)`.
+- **Set Elevation (UAC Prompt)** — Create a temporary VBScript on-the-fly: `Set UAC = CreateObject("Shell.Application")` then `UAC.ShellExecute "%~snx0", "%*", "%~sdp0", "runas", 1`. This restarts the batch file with elevated privileges. Variables are lost on restart (new process), so test elevation first thing. PowerShell check: `[Security.Principal.WindowsPrincipal]``([Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)`.
 
 ## Files and Folders
 

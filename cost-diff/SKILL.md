@@ -19,7 +19,7 @@ known-good snapshots.
 
 ## Algorithm
 
-Implementation: [`scripts/diff.mjs`](../../scripts/diff.mjs). Consumes the
+Implementation: `scripts/diff.mjs`. Consumes the
 stable JSON contract from `cost summary --format json`.
 
 1. Load `--baseline` and `--current` JSON snapshots.

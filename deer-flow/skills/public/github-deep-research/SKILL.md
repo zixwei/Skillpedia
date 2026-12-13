@@ -150,7 +150,7 @@ Save report as: `research_{topic}_{YYYYMMDD}.md`
 3. **Triangulate claims** - 2+ independent sources
 4. **Note conflicting info** - Don't hide contradictions
 5. **Distinguish fact vs opinion** - Label speculation clearly
-6. **CRITICAL: Always include inline citations** - Use `[citation:Title](URL)` format immediately after each claim from external sources
+6. **CRITICAL: Always include inline citations** - Use `[citation:Title]``(URL)` format immediately after each claim from external sources
 7. **Extract URLs from search results** - web_search returns {title, url, snippet} - always use the URL field
 8. **Update as you go** - Don't wait until end to synthesize
 

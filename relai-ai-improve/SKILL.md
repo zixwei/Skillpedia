@@ -10,7 +10,7 @@ account of why no change was kept.
 
 ## Choose the verification path first
 
-Apply the shared [purpose guidance](../start/template/README.md#establish-the-purpose) to the
+Apply the shared purpose guidance to the
 requested outcome before choosing verification or optimization. For measured work, connect the
 objective and guardrails to the relevant case distribution and outcome priorities. A clear
 deterministic fix needs no unrelated evaluation questionnaire.
@@ -21,7 +21,7 @@ deterministic fix needs no unrelated evaluation questionnaire.
   proportionally. A unit test of prompt loading does not prove better agent behavior.
 - **Measured improvement:** claims about agent performance need comparable behavioral evidence.
   Inspect existing runners, tests and results first. Read `relai/README.md`, or the bundled
-  [terms](../start/template/README.md#terms) when absent. Use the [start skill](../start/SKILL.md)
+  terms when absent. Use the [start skill](../start/SKILL.md)
   only when you need RELAI's managed records or checkers, and the [eval skill](../eval/SKILL.md)
   only for missing measurement capabilities or coverage. Reuse working project infrastructure.
   Follow [improve-loop](references/improve-loop.md) for focused analysis batches, repeated synthesis and
@@ -33,13 +33,13 @@ deterministic fix needs no unrelated evaluation questionnaire.
 An existing-results assessment may finish with a recommendation and evidence limits, without a
 candidate or new run. Read only the guidance needed for that assessment; do not start an experiment
 merely to complete the flow. Across all paths, maintain useful knowledge under the
-[shared policy](../start/template/README.md#maintain-useful-knowledge), respecting read-only work.
+shared policy, respecting read-only work.
 
 ## Establish the improvement agreement
 
 Reuse existing instructions or a loop contract that cover the agreement (`relai/README.md`,
 Terms). Apply the shared purpose guidance and
-[resource policy](../start/template/README.md#resources-and-expectations) to distinguish user
+resource policy to distinguish user
 authorization from your experimental plan. An ordinary improvement request defaults to pursuing a
 verified improvement within current authorization, keeping the incumbent when improvement is not
 established.
@@ -60,10 +60,10 @@ boundaries. Establish these from the request and project evidence before depende
 - **Scope:** the allowed agent files, model/settings changes, supporting work and off-limits surfaces.
 - **Resources:** applicable allowances, limits and their coverage. Ask for a missing limit when
   paid execution or the integration requires it, including a maximum concurrency before parallel
-  runs ([resource policy](../start/template/README.md#resources-and-expectations)); do not require
+  runs (resource policy); do not require
   every kind of cap for every task.
 - **Evidence and delivery:** record your provisional measurement and verification approach
-  ([eval: measure](../eval/references/measure.md)) under the shared policy. Reuse covered expectations
+  (eval: measure) under the shared policy. Reuse covered expectations
   and check-ins. Use a branch or worktree for review by default, or the user's working tree if
   already authorized. Preserve explicit user limits and requirements while adapting the approach.
 
@@ -78,7 +78,7 @@ each candidate is applied to the frozen tasks without re-freezing them
 ([comparing](../coding-evals/references/comparing.md), *Setups*), and everything below applies unchanged.
 With agent-neutral tests that several agents run, improve one agent at a time: its setup files,
 or its code when this repository develops it. The other agents' scores are context for the
-report, never targets ([agent-neutral](../eval/references/agent-neutral.md)).
+report, never targets ([agent-neutral](../relai-ai-eval/references/agent-neutral.md)).
 
 ## Done when
 
@@ -90,7 +90,7 @@ report, never targets ([agent-neutral](../eval/references/agent-neutral.md)).
   - Comparisons use comparable baseline and candidate runs; test selections and sampling, including baseline
     reuse, differing counts and unmatched cases, are recorded. Candidates stay within the agreed
     scope; changes to supporting tooling follow the shared
-    [adaptation policy](../start/template/README.md#adapting-supplied-implementations), preserving
+    adaptation policy, preserving
     measurement meaning or restoring comparable evidence before claiming improvement.
   - Accept an improvement only when evidence supports meaningful improvement within the claimed
     scope, the agreed guardrails hold within their bounds with supporting evidence, and the
@@ -134,7 +134,7 @@ suggested methods to the request while preserving authorization and honest evide
   the missing evidence supports a conclusion. Summarizer notices inform this judgment; successful
   execution of a comparison does not establish comparability.
 - Stop optimizing against a suspected bad test and investigate through the `eval` skill separately
-  ([criterion sources and conflicts](../eval/references/test-design.md#checking-compatible-criteria)).
+  ([criterion sources and conflicts](../relai-ai-eval/references/test-design.md#checking-compatible-criteria)).
   Preserve raw scores and the evidence for disagreement, including defects missed by favorable
   grades. When repair is outside scope, pause affected optimization and continue unaffected work
   only where the original objective and guardrails remain assessable. Ask when the disagreement

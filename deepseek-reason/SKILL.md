@@ -25,7 +25,7 @@ The prompt and any `--system` text are sent over the network to `api.deepseek.co
 
 ## Algorithm
 
-Implementation: [`scripts/reason.mjs`](../../scripts/reason.mjs).
+Implementation: `scripts/reason.mjs`.
 
 1. Read `DEEPSEEK_API_KEY` from env. Degrade gracefully when missing.
 2. POST to `/v1/chat/completions` with `{ model: 'deepseek-reasoner', messages, max_tokens? }`.

@@ -23,7 +23,7 @@ across commits or across forks of the same harness.
 
 ## Algorithm
 
-Implementation: [`scripts/bench.mjs`](../../scripts/bench.mjs).
+Implementation: `scripts/bench.mjs`.
 
 ### `--op create`
 1. Resolve `--repo` path; reject if missing.

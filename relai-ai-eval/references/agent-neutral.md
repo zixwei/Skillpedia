@@ -16,7 +16,7 @@ execution and evidence guarantees rather than requiring unused Harbor structure.
 
 ## Establish the boundary before scenarios
 
-Apply the shared [purpose guidance](../../start/template/README.md#establish-the-purpose) first:
+Apply the shared purpose guidance first:
 agent/model/setup choices do not establish the intended use, case selection or outcome priorities.
 Read the request, project evidence and existing decisions. Settle uncovered choices at `eval`'s
 opening checkpoint, recommending an approach and explaining what each choice changes:

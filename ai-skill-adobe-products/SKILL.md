@@ -9,18 +9,18 @@ metadata:
 
 # Context Router
 
-- Open when the task concerns Acrobat workflows, APIs or integrations. [Acrobat](references/acrobat/INDEX.md).
-- Open when the task concerns After Effects workflows, APIs or integrations. [After Effects](references/after-effects/INDEX.md).
-- Open when the task concerns Audition workflows, APIs or integrations. [Audition](references/audition/INDEX.md).
-- Open when the task concerns Shared Adobe platform workflows, APIs or integrations. [Shared Adobe platform](references/common-platform/INDEX.md).
-- Open when the task concerns Firefly workflows, APIs or integrations. [Firefly](references/firefly/INDEX.md).
-- Open when the task concerns Illustrator workflows, APIs or integrations. [Illustrator](references/illustrator/INDEX.md).
-- Open when the task concerns InCopy workflows, APIs or integrations. [InCopy](references/incopy/INDEX.md).
-- Open when the task concerns InDesign workflows, APIs or integrations. [InDesign](references/indesign/INDEX.md).
-- Open when the task concerns Media Encoder workflows, APIs or integrations. [Media Encoder](references/media-encoder/INDEX.md).
-- Open when the task concerns Photoshop workflows, APIs or integrations. [Photoshop](references/photoshop/INDEX.md).
-- Open when the task concerns Premiere Pro workflows, APIs or integrations. [Premiere Pro](references/premiere-pro/INDEX.md).
-- Open when the task spans several Adobe products or names none. [Reference index](references/INDEX.md).
+- Open when the task concerns Acrobat workflows, APIs or integrations. Acrobat.
+- Open when the task concerns After Effects workflows, APIs or integrations. After Effects.
+- Open when the task concerns Audition workflows, APIs or integrations. Audition.
+- Open when the task concerns Shared Adobe platform workflows, APIs or integrations. Shared Adobe platform.
+- Open when the task concerns Firefly workflows, APIs or integrations. Firefly.
+- Open when the task concerns Illustrator workflows, APIs or integrations. Illustrator.
+- Open when the task concerns InCopy workflows, APIs or integrations. InCopy.
+- Open when the task concerns InDesign workflows, APIs or integrations. InDesign.
+- Open when the task concerns Media Encoder workflows, APIs or integrations. Media Encoder.
+- Open when the task concerns Photoshop workflows, APIs or integrations. Photoshop.
+- Open when the task concerns Premiere Pro workflows, APIs or integrations. Premiere Pro.
+- Open when the task spans several Adobe products or names none. Reference index.
 
 # Context For Open Source
 

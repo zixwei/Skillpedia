@@ -51,7 +51,7 @@ The builder defaults to an isolated installation under `.agents/test`, verifies 
 
 ### 2. Prepare consistent SCF, NSCF and Wannier inputs
 
-[Templates](resources/templates/) provide a silicon starting point with identical explicit cells and atoms, plus all 64 NSCF k-points. They are **not** a reproduction of the bundled tutorial matrices: the pseudopotential, cutoff, lattice constant and energy zero are separate choices.
+Templates provide a silicon starting point with identical explicit cells and atoms, plus all 64 NSCF k-points. They are **not** a reproduction of the bundled tutorial matrices: the pseudopotential, cutoff, lattice constant and energy zero are separate choices.
 
 Copy `template_scf.in`, `template_nscf.in`, `template.win` and `template.pw2wan` into the calculation directory as `scf.in`, `nscf.in`, `silicon.win` and `silicon.pw2wan`. Supply the named pseudopotential in `pseudo/` and record its source/hash, XC functional, cutoffs, occupations, spin/SOC settings and mesh convergence.
 

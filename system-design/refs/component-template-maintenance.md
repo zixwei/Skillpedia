@@ -29,9 +29,9 @@ Change log, references, contact info, example auth component, and template usage
 
 ## References
 
-- [API Documentation](docs/api.md)
+- API Documentation
 - [Database Schema](docs/schema.sql)
-- [Architecture Decision Records](docs/adr/)
+- Architecture Decision Records
 - [Source Code](https://github.com/example/resource-service)
 
 ## Contact

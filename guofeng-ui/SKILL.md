@@ -32,13 +32,13 @@ Every page is **Claude underneath, Chinese on top**:
 2. **Start from a template if one fits** — `assets/templates/` (`shop.html` brand/venue site with menu and booking form, `resume.html` printable CV, `product.html` AI-product landing page with live chat demo, `dashboard.html` admin/analytics back office with charts and an assistant column, `exhibit.html` exhibition/museum page with halls, timeline and booking, `festival.html` Spring Festival / campaign page with couplet hero, schedule and tickets). Copy it with the css/ and js/ folders, fix the `../css/` `../js/` paths, then edit the content — don't rebuild the layout. Head script and icon sprite are already inlined.
 3. **Read only what you need**:
    - [references/claude-base.md](references/claude-base.md) — always.
-   - [references/site.md](references/site.md) — any website: page skeleton, nav, footer, forms, pricing, FAQ, timeline, icons, dark-mode toggle, print.
-   - [references/app.md](references/app.md) — for AI products, chat UIs, dashboards, anything app-like.
+   - references/site.md — any website: page skeleton, nav, footer, forms, pricing, FAQ, timeline, icons, dark-mode toggle, print.
+   - references/app.md — for AI products, chat UIs, dashboards, anything app-like.
    - [references/themes/](references/themes/) — the chosen theme only.
-   - [references/atoms.md](references/atoms.md) — markup and rules for every Chinese component.
+   - references/atoms.md — markup and rules for every Chinese component.
    - [references/frameworks.md](references/frameworks.md) — the project uses React, Vue, Next.js, Nuxt, Svelte, Tailwind or a component library: where files go, head script, `Guofeng.observe()` on route change, Tailwind layer + token map.
    - [references/motion.md](references/motion.md) — whenever the page animates (every site page does): which motion per level, hero choreography, timing tokens, adding your own.
-   - [references/copywriting.md](references/copywriting.md) — when writing Chinese UI text, headlines or verse.
+   - references/copywriting.md — when writing Chinese UI text, headlines or verse.
    - [references/palette.md](references/palette.md) and [references/fonts.md](references/fonts.md) — when choosing extra colours or loading fonts.
    - [references/classes.md](references/classes.md) — the complete class list; check it before inventing a class.
 4. **Copy the assets into the project, don't retype them** (in a framework project follow frameworks.md instead of the plain-HTML steps):

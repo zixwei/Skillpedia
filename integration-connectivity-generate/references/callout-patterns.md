@@ -719,5 +719,5 @@ private class MyCalloutTest {
 
 - [Event Patterns](./event-patterns.md) - Platform Events and Change Data Capture
 - [Main Skill Documentation](../SKILL.md) - integration-connectivity-generate overview
-- [Named Credentials Templates](../assets/named-credentials/) - Authentication templates
-- [Callout Templates](../assets/callouts/) - Ready-to-use callout patterns
+- Named Credentials Templates - Authentication templates
+- Callout Templates - Ready-to-use callout patterns

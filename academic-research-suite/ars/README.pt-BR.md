@@ -46,7 +46,7 @@ A v3.3 foi inspirada no [**PaperOrchestra**](https://arxiv.org/abs/2604.05018) (
 
 ## Arquitetura e pipeline
 
-**👉 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — a visão completa do pipeline: diagrama de fluxo, matriz etapa por etapa, fluxo de acesso a dados, grafo de dependências entre skills, gates de qualidade e lista de modos.
+**👉 docs/ARCHITECTURE.md** — a visão completa do pipeline: diagrama de fluxo, matriz etapa por etapa, fluxo de acesso a dados, grafo de dependências entre skills, gates de qualidade e lista de modos.
 
 O documento de arquitetura substitui a longa descrição do pipeline que ficava aqui. Tudo sobre *o que roda em cada etapa* agora está em um só lugar.
 
@@ -57,9 +57,9 @@ O documento de arquitetura substitui a longa descrição do pipeline que ficava 
 - [Claude Code](https://docs.claude.com/en/docs/claude-code/setup) (versão mais recente; o empacotamento como plugin exige versões recentes)
 - `ANTHROPIC_API_KEY` exportada, ou definida na primeira execução do `claude`
 - *Opcional:* Pandoc para DOCX, tectonic + Source Han Serif TC para PDF em APA 7.0 (a saída em Markdown funciona sem nenhum dos dois)
-- *Opcional (Python de verdade):* necessário apenas para o guard de write-scope e alguns comandos opcionais; as skills principais são guiadas por prompts. Os detalhes, incluindo as observações para Windows sobre o Git Bash e o atalho falso de Python da Microsoft Store, estão em [docs/SETUP.md § Python (optional)](docs/SETUP.md#python-optional) (em inglês).
+- *Opcional (Python de verdade):* necessário apenas para o guard de write-scope e alguns comandos opcionais; as skills principais são guiadas por prompts. Os detalhes, incluindo as observações para Windows sobre o Git Bash e o atalho falso de Python da Microsoft Store, estão em docs/SETUP.md § Python (optional) (em inglês).
 
-> **Quais controles estão ativos no *seu* canal de instalação?** A disponibilidade varia conforme o canal de instalação. Veja o mapa por canal: [docs/CONTROL_AVAILABILITY.md](docs/CONTROL_AVAILABILITY.md).
+> **Quais controles estão ativos no *seu* canal de instalação?** A disponibilidade varia conforme o canal de instalação. Veja o mapa por canal: docs/CONTROL_AVAILABILITY.md.
 
 **Instalação como plugin (v3.7.0+, recomendada):**
 
@@ -70,13 +70,13 @@ O documento de arquitetura substitui a longa descrição do pipeline que ficava 
 
 **Confira se funciona:** execute `/ars-plan` e descreva um artigo em que você esteja trabalhando; o ARS vai iniciar um diálogo socrático para mapear a estrutura dos capítulos. Para um teste de uma só vez, experimente `/ars-lit-review "your topic"`.
 
-**👉 [docs/SETUP.md](docs/SETUP.md)** — guia completo: instalar o Claude Code, configurar chaves de API, Pandoc/tectonic opcionais para DOCX/PDF, verificação entre modelos (`ARS_CROSS_MODEL`) e seis métodos de instalação (plugin, skills de projeto, skills globais, claude.ai Project, repositório clonado e importação no Claude Science).
+**👉 docs/SETUP.md** — guia completo: instalar o Claude Code, configurar chaves de API, Pandoc/tectonic opcionais para DOCX/PDF, verificação entre modelos (`ARS_CROSS_MODEL`) e seis métodos de instalação (plugin, skills de projeto, skills globais, claude.ai Project, repositório clonado e importação no Claude Science).
 
-**👉 [docs/DATA_FLOWS.md](docs/DATA_FLOWS.md)** — o que sai da sua máquina (resolvedores bibliográficos, chamadas opcionais entre modelos que exigem consentimento, a verificação de atualização do plugin), o que fica em cache localmente, por quanto tempo e como desativar cada caminho.
+**👉 docs/DATA_FLOWS.md** — o que sai da sua máquina (resolvedores bibliográficos, chamadas opcionais entre modelos que exigem consentimento, a verificação de atualização do plugin), o que fica em cache localmente, por quanto tempo e como desativar cada caminho.
 
-**👉 [docs/RISK_REGISTER.md](docs/RISK_REGISTER.md)** — os riscos permanentes conhecidos pelo conjunto, quais controles existentes tratam de cada um, o estado das evidências por trás desses controles e o que continua em aberto.
+**👉 docs/RISK_REGISTER.md** — os riscos permanentes conhecidos pelo conjunto, quais controles existentes tratam de cada um, o estado das evidências por trás desses controles e o que continua em aberto.
 
-**Usa o Claude Science?** As cinco skills podem ser importadas diretamente: **Skills → Import from GitHub**, cole `https://github.com/Imbad0202/academic-research-skills`, clique em **Preview** e depois em **Import** (exige a v3.14.0+ deste repositório: o importador lê os caminhos explícitos das skills no manifesto do marketplace). As importações são retratos de um momento: importe de novo depois que o ARS for atualizado. As skills importadas trazem a metodologia do ARS (protocolos de pesquisa / escrita / revisão); a maquinaria específica do Claude Code — comandos de barra, hooks, orquestração de subagentes — não é transferida. Veja o Método 5 em [docs/SETUP.md](docs/SETUP.md) para mais detalhes.
+**Usa o Claude Science?** As cinco skills podem ser importadas diretamente: **Skills → Import from GitHub**, cole `https://github.com/Imbad0202/academic-research-skills`, clique em **Preview** e depois em **Import** (exige a v3.14.0+ deste repositório: o importador lê os caminhos explícitos das skills no manifesto do marketplace). As importações são retratos de um momento: importe de novo depois que o ARS for atualizado. As skills importadas trazem a metodologia do ARS (protocolos de pesquisa / escrita / revisão); a maquinaria específica do Claude Code — comandos de barra, hooks, orquestração de subagentes — não é transferida. Veja o Método 5 em docs/SETUP.md para mais detalhes.
 
 **Usa o Pi?** Instale o wrapper mantido pela comunidade dentro deste repositório com `pi install git:github.com/Imbad0202/academic-research-skills`. Ele mantém o conteúdo original do ARS como referência oficial e documenta a orquestração específica do Pi e as limitações de hooks. Veja [`pi/README.md`](pi/README.md).
 
@@ -88,7 +88,7 @@ O documento de arquitetura substitui a longa descrição do pipeline que ficava 
 
 ## Desempenho e custo
 
-**👉 [docs/PERFORMANCE.md](docs/PERFORMANCE.md)** — orçamentos de tokens por modo, estimativa do pipeline completo (cerca de US$ 3–7 para um artigo de 15 mil palavras, a preços de tabela de 2026-09, antes dos descontos de cache) e configurações recomendadas do Claude Code (Auto mode; Agent Team opcional).
+**👉 docs/PERFORMANCE.md** — orçamentos de tokens por modo, estimativa do pipeline completo (cerca de US$ 3–7 para um artigo de 15 mil palavras, a preços de tabela de 2026-09, antes dos descontos de cache) e configurações recomendadas do Claude Code (Auto mode; Agent Team opcional).
 
 ## Guias e artigos
 
@@ -277,7 +277,7 @@ You: "status"
 
 ## Detalhes das skills
 
-As responsabilidades de cada agente e os artefatos de cada etapa agora estão em [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md). Os números de versão ficam ancorados aqui para que os metadados de cada release fiquem em um só lugar.
+As responsabilidades de cada agente e os artefatos de cada etapa agora estão em `docs/ARCHITECTURE.md`. Os números de versão ficam ancorados aqui para que os metadados de cada release fiquem em um só lugar.
 
 ### Deep Research (v2.12.1)
 

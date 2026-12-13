@@ -27,13 +27,13 @@ people: it has no `<div class="wp-block-kadence-rowlayout">` wrapper and no
 
 **Rule 2 — Class names are built from `uniqueID` with no separator, usually.**
 `uniqueID` `abc123` gives `kadence-columnabc123`. A minority of blocks use a
-hyphen. Both lists are in [reference/save-markup.md](reference/save-markup.md).
+hyphen. Both lists are in reference/save-markup.md.
 Never put a generated class in `className`.
 
 **Rule 3 — Only use attributes that exist.** The editor silently discards
 unknown attribute names and wrong types, so invented attributes produce markup
 that validates perfectly and does nothing. Check
-[reference/block-attributes.md](reference/block-attributes.md) — all 62 blocks
+reference/block-attributes.md — all 62 blocks
 and 2,705 attributes, generated from the plugin's own manifests.
 
 **Rule 4 — Six blocks need `"kbVersion":2` or they do not render properly.**
@@ -57,8 +57,8 @@ to remember the list.
 
 | File | What it holds |
 |---|---|
-| [reference/save-markup.md](reference/save-markup.md) | Exact save HTML per block, class formulas, sourced-attribute rules |
-| [reference/block-attributes.md](reference/block-attributes.md) | Every attribute, type and default, generated from `block.json` |
+| reference/save-markup.md | Exact save HTML per block, class formulas, sourced-attribute rules |
+| reference/block-attributes.md | Every attribute, type and default, generated from `block.json` |
 | [reference/block-schema.json](reference/block-schema.json) | The same data, machine-readable, used by the linter |
 
 ## Pattern files

@@ -44,7 +44,7 @@ mcp_base_supercell_expansion(
 
 ### 2. Generate Training Data
 
-Sample off-equilibrium structures using the [mat-sample-pes-by-md](../../mat-sample-pes-by-md/SKILL.md) skill, then label with VASP via Atomate2.
+Sample off-equilibrium structures using the [mat-sample-pes-by-md](../../../mat-sample-pes-by-md/SKILL.md) skill, then label with VASP via Atomate2.
 
 ```bash
 venv/run mlip python skills/mat-sample-pes-by-md/scripts/sample_structures.py \

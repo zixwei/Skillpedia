@@ -66,4 +66,4 @@ node -e 'const fs=require("fs");let s=fs.readFileSync(".claude/workflows/my-work
   && node --check /tmp/wf.mjs && echo OK
 ```
 
-Run it with the `workflow-run` skill or `Workflow({ name: 'my-workflow' })`. Reference: `.claude/workflows/plugin-contract-audit.js`. See [ADR-0002](../../docs/adrs/0002-native-workflow-orchestration.md).
+Run it with the `workflow-run` skill or `Workflow({ name: 'my-workflow' })`. Reference: `.claude/workflows/plugin-contract-audit.js`. See ADR-0002.

@@ -22,10 +22,10 @@ selection results, separately from diagnostic notes. Follow the recorded rule.
 ## Held-out and final evidence
 
 The split roles and permitted reuse are in the project's `relai/README.md`
-([bundled terms](../../start/template/README.md#terms) when absent). When the held-out set is too small or
+(bundled terms when absent). When the held-out set is too small or
 unrepresentative to support selection, explain the limitation and offer a relevant held-out
 slice or a narrower claim; do not require an additional split to proceed. Final tests are not
-for choosing ([eval: benchmarks](../../eval/references/benchmarks.md)).
+for choosing (eval: benchmarks).
 
 ## Reporting
 

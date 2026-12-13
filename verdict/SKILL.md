@@ -16,14 +16,14 @@ option. Here a **verdict** is that
 recommendation with its confidence; elsewhere in the plugin the word means one judgment of a run
 or a task.
 
-Read `relai/README.md`, or the bundled [contract](../start/template/README.md) when absent. The
+Read `relai/README.md`, or the bundled contract when absent. The
 steps below are a starting point: adapt their order and effort to the request and what already
 exists.
 
 ## Agree what to measure
 
-Establish the purpose with the shared [purpose guidance](../start/template/README.md#establish-the-purpose)
-and ask with [the interaction guidance](../start/template/README.md#working-with-the-user):
+Establish the purpose with the shared purpose guidance
+and ask with the interaction guidance:
 options, consequences and a recommendation, the recommended option among them. Combine these with
 the coding-evals scope and task-selection checkpoint when tasks still need building; skip what the
 request, `decisions.md` or an agreement already settles. Explain each term a question uses by its
@@ -77,7 +77,7 @@ expectations*) describe, including the pilot, budget, concurrency and judge ques
 
 Copy [`scripts/verdict.py`](scripts/verdict.py) into `relai/bin/` and record the copy in
 `relai/UPSTREAM.md`. It uses `summarize.py` and `_common.py` there, so bring those up to the
-plugin's version first when they are older ([upgrades](../start/template/docs/upgrades.md)).
+plugin's version first when they are older (upgrades).
 
 1. Run it without `--decide-on`, one `--option` per option, with `--out
    relai/records/verdict/<date>-<slug>/`, to get the trade-off. It leaves out tasks that not every

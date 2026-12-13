@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <b>English</b>
+  简体中文 · <b>English</b>
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/45320cd7-cd98-4aa2-8159-1ef65ef7dcde
 
 ## Gallery
 
-Same components; switch the theme, the fusion level or light/dark. Page sources live in [`examples/`](examples/) and [`assets/templates/`](assets/templates/).
+Same components; switch the theme, the fusion level or light/dark. Page sources live in `examples/` and `assets/templates/`.
 
 <p align="center">
   <img src="docs/gallery/landing-dark.png" width="100%" alt="Ink · handscroll: AI product landing page (dark)">
@@ -128,7 +128,7 @@ One primary button per screen, accent in ≤ 2 places, one seal per region, patt
 </tr>
 <tr>
 <td valign="top"><b>Zero build, fits anywhere</b><br>
-Plain HTML + CSS custom properties + two small scripts. React, Vue, Next.js and Tailwind v4 setup in <a href="references/frameworks.md"><code>frameworks.md</code></a>.
+Plain HTML + CSS custom properties + two small scripts. React, Vue, Next.js and Tailwind v4 setup in <code>frameworks.md</code>.
 </td>
 <td valign="top"><b>Written for AI agents</b><br>
 <code>SKILL.md</code> tells the agent how to pick theme and level by page type, which docs to read, and what to check before delivery; <code>research/</code> holds 331 sourced element cards.
@@ -222,7 +222,7 @@ All three switches live on `<html>`:
 | Imperial `imperial` | palace and heritage brands, premium gifts |
 | Dunhuang `dunhuang` | cultural tourism, Silk Road, mineral-colour brands, museum education |
 
-Festive, Imperial and Dunhuang are strong flavours — use them only when the subject asks. Full rules in [`fusion-levels.md`](references/fusion-levels.md).
+Festive, Imperial and Dunhuang are strong flavours — use them only when the subject asks. Full rules in `fusion-levels.md`.
 
 </details>
 
@@ -241,15 +241,15 @@ python -m http.server 8001             # repo root: /examples/
 - Motion animates only `opacity` / `transform` (plus `filter` for ink effects), ≤ 40px travel, honours `prefers-reduced-motion`.
 - Page CSS uses semantic tokens only (`var(--text-2)`, `var(--accent)`), never raw hex.
 - Vertical text only for verse, titles and colophons: ≤ 2 columns, ≤ 10 characters each.
-- Run [`checklist.md`](references/checklist.md) before delivery. What is covered and what is out of scope: [COVERAGE.md](COVERAGE.md).
+- Run `checklist.md` before delivery. What is covered and what is out of scope: [COVERAGE.md](COVERAGE.md).
 
 ## FAQ
 
 **Does it work without Claude Code?** Yes. `SKILL.md` and `references/` are plain Markdown that other agents (Cursor, Codex…) can read as rules, and without an agent it is simply a CSS kit.
 
-**Any dependencies or build step?** No. Pages link the CSS and two small scripts and open straight in a browser. Font stacks go open web font → system fonts, so pages work offline; how to load the web fonts is in [`fonts.md`](references/fonts.md).
+**Any dependencies or build step?** No. Pages link the CSS and two small scripts and open straight in a browser. Font stacks go open web font → system fonts, so pages work offline; how to load the web fonts is in `fonts.md`.
 
-**React / Vue / Tailwind?** Yes — where files go, re-initialising after route changes and the Tailwind token map are in [`frameworks.md`](references/frameworks.md).
+**React / Vue / Tailwind?** Yes — where files go, re-initialising after route changes and the Tailwind token map are in `frameworks.md`.
 
 **Will it look like cheap "guochao"?** Restraint is in the rules: accent and seals are rationed, patterns stay in the background, no dragons, phoenixes or religious symbols as decoration, and Festive / Imperial / Dunhuang only when the content calls for them.
 
@@ -265,7 +265,7 @@ The checks need only Python 3. Regenerating screenshots needs Node.js and Playwr
 
 ## License
 
-[MIT](LICENSE). Third-party sources and font licences in [NOTICE](NOTICE); changes in [CHANGELOG.md](CHANGELOG.md).
+[MIT](LICENSE). Third-party sources and font licences in NOTICE; changes in [CHANGELOG.md](CHANGELOG.md).
 
 If you find it useful, a ⭐ star is much appreciated.
 
