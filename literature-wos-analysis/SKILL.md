@@ -5,7 +5,7 @@ description: Analyze WoS cited references to build co-citation clusters, annual 
 
 # WoS Citation Analysis
 
-Read [shared contract](../../references/shared-contract.md) and [WoS methods](../../references/wos-methods.md).
+Read shared contract and WoS methods.
 
 Run `wos_analysis.py --input SAVEDRECS --output OUTPUT`. Both WoS tab-separated and tagged plain text are supported. Require TI/PY/CR; check UT uniqueness, reference coverage and export date. Preserve raw reference variants; normalize single unambiguous DOI, leave multi-DOI references unresolved.
 
