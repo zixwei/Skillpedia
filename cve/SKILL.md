@@ -7,7 +7,11 @@ metadata:
   when_to_use: "cve, CVE, known vulnerability, public exploit, version-specific, plugin vulnerability, CMS exploit, WordPress vulnerability, vulnerable software, patched, unpatched, joomla vulnerability, drupal vulnerability, apache struts, spring4shell, log4j, log4shell, exploit-db, public PoC, n-day exploit, cve_lookup, cve_poc_lookup"
   tags: web-application, cve, known-exploit, n-day, public-poc
   mitre_attack: T1190, T1203, T1059
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

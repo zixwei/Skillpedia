@@ -5,7 +5,6 @@ license: CC-BY-4.0
 license_source: https://github.com/sickn33/agentic-awesome-skills/blob/main/LICENSE-CONTENT
 compatibility: Public pages and REST API require network access to Entropy Box. No credentials are required. Direct API use needs an HTTP client; allow at least 180 seconds for /api/consult.
 category: research
-risk: critical
 source: community
 source_repo: chenli-yy/entropy-box-public
 source_type: community
@@ -28,7 +27,12 @@ metadata:
   repository: https://github.com/chenli-yy/entropy-box-public
   upstream-api-version: "2.0.0"
   last-reviewed: "2026-09-04"
+risk: high
+risk_note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含可执行攻击步骤。授权声明: 仅限已获书面授权的安全测试与防御研究; 未经授权对任何系统使用后果自负。使用前请人工审查。
+
 # Entropy Box
 
 Entropy Box is an agent-native knowledge compiler and capability substrate for
