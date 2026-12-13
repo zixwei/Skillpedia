@@ -39,7 +39,7 @@ ADR-235 follow-up and not available yet.
 
 ## Algorithm
 
-Implementation: [`scripts/learn.mjs`](../../scripts/learn.mjs).
+Implementation: `scripts/learn.mjs`.
 
 1. Validate `--repo` exists when given; export it as `$METAHARNESS_REPO`.
 2. Invoke the pinned `metaharness` binary (`metaharness@~0.4.1`, local install
