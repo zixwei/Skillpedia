@@ -11,7 +11,7 @@ the benchmark itself would, with its splits respected, and a small budget still 
 
 The steps below and `benchmark.py` are the default way to reach this goal. Benchmarks bring
 their own formats, runners and quirks: adapt, extend or replace these defaults to fit them under
-the shared [adaptation policy](../../start/template/README.md#adapting-supplied-implementations).
+the shared [adaptation policy](../../relai-ai-start/template/README.md#adapting-supplied-implementations).
 What stays fixed is listed under *Rules*: the benchmark's own scorer, its pinned version, the
 agreed split roles and protection of final evidence, and errors kept apart from scores. A change
 to any of those changes what is measured and follows the controlled repair process.

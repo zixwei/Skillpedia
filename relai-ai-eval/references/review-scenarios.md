@@ -7,7 +7,7 @@ the test review after the build costs a rebuild, a new grader preview and anothe
 Judge on evidence you can quote.
 
 For project-native work, use the supplied project equivalents of the paths below, plus the
-bundled [shared contract](../../start/template/README.md) when no project copy exists.
+bundled [shared contract](../../relai-ai-start/template/README.md) when no project copy exists.
 
 Read: the scenarios file (`relai/records/eval/<date>-scenarios.md`); each scenario's source (the
 run, feedback, risk page, requirement or public report it cites); any drafted instruction or
@@ -15,7 +15,7 @@ starting data; `relai/decisions.md`. Do not read the author's notes or reasoning
 
 Check each proposed test, with a verdict (pass, fail, unsure) and quoted evidence:
 
-First assess the suite against the shared [purpose guidance](../../start/template/README.md#establish-the-purpose):
+First assess the suite against the shared [purpose guidance](../../relai-ai-start/template/README.md#establish-the-purpose):
 the user-confirmed intended use, selection/difficulty and relevant outcome priorities, with
 assumptions distinguished. A setup choice alone is insufficient. Flag unresolved consequential
 preferences as **User decides**; do not settle them through reviewer delegation. Check that

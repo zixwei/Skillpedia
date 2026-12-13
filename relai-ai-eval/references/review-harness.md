@@ -6,7 +6,7 @@ real agent doing its real work and the evaluators see what it actually did. Fail
 on evidence you can quote, never on speculation.
 
 For project-native work, use the supplied project equivalents of the paths and results below,
-plus the bundled [shared contract](../../start/template/README.md) when no project copy exists.
+plus the bundled [shared contract](../../relai-ai-start/template/README.md) when no project copy exists.
 Missing RELAI filenames alone are not a finding; verify the same evidence and guarantees.
 
 Read: `relai/README.md` and `relai/docs/`, `relai/relai.toml`, `relai/decisions.md`, everything under

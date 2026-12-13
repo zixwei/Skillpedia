@@ -5,7 +5,7 @@ only read. A test is good when it fails if the agent lacks the behavior and pass
 Judge on evidence you can quote.
 
 For project-native work, use the supplied project equivalents of the paths and results below,
-plus the bundled [shared contract](../../start/template/README.md) when no project copy exists.
+plus the bundled [shared contract](../../relai-ai-start/template/README.md) when no project copy exists.
 Missing RELAI filenames alone are not a finding; verify the same evidence and guarantees.
 
 Read: `relai/README.md` and `relai/docs/files.md`; the test directory (`task.toml`, `README.md`, scenario and input files,
@@ -17,7 +17,7 @@ rather than require another artifact.
 Check, with a verdict (pass, fail, unsure) and quoted evidence for each:
 
 1. **Measures the intended outcome.** The test contributes to the agreed purpose, case selection
-   and outcome priorities under the shared [purpose guidance](../../start/template/README.md#establish-the-purpose).
+   and outcome priorities under the shared [purpose guidance](../../relai-ai-start/template/README.md#establish-the-purpose).
    The scenario exercises the stated behavior and its evaluators reward it. Flag uncovered
    consequential user choices; scenario approval alone does not settle them. Accept valid
    alternative paths when they exercise the same required behavior; completion without a claimed challenge does not establish that capability.
@@ -41,7 +41,7 @@ Check, with a verdict (pass, fail, unsure) and quoted evidence for each:
    without the behavior would score low; a missing required deliverable scores the minimum;
    a structurally broken recording errors instead of scoring zero; nothing rewards activity in place of outcome.
 6. **Useful feedback.** Every score below full marks says what was missing and what full marks need.
-   Check the [feedback contract](../../start/template/docs/files.md#feedback), including the
+   Check the feedback contract, including the
    intended behavior and relevant evidence for favorable scores.
 7. **Faithful to its source.** A test from a run keeps the original input; one from a requirement
    matches the requirement's text. Verify criterion sources and applicability using
