@@ -17,7 +17,7 @@ is "which MESSAGES were expensive?". cost-session answers that.
 
 ## Algorithm
 
-Implementation: [`scripts/session.mjs`](../../scripts/session.mjs).
+Implementation: `scripts/session.mjs`.
 
 1. Resolve session jsonl: `--session-id <id>` (scans `~/.claude/projects/*/`)
    or `--latest` (default; picks most-recently-modified jsonl).

@@ -10,7 +10,7 @@ and checker commands below describe that implementation, with project-native equ
 
 ## Start
 
-Read the [relevant execution guarantees](../../start/template/README.md#fixed-rules) in the project
+Read the relevant execution guarantees in the project
 contract and only the `relai/docs/` formats this integration uses; check its
 prerequisites for the selected runner and fix what fails.
 For dependencies that can change scenario validity between trials, establish the integration's

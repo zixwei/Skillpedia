@@ -95,7 +95,7 @@ Capability profiles are grounded in `modeldial.com` Coding Leaderboard v2 (2026-
 
 ## 5. `codex-sol` 派工与 `codex-gc` 安全回收速查（Windows & macOS 双平台通用）
 
-本机已装 `cospan` 时，常规任务默认优先走受限 `cospan`；未安装时使用零额外依赖的 `codex-sol` + `codex-gc`，特殊任务仍必须走 `codex-sol`（见下）。工单统一写入 `<Artifact Directory Path>/scratch/sol-tasks/<task>.prompt.md`（模板见 [references/prompt-templates.md](references/prompt-templates.md)）；使用 `codex-sol` 时异步调用（`WaitMsBeforeAsync: 5000`）。
+本机已装 `cospan` 时，常规任务默认优先走受限 `cospan`；未安装时使用零额外依赖的 `codex-sol` + `codex-gc`，特殊任务仍必须走 `codex-sol`（见下）。工单统一写入 `<Artifact Directory Path>/scratch/sol-tasks/<task>.prompt.md`（模板见 references/prompt-templates.md）；使用 `codex-sol` 时异步调用（`WaitMsBeforeAsync: 5000`）。
 
 - **Windows**：直接调用 `codex-sol` / `codex-gc`（位于 `%USERPROFILE%\.local\bin\`）；若新机尚未安装，可直接使用本 Skill 内置的 `python3 scripts/codex-sol.py` 或将 `scripts/win/*` 复制到 `%USERPROFILE%\.local\bin\`。
 - **macOS / Linux**：导入 Skill 后可直接调用 `python3 <skill_dir>/scripts/codex-sol.py` 和 `python3 <skill_dir>/scripts/codex-gc.py`（无需额外依赖）；推荐运行一次 `bash <skill_dir>/scripts/install-mac.sh` 安装到 `~/.local/bin/codex-sol` 和 `~/.local/bin/codex-gc` 以便全局前缀放行。Python 版同时兼容 `--prompt-file` 与 `-PromptFile` 参数风格。

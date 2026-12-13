@@ -90,7 +90,7 @@ part of the design and disclosed.
   hero is not the social card.
 - Use a release body with the same hero and gallery links, not a bare asset
   list.
-- Alt text is mandatory: `![Bandits routing after their chief falls](...)`.
+- Alt text is mandatory: `![Bandits routing after their chief falls]``(...)`.
 
 **Nexus Mods**
 

@@ -167,12 +167,12 @@ Selama pengembangan boleh multi-file (css/, js/) + server no-cache. Tapi yang
 DISERAHKAN adalah satu `index.html` yang bisa diklik dua kali:
 
 - `<style>` dan `<script type="module">` ditulis inline. Alasannya teknis:
-  Chrome menolak `<script type="module" src="js/app.js">` dari `file://`
+  Chrome menolak `<script type="module" src``="js/app.js">` dari `file://`
   (origin `null` → CORS), sedangkan module inline boleh meng-`import` dari
   CDN https tanpa masalah.
 - Import map + GSAP/Three dari CDN tetap dipakai (butuh internet, tidak butuh
   server). Font Google juga.
-- Aset lokal (ikon, gambar) cukup path relatif — `<img src="icon.png">`
+- Aset lokal (ikon, gambar) cukup path relatif — `<img src``="icon.png">`
   aman di `file://`.
 - Hindari `fetch()`/XHR ke berkas lokal — itu diblokir di `file://`.
 - Node/puppeteer hanya untuk render MP4; jangan sampai user mengira opener

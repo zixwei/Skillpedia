@@ -196,7 +196,7 @@ Pass plans on stdin using `--plan -` and a quoted heredoc delimiter that does no
 - Never guess, reconstruct, or reassemble URLs. If a source genuinely has no URL, use its plain label. Never emit empty links. Prefer readable labels over bare URLs where the governing contract permits them.
 - Preserve footer links under LAW 5.
 
-**LAW 8 post-synthesis self-check:** First preserve all citations required by governing instructions. On hidden-link hosts, add missing known `[name](url)` links. On visible-URL hosts, replace links with plain labels only when optional. Regenerate at most once. The final checklist supplements this check; it never replaces it. Never remove a required citation to satisfy LAW 1.
+**LAW 8 post-synthesis self-check:** First preserve all citations required by governing instructions. On hidden-link hosts, add missing known `[name]``(url)` links. On visible-URL hosts, replace links with plain labels only when optional. Regenerate at most once. The final checklist supplements this check; it never replaces it. Never remove a required citation to satisfy LAW 1.
 
 **LAW 9 - QUOTE THE COMMUNITY; NEVER NARRATE THE TOOLING.** When `## Top Community Comments` or `## Best Takes` holds comments or `said` lines the nothing-solid floor kept, the report's best six quotes, verbatim or translated, each get a quote line (synthesis PULLED QUOTE); others may be quoted inline, attributed. Do not create a separate Comments section. Weigh high-vote reactions as substantive signal. Link sources in the paragraph, URLs verbatim; apply governing citations and LAW 8. Never narrate engine mechanics, name collisions, noisy columns, or internal failures in the deliverable. Present supported facts about the subject; engine health belongs in diagnostics.
 

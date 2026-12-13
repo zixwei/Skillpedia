@@ -30,7 +30,7 @@ moves them — without retraining the foundation model.
 
 ## Algorithm
 
-Implementation: [`scripts/evolve.mjs`](../../scripts/evolve.mjs).
+Implementation: `scripts/evolve.mjs`.
 
 1. Validate args (`--repo` exists, caps on `--generations` ≤ 50, `--children`
    ≤ 20, `--concurrency` ≤ 8, sandbox/selection/mutator are known values).

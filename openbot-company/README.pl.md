@@ -10,7 +10,7 @@
 
 ## Co to jest?
 
-OpenBot udostępnia środowisko agentów, ich sesje, wiadomości, kolejki i dostęp z aplikacji. Starter dostarcza strukturę firmy, gotowe role, instrukcje tworzenia zespołu i wspólne pliki. Nie instaluje drugiego runtime'u i nie zastępuje [Agent Workspace](../../README.pl.md).
+OpenBot udostępnia środowisko agentów, ich sesje, wiadomości, kolejki i dostęp z aplikacji. Starter dostarcza strukturę firmy, gotowe role, instrukcje tworzenia zespołu i wspólne pliki. Nie instaluje drugiego runtime'u i nie zastępuje Agent Workspace.
 
 | Agent Workspace (rdzeń) | Company Starter (opcja) |
 | --- | --- |
@@ -159,6 +159,6 @@ python3 -m unittest discover -s tests -v
 
 Uruchom w katalogu rozszerzenia. Testy dotyczą plików, routera, kontraktów ról i ochrony istniejących danych, a nie integracji z działającą aplikacją.
 
-[Starter](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Manifest](team.json) · [Agent Workspace](../../README.pl.md)
+[Starter](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Manifest](team.json) · Agent Workspace
 
 <p align="center"><b>Jedno polecenie. Cały zespół. Workspace, który pamięta.</b><br><a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="../../LICENSE">MIT</a></p>

@@ -297,7 +297,7 @@ AFNetworking, the FBSDK family, Google libraries, Flutter plugins such as
 `connectivity_plus` and `image_picker_ios`, and so on. **Any version** of a
 listed SDK counts, as does anything that repackages one. Binary dependencies
 also need a valid signature.
-Mirror of the list: [`../scripts/data/apple-sdk-manifest-list.txt`](../scripts/data/apple-sdk-manifest-list.txt)
+Mirror of the list: `../scripts/data/apple-sdk-manifest-list.txt`
 Source: <https://developer.apple.com/support/third-party-SDK-requirements/>
 
 ## PrivacyInfo.xcprivacy structure

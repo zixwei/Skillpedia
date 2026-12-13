@@ -39,7 +39,7 @@ references/           engine schemas & research workflow notes
 ## Adding an engine
 
 1. Verify the API contract against its live docs; record it in
-   [`references/engine-notes.md`](references/engine-notes.md).
+   `references/engine-notes.md`.
 2. Implement `engineXxx(ctx)` in both `search.mjs` and `search.py`:
    input `ctx = {query, n, days, lang, timeout, env}`, output
    `[{title, url, snippet}]`. Throw on failure — the runner isolates engines.

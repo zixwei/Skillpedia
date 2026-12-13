@@ -44,7 +44,7 @@
 - [ ] `[core]` AI API cost protection — billing alerts, max_tokens в вызовах, dev/prod ключи раздельные
 - [ ] `[advanced]` Backup strategy — managed DB backup или backup script, git remote + данные
 
-**Детали с командами проверки и планом действий при утечке**: [SECURITY.md](layers/SECURITY.md) + [SECURITY-EXTRA.md](layers/SECURITY-EXTRA.md)
+**Детали с командами проверки и планом действий при утечке**: SECURITY.md + SECURITY-EXTRA.md
 
 ---
 
@@ -61,7 +61,7 @@
 - [ ] `[core]` README.md — существует, описывает проект, есть Quick Start для людей (не путать с CLAUDE.md)
 - [ ] `[quality]` Миграции БД — alembic/prisma/knex настроен (только если проект имеет БД)
 
-**Детали с командами проверки и примерами**: [FOUNDATION.md](layers/FOUNDATION.md) + [FOUNDATION-EXTRA.md](layers/FOUNDATION-EXTRA.md)
+**Детали с командами проверки и примерами**: FOUNDATION.md + FOUNDATION-EXTRA.md
 
 > `.gitignore` и `.env.example` проверяются в Слое 0 (Безопасность) — там же проверяется покрытие runtime/IDE/Claude Code паттернов.
 
@@ -85,7 +85,7 @@
 - [ ] `[cc]` PreToolUse хуки — pattern reminders + блокировка опасных команд (merge, rm -rf)
 - [ ] `[quality]` Error monitoring — Sentry/LogRocket/Axiom настроен, SENTRY_DSN в env
 
-**Детали с командами проверки и примерами**: [QUALITY.md](layers/QUALITY.md) + [QUALITY-EXTRA.md](layers/QUALITY-EXTRA.md) + [QUALITY-PROD.md](layers/QUALITY-PROD.md)
+**Детали с командами проверки и примерами**: QUALITY.md + QUALITY-EXTRA.md + QUALITY-PROD.md
 
 ---
 
@@ -97,7 +97,7 @@
 - [ ] `[cc]` Агенты — базовая тройка (code-reviewer, debugger, software-architect) в `.claude/agents/`, с descriptions и tool restrictions
 - [ ] `[cc]` Доменные правила — `.claude/rules/` с `paths:` frontmatter, покрывают async/security/framework
 
-**Детали с командами проверки и примерами**: [INTELLIGENCE.md](layers/INTELLIGENCE.md)
+**Детали с командами проверки и примерами**: INTELLIGENCE.md
 
 ---
 
@@ -112,7 +112,7 @@
 - [ ] `[cc]` SessionStart compact хук — контекст-ремайндер после compaction (критичные правила проекта)
 - [ ] `[cc]` Хук уведомлений — macOS/Linux оповещение когда Claude ждёт ввода
 
-**Детали с командами проверки и примерами**: [CONTEXT.md](layers/CONTEXT.md)
+**Детали с командами проверки и примерами**: CONTEXT.md
 
 ---
 
@@ -129,7 +129,7 @@
 - [ ] `[core]` Установщик хуков — scripts/install-hooks.sh + make hooks, symlinks в .git/hooks/
 - [ ] `[quality]` Оптимизация скиллов — disable-model-invocation: true на command-runner скиллах (/test, /status)
 
-**Детали с командами проверки и примерами**: [DX.md](layers/DX.md) + [DX-EXTRA.md](layers/DX-EXTRA.md)
+**Детали с командами проверки и примерами**: DX.md + DX-EXTRA.md
 
 ---
 

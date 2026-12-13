@@ -34,7 +34,7 @@ Both paths give comparable GB rankings for typical drug-protein systems, but the
 
 ### 1. Basic usage (protein + ligand, short HTVS-style MD)
 
-For the 1-5 ns production runs typical in the [HTVS workflow](../../.agents/workflows/drug-hit-finding-htvs.md):
+For the 1-5 ns production runs typical in the HTVS workflow:
 
 ```bash
 ${CLAUDE_SKILL_DIR}/../../venv/run cpu+openmm python ${CLAUDE_SKILL_DIR}/scripts/compute_mmgbsa.py \
@@ -195,7 +195,7 @@ The same caveats from sections 3 and 5 (replicates beat single-run SEM, charge s
 
 ### 7. Integration with the HTVS workflow
 
-In the [HTVS workflow](../../.agents/workflows/drug-hit-finding-htvs.md), MM-GBSA is run after MD refinement (Stage 8) as an additional ranking signal. Combined with trajectory stability metrics (RMSD, H-bonds, contacts from [drug-trajectory-analysis](../drug-trajectory-analysis/SKILL.md)), it provides a more complete picture of binding quality than docking scores alone.
+In the HTVS workflow, MM-GBSA is run after MD refinement (Stage 8) as an additional ranking signal. Combined with trajectory stability metrics (RMSD, H-bonds, contacts from [drug-trajectory-analysis](../drug-trajectory-analysis/SKILL.md)), it provides a more complete picture of binding quality than docking scores alone.
 
 ## Constraints
 

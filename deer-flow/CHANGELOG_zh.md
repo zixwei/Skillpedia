@@ -2238,7 +2238,7 @@
   链接的 Markdown。`ReadabilityExtractor.extract_article` 现在把抽取结果中
   出现的 `<body>` 或 `<title>` 标记——成功的抽取总会剥离它们——视为原始
   文档信号，并替换为已解析 HTML 的 `<body>` 内部内容，锚点因此以
-  `[text](href)` 保留。输入净化的权威标签清点会豁免新的正文抽取正则
+  `[text]``(href)` 保留。输入净化的权威标签清点会豁免新的正文抽取正则
   所匹配的普通 HTML `body` 标签。([#7412])
 
 - **知识：** 知识管理扩展现在接受大小写不敏感的上传媒体类型。
@@ -2516,7 +2516,7 @@
   `FileNotFoundError`；而对端 `mark()` 仍打开着新记录做 `fsync` 时，Windows 下
   `PermissionError` 则有意保持为错误。([#7313])
 
-- **前端：** 助手消息中的相对链接（如 `[Report](report.md)`）现在会解析到
+- **前端：** 助手消息中的相对链接（如 `[Report]``(report.md)`）现在会解析到
   线程制品：在消息列表内，一个无 scheme、不以 `/` 或 `..` 段开头、且恰好后缀匹配
   一个制品的路径会在新标签页中打开它；匹配为零个或多个时渲染为不可点击的纯文本，
   而不是让浏览器把链接按聊天路由解析成损坏的 `/workspace/chats/<file>` 线程
@@ -3793,7 +3793,9 @@
 
 - **沙箱：** 远程沙箱提供方对 `read_file` 行号范围的切分现在与 `LocalSandbox`
   一致。E2B、BoxLite、Tenki 与 OpenSandbox 提供方此前用 `str.splitlines()` 切分
-  范围读取，该函数还会在裸 `\r`、`\f`、`\v`、`\x85`、` `/` ` 及其它控制分隔符处
+  范围读取，该函数还会在裸 `\r`、`\f`、`\v`、`\x85`、`
+`/`
+` 及其它控制分隔符处
   断行，因此同一个行号 N 在远程与本地沙箱指向不同的行：更新以裸 `\r` 结尾的
   进度日志读出来是截断的，而标记里写的是 `start_line=30`；在这些提供方上
   `read_file(start_line=30)` 返回的却是第 15 行的下半段。新增
@@ -9861,7 +9863,7 @@
 
 - **web-fetch：** 抽取出的 Markdown 里的相对目标现在会按其来源页面解析。Jina、
   Browserless 与 InfoQuest 原样返回 HTML 中书写的链接，因此位于
-  `https://example.com/docs/current` 的页面会产出 `[Next](../next)`，让智能体拿
+  `https://example.com/docs/current` 的页面会产出 `[Next]``(../next)`，让智能体拿
   不到任何可以继续跟进的 URL。三个 provider 现在都会把请求的 URL 传给共享抽取
   器，由它把锚点与图片目标相对该 URL、或相对首个可用的文档 `<base>` 解析；只改
   写目标属性的取值，而不是序列化另一棵解析树，因此畸形的标记、注释、脚本与属性
@@ -9983,7 +9985,7 @@
   都被经 `sendRichMessage` 以 `rich_message.markdown` 发送，而后者会合并单个
   换行，并剥掉菜单所依赖的 `<name>` / `<skill-name>` / `<task>` 尖括号
   token。现在只有 `rich_messages` 已启用 *且* 文本确实包含某种富文本构造，即
-  围栏代码块、表格行或分隔行、任务列表、`[text](url)` 链接、粗体、斜
+  围栏代码块、表格行或分隔行、任务列表、`[text]``(url)` 链接、粗体、斜
   体、`<details>` 块或 `$$` 数学式时，消息才会以富文本形式发送。该检测器刻意
   保守，要求表格必须让该行以 `|` 开头，因此 `/help` 中像
   `/goal [condition|clear]` 这样的一行永远不会触发它。([#5470])

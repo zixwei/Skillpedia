@@ -793,4 +793,4 @@ Persona dimension expectations vary by culture. For global agents, consider per-
 
 ## Change History
 
-See [CHANGELOG.md](../CHANGELOG.md) for the full version history.
+See CHANGELOG.md for the full version history.

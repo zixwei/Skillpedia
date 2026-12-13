@@ -321,8 +321,7 @@ footer = """
 {% for release in releases -%}
     {% if release.version -%}
         {% if release.previous.version -%}
-            [{{ release.version | trim_start_matches(pat="v") }}]: \
-                https://github.com/owner/repo/compare/{{ release.previous.version }}...{{ release.version }}
+            [{{ release.version | trim_start_matches(pat="v") }}]: https://github.com/owner/repo/compare/{{ release.previous.version }}...{{ release.version }}
         {% endif -%}
     {% else -%}
         [unreleased]: https://github.com/owner/repo/compare/{{ release.previous.version }}...HEAD

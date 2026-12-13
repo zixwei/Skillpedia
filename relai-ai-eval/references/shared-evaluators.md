@@ -57,7 +57,7 @@ trajectory.
   requires, then judges the agent's outputs and actions against that. Check that they are correct,
   consistent with information available to the agent, and free of unsupported claims, with clarity
   and completeness where required. Follow the shared
-  [feedback contract](../../start/template/docs/files.md#feedback).
+  feedback contract.
 - Derive applicability from the [requirement sources](test-design.md#choosing-what-to-evaluate-from-a-run-and-feedback),
   including when asking, declining or taking no action satisfies them.
 

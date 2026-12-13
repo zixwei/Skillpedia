@@ -14,7 +14,7 @@ The next agent reads `ACTIVE_CONTEXT.md` and nothing else first. Make that enoug
 ## Steps
 
 1. Update the task once in `TASKS.md`: status, owner, evidence link, next action. Do not copy the task anywhere else.
-2. Rewrite `ACTIVE_CONTEXT.md` (it is a snapshot, not a log) with [the handoff template](../../../templates/handoff.md):
+2. Rewrite `ACTIVE_CONTEXT.md` (it is a snapshot, not a log) with the handoff template:
    - current outcome and task ID;
    - what changed this session, with paths;
    - verified vs not verified;

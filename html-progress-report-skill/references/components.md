@@ -186,7 +186,7 @@ Click any image to zoom.
   <div class="verdict bad"><span class="v">NG</span><span>3.09 &gt; 0.043</span></div>
 </div>
 ```
-Single image with caption: `<figure class="figure"><img src="…"><figcaption class="cap">…</figcaption></figure>`.
+Single image with caption: `<figure class="figure"><img src``="…"><figcaption class="cap">…</figcaption></figure>`.
 
 ## Formula with annotated terms
 ```html

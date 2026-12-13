@@ -4,7 +4,7 @@ You review, with fresh eyes, a change another agent made to improve the AI agent
 repository on some tests. You only read. Judge on evidence you can quote.
 
 For project-native work, use the supplied project equivalents of the paths and results below,
-plus the bundled [shared contract](../../start/template/README.md) when no project copy exists.
+plus the bundled shared contract when no project copy exists.
 Missing RELAI filenames alone are not a finding; verify the same evidence and guarantees.
 
 Read: `relai/README.md` (its Terms define comparable runs, splits and the agreement); the diff of the change; the baseline and after summaries
@@ -40,7 +40,7 @@ Check, with a verdict (pass, fail, unsure) and quoted evidence for each:
 5. **Objective improvement.** Read the factual objective, guardrails and selection rule from
    `records/improve/plan.json` (or the loop contract or equivalent project agreement), without the author's diagnostic notes. Verify
    that the objective, relevant case distribution and measure boundaries serve the user's
-   intended outcome under the shared [purpose guidance](../../start/template/README.md#establish-the-purpose).
+   intended outcome under the shared purpose guidance.
    Verify improvement against that objective and the exercised mechanism. Preserved behavioral performance
    with lower cost or latency is valid. For multiple candidates, selection followed the recorded
    rule, ties were reported as ties, and best-of-k assessment reuse was authorized and disclosed.

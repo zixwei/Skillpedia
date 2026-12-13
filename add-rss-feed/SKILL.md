@@ -7,7 +7,7 @@ metadata:
 
 # Add an RSS feed
 
-Source: [CONTRIBUTING.md#adding-rss-feeds](../../../CONTRIBUTING.md#adding-rss-feeds) and [#source-attribution-ledger](../../../CONTRIBUTING.md#source-attribution-ledger).
+Source: CONTRIBUTING.md#adding-rss-feeds and #source-attribution-ledger.
 
 ## Editorial checks first
 

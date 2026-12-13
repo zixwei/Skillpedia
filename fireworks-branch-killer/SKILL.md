@@ -52,7 +52,7 @@ python3 ./scripts/fbk.py close --branch feat/abandoned --force-unmerged --apply
 python3 ./scripts/fbk.py slim --root . --no-size
 python3 ./scripts/fbk.py slim --root . --apply
 ```
-> When helping users slim or inspect a crowded workspace (or running `doctor --root .`), inspect `space_saving_tips` in `doctor` output and proactively remind them of relevant stack-level prevention techniques from [references/space-saving-tips.md](./references/space-saving-tips.md) (such as Claude Code `worktree.symlinkDirectories` and its `.gitignore` trailing-slash trap, `pnpm` Global Virtual Store, Playwright/Puppeteer browser cache env vars, `uv` CoW cloning, and Rust `sccache`/`CARGO_TARGET_DIR`).
+> When helping users slim or inspect a crowded workspace (or running `doctor --root .`), inspect `space_saving_tips` in `doctor` output and proactively remind them of relevant stack-level prevention techniques from references/space-saving-tips.md (such as Claude Code `worktree.symlinkDirectories` and its `.gitignore` trailing-slash trap, `pnpm` Global Virtual Store, Playwright/Puppeteer browser cache env vars, `uv` CoW cloning, and Rust `sccache`/`CARGO_TARGET_DIR`).
 
 ### 4. Severe Bloat Governance (`prune-remotes`, `cutover-bundle`, `repair-alternates`, `audit-remote`)
 ```bash
@@ -99,7 +99,7 @@ python3 ./scripts/fbk.py version
 3. **Ship & Closure -> `fbk`**: Only run `fbk close --worktree <wt> --apply` after PR merge/closure, and inspect `trilogy_next_steps` to revoke temporary `feb` leases if no longer needed.
 
 ## References
-- 4-Tier rules, zero-write probing, alternates repair & Recovery Vault: [references/safety-policy.md](./references/safety-policy.md)
-- Full-stack AI coding root-cause space-saving patterns & caveats: [references/space-saving-tips.md](./references/space-saving-tips.md)
-- 7-Harness matrix, `SessionStart` + `PreToolUse` guard, and `launchd`: [references/automation-setup.md](./references/automation-setup.md)
+- 4-Tier rules, zero-write probing, alternates repair & Recovery Vault: references/safety-policy.md
+- Full-stack AI coding root-cause space-saving patterns & caveats: references/space-saving-tips.md
+- 7-Harness matrix, `SessionStart` + `PreToolUse` guard, and `launchd`: references/automation-setup.md
 - Default thresholds and protected branch config: [config.example.json](./config.example.json)

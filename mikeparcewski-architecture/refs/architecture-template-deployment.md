@@ -117,7 +117,7 @@ graph TD
 - [System Requirements](<path to the requirements doc>)
 - [API Documentation](<path to the OpenAPI file>)
 - [Infrastructure as Code](<path to the infrastructure-as-code tree>)
-- [ADRs](decisions/)
+- ADRs
 
 ### Diagram Legend
 

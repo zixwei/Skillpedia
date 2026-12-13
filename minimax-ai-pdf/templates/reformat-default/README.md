@@ -82,7 +82,7 @@ node scripts/render_html.cjs --in /tmp/page.html --out mydoc.pdf
 
 ### Legal contract round-trip case
 
-For Word/DOCX legal contracts that must become a professional A4 PDF plus Markdown/HTML and reverse DOCX verification, do **not** rely on the default prose cover. Read [`../../docs/docx-contract-roundtrip-professional-case.md`](../../docs/docx-contract-roundtrip-professional-case.md) and start from [`cases/pku-contract-roundtrip/source.html`](cases/pku-contract-roundtrip/source.html).
+For Word/DOCX legal contracts that must become a professional A4 PDF plus Markdown/HTML and reverse DOCX verification, do **not** rely on the default prose cover. Read `../../docs/docx-contract-roundtrip-professional-case.md` and start from [`cases/pku-contract-roundtrip/source.html`](cases/pku-contract-roundtrip/source.html).
 
 ## 6. Pitfalls
 
@@ -98,7 +98,7 @@ For Word/DOCX legal contracts that must become a professional A4 PDF plus Markdo
   expand.
 - **PDF source with bad layout extraction.** `pdftotext -layout` works for
   text-native PDFs but garbles two-column / scanned PDFs. For those, use
-  the READ route ([`../../docs/read-guide.md`](../../docs/read-guide.md))
+  the READ route (`../../docs/read-guide.md`)
   first to get clean text, then reformat.
 - **CJK punctuation in tables.** Full-width `（）`、`：`、`／` overflow narrow
   cells. Edit the source markdown to use half-width punctuation inside table

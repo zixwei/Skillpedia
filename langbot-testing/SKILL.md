@@ -10,7 +10,7 @@ Use `bin/lbs` for Agent and Browser (WebUI) QA. Start with
 `lbs` delegates fake model responses and backend log classification to
 `mock_llm` and `log_scan`.
 For backend-only smoke, regression, load, control-plane probes, and standalone
-log scans, use the [backend regression tools](../../../tools/README.md).
+log scans, use the backend regression tools.
 
 ## Routing
 

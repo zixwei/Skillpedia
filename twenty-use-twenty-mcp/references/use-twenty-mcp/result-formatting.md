@@ -67,7 +67,7 @@ Link records back to their original Twenty context whenever the workspace origin
 Add a small visual identifier next to records when it improves scanning and the source data provides one.
 
 - Twenty AI chat currently renders Markdown with `react-markdown` and `remark-gfm`, without raw HTML rendering. Do not rely on HTML such as `<img width="16" height="16">`.
-- Use standard Markdown image syntax only: `![alt](image-url)`.
+- Use standard Markdown image syntax only: `![alt]``(image-url)`.
 - The current Twenty AI chat image CSS preserves intrinsic image size with `height: auto` and only caps `max-width`. Do not place full-size photos or large avatars in tables unless the image URL is already a small thumbnail.
 - Prefer the record's own `avatarUrl`, logo, or image field when present and non-empty.
 - For People, show the person's avatar or profile image only when the URL is known to be a small thumbnail. If there is no suitable image, keep the linked name and do not generate fake headshots.
@@ -141,7 +141,7 @@ Make tables easy to scan before making them visually decorative.
 
 - Use Markdown alignment markers intentionally: text columns left-aligned (`:---`), numeric money/count columns right-aligned (`---:`), and short status columns centered only when that actually improves scanning (`:---:`).
 - Keep record names on a stable left edge. If rows have favicons, avatars, or logos, prefer a dedicated narrow `Icon`, `Logo`, or `Avatar` column followed by a linked record-name column.
-- If the table is compact and the image is known to be consistently small, it is acceptable to put `![alt](url) [Name](record-url)` in one cell. Do not also add emoji or extra symbols before the name.
+- If the table is compact and the image is known to be consistently small, it is acceptable to put `![alt]``(url) [Name]``(record-url)` in one cell. Do not also add emoji or extra symbols before the name.
 - Keep fixed-format fields such as `Created`, `Updated`, `Amount`, and `Source` to the right of variable-width fields such as `Name`, `Company`, `Person`, and `Domain`.
 - Use a consistent date format within a table so rows line up visually, for example `May 5, 2026, 11:43 AM` or `May 5, 11:43`.
 - Prefer natural links over extra link columns: link the record name to Twenty, and link the domain or email only when that external destination is useful.

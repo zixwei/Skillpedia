@@ -3,7 +3,7 @@
 ## API discovery
 
 - REST API root is discovered via the `Link` header: `rel="https://api.w.org/"`.
-- HTML pages also include a `<link rel="https://api.w.org/" href="...">` element.
+- HTML pages also include a `<link rel="https://api.w.org/" href``="...">` element.
 - For non-pretty permalinks, use `?rest_route=/`.
 
 ## Global parameters

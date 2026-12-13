@@ -84,4 +84,4 @@ Side-by-side comparison:
 
 The aggregated numbers are the ones to report. The unaggregated version inflates the apparent library size and double-counts compounds that had more enumerated forms during ligand prep, which biases enrichment toward chemistries with many ionizable groups. **Always pass `--parent_id_col` when the docking CSV contains enumerated microstates.**
 
-See [drug-hit-finding-htvs workflow Stage 5](../../../.agents/workflows/drug-hit-finding-htvs.md) for the broader microstate aggregation rule this enforces.
+See drug-hit-finding-htvs workflow Stage 5 for the broader microstate aggregation rule this enforces.

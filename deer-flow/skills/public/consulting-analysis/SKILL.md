@@ -403,7 +403,7 @@ Before writing the report, generate all planned charts from the Analysis Framewo
 
 For each sub-chapter, follow the **"Visual Anchor → Data Contrast → Integrated Analysis"** flow:
 
-1. **Visual Evidence Block**: Embed charts using `![Image Description](Actual_File_Path)` — use the file paths collected in Step 2.3
+1. **Visual Evidence Block**: Embed charts using `![Image Description]``(Actual_File_Path)` — use the file paths collected in Step 2.3
 2. **Data Contrast Table**: Create a Markdown comparison table for key metrics
    > **Source Rule**: Every number in the table must come from the Data Summary. No hallucinations.
 3. **Integrated Narrative Analysis**: Write analytical text following "What → Why → So What"
@@ -424,7 +424,7 @@ Abstract → 1. Introduction → 2...N. Body Chapters → N+1. Conclusion → N+
 
 Additionally verify:
 - All charts generated in Step 2.3 are embedded in the correct sub-chapters
-- Chart file paths in `![](path)` references are valid
+- Chart file paths in `![]``(path)` references are valid
 - Sub-chapters without charts have comparison tables as visual anchors
 
 The report **MUST NOT** stop after the Conclusion — it **MUST** include References as the final section.
@@ -456,7 +456,7 @@ The report **MUST NOT** stop after the Conclusion — it **MUST** include Refere
 Connect observed data to a supported interpretation and a decision implication when the evidence permits. Demographic proportions alone do not establish psychology, motives, channel preferences or causation. Label hypotheses and test competing explanations; omit unsupported causal stories. Recommendations must remain conditional on the relevant commercial and behavioral evidence.
 
 ### References
-- **Inline**: Use markdown links for sources (e.g. `[Source Title](URL)`) when using External Search Findings
+- **Inline**: Use markdown links for sources (e.g. `[Source Title]``(URL)`) when using External Search Findings
 - **References section**: Formatted strictly per **GB/T 7714-2015**
 
 ### Markdown Rules
@@ -588,7 +588,7 @@ After data collection, user provides: Analysis Framework + Data Summary with bra
 - [ ] Every sub-chapter ends with a supported analytical paragraph of appropriate length
 - [ ] Interpretations and recommendations trace to evidence; causal or psychological claims are supported or clearly labeled as hypotheses
 - [ ] All headings use proper numbering (no "Chapter/Part/Section" prefixes)
-- [ ] Charts are embedded with `![Description](path)` syntax
+- [ ] Charts are embedded with `![Description]``(path)` syntax
 - [ ] Numbers use English commas for thousands separators
 - [ ] Inline references use markdown links where applicable
 - [ ] References section follows GB/T 7714-2015

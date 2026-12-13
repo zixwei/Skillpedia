@@ -1,6 +1,6 @@
 # Contributing to Claude Flow
 
-We welcome contributions! See the [docs/](docs/) directory for development guides and architecture decisions.
+We welcome contributions! See the docs/ directory for development guides and architecture decisions.
 
 ## Workflow
 
@@ -18,4 +18,4 @@ We welcome contributions! See the [docs/](docs/) directory for development guide
 
 ## Code of Conduct
 
-Be respectful. See [LICENSE](LICENSE) for terms.
+Be respectful. See [LICENSE](LICENSE.upstream) for terms.
