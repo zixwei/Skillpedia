@@ -69,7 +69,7 @@ gauge-invariant sum.
 > build of **QE 7.4.1 / EPW 5.8.1** with **ONCV SG15 PBE v1.2** pseudopotentials.
 > The `venv/run cpu` commands apply only to the Python parser scripts.
 > Reference input decks for every step are in
-> [`resources/inputs/`](resources/inputs/).
+> `resources/inputs/`.
 
 ### 1. Ground-state SCF
 Compute the charge density and Kohn-Sham orbitals every later step consumes. For

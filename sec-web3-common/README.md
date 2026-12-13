@@ -37,7 +37,7 @@ Chain-agnostic smart contract security knowledge pack (ID prefix `W3-`). The AI 
 | SWC Registry, Immunefi Severity v2.3, EIP-712/2612, OpenZeppelin docs | — | Public standards | Referenced by name |
 | SlowMist Knowledge-Base, softstack audits, trailofbits/skills (building-secure-contracts) | — | No license / CC-BY-SA | **Link only**, see Further reading in SKILL.md; not rewritten into this pack |
 
-**NOTICE (Apache-2.0 attribution)**: parts of this pack are adapted from stellar/stellar-dev-skill (https://github.com/stellar/stellar-dev-skill , commit 313832e9, Stellar Development Foundation) and mukul975/Anthropic-Cybersecurity-Skills (https://github.com/mukul975/Anthropic-Cybersecurity-Skills , commit 54a79883), licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Changes: rewritten in our own words into W3-numbered checklist items. MIT sources are credited in the table above and in [THIRD_PARTY_NOTICES.md](../../../THIRD_PARTY_NOTICES.md).
+**NOTICE (Apache-2.0 attribution)**: parts of this pack are adapted from stellar/stellar-dev-skill (https://github.com/stellar/stellar-dev-skill , commit 313832e9, Stellar Development Foundation) and mukul975/Anthropic-Cybersecurity-Skills (https://github.com/mukul975/Anthropic-Cybersecurity-Skills , commit 54a79883), licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Changes: rewritten in our own words into W3-numbered checklist items. MIT sources are credited in the table above and in THIRD_PARTY_NOTICES.md.
 
 A source of the form `bench <target> <ref id>` refers to an answer entry in this repository's `bench/expected/` (the finding ID from a public audit report), and records which comparison test added the rule.
 

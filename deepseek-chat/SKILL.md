@@ -23,7 +23,7 @@ The prompt and any `--system` text are sent over the network to `api.deepseek.co
 
 ## Algorithm
 
-Implementation: [`scripts/chat.mjs`](../../scripts/chat.mjs).
+Implementation: `scripts/chat.mjs`.
 
 1. Read `DEEPSEEK_API_KEY` from env. If missing, emit
    `{ status: 'degraded', reason: 'DEEPSEEK_API_KEY is not set', ... }`

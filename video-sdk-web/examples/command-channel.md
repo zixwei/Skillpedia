@@ -223,4 +223,4 @@ const pollTimer = setInterval(async () => {
 - [Event Handling](event-handling.md) - Event listener patterns
 - [Linux Command Channel](../../video-sdk-linux/examples/command-channel.md) - Linux native equivalent
 - [Windows Command Channel](../../video-sdk-windows/examples/command-channel.md) - Windows native equivalent
-- [Authorization](../../references/authorization.md) - JWT roleType for host/co-host
+- Authorization - JWT roleType for host/co-host

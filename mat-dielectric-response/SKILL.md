@@ -37,7 +37,7 @@ This skill is based on atomate2's optics workflow, which is a flow maker analogo
 
 Start with a well-relaxed crystalline structure in CIF or POSCAR format. You can:
 
-- Search Materials Project using the [`base.search_materials_project_by_formula`](../../src/mcp_server/base_server.py) tool
+- Search Materials Project using the `base.search_materials_project_by_formula` tool
 - Use a structure from previous calculations
 - Create a structure manually using pymatgen or ASE
 
