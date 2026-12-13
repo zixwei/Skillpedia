@@ -25,7 +25,7 @@ mkdir -p .claude/agents
 cp ~/academic-research-skills/sr-screener/agents/screening_reviewer_agent.md .claude/agents/
 ```
 
-Each skill must sit at `.claude/skills/<skill-name>/WORKFLOW.md` for Claude Code to discover it. See [docs/SETUP.md](docs/SETUP.md) for the copy-based alternative, global `~/.claude/skills/` install, and the other installation methods (Claude Code plugin, Cowork via zip upload, claude.ai). Note that Cowork and claude.ai do not read `~/.claude/skills/` — they install skills through their own settings upload, not this path.
+Each skill must sit at `.claude/skills/<skill-name>/WORKFLOW.md` for Claude Code to discover it. See docs/SETUP.md for the copy-based alternative, global `~/.claude/skills/` install, and the other installation methods (Claude Code plugin, Cowork via zip upload, claude.ai). Note that Cowork and claude.ai do not read `~/.claude/skills/` — they install skills through their own settings upload, not this path.
 
 ## Step 2: Launch
 
@@ -66,7 +66,7 @@ You: "I want to produce a complete research paper about how agentic AI
       is reshaping student learning outcome measurement"
 ```
 
-This triggers the full 10-stage pipeline, which stops at every stage for your confirmation. API cost is an estimated US$3–7 per run at 2026-09 list prices, before cache discounts ([docs/PERFORMANCE.md](docs/PERFORMANCE.md)). Expect the collaborative work to span hours to days, depending on how closely you review each stage.
+This triggers the full 10-stage pipeline, which stops at every stage for your confirmation. API cost is an estimated US$3–7 per run at 2026-09 list prices, before cache discounts (docs/PERFORMANCE.md). Expect the collaborative work to span hours to days, depending on how closely you review each stage.
 
 ## Which mode should I use?
 
