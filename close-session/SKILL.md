@@ -77,8 +77,8 @@ Commands live in [git-safety](references/git-safety.md).
 ## References
 
 - [git-safety](references/git-safety.md): exact git, lock, secret-scan, handoff and cleanup commands.
-- [integrate.sh](scripts/integrate.sh): worktree-first `prepare` (merge, gate, tested SHA) and `sync-main` (fast-forward an idle `<main>` after the push).
-- [repo-lock.sh](scripts/repo-lock.sh): crash-safe repo lock.
-- [resolve-reviewer-model.sh](scripts/resolve-reviewer-model.sh): live Gentle Shell reviewer models.
-- [cleanup-worktree.sh](scripts/cleanup-worktree.sh): classify other worktrees (`active`, `sole-copy`, `parked`, `dirty`, `unmerged`, `ready-to-remove`).
-- [ignored-safe.sh](scripts/ignored-safe.sh): verify worktree ignored files are regenerable before removal.
+- integrate.sh: worktree-first `prepare` (merge, gate, tested SHA) and `sync-main` (fast-forward an idle `<main>` after the push).
+- repo-lock.sh: crash-safe repo lock.
+- resolve-reviewer-model.sh: live Gentle Shell reviewer models.
+- cleanup-worktree.sh: classify other worktrees (`active`, `sole-copy`, `parked`, `dirty`, `unmerged`, `ready-to-remove`).
+- ignored-safe.sh: verify worktree ignored files are regenerable before removal.

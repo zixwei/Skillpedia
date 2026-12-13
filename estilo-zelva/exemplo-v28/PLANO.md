@@ -30,7 +30,7 @@ Título digitado sobre o plano aéreo: "Norte do Canadá / 1963", de 8,45 s a 10
 ## TAKE 1: a pasta de dente (vídeo final de 0,0 a 5,42 s)
 
 ### Frame 1
-![](take1_frame1.jpg)
+
 
 - **Referência:** quadro do original aos 0,40 s, que corresponde a `referencias-zelva/aviao-v28/quadros/t_00.50s.jpg`.
 - **Anexar:** o quadro da referência e `folha_zelva.jpg`. Gerar no Flow, em Imagem > Nano Banana, formato 9:16.
@@ -40,7 +40,7 @@ Remove the yellow subtitle text and any white title text from this image, and re
 ```
 
 ### Frame 2
-![](take1_frame2.jpg)
+
 
 - **Referência:** quadro aos 3,95 s, que corresponde a `t_04.00s.jpg`. Usar o mesmo prompt e anexar também o Frame 1.
 
@@ -65,12 +65,12 @@ A 6-second vertical 9:16 animated shot that keeps the exact art style of the sta
 ## TAKE 2: o acampamento e a subida aérea (vídeo final de 5,42 a 10,0 s)
 
 ### Frame 1
-![](take2_frame1.jpg)
+
 
 - **Referência:** quadro aos 6,30 s, que corresponde a `t_06.50s.jpg`. Mesmo prompt de edição neutra.
 
 ### Frame 2
-![](take2_frame2.jpg)
+
 
 - **Referência:** quadro aos 9,50 s, que corresponde a `t_09.50s.jpg`. Esse quadro tem o título "Northern Canada 1963", que o prompt neutro remove. Na montagem, o título volta digitado, em português.
 
@@ -95,12 +95,12 @@ A 6-second vertical 9:16 animated shot that keeps the exact art style of the sta
 ## TAKE 3: o braço, o pé e o frio (vídeo final de 10,0 a 15,3 s)
 
 ### Frame 1
-![](take3_frame1.jpg)
+
 
 - **Referência:** quadro aos 10,62 s, que corresponde a `t_10.50s.jpg`.
 
 ### Frame 2
-![](take3_frame2.jpg)
+
 
 - **Referência:** quadro aos 14,95 s, que corresponde a `t_15.00s.jpg`.
 

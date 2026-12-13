@@ -99,7 +99,7 @@ component; `requirements.txt` remains the default portable install path.
 | Name | Role |
 |---|---|
 | **Bo** | Original author — Skill design, 14-step recipe, Python helpers, React report renderer, dual-language UI, screenshot pipeline |
-| **paper-qa** (FutureHouse / Edison Scientific) | Upstream deterministic helper patterns ([`scripts/vendored/`](scripts/vendored/README-vendored.md)) |
+| **paper-qa** (FutureHouse / Edison Scientific) | Upstream deterministic helper patterns (`scripts/vendored/`) |
 | **shadcn** + the **shadcn/ui** community | UI component primitives under `src/components/ui/` |
 | **Anthropic** | Claude Code Skill platform, Web Artifacts Builder Skill scaffold |
 | **OpenAlex · Semantic Scholar · CrossRef · NCBI / PubMed · arXiv** | Open scholarly metadata APIs — the entire premise of this Skill |

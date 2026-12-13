@@ -350,7 +350,7 @@ Use `<nav>` with `<button>` and `aria-expanded` for dropdowns. When a page has m
 
 ### Skip Link
 
-A skip link lets keyboard and screen reader users jump past repeated blocks straight to the main content ([WCAG 2.2 — 2.4.1 Bypass Blocks](references/wcag.json)). It earns its place when a site **repeats a complex navigation across pages** — a large menu, multi-level dropdowns, a search bar — because otherwise those users must tab through all of it again on every page load. With only a link or two of chrome there's nothing meaningful to bypass, so it adds little.
+A skip link lets keyboard and screen reader users jump past repeated blocks straight to the main content (WCAG 2.2 — 2.4.1 Bypass Blocks). It earns its place when a site **repeats a complex navigation across pages** — a large menu, multi-level dropdowns, a search bar — because otherwise those users must tab through all of it again on every page load. With only a link or two of chrome there's nothing meaningful to bypass, so it adds little.
 
 Make it the **first focusable element**, point it at the `id` of `<main>` (or the primary content container), and keep it hidden until focused — it must become visible when tabbed to, so sighted keyboard users can see where they've landed.
 
@@ -381,7 +381,7 @@ Don't hide it with `display: none` or the `.visuallyhidden` pattern — those st
 
 ### Alert
 
-For an urgent message use `role="alert"` (assertive); for non-urgent updates use `role="status"` or `aria-live="polite"`. The region must already exist in the DOM before you inject text, and don't hand-add `aria-live`/`aria-atomic` on top of `role="alert"` — they're implied ([WCAG 2.2 — 4.1.3 Status Messages](references/wcag.json)). Markup, the full politeness spectrum, and firing gotchas: [patterns.md](references/patterns.md).
+For an urgent message use `role="alert"` (assertive); for non-urgent updates use `role="status"` or `aria-live="polite"`. The region must already exist in the DOM before you inject text, and don't hand-add `aria-live`/`aria-atomic` on top of `role="alert"` — they're implied (WCAG 2.2 — 4.1.3 Status Messages). Markup, the full politeness spectrum, and firing gotchas: [patterns.md](references/patterns.md).
 
 ### Form Errors
 
@@ -399,7 +399,7 @@ These CSS choices directly affect accessibility. Full code examples and rational
 
 ### Use Relative Length Units, Not Absolute px
 
-Fixed pixel sizing ignores the user's font-size preference and breaks at 200% zoom and on reflow ([WCAG 2.2 — 1.4.4 Resize Text, 1.4.10 Reflow](references/wcag.json)). Default to `rem` for type/spacing/layout, `em` for values that scale to their own element, `%`/`ch`/viewport units for fluid layout; reserve `px` for hairline borders and optical nudges.
+Fixed pixel sizing ignores the user's font-size preference and breaks at 200% zoom and on reflow (WCAG 2.2 — 1.4.4 Resize Text, 1.4.10 Reflow). Default to `rem` for type/spacing/layout, `em` for values that scale to their own element, `%`/`ch`/viewport units for fluid layout; reserve `px` for hairline borders and optical nudges.
 
 ### Use Logical Properties
 
@@ -419,7 +419,7 @@ Write normal case and uppercase with CSS (`text-transform: uppercase`) so screen
 
 ### Meet Color Contrast Requirements
 
-Text must meet [WCAG 2.2 AA minimum contrast ratios](references/wcag.json) — one of the most commonly failed checks. Verify pairings with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). Minimums:
+Text must meet WCAG 2.2 AA minimum contrast ratios — one of the most commonly failed checks. Verify pairings with the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/). Minimums:
 
 - **Normal text** (below 18pt / 14pt bold): **4.5:1**
 - **Large text** (18pt+ / 14pt+ bold): **3:1**

@@ -125,7 +125,7 @@ from the log and reproduces each value in the stop reason.
 | `stage1b_equilibration_30K` | 300 K | 30 K | 1.68 ps (step 840 / 10000) | `Equilibration reached: std(T)=26.77 < 30.0` | 301.0 K | 361.0 K |
 | `T100_stage1_equilibration` | 100 K | 10 K | 2.30 ps (step 1150 / 10000) | `Equilibration reached: std(T)=8.89 < 10.0` | 106.2 K | 134.4 K |
 
-![Equilibration monitor](results/equilibration_monitor.png)
+Equilibration monitor
 
 *Top: instantaneous temperature; shaded bands are T ± σ_T (canonical). Bottom: std(T) over
 the trailing 1-ps window that the monitor evaluates; dotted lines are the thresholds and
@@ -162,7 +162,7 @@ Dulong–Petit from the two production runs:
 $c_v = \Delta\langle E_{tot}-E_{min}\rangle/\Delta\langle T\rangle$ = **2.951 ± 0.020 k_B per atom
 = 24.54 ± 0.16 J mol⁻¹ K⁻¹**, against $3R$ = 24.94 J mol⁻¹ K⁻¹ [2,3] (−1.6 %).
 
-![Potential energy vs equipartition](results/potential_energy_equipartition.png)
+Potential energy vs equipartition
 
 *Potential-energy rise per atom during production (thin lines) with running means (thick)
 and the harmonic equipartition values (dashed).*

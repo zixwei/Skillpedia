@@ -32,7 +32,7 @@ Blocks are `{"text": "…"}`, `{"bullets": ["…", "…"]}`, `{"table": {"column
 
 ## Client report
 
-The client report is formal and factual: no internal discussion, fix diffs or raw scanner output, and nothing from the audit's own machinery. No checklist item ids (WEB-12, EVM-07) or `NEW`, no invariant tags (I5), no temporary C ids, sub-agent or shard-agent ids, and no review history ("re-review adds …"); fold what a later pass added into the text. [check_report.py](../scripts/check_report.py) enforces this on the rendered file.
+The client report is formal and factual: no internal discussion, fix diffs or raw scanner output, and nothing from the audit's own machinery. No checklist item ids (WEB-12, EVM-07) or `NEW`, no invariant tags (I5), no temporary C ids, sub-agent or shard-agent ids, and no review history ("re-review adds …"); fold what a later pass added into the text. check_report.py enforces this on the rendered file.
 
 - `summary`: two to four sentences: what was assessed, what was found, the overall judgement (where the risk concentrates, what is sound), and the current status. If any Critical/High finding is `needs-verification`, say how many and that they are traced in code but not yet proven by a test. When a safety system blocked any step, say that the assessment is incomplete and name every stop in one sentence.
 - `systemOverview`: assets, privileged roles and their permissions, external dependencies (oracles, bridges, third-party APIs, LLM providers).
@@ -54,7 +54,7 @@ The client report is formal and factual: no internal discussion, fix diffs or ra
 - `threatModel`: the invariants, one line each with its enforcement point (`file:line` or not found) and the result (held / broken by SEC-xxx); anything else the threat-model lists do not show.
 - `gaps`: for each finding with `category: NEW`, the knowledge pack it should be added to.
 - `limitations`: assumptions that need human confirmation, perspective merges, safety-system blocks and what they affected, and the stop count ("at least N stops seen", "the model may have changed after this stop"; never "same model throughout"). The script adds the coverage, shard and tool lines.
-- `appendices`: one entry per appendix, in this order, each `{"kind": "…", "title": "…", "blocks": [ … ]}`, with tables where the content is tabular. An appendix that does not apply to this project is still listed, as `{"kind": "…", "title": "…", "notApplicable": "<reason>"}`. [check_report.py](../scripts/check_report.py) rejects a report missing a required kind; "required" below says when.
+- `appendices`: one entry per appendix, in this order, each `{"kind": "…", "title": "…", "blocks": [ … ]}`, with tables where the content is tabular. An appendix that does not apply to this project is still listed, as `{"kind": "…", "title": "…", "notApplicable": "<reason>"}`. check_report.py rejects a report missing a required kind; "required" below says when.
 
   | kind | Contents | Required |
   |---|---|---|

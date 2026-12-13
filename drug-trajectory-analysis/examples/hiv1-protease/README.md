@@ -35,19 +35,19 @@ Note: the ligand residue name is `UNK` (assigned by OpenMM for non-standard resi
 ### Binding Pocket Snapshots
 PyMOL-rendered views of the ligand (orange sticks) in the protein binding pocket (blue cartoon) at 4 timepoints across the trajectory.
 
-![Binding Snapshots](analysis/plots/binding_snapshots.png)
+Binding Snapshots
 
 ### Ligand RMSD
-![Ligand RMSD](analysis/plots/ligand_rmsd.png)
+Ligand RMSD
 
 ### Ligand COM Drift
-![Ligand COM Drift](analysis/plots/ligand_com.png)
+Ligand COM Drift
 
 ### Pocket Residue RMSF
-![Pocket RMSF](analysis/plots/pocket_rmsf.png)
+Pocket RMSF
 
 ### Protein-Ligand Contact Occupancy
-![Contact Occupancy](analysis/plots/contacts.png)
+Contact Occupancy
 
 ## Notes
 - This uses a 2 ps test trajectory (10 frames) for pipeline validation only.
