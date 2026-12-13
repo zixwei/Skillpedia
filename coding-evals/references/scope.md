@@ -73,7 +73,7 @@ the drafted standards), then ask only what remains open, following
 "Working with the user" in `relai/README.md`:
 
 1. **Purpose and preferences** still open under the shared
-   [purpose guidance](../../start/template/README.md#establish-the-purpose): the intended use,
+   [purpose guidance](../../relai-ai-start/template/README.md#establish-the-purpose): the intended use,
    representative coverage versus difficult probes or another selection, and which outcomes
    matter. This affects tasks and grading, so resolve it before dependent selection; do not defer
    it with model/sign-in choices to the run plan.
