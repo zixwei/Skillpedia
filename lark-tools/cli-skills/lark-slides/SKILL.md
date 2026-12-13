@@ -62,7 +62,7 @@ lark-cli slides +create --title "演示文稿标题" --slides '[
 |------|------|
 | 需要了解详细 XML 结构 | [xml-format-guide.md](references/xml-format-guide.md) |
 | 需要 CLI 调用示例 | [examples.md](references/examples.md) |
-| 需要参考真实 PPT 的 XML | [slides_demo.xml](references/slides_demo.xml) |
+| 需要参考真实 PPT 的 XML | slides_demo.xml |
 | 需要用 table/chart 等复杂元素 | [slides_xml_schema_definition.xml](references/slides_xml_schema_definition.xml)（完整 Schema） |
 | 需要了解某个命令的详细参数 | 对应命令的 reference 文档（见下方参考文档章节） |
 
@@ -358,7 +358,7 @@ lark-cli slides <resource> <method> [flags]  # 调用 API
 | [slide-templates.md](references/slide-templates.md) | 可复制的 Slide XML 模板 |
 | [xml-format-guide.md](references/xml-format-guide.md) | XML 详细结构与示例 |
 | [examples.md](references/examples.md) | CLI 调用示例 |
-| [slides_demo.xml](references/slides_demo.xml) | 真实 PPT 的完整 XML |
+| slides_demo.xml | 真实 PPT 的完整 XML |
 | [slides_xml_schema_definition.xml](references/slides_xml_schema_definition.xml) | **完整 Schema 定义**（唯一协议依据） |
 | lark-slides-xml-presentations-create.md | 创建空白 PPT 命令详情 |
 | [lark-slides-xml-presentations-get.md](references/lark-slides-xml-presentations-get.md) | 读取 PPT 命令详情 |
