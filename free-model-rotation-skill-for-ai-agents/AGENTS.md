@@ -4,9 +4,9 @@ This repository is a single agent skill, distributed standalone.
 
 - The skill: [SKILL.md](SKILL.md) — read the YAML frontmatter to decide
   relevance, then follow the body as a procedure.
-- Human overview: [README.md](README.md) (Japanese) / [README.en.md](README.en.md)
+- Human overview: README.md (Japanese) / README.en.md
 - Starter template for the usage-order document:
-  [templates/usage-order-template.md](templates/usage-order-template.md)
+  templates/usage-order-template.md
 
 Take it by `git clone`, by copying `SKILL.md` alone, or by fetching the raw
 file — no authentication required.
