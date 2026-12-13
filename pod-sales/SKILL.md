@@ -11,7 +11,7 @@ the sales autopilot without spawning real LLM workers.
 
 ## Algorithm
 
-Implementation: [`scripts/pod-tick.mjs`](../../scripts/pod-tick.mjs).
+Implementation: `scripts/pod-tick.mjs`.
 
 1. Parse args (`--pod-template`, `--base-path`, `--dry-run` / `--live`,
    `--budget-cap-usd`, `--tick-id`). `--live` is refused with exit code 3
