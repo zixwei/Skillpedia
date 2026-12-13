@@ -4,7 +4,7 @@
 
 [云从她的肩头经过](clouds-over-her-shoulder.md)
 
-![春天从雪山脚下醒来](../../assets/references/spring-at-the-foot-of-snow-mountains.webp)
+春天从雪山脚下醒来
 
 ## 成片特征
 

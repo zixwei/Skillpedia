@@ -4,7 +4,7 @@
 
 [氛围厚涂四图](painterly-atmosphere-quartet.md) · [白色画室](painterly-atmosphere-three-studies.md#白色画室)
 
-![月光在花间沉睡](../../assets/references/moonlight-sleeps-among-flowers.webp)
+月光在花间沉睡
 
 ## 成片特征
 

@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![白昼梦标本 · 随包原图](../../assets/references/daydream-specimen.webp)
+白昼梦标本 · 随包原图
 
 ## 可见特征
 

@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero-pl.svg" alt="Company Starter for OpenBot: 12 profili i 12 skilli" width="100%"></p>
+<p align="center"><b>Company Starter for OpenBot: 12 profili i 12 skilli</b></p>
 
 <h1 align="center">Company Starter for OpenBot</h1>
 
@@ -19,7 +19,7 @@ OpenBot udostępnia środowisko agentów, ich sesje, wiadomości, kolejki i dost
 | Pamięć projektów, dowody, router | Rejestr zespołu, protokół zadań i scenariusze automatyzacji |
 | Instalacja przez workspace.py | Osobny bootstrap, bez automatycznej migracji |
 
-![Mapa architektury](assets/team-pl.svg)
+Mapa architektury
 
 ## Szybki start
 
@@ -57,7 +57,7 @@ python3 route.py "SEO research"
 
 Ścieżka jest przykładem dla systemów Unix. Na Windows dostosuj interpreter, powłokę i rzeczywistą ścieżkę Shared. Podgląd nie zapisuje plików; generator tworzy brakujące i zachowuje istniejące. Nie tworzy sam profili w aplikacji, nie paruje telefonu i nie uruchamia harmonogramów. Do konfiguracji natywnej wróć do opcji A.
 
-![Proces inicjalizacji](assets/onboarding-pl.svg)
+Proces inicjalizacji
 
 ## Poznaj zespół
 
@@ -82,13 +82,13 @@ Preferencje modeli nie oznaczają automatycznego dostępu do subskrypcji. Po spr
 
 Przykład: klient potrzebuje kampanii, grafik, filmu, landing page i planu publikacji. JARVIS dzieli pracę, ATHENA przygotowuje kontekst, specjaliści wykonują zadania, SENTINEL sprawdza wyniki, a właściciel zatwierdza działania zewnętrzne. To scenariusz ilustracyjny, nie zapis rzeczywistego wdrożenia.
 
-![Workflow kampanii](assets/campaign-pl.svg)
+Workflow kampanii
 
-Każde zadanie ma ID, właściciela, zakres danych, oczekiwany rezultat, budżet, kryteria akceptacji i dowody. Domyślnie maksymalnie trzy zadania równolegle i dwa poziomy delegowania. Router PL/EN podpowiada role, a JARVIS rozstrzyga niejednoznaczne polecenia. [Protokół zadań](TASK_PROTOCOL.md) · [Router](route.py) · [Workflowy](WORKFLOWS.md).
+Każde zadanie ma ID, właściciela, zakres danych, oczekiwany rezultat, budżet, kryteria akceptacji i dowody. Domyślnie maksymalnie trzy zadania równolegle i dwa poziomy delegowania. Router PL/EN podpowiada role, a JARVIS rozstrzyga niejednoznaczne polecenia. [Protokół zadań](TASK_PROTOCOL.md) · Router · [Workflowy](WORKFLOWS.md).
 
 ## Pamięć i przekazywanie zadań
 
-![Mapa pamięci](assets/memory-pl.svg)
+Mapa pamięci
 
 ```text
 company/
@@ -159,6 +159,6 @@ python3 -m unittest discover -s tests -v
 
 Uruchom w katalogu rozszerzenia. Testy dotyczą plików, routera, kontraktów ról i ochrony istniejących danych, a nie integracji z działającą aplikacją.
 
-[Starter](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Manifest](team.json) · Agent Workspace
+[Starter](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · Manifest · Agent Workspace
 
-<p align="center"><b>Jedno polecenie. Cały zespół. Workspace, który pamięta.</b><br><a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="../../LICENSE">MIT</a></p>
+<p align="center"><b>Jedno polecenie. Cały zespół. Workspace, który pamięta.</b><br><a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="LICENSE.upstream">MIT</a></p>

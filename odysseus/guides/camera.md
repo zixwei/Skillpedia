@@ -33,7 +33,7 @@ If you cannot say why you chose any one of them, choose the plainest: eye level,
 
 ## Shot size
 
-![The same man in eight shot sizes, from extreme wide to extreme close-up](camera/sizes.jpg)
+The same man in eight shot sizes, from extreme wide to extreme close-up
 
 | Size | Shows | Use it for | Style |
 |---|---|---|---|
@@ -53,7 +53,7 @@ If you cannot say why you chose any one of them, choose the plainest: eye level,
 
 ## Angle and height
 
-![The same man from eight angles](camera/angles.jpg)
+The same man from eight angles
 
 | Angle | Says | Style |
 |---|---|---|
@@ -70,7 +70,7 @@ Height is power. A slight change does most of the work; an extreme angle is a sh
 
 ## Lens
 
-![The same man through eight lenses](camera/lenses.jpg)
+The same man through eight lenses
 
 | Lens (full-frame) | Looks like | Use it for | Style |
 |---|---|---|---|

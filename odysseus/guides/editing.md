@@ -67,17 +67,17 @@ node scripts/edit.mjs podcast-clip --png edit.jpg
 
 Each mockup has three parts. The frame on the left shows the current shot as the viewer sees it: subject, captions, lower thirds, titles and the safe area for 9:16. The card on the right names the section, the pace, the cut rule and three nevers. The timeline at the bottom shows the tracks of that kind of video (angles or shots, b-roll, words, zooms, voices, effects, ambience, music) around the playhead, and a strip with the whole video and its sections.
 
-![Cartoon story edit mockup](edits/cartoon-story.jpg)
+Cartoon story edit mockup
 
-![Podcast clip edit mockup](edits/podcast-clip.jpg)
+Podcast clip edit mockup
 
-![Animated explainer edit mockup](edits/explainer-long.jpg)
+Animated explainer edit mockup
 
-![Faceless explainer Short edit mockup](edits/explainer-short.jpg)
+Faceless explainer Short edit mockup
 
-![Documentary edit mockup](edits/documentary.jpg)
+Documentary edit mockup
 
-![Tutorial edit mockup](edits/tutorial.jpg)
+Tutorial edit mockup
 
 Compare the cartoon and the podcast clip: the cartoon has no caption, zoom or b-roll track at all, and its sound is dialogue, foley, ambience and a score that falls silent in the worst moment. The podcast clip has a caption every second, zoom punches, a voice that never stops and a music bed ducked under it.
 
