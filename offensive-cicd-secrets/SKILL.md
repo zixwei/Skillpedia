@@ -1,7 +1,11 @@
 ---
 name: offensive-cicd-secrets
 description: "Comprehensive secrets extraction methodology targeting CI/CD environments across all major platforms. Covers environment variable extraction from build contexts, exploitation of vault and secrets-manager misconfigurations (HashiCorp Vault, AWS Secrets Manager, Azure Key Vault, GCP Secret Manager), runner and agent token abuse for lateral movement, OIDC federation attacks exploiting trust relationships between CI/CD providers and cloud platforms, build log leakage analysis for inadvertently exposed credentials, cache poisoning techniques for credential exfiltration, platform-specific credential store exploitation (GitHub Actions secrets, GitLab CI variables, Jenkins credential providers), service connection and service account abuse in Azure DevOps and GCP, and Docker registry credential theft from build environments. Maps to MITRE ATT&CK T1552 (Unsecured Credentials) and its sub-techniques. Each section provides enumeration procedures, extraction techniques, and post-exploitation pivoting guidance for using recovered secrets to expand access."
+risk: high
+risk_note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含可执行攻击步骤。授权声明: 仅限已获书面授权的安全测试与防御研究; 未经授权对任何系统使用后果自负。使用前请人工审查。
 
 # Offensive CI/CD Secrets Extraction
 

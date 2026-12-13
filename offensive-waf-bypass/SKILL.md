@@ -1,7 +1,11 @@
 ---
 name: offensive-waf-bypass
 description: "WAF bypass techniques checklist: encoding bypass (URL/HTML/Unicode/double encoding), case variation, comment injection, HTTP header manipulation, chunked encoding, IP rotation, timing attacks, and payload obfuscation per WAF vendor. Use when WAF is blocking payloads during web app tests."
+risk: high
+risk_note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含可执行攻击步骤。授权声明: 仅限已获书面授权的安全测试与防御研究; 未经授权对任何系统使用后果自负。使用前请人工审查。
 
 # SKILL: WAF Bypass Techniques
 
