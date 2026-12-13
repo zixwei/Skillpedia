@@ -176,7 +176,7 @@ Before writing or executing any SQL, classify it. Only `metadata`, `aggregate`, 
 | `diagnostic_categorical` | `GROUP BY status_column ORDER BY cnt DESC LIMIT 50` on system-defined types | Allowed with capped result set |
 | `raw_rows` | `SELECT *`, projected row-level IDs, free-text columns without aggregation | Blocked unless break-glass approved |
 
-For break-glass rules see the [Raw Data Egress Policy](../../README.md#raw-data-egress-policy).
+For break-glass rules see the Raw Data Egress Policy.
 
 ### Query via AI Tools
 

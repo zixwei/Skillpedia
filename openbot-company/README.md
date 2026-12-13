@@ -10,7 +10,7 @@
 
 ## What problem does it solve?
 
-A new OpenBot agent has a workspace and a conversation, but a business also needs defined responsibilities, repeatable workflows, shared knowledge and evidence. This starter supplies those conventions and an agent-led setup runbook. It is a self-contained extension of [Agent Workspace](../../README.md), not a replacement for it.
+A new OpenBot agent has a workspace and a conversation, but a business also needs defined responsibilities, repeatable workflows, shared knowledge and evidence. This starter supplies those conventions and an agent-led setup runbook. It is a self-contained extension of Agent Workspace, not a replacement for it.
 
 | Agent Workspace (core) | Company Starter (optional) |
 | --- | --- |
@@ -165,6 +165,6 @@ python3 -m unittest discover -s tests -v
 
 Run this inside the extension directory. These checks cover local scaffolding, preservation, symlinks, role contracts and advisory routing, not a live OpenBot installation.
 
-[Starter skill](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Team manifest](team.json) · [Security](SECURITY.md) · [Core workspace](../../README.md)
+[Starter skill](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Team manifest](team.json) · [Security](SECURITY.md) · Core workspace
 
 <p align="center"><b>One prompt. A whole team. A workspace that remembers.</b><br>Built independently by <a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="LICENSE.upstream">MIT</a></p>

@@ -1,6 +1,6 @@
 # drug-mmpbsa-gbsa example: CDK2 HTVS MD refinement
 
-Real MM-GBSA outputs from the [HTVS workflow](../../../.agents/workflows/drug-hit-finding-htvs.md) applied to CDK2, showing what a healthy rescoring campaign looks like and, more importantly, what a broken one looks like. The three compounds here were chosen to span the full convergence spectrum that an agent will encounter on real data.
+Real MM-GBSA outputs from the HTVS workflow applied to CDK2, showing what a healthy rescoring campaign looks like and, more importantly, what a broken one looks like. The three compounds here were chosen to span the full convergence spectrum that an agent will encounter on real data.
 
 ## What's in the folder
 

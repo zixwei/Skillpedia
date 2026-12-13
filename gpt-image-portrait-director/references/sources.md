@@ -31,9 +31,9 @@
 
 ## 工作流与原有归因
 
-- 单主路线、可叠加气质、用户参数锁定、参考图职责和动作叙事，改编自李岳的 MIT 项目。版权和许可正文见 [MIT 许可](../assets/licenses/female-portrait-director.txt)。[Female Portrait Director 固定版本](https://github.com/liyue-aigc/female-portrait-director/tree/8cddecd6786d187688e8e89a1f606540186a962f)
-- 参考图的可观察维度、按媒介加载分析模块，参考 Wuyoscar 的 MIT Skill。版权正文见 [MIT 许可](../assets/licenses/wuyoscar-gpt-image.txt)。[Get Prompt from Image 固定版本](https://github.com/wuyoscar/GPT-Image2-Skill/tree/8a1e114104a5c0eb4cdccaad21d90ba7819379a5/skills/get-prompt-from-image)
-- 案例先按用途、媒介、输入模式和参考图数量过滤，再单条读详情，这一检索方式借鉴 Toolcentral 的 MIT Skill。版权正文见 [MIT 许可](../assets/licenses/toolcentral-gpt-image-prompts.txt)。[案例 Skill 固定版本](https://github.com/Toolcentral-ai/awesome-gpt-image-2-prompts/tree/041f53d4a2383f0581937afc4b1a4f910f6a735b/skills/gpt-image-2-prompts)
+- 单主路线、可叠加气质、用户参数锁定、参考图职责和动作叙事，改编自李岳的 MIT 项目。版权和许可正文见 MIT 许可。[Female Portrait Director 固定版本](https://github.com/liyue-aigc/female-portrait-director/tree/8cddecd6786d187688e8e89a1f606540186a962f)
+- 参考图的可观察维度、按媒介加载分析模块，参考 Wuyoscar 的 MIT Skill。版权正文见 MIT 许可。[Get Prompt from Image 固定版本](https://github.com/wuyoscar/GPT-Image2-Skill/tree/8a1e114104a5c0eb4cdccaad21d90ba7819379a5/skills/get-prompt-from-image)
+- 案例先按用途、媒介、输入模式和参考图数量过滤，再单条读详情，这一检索方式借鉴 Toolcentral 的 MIT Skill。版权正文见 MIT 许可。[案例 Skill 固定版本](https://github.com/Toolcentral-ai/awesome-gpt-image-2-prompts/tree/041f53d4a2383f0581937afc4b1a4f910f6a735b/skills/gpt-image-2-prompts)
 - 图像参数跟随宿主。官方案例有实际提交提示词、部分输入和可见输出，适合核对单处编辑和参考图角色。 [OpenAI 图像提示指南](https://developers.openai.com/api/docs/guides/image-prompting#preserve-identity-and-change-clothing)
 
 ## 专业资料与画面参考
@@ -52,7 +52,7 @@
 
 ## 可随包使用的姿势参考
 
-两张通用人台线稿来自 Shisei 自生成图像，适合提供肢体布局或比较视角。按需上传 [斜视图](../assets/references/std_P001_diag.webp) 或 [正视图](../assets/references/std_P001_front.webp)，明确只借姿态和机位。 [Shisei 固定版本](https://github.com/wquguru/shisei/tree/6e22358bab73c51eeae0615030635ace199169f8) · [本地 CC0 许可](../assets/licenses/shisei-cc0.txt) · [上游许可](https://github.com/wquguru/shisei/blob/6e22358bab73c51eeae0615030635ace199169f8/LICENSE-images)
+两张通用人台线稿来自 Shisei 自生成图像，适合提供肢体布局或比较视角。按需上传 [斜视图](../assets/references/std_P001_diag.webp) 或 [正视图](../assets/references/std_P001_front.webp)，明确只借姿态和机位。 [Shisei 固定版本](https://github.com/wquguru/shisei/tree/6e22358bab73c51eeae0615030635ace199169f8) · 本地 CC0 许可 · [上游许可](https://github.com/wquguru/shisei/blob/6e22358bab73c51eeae0615030635ace199169f8/LICENSE-images)
 
 ## 案例证据与去重
 

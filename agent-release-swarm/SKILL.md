@@ -584,4 +584,4 @@ npx ruv-swarm github rollback \
   --preserve-data \
   --notify-users
 ```
-See also: [workflow-automation.md](.$workflow-automation.md), multi-repo-swarm.md
+See also: workflow-automation.md, multi-repo-swarm.md

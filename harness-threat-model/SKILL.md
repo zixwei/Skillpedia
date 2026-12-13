@@ -11,7 +11,7 @@ categorized report suitable for sharing with an InfoSec team.
 
 ## Algorithm
 
-Implementation: [`scripts/threat-model.mjs`](../../scripts/threat-model.mjs).
+Implementation: `scripts/threat-model.mjs`.
 
 1. Invoke the pinned `harness` binary (`metaharness@~0.4.1`, resolved from a
    local install or the one-time `~/.ruflo/metaharness-cache-<pin>` cache —

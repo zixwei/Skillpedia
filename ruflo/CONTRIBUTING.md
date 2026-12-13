@@ -14,7 +14,7 @@ We welcome contributions! See the docs/ directory for development guides and arc
 - Node.js 20+, npm 9+
 - `npm install` then `npm run build`
 - See [CLAUDE.md](CLAUDE.md) for agent-driven workflows
-- Architecture decisions documented in [docs/adr/](docs/adr/)
+- Architecture decisions documented in docs/adr/
 
 ## Code of Conduct
 
