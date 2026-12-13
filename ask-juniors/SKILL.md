@@ -49,7 +49,7 @@ Run when the user invokes this skill, or on your own at a milestone: a plan is w
 
 ## References
 
-- [pool example](references/pool.example.tsv): default public panel (customize via `/setup-skills` -> `~/.config/skills/juniors-pool.tsv`).
+- pool example: default public panel (customize via `/setup-skills` -> `~/.config/skills/juniors-pool.tsv`).
 - [packet](references/packet.md): packet schema (~3000 token cap).
 - [prompt](references/prompt.md): blind junior reviewer instructions.
 - [setup](references/setup.md): `/setup-skills`, `--diff`/`--depth`, backend logins, `bwrap` jail, and timeout setup.

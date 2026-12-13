@@ -55,4 +55,4 @@ Ligand mode produces a box centered at approximately (14.2, 24.3, 5.9) with dime
 
 The visualization script renders the protein as a semi-transparent gray surface with the ligand in yellow sticks and the docking box as a red wireframe:
 
-![Docking box visualization for HIV-1 protease (1HSG)](box_visualization.png)
+Docking box visualization for HIV-1 protease (1HSG)

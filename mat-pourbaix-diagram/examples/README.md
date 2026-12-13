@@ -6,7 +6,7 @@ This example demonstrates the calculation of a multi-element Pourbaix diagram fo
 
 Generated using only Materials Project data (DFT r2SCAN/PBE mix + corrections). This serves as the "ground truth" for stable phases in standard conditions.
 
-![Pure MP Plot](./NaNi_MP.png)
+Pure MP Plot
 
 **Command:**
 ```bash
@@ -26,7 +26,7 @@ python skills/mat-pourbaix-diagram/scripts/calculate_pourbaix_mp.py \
 
 Generated using `CHGNet-PES-MatPES-r2SCAN-1M-2026.9` (re-run 2026-10). This model is trained on r2SCAN data. Its solid formation energies are on MP's scale: NiO (mp-19009) comes out at -1.18 eV/atom, against MP's r2SCAN -1.10 and GGA+U -1.22 eV/atom. That makes the solids compatible with MP aqueous ions.
 
-![MatPES Plot](./NaNi_MatPES_r2SCAN.png)
+MatPES Plot
 
 **Commands** (from the repository root; 86 solids, about 5 min on an NVIDIA GB10):
 ```bash

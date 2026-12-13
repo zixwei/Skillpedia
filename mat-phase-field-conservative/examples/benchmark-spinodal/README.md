@@ -22,7 +22,7 @@ Our simulation matches the quantitative and qualitative predictions of Cahn-Hill
 
 Below is the expected canonical Spinodal Decomposition output produced by our FiPy script:
 
-![Spinodal Decomposition](classic_spinodal.gif)
+Spinodal Decomposition
 
 ## Reproduction
 

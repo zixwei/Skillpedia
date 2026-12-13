@@ -28,7 +28,7 @@ The helper needs `playwright` and `tsx`. Check each with `npm ls <package>`, ins
 
 ## Running it
 
-The helper ships with this skill, at [tools/cdp.ts](tools/cdp.ts) next to this file. Run it from the project root under `npx tsx`, pointing at wherever the skill is installed, and write the PNGs to a directory the project ignores in git.
+The helper ships with this skill, at tools/cdp.ts next to this file. Run it from the project root under `npx tsx`, pointing at wherever the skill is installed, and write the PNGs to a directory the project ignores in git.
 
 ```sh
 npx tsx <path-to-this-skill>/tools/cdp.ts --out ./temp/shots --shot 'label|<url>'
