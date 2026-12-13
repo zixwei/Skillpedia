@@ -61,7 +61,7 @@ across sizes; the largest single allocation was 11.2 GB, TensorNet at 2000 atoms
 
 ## Results
 
-![Speed vs reference](comparison/speed_vs_reference.png)
+Speed vs reference
 
 *Solid: this run; dashed: stored reference. Top: time per atom per MD step (log scale); bottom:
 peak memory per atom.*

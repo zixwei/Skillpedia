@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070a0f" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#070a0f" />
+  <meta name="color-scheme" content="dark" />
+  <title>Lytune | Code-Lyric Motion Video Studio</title>
+  <meta name="description" content="Turn any MP3 or photo + song into vocal-synced lyric &amp; code motion videos. 110 visual variants, 40 curated themes, 8 zoom &amp; frame FX, browser generator, local CLI, and Google Colab ready." />
+  <meta property="og:title" content="Lytune | Code-Lyric &amp; Photo Motion Studio" />
+  <meta property="og:description" content="110 code-lyric &amp; Wrapped photo visual variants, 40 themes, and 8 camera/frame FX. Export PNG frames and render videos right in your browser or Google Colab T4 GPU." />
+  <meta property="og:image" content="https://josskixg.github.io/lytune/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="rail-container nav-inner">
+      <a href="#" class="brand-link">
+        <img src="./brand/lytune-mark.svg" alt="Lytune" />
+        <span>Lytune</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#variants">Variants</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#quickstart">Quickstart</a>
+        <a href="#brand">Brand</a>
+        <a class="nav-pill" href="https://github.com/josskixg/lytune" target="_blank" rel="noreferrer">GitHub <span class="arrow">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Centered Editorial Hero (Laravel-style architectural framing) -->
+    <section class="hero-band">
+      <div class="rail-container hero-inner">
+        <div class="hero-copy reveal">
+          <a class="release-pill" href="https://colab.research.google.com/github/josskixg/lytune/blob/main/lytune_colab.ipynb" target="_blank" rel="noreferrer">
+            <span class="dot"></span>
+            <span>110 visual variants, 40 color themes, 8 zoom/frame FX</span>
+            <span class="arrow">→</span>
+          </a>
+          <h1>Turn any song into <span class="accent">living code.</span></h1>
+          <p class="hero-lead">
+            Drop an MP3 directly in your browser to export frames and video using your local GPU/CPU, or run Whisper vocal sync in Google Colab.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://colab.research.google.com/github/josskixg/lytune/blob/main/lytune_colab.ipynb" target="_blank" rel="noreferrer">
+              Open in Google Colab <span class="arrow">→</span>
+            </a>
+            <a class="btn btn-outline" href="#quickstart">Get Started</a>
+          </div>
+        </div>
+
+        <!-- Centered Live Interactive Studio Frame -->
+        <div class="studio-showcase reveal" id="playground">
+          <div class="studio-topbar">
+            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="studio-path" id="pg-title">vscode-cinema / vscode-neon-tokyo</span>
+            <span class="studio-badge" id="pg-badge">Browser Studio · Canvas2D</span>
+          </div>
+
+          <div class="studio-body">
+            <div class="studio-stage-wrap">
+              <div class="studio-stage" id="pg-stage">
+                <div class="pg-canvas-holder">
+                  <canvas id="pg-canvas" width="720" height="1280"></canvas>
+                </div>
+                <div class="pg-transport">
+                  <button type="button" class="pg-play-btn" id="pg-play-btn" aria-label="Play or pause preview">▶ Play</button>
+                  <input type="range" id="pg-scrubber" class="pg-scrubber" min="0" max="24" step="0.05" value="7.2" aria-label="Timeline position" />
+                  <span class="pg-timecode" id="pg-timecode">00:07 / 00:24</span>
+                </div>
+              </div>
+            </div>
+            <aside class="studio-sidebar">
+              <div class="ctrl-group">
+                <label class="ctrl-label" for="pg-variant-select">Visual Variant (110)</label>
+                <div class="pg-select-row">
+                  <button type="button" class="pg-step-btn" id="pg-prev-var" title="Previous variant" aria-label="Previous variant">‹</button>
+                  <div class="pg-select-wrap">
+                    <select class="pg-select" id="pg-variant-select"></select>
+                  </div>
+                  <button type="button" class="pg-step-btn" id="pg-next-var" title="Next variant" aria-label="Next variant">›</button>
+                </div>
+              </div>
+
+              <div class="ctrl-three">
+                <div class="ctrl-group">
+                  <label class="ctrl-label" for="pg-theme-select">Theme (40)</label>
+                  <div class="pg-select-wrap">
+                    <select class="pg-select" id="pg-theme-select" aria-label="Select color theme"></select>
+                  </div>
+                </div>
+                <div class="ctrl-group">
+                  <label class="ctrl-label" for="pg-fx-select">Camera / Frame FX</label>
+                  <div class="pg-select-wrap">
+                    <select class="pg-select" id="pg-fx-select" aria-label="Select camera or frame FX">
+                      <option value="none">None (Clean)</option>
+                      <option value="typing-zoom">Typing Zoom-Pan</option>
+                      <option value="keystroke-shake">Keystroke Shake</option>
+                      <option value="beat-punch">Beat Punch Zoom</option>
+                      <option value="gimbal-3d">3D Gimbal Tilt</option>
+                      <option value="rec-viewfinder">Camcorder REC HUD</option>
+                      <option value="iphone-frame">iPhone Bezel Frame</option>
+                      <option value="cinema-239">Cinema 2.39:1 Matte</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="ctrl-group">
+                  <label class="ctrl-label" for="pg-aspect">Aspect</label>
+                  <div class="pg-select-wrap">
+                    <select class="pg-select" id="pg-aspect">
+                      <option value="9:16">9:16 Portrait</option>
+                      <option value="16:9">16:9 Wide</option>
+                      <option value="1:1">1:1 Square</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="swatch-bar" id="pg-swatches" role="group" aria-label="Color theme swatches"></div>
+
+              <div class="ctrl-group">
+                <span class="ctrl-label">Local Audio, Photo &amp; Track Info</span>
+                <div class="pg-file-row">
+                  <input type="file" id="pg-audio-input" accept="audio/*" hidden />
+                  <button type="button" class="copy-mini pg-upload-btn" id="pg-audio-btn">Choose Audio</button>
+                  <span class="pg-audio-name" id="pg-audio-name">Demo: Evaluasi (synth beat)</span>
+                  <button type="button" class="copy-mini pg-clear-btn" id="pg-audio-clear" hidden>Clear</button>
+                </div>
+                <div class="pg-file-row">
+                  <input type="file" id="pg-photo-input" accept="image/*" hidden />
+                  <button type="button" class="copy-mini pg-upload-btn" id="pg-photo-btn">Choose Photo</button>
+                  <span class="pg-audio-name" id="pg-photo-name">Optional: Photo / Cover (Wrapped, Lockscreen, Magazine)</span>
+                  <button type="button" class="copy-mini pg-clear-btn" id="pg-photo-clear" hidden>Clear</button>
+                </div>
+                <div class="ctrl-two">
+                  <input type="text" class="pg-input" id="pg-track-title" value="Evaluasi" placeholder="Track Title" aria-label="Track Title" />
+                  <input type="text" class="pg-input" id="pg-track-artist" value="Hindia" placeholder="Artist Name" aria-label="Artist Name" />
+                </div>
+                <details class="pg-lrc-details">
+                  <summary>Custom Lyrics / LRC timestamps (optional)</summary>
+                  <textarea id="pg-lyrics-input" class="pg-textarea" rows="3" placeholder="[00:01.00] Paste LRC or 1 lyric per line..."></textarea>
+                </details>
+              </div>
+
+              <div class="ctrl-group">
+                <span class="ctrl-label">Generate in Browser (Local CPU/GPU)</span>
+                <div class="pg-export-row">
+                  <button type="button" class="btn btn-outline pg-action-btn" id="pg-export-png">Export PNG Frame</button>
+                  <button type="button" class="btn btn-primary pg-action-btn" id="pg-record-video">Record Video</button>
+                </div>
+                <div class="pg-gen-status" id="pg-gen-status">Ready · Canvas2D + WebAudio · exports locally with zero upload</div>
+              </div>
+
+              <div class="ctrl-group">
+                <span class="ctrl-label">CLI Render Command</span>
+                <div class="pg-cmd-bar">
+                  <code id="pg-cmd"></code>
+                  <button type="button" class="copy-mini" id="pg-copy-cmd">Copy</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 110 Visual Variants -->
+    <section class="band" id="variants">
+      <div class="rail-container section-pad">
+        <div class="section-head reveal">
+          <h2>110 layouts crafted for Wrapped photos, lyrics, and code.</h2>
+          <p>Select any card to preview it live in the studio above or export frames and videos directly in your browser across all 40 color themes and 8 camera/frame FX.</p>
+        </div>
+
+        <figure class="showcase-figure reveal">
+          <img src="./variants_showcase.png" alt="Preview grid of all 110 Lytune visual variants" loading="lazy" />
+        </figure>
+
+        <div class="variant-toolbar reveal">
+          <input type="search" id="variant-search" class="variant-search" placeholder="Filter 110 variants by name, ID, or vibe (e.g. wrapped, photo, magazine, lockscreen, digicam)..." aria-label="Filter visual variants" />
+          <span class="variant-count" id="variant-count">110 / 110 variants</span>
+        </div>
+
+        <div class="variant-grid reveal" id="variant-grid"></div>
+        <button type="button" class="btn btn-outline variant-more-btn" id="variant-more-btn" hidden>Show all 110 variants</button>
+      </div>
+    </section>
+
+    <!-- Clean Horizontal Workflow -->
+    <section class="band" id="workflow">
+      <div class="rail-container section-pad">
+        <div class="section-head reveal">
+          <h2>Vocal-synced from first beat to final MP4.</h2>
+          <p>Deterministic frame rendering paced to natural singing cadence, keeping lyrics locked to vocals without dragging across silent breaks.</p>
+        </div>
+
+        <div class="workflow-grid reveal">
+          <article class="wf-card">
+            <span class="wf-index">01</span>
+            <h3>Acquire</h3>
+            <p>Use a local MP3, WAV, or M4A file, or search by artist and title to fetch synced LRC lyrics and audio automatically.</p>
+          </article>
+          <article class="wf-card">
+            <span class="wf-index">02</span>
+            <h3>Analyze</h3>
+            <p>Extract BPM, beat grids, and RMS energy curves, then select a peak 30-second chorus highlight or a custom start and end time.</p>
+          </article>
+          <article class="wf-card">
+            <span class="wf-index">03</span>
+            <h3>Sync</h3>
+            <p>Audit timing tables, shift offsets, lock anchor lines, or force-align vocals with GPU-accelerated faster-whisper.</p>
+          </article>
+          <article class="wf-card">
+            <span class="wf-index">04</span>
+            <h3>Render</h3>
+            <p>Stream headless Playwright frames straight into FFmpeg for crisp H.264 MP4 exports, single clips, or multi-variant batches.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quickstart Tabs -->
+    <section class="band" id="quickstart">
+      <div class="rail-container section-pad">
+        <div class="section-head reveal">
+          <h2>Run in Colab, as a Skill, or locally.</h2>
+          <p>Start with zero local setup on Google Colab T4 GPU, install directly into your agent workflow, or run the Python CLI.</p>
+        </div>
+
+        <div class="qs-box reveal">
+          <div class="tabs-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="colab">Google Colab (GPU)</button>
+            <button type="button" class="tab-btn" data-tab="skill">Agent Skill</button>
+            <button type="button" class="tab-btn" data-tab="cli">Local CLI</button>
+            <button type="button" class="copy-panel-btn" id="qs-copy">Copy</button>
+          </div>
+          <div class="code-panel">
+            <pre id="qs-code"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Minimal Brand Downloads -->
+    <section class="band" id="brand">
+      <div class="rail-container section-pad">
+        <div class="section-head reveal">
+          <h2>Lytune marks.</h2>
+          <p>Download vector marks for dark surfaces, light surfaces, and favicons.</p>
+        </div>
+
+        <div class="brand-grid reveal">
+          <a class="brand-card" href="./brand/lytune-mark.svg" download>
+            <img src="./brand/lytune-mark.svg" alt="Lytune primary mark" />
+            <span>Primary SVG</span>
+          </a>
+          <a class="brand-card" href="./brand/lytune-mark-mono-light.svg" download>
+            <img src="./brand/lytune-mark-mono-light.svg" alt="Lytune light monochrome mark" />
+            <span>Mono Light SVG</span>
+          </a>
+          <a class="brand-card light-surface" href="./brand/lytune-mark-mono-dark.svg" download>
+            <img src="./brand/lytune-mark-mono-dark.svg" alt="Lytune dark monochrome mark" />
+            <span>Mono Dark SVG</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="rail-container footer-inner">
+      <div class="footer-brand">
+        <img src="./brand/lytune-mark.svg" alt="Lytune" width="22" height="22" />
+        <span>Lytune</span>
+        <span class="sep">·</span>
+        <span>MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://colab.research.google.com/github/josskixg/lytune/blob/main/lytune_colab.ipynb" target="_blank" rel="noreferrer">Colab Notebook</a>
+        <a href="https://github.com/josskixg/lytune" target="_blank" rel="noreferrer">GitHub Repository</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
