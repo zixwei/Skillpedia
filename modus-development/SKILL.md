@@ -7,7 +7,7 @@ description: 开发、评审、排障或解释 Modus 框架自身，包括代码
 
 这是一套服务于 **Modus 框架自身** 的复合技能。一个入口连接全局认知、模块开发、测试发布和文章写作；模块指南按任务加载，不把整个参考目录一次性塞进上下文。
 
-在源码仓库中，先遵循 [仓库指引](../../AGENTS.md) 与 [贡献指南](../../CONTRIBUTING.md)。本技能负责定位和执行方法，不另存一套代码风格或质量规范。
+在源码仓库中，先遵循 仓库指引 与 贡献指南。本技能负责定位和执行方法，不另存一套代码风格或质量规范。
 
 ## 先确定当前项目
 
@@ -28,7 +28,7 @@ python3.11 "$SKILL_DIR/scripts/inspect_repository.py" --root .
 | 当前任务 | 读取 |
 | --- | --- |
 | 功能开发、修复、重构、源码评审 | [开发流程](references/development.md) + 对应模块 + [验证与发布](references/modules/quality-release.md) |
-| Skill 划分、description、指令与引用维护 | [Skill 编写规范](../../docs/skill-authoring.md) + [知识创作工作流](references/modules/authoring-templates.md) |
+| Skill 划分、description、指令与引用维护 | Skill 编写规范 + [知识创作工作流](references/modules/authoring-templates.md) |
 | 帮助、参数、退出码、中文体验、个人包维护 | [CLI 与维护入口](references/modules/cli-maintenance.md) |
 | Modus Manager、桌面知识浏览、`dashboard` 启动与 macOS 打包 | [Modus 桌面工程](../modus-desktop/SKILL.md) |
 | 接入、升级、卸载、清单、资产冲突、Git 保护 | [项目安装与所有权](references/modules/installation.md) |

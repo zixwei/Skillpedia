@@ -3094,7 +3094,7 @@ This release closes that milestone with **1068 merged pull requests**.
   treats `<body>` or `<title>` markup in the extracted content — which a
   successful extraction always strips — as the raw-document signal and
   substitutes the resolved HTML's `<body>` inner content, so anchors survive
-  as `[text](href)`. The input-sanitization authority-tag census exempts
+  as `[text]``(href)`. The input-sanitization authority-tag census exempts
   the ordinary HTML `body` tag that the new body-extraction regex now
   matches. ([#7412])
 
@@ -3464,7 +3464,7 @@ This release closes that milestone with **1068 merged pull requests**.
   record open for `fsync` deliberately remains an error. ([#7313])
 
 - **frontend:** Relative links in assistant messages (e.g.
-  `[Report](report.md)`) now resolve to thread artifacts: inside the message
+  `[Report]``(report.md)`) now resolve to thread artifacts: inside the message
   list, a scheme-less path with no leading `/` or `..` segment that
   suffix-matches exactly one artifact opens it in a new tab, while zero or
   several matches render as inert text instead of a link the browser would
@@ -5201,7 +5201,9 @@ This release closes that milestone with **1068 merged pull requests**.
 - **sandbox:** Remote sandbox providers number `read_file` line ranges the
   same way `LocalSandbox` does. The E2B, BoxLite, Tenki and OpenSandbox
   providers sliced ranged reads with `str.splitlines()`, which also ends
-  lines at a bare `\r`, `\f`, `\v`, `\x85`, ` `/` ` and other
+  lines at a bare `\r`, `\f`, `\v`, `\x85`, `
+`/`
+` and other
   control separators, so line N was a different line than on the local
   sandbox: a progress log whose updates end in a bare `\r` reads
   truncated with a marker naming `start_line=30`, and
@@ -13064,7 +13066,7 @@ This release closes that milestone with **772 merged pull requests**.
 - **web-fetch:** Resolve relative destinations in extracted Markdown against
   the page they came from. Jina, Browserless, and InfoQuest returned links
   exactly as written in the HTML, so a page at
-  `https://example.com/docs/current` yielded `[Next](../next)` and left the
+  `https://example.com/docs/current` yielded `[Next]``(../next)` and left the
   agent with no URL it could follow up on. The three providers now pass the
   requested URL to the shared extractor, which resolves anchor and image
   destinations against that URL or against the first usable document `<base>`;
@@ -13205,7 +13207,7 @@ This release closes that milestone with **772 merged pull requests**.
   `<name>` / `<skill-name>` / `<task>` angle-bracket tokens the menus rely on.
   A message is now sent as rich only when `rich_messages` is enabled *and* the
   text actually contains a rich construct — a fenced code block, a table row or
-  separator, a task list, a `[text](url)` link, bold, italic, a `<details>`
+  separator, a task list, a `[text]``(url)` link, bold, italic, a `<details>`
   block, or `$$` math. The detector is deliberately conservative, requiring a
   table to lead its line with `|`, so a line like `/goal [condition|clear]` in
   `/help` never trips it. ([#5470])

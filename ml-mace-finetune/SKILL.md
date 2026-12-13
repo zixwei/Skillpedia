@@ -117,7 +117,7 @@ MACE fine-tuning is divided into a data preparation step, a configuration genera
 > [!IMPORTANT]
 > The generated `finetune_config.yaml` maps exactly to `mace_run_train` arguments. You can open and manually modify the YAML file before running `mace_run_train` to inject any advanced parameter.
 
-- [MACE Si-O fine-tuning with frozen backbone](examples/mace-sio-frozen/) — MACE-OMAT-0-small, 10 epochs
+- MACE Si-O fine-tuning with frozen backbone — MACE-OMAT-0-small, 10 epochs
 
 Usage:
 ```bash

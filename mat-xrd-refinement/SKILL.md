@@ -134,7 +134,7 @@ You can independently edit `plot.py` directly to adjust any of the `matplotlib`/
   - Use this skill to digitize an image or screenshot of an XRD plot into an `.xy` file if you do not have raw experimental data.
 - **[mat-xrd-calculator](../mat-xrd-calculator/SKILL.md)**:
   - Calculate theoretical XRD patterns from crystal structures.
-- **[foundation-potentials](../foundation-potentials/SKILL.md)**:
+- **foundation-potentials**:
   - Relax structures before XRD for better agreement with experiment.
 
 ---

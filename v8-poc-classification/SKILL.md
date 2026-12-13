@@ -124,7 +124,7 @@ reproduction:
     and relevant stack frames (can span multiple lines if helpful; trim
     unrelated frames).
 
-Summary of rules from [triaging.md](../../../docs/security/triaging.md) based on
+Summary of rules from triaging.md based on
 the threat model:
 
 #### Regular Bugs (No initial in-sandbox write)

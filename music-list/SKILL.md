@@ -22,4 +22,4 @@ The user asks what tracks exist, wants to find a track by title, or you need a p
 
 ## Notes
 
-This never returns audio bytes — only metadata plus each production's `audio_url` for a follow-up authenticated GET. See [ADR-0001](../../docs/adrs/0001-music-contract.md).
+This never returns audio bytes — only metadata plus each production's `audio_url` for a follow-up authenticated GET. See ADR-0001.

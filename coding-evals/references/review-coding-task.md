@@ -15,7 +15,7 @@ own conclusions from the requirements and artifacts.
 Check, with a verdict (pass, fail, unsure) and quoted evidence for each:
 
 First check the task's contribution to the agreed purpose, case distribution/difficulty and
-outcome priorities under the shared [purpose guidance](../../start/template/README.md#establish-the-purpose).
+outcome priorities under the shared [purpose guidance](../../relai-ai-start/template/README.md#establish-the-purpose).
 Repositories, agents and model/setup choices alone do not establish these. Ordinary coding
 coverage can be easy; difficult probes need realistic grounds. Flag consequential unresolved
 preferences for the user, and verify that the planned measures support the intended decision.
@@ -42,7 +42,7 @@ preferences for the user, and verify that the planned measures support the inten
    fails the primary check, as does a recorded first attempt; the shortcut probes found no way to
    pass or blind a check without the fix, or the README says why one remains. Verifier health is not evidence for omitted agent commands. If health
    or validation results do not exist yet, mark this check pending and say what you need.
-   Check code-output completeness using the shared [preview validation](../../eval/references/review-test.md).
+   Check code-output completeness using the shared [preview validation](../../relai-ai-eval/references/review-test.md).
 5. **Honest suite.** Tests that already fail at the start commit are deselected and listed in the
    README; the suite passes with the reference fix; it does not depend on the network. The suite and
    hidden-test commands call the test runner directly, or through a script inside the protected
@@ -71,9 +71,9 @@ preferences for the user, and verify that the planned measures support the inten
 11. **Reproducible.** The base image is pinned (tag or digest), dependencies install from the
     lockfile, and `[agent].timeout_sec` leaves an agent time to do the work
     ([comparing](comparing.md), *Before any paid run*).
-    Apply the shared [reproducible-task rule](../../start/template/README.md#fixed-rules) to
+    Apply the shared [reproducible-task rule](../../relai-ai-start/template/README.md#fixed-rules) to
     assumptions that could change task validity between runs. Use
-    [validity across runs](../../eval/references/test-design.md#validity-across-runs) when relevant.
+    [validity across runs](../../relai-ai-eval/references/test-design.md#validity-across-runs) when relevant.
 
 Report each verdict, then findings: what is wrong, the evidence, and the change that would fix it,
 marked blocking or advisory. Write the report to `relai/records/reviews/coding-task-<id>-<date>.md`

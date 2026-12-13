@@ -21,7 +21,7 @@ This skill takes an intermediate JSON spec and produces a deployed Salesforce Fl
 
 ## Input contract
 
-A JSON file matching the schema in [reference/field-types.md](reference/field-types.md) and (optionally) [reference/post-screen-automation.md](reference/post-screen-automation.md). Canonical examples:
+A JSON file matching the schema in [reference/field-types.md](references/field-types.md) and (optionally) [reference/post-screen-automation.md](references/post-screen-automation.md). Canonical examples:
 
 - [examples/sample-spec.json](examples/sample-spec.json) — minimal screens-only flow.
 - [examples/inventory-transfer-spec.json](examples/inventory-transfer-spec.json) — full example with Repeater, Radio, visibility, decision, lookups, loop, and record-create.
@@ -47,7 +47,7 @@ If the design skill already supplied `<FlowApiName>`, use it. Otherwise derive f
 
 ### 3. Build the Flow Metadata JSON
 
-Assemble the flow's `Metadata` object **inline** from the spec — the Tooling `Flow` sObject takes a JSON `Metadata` blob, so there is no XML to compile and no converter to run. Follow the JSON shape and field mappings in [reference/flow-metadata-json.md](reference/flow-metadata-json.md) and [reference/field-types.md](reference/field-types.md).
+Assemble the flow's `Metadata` object **inline** from the spec — the Tooling `Flow` sObject takes a JSON `Metadata` blob, so there is no XML to compile and no converter to run. Follow the JSON shape and field mappings in [reference/flow-metadata-json.md](references/flow-metadata-json.md) and [reference/field-types.md](references/field-types.md).
 
 Notes:
 - The JSON `Metadata` is the exact same shape the Tooling `Flow` GET returns (`GET /tooling/sobjects/Flow/{id}` → `Metadata`), so you can retrieve a known-good sibling flow as a live reference before composing.
@@ -157,7 +157,7 @@ Deploying the flow does NOT make it appear in the "Forms" related list on a Serv
 - `Lookup` *with no `lookupObject`* → `dcTextInput` with `[Lookup — set objectApiName in Flow Builder]` prefix.
 - `FileView` *with no `fileName`* → `dcTextInput` with `[FileView — set fileName in Flow Builder]` prefix.
 
-See [reference/field-types.md](reference/field-types.md) for the full mapping.
+See [reference/field-types.md](references/field-types.md) for the full mapping.
 
 **Out of scope:**
 - Multiple decisions / multiple loops / nested loops in `postScreen`.

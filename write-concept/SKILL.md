@@ -55,7 +55,7 @@ It also reads the project's own files that say what the project is, such as a RE
    ```
 
    Where your tool list has the tool that your host's map names for publishing, add "2. Yes, and publish it: <what the map says publishing makes>" before "Not yet", as the kit says. Make a change in the drafts, or in the change you show; on a first run, wrap and check again. Show what changed, and ask again. On the yes, and only then, write the final marks:
-   - on a first run, in `AGENTS.md`: take out `### The idea` and the text under it, up to the next heading, keep every other line as it is, and add `The idea and the plan are in [the concept](docs/MAIN_CONCEPT.md).` to the end of the paragraph above it;
+   - on a first run, in `AGENTS.md`: take out `### The idea` and the text under it, up to the next heading, keep every other line as it is, and add a markdown link with the text "the concept" pointing to docs/MAIN_CONCEPT.md, in a sentence stating that the idea and the plan are there to the end of the paragraph above it;
    - on a later run: the change, a row in the change log of each document it touches, then the overview made again, the wrap and the check. A fault that needs a choice goes back to the user before you finish.
 
    Then publish the page, if the user chose that, with the file as it is. Done when the marks are written.

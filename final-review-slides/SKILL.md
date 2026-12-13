@@ -47,13 +47,13 @@ Accept `language: auto | zh | en | bilingual`. Do not block when the user omits 
 
 Accept `depth: concise | comprehensive | deep`; default to `comprehensive`. `final-review` is a teaching document, not a compressed outline. The depth option does not authorize omissions.
 
-Read [bilingual-writing.md](references/bilingual-writing.md) when deciding terminology. Read [source-and-priority.md](references/source-and-priority.md) before assigning exam importance. Read [output-schemas.md](references/output-schemas.md) before drafting. Read [build-and-render.md](references/build-and-render.md) before creating full drafts. Read [quality-gates.md](references/quality-gates.md) before verification.
+Read bilingual-writing.md when deciding terminology. Read source-and-priority.md before assigning exam importance. Read output-schemas.md before drafting. Read build-and-render.md before creating full drafts. Read quality-gates.md before verification.
 
 ## Workflow
 
 ### 0. Preflight harness capabilities and build environment
 
-Before deep extraction or drafting, verify that the active harness can read the inputs, run the coverage validator, render source/output pages, and inspect rendered images. Then copy and compile `assets/build-smoke-test.tex`. It tests Chinese, English, mathematics, tables, and hyperlinks. Select a working PDF backend using [build-and-render.md](references/build-and-render.md), record the result, and test Mermaid or its PDF-native fallback at the same time.
+Before deep extraction or drafting, verify that the active harness can read the inputs, run the coverage validator, render source/output pages, and inspect rendered images. Then copy and compile `assets/build-smoke-test.tex`. It tests Chinese, English, mathematics, tables, and hyperlinks. Select a working PDF backend using build-and-render.md, record the result, and test Mermaid or its PDF-native fallback at the same time.
 
 Do not process the full course before discovering that the requested deliverables cannot be built. If no PDF backend works, stop early and ask whether the user accepts a source-only delivery; do not silently downgrade.
 
@@ -130,13 +130,13 @@ Do not omit non-formula courses from `quick-reference`; use definitions, framewo
 
 ### 8. Generate a source-grounded mock exam when applicable
 
-Read [mock-exam.md](references/mock-exam.md). Build the blueprint before drafting questions. Use evidence in this order for assessment shape: explicit Revision/syllabus rules, past exams, quizzes/assignments, then lecture examples. Preserve stated format and marks; disclose missing information rather than inventing instructor policy.
+Read mock-exam.md. Build the blueprint before drafting questions. Use evidence in this order for assessment shape: explicit Revision/syllabus rules, past exams, quizzes/assignments, then lecture examples. Preserve stated format and marks; disclose missing information rather than inventing instructor policy.
 
 Create new questions or meaningful variants by default. Keep answers separate. Cite sources in the solution document, not the question paper. Validate answerability, uniqueness of single-choice answers, numerical/protocol correctness, mark totals, topic balance, difficulty balance, and absence of unsupported content.
 
 ### 9. Verify and build
 
-Run all gates in [quality-gates.md](references/quality-gates.md). A verifier must compare drafts against source pages and the coverage ledger, not merely review the prose.
+Run all gates in quality-gates.md. A verifier must compare drafts against source pages and the coverage ledger, not merely review the prose.
 
 Use the backend selected during preflight. Prefer a harness-native LaTeX compiler when available, then a proven installed LaTeX engine. If dependencies fail, retry with the minimal template; if LaTeX remains unavailable, use an available direct-PDF capability while preserving equivalent `.tex` sources. Never attempt network package installation without authorization.
 

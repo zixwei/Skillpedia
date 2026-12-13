@@ -34,4 +34,4 @@ Claude 与 DSH 的模型调用和用户调用两轴独立。默认情况下，us
 
 测试：`test_platforms.py`、`test_legacy_hook_cleanup.py`、`test_install_safety.py`、`test_project_lifecycle.py`。覆盖布局路径约束、调用权限、常驻指引、新安装不写 hook、旧项目升级/卸载、共享命令保留、预览与失败回滚。
 
-DSH 将项目投影与 profile 插件分开管理；插件通过宿主执行服务调用 Modus CLI。会话绑定、只读工具和失败语义见 [DSH 集成设计](../../../../integrations/dsh/architecture.md)。
+DSH 将项目投影与 profile 插件分开管理；插件通过宿主执行服务调用 Modus CLI。会话绑定、只读工具和失败语义见 DSH 集成设计。

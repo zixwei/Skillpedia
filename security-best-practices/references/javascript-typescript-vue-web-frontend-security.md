@@ -329,12 +329,12 @@ Severity: High
 Required:
 
 * MUST validate/sanitize any user-influenced URL before binding to navigation sinks (`href`, `src`, `action`, `window.location`, `window.open`, router navigation to external).
-* MUST specifically prevent `javascript:` URL execution in bindings like `<a :href="userProvidedUrl">`. ([Vue.js][1])
+* MUST specifically prevent `javascript:` URL execution in bindings like `<a :href``="userProvidedUrl">`. ([Vue.js][1])
 * SHOULD validate protocol and destination (allowlist `https:` and expected hosts; allow `mailto:`/`tel:` only if intended).
 
 Insecure patterns:
 
-* `<iframe :src="userProvidedUrl">`
+* `<iframe :src``="userProvidedUrl">`
 * `window.location = route.query.next`
 * `window.open(userProvidedUrl)`
 
@@ -601,7 +601,7 @@ Severity: Low
 
 Required:
 
-* MUST NOT inject `<script src="...">` where the URL is user-controlled.
+* MUST NOT inject `<script src``="...">` where the URL is user-controlled.
 * SHOULD treat third-party widgets/analytics as supply-chain risk; load only from vetted, pinned sources.
 
 Insecure patterns:
@@ -719,7 +719,7 @@ When actively scanning, use these high-signal patterns:
   * `template:` concatenation, `compile(`, runtime compiler usage, mounting on non-sterile DOM ([Vue.js][1])
 * URL injection / open redirects:
 
-  * `:href="..."` / `:src="..."` from user data
+  * `:href``="..."` / `:src``="..."` from user data
   * `javascript:` occurrences
   * `route.query.next` / `redirect` / `return_to` flowing into `router.push` or `window.location` ([Vue.js][1])
 * Style injection:

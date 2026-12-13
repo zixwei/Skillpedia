@@ -5,7 +5,7 @@ plugin ships only the [verifier](../verifier/): `coding_checks.py` and `test.sh`
 task's `tests/`, used as they are unless adapted under [checks](checks.md) (*Adapting the
 verifier*).
 Record each verifier copy's source and adaptations using the
-[project-copy policy](../../start/template/docs/upgrades.md); updating the plugin does not
+project-copy policy; updating the plugin does not
 update an existing task, and frozen copies follow controlled repair.
 
 ```

@@ -34,7 +34,7 @@ Wires this session up to the user's own Cognitum Music account (music.cognitum.o
    ```
    Pin an exact version (0.1.1 is the current release) instead of `@latest`, so a later publish cannot change what runs with your token. Versions before `0.1.1` have no fetch timeout and fail
    `create_production` calls that run past Node's ~5-minute default (see
-   [ADR-0001](../../docs/adrs/0001-music-contract.md)).
+   ADR-0001).
 
 4. **Verify**:
    ```bash

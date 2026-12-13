@@ -21,19 +21,19 @@ description: 专为汇报场景打造的原生可编辑 PPT 制作与修改技�
 - 新PPT尚未选择技能时，遵循用户的AGENTS偏好：列出当时实际可用的适用PPT技能及差异，等待选择。可整理素材，先不制作页面。自动发现本技能不等于替用户选择。
 - **严禁自行捏造范式，且模板选择必须贴合汇报流程与内容**：所有页面构图、图文细节与流程图/架构图必须落回本技能已收录的范式体系（Onsite 原稿/L01–L06、高层汇报 K01–K10、国家项目申报 G01–G08、蓝白流程 BW01–BW03、顶会论文流程 M01–M08、论文图示 F01–F13）及对应配色/文字规范；选型时必须先对齐汇报主线与单页论证逻辑（例如：国家项目申报优先 G01–G08、高层宏观汇报优先 K01–K10、竞赛技术答辩优先 Onsite/L01–L06、深度模型原理优先 M01–M08、常规工作流优先 BW01–BW03），按真实内容关系选最贴合的模板，不为了凑形式生硬套用无关版式。
 - 用户本次内容、场景、品牌及编辑要求优先。默认保持Onsite字体与页框；图内的结构、分支、类别和数值配色按所选参考与实际语义确定，使用已学习的作图/图例色板。布局按论证任务变化。
-- 后续流程图优先采用用户确认的蓝白模板：深蓝002060与白FFFFFF、中文阶段标签、核心蓝底白字、普通白底蓝框，以及主体外侧的反馈线。先读 [blue-white-workflows.md](references/blue-white-workflows.md)。已有其他模板页和配色样本完整保留，待用户需要其他方案时再选用；按当前任务调整节点、分支与拓扑。
+- 后续流程图优先采用用户确认的蓝白模板：深蓝002060与白FFFFFF、中文阶段标签、核心蓝底白字、普通白底蓝框，以及主体外侧的反馈线。先读 blue-white-workflows.md。已有其他模板页和配色样本完整保留，待用户需要其他方案时再选用；按当前任务调整节点、分支与拓扑。
 - 持续适用于本风格演示的新增配图和图标，以及用户明确要求本风格的独立图片。通用图片任务不强行改成答辩风格。
 - 生图模型负责适合栅格化的局部素材。标题、标签、数字、流程、图表和主要图标使用可编辑对象；完整页面不以一张生成图片交付。
-- 用户已要求需要新绘图时优先调用当前可用的最先进绘图模型。先发现实际工具与可用质量档，按 [drawing-model-policy.md](references/drawing-model-policy.md) 执行；不猜测工具未披露的型号。已有原生组件可直接迁移，新图的关键标签和逻辑仍保留可编辑。
+- 用户已要求需要新绘图时优先调用当前可用的最先进绘图模型。先发现实际工具与可用质量档，按 drawing-model-policy.md 执行；不猜测工具未披露的型号。已有原生组件可直接迁移，新图的关键标签和逻辑仍保留可编辑。
 
 ## 先读取与观看
 
-1. 每次开始制作先读 [design-system.md](references/design-system.md)，加载 [design-tokens.json](assets/design-tokens.json)。
-2. 读 [composition-recipes.md](references/composition-recipes.md)、[keynote-report-patterns.md](references/keynote-report-patterns.md) 与 [grant-proposal-patterns.md](references/grant-proposal-patterns.md)，匹配准备直接迁移的原稿页、原生分组、K01–K10 高层汇报版式或 G01–G08 国家项目申报版式；再读 [text-visual-grammar.md](references/text-visual-grammar.md)，继承所选页的文字处理。结合 [layouts.md](references/layouts.md) 和 [writing-emphasis.md](references/writing-emphasis.md) 替换当前内容，按适配需要微调。
-3. 从 [source-atlas.md](references/source-atlas.md) 选择相关原稿样本，用图像查看工具实际观看：首批至少看Onsite P6和一张同类任务样本。后续同稿修改看受影响的同类页即可。预览图用于比对，实际迁移优先使用对应PPTX中的原页或原生分组；图片式参考按原位置和样式重建需要编辑的对象。
-4. 制作流程图先读 [blue-white-workflows.md](references/blue-white-workflows.md)，保留已确认蓝白方案，优先迁移可编辑示例；结构迁移读 [paper-transfer-recipes.md](references/paper-transfer-recipes.md)，按真实节点、分支与反馈微调。绘制现代 AI / 自动驾驶 / 世界模型类架构与论文流程图时，读 [top-venue-flowcharts.md](references/top-venue-flowcharts.md)（M01–M08 顶会范式与 8 项高级视觉语法）。思维导图再读 [paper-mindmaps.md](references/paper-mindmaps.md)，从 [paper-flow-atlas.md](references/paper-flow-atlas.md) 选同类裁图观看；原生实现按 [paper-flow-build.md](references/paper-flow-build.md)。
-5. 图示、图表或图例的颜色语义见 [diagram-color-legends.md](references/diagram-color-legends.md)。流程图优先使用已确认的蓝白方案；其他图示和数据图按语义从 [diagram-palettes.json](assets/paper-flow/diagram-palettes.json) 选择层级/类别/连续色阶，查看相应原稿样本。具体色值区分原生、主题解析、像素采样与归一化建议。
-6. 需要图标、生图素材或技术示意时读 [icons-imagery.md](references/icons-imagery.md)。实现和交付时读 [editable-build.md](references/editable-build.md)；渲染检查时读 [qa.md](references/qa.md)。
+1. 每次开始制作先读 design-system.md，加载 [design-tokens.json](assets/design-tokens.json)。
+2. 读 composition-recipes.md、keynote-report-patterns.md 与 grant-proposal-patterns.md，匹配准备直接迁移的原稿页、原生分组、K01–K10 高层汇报版式或 G01–G08 国家项目申报版式；再读 text-visual-grammar.md，继承所选页的文字处理。结合 layouts.md 和 writing-emphasis.md 替换当前内容，按适配需要微调。
+3. 从 source-atlas.md 选择相关原稿样本，用图像查看工具实际观看：首批至少看Onsite P6和一张同类任务样本。后续同稿修改看受影响的同类页即可。预览图用于比对，实际迁移优先使用对应PPTX中的原页或原生分组；图片式参考按原位置和样式重建需要编辑的对象。
+4. 制作流程图先读 blue-white-workflows.md，保留已确认蓝白方案，优先迁移可编辑示例；结构迁移读 paper-transfer-recipes.md，按真实节点、分支与反馈微调。绘制现代 AI / 自动驾驶 / 世界模型类架构与论文流程图时，读 top-venue-flowcharts.md（M01–M08 顶会范式与 8 项高级视觉语法）。思维导图再读 paper-mindmaps.md，从 paper-flow-atlas.md 选同类裁图观看；原生实现按 paper-flow-build.md。
+5. 图示、图表或图例的颜色语义见 diagram-color-legends.md。流程图优先使用已确认的蓝白方案；其他图示和数据图按语义从 [diagram-palettes.json](assets/paper-flow/diagram-palettes.json) 选择层级/类别/连续色阶，查看相应原稿样本。具体色值区分原生、主题解析、像素采样与归一化建议。
+6. 需要图标、生图素材或技术示意时读 icons-imagery.md。实现和交付时读 editable-build.md；渲染检查时读 qa.md。
 
 ## 核心风格合同
 
@@ -65,25 +65,25 @@ description: 专为汇报场景打造的原生可编辑 PPT 制作与修改技�
 
 用户指定的三类优先结构已经整理成原生组件：L01开放式纵向讲解与循环箭头；L02总览选区—局部放大—两侧指标；L03问题/对策上下多图对应、竖向组名、深蓝图题条和红字归纳。另有L04总图加分模块解释、L05同构机制行、L06案例四宫格加集中证据。
 
-见 [六种迁移配方](references/composition-recipes.md)、[高层汇报版式库（K01–K10）](references/keynote-report-patterns.md)、[全22页讲解索引](references/template-page-study.md)、`可编辑组件例库` 与 [onsite_composition.py](scripts/onsite_composition.py)。后续先看匹配的原稿页和例页，再复制原生分组或调用函数；按当前内容改标题、素材、宽度、段高与连接。原稿有用途的箭头渐变、轻阴影和方框形式可迁移，不能把所有内容统一成大圆角卡片。源稿中的成绩、图表与身份信息不随版式迁移。
+见 六种迁移配方、高层汇报版式库（K01–K10）、全22页讲解索引、`可编辑组件例库` 与 [onsite_composition.py](scripts/onsite_composition.py)。后续先看匹配的原稿页和例页，再复制原生分组或调用函数；按当前内容改标题、素材、宽度、段高与连接。原稿有用途的箭头渐变、轻阴影和方框形式可迁移，不能把所有内容统一成大圆角卡片。源稿中的成绩、图表与身份信息不随版式迁移。
 
 高层专题、重大项目与论坛汇报优先复用 K01–K10 体系：宏观国际/国内政策与产业联动（K01–K02）、人类类比与图文时间轴（K03）、01/02/03跨栏视觉推演（K04）、旧新范式2合1与现象→原因→大括号归因（K05–K06）、需求→能力→底部反馈闭环与双支柱五步融合（K07–K08）、公式虚线椭圆解剖与开闭环挑战对比（K09）、以及双栏机制/反事实分叉/分层系统架构/媒体红框摘录背书/5→1汇聚闭环总结（K10）。
 
-国家重点研发计划与基金项目申报答辩优先复用 [grant-proposal-patterns.md](references/grant-proposal-patterns.md) 的 G01–G08 高密度模块化体系：背景政策原件＋三段人字箭头流（G01）、跨学科融合＋纵向演进桥＋双端瓶颈（G02）、多课题协同分解（G03）、算法机制链＋双虚线验证（G04）、三栏系统集成与竖排枢纽块（G05）、左特征矩阵＋右深红焦点条三列验证（G06）、证书/论文＋结构化产出表（G07）、以及六宫格红/橙/绿风险等级＋课题联动矩阵（G08）。
+国家重点研发计划与基金项目申报答辩优先复用 grant-proposal-patterns.md 的 G01–G08 高密度模块化体系：背景政策原件＋三段人字箭头流（G01）、跨学科融合＋纵向演进桥＋双端瓶颈（G02）、多课题协同分解（G03）、算法机制链＋双虚线验证（G04）、三栏系统集成与竖排枢纽块（G05）、左特征矩阵＋右深红焦点条三列验证（G06）、证书/论文＋结构化产出表（G07）、以及六宫格红/橙/绿风险等级＋课题联动矩阵（G08）。
 
-文字细节优先随所选原稿页迁移；需要补充或适配局部时，使用 [text-visual-grammar.md](references/text-visual-grammar.md)、[文字排版原生组件](assets/text-composition/文字排版原生组件.pptx) 和 [text_composition.py](scripts/text_composition.py)：标记＋下划线小标题、方形项目符号与富文本标签、编号讲解步骤、图题条、成组参数。保持与来源页一致的文字语法和空间关系。
+文字细节优先随所选原稿页迁移；需要补充或适配局部时，使用 text-visual-grammar.md、[文字排版原生组件](assets/text-composition/文字排版原生组件.pptx) 和 [text_composition.py](scripts/text_composition.py)：标记＋下划线小标题、方形项目符号与富文本标签、编号讲解步骤、图题条、成组参数。保持与来源页一致的文字语法和空间关系。
 
 ### 流程图与思维导图
 
 按关系选择图形：流程图表达先后、判断、数据传递和回路；思维导图表达主题、方面和从属。先写主题/节点/边/条件，再布局，最后安排文字与颜色。主枝同粒度，父节点居子树中心；流程判断写条件，出口写分支名，回路走主体外侧。层级线通常不加箭头，真实依赖另用有向标注。
 
-后续流程图优先采用从《汇报ppt (2)》第13、15、17页右侧提炼的蓝白模式：左侧阶段标签、纵向主干、共享分流与汇流总线、外侧虚线反馈。节点、中文标签和连线保持原生可编辑，图内不加步骤编号。三种可复用预设与实际项目逻辑的区别见 [blue-white-workflows.md](references/blue-white-workflows.md)，生成器为 [blue_white_workflow.py](scripts/blue_white_workflow.py)。
+后续流程图优先采用从《汇报ppt (2)》第13、15、17页右侧提炼的蓝白模式：左侧阶段标签、纵向主干、共享分流与汇流总线、外侧虚线反馈。节点、中文标签和连线保持原生可编辑，图内不加步骤编号。三种可复用预设与实际项目逻辑的区别见 blue-white-workflows.md，生成器为 [blue_white_workflow.py](scripts/blue_white_workflow.py)。
 
 原论文图示库覆盖11篇PDF的53张视觉参考，归纳13类结构，原有模板页和配色样本全部保留。重点学习分支制作、层级布局、节点样式、曲线与折线、反馈路由、分区和文字压缩；字体沿用Onsite。来源图按需查看，不整批加载。
 
 - 思维导图优先 F02 右展、F08 双侧、F06 分层树、F13 分支与落点；按内容决定分支数量和层级。
-- 流程图先按实际关系选择蓝白预设 BW01/BW02/BW03 并调整内容；现代 AI / 多模态 / 世界模型架构图选用 [top-venue-flowcharts.md](references/top-venue-flowcharts.md) 的 M01–M08 顶会范式（双轨层间注入、Training-only 灰框隔离、跨带记忆库、冻结/可训练徽标、JEPA 双支 EMA/stop-grad、红线增量对比等）；用户需要传统算法或思维导图方案时，再选保留的 F01–F13 模板。
-- [可编辑模板PPTX](assets/paper-flow/流程图与思维导图模板.pptx)、[结构JSON](assets/paper-flow/templates.json) 和 [同源SVG](assets/paper-flow/svg/) 可直接参考；示例文字替换后核对拓扑。
+- 流程图先按实际关系选择蓝白预设 BW01/BW02/BW03 并调整内容；现代 AI / 多模态 / 世界模型架构图选用 top-venue-flowcharts.md 的 M01–M08 顶会范式（双轨层间注入、Training-only 灰框隔离、跨带记忆库、冻结/可训练徽标、JEPA 双支 EMA/stop-grad、红线增量对比等）；用户需要传统算法或思维导图方案时，再选保留的 F01–F13 模板。
+- [可编辑模板PPTX](assets/paper-flow/流程图与思维导图模板.pptx)、[结构JSON](assets/paper-flow/templates.json) 和 同源SVG 可直接参考；示例文字替换后核对拓扑。
 - [paper_flow.py](scripts/paper_flow.py) 提供原生形状、文字、连线和三次贝塞尔分支。节点可独立编辑，移动后需重排连线；详细接口见 paper-flow-build.md。
 - 原论文裁图用于观察。新图重建当前材料中的结构和文字，不把参考截图作为可编辑流程交付。
 
@@ -107,7 +107,7 @@ description: 专为汇报场景打造的原生可编辑 PPT 制作与修改技�
 python scripts/audit_pptx.py presentation.pptx --output audit.json
 ```
 
-该检查提供对象、字体槽、字号、边界和大面积栅格提示；语义、遮挡及视觉质量需要渲染检查。按[qa.md](references/qa.md)查看全部页面缩略图和关键大图，修复实质问题并复核受影响页。
+该检查提供对象、字体槽、字号、边界和大面积栅格提示；语义、遮挡及视觉质量需要渲染检查。按qa.md查看全部页面缩略图和关键大图，修复实质问题并复核受影响页。
 
 交付时如实说明哪些部分是可编辑文字、图表、形状、公式，哪些保留为图片。仅具有PPTX扩展名不能满足编辑要求。
 
@@ -115,10 +115,10 @@ python scripts/audit_pptx.py presentation.pptx --output audit.json
 
 规则来自用户5份原稿共46页的实际画面和OOXML检查。主稿P10含85个非组合对象，P14含105个；主稿部分公式为Office Math。源稿的统计曲线多以图片插入，未来新作有数据时优先使用可编辑图表，满足用户更明确的编辑要求。来源哈希、页码与选图在[source-map.json](assets/source-map.json)。
 
-论文流程/思维导图的来源范围、原文件SHA256、PDF物理页码、裁切框、逐图学习点及模板映射见 [paper-flow-atlas.md](references/paper-flow-atlas.md) 和 [sources.json](assets/paper-flow/sources.json)。本批学习记录日期为2026-11-09。
+论文流程/思维导图的来源范围、原文件SHA256、PDF物理页码、裁切框、逐图学习点及模板映射见 paper-flow-atlas.md 和 [sources.json](assets/paper-flow/sources.json)。本批学习记录日期为2026-11-09。
 
 2026-11-16重新扫描同一论文压缩包606页并视觉复看全部53张图，重学当前模板目录1份22页PPT；覆盖记录、保护的蓝白文件哈希和迁移索引见 [study-20261116.json](assets/composition/study-20261116.json)。本次补充讲解/多图组件与结构迁移规则，已确认的蓝白流程图资源保持原状态。
 
-2026-12-08学习16页高层学术与重大项目汇报实拍样本，提炼 K01–K10 扩展版式、6项图文微工艺、8类逻辑连接语法与高层汇报标题节奏，归档于 [keynote-report-patterns.md](references/keynote-report-patterns.md) 与 `assets/keynote-report/catalog.json`。同日视觉拆解 `世界模型调研/00_核心必读代表作` 中 10 篇 Nature/TPAMI/CVPR/ICCV/NeurIPS/ICLR/T-ITS 论文的 11 幅主架构流程图，提炼 M01–M08 顶会范式与 8 项高级视觉语法，归档于 [top-venue-flowcharts.md](references/top-venue-flowcharts.md) 与 `assets/paper-flow/top-venue/catalog.json`。
+2026-12-08学习16页高层学术与重大项目汇报实拍样本，提炼 K01–K10 扩展版式、6项图文微工艺、8类逻辑连接语法与高层汇报标题节奏，归档于 keynote-report-patterns.md 与 `assets/keynote-report/catalog.json`。同日视觉拆解 `世界模型调研/00_核心必读代表作` 中 10 篇 Nature/TPAMI/CVPR/ICCV/NeurIPS/ICLR/T-ITS 论文的 11 幅主架构流程图，提炼 M01–M08 顶会范式与 8 项高级视觉语法，归档于 top-venue-flowcharts.md 与 `assets/paper-flow/top-venue/catalog.json`。
 
-2026-12-09学习国家重点研发计划申报答辩全套样本，提炼 G01–G08 高密度模块化申报版式与 6 项标书级微组件（双条圆环红字导语、深蓝＋浅蓝双拼标题条、三段人字箭头流、竖排枢纽块、红/橙/绿风险等级联动条、骑缝胶囊致谢页），归档于 [grant-proposal-patterns.md](references/grant-proposal-patterns.md) 与 `assets/grant-proposal/catalog.json`。
+2026-12-09学习国家重点研发计划申报答辩全套样本，提炼 G01–G08 高密度模块化申报版式与 6 项标书级微组件（双条圆环红字导语、深蓝＋浅蓝双拼标题条、三段人字箭头流、竖排枢纽块、红/橙/绿风险等级联动条、骑缝胶囊致谢页），归档于 grant-proposal-patterns.md 与 `assets/grant-proposal/catalog.json`。

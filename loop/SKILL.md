@@ -6,7 +6,7 @@ description: Continuously improve an AI agent under one agreement, repeating int
 # Loop: learn from new traces, fix, repeat
 
 Inspect existing evidence and runners. Read `relai/README.md`, or the bundled
-[terms](../start/template/README.md#terms) when absent; use the [start skill](../start/SKILL.md)
+terms when absent; use the [start skill](../start/SKILL.md)
 for needed managed records without rebuilding working infrastructure. This skill coordinates
 learning and verified improvement across the `discover`, `eval` and `improve` skills
 under one contract.
@@ -19,7 +19,7 @@ Goal: useful learning and evidence-backed improvement with human judgment used w
 Every kept change has comparable evidence and regression checks; every candidate decision is
 recorded with its reason. An investigation can produce useful knowledge without a code change.
 Maintain that knowledge when it helps future work under the
-[shared policy](../start/template/README.md#maintain-useful-knowledge); do not fill an iteration
+shared policy; do not fill an iteration
 with artifact updates that add no durable value.
 
 ## Two levels: learning iterations and experiments
@@ -55,7 +55,7 @@ remain inspectable and recoverable; do not create duplicate state merely to matc
 
 ## Establish the loop agreement
 
-Use the shared [purpose guidance](../start/template/README.md#establish-the-purpose) to connect
+Use the shared purpose guidance to connect
 the requested outcome, evidence selection and outcome priorities before dependent iterations.
 Carry covered choices forward; do not reopen them each iteration.
 
@@ -76,16 +76,16 @@ stage decisions it covers. It is not approval to skip an uncovered consequential
 - **Length:** the most iterations to run, or "until there is nothing new"; and any experiment
   limit per iteration.
 - **Budget and evidence:** a ceiling for the loop and any per-iteration limits, covering agent
-  trials, judges and triage. Reuse the [shared resource expectations](../start/template/README.md#resources-and-expectations)
+  trials, judges and triage. Reuse the shared resource expectations
   and the [improvement agreement](../improve/SKILL.md#establish-the-improvement-agreement) for the
   intended outcome at each checkpoint and whether follow-up may be considered.
-  Measurement effort is chosen per decision ([eval: measure](../eval/references/measure.md)).
+  Measurement effort is chosen per decision (eval: measure).
 - **When to ask the user** (recommend: only these): user intent is genuinely ambiguous; two
   requirements conflict; a behavior is irreversible or safety-sensitive; a judge and the user's
   past verdicts disagree; a product-policy decision is needed. They are asked as `relai/README.md`
   says ("When the user is asked"); everything else proceeds and appears in the digest.
 - **Approvals:** `delegated` (default): fresh independent reviews stand in for scenario approval,
-  grader previews and task lists, as [delegated approvals](../start/template/README.md#working-with-the-user)
+  grader previews and task lists, as delegated approvals
   describe; or `supervised`: the user approves each scenario table, grader preview and kept change
   individually. Inside the loop this setting answers the build skills' "how involved" question.
 - **Check-ins:** a short digest after every iteration (default), or only at the end.
@@ -101,7 +101,7 @@ stage decisions it covers. It is not approval to skip an uncovered consequential
 Hold measurement meaning and relevant comparison conditions stable within an iteration: frozen
 tests and their evaluators, the held-out set and acceptance rule. Budget and authorization also
 stay binding. Supporting implementation repairs or improvements may proceed within scope under
-the shared [adaptation policy](../start/template/README.md#adapting-supplied-implementations);
+the shared adaptation policy;
 changes to measurement meaning require controlled repair and comparable starting evidence. New tests join
 only at an iteration's start, after their fresh review and freeze, and get a baseline on the
 incumbent before any candidate is compared with them. The loop may propose a change to the
@@ -127,7 +127,7 @@ verification, and measurement changes go through the locked kernel.
    directions, a fresh review standing in for scenario approval and grader preview when the contract's
    approvals are `delegated`, then freeze. Held-out tests are optional (the `eval` skill's Split rule).
 4. **Establish starting evidence** for the objective and guardrails: reuse comparable
-   incumbent runs or measure what is missing ([eval: measure](../eval/references/measure.md)). On
+   incumbent runs or measure what is missing (eval: measure). On
    benchmarks, use exact development selections (`benchmark.py batch --case-ids ...`) plus any
    agreed held-out sample; never the final split.
 5. **Experiment** as [improve: improve-loop](../improve/references/improve-loop.md) describes; alternatives
@@ -142,7 +142,7 @@ verification, and measurement changes go through the locked kernel.
    send the digest: what started the iteration, what was learned, tests added, experiments and
    candidate outcomes, comparable measurements and their limits, spend so far; then ask the
    waiting questions.
-   Use the shared [reviewable handoff](../start/template/README.md#working-with-the-user) for
+   Use the shared reviewable handoff for
    decisions or annotations: show their consequences and a useful chat or app review path.
    Revisit relevant deferred questions when new evidence or the current work warrants it;
    do not repeat an unchanged backlog or silently treat a nonblocking question as deferred.

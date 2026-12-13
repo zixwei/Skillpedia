@@ -104,11 +104,11 @@ l'abonnement et ton propre contexte :
 
 | Étape | Qui |
 |---|---|
-| Index et analyse | sous-agent `remporte:lecteur-dce` : un pour l'index et le tri, puis un par lot retenu ; sinon skill `remporte:lecture-dce`, procédure [lecture du DCE](../../references/lecture-dce.md) |
+| Index et analyse | sous-agent `remporte:lecteur-dce` : un pour l'index et le tri, puis un par lot retenu ; sinon skill `remporte:lecture-dce`, procédure lecture du DCE |
 | Go/No-Go | toi, avec l'utilisateur : `remporte guide go-no-go` |
 | Plan | toi : `remporte guide plan` |
-| Rédaction | sous-agent `remporte:redacteur-section` ; sinon skill `remporte:redaction-section`, procédure [rédaction d'une section](../../references/redaction-section.md) |
-| Relecture | sous-agent `remporte:relecteur` ; sinon skill `remporte:relecture-ao`, procédure [relecture](../../references/relecture-ao.md) |
+| Rédaction | sous-agent `remporte:redacteur-section` ; sinon skill `remporte:redaction-section`, procédure rédaction d'une section |
+| Relecture | sous-agent `remporte:relecteur` ; sinon skill `remporte:relecture-ao`, procédure relecture |
 
 Si un agent spécialisé est indisponible, transmets la procédure correspondante et le chemin du dossier à un sous-agent générique si l’environnement en propose un. Sinon, exécute toi-même cette étape avec `remporte guide <étape>`, dans le même ordre. Pour la rédaction et la relecture, applique le même recours. Pendant la relecture, ne modifie aucune section.
 

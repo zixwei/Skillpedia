@@ -11,7 +11,7 @@ tool; pure static analysis.
 
 ## Algorithm
 
-Implementation: [`scripts/mcp-scan.mjs`](../../scripts/mcp-scan.mjs).
+Implementation: `scripts/mcp-scan.mjs`.
 
 1. Invoke the pinned `harness` binary (`metaharness@~0.4.1`, resolved from a
    local install or the one-time `~/.ruflo/metaharness-cache-<pin>` cache —

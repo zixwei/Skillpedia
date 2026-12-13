@@ -20,4 +20,4 @@ curl -fsSL https://raw.githubusercontent.com/yizhixiaoheigou/10RemoteHub/main/AI
 
 不能运行命令的 AI 直接打开上面的链接（国内用 `gh-proxy.com` 开头的那条）。读完先向用户报出说明开头的版本号。
 
-仓库里的正文源文件是 [v1/SKILL.md](v1/SKILL.md)（中文）与 [v1/SKILL.en.md](v1/SKILL.en.md)（English），发布时由 `v1/scripts/make_ai_guide.py` 生成上面的说明。0.2 / 0.3 时代的旧指南（Zadig、手动绑定等）已作废，仅保留在 `v0.3.1` 标签。
+仓库里的正文源文件是 [v1/SKILL.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/v1/SKILL.md)（中文）与 [v1/SKILL.en.md](https://github.com/yizhixiaoheigou/10RemoteHub/blob/5e0994919bc3f3bff933e03946ce9a3ad858ff7b/v1/SKILL.en.md)（English），发布时由 `v1/scripts/make_ai_guide.py` 生成上面的说明。0.2 / 0.3 时代的旧指南（Zadig、手动绑定等）已作废，仅保留在 `v0.3.1` 标签。

@@ -124,7 +124,7 @@ Write the file to the repo root as `RELEASE_NOTES_v<VERSION>.md`.
 - **Speak through practical benefit.** Describe what changed and what it means for the user in concrete, reliable terms. Not aspirational, not hype — just what it does.
 - **Don't overuse em dashes.** One or two per release is fine. If you notice them stacking up, restructure the sentence instead.
 - **Grammatical structure matters.** Vary sentence structure. Active voice. Concrete subjects and verbs.
-- **Contributor tags.** Use `@username` — bare at-mentions, not markdown links like `[@user](url)`. GitHub renders bare `@mentions` with avatar icons in release notes. This is important for community recognition.
+- **Contributor tags.** Use `@username` — bare at-mentions, not markdown links like `[@user]``(url)`. GitHub renders bare `@mentions` with avatar icons in release notes. This is important for community recognition.
 - **Every contributor counts.** Everyone who filed an issue, left a comment that shaped a decision, or participated in a discussion gets mentioned. This project's community is its lifeblood.
 
 ### Step 4: Present for review

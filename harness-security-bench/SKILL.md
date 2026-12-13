@@ -28,7 +28,7 @@ ground-truth set. Running this nightly gives us:
 
 ## Algorithm
 
-Implementation: [`scripts/security-bench.mjs`](../../scripts/security-bench.mjs).
+Implementation: `scripts/security-bench.mjs`.
 
 1. Run `metaharness-darwin security bench --population N --cycles N [--seed S]` from the
    installed `@metaharness/darwin` (pin in `_darwin.mjs`; one-time cache install only if

@@ -318,4 +318,4 @@ cmdChannel->sendCommand(userPtr, msg.c_str());
 - [Common Issues](../troubleshooting/common-issues.md) - Threading and GLib requirements
 - [Windows Command Channel](../../video-sdk-windows/examples/command-channel.md) - Windows equivalent (uses wchar_t)
 - [Web Command Channel](../../video-sdk-web/examples/command-channel.md) - Web SDK equivalent
-- [Authorization](../../references/authorization.md) - JWT roleType for host/co-host
+- Authorization - JWT roleType for host/co-host

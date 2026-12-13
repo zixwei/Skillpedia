@@ -5,13 +5,13 @@ description: Identify requirements, risks and open questions for an AI agent or 
 
 # Discover requirements and risks
 
-Use the shared [purpose guidance](../start/template/README.md#establish-the-purpose) when the
+Use the shared purpose guidance when the
 intended learning, decision or coverage priorities would change the evidence selected. Resolve
 consequential gaps before deep mining; reuse existing intent and allow explicit exploration.
 
 Inspect existing knowledge and trace tooling first. Use the project's shared terms and interaction
-guidance, or the bundled [terms](../start/template/README.md#terms) and
-[user guidance](../start/template/README.md#working-with-the-user) when absent. Read only the
+guidance, or the bundled terms and
+user guidance when absent. Read only the
 resources relevant to the request. In an eval
 project for coding agents (`[coding_evals]` in `relai.toml`), the agent under test is a coding
 agent: its traces are coding sessions, and the team's instructions for coding agents ground
@@ -27,7 +27,7 @@ broad coverage of useful signals within scope and available resources, and leave
 knowledge for future development, evaluation or improvement.
 
 Actively maintain EvalsWiki, useful local state and reusable project-local assets when they have
-that future value, following the [shared maintenance policy](../start/template/README.md#maintain-useful-knowledge).
+that future value, following the shared maintenance policy.
 For trace ingestion, create or update structured EvalsWiki by default unless the user explicitly
 opts out of persistence or requests read-only work. Reuse existing wiki pages; when absent,
 initialize through the [start skill](../start/SKILL.md). A standalone report does not substitute
@@ -99,7 +99,7 @@ user" in `relai/README.md` says when the agreement leaves a consequential choice
   uncertainty. The user's judgment on a real run can establish the expected behavior.
 - At handoff, surface consequential nonblocking questions as unfinished decisions, including
   what resolving them could enable or change in proposed eval coverage. Offer the shared
-  [review paths](../start/template/README.md#working-with-the-user) for findings and items needing
+  review paths for findings and items needing
   judgment; a saved report or question page is not the user interaction.
 - Turn each answer into the page change yourself ([resolving an open
   question](references/wiki-rules.md#resolving-an-open-question)), and fill the feedback item's

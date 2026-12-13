@@ -144,7 +144,7 @@ module's `patch-plan`** (propagation preview for mechanical patches — see
    `docs/api/`; READMEs → component root; guides → `docs/guides/`; inline → edit in-file with your file-edit tool.
 
 Audit (coverage metrics) and sync (stale-docs detection) modes live in the
-[docs module](docs/SKILL.md).
+docs module.
 
 ## release — prepare a release pull request
 
@@ -167,7 +167,7 @@ Audit (coverage metrics) and sync (stale-docs detection) modes live in the
 [architecture](architecture/SKILL.md) · [backend](backend/SKILL.md) ·
 [frontend](frontend/SKILL.md) · [integration](integration/SKILL.md) ·
 [system-design](system-design/SKILL.md) · [debugging](debugging/SKILL.md) ·
-[docs](docs/SKILL.md) · [large-scale-migration](large-scale-migration/SKILL.md) ·
+docs · [large-scale-migration](large-scale-migration/SKILL.md) ·
 [patch](patch/SKILL.md) · [unit-test-quality](unit-test-quality/SKILL.md)
 
 - [refs/conformance.md](refs/conformance.md) — pattern-conformance review: load the applicable Pattern rules,

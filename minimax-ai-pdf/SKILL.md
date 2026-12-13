@@ -161,17 +161,17 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 
 | Intent                                                                                | Guide                                            | Entry                                                                |
 | ------------------------------------------------------------------------------------- | ------------------------------------------------ | -------------------------------------------------------------------- |
-| **Default** — text + tables from any text-native PDF                                  | [`docs/read-guide.md`](docs/read-guide.md) §3.1  | `pdfplumber` (5–10 line inline recipe)                               |
-| **Vision escalation** — scanned / image-only PDFs, chart values, broken reading order | [`docs/vision-guide.md`](docs/vision-guide.md)   | `python3 -m scripts.read_pdf_vision --input report.pdf --pages 1-30` |
-| Coordinate-aware extraction, page count, decryption, rasterise pages                  | [`docs/read-guide.md`](docs/read-guide.md) §3–§4 | inline cookbook recipes                                              |
+| **Default** — text + tables from any text-native PDF                                  | `docs/read-guide.md` §3.1  | `pdfplumber` (5–10 line inline recipe)                               |
+| **Vision escalation** — scanned / image-only PDFs, chart values, broken reading order | `docs/vision-guide.md`   | `python3 -m scripts.read_pdf_vision --input report.pdf --pages 1-30` |
+| Coordinate-aware extraction, page count, decryption, rasterise pages                  | `docs/read-guide.md` §3–§4 | inline cookbook recipes                                              |
 
 > Default to **pdfplumber**. Only escalate to vision when the text path is insufficient (`(cid:NNN)`
 > glyphs, empty strings, charts that matter, magazine-style layout). **When vision IS needed, check
 > the running model first:** a vision-capable model (e.g. M3) should rasterise the page(s) to PNG
 > and read them with the Read tool directly — no daemon, no MCP, no upstream LLM call.
 > `read_pdf_vision.py` is the fallback for text-only models (e.g. M2.7) that cannot accept image
-> input. See [`docs/read-guide.md`](docs/read-guide.md) §3.3 and
-> [`docs/vision-guide.md`](docs/vision-guide.md).
+> input. See `docs/read-guide.md` §3.3 and
+> `docs/vision-guide.md`.
 
 ### Combined chains — read then write
 
@@ -180,10 +180,10 @@ into REFORMAT or CREATE. Common patterns:
 
 | User intent                           | Read step                                                                                                                     | Write step                                                                                                                                                                                                                |
 | ------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Restyle an existing PDF               | pdfplumber recipe ([`docs/read-guide.md`](docs/read-guide.md) §3.1) for text-native, or `read_pdf_vision.py` for layout-heavy | REFORMAT — pass extracted markdown as `--input`                                                                                                                                                                           |
-| Fill an unfamiliar form               | `read_pdf_vision.py` to describe field layout/labels                                                                          | `bash scripts/make.sh fill probe`, then [`docs/forms-guide.md`](docs/forms-guide.md)                                                                                                                                      |
+| Restyle an existing PDF               | pdfplumber recipe (`docs/read-guide.md` §3.1) for text-native, or `read_pdf_vision.py` for layout-heavy | REFORMAT — pass extracted markdown as `--input`                                                                                                                                                                           |
+| Fill an unfamiliar form               | `read_pdf_vision.py` to describe field layout/labels                                                                          | `bash scripts/make.sh fill probe`, then `docs/forms-guide.md`                                                                                                                                      |
 | Author a PDF inspired by a reference  | `read_pdf_vision.py` on the reference (palette, cover, sections)                                                              | CREATE — encode cues in HTML (CSS variables + cover archetype)                                                                                                                                                            |
-| Translate a PDF/EML preserving layout | EML: parse text/html + cid assets; PDF: pdfplumber per page (or vision if scanned / broken layout)                            | REFORMAT + [`templates/translate-preserve-layout/`](templates/translate-preserve-layout/); for rich EML load [`docs/email-translation-goldman-two-sessions-case.md`](docs/email-translation-goldman-two-sessions-case.md) |
+| Translate a PDF/EML preserving layout | EML: parse text/html + cid assets; PDF: pdfplumber per page (or vision if scanned / broken layout)                            | REFORMAT + [`templates/translate-preserve-layout/`](templates/translate-preserve-layout/); for rich EML load `docs/email-translation-goldman-two-sessions-case.md` |
 | Verify a generated PDF (sanity loop)  | pdfplumber on the freshly written file                                                                                        | n/a — write → read                                                                                                                                                                                                        |
 
 ## Out of scope
@@ -199,10 +199,10 @@ into REFORMAT or CREATE. Common patterns:
 
 | File                                                                                                               | Purpose                                                                                                                                                                               |
 | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`docs/pitfalls-index.md`](docs/pitfalls-index.md)                                                                 | **Read first when the task matches a known case.** 10 evaluation cases keyed by task signature → past failure → recommended trace                                                     |
-| [`docs/create-guide.md`](docs/create-guide.md)                                                                     | CREATE route: 4-step flow, component primitive cookbook, cover archetype re-skinning, verification checklist                                                                          |
-| [`docs/latex-academic-thesis-guide.md`](docs/latex-academic-thesis-guide.md)                                       | LATEX_THESIS route: trigger signatures, input checklist, tectonic/xelatex compile chain, qpdf merge, verification gates, common pitfalls                                              |
-| [`docs/latex-technical-book-guide.md`](docs/latex-technical-book-guide.md)                                         | LATEX_TECHNICAL_BOOK route: Chinese technical book / engineering monograph scaffold, HTML style mapping, B5 book compile and verification                                             |
+| `docs/pitfalls-index.md`                                                                 | **Read first when the task matches a known case.** 10 evaluation cases keyed by task signature → past failure → recommended trace                                                     |
+| `docs/create-guide.md`                                                                     | CREATE route: 4-step flow, component primitive cookbook, cover archetype re-skinning, verification checklist                                                                          |
+| `docs/latex-academic-thesis-guide.md`                                       | LATEX_THESIS route: trigger signatures, input checklist, tectonic/xelatex compile chain, qpdf merge, verification gates, common pitfalls                                              |
+| `docs/latex-technical-book-guide.md`                                         | LATEX_TECHNICAL_BOOK route: Chinese technical book / engineering monograph scaffold, HTML style mapping, B5 book compile and verification                                             |
 | [`docs/markdown-static-academic-data-viz-case.md`](docs/markdown-static-academic-data-viz-case.md)                 | P3 progressive case: Markdown report → A4 print-academic PDF, preserve source hierarchy, generate Matplotlib static charts for source tables, verify images/text/no Markdown remnants |
 | [`docs/email-translation-goldman-two-sessions-case.md`](docs/email-translation-goldman-two-sessions-case.md)       | P5 progressive case: rich EML research report → Chinese A4 PDF, optimized translation prompt, cid image preservation, link/image verification evidence                                |
 | [`docs/ai-voice-cloning-regulatory-report-case.md`](docs/ai-voice-cloning-regulatory-report-case.md)               | P4 progressive case: AI voice cloning multi-jurisdiction regulatory survey → Chinese A4 PDF, bilingual research prompts, fact-check report, optimized print-academic HTML source      |

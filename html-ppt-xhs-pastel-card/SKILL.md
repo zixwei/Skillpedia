@@ -75,9 +75,9 @@ The Examples gallery wires "Use this prompt" to the example_prompt above. When y
      (`assets/fonts.css`, `assets/base.css`,
      `assets/animations/animations.css`, `assets/runtime.js`).
    - **Recipe B — inline:** read the same four files and replace each
-     `<link rel="stylesheet" href="../../../assets/...">` with a
+     `<link rel="stylesheet" href``="../../../assets/...">` with a
      `<style>...</style>` containing the file's contents, and the
-     `<script src="../../../assets/runtime.js">` with a
+     `<script src``="../../../assets/runtime.js">` with a
      `<script>...</script>` containing `runtime.js`. Yields a single
      self-contained `index.html`.
    Either way, do not ship the upstream `../../../assets/...` URLs

@@ -167,4 +167,4 @@ Run this inside the extension directory. These checks cover local scaffolding, p
 
 [Starter skill](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · [Team manifest](team.json) · [Security](SECURITY.md) · [Core workspace](../../README.md)
 
-<p align="center"><b>One prompt. A whole team. A workspace that remembers.</b><br>Built independently by <a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="../../LICENSE">MIT</a></p>
+<p align="center"><b>One prompt. A whole team. A workspace that remembers.</b><br>Built independently by <a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="LICENSE.upstream">MIT</a></p>

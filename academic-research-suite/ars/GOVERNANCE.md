@@ -19,7 +19,7 @@ ISO/IEC 42001), not the standard's own principle list and not a certification cl
   review body behind this repository.
 - External contributions are welcome through issues and pull requests; the
   maintainer's review is the only human review gate. The CI gates
-  ([docs/ARCHITECTURE.md §7.1](docs/ARCHITECTURE.md#71-ci-workflow-enforcement-classes-755))
+  (docs/ARCHITECTURE.md §7.1)
   are deterministic checks enforcing at the strengths classified there — some
   blocking, some advisory or post-push only; none is a second reviewer.
 - Community ports and sibling distributions follow the platform-ports policy in
@@ -52,7 +52,7 @@ organizational independence.
 Releases are tagged by the maintainer after the pre-tag gates pass
 (version-consistency lint, changelog-covers-merges; see
 [CONTRIBUTING.md](CONTRIBUTING.md)), with a post-tag re-check of the same lint
-([docs/ARCHITECTURE.md §7.1](docs/ARCHITECTURE.md#71-ci-workflow-enforcement-classes-755)).
+(docs/ARCHITECTURE.md §7.1).
 Between releases, changes land on `main` through pull requests, with CI workflows
 enforcing at the strengths classified in §7.1.
 
@@ -60,7 +60,7 @@ enforcing at the strengths classified in §7.1.
 
 There is no maintenance SLA. If maintenance stops, this repository stays public
 under its license, which already permits non-commercial community forks (see
-[LICENSE](LICENSE));
+LICENSE);
 no handover procedure is promised. Users should treat prolonged maintainer
 inactivity as end-of-life and either pin the last release or move to a fork they
 trust; the [SECURITY.md](SECURITY.md) response promises lapse with the rest of

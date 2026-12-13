@@ -25,9 +25,9 @@ Use `marketing-message-test` when the user wants to:
 - send a **test message** to their own address / phone / individual id
 
 Delegate elsewhere when the user is:
-- building Data Cloud segments or calculated insights → [data360-segment](../data360-segment/SKILL.md)
-- building DMOs, mappings, or identity resolution → [data360-harmonize](../data360-harmonize/SKILL.md)
-- activating a segment downstream → [data360-activate](../data360-activate/SKILL.md)
+- building Data Cloud segments or calculated insights → data360-segment
+- building DMOs, mappings, or identity resolution → data360-harmonize
+- activating a segment downstream → data360-activate
 
 ## Required Context to Gather First
 

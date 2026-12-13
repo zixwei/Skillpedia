@@ -38,12 +38,12 @@ python3 tools/selftest.py              # 자체 시험
 
 1. **파이썬**(쪽 채움까지 가장 정밀): 같은 갈래의 견본을 복사해 내용만 바꾼다.
    `samples/make_memo.py`(기관 내부 보고서), `make_report_box.py`·`make_report_band.py`(표지 없는 개조식 보고서), `make_official.py`(공문 기안문), `make_diagrams.py`(과제 색 도식 모음: 시청 사업 계획, 표지 + 6쪽), `make_themes.py`(주제 색 32가지), `make_fonts.py`(글꼴 짝 13가지), `make_plan.py`(공모 계획서), `make_report.py`(결과 보고서), `make_news.py`(소식지), `make_letter.py`(한 쪽 안내문·가정통신문), `make_guide.py`(행사 안내·안내 책자), `make_worksheet.py`(활동지·학습지), `make_formative.py`(형성평가지와 정답 쪽). 활동지·형성평가지는 설계서 견본(`spec_worksheet*.json`: 쓰는 표·사고 도식·생각 틀, `spec_formative*.json`: 과학·긴 지문 국어)이 새 부품을 모두 보여 준다.
-2. **JSON 설계서**(코드 없이): [`docs/spec.md`](docs/spec.md) 꼴로 쓰고 `python3 tools/build.py spec.json out.hwpx --check`.
-3. **MCP 도구**: `python3 tools/mcp_server.py`를 MCP 서버로 등록하면 도구 12개(`get_guide`, `list_parts`, `read_source`, `build_document`, `check_document`, `image_prompts`, `fetch_images`, `render_pages`, `map_form`, `fill_form`, `fix_text`, `like_reference`)를 부른다([`docs/ai-platforms.md`](docs/ai-platforms.md)).
+2. **JSON 설계서**(코드 없이): `docs/spec.md` 꼴로 쓰고 `python3 tools/build.py spec.json out.hwpx --check`.
+3. **MCP 도구**: `python3 tools/mcp_server.py`를 MCP 서버로 등록하면 도구 12개(`get_guide`, `list_parts`, `read_source`, `build_document`, `check_document`, `image_prompts`, `fetch_images`, `render_pages`, `map_form`, `fill_form`, `fix_text`, `like_reference`)를 부른다(`docs/ai-platforms.md`).
 
 ## 작업 순서와 지킬 것
 
-[`SKILL.md`](SKILL.md)가 원본이다(상황별 절차, 갈래별 견본, 작업 순서, 점검, 지킬 것). 이 파일은 셸 AI가 처음 볼 요약이고, 둘이 다르면 SKILL.md를 따른다. 새로 만들 때 쓰는 부품·색·글꼴·그림·쪽 채움은 [`docs/engine.md`](docs/engine.md).
+[`SKILL.md`](SKILL.md)가 원본이다(상황별 절차, 갈래별 견본, 작업 순서, 점검, 지킬 것). 이 파일은 셸 AI가 처음 볼 요약이고, 둘이 다르면 SKILL.md를 따른다. 새로 만들 때 쓰는 부품·색·글꼴·그림·쪽 채움은 `docs/engine.md`.
 
 - 숫자·서지·인명은 받은 자료에 있는 것만 쓰고, 없으면 `b.unsure('○○')`(JSON은 `[[○○]]`)로 빨갛게 남긴다.
 - 점검 `python3 tools/check_all.py out.hwpx --no-render`의 '고칠 것'은 0으로, '살펴볼 것'은 판단만 한다.

@@ -7,10 +7,10 @@ description: "Build high-retention 9:16 vertical animated explainer Shorts (45-6
 
 Create bite-sized `9:16` vertical animated story and explainer Shorts (`45-68s`, `30 fps`) combining outline-FREE multi-part PBR 3D worlds rendered with **Stage-2 Blender 5.2 GPU** (plus fast Stage-1 Three.js/R3F/Remotion blocking), **10-14 distinct 3D locations**, snap-and-hold 2D bean-head billboard characters (`30fps on ones`), Fish Audio `s2-pro` narration with Whisper alignment, procedural music/SFX mastered to `-15.0 LUFS`, and bold white captions.
 
-Always start new projects from [assets/starter](./assets/starter) rather than rewriting the shader, character, or render pipeline from scratch. Read [references/style-bible.md](./references/style-bible.md), [references/visual-spec.md](./references/visual-spec.md), and [references/audio-tts.md](./references/audio-tts.md) before authoring scenes or narration.
+Always start new projects from assets/starter rather than rewriting the shader, character, or render pipeline from scratch. Read [references/style-bible.md](./references/style-bible.md), [references/visual-spec.md](./references/visual-spec.md), and [references/audio-tts.md](./references/audio-tts.md) before authoring scenes or narration.
 
 ## Bundled Resources
-- [assets/starter](./assets/starter): Runnable Remotion + R3F + Stage-2 Blender 5.2 + Python audio scaffold (`src/engine/` v5.1 character & shader stack, `public/plan.json`, `scripts/` TTS/DSP/Blender pipeline, and snap-and-hold `jumpState` starter scene).
+- assets/starter: Runnable Remotion + R3F + Stage-2 Blender 5.2 + Python audio scaffold (`src/engine/` v5.1 character & shader stack, `public/plan.json`, `scripts/` TTS/DSP/Blender pipeline, and snap-and-hold `jumpState` starter scene).
 - [references/style-bible.md](./references/style-bible.md): Story beat architecture, `3.5-4.1 w/s` narration rhythm, the 7 film grammar laws, snap-and-hold acting rules, and YouTube Shorts packaging rules.
 - [references/visual-spec.md](./references/visual-spec.md): Stage-1 `EffectComposer` blocking stack, v5.1 `toon.ts` headroom (`900x1680` / `designH: 1120` / `soleY: 1080`), 3-phase `jumpState`, Stage-2 Blender 5.2 outline-FREE multi-part `bmesh` 3D spec, and ANGLE WebGL fixes.
 - [references/audio-tts.md](./references/audio-tts.md): Fish Audio `s2-pro` config (`FISH_API_KEY`), `faster-whisper` alignment, sidechain ducking, and BS.1770-4 mastering (`-15.0 LUFS`).
