@@ -27,7 +27,7 @@ Every song receives its own original visual worlds, color palette, varied camera
 
 ### Step 1: Scaffold the Remotion Project
 If the target project folder is not yet a Remotion project (if another song already exists in the workspace, create a clean subfolder for the new song so existing work is never overwritten):
-1. Copy the starter files from [resources/](./resources/) into the project (`package.json`, `tsconfig.json`, `remotion.config.ts`, `public/fonts/*`, `src/index.ts`, `src/index.css`, `src/Root.tsx`, `src/components/*`, `src/config/*`, `src/styles/theme.ts`).
+1. Copy the starter files from resources/ into the project (`package.json`, `tsconfig.json`, `remotion.config.ts`, `public/fonts/*`, `src/index.ts`, `src/index.css`, `src/Root.tsx`, `src/components/*`, `src/config/*`, `src/styles/theme.ts`).
 2. Locate the user's audio file — attached in chat, stored inside the workspace, or given as a local path — and copy it to `public/audio.mp3` (and optional cover art to `public/cover.jpg`).
 3. Install dependencies (`npm install`). On Windows PowerShell 5.1, use `npx.cmd` instead of `npx` and `;` instead of `&&`.
 
