@@ -275,7 +275,7 @@ int main(int argc, char* argv[]) {
 - **[references/linux-reference.md](references/linux-reference.md)** - Dependencies, Docker setup, troubleshooting
 
 ### Authentication
-- **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
+- **../references/authorization.md** - SDK JWT generation
 - **../references/bot-authentication.md** - Bot token types (ZAK, OBF, JWT)
 
 ### Features
