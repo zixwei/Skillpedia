@@ -1,7 +1,7 @@
 # Licenciamento do AuditorProcessual
 
 A partir da versão **1.1.0**, o AuditorProcessual é distribuído sob a
-**[PolyForm Noncommercial License 1.0.0](LICENSE)**
+**PolyForm Noncommercial License 1.0.0**
 (<https://polyformproject.org/licenses/noncommercial/1.0.0>). O texto do arquivo
 `LICENSE` é o que vale; este resumo não altera nem complementa seus termos.
 

@@ -5,7 +5,7 @@ argument-hint: "(--a a.json --b b.json | --a-key X --b-key Y) [--per-dimension] 
 allowed-tools: Bash
 ---
 
-Surfaces the production similarity function from [`scripts/_similarity.mjs`](../../scripts/_similarity.mjs) as a callable skill. Use when an agent needs to:
+Surfaces the production similarity function from `scripts/_similarity.mjs` as a callable skill. Use when an agent needs to:
 
 - decide whether to fork an existing harness vs scaffold a new one
 - rank candidate templates against a target repo's genome
@@ -61,7 +61,7 @@ npx ruflo metaharness similarity --a a.json --b b.json --alert-below 0.5
 
 ## Implementation
 
-Production module: [`scripts/_similarity.mjs`](../../scripts/_similarity.mjs)
-CLI skill: [`scripts/similarity.mjs`](../../scripts/similarity.mjs)
+Production module: `scripts/_similarity.mjs`
+CLI skill: `scripts/similarity.mjs`
 MCP tool: `mcp__plugin_ruflo-core_ruflo__metaharness_similarity` (registered in `v3/@claude-flow/cli/src/mcp-tools/metaharness-tools.ts`)
-Spike anchor: [`scripts/_spike-similarity.mjs`](../../scripts/_spike-similarity.mjs) (regression suite — invariants locked here)
+Spike anchor: `scripts/_spike-similarity.mjs` (regression suite — invariants locked here)

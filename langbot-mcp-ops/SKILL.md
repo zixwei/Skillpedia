@@ -262,7 +262,7 @@ tools or authorized by a LangBot API key. Once connected, models are managed
 and selected through the normal provider/model workflow. A disconnected
 provider must be reauthorized; do not silently replace it with API-key billing.
 
-See [ChatGPT / Codex subscription](../../../dev-docs/CODEX_SUBSCRIPTION.md) for setup,
+See ChatGPT / Codex subscription for setup,
 usage limits, and the personal-account versus shared-service boundary.
 
 ## Provider deletion
@@ -511,7 +511,7 @@ MCP image/PDF content. Continue using the returned text/page offsets when a resu
 is truncated. PDF text excludes visual content; `native` needs a supporting model,
 and `pages` currently reports unsupported. `read_artifact(artifact_id, max_bytes)`
 returns base64 for raw file transfer. Use authenticated HTTP downloads for users.
-See [Artifact API](../../../docs/en/develop/artifacts.mdx) for limits and modes.
+See Artifact API for limits and modes.
 
 Reads require `resource.view`; writes require `resource.manage`. The authenticated
 account or API key must own the asset in the current Workspace. An ID is not an
@@ -540,7 +540,7 @@ account, key or run gains no access. The `file_id` remains local to its live run
 Commit retries preserve a recipient's later release.
 Finalization attempts bounded expiry cleanup of uncommitted outputs; crashes,
 cleanup failures and timeouts fall back to their original 24-hour expiry.
-Use the [Runner API](../../../docs/en/plugin/dev/apis/agent-run.mdx#box-and-attachments)
+Use the Runner API
 for batch acceptance, warning and delivery semantics. No run-file HTTP endpoint
 is provided.
 

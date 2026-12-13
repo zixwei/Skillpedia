@@ -21,7 +21,7 @@ description: 将 Figma 画框、节点 JSON 或截图转换为 Android View XML�
 
 用户选择网页默认模型时，只追加 `--ai`，不要拼接额外的服务参数。未配置时提示打开设置页。保留默认离线行为，仅在用户指定并允许的范围内把设计和组件摘要发送给模型。
 
-用户显式指定模型时，按 [模型接入与数据范围](references/model.md) 设置 `--ai --model "$MODEL_ID"`。显式参数独立生效，不继承网页里的地址或密钥。以下方式每次选一种。
+用户显式指定模型时，按 模型接入与数据范围 设置 `--ai --model "$MODEL_ID"`。显式参数独立生效，不继承网页里的地址或密钥。以下方式每次选一种。
 
 - 本机服务使用 `--port 11434`，或使用用户给出的端口。
 - 托管 API 使用 `--provider openai` 或 `--provider anthropic`，附加 `--base-url "$MODEL_BASE_URL"`。地址含版本前缀。选用服务端模型别名时，按需用 `--response-model` 指定已确认的实际返回名。
