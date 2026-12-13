@@ -18,4 +18,4 @@ The user wants a "radio-ready" or streaming-normalized version of a track they'v
 1. Call `mcp__cogmusic__master({ id: "<production-id>" })`.
 2. The result includes `lufs_before` and `lufs_after` — report both so the user can see the actual loudness change, not just "done."
 3. Update the cached entry in `music-productions` (if one exists) with the new `lufs_before`/`lufs_after`/`has_mastered: true` fields so later lookups don't need a round-trip.
-4. Mastered audio isn't returned inline over MCP — point the user at the dashboard. See [ADR-0001](../../docs/adrs/0001-music-contract.md).
+4. Mastered audio isn't returned inline over MCP — point the user at the dashboard. See ADR-0001.
