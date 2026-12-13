@@ -143,13 +143,13 @@ First-order fits, x(t) = x∞ + (x₀ − x∞)·e^(−kt):
 gives k = 0.0369 (−5.7 %) and 3.70–3.94 ppm gives 0.0362 (−7.4 %), each within about
 1σ of the reference-free value.
 
-- [output/validation/validation.png](output/validation/validation.png): borneol
+- `output/validation/validation.png`: borneol
   fraction against time for the least-squares ground truth and both runs, each with
   its first-order fit.
-- [output/legacy_min/kinetics_plot.png](output/legacy_min/kinetics_plot.png): Run A.
+- `output/legacy_min/kinetics_plot.png`: Run A.
   Fractions are compressed toward 50 %, the 45 → 60 min step stalls (38.9 → 38.2 %),
   and WD spikes to 0.129 at 60 min.
-- [output/window_baseline/kinetics_plot.png](output/window_baseline/kinetics_plot.png):
+- `output/window_baseline/kinetics_plot.png`:
   Run B. A smooth monotonic trajectory, with WD at 0.039–0.047.
 
 `kinetics.csv` and `input_configs.yaml` in each run folder, plus `validation.json`

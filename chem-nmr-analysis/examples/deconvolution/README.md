@@ -141,16 +141,16 @@ and 11.9 % (C). The max of the farther window 2.40–3.40 ppm, where the floor i
 lower, gives 10.4 % and 12.4 %. The 3.70–3.94 ppm window sits next to the diagnostic
 peaks, so its floor level is the one that matters there.
 
-- [output/overlay/spectra_overview.png](output/overlay/spectra_overview.png): the
+- `output/overlay/spectra_overview.png`: the
   H2 multiplets of the crude line up with the references at 4.0 and 3.6 ppm. The
   crude aliphatic envelope does not match either reference closely.
-- [output/legacy_min/deconvolution_result_fit.png](output/legacy_min/deconvolution_result_fit.png):
+- `output/legacy_min/deconvolution_result_fit.png`:
   Run A. The fit reproduces the 3.6 ppm peak but leaves 36 % of the crude signal
   unassigned, mostly in the 0.8–1.8 ppm envelope.
-- [output/full_range/deconvolution_result_fit.png](output/full_range/deconvolution_result_fit.png):
+- `output/full_range/deconvolution_result_fit.png`:
   Run B. The borneol signals at 4.0 and 2.3 ppm now match the crude in height.
-- [output/h2_window/deconvolution_result.png](output/h2_window/deconvolution_result.png)
-  and [output/h2_window/deconvolution_result_fit.png](output/h2_window/deconvolution_result_fit.png):
+- `output/h2_window/deconvolution_result.png`
+  and `output/h2_window/deconvolution_result_fit.png`:
   Run C. Both multiplets are reproduced and the residual is small.
 
 `deconvolve_result.json` (proportions, WD, noise fraction and subtracted baselines) and

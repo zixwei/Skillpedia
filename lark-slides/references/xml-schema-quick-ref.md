@@ -206,7 +206,7 @@ XSD 中的 `title`、`headline`、`sub-headline`、`body`、`caption` 主要出�
 - [slides_xml_schema_definition.xml](slides_xml_schema_definition.xml)
 - [xml-format-guide.md](xml-format-guide.md)
 - [examples.md](examples.md)
-- [slides_demo.xml](slides_demo.xml)
+- `slides_demo.xml`
 
 ## Schema 版本信息
 

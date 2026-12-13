@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo-en.gif" alt="ThsFund-Skill terminal demo: holdings, 7-day fee check, and 2-step human confirmation" width="840">
+  ThsFund-Skill terminal demo: holdings, 7-day fee check, and 2-step human confirmation
 </p>
 
 `thsfund` is the **official Tonghuashun iFund (同花顺爱基金) trading Agent Skill** with a bundled Python CLI (`aijijin-sdk`). Install it into Claude Code, Cursor, Codex, OpenClaw, or any Agent Skills–compatible client to inspect live holdings, avoid punitive `<7d` 1.5% redemption fees, and submit/cancel real OTC mutual fund orders with explicit safety guardrails.
@@ -70,8 +70,8 @@ Also available for zero-code one-click install on **WorkBuddy** (search `同花�
 | :--- | :--- |
 | [SKILL.md](SKILL.md) | Skill entrypoint, intent router, and global safety rules |
 | [references/](references/) | Workflows for holdings, purchase, redeem, trade query, revoke, install, and update |
-| [scripts/](scripts/) | Version verification and update scripts |
-| [vendor/](vendor/) | Bundled `aijijin-sdk` wheel package |
+| `scripts/` | Version verification and update scripts |
+| `vendor/` | Bundled `aijijin-sdk` wheel package |
 
 ## License
 
