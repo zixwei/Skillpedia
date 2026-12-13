@@ -5,7 +5,7 @@ description: Build and run evals for the coding agent a team uses, including one
 
 # Evals for coding agents
 
-Read `relai/README.md`, or the bundled [contract](../start/template/README.md) when absent; use the
+Read `relai/README.md`, or the bundled [contract](../relai-ai-start/template/README.md) when absent; use the
 [start skill](../start/SKILL.md) to set up `relai/` when it is missing. The methods below are
 starting points: adapt their order, tools and effort to the request. The rules say which guarantees
 bind.
@@ -25,7 +25,7 @@ of how each version of the agent or setup does on them.
 
 ## Pick the mode
 
-Apply the shared [purpose guidance](../start/template/README.md#establish-the-purpose) before
+Apply the shared [purpose guidance](../relai-ai-start/template/README.md#establish-the-purpose) before
 selecting tasks or designing measurements. Baseline versus comparison and model/setup choices
 are separate from the decision the user wants supported, desired coverage/difficulty and outcome
 priorities. Reuse existing answers and clarify only consequential gaps.
@@ -123,7 +123,7 @@ README is part of the runner's task checksum, so later comparisons would report 
   interfaces. Before freezing, challenge assumptions shared with the reference fix using an
   executable, requirement-consistent alternative ([validation](references/task-format.md#validation)).
 - **The verifier trusts only what arrives with `tests/`.** Start from the plugin's
-  [verifier](verifier/) (`test.sh` and `coding_checks.py`); adapt it only when its extension
+  verifier (`test.sh` and `coding_checks.py`); adapt it only when its extension
   points cannot meet the need, keeping its guarantees and rerunning its tests
   ([checks](references/checks.md), *Adapting the verifier*). An agent's change that makes a
   command hang or unable to run scores 0; task defects follow the controlled repair process,
@@ -162,7 +162,7 @@ already covered or delegated.
 Approval of a task list alone does not approve unseen scoring. When nothing says how
 involved the user wants to be, offer at the first checkpoint to delegate task-list and check
 approval to a fresh independent review, reporting the results afterwards
-([delegated approvals](../start/template/README.md#working-with-the-user)); record the choice in
+([delegated approvals](../relai-ai-start/template/README.md#working-with-the-user)); record the choice in
 `decisions.md`. Present discovered facts first
 ([scope](references/scope.md)); ask only about uncovered choices or material changes. The run
 plan ([scope](references/scope.md), *Ask the run plan*) changes the runs, not the tasks: when
@@ -172,13 +172,13 @@ real-trial judge checks. Name the credentials needed as instructions (export the
 to `relai/.env`) and continue work
 that does not need them.
 
-At review checkpoints, use the shared [reviewable handoff](../start/template/README.md#working-with-the-user)
+At review checkpoints, use the shared [reviewable handoff](../relai-ai-start/template/README.md#working-with-the-user)
 for a guided batch or suitable app view of tasks and scoring. Surface consequential open
 questions even when the chosen task subset can proceed, explaining excluded coverage and
 possible follow-up; record resolution or explicit deferral in the existing items.
 
 Long steps (image builds, health runs, trials) follow *Counts come from records* and *Cost before
-spend* in [working with the user](../start/template/README.md#working-with-the-user).
+spend* in [working with the user](../relai-ai-start/template/README.md#working-with-the-user).
 
 Beyond those points, ask only when it blocks the work: when a session has no clear outcome (as
 feedback in `relai/feedback.md`), when an instruction cannot be written without giving the fix
@@ -220,7 +220,7 @@ also says which checks to rerun. Record the reviewed revision in the task record
 that revision, so the user approves a reviewed task once. Then preview every judge's
 rubric summary and its calibration agreement when recorded, the review's verdict and what changed
 after it, and any unexpected control score; summarize expected scores per task. Following the
-shared [decision-effort rule](../start/template/README.md#working-with-the-user), ask about
+shared [decision-effort rule](../relai-ai-start/template/README.md#working-with-the-user), ask about
 scoring and coverage choices still needing approval, in manageable subsets. If sign-off changes
 a task, review the change before freezing. Freeze only the approved, validated subset. A delegated
 reviewer can cover preview approval and independent review in one pass when both are delegated;
@@ -229,6 +229,6 @@ unresolved tasks stay pending.
 ## After the first run
 
 With that run's judge checks, ask for `[scoring].pass_mark` if it is unset, as the eval skill's
-[measure](../eval/references/measure.md) describes (*The pass mark*); until then report solved
+[measure](../relai-ai-eval/references/measure.md) describes (*The pass mark*); until then report solved
 rates and means without pass or fail. Merge-ready and Trustworthy are defined in
 [comparing](references/comparing.md); offer per-check marks only for another yes or no count the user wants.
