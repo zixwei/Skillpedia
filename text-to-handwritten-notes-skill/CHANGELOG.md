@@ -3,7 +3,7 @@
 What changed in each version. Only the latest release is kept for download.
 
 ## v0.2.7 (18 Nov 2026)
-[Code and examples at this version](../../tree/v0.2.7)
+Code and examples at this version
 - Default handwriting cleaned: 79 badly cut samples removed (an "e" with a stray dash, letters glued to a neighbour, leftover notebook lines, blobs). Words like "et", "Intervalles", "les", "Maths" now read cleanly.
 - `x` and `g` are built from the writer's own `X` and `9` when no clean sample exists, instead of falling back to a font.
 - `%` is built from the writer's own small loops and a short slash, tight like a real one, instead of a font sign with its circles far apart.
