@@ -5,7 +5,7 @@ description: Generate English static scientific figures from existing literature
 
 # Scientific Literature Figures
 
-Read [shared contract](../../references/shared-contract.md). Use standard plotting tools; do not use image generation for data-driven scientific charts.
+Read shared contract. Use standard plotting tools; do not use image generation for data-driven scientific charts.
 
 Select the data-specific renderer:
 - Curated library.json + networks.json: plot_scientific.py.

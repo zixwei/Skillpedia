@@ -6,7 +6,7 @@ description: Runs and reports the checks that a change to experimental/redline m
 # Redline presubmit
 
 Use this skill before you upload a change to `experimental/redline/`. It turns
-the checklist of [CONTRIBUTE.md](../../CONTRIBUTE.md) section 11 into commands,
+the checklist of [CONTRIBUTE.md](CONTRIBUTE.md) section 11 into commands,
 and it gives a report for the CL description.
 
 Run all commands from the root of the V8 checkout, with depot_tools in your
@@ -15,7 +15,7 @@ Run all commands from the root of the V8 checkout, with depot_tools in your
 ## 1. Prepare
 
 1. Build the fuzzing d8 in `out/fuzzbuild` and Redline in `out/redline`.
-   [TUTORIAL.md](../../TUTORIAL.md) sections 1 and 2 give the commands.
+   [TUTORIAL.md](TUTORIAL.md) sections 1 and 2 give the commands.
 2. Commit your change. The scripts compare `HEAD` with a base revision. By
    default, the base revision is the merge base with the upstream branch.
 
@@ -73,7 +73,7 @@ Advisory findings, for example passive voice, do not make the check fail. Use
 
 The linter is `ste_lint.py` in google3, so you need access to `/google/src`.
 `ste_check.py` runs it with `vpython3` and
-[scripts/ste_lint.vpython3](scripts/ste_lint.vpython3), which supplies
+[scripts/ste_lint.vpython.toml](scripts/ste_lint.vpython.toml), which supplies
 absl-py. Set `STE_LINT` to use another copy of the linter. To lint one more
 file, for example a draft of a commit message:
 

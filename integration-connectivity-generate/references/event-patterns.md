@@ -835,5 +835,5 @@ Flow A → Publish "Request" Event → Subscriber triggers Flow B → Publish "R
 - [Callout Patterns](./callout-patterns.md) - REST and SOAP callout implementations
 - [Event-Driven Architecture Guide](./event-driven-architecture-guide.md) - EDA patterns, Pub/Sub API deep dive, monitoring
 - [Main Skill Documentation](../SKILL.md) - integration-connectivity-generate overview
-- [Platform Event Templates](../assets/platform-events/) - Event definitions and triggers
-- [CDC Templates](../assets/cdc/) - Change Data Capture triggers
+- Platform Event Templates - Event definitions and triggers
+- CDC Templates - Change Data Capture triggers

@@ -57,7 +57,7 @@ lark-cli docs +create --title "学习笔记" --wiki-space my_library --markdown 
 如果文档中包含空白画板（`<whiteboard type="blank"></whiteboard>`），**必须继续以下步骤**：
 
 1. 从返回值的 `data.board_tokens` 字段记录所有新建画板的 token
-2. 立即切换到 [`lark-whiteboard`](../lark-whiteboard/SKILL.md) 技能
+2. 立即切换到 [`lark-whiteboard`](../../lark-whiteboard/SKILL.md) 技能
 3. 使用 `whiteboard +update` 命令为每个画板填充实际内容（Mermaid/PlantUML/DSL）
 4. 确认所有画板都有实际内容后，任务才算完成
 

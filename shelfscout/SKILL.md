@@ -16,22 +16,22 @@ folder (given when the skill loaded), from the user's working folder. Below, `SS
 
 | Command | Use it to |
 |---|---|
-| `SS evaluate request.json --md report.md --html report.html [--save]` | Deep evaluation from evidence ([skills/evaluate.md](skills/evaluate.md)) |
+| `SS evaluate request.json --md report.md --html report.html [--save]` | Deep evaluation from evidence (skills/evaluate.md) |
 | `SS profile office_chair` | See a category's weights, gates and safety requirements (`SS profile` lists all) |
 | `SS materials --suitability "6061-T6" --application office_chair_frame` | Material suitability from typical property ranges |
 | `SS identity pair.json` | Are two listings the same product variant? |
 | `SS tco --price 25000 --currency INR --years 5 --maintenance 500 --kwh 120 --kwh-price 8` | Total cost of ownership |
 | `SS history [--name ...]` | Evaluations saved with `--save` |
-| `SS landed`, `SS unit`, `SS deal`, `SS reviews`, `SS compare` | Quick shopper checks ([skills/quick-compare.md](skills/quick-compare.md)) |
-| `SS margin`, `SS fees` | Seller unit economics ([skills/seller.md](skills/seller.md)) |
+| `SS landed`, `SS unit`, `SS deal`, `SS reviews`, `SS compare` | Quick shopper checks (skills/quick-compare.md) |
+| `SS margin`, `SS fees` | Seller unit economics (skills/seller.md) |
 
 ## Pick the mode
 
 | The person asks… | Mode | Guide |
 |---|---|---|
-| "which one should I buy", "is this deal real", "are these reviews fake", "best X under $Y" for an everyday item | **Quick compare** | [skills/quick-compare.md](skills/quick-compare.md) |
-| "which is best made", "will it last", "will it fit me / my back", "is it safe", a considered purchase (chair, phone, shoes, appliance, tool, baby product…) | **Deep evaluation** | [skills/evaluate.md](skills/evaluate.md) |
-| "what should I sell", "is this profitable", "product research", "FBA", "dropshipping" | **Seller** | [skills/seller.md](skills/seller.md) |
+| "which one should I buy", "is this deal real", "are these reviews fake", "best X under $Y" for an everyday item | **Quick compare** | skills/quick-compare.md |
+| "which is best made", "will it last", "will it fit me / my back", "is it safe", a considered purchase (chair, phone, shoes, appliance, tool, baby product…) | **Deep evaluation** | skills/evaluate.md |
+| "what should I sell", "is this profitable", "product research", "FBA", "dropshipping" | **Seller** | skills/seller.md |
 
 Read the guide for the mode before starting. If it's unclear, ask one question: *"Are you buying this,
 or thinking of selling it?"* A quick compare can turn into a deep evaluation when the person wants more.

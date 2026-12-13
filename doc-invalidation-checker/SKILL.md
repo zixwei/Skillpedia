@@ -39,5 +39,5 @@ information within the documentation in the `docs/` directory.
 
 ## Tools Used
 
-- **[get_recent_commits.py](../../scripts/get_recent_commits.py)**: Retrieves
+- **[get_recent_commits.py](scripts/get_recent_commits.py)**: Retrieves
   recent commits and their diffs.
