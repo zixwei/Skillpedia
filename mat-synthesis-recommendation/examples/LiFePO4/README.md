@@ -62,5 +62,5 @@ The Materials Project database contains **15+ synthesis recipes** for LiFePO4. T
 
 ## Related Skills
 
-- Check thermodynamic stability: [mat-stability](../../mat-stability/SKILL.md)
-- Calculate electrochemical voltage: [mat-intercalation-voltage](../../mat-intercalation-voltage/SKILL.md)
+- Check thermodynamic stability: [mat-stability](../../../mat-stability/SKILL.md)
+- Calculate electrochemical voltage: [mat-intercalation-voltage](../../../mat-intercalation-voltage/SKILL.md)

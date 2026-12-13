@@ -11,7 +11,7 @@ before recommending the user run `npx ruflo init` or `harness-mint`.
 
 ## Algorithm
 
-Implementation: [`scripts/score.mjs`](../../scripts/score.mjs).
+Implementation: `scripts/score.mjs`.
 
 1. Shell out to `npx metaharness score <path> --json` (single subprocess,
    60s hard timeout).

@@ -20,7 +20,7 @@ The mess usually hides a real structure (a pipeline, a set of client records, a 
    | Role | Goes to |
    | --- | --- |
    | Catalog (identity, routing) | `AGENTS.md` local conventions, a project `CONTEXT.md`, or a generated `_index.md` |
-   | Contract (how a step works) | `projects/<id>/CONTEXT.md` from [the contract template](../../../templates/CONTEXT.md) |
+   | Contract (how a step works) | `projects/<id>/CONTEXT.md` from the contract template |
    | Factory (stable: brand, voice, rules, schemas) | `projects/<id>/reference/`, or the company brain for client facts |
    | Product (one run's artifacts) | `output/<task-id>/` |
    | Fact or decision | `memory/FACTS.md` or `memory/DECISIONS.md` via `workspace-memory` |

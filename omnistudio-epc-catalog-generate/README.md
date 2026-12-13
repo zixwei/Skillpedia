@@ -49,7 +49,7 @@ When generating a complete bundle, include:
 ## Bundled Examples
 
 - assets/ - canonical EPC bundle template set for DataPack authoring
-- [assets/examples/](assets/examples/) - additional bundle and simple-offer sample packs
+- [examples/](examples/) - additional bundle and simple-offer sample packs
 - [examples/business-internet-plus-bundle/](examples/business-internet-plus-bundle/) - generated Business Internet Plus example with transcript
 
 ## Scoring System (120 Points)
