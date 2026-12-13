@@ -1,7 +1,13 @@
 ---
 name: reverse-skill-router-standalone
 description: Routes reverse engineering, exploitation, penetration testing, malware, mobile, firmware, browser automation, documentation, and security tasks to the appropriate specialist skill. Use when a task spans modules or the correct reverse-skill entrypoint is unclear.
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 # Reverse Engineering Skills Master Control
 
 本目录收录了一系列逆向工程相关的技能模块，每个子目录是一个独立模块，内含 `SKILL.md` 描述其适用场景、工具链和工作流程。

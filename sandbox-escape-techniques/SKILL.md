@@ -2,7 +2,13 @@
 name: sandbox-escape-techniques
 description: >-
   Sandbox escape playbook. Use when breaking out of Python sandbox, Lua sandbox, seccomp filter, chroot jail, container/Docker, browser sandbox, or namespace isolation to achieve unrestricted code execution or file access.
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 # SKILL: Sandbox Escape — Expert Attack Playbook
 

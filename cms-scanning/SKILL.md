@@ -7,7 +7,13 @@ metadata:
   when_to_use: "WordPress, wpscan, Joomla, Drupal, CMS scan, CMS detection"
   tags: cms-scan, wpscan
   mitre_attack: T1592.004
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

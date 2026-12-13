@@ -31,7 +31,13 @@ mitre_attack:
 - T1090.002
 - T1105
 - T1572
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 # Building C2 Infrastructure with Sliver Framework
 
 ## Overview

@@ -100,3 +100,303 @@ reviews:
     reviewedBy: zixwei
     reviewedAt: 2026-12-11
     note: "line 10: asks the user before running the upstream installer"
+  ai-ml-security:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  cloud:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  cmdi-command-injection:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  container-escape-techniques:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  linux-lateral-movement:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  linux-privilege-escalation-attack-playbook:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  linux-security-bypass:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  path-traversal-lfi:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  reverse-shell-techniques:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  sqli-sql-injection:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  ssrf-server-side-request-forgery:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  unauthorized-access-common-services:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  wordpress-penetration-testing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  xss-cross-site-scripting:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  xxe-xml-external-entity:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: attack playbook without authorization statement; retained with highest risk label, reference only"
+  bfla:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  bittersecurity-web:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  building-c2-infrastructure-with-sliver-framework:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  cicd:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  claude-bughunter:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  cms-scanning:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  edge-device-exploitation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  file-path-traversal:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  gcp-svc-account-impersonation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  lfi:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  linux-privesc-enum:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  linux-privilege-escalation-guide:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  llm-prompt-injection:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-c2-frameworks:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-cicd-pipeline:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-container-escape:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-data-exfiltration:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-deserialization:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-file-upload:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-initial-access:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-k8s-attacks:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-linux-privesc:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-persistence:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-rce:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-ssti:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  offensive-xxe:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  okta-attack:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  omni-sada:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  operating-sliver-c2:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  pentest-tools:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  performing-directory-traversal-testing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  performing-iot-security-assessment:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  performing-privilege-escalation-on-linux:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  performing-ssl-stripping-attack:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  privilege-escalation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  privilege-escalation-methods:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  prompt-injection:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  recon-and-methodology:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  reporting:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  reverse-skill-router-standalone:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  sandbox-escape-techniques:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  self-hosted-runner-abuse:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  src-hunter:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  ssh-penetration-testing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"
+  xss:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use security skill; authorized testing only"

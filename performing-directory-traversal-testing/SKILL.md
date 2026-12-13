@@ -28,7 +28,13 @@ mitre_attack:
 - T1059.007
 - T1505.003
 - T1083
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 # Performing Directory Traversal Testing
 

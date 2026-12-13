@@ -6,7 +6,7 @@ The Hindsight CLI provides command-line access to memory operations and bank man
 ## Installation
 
 ```bash
-curl -fsSL https://hindsight.ai/get-cli | bash
+# Manual install only: download the installer from https://hindsight.ai/get-cli , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ### Windows (x64)

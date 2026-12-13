@@ -21,7 +21,7 @@ cat ~/.hindsight/config
 
 1. **Install the CLI** (if `hindsight` command not found):
    ```bash
-   curl -fsSL https://hindsight.ai/get-cli | bash
+   # Manual install only: download the installer from https://hindsight.ai/get-cli , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
    ```
 
 2. **Create the config file** - ask the user for:

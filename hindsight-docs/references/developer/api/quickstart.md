@@ -96,7 +96,7 @@ await client.reflect('my-bank', 'Tell me about Alice');
 ### CLI
 
 ```bash
-curl -fsSL https://hindsight.ai/get-cli | bash
+# Manual install only: download the installer from https://hindsight.ai/get-cli , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ```bash
