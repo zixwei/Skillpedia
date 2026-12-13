@@ -16,7 +16,7 @@
 
 - `replication_design_<short_title>.md` with: original-study structured spec / replication intent / design-comparison table (every deviation justified) / sample-size + power calculation / materials sourcing / procedure / analysis plan with pre-specified primary test + equivalence test (TOST) + Bayesian framing if applicable / pre-registration plan (OSF / AsPredicted / ClinicalTrials.gov) / multi-site logistics if applicable / replication-success criterion / ethics summary / communication plan with original authors / timeline / dissemination plan.
 
-**Introduced in:** [v0.2.0](../../CHANGELOG.md#020--2026-05-10).
+**Introduced in:** v0.2.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -40,11 +40,11 @@ It frames replication as "estimate the effect honestly" — not "prove the origi
 6. **Communication with original authors** — draft email inviting protocol review.
 7. **Timeline + dissemination** including OSF deposit and journal targets that accept replications.
 
-See [`examples/replication-designer/`](../../examples/replication-designer/) for a worked sample.
+See [`examples/`](examples/) for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`methodology-advisor`** — Replication-designer adopts most of the original methodology; methodology-advisor pressure-tests deviations.
 - **`ethics-committee`** — Replications often re-trigger ethics review even when the original was approved. Run ethics-committee on the replication protocol.

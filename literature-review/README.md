@@ -16,7 +16,7 @@
 - Structure: research question → methods (if systematic) → synthesis organized by **idea**, not by source → methodological landscape → gaps & open questions → references → appendix source-appraisal table.
 - Each claim tagged `[strong]` / `[mixed]` / `[weak]` based on the evidence supporting it.
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md) — part of the initial release.
+**Introduced in:** v0.1.0 — part of the initial release.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -40,11 +40,11 @@ It is not a substitute for a librarian's database search, and the skill itself f
 
 The synthesis is organized by *idea*, not by source: each section cites multiple supporting studies, names where they disagree, and marks confidence. Every citation is verified before it lands in the document — fabrications are refused.
 
-See [`examples/literature-review/`](../../examples/literature-review/) for the full input/output sample.
+See [`examples/`](examples/) for the full input/output sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`methodology-advisor`** — A good lit review identifies the gap; methodology-advisor designs the study that closes it. Feed the lit-review output into methodology-advisor as input.
 - **`manuscript-drafter`** — The lit-review output becomes the related-work / introduction draft. Manuscript-drafter pulls forward the synthesis and cites only from the verified bibliography.
