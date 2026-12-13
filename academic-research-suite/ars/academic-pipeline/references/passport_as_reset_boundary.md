@@ -130,4 +130,4 @@ Without coordination, two processes can complete step 2 in parallel before eithe
 - [`shared/handoff_schemas.md`](../../shared/handoff_schemas.md) — Schema 9 definition
 - [`academic-pipeline/agents/pipeline_orchestrator_agent.md`](../agents/pipeline_orchestrator_agent.md) — orchestrator integration
 - [`academic-pipeline/references/pipeline_state_machine.md`](pipeline_state_machine.md) — state transitions
-- [`docs/PERFORMANCE.md`](../../docs/PERFORMANCE.md) — long-running session guidance
+- `docs/PERFORMANCE.md` — long-running session guidance
