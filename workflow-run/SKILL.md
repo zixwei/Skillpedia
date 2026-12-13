@@ -39,4 +39,4 @@ Notes:
 - Pause/resume here is **journal-based** (`resumeFromRunId`), not the MCP state machine. Stop a run first, then resume from its `runId`.
 - To author a new native workflow, use the `workflow-create` skill.
 
-See [ADR-0002](../../docs/adrs/0002-native-workflow-orchestration.md).
+See ADR-0002.
