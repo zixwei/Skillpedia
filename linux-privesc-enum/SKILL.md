@@ -7,7 +7,13 @@ metadata:
   when_to_use: "linux privesc enumeration, GTFOBins, SUID methodology, linux privilege escalation order, capabilities enumeration, cron abuse linux, NFS no_root_squash, kernel suggester, systematic privesc"
   tags: linux, privesc, enumeration, gtfobins, suid, sudo, capabilities, cron, kernel, nfs, methodology
   mitre_attack: T1548.001, T1053.003, T1068, T1574.006, T1552.001, T1611
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

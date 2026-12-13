@@ -2,7 +2,6 @@
 name: okta-attack
 description: Okta-as-IdP red-team attack chain
 category: security
-risk: offensive
 source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
@@ -14,7 +13,13 @@ compatibility: Requires explicit written authorization for a target scope plus t
   not bundled.
 sources: public-okta-docs, idp-redteam-knowledge, disclosed-incidents
 report_count: 8
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.

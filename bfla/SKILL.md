@@ -7,7 +7,13 @@ metadata:
   when_to_use: "BFLA, broken function level authorization, function level access control, admin endpoint bypass, privilege escalation, admin api, method override, role bypass, action-level authorization, unauthorized action, admin function, GraphQL mutation privilege, gRPC method bypass, batch job auth, actor action matrix"
   tags: web-application, authorization, privilege-escalation, api, owasp-api5
   mitre_attack: T1190, T1078.001, T1548
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

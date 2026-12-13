@@ -18,7 +18,7 @@ Ela encontra e descreve os problemas; a correção usa as skills `hedesign` e `h
 command -v hedesign || ls ~/.hedesign/src/bin/hedesign
 ```
 
-Se não existir: `curl -fsSL https://raw.githubusercontent.com/pycodebr/hedesign/main/install.sh | bash`.
+# Manual install only: download the installer from https://raw.githubusercontent.com/pycodebr/hedesign/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 ## Procedimento
 

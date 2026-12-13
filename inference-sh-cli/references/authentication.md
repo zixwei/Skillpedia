@@ -3,7 +3,7 @@
 ## Install the CLI
 
 ```bash
-curl -fsSL https://cli.inference.sh | sh
+# Manual install only: download the installer from https://cli.inference.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ## Login
@@ -41,7 +41,7 @@ infsh update
 Or reinstall:
 
 ```bash
-curl -fsSL https://cli.inference.sh | sh
+# Manual install only: download the installer from https://cli.inference.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ## Troubleshooting

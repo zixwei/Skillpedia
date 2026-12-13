@@ -11,7 +11,13 @@ metadata:
     - T1552.007
     - T1610
     - T1611
+risk: high
+risk_note: "quarantine annotation 2026-12-13: attack playbook without authorization statement; reference only"
+
 ---
+
+> **RISK WARNING (quarantine annotation, 2026-12-13)**: This skill contains attack techniques without an authorization statement. Retained for reference with the highest risk label; do not execute against any system you do not own or lack written authorization to test.
+
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

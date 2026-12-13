@@ -34,9 +34,9 @@ Tighten the edit -> compile -> test feedback loop so the agent does not burn con
 
 - **Install (manages its own toolchain):**
   ```bash
-  curl -fsSL https://ix.dev/blaze | sh
+  # Manual install only: download the installer from https://ix.dev/blaze , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
   # or canary:
-  curl -fsSL https://ix.dev/blaze | sh -s -- --channel canary
+  # Manual install only: download the installer from https://ix.dev/blaze , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
   ```
 - **Usage (drop-in for Cargo commands):**
   ```bash

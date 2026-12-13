@@ -22,7 +22,7 @@ description: 한국 법령(노무·근로기준법, 상법·회사법, 민법, �
 | TaxDoctor 커넥터 | 세법을 볼 때 | 세법 조문이 ★★☆ 까지만 된다 |
 | Node.js 18 이상, 파이썬 3.10 이상 | korean-law 서버, 최신화 점검 스크립트 | 서버가 뜨지 않거나 판 목록 대조를 못 한다 |
 
-1. **설치 스크립트.** 스킬 폴더와 korean-law 서버(`~/.claude/mcp/korean-law`)를 함께 넣는다. 윈도우 PowerShell 은 `irm https://raw.githubusercontent.com/hany202507/finance-ai-skills/main/install.ps1 | iex`, 맥·리눅스는 `curl -fsSL https://raw.githubusercontent.com/hany202507/finance-ai-skills/main/install.sh | sh`
+# Manual install only: download the installer from https://raw.githubusercontent.com/hany202507/finance-ai-skills/main/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 2. **법제처 OPEN API 인증값(OC).** `open.law.go.kr` 회원가입 → 「OPEN API 신청」에서 활용신청을 한다. 승인까지 하루 이틀 걸린다. OC 는 가입 아이디다(이메일이 `hong@gmail.com` 이면 `hong`). 같은 OC 를 korean-law 서버(3번)와 법제처 통합검색(4번)에 넣는다
    - 신청 화면에서 법령 본문·부칙, 행정규칙, 판례·법령해석례·헌재결정례, 별표·서식, 조세심판원 결정례를 모두 체크한다. 좁게 신청하면 오류 없이 0건이 나온다
    - IP 칸이 있으면 쓰는 PC 의 공인 IP 를 넣는다. 2026-07 법제처 답변으로는 아이디로 호출한다고 하니 신청 화면 안내를 따른다. 문의는 02-2109-6446

@@ -2446,8 +2446,7 @@ The default-branch URL tracks `main` and is not a pinned release. Use it only
 when that moving script is intentional:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/morluto/rea/main/install.sh |
-  bash -s -- --dry-run
+# Manual install only: download https://raw.githubusercontent.com/morluto/rea/main/install.sh , review it, then run it yourself (e.g. bash install.sh --dry-run). Do not pipe remote scripts directly into a shell.
 ```
 
 Supported options are `--version <semver>`, `--dry-run`, `--no-setup`, `--no-prompt`, and `--verbose`. Neither `--no-prompt` nor a non-interactive shell grants permission to install external dependencies.

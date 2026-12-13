@@ -2,7 +2,13 @@
 name: claude-bughunter
 description: "elementalsouls/Claude-BugHunter - 83 bug bounty and external red-team skills plus 15 slash commands: hunt-* vulnerability classes built from disclosed HackerOne reports, enterprise platform attack chains, recon and OSINT, validation, report writing and evidence hygiene. Authorized targets only."
 license: MIT (code), CC-BY-4.0 (content)
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 来源:https://github.com/elementalsouls/Claude-BugHunter (2026-11-19 ET 核实,上游提交 0e70a02,代码 MIT,内容 CC BY 4.0).Trendshift 2026-11-16 每日榜发现,用户 2026-11-19 09:19 ET 点头入库.
 
 # 漏洞赏金与外部红队技能集 (83 技能 + 15 命令)

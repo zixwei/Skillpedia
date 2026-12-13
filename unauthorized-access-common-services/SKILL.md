@@ -2,7 +2,13 @@
 name: unauthorized-access-common-services
 description: >-
   Unauthorized access playbook for common exposed services. Use when Redis, Rsync, PHP-FPM, AJP/Ghostcat, Hadoop YARN, H2 Console, or similar management interfaces are exposed without authentication.
+risk: high
+risk_note: "quarantine annotation 2026-12-13: attack playbook without authorization statement; reference only"
+
 ---
+
+> **RISK WARNING (quarantine annotation, 2026-12-13)**: This skill contains attack techniques without an authorization statement. Retained for reference with the highest risk label; do not execute against any system you do not own or lack written authorization to test.
+
 
 # SKILL: Unauthorized Access to Common Services — Expert Attack Playbook
 

@@ -7,7 +7,13 @@ metadata:
   when_to_use: "ci cd pipeline github actions gitlab ci jenkins circleci buildkite drone azure devops travis workflow runner secrets oidc ppe pipeline injection"
   tags: ci-cd, supply-chain, pipeline, github-actions, runner
   mitre_attack: T1195, T1199, T1078, T1554
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

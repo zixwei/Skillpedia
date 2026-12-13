@@ -107,8 +107,8 @@ genmedia run fal-ai/nano-banana-pro/edit \
 If `genmedia` is not installed:
 
 ```bash
-curl https://genmedia.sh/install -fsS | bash # Linux / macOS
-irm https://genmedia.sh/install.ps1 | iex # Windows PowerShell
+# Manual install only: download the installer from https://genmedia.sh/install , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
+# Manual install only: download the installer from https://genmedia.sh/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 genmedia setup --non-interactive --api-key "$FAL_KEY"
 ```
 

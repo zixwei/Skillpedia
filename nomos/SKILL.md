@@ -22,7 +22,7 @@ claude mcp add --transport http nomos https://sophialabs.ca/mcp
 # GOTOOLCHAIN=auto CGO_ENABLED=0 go install github.com/mgantlett/nomos/substrate/cmd/nomos@latest
 
 # Optional human-terminal fallback when shell pipes are permitted:
-# curl -fsSL https://sophialabs.ca/install | bash
+# Manual install only: download the installer from https://sophialabs.ca/install , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ## 2. Run Read-Only Day-0 Audit (`0` Repository Writes)
