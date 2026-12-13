@@ -6,7 +6,11 @@ metadata:
   when_to_use: "gcp google cloud organization escalation privilege cross-project pivot service account impersonation org policy bypass terraform state gke cluster iam enumeration gcloud resource manager bigquery cloud function"
   mitre_attack: "T1078.004, T1580"
   tags: "cloud gcp privilege-escalation org-level cross-project"
+risk: high
+risk_note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含可执行攻击步骤。授权声明: 仅限已获书面授权的安全测试与防御研究; 未经授权对任何系统使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

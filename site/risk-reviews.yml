@@ -400,3 +400,313 @@ reviews:
     reviewedBy: zixwei
     reviewedAt: 2026-12-13
     note: "dual-use security skill; authorized testing only"
+  android-pentesting-tricks:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  apt10-stone-panda:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  apt29:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  apt41-double-dragon:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  attacking-entra-id-with-roadtools:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  attacking-oauth-with-device-code-phishing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  auditing-entra-id-with-aadinternals:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  azure-managed-identity:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  benchmark:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  business-logic:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  cloud-iam-deep:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  conducting-cloud-penetration-testing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  conducting-domain-persistence-with-dcsync:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  conducting-pass-the-ticket-attack:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  cve:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  dark-caracal:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  defense-evasion:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  dep-confusion:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  emulating-cloud-attacks-with-stratus-red-team:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  emulation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  entra-device-code-phishing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  entropy-box:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  executing-red-team-engagement-planning:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  exploiting-active-directory-certificate-services-esc1:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  exploiting-aws-with-pacu:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  exploiting-constrained-delegation-abuse:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  exploiting-kerberoasting-with-impacket:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  exploiting-nopac-cve-2021-42278-42287:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  gcp-org-escalation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  html-injection-testing:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  hunt-ato:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  hunt-dom:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  hunt-http-smuggling:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  hunt-ldap:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  hunt-spa-api:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  hunt-xss:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  m365-mailbox-compromise:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "quarantine annotation: true credential-exfiltration chain, no legitimate-use gate; highest risk, human review required before any use"
+  mass-assignment:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  moving-laterally-with-netexec:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  offensive-cicd-secrets:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  offensive-evil-twin:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  offensive-lateral-movement:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  offensive-oauth:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  offensive-waf-bypass:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  pdf-credential-harvest:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  performing-active-directory-bloodhound-analysis:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  performing-blind-ssrf-exploitation:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  performing-initial-access-with-evilginx3:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  performing-lateral-movement-with-wmiexec:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  performing-second-order-sql-injection:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  phisher:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  post-exploiting-microsoft-graph-with-graphrunner:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  red-team-tactics:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  relaying-ntlm-for-adcs-esc8:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  scattered-spider:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  sensitive-information-disclosure:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  supplychain:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  terraform-state-leak:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  testing-for-open-redirect-vulnerabilities:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  testing-for-xml-injection-vulnerabilities:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
+  threat-profile:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"
+  volt-typhoon:
+    risk: high
+    reviewedBy: zixwei
+    reviewedAt: 2026-12-13
+    note: "dual-use, authorized testing only"

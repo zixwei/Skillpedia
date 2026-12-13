@@ -1,7 +1,11 @@
 ---
 name: offensive-evil-twin
 description: "Evil Twin / KARMA / Mana access point methodology — rogue AP construction with hostapd-mana / wifiphisher / airgeddon, KARMA universal probe response, Mana selective probe response, captive portal phishing, deauth-driven client coercion to attacker AP, MAC randomization defeat via PNL leak analysis, post-association MITM (DNS, ARP, transparent proxy), credential capture for portal/web/SMB, and detection-evasion tactics. Use to coerce client devices onto an attacker-controlled AP, intercept their traffic, harvest credentials, or deliver payloads via captive portal."
+risk: high
+risk_note: "dual-use offensive skill, authorization statement added 2026-12-13; authorized testing/defense research only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含可执行攻击步骤。授权声明: 仅限已获书面授权的安全测试与防御研究; 未经授权对任何系统使用后果自负。使用前请人工审查。
 
 # Evil Twin / KARMA / Mana
 
