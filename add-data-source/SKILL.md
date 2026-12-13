@@ -7,7 +7,7 @@ metadata:
 
 # Add a data source
 
-Source: [CONTRIBUTING.md#adding-data-sources](../../../CONTRIBUTING.md#adding-data-sources). Health contracts: [docs/health-endpoints.mdx](../../../docs/health-endpoints.mdx).
+Source: CONTRIBUTING.md#adding-data-sources. Health contracts: docs/health-endpoints.mdx.
 
 ## Requirements
 
