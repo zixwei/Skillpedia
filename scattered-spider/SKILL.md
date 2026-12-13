@@ -7,7 +7,11 @@ metadata:
   when_to_use: "scattered spider, unc3944, octo tempest, muddled libra, star fraud, 0ktapus, storm-0875, scatter swine, help desk social engineering, sim swap, mfa fatigue, mfa bypass, vishing, smishing, okta phishing, entra id federation abuse, esxi ransomware, dragonforce, blackcat alphv, ransomhub, qilin, the com emulation, identity attack, rmm abuse"
   tags: adversary-emulation, scattered-spider, unc3944, octo-tempest, g1015, social-engineering, identity-attacks, ransomware, cloud, mfa-bypass, sim-swapping, e-crime, mitre-attack
   mitre_attack: T1589, T1589.001, T1598, T1598.001, T1598.003, T1598.004, T1583.001, T1585.001, T1588.001, T1588.002, T1102, T1451, T1566.004, T1660, T1190, T1133, T1078, T1078.004, T1621, T1199, T1204, T1059.001, T1059.004, T1047, T1219.002, T1098, T1098.001, T1098.003, T1098.005, T1136, T1543.002, T1547.005, T1556.006, T1556.009, T1484.002, T1068, T1548.002, T1553.002, T1564.008, T1070.008, T1562, T1685, T1027, T1134, T1003, T1003.003, T1003.006, T1555.005, T1539, T1552.001, T1552.004, T1684.001, T1087, T1087.002, T1087.003, T1087.004, T1069.002, T1069.003, T1018, T1046, T1082, T1016, T1083, T1580, T1538, T1213.002, T1213.003, T1213.005, T1021.001, T1021.004, T1021.007, T1572, T1090, T1578.002, T1530, T1114, T1114.003, T1074, T1041, T1567.002, T1486, T1490, T1657, T1006, T1217
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

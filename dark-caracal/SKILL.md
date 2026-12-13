@@ -7,7 +7,11 @@ metadata:
   when_to_use: "Dark Caracal, G0070, Lebanese GDGS, General Directorate of General Security, Bandook RAT, CrossRAT, Pallas, Poco RAT, Operation Manul, Lebanon espionage, mobile surveillance, Android trojan, multi-platform RAT, Latin America targeting, watering hole, trojanized apps, Facebook WhatsApp phishing, mercenary hacking"
   tags: dark-caracal, g0070, lebanon, gdgs, espionage, surveillance, nation-state, adversary-emulation, mitre-attack, bandook, crossrat, pallas, poco-rat, mobile, android, multi-platform
   mitre_attack: T1189, T1566.001, T1566.003, T1204.002, T1059, T1059.001, T1059.003, T1059.005, T1059.006, T1106, T1547.001, T1547.013, T1543.001, T1543.003, T1548.002, T1134.001, T1055.012, T1027, T1027.002, T1027.003, T1027.013, T1036.005, T1070.004, T1140, T1218.001, T1497.001, T1553.002, T1056.001, T1056.004, T1012, T1016, T1057, T1082, T1083, T1120, T1518.001, T1680, T1005, T1113, T1123, T1125, T1071.001, T1095, T1105, T1573.001, T1041, T1437.001, T1417.002, T1418, T1421, T1426, T1429, T1430, T1406, T1409, T1512, T1636.002, T1636.003, T1636.004, T1646, T1630.002
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

@@ -7,7 +7,11 @@ metadata:
   when_to_use: "volt typhoon, bronze silhouette, vanguard panda, insidious taurus, voltzite, dev-0391, unc3236, G1017, PRC critical infrastructure, living off the land, LOTL, LOLBins, SOHO router botnet, KV botnet, OT pre-positioning, China state-sponsored stealth espionage emulation"
   tags: adversary-emulation, china, prc, nation-state, critical-infrastructure, living-off-the-land, lotl, edge-devices, espionage, ot, stealth, G1017
   mitre_attack: T1590, T1590.004, T1590.006, T1591, T1591.004, T1589, T1589.002, T1592, T1593, T1594, T1596.005, T1583.003, T1584.003, T1584.004, T1584.005, T1584.008, T1587.001, T1587.004, T1588.002, T1588.006, T1190, T1133, T1078, T1078.002, T1059.001, T1059.003, T1059.004, T1047, T1218, T1505.003, T1003.001, T1003.003, T1555, T1555.003, T1552, T1552.004, T1556, T1068, T1070.001, T1070.004, T1070.007, T1027.002, T1036.004, T1036.005, T1036.008, T1112, T1497.001, T1140, T1090, T1090.001, T1090.003, T1071.001, T1573.001, T1573.002, T1095, T1571, T1105, T1570, T1021.001, T1087.001, T1087.002, T1069.001, T1069.002, T1016, T1049, T1018, T1057, T1046, T1518.001, T1654, T1005, T1560.001, T1074.001, T1056.001, T1113
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

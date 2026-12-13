@@ -6,7 +6,11 @@ metadata:
   mitre_attack: T1195.002
   subdomain: supplychain
   upstream_ref: skills/_corpus/payloads/Dependency Confusion/
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 
