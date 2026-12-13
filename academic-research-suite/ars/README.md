@@ -130,15 +130,15 @@ See the complete artifacts from a real pipeline run, including peer review repor
 
 | Artifact | Description |
 |---|---|
-| [Final Paper (EN)](examples/showcase/full_paper_apa7.pdf) | APA 7.0 formatted, LaTeX-compiled |
-| [Final Paper (ZH)](examples/showcase/full_paper_zh_apa7.pdf) | Chinese version, APA 7.0 |
-| [Integrity Report — Pre-Review](examples/showcase/integrity_report_stage2.5.pdf) | Stage 2.5: flagged 15 problem references (8 with bibliographic errors, 6–8 likely fabricated) + 3 statistical errors |
-| [Integrity Report — Final](examples/showcase/integrity_report_stage4.5.pdf) | Stage 4.5: zero regressions confirmed |
-| [Peer Review Round 1](examples/showcase/stage3_review_report.pdf) | Journal-Fit Reviewer + 3 Reviewers + Devil's Advocate |
-| [Re-Review](examples/showcase/stage3prime_rereview_report.pdf) | Verification after revisions |
-| [Peer Review Round 2](examples/showcase/stage3_review_report_r2.pdf) | Follow-up review |
-| [Response to Reviewers](examples/showcase/response_to_reviewers_r2.pdf) | Point-by-point author response |
-| [Post-Publication Audit Report](examples/showcase/post_publication_audit_2026-03-09.pdf) | Full-reference audit run separately with Claude Code + WebSearch: 21 of the 68 final references still had problems after 3 rounds of integrity checks |
+| Final Paper (EN) | APA 7.0 formatted, LaTeX-compiled |
+| Final Paper (ZH) | Chinese version, APA 7.0 |
+| Integrity Report — Pre-Review | Stage 2.5: flagged 15 problem references (8 with bibliographic errors, 6–8 likely fabricated) + 3 statistical errors |
+| Integrity Report — Final | Stage 4.5: zero regressions confirmed |
+| Peer Review Round 1 | Journal-Fit Reviewer + 3 Reviewers + Devil's Advocate |
+| Re-Review | Verification after revisions |
+| Peer Review Round 2 | Follow-up review |
+| Response to Reviewers | Point-by-point author response |
+| Post-Publication Audit Report | Full-reference audit run separately with Claude Code + WebSearch: 21 of the 68 final references still had problems after 3 rounds of integrity checks |
 
 ---
 
