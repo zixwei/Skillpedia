@@ -8,6 +8,7 @@ import { readFileSync } from 'node:fs';
 import { marked } from 'marked';
 import { CATEGORIES_YML_PATH, skillMdPath } from '../../lib/site-paths.mjs';
 import { sanitizeHtml } from '../../lib/sanitize-html.mjs';
+import starMap from '../../lib/star-map.json';
 
 export async function getStaticPaths() {
   const skills = await getCollection('skills');
@@ -41,6 +42,14 @@ const category = resolveCategory({
 const raw = readFileSync(skillMdPath(entry.id), 'utf8');
 const body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
 const bodyHtml = sanitizeHtml(marked.parse(body));
+// Star pilot: only skills with a Discussion in zixwei/skillpedia-stars
+// (star-map.json, slug -> discussion number) get a star button. Counts
+// come from the stars.json pipeline in that repo, fetched client-side;
+// until it is live the number stays hidden.
+const starDiscussion = (starMap as Record<string, number>)[entry.id];
+const starUrl = starDiscussion
+  ? `https://github.com/zixwei/skillpedia-stars/discussions/${starDiscussion}`
+  : null;
 ---
 
 <StarlightPage
@@ -71,6 +80,22 @@ const bodyHtml = sanitizeHtml(marked.parse(body));
         )
       }
     </p>
+    {
+      starUrl && (
+        <p>
+          <a
+            class="star-button"
+            href={starUrl}
+            target="_blank"
+            rel="noopener"
+            data-star-slug={entry.id}
+            title="Star this skill: react with a thumbs-up on GitHub"
+          >
+            &#9733; Star<span class="star-count" hidden></span>
+          </a>
+        </p>
+      )
+    }
     <div set:html={bodyHtml} />
   </div>
   <hr />
@@ -78,3 +103,53 @@ const bodyHtml = sanitizeHtml(marked.parse(body));
     <a href={norm.editUrl}>Improve this skill on GitHub</a>
   </p>
 </StarlightPage>
+
+<style>
+  .star-button {
+    display: inline-block;
+    padding: 0.3em 0.9em;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .star-button:hover {
+    border-color: var(--sl-color-accent);
+  }
+  .star-count {
+    margin-left: 0.5em;
+    font-weight: 400;
+  }
+</style>
+
+<script>
+  // Fill in the star count from the counting pipeline. Any failure
+  // (pipeline not live yet, network, unknown shape) leaves the number
+  // hidden; the button itself always links to the Discussion.
+  const btn = document.querySelector('[data-star-slug]');
+  if (btn) {
+    const slug = btn.getAttribute('data-star-slug');
+    fetch('https://raw.githubusercontent.com/zixwei/skillpedia-stars/main/stars.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (!data || !slug) return;
+        const table = data.stars ?? data.counts ?? data;
+        let count;
+        if (Array.isArray(table)) {
+          const row = table.find((x) => x && (x.slug === slug || x.name === slug));
+          count = row?.count ?? row?.stars;
+        } else if (table && typeof table === 'object') {
+          const v = table[slug];
+          count = typeof v === 'number' ? v : v?.count ?? v?.stars;
+        }
+        if (typeof count === 'number') {
+          const el = btn.querySelector('.star-count');
+          if (el) {
+            el.textContent = String(count);
+            el.hidden = false;
+          }
+        }
+      })
+      .catch(() => {});
+  }
+</script>
