@@ -161,4 +161,4 @@ Uruchom w katalogu rozszerzenia. Testy dotyczą plików, routera, kontraktów r�
 
 [Starter](SKILL.md) · [Bootstrap](BOOTSTRAP.md) · Manifest · Agent Workspace
 
-<p align="center"><b>Jedno polecenie. Cały zespół. Workspace, który pamięta.</b><br><a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="../../LICENSE">MIT</a></p>
+<p align="center"><b>Jedno polecenie. Cały zespół. Workspace, który pamięta.</b><br><a href="https://www.aievolutionpolska.pl/">AI Evolution Polska</a> · <a href="LICENSE.upstream">MIT</a></p>

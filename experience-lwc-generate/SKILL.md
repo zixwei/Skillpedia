@@ -180,23 +180,23 @@ Local Dev commands install just-in-time on first run. They are long-running proc
 - [references/triangle-pattern.md](references/triangle-pattern.md) — parent-child-sibling communication triangle
 
 ### Asset templates
-- `assets/basic-component/basicComponent.js` — wire service, error/loading states, event dispatching
-- `assets/datatable-component/datatableComponent.js` — datatable with inline editing
-- `assets/flow-screen-component/flowScreenComponent.js` — Flow screen with input/output properties
-- `assets/form-component/formComponent.js` — form validation and DML patterns
-- `assets/graphql-component/graphqlComponent.js` — GraphQL wire adapter with cursor-based pagination
-- `assets/jest-test/componentName.test.js.example` — Jest test template (copy and rename, remove `.example` suffix)
-- `assets/message-channel/lmsPublisher.js` — LMS publisher pattern
-- `assets/message-channel/lmsSubscriber.js` — LMS subscriber pattern
-- `assets/modal-component/modalComponent.js` — modal with focus trap and ESC handling
-- `assets/record-picker/recordPicker.js` — record picker with search
-- `assets/state-store/store.js` — reactive state store for cross-component state
-- `assets/typescript-component/typescriptComponent.ts` — TypeScript-enabled component (Spring '26)
-- `assets/workspace-api/workspaceComponent.js` — workspace API for tab and focus management
-- `assets/apex-controller/LwcController.cls` — Apex controller with `@AuraEnabled(cacheable=true)` patterns
+- [assets/basic-component/basicComponent.js](assets/basic-component/basicComponent.js) — wire service, error/loading states, event dispatching
+- [assets/datatable-component/datatableComponent.js](assets/datatable-component/datatableComponent.js) — datatable with inline editing
+- [assets/flow-screen-component/flowScreenComponent.js](assets/flow-screen-component/flowScreenComponent.js) — Flow screen with input/output properties
+- [assets/form-component/formComponent.js](assets/form-component/formComponent.js) — form validation and DML patterns
+- [assets/graphql-component/graphqlComponent.js](assets/graphql-component/graphqlComponent.js) — GraphQL wire adapter with cursor-based pagination
+- [assets/jest-test/componentName.test.js.example](assets/jest-test/componentName.test.js.example) — Jest test template (copy and rename, remove `.example` suffix)
+- [assets/message-channel/lmsPublisher.js](assets/message-channel/lmsPublisher.js) — LMS publisher pattern
+- [assets/message-channel/lmsSubscriber.js](assets/message-channel/lmsSubscriber.js) — LMS subscriber pattern
+- [assets/modal-component/modalComponent.js](assets/modal-component/modalComponent.js) — modal with focus trap and ESC handling
+- [assets/record-picker/recordPicker.js](assets/record-picker/recordPicker.js) — record picker with search
+- [assets/state-store/store.js](assets/state-store/store.js) — reactive state store for cross-component state
+- [assets/typescript-component/typescriptComponent.ts](assets/typescript-component/typescriptComponent.ts) — TypeScript-enabled component (Spring '26)
+- [assets/workspace-api/workspaceComponent.js](assets/workspace-api/workspaceComponent.js) — workspace API for tab and focus management
+- [assets/apex-controller/LwcController.cls](assets/apex-controller/LwcController.cls) — Apex controller with `@AuraEnabled(cacheable=true)` patterns
 
 ### Scripts
-- `scripts/local-dev-preview.sh` — local dev server commands for component, app, and site preview
+- [scripts/local-dev-preview.sh](scripts/local-dev-preview.sh) — local dev server commands for component, app, and site preview
 
 ---
 
