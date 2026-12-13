@@ -34,7 +34,7 @@ Use an actual shader or displacement compositor for pixelwise optics. WebGL/GLSL
 
 Let `pose(t)` describe the current mark's position, scale and rotation. Draw historical states at `t - k * delaySeconds`, not at fixed offsets from the current pose. Use thin outlines and decreasing contrast for history; keep the present filled and strongest. Derive perspective separately when true depth is needed. This is temporal sampling, not a claim of extruded 3D geometry.
 
-Use `type-field.mjs` `outlineEchoes(seconds, poseAt, options)`. It returns oldest-first layers with `time`, `age`, `outline`, `opacity` and the caller's `pose`. `count` is the number of historical layers, `delay` is seconds between samples, `decay` is the opacity multiplier per age and `since` excludes history before a cut. Before since, it returns no layers. At or after since, it adds one solid current layer. The helper does not shape, outline or draw glyphs.
+Use [type-field.mjs](../scripts/type-field.mjs) `outlineEchoes(seconds, poseAt, options)`. It returns oldest-first layers with `time`, `age`, `outline`, `opacity` and the caller's `pose`. `count` is the number of historical layers, `delay` is seconds between samples, `decay` is the opacity multiplier per age and `since` excludes history before a cut. Before since, it returns no layers. At or after since, it adds one solid current layer. The helper does not shape, outline or draw glyphs.
 
 Provide a pure `poseAt` function or an inspected cache. Do not freeze older geometry at a cut or clamp every earlier sample to the same first pose. A static path legitimately produces coincident history; reduce or omit it rather than calling static offsets a time trail.
 

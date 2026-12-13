@@ -54,14 +54,14 @@ Read the individual rule files for specific tasks and constraints:
 ## 📖 经典示例 (Examples)
 
 Refer to these for complete workflows:
-- `examples/my_first_vlog.py` - A complete vlog creation demo with background music and animated text.
-- `examples/simple_clip_demo.py` - Quick-start tutorial for basic cutting and track management.
-- `examples/compound_clip_demo.py` - Professional nested project (Compound Clip) automation.
-- `examples/cloud_video_music_tts_demo.py` - Multi-voice Edge TTS / subtitle alignment workflow.
-- `examples/web_to_video_intro_demo.py` - Web-to-Video intro demo (HTML animation -> timeline clip).
-- `examples/robust_auto_export.py` - Stable export workflow and failure handling.
-- `examples/auto_exposure_align_demo.py` - CV-assisted exposure alignment workflow.
-- `examples/video_transcribe_and_match.py` - AI-driven workflow (Transcribe Video -> Match B-Roll via AI semantics -> Assemble Draft).
+- [examples/my_first_vlog.py](examples/my_first_vlog.py) - A complete vlog creation demo with background music and animated text.
+- [examples/simple_clip_demo.py](examples/simple_clip_demo.py) - Quick-start tutorial for basic cutting and track management.
+- [examples/compound_clip_demo.py](examples/compound_clip_demo.py) - Professional nested project (Compound Clip) automation.
+- [examples/cloud_video_music_tts_demo.py](examples/cloud_video_music_tts_demo.py) - Multi-voice Edge TTS / subtitle alignment workflow.
+- [examples/web_to_video_intro_demo.py](examples/web_to_video_intro_demo.py) - Web-to-Video intro demo (HTML animation -> timeline clip).
+- [examples/robust_auto_export.py](examples/robust_auto_export.py) - Stable export workflow and failure handling.
+- [examples/auto_exposure_align_demo.py](examples/auto_exposure_align_demo.py) - CV-assisted exposure alignment workflow.
+- [examples/video_transcribe_and_match.py](examples/video_transcribe_and_match.py) - AI-driven workflow (Transcribe Video -> Match B-Roll via AI semantics -> Assemble Draft).
 
 ## 🧠 提示词与集成工具 (Prompts & Integrated Tools)
 

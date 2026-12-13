@@ -15,7 +15,7 @@ Match a listed voice ID and language with a downloaded model. The voice list inc
 
 ## Cast a part
 
-Use the [voice catalogue](../assets/voice-catalog.json) and casting helper from the resolved package root. The catalogue lists 32 Mandarin designs (D01–D32), nine Qwen CustomVoice presets (Q01–Q09) and 54 Kokoro presets (K01–K54). A code identifies a casting choice. Check the local installation before promising synthesis.
+Use the [voice catalogue](../assets/voice-catalog.json) and [casting helper](../scripts/voice_cast.py) from the resolved package root. The catalogue lists 32 Mandarin designs (D01–D32), nine Qwen CustomVoice presets (Q01–Q09) and 54 Kokoro presets (K01–K54). A code identifies a casting choice. Check the local installation before promising synthesis.
 
 ```sh
 python3 scripts/voice_cast.py list --lang zh --engine D --gender F

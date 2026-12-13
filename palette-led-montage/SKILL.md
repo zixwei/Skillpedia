@@ -9,11 +9,11 @@ Help the viewer recognize what a set of views has in common. Make color support 
 
 ## Edit a continuous action
 
-For 动作混剪、机甲混剪 or a cinematic action montage, read [cutting on action](references/action-montage.md). Choose views that reveal a new relationship. Preserve direction and show the change of support or receiver response. Compare with a sustained angle across the same accents. Use planActionEdit to align synchronized angles and retime action landmarks for the production plan.
+For 动作混剪、机甲混剪 or a cinematic action montage, read [cutting on action](references/action-montage.md). Choose views that reveal a new relationship. Preserve direction and show the change of support or receiver response. Compare with a sustained angle across the same accents. Use [planActionEdit](scripts/action-edit.mjs) to align synchronized angles and retime action landmarks for the production plan.
 
 ## Animate a mark
 
-For Logo 动画、字标动效 or a single animated identity, read [motion from the shape of a logo](references/logo-motion.md). Start with the finished arrangement and choose a contour, gap or joint that changes meaning in motion. Use traceStroke to bind a moving tool to a drawn path. Review the settled artwork at its smallest size. Skip the multi-shot workflow when a single gesture is enough.
+For Logo 动画、字标动效 or a single animated identity, read [motion from the shape of a logo](references/logo-motion.md). Start with the finished arrangement and choose a contour, gap or joint that changes meaning in motion. Use [traceStroke](scripts/logo-motion.mjs) to bind a moving tool to a drawn path. Review the settled artwork at its smallest size. Skip the multi-shot workflow when a single gesture is enough.
 
 ## Choose meaningful views
 
@@ -30,7 +30,7 @@ For experimental graphic films, read [graphic passages and short transitions](re
 
 For a cinematic sequence that connects different scales through attention, motion and bounded color changes, read [scale relay and bounded color compositing](references/scale-relay-compositing.md). Derive clean and color-treated regions from the same source frame and transform. Keep editorial scale cuts separate from literal object continuity; give the resolved product view its own useful hold.
 
-Use `slice-relay.mjs` when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
+Use [slice-relay.mjs](scripts/slice-relay.mjs) when an existing image needs directional strip stretching. It supplies image sampling, not a required sequence or sound grid. Compose typography, finite instances and continuous surfaces only for the passages that need them.
 
 For 素材驱动、图片拼贴、贴图变形 or asset-rich mixed-media work, read [asset-first choreography](references/assets-first-choreography.md). Curate and inspect the actual media before planning movement; preserve source and instance identities through group/detail handoffs, attach texture coordinates to deforming surfaces, and give local poses, group poses, depth and compositing explicit owners. Generate or acquire appropriate assets when the brief calls for them. Use the image-plane helper for cropped UV geometry and pose composition, then review the rendered material behavior and the complete edit.
 

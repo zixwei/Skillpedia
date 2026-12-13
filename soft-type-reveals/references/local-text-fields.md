@@ -38,7 +38,7 @@ Choose the transition and hold from the copy and event. Do not inherit a referen
 
 ## Use the WebGL helper
 
-`local-text-field.mjs` implements a deterministic screen-image operation without package imports. It provides a moving pixel-coverage front and a compact local displacement field; it does not simulate glass thickness, refractive index or light transport. Use a material renderer when the claim depends on actual optical behavior.
+[local-text-field.mjs](../scripts/local-text-field.mjs) implements a deterministic screen-image operation without package imports. It provides a moving pixel-coverage front and a compact local displacement field; it does not simulate glass thickness, refractive index or light transport. Use a material renderer when the claim depends on actual optical behavior.
 
 ```js
 import { createTextFieldRenderer } from '../scripts/local-text-field.mjs';

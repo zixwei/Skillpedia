@@ -78,7 +78,7 @@ venv/run cpu python skills/chem-nmr-analysis/scripts/kinetics.py \
   --output_dir $K/output/window_baseline
 ```
 
-**3. Validation.** `validate_kinetics.py` builds the reference-free
+**3. Validation.** [validate_kinetics.py](validate_kinetics.py) builds the reference-free
 and least-squares ground truth, then fits x(t) = x∞ + (x₀ − x∞)·e^(−kt) to every
 trajectory:
 

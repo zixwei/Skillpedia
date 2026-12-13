@@ -67,8 +67,8 @@ Performance benchmarks conducted on **NVIDIA GB10** reveal distinct performance 
 >
 > **Best Practice:** For capturing chemical rare events or maximizing throughput, it is more efficient to use larger cells of **~500 atoms**. At this size, the constant overhead is amortized, allowing the MLIP to operate closer to its peak theoretical throughput while providing a larger volume for sampling transitions.
 
-Inference Speed
-Memory Usage
+![Inference Speed](examples/inference_speed_nvidia_gb10.png)
+![Memory Usage](examples/memory_usage_nvidia_gb10.png)
 
 > [!TIP]
 > Use these results to select models for long MD simulations or large-scale screening. For systems >1000 atoms, prioritize models with latency < 0.5 ms/atom if ns-scale MD is required.

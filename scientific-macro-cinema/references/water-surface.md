@@ -6,7 +6,7 @@ Use this method for unbroken ripples and small swells. A single height per horiz
 
 ## Make a short proof
 
-Run from the resolved `scientific-macro-cinema` package root. The launcher needs Bash, a C++17 compiler with OpenMP, single-precision FFTW 3 with headers, FFmpeg with libx264 and ffprobe. The optional synthesized ambience needs Python 3, NumPy and SciPy. Choose an existing output directory and a fresh filename.
+Run from the resolved `scientific-macro-cinema` package root. The [launcher](../scripts/render-water.sh) needs Bash, a C++17 compiler with OpenMP, single-precision FFTW 3 with headers, FFmpeg with libx264 and ffprobe. The optional [synthesized ambience](../scripts/water_ambience.py) needs Python 3, NumPy and SciPy. Choose an existing output directory and a fresh filename.
 
 ```bash
 bash scripts/render-water.sh all /tmp/water-proof.mp4 --proof
@@ -24,7 +24,7 @@ The proof renders one second per view at 640 × 360 with one shutter sample. The
 
 ## Build a different shot
 
-1. **Establish scale and time.** Edit `settings` in the renderer. Use metres with Y up and Z forward. Set the patch width larger than the visible footprint. Set mean depth, dominant wavelength, target RMS slope, short-wave gain, direction in radians and model seconds per display second. Start at a speed of 1 for real time. The studies use 0.33, 0.42 and 0.29 respectively. For reduced motion, lower the slope, fix the lens and keep one angle.
+1. **Establish scale and time.** Edit `settings` in the [renderer](../scripts/water.cpp). Use metres with Y up and Z forward. Set the patch width larger than the visible footprint. Set mean depth, dominant wavelength, target RMS slope, short-wave gain, direction in radians and model seconds per display second. Start at a speed of 1 for real time. The studies use 0.33, 0.42 and 0.29 respectively. For reduced motion, lower the slope, fix the lens and keep one angle.
 2. **Keep the waves continuous.** Seed the directional spectrum once. At model time `1.8 + speed × displaySeconds`, advance each mode with `ω² = (9.81 k + 0.000072 k³) tanh(k depth)`, where `k = 2π / wavelength`. Recover height and a displacement potential by inverse FFT. Derive normals after sharpening the crests. A detail layer with an unrelated clock will slide over the ridges.
 3. **Place the surrounding light.** Keep the sky fixed in world space. Compute the viewing angle at the displaced surface. Use dielectric Fresnel reflection with air and water indices 1 and 1.333. A flat face viewed straight down reflects about 2% at the interface. At a grazing angle reflection dominates. Inspect this change before grading.
 4. **Trace both paths in shallow water.** Refract incoming sunlight through each cell and deposit its transmitted flux on the bed. Follow the refracted camera ray to that bed, sampling the same light map. Attenuate each color channel with distance through the water. A stationary patch on the bed should appear to bend as waves pass. Keep its coordinates fixed.

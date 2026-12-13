@@ -128,7 +128,7 @@ Apply the director's showcase defaults: no persistent technique labels, shot cou
 
 ## Use the image-plane helper
 
-Use `asset-plane.mjs` for a renderer-independent cropped mesh, its separate object/group poses and camera projection. The helper returns data; the project renderer owns image loading, alpha, material sampling, triangle drawing, clipping and the edit.
+Use [asset-plane.mjs](../scripts/asset-plane.mjs) for a renderer-independent cropped mesh, its separate object/group poses and camera projection. The helper returns data; the project renderer owns image loading, alpha, material sampling, triangle drawing, clipping and the edit.
 
 ```js
 import {assetPlane, poseAssetPlane, projectAssetPlane} from '../scripts/asset-plane.mjs';

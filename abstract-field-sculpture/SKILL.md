@@ -50,13 +50,13 @@ Choose the actual subject, placement, palette, light source and ending for the b
 
 For a surface mosaic, read [cell lighting](references/cell-light.md). Give the surface and its shadow receiver the same light. Keep each pigment tied to a persistent site and change the area it covers as the light moves. Trace a mark into darkness and back. Check the silhouette with a single pigment before adding color variation.
 
-The cell helper builds periodic Voronoi polygons, scales marks by illuminated area and computes fractional shadows for one convex caster on a plane. Supply the surface map and camera. Use scene visibility for openings, multiple casters or a curved receiver.
+The [cell helper](scripts/cell-light.mjs) builds periodic Voronoi polygons, scales marks by illuminated area and computes fractional shadows for one convex caster on a plane. Supply the surface map and camera. Use scene visibility for openings, multiple casters or a curved receiver.
 
 ## Couple input to a material response
 
 For a visible gesture or continuous control, use [gesture response](references/gesture-response.md). Map the input into the material's coordinates, preserve each input identity, and keep its emitted history after release. Drive control values and the dependent geometry from the same time. A deliberate reading hold should expose the resulting state.
 
-The gesture helper supplies affine coordinate inversion, continuous control interpolation and a deterministic illustrative deposit field. It does not solve fluid dynamics or optical transport. The [neutral interaction study](assets/templates/gesture-response.svg) shows input, retained history and local surface response. Compose with the UI demonstration skill when the control itself needs explanation; keep one camera owner.
+The [gesture helper](scripts/gesture-response.mjs) supplies affine coordinate inversion, continuous control interpolation and a deterministic illustrative deposit field. It does not solve fluid dynamics or optical transport. The [neutral interaction study](assets/templates/gesture-response.svg) shows input, retained history and local surface response. Compose with the UI demonstration skill when the control itself needs explanation; keep one camera owner.
 
 ## Compose and hand off
 

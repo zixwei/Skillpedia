@@ -58,10 +58,10 @@ in the React reference folder.
 
 | Script | Purpose |
 |--------|---------|
-| `check-org-api-version.sh` | Precondition 4 — org supports API v68.0+ |
-| `detect-bundle-type.sh` | Precondition 5 — classify B2E / B2C / internal |
-| `check-manifest-registered.sh --framework react` | Step 3 — every `t("Key")` is registered in the manifest (`--framework react` selects the `.tsx/.jsx` + `t()` grammar) |
-| `check-i18n-wired.sh` | Step 4 — `initI18n()` defined, called at boot, manifest passed into `backendOptions` |
+| [`check-org-api-version.sh`](../../scripts/check-org-api-version.sh) | Precondition 4 — org supports API v68.0+ |
+| [`detect-bundle-type.sh`](../../scripts/detect-bundle-type.sh) | Precondition 5 — classify B2E / B2C / internal |
+| [`check-manifest-registered.sh --framework react`](../../scripts/check-manifest-registered.sh) | Step 3 — every `t("Key")` is registered in the manifest (`--framework react` selects the `.tsx/.jsx` + `t()` grammar) |
+| [`check-i18n-wired.sh`](./check-i18n-wired.sh) | Step 4 — `initI18n()` defined, called at boot, manifest passed into `backendOptions` |
 
 ## Depth docs
 

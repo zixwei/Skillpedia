@@ -22,7 +22,7 @@ python3 scripts/strudel_render.py assets/receiver.strudel work/foley.wav --secon
 python3 scripts/strudel_render.py assets/ensemble.strudel work/music.wav --seconds 48
 ```
 
-The renderer executes JavaScript in a fresh Chromium context. Run trusted scores and a trusted bundle. Use built-in synthesizers, one constant `setcps` and a final pattern expression. The browser uses a local page and blocks external sample requests. Keep private dialogue in the local mix. Leave room for effect tails within the requested duration. Short renders cut the tail, long renders can repeat the pattern. Noise and reverb can vary between renders.
+The [renderer](../scripts/strudel_render.py) executes JavaScript in a fresh Chromium context. Run trusted scores and a trusted bundle. Use built-in synthesizers, one constant `setcps` and a final pattern expression. The browser uses a local page and blocks external sample requests. Keep private dialogue in the local mix. Leave room for effect tails within the requested duration. Short renders cut the tail, long renders can repeat the pattern. Noise and reverb can vary between renders.
 
 Each export pairs a 48 kHz stereo WAV with a JSON list of scheduled events. Each entry records `time` and `duration` in seconds and the original Strudel `value` controls. An envelope, a delay repeat or a reverb tail can extend past the event. Inspect the decoded audio before using an onset for lip movement. To keep a separate cue sheet, set `--events work/cues.json`.
 
