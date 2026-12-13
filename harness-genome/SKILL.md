@@ -12,7 +12,7 @@ surface area, test confidence (0-1), and publish readiness (0-1).
 
 ## Algorithm
 
-Implementation: [`scripts/genome.mjs`](../../scripts/genome.mjs).
+Implementation: `scripts/genome.mjs`.
 
 1. Shell out to `npx metaharness genome <path> --json` (60s hard timeout).
 2. Parse the shape: `{ repo_type, agent_topology[], risk_score,
