@@ -28,7 +28,7 @@ To determine the surface energy ($\gamma$) of different crystallographic planes 
 1.  **Select Level of Theory**: Choose the target accuracy level for surface energy calculations.
     - **Recommended**: r2SCAN-level foundation potentials for high accuracy in inorganic systems.
     - **Examples**: `CHGNet-PES-MatPES-r2SCAN-1M-2026.9` (MatGL), `TensorNet-MatPES-r2SCAN-v2025.1-PES` (MatGL), or `MACE-MH-1` with `matpes_r2scan` head.
-    - See [ml-foundation-potentials](../../skills/ml-foundation-potentials/SKILL.md) for detailed guidance.
+    - See [ml-foundation-potentials](../ml-foundation-potentials/SKILL.md) for detailed guidance.
 
 2.  **Relax Bulk Reference**: Perform a high-accuracy relaxation of the bulk material to serve as the reference energy.
     ```bash
