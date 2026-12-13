@@ -47,4 +47,4 @@ Review = analysis with steps 1–17, internal judgment and report in `08`. Fix /
 
 ## License
 
-Complete terms in [LICENSE.txt](LICENSE.txt).
+Complete terms in [LICENSE.txt](LICENSE).
