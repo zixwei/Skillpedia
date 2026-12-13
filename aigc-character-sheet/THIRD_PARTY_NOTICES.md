@@ -7,7 +7,7 @@ AIGC Character Sheet（Persona Blueprint 工作流）以根目录 [LICENSE](LICE
 - 项目：[南鸢·人像角色设定师](https://github.com/nuyoah-ai-works/nuyoah-portrait-character-designer)
 - 版本：v0.2.1；本次阅读的仓库提交：[99b9a2c90e5b09507c6a61b5c27b9e2740ddb63d](https://github.com/nuyoah-ai-works/nuyoah-portrait-character-designer/tree/99b9a2c90e5b09507c6a61b5c27b9e2740ddb63d)
 - Copyright (c) 2026 南鸢 nuyoah。
-- 第三方代码/文档原 MIT 许可完整保留于 [licenses/nuyoah-MIT.txt](licenses/nuyoah-MIT.txt)。版权说明仅用于来源归属，绝不作为图片中的署名要求。
+- 第三方代码/文档原 MIT 许可完整保留于 licenses/nuyoah-MIT.txt。版权说明仅用于来源归属，绝不作为图片中的署名要求。
 
 ## 融合范围
 
