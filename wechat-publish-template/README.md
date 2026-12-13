@@ -14,7 +14,7 @@
 
 ## 安装
 
-这个 skill 是 [**minli-skill**](../../) 合集的一部分，跟着合集一起装：
+这个 skill 是 [**minli-skill**](https://github.com/limin112/minli-skill) 合集的一部分，跟着合集一起装：
 
 ```bash
 cd ~
