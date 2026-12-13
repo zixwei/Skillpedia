@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "artifact": {
+    "path": "dist/shared-edge-study/film.mp4",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "reviewer": "Illustrative record; replace with the actual reviewer",
+  "intent": "A connected surface gains depth while its common edge stays recognizable.",
+  "calibration": "This data-shape example has no user preference evidence. Record accessible accepted or rejected examples here.",
+  "comparison": "Illustrative finding: the oblique view exposes the shared edge more clearly than the frontal view.",
+  "subtraction": "Illustrative finding: removing the repeated fold and explanatory label preserves the connection; reframing the remaining action fills the freed space. Replace with a real paired-cut comparison.",
+  "reviews": {
+    "visual": {
+      "status": "complete",
+      "method": "encoded-frames",
+      "evidence": "Illustrative frame findings only; replace before using this record."
+    },
+    "playback": {
+      "status": "pending",
+      "reason": "No complete normal-speed viewing is recorded in this example."
+    },
+    "audio": {
+      "status": "pending",
+      "reason": "No listening review is recorded in this example."
+    }
+  },
+  "shots": [
+    {
+      "id": "fold",
+      "decision": "keep",
+      "reviewed": true,
+      "reason": "Meaning: the connected surface gains depth. Picture: an oblique view exposes the fixed hinge. Type: no wording is needed for this visible relationship.",
+      "samples": [
+        {
+          "at": 1.5,
+          "file": "dist/shared-edge-study/frame-000045.png",
+          "observation": "Illustrative finding: the raised face and fixed hinge are distinct at the intended small viewing size; the action carries the meaning without labels. Replace this with actual rendered observations."
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "discarded": [
+    {
+      "id": "repeat-fold",
+      "reason": "The repeat supplies no additional view or meaningful pause.",
+      "evidence": "Illustrative paired-cut comparison: the action remains clear after removal."
+    }
+  ]
+}

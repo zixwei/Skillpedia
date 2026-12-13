@@ -1,0 +1,12 @@
+{
+  "duration": 4,
+  "sampleRate": 48000,
+  "tempoBpm": 92,
+  "peakDb": -3,
+  "events": [{"id": "settle", "at": 2.2}],
+  "cues": [
+    {"id": "opening", "stem": "music", "voice": "triangle", "at": 0, "duration": 3.8, "notes": [50, 57, 64], "gainDb": -22, "attack": 0.45, "release": 1.4},
+    {"id": "slide", "stem": "sfx", "voice": "brush", "beat": 2, "duration": 0.89, "gainDb": -22, "cutoffHz": 950, "attack": 0.48, "release": 0.09, "pan": -0.15},
+    {"id": "weight", "stem": "sfx", "voice": "thud", "event": "settle", "duration": 0.24, "gainDb": -17, "pan": 0.2}
+  ]
+}
