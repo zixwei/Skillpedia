@@ -65,7 +65,7 @@ structures, metadata = sampler.sample()
 
 ### High-Temperature Sampling of LiMnO2 (MatGL-CHGNet)
 Sampling 10 representative configurations from a 10 ps MD trajectory of LiMnO2 at 2000K.
-- **Script**: [sample_limno2_matgl.py](examples/LiMnO2/sample_limno2_matgl.py)
+- **Script**: sample_limno2_matgl.py
 - **Results saved in**: `LiMnO2_matgl_results/`
 
 ## Constraints

@@ -1,6 +1,6 @@
 # Inventory, sharding and coverage
 
-Used by sec-audit Step 0.5, Step 1, Step 3 and Step 3b. Every audit records file and entry-point coverage; an audit whose scope is larger than one review can read is split into shards, each reviewed by its own set of perspective sub-agents against one shared threat model. The script is [coverage.py](../../sec-core/scripts/coverage.py) (run it with `python3 <path of that file> ...`).
+Used by sec-audit Step 0.5, Step 1, Step 3 and Step 3b. Every audit records file and entry-point coverage; an audit whose scope is larger than one review can read is split into shards, each reviewed by its own set of perspective sub-agents against one shared threat model. The script is coverage.py (run it with `python3 <path of that file> ...`).
 
 ## Limits
 | Setting | Default | Flag |

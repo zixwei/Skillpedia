@@ -97,5 +97,5 @@ MARGINS: probe bank · prompts for returning to topic ·
   thematizing, designing, interviewing, transcribing, analyzing, verifying,
   reporting.
 - Pairing: repo file
-  [research_paper_writing/03_BOOKS/](../../research_paper_writing/03_BOOKS/)
+  research_paper_writing/03_BOOKS/
   09_kvale_brinkmann_interviews.md (added this release).

@@ -41,4 +41,4 @@ The RDF plot (`rdf_plot.png`) confirms the amorphous nature:
 -   **First Peak (Li-Cl)**: Sharp peak at bond distance (~2.4 Å), preserving local order.
 -   **Long-Range**: Absence of sharp peaks beyond the second neighbor shell, indicating loss of long-range lattice order.
 
-![RDF Analysis](rdf_plot.png)
+RDF Analysis

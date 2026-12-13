@@ -47,7 +47,7 @@ big eyes, one colour per part.
 
 Work in a run folder from `edit-video` (`scripts/new-edit.mjs`). Each reel is a
 folder `work/<reel>/` with its `spec.py` and `voice/`. Start from
-[the worked example](example/spec.py).
+the worked example.
 
 1. **Script.** One idea, 10–40 s, short lines. Mark the word to stress with
    `*stars*`; the character nods on it.
@@ -57,7 +57,7 @@ folder `work/<reel>/` with its `spec.py` and `voice/`. Start from
 3. **Spec.** `build(T)` returns the shots (`full`, `close`, `side`) and when they
    cut, the acts (`wave`, `point`, `hop`, `happy`) and when they start and end, the
    card, and one sound cue per visible event. The contract is in the docstring of
-   [`scripts/build.py`](scripts/build.py).
+   `scripts/build.py`.
 4. **Build:** `python3 <skill>/scripts/build.py work/<reel>`. It copies the stage,
    the character and three.js into the reel and writes `index.html` and `cues.json`.
 5. **Look before rendering.** `hyperframes snapshot work/<reel> --describe false --at …`

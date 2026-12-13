@@ -17,7 +17,7 @@ description: Sand.ai MAGI-2 多模态参考视频编译引擎。承接《导演�
 1. **确认缺失参数**（已有直接复用，不在主流程主动提局部编辑）：
    - `aspect_ratio`（如 `16:9` / `9:16`）、`media_style`（如真人写实、国漫 3D）、`prompt_language`（`"zh"` 默认 / `"en"`）、`resolution`（默认 `"1080p"`）、`include_blocking`（默认 `false`）、`use_voice_audio`（默认 `true`；实际未传参考音频时务必设为 `false`）。
 2. **编写结构稿**：
-   - 中文范例：[schema-example.json](references/schema-example.json)；英文范例：[schema-example-en.json](references/schema-example-en.json)。
+   - 中文范例：schema-example.json；英文范例：schema-example-en.json。
    - ≤12 组写单文件 `plan.json`；>12 组写 `plan.base.json` + `groups/01.json..N.json`（自然数字顺序合并，无锁并发；请勿在同一目录同时遗留 `plan.json` 与 `plan.base.json`）。
    - 快速抽原稿台词草稿：`python <插件根目录>/skills/magi2-m2v-director/scripts/build.py --extract-dialogue <剧本路径>`
 3. **一键校验并渲染**：
@@ -63,6 +63,6 @@ description: Sand.ai MAGI-2 多模态参考视频编译引擎。承接《导演�
 
 ## 按需分支：局部视频二次编辑（仅用户主动要求修改已有视频时触发）
 
-1. 参照 [edit-example.json](references/edit-example.json) 编写仅含 `edits` 数组的 `plan.json`（无需伪造 `groups`/`assets`/`voices`）。
+1. 参照 edit-example.json 编写仅含 `edits` 数组的 `plan.json`（无需伪造 `groups`/`assets`/`voices`）。
 2. 每条编辑必填 `source_video`（自动绑定 `@视频1`）、`duration`（4–30 整数秒）、`preserve[]`（严格保持项）、`modify[]`（定向修改项）；可选 `aspect_ratio`、`ref_videos[]`、`ref_images[]`（支持资产名或内联 `{name, usage}`）、`ref_audios[]`（纯字符串数组，自动加防复读锁）、`timeline_edits[]` (`start, end, instruction`)、`audio_edit`、`forbid[]`。
 3. 运行同一条 `build.py` 命令输出 **`视频局部修改提示词.md`**。注意：编辑分支上传顺序固定为 **源视频 → 辅助视频 → 图片 → 音频**（以清单卡为准）。

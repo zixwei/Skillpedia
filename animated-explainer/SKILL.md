@@ -40,7 +40,7 @@ These are defaults. A creator's brand, palette and reference win; keep the metho
 
 Work in a run folder from `edit-video` (`scripts/new-edit.mjs`). Each reel is a
 folder `work/<reel>/` that holds its `spec.py`, its `voice/` and the built
-HyperFrames project. Start by copying [the worked example](example/spec.py).
+HyperFrames project. Start by copying the worked example.
 
 1. **Script.** One idea, 15–40 s. A line that starts with `[Agent] ` (or the
    spec's `GUEST` name) is the second voice. Check every name, number and feature
@@ -56,7 +56,7 @@ HyperFrames project. Start by copying [the worked example](example/spec.py).
    using the helpers in `assets/explainer.js` (`pop`, `rise`, `fade`, `nudge`,
    `count`, `type`, `draw`, `push`), the cursor path, the character's poses, and
    one sound cue per visible event. The full contract is in the docstring of
-   [`scripts/build.py`](scripts/build.py).
+   `scripts/build.py`.
 4. **Build:** `python3 <skill>/scripts/build.py work/<reel>`. It writes
    `index.html`, `cues.json` and `assets/`, and stops if the script and the voice
    disagree on a line's words.
