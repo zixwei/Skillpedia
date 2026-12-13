@@ -59,7 +59,7 @@ the mapping and storage format in the generated app's own instructions.
   Explain what judgment is requested and its consequences; support appropriate comments,
   answers, explicit deferral, change requests or scoped approval. Distinguish these actions
   visibly. Offer a manageable review batch and direct links to the selected item and evidence.
-  Apply the shared [user interaction contract](../start/template/README.md#working-with-the-user)
+  Apply the shared [user interaction contract](../relai-ai-start/template/README.md#working-with-the-user)
   for approval scope, changed material and acknowledgment of outcomes.
 - **Resume:** persist feedback and review status, active filters, selected trace and step.
   Make save success and failure visible; do not indicate a review is saved before it is durable.
@@ -69,7 +69,7 @@ the mapping and storage format in the generated app's own instructions.
 Keep reviews in an inspectable, user-owned format that survives app restart and can be backed
 up or exported. Browser-local storage alone needs an explicit export/import path and a clear
 explanation of its lifetime. Reuse the project's feedback format when suitable. For existing
-RELAI-managed feedback, preserve the [feedback contract](../start/template/docs/files.md#feedbackmd)
+RELAI-managed feedback, preserve the feedback contract
 and unrelated items; app navigation state can live separately. Do not initialize RELAI state
 just to store reviews.
 Use existing authoritative records for decisions and feedback; navigation state may remain

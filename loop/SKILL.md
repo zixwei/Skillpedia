@@ -27,7 +27,7 @@ with artifact updates that add no durable value.
 - An **iteration** is a learning cycle started by a credible learning opportunity: new inputs, an
   unresolved question, or a useful experiment using existing evidence. It need not include trace
   intake, new tests or code changes.
-- An **experiment round** happens inside an iteration ([improve: improve-loop](../improve/references/improve-loop.md)). It can produce learning without a patch. Accepted candidates
+- An **experiment round** happens inside an iteration ([improve: improve-loop](../relai-ai-improve/references/improve-loop.md)). It can produce learning without a patch. Accepted candidates
   become the incumbent; other exploration remains isolated.
 
 A round cap counts experiment rounds, including diagnosis; report candidate attempts separately.
@@ -130,7 +130,7 @@ verification, and measurement changes go through the locked kernel.
    incumbent runs or measure what is missing (eval: measure). On
    benchmarks, use exact development selections (`benchmark.py batch --case-ids ...`) plus any
    agreed held-out sample; never the final split.
-5. **Experiment** as [improve: improve-loop](../improve/references/improve-loop.md) describes; alternatives
+5. **Experiment** as [improve: improve-loop](../relai-ai-improve/references/improve-loop.md) describes; alternatives
    follow its candidate-selection reference.
 6. **Verify the delivered candidate** with comparable before/after evidence and a fresh review of
    the actual delivered diff.
@@ -152,5 +152,5 @@ verification, and measurement changes go through the locked kernel.
 Stop when the agreed objective or limits are reached, the user asks, blocking judgment is needed,
 or no worthwhile authorized experiment remains. Outside watch mode, do not start a new iteration
 on unchanged inputs merely to evade a round cap. Stalls, extensions and recovery after
-interruption follow [improve: improve-loop](../improve/references/improve-loop.md); `state.json` is an
+interruption follow [improve: improve-loop](../relai-ai-improve/references/improve-loop.md); `state.json` is an
 orchestration summary, never evidence that a candidate ran or was accepted.

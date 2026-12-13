@@ -32,7 +32,7 @@ available resources can cover its investigation and final verification. Check co
 boundaries that could rule it out early. If the next change would leave inadequate verification,
 consider checking the incumbent, a cheaper diagnostic or stopping with an explicitly limited
 result. Follow the [improve skill](../SKILL.md#establish-the-improvement-agreement) for allocation
-authority and the [shared resource policy](../../start/template/README.md#resources-and-expectations)
+authority and the [shared resource policy](../../relai-ai-start/template/README.md#resources-and-expectations)
 for questions, preserving the agreement's delivery or exploration expectation;
 no fixed reserve percentage or candidate count applies.
 
@@ -121,7 +121,7 @@ Pilot useful batch sizes on representative material when that could improve anal
 
 ## Establish comparable evidence
 
-Reuse baselines and choose measurement effort as [eval: measure](../../eval/references/measure.md)
+Reuse baselines and choose measurement effort as [eval: measure](../../relai-ai-eval/references/measure.md)
 describes, recording sampling choices and reuse. Rejected candidate scores are diagnostics, not
 incumbent measurements. Justify any acceptance against the objective and guardrails yourself;
 the summarizer only describes observations.
