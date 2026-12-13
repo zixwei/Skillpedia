@@ -1,0 +1,38 @@
+classDiagram
+class PaymentMethod {
+    <<interface>>
+    +authorize(amount: Money) AuthResult
+    +capture(ref: String) void
+}
+class PaymentService {
+    +charge(order: Order) Receipt
+}
+class Card {
+    -number: String
+    -expiry: Date
+    -cvv: String
+}
+class BankTransfer {
+    -iban: String
+    -accountHolder: String
+}
+class Order {
+    -id: String
+    -placedAt: Date
+    -total: Money
+}
+class OrderLine {
+    -sku: String
+    -qty: Int
+    -price: Money
+}
+class Customer {
+    -id: String
+    -name: String
+    -email: String
+}
+Card ..|> PaymentMethod
+BankTransfer ..|> PaymentMethod
+PaymentService ..> PaymentMethod : 依赖
+Order "1" *-- "1..*" OrderLine
+Order "0..*" --> "1" Customer
