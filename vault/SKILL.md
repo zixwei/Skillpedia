@@ -28,7 +28,7 @@ allowed-tools:
 
 You manage the research vault: the clean, visible, templated folder where a research project lives, and the knowledge layer inside it. The vault is **two things**: an organized project folder (`research/<project>/`, numbered by lifecycle stage) and a knowledge store (`knowledge/`). You scaffold it, keep it tidy, serve knowledge on request, and audit for drift.
 
-Read [`docs/research-vault.md`](../../docs/research-vault.md) — the canonical spec (the folder template, the stage→folder map, the facts schema, the read/update protocol, the audit checks, the PII hard rule, portability). This skill implements that spec.
+Read `docs/research-vault.md` — the canonical spec (the folder template, the stage→folder map, the facts schema, the read/update protocol, the audit checks, the PII hard rule, portability). This skill implements that spec.
 
 ## Hard rules
 
@@ -157,7 +157,7 @@ Refresh the root `README.md` after any change.
 
 ## Handoffs
 
-Part of the research-co-pilot skill network and the home for it. See [`docs/research-vault.md`](../../docs/research-vault.md) (the vault spec) and [`docs/skill-network.md`](../../docs/skill-network.md) (the network).
+Part of the research-co-pilot skill network and the home for it. See `docs/research-vault.md` (the vault spec) and `docs/skill-network.md` (the network).
 
 **Lifecycle position:** Infrastructure / cross-cutting — the project's home and librarian, not a lifecycle stage.
 

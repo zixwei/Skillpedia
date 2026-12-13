@@ -24,7 +24,7 @@ Path: `Education/1503 Science Fair/` · 14 files, 1 subfolder · dates 1501–15
 - `1503 Fair Photos/` (folded in) — 8 JPGs, e.g. `1503_Fair_01.jpg` … `1503_Fair_08.jpg`; one shows
   the ribbon
 
-Parent: [`../_README.md`](../_README.md)
+Parent: `../_README.md`
 
 ---
 *Generated from the live tree as of [260617] — decays when files here are added, removed, or

@@ -16,7 +16,7 @@
 - BibTeX / RIS files when requested.
 - For document-wide work: a consistency-check report listing in-text-vs-reference-list mismatches that were fixed and any entries that couldn't be verified.
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md).
+**Introduced in:** v0.1.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -38,11 +38,11 @@ It is opinionated about not inventing missing fields. If a piece is missing (e.g
 4. Edge cases handled: 2 preprints (`[Preprint]` notation added), 1 dataset (`[Data set]` notation), 1 social-media post (with username, post date, truncated text), 1 personal communication (moved from reference list to in-text only per APA 7).
 5. 1 DOI couldn't be verified → listed at the bottom as "could not verify — please confirm: <fields>".
 
-See [`examples/citation-formatter/`](../../examples/citation-formatter/) for a worked sample.
+See `examples/citation-formatter/` for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`manuscript-drafter`** — manuscript-drafter produces drafts with `[CITATION NEEDED]` markers; citation-formatter cleans the bibliography after you fill them in.
 - **`literature-review`** — lit-review's source list becomes the starter bibliography for citation-formatter.

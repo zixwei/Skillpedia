@@ -17,7 +17,7 @@
 
 - `response_to_reviewers_<round>/` directory with: `cover_letter.md` (under 1 page) / `response.md` (point-by-point, all reviewers, each comment verbatim-quoted + response + revision pointer) / `revised_manuscript.md` (or `.docx`) / optional `revised_manuscript_tracked.md` for journals requiring tracked-changes / `change_log.md` (section-by-section list of all changes).
 
-**Introduced in:** [v0.10.0-rc.1](../../CHANGELOG.md#0100-rc1--2026-05-12) — this is one of the new skills shipping with the maturity release.
+**Introduced in:** v0.10.0-rc.1 — this is one of the new skills shipping with the maturity release.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -41,11 +41,11 @@ It is most valuable when comments come in conflict — Reviewer 1 wants more met
 
 Self-audit: every comment got a response (count matches input), every claimed revision actually appears in the revised manuscript (cross-referenced), tone polite throughout, voice consistent with the existing manuscript.
 
-See [`examples/reviewer-response/`](../../examples/reviewer-response/) for a worked sample.
+See `examples/reviewer-response/` for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`peer-review`** — When you've gotten pre-submission feedback from a colleague via peer-review, the output of that review is a clean input here. The categorization in Phase 2 maps directly.
 - **`manuscript-drafter`** — For any revision longer than one paragraph, this skill delegates to manuscript-drafter so the new prose extracts and preserves the existing manuscript's voice profile + register rules.

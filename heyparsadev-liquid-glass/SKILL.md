@@ -149,7 +149,7 @@ Details are in [references/09-whats-new-ios27.md](references/09-whats-new-ios27.
 | [examples/09-HealthTodayScreen.swift](examples/09-HealthTodayScreen.swift) | App shell | `TabView` + search tab + accessory (`.expanded`/`.inline`), floating action menu, material cards, iOS 27 nav bar minimization (gated) | 26 |
 | [examples/10-StoreScreen.swift](examples/10-StoreScreen.swift) | Store shell | iOS 27: prominent tab, `toolbarMinimizationBehavior`, `.topBarPinnedTrailing`, `visibilityPriority`, `toolbarOverflowMenu`, cross-fade sheet | 27 |
 
-Every example marks which views are content layer and which are functional layer. They're written for the [Gallery](../../Gallery) host app, which needs Xcode 27 (`cd Gallery && xcodegen generate`), and they pass `scripts/check_glass.py --target 26.0` with no errors or warnings. Examples 07, 09 and 10 use iOS 27 APIs, so code copied from them needs Xcode 27; 07 and 09 gate those APIs with `#available` and still run on iOS 26.
+Every example marks which views are content layer and which are functional layer. They're written for the Gallery host app, which needs Xcode 27 (`cd Gallery && xcodegen generate`), and they pass `scripts/check_glass.py --target 26.0` with no errors or warnings. Examples 07, 09 and 10 use iOS 27 APIs, so code copied from them needs Xcode 27; 07 and 09 gate those APIs with `#available` and still run on iOS 26.
 
 ### Scripts
 

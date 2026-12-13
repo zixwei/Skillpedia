@@ -15,7 +15,7 @@
 
 - `brainstorm_<topic>.md` with: landscape summary / long list (15-25 candidates) / scored top candidates (interesting × answerable × novel × feasible) / sharpened top 3 with full study sketches (research question, why it matters, what's known, gap, possible design, predicted finding + the contrary, risks, adjacent follow-on ideas).
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md).
+**Introduced in:** v0.1.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -31,11 +31,11 @@ It's not a substitute for sustained reading in your field — but it surfaces va
 
 **Output:** `brainstorm_misinfo_trust.md` with 19 candidate questions across descriptive, causal, predictive, evaluative, mechanistic, comparative, critical, constructive, and methodological framings — including cross-field grafts (behavioral economics → news trust; network analysis → information cascades), contrarian moves (what if the dominant correction-effectiveness finding is wrong under condition X), and question-behind-the-question reframings. Scored on interesting × answerable × novel × feasible. Top 3 sharpened into full study sketches with predicted findings, devil's-advocate paragraphs naming why each might already exist or might be undoable, and follow-on study chains.
 
-See [`examples/research-brainstorm/`](../../examples/research-brainstorm/) for a worked sample.
+See `examples/research-brainstorm/` for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`literature-review`** — Run brainstorm first to identify candidate questions; run literature-review on the top 1-2 to verify novelty before committing.
 - **`methodology-advisor`** — Once a question is chosen, methodology-advisor designs the study.

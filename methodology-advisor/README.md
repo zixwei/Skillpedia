@@ -18,7 +18,7 @@
 - `methodology_<study>.md` with sections: Research Question / Paradigm / Design / Setting & Participants / Data Collection / Analysis Plan / **Creative AI / ML / Big Data Extensions (mandatory)** / Ethics / Threats to Validity / Researcher Positionality / Pre-registration / Limitations.
 - The Creative AI / ML / Big Data section is the distinguishing feature: at least 5 candidate extensions across 5 buckets (new data sources, predictive ML, NLP / CV / multimodal, causal ML, generative & simulation) + one ambitious "stretch" idea, each assessed for fit, data needs, skills, validation plan, ethical concerns, and reasons to reject.
 
-**Introduced in:** [v0.1.0](../../CHANGELOG.md). The mandatory creative-methods section was added in [v0.3.0](../../CHANGELOG.md#030--2026-05-10).
+**Introduced in:** v0.1.0. The mandatory creative-methods section was added in v0.3.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -40,11 +40,11 @@ It is not a substitute for a methodologist colleague — but it surfaces the opt
 4. Threats to validity (selection, attrition, regression to mean) named explicitly with mitigations.
 5. **Creative AI / ML / Big Data Extensions table** with 5+ candidates: causal forests for heterogeneous treatment effects, NLP-based feedback-content classification (BERTopic), survival analysis as alternative outcome operationalization, agent-based simulation as theory test, and a "stretch": pre-register the question as a Many-Labs-style replication challenge across platforms.
 
-See [`examples/methodology-advisor/`](../../examples/methodology-advisor/) for a worked sample.
+See `examples/methodology-advisor/` for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`literature-review`** — Use literature-review's "Gaps and open questions" section as input here. Methodology-advisor designs the study that closes one of those gaps.
 - **`ethics-committee`** — Hand the methodology output to the ethics-committee skill for a pre-IRB audit before submitting.
