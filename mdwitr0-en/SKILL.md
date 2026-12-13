@@ -12,7 +12,7 @@ Applies in any repository or multi-repo workspace where `kb.yaml` exists in the 
 ## CLI Prerequisite
 
 If `kb` is not in `PATH` yet (`command -v kb`), install the static binary first:
-- macOS / Linux (curl): `curl -fsSL https://raw.githubusercontent.com/mdwitr0/kb/main/install.sh | bash -s -- --yes`
+# Manual install only: download the installer from https://raw.githubusercontent.com/mdwitr0/kb/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 - Homebrew: `brew install mdwitr0/tap/kb`
 - Go: `go install github.com/mdwitr0/kb/cmd/kb@latest`
 

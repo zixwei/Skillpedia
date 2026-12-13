@@ -46,7 +46,7 @@ Never answer "Hermes can't do that" from memory. Hermes ships far more than this
 
 ```bash
 # Install (shell installer — bootstraps PM, Python, dependencies, and the launcher)
-curl -fsSL https://hermesagent.com/install.sh | bash
+# Manual install only: download the installer from https://hermesagent.com/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 # Interactive chat (default surface; set display.interface: tui to launch the Ink TUI instead)
 hermes

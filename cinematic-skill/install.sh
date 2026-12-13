@@ -2,7 +2,7 @@
 # Install Cinematic Skill for every coding agent on this machine, without Node.
 # (With Node 22.20+, `npx skills add Moh4696/cinematic-skill` does the same.)
 #
-#   curl -fsSL https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh | bash
+# Manual install only: download the installer from https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 #
 # Run from the internet, it clones the repo to ~/.cinematic-skill (or updates it) and links the
 # skills from there, so `bash ~/.cinematic-skill/install.sh` again (or a git pull) updates them.

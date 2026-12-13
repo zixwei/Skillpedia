@@ -19,13 +19,13 @@ A reusable **Agent Skill** that helps AI design and coding agents create, review
 **macOS / Linux**
 
 ``` bash
-curl -fsSL https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.sh | bash
+# Manual install only: download the installer from https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 **Windows PowerShell**
 
 ``` powershell
-irm https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.ps1 | iex
+# Manual install only: download the installer from https://raw.githubusercontent.com/skydashnet/material-design-3-ui-skill/main/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 > The installer distributes the same portable skill package to the supported global agent locations. It does **not** install, authenticate, configure, or launch any AI agent.

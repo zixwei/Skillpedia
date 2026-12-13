@@ -4,7 +4,13 @@ description: This skill should be used when the user asks to "escalate privilege
 metadata:
   author: zebbern
   version: "1.1"
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 # Linux Privilege Escalation
 

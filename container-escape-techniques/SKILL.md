@@ -2,7 +2,13 @@
 name: container-escape-techniques
 description: >-
   Container escape playbook. Use when operating inside a Docker container, LXC, or Kubernetes pod and need to escape to the host via privileged mode, capabilities, Docker socket, cgroup abuse, namespace tricks, or runtime vulnerabilities.
+risk: high
+risk_note: "quarantine annotation 2026-12-13: attack playbook without authorization statement; reference only"
+
 ---
+
+> **RISK WARNING (quarantine annotation, 2026-12-13)**: This skill contains attack techniques without an authorization statement. Retained for reference with the highest risk label; do not execute against any system you do not own or lack written authorization to test.
+
 
 # SKILL: Container Escape Techniques — Expert Attack Playbook
 

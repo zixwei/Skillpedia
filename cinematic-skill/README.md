@@ -67,7 +67,7 @@ gemini extensions install https://github.com/Moh4696/cinematic-skill
 <summary>Without Node: the shell installer</summary>
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh | bash
+# Manual install only: download the installer from https://raw.githubusercontent.com/Moh4696/cinematic-skill/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 It clones to `~/.cinematic-skill` and links the skill into every coding agent it finds. Run it again to update. From a clone: `./install.sh --claude --codex`, `./install.sh --dir path/to/skills`, `./install.sh --copy`, `./install.sh --uninstall`.

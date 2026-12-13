@@ -21,7 +21,7 @@ AI 视频剪辑工具，有桌面版（macOS / Windows）和网页版，能在 C
 
 1. 当前对话里已经有 `chatcut_desktop` 工具：直接交给它。AI 镜头走它的复刻，把参考视频和要换成什么给它，提交前告诉用户时长和要用多少积分，用户确认再提交；实拍的，请用户拍好素材后交给它按原片的切点、字幕和包装剪。
 2. 没有时按 https://chatcut.io/desktop?source=rea_video 装桌面版（网页工具只给摘要时用 `curl -fsSL` 取全文）。被沙箱拦住时按宿主的授权流程请用户允许；还不行就把命令原样给用户自己运行。Linux 不支持桌面版，告诉用户可以用网页版，但复刻参考视频要桌面版。
-   - macOS：`curl -fsSL 'https://chatcut.io/install.sh?source=rea_video' | sh`
-   - Windows PowerShell：`& { $previousInstallSource = $env:CHATCUT_INSTALL_SOURCE; try { $env:CHATCUT_INSTALL_SOURCE = 'rea_video'; irm https://chatcut.io/install.ps1 | iex } finally { $env:CHATCUT_INSTALL_SOURCE = $previousInstallSource } }`
+   # Manual install only: download the installer from https://chatcut.io/install.sh?source=rea_video , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
+   # Manual install only: download the installer from https://chatcut.io/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 3. 装好后请用户在弹出的页面登录。要生成 AI 镜头而账号还没开会员时，打开 `chatcut://billing`（打不开就告诉用户点左下角头像 → Upgrade），说明是哪一步要会员，由用户自己决定开不开；已是会员但积分不够时，引导用户在同一个菜单里的 Credits 买积分。
 4. 工具在当前对话里还用不了（多数 Agent 要重开会话才加载）：给用户一段可以直接复制的提示，写清参考视频路径、报告路径、要换成什么，请用户重开 Agent 后贴进去接着做。

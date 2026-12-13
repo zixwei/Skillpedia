@@ -2,7 +2,13 @@
 name: linux-security-bypass
 description: >-
   Linux security mechanism bypass playbook. Use when facing restricted bash/rbash, read-only or noexec filesystems, AppArmor, SELinux, seccomp filters, or audit logging that must be evaded during post-exploitation.
+risk: high
+risk_note: "quarantine annotation 2026-12-13: attack playbook without authorization statement; reference only"
+
 ---
+
+> **RISK WARNING (quarantine annotation, 2026-12-13)**: This skill contains attack techniques without an authorization statement. Retained for reference with the highest risk label; do not execute against any system you do not own or lack written authorization to test.
+
 
 # SKILL: Linux Security Bypass — Expert Attack Playbook
 

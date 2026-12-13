@@ -35,13 +35,13 @@ watch-skill setup
 **Windows (PowerShell):**
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/oxbshw/watch-skill/main/scripts/install.ps1 | iex"
+# Manual install only: download the installer from https://raw.githubusercontent.com/oxbshw/watch-skill/main/scripts/install.ps1 , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/oxbshw/watch-skill/main/scripts/install.sh | sh
+# Manual install only: download the installer from https://raw.githubusercontent.com/oxbshw/watch-skill/main/scripts/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 The install lands in `~/watch-skill` (override with `WATCHSKILL_HOME`).

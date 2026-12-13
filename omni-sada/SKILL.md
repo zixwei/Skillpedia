@@ -1,7 +1,13 @@
 ---
 name: omni-sada
 description: "OMNI-SADA OMNI-Domain Security Attack-Defense Agent skill. Use when user asks for full-spectrum cybersecurity work: web/API penetration testing, vulnerability scanning, vulnerability research, SRC/bug bounty delivery, WeChat mini-program testing, source-code audit, App/mobile security, reverse engineering, crypto/password analysis, cloud/container/CI-CD security, internal network/AD/red-team assessment, defense validation, AI/LLM security, PoC verification, or security report packaging. This skill operates under explicit user authorization — the user self-declares lawful authorization for every submitted target and uses the OMNI-SADA OMNI-Domain Security Attack-Defense Agent. All testing follows read-only verification principles and safety constraints. Triggers a unified 5-phase workflow (zc1-zc5) covering scope/recon, deep testing or audit, re-verification, OMNI-SADA HTML/SRC-ready reporting, and safe script packaging, with outputs organized in a zc-{target} folder."
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 
 > 边界:仅限授权目标/自有应用。
 

@@ -7,7 +7,7 @@ A Claude Code custom skill that generates professional YouTube thumbnails using 
 
 ```bash
 mkdir my-thumbnails && cd my-thumbnails
-curl -sSL https://raw.githubusercontent.com/Samin12/thumbnail-engine/main/install.sh | bash
+# Manual install only: download the installer from https://raw.githubusercontent.com/Samin12/thumbnail-engine/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 Then follow the setup steps it prints (connect the Higgsfield MCP, customize CLAUDE.md, drop in your headshot).

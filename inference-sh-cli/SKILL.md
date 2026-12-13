@@ -37,7 +37,7 @@ infsh me
 If not installed:
 
 ```bash
-curl -fsSL https://cli.inference.sh | sh
+# Manual install only: download the installer from https://cli.inference.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 infsh login
 ```
 

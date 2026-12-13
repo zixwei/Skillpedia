@@ -25,7 +25,7 @@ The skill supports two deployment modes:
 ### Option 1: Interactive Installer (Recommended)
 
 ```bash
-curl -fsSL https://hindsight.ai/oss/get-skill | bash
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 The installer will:
@@ -38,20 +38,20 @@ The installer will:
 
 ```bash
 # Claude Code (interactive mode selection)
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --app claude
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 # OpenCode
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --app opencode
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 
 # Codex CLI
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --app codex
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ### Install with Cloud Mode
 
 ```bash
 # Direct cloud setup (skips interactive prompts for mode)
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --app claude --mode cloud
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 ### Option 2: Using add-skill
@@ -171,7 +171,7 @@ Cloud mode connects to [Hindsight Cloud](https://ui.hindsight.ai), allowing team
 Run the installer with cloud mode:
 
 ```bash
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --mode cloud
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 You'll be prompted for:
@@ -299,7 +299,7 @@ cat ~/.claude/skills/hindsight/SKILL.md | grep "memory retain"
 
 To change the bank ID, reinstall the skill:
 ```bash
-curl -fsSL https://hindsight.ai/oss/get-skill | bash -s -- --mode cloud
+# Manual install only: download the installer from https://hindsight.ai/oss/get-skill , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 **Network/firewall issues:**

@@ -27,7 +27,7 @@ command -v hedesign >/dev/null && hedesign docs || ls ~/.hedesign/src
 Se não existir, instale uma vez (sem sudo):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/pycodebr/hedesign/main/install.sh | bash
+# Manual install only: download the installer from https://raw.githubusercontent.com/pycodebr/hedesign/main/install.sh , review it, then run it yourself. Do not pipe remote scripts directly into a shell.
 ```
 
 | Preciso de | Leia |

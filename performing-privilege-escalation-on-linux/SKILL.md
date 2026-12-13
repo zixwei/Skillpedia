@@ -34,7 +34,13 @@ mitre_attack:
 - T1059
 - T1078
 - T1068
+risk: high
+risk_note: "dual-use security skill; authorized testing only"
+
 ---
+
+> **RISK WARNING (dual-use, 2026-12-13)**: High-risk dual-use security skill. Use only on systems you own or are explicitly authorized to test.
+
 # Performing Privilege Escalation on Linux
 
 
