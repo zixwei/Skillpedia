@@ -5,7 +5,7 @@ description: Build web pages and app UI (plain HTML + CSS custom properties, opt
 
 # Claude × 国风 frontend skill
 
-> Note: the `references/` and `assets/` files named below are not vendored in this copy of the skill; the paths refer to the upstream guofeng-ui package.
+> Note: the `assets/js/` scripts named below are not vendored in this copy of the skill; those paths refer to the upstream guofeng-ui package. The `references/` docs and the remaining `assets/` files are vendored.
 
 Every page is **Claude underneath, Chinese on top**:
 

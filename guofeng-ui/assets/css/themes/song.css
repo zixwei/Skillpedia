@@ -1,0 +1,62 @@
+/*
+ * 宋韵 Song — Ru-ware sky blue, fish-belly white, silk ground, ice-crack, quiet margins.
+ * The most restrained theme: almost no ornament, lots of air, one celadon accent.
+ * Load after claude-base.css and guofeng.css.
+ */
+[data-gf-theme="song"] {
+  --accent: var(--gf-tianqing-deep);
+  --accent-hover: #3a626b;
+  --on-accent: #fbfaf6;
+  --font-display: var(--gf-font-song);
+  --font-accent: var(--gf-font-kai);
+  --gf-seal: var(--gf-zhuhong);
+  --gf-seal-ink: #fbf6ec;
+  --gf-pattern-color: var(--gf-tianqing-deep);
+  --gf-mount: #e4e6dd;
+  --gf-mount-edge: rgb(60 75 78 / 0.22);
+  --gf-roller: #4b4237;
+  --gf-mountain-1: #a9b8b6;
+  --gf-mountain-2: #6d7f80;
+  --gf-texture-kind: silk;
+}
+
+[data-gf-theme="song"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: var(--gf-yudubai);
+  --surface-1: #eff1eb;
+  --surface-2: #e5ebe6;
+  --surface-raised: #fcfbf7;
+  --line: #dde1d9;
+  --line-strong: #c3cbc3;
+  --text-1: #23292b;
+  --text-2: #4a5254;
+  --text-3: #626b6d;
+  --primary: #2b3436;
+  --on-primary: var(--gf-yudubai);
+  --focus: #2b3436;
+  --tint: 35 41 43;
+}
+
+[data-gf-theme="song"][data-mode="dark"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #151a1a;
+  --surface-1: #1b2121;
+  --surface-2: #232b2b;
+  --surface-raised: #1e2525;
+  --line: rgb(214 230 232 / 0.1);
+  --line-strong: rgb(214 230 232 / 0.2);
+  --text-1: #e4ebe8;
+  --text-2: #b6c2c0;
+  --text-3: #95a3a1;
+  --primary: #e4ebe8;
+  --on-primary: #151a1a;
+  --focus: #e4ebe8;
+  --tint: 228 235 232;
+  --gf-mount: #2a3232;
+  --gf-pattern-color: #8fb3ba;
+}
+
+[data-gf-theme="song"][data-mode="dark"] {
+  --accent: #8fb3ba;
+  --accent-hover: #a9c8ce;
+  --on-accent: #151a1a;
+  --gf-seal: #e06a50;
+}

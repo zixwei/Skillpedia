@@ -44,7 +44,7 @@ For a `defensive_case` hit, use `review.invariant` to identify the intended beha
 `review.verification` to design a regression check, and `source_observation` to understand
 the outcome of the original check.
 
-Vyber07 reference cases supplement the executed cases.
+[Vyber07 reference cases](references/vyber07.json) supplement the executed cases.
 They provide review suggestions with source attribution and an explicit
 `reference_only` evidence status. Default lexical search fills unused result slots
 with matching references. To search references directly, run:

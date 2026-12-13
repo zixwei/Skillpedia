@@ -1,0 +1,611 @@
+/*
+ * claude-app.css — the Claude *app* layer (load after claude-base.css, before guofeng.css).
+ *
+ * claude-base.css is claude.com, the "magazine". This file is the Claude desktop/web app,
+ * the "stationery": denser controls and the AI-product components — thinking accordion,
+ * tool-call approval card, status lights, shimmer text, skeletons, scroll-fade masks,
+ * model menu with effort control, code block, dialog, attachments, sidebar.
+ *
+ * Values come from open-claude-ui's reverse-engineered CDS (Claude Desktop 3.6–4.x):
+ * 6px status dots, 1.9s quiet dots, 1.8s pulse, 3s shimmer, 2s 105° skeleton sweep,
+ * 15-step scroll-fade mask, spring presets 600/30 · 320/28 · 1200/80/0.1.
+ * Everything reads semantic tokens, so guofeng themes re-dress it automatically.
+ */
+
+:root {
+  /* ---- springs as CSS linear() curves (solved from the damped-oscillator equation) ---- */
+  --spring-bouncy: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --spring-bouncy-dur: 410ms;   /* 600/30 — mic button, pills popping in, +8.6% overshoot */
+  --spring-snappy: cubic-bezier(0.25, 1.1, 0.5, 1);
+  --spring-snappy-dur: 450ms;   /* 320/28 — drag release, menus, +1.9% */
+  --spring-gentle: cubic-bezier(0.34, 1.7, 0.64, 1);
+  --spring-gentle-dur: 640ms;   /* 380/18 — playful, +19% (not observed in Claude; use rarely) */
+  --spring-heavy: cubic-bezier(0.22, 1, 0.36, 1);
+  --spring-heavy-dur: 420ms;    /* 1200/80/0.1 — panel width, no overshoot */
+
+  --ease-overshoot: cubic-bezier(0.34, 1.3, 0.64, 1);   /* message bubbles */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);      /* focus glow, blur */
+  --ease-decel: cubic-bezier(0.165, 0.84, 0.44, 1);    /* drawers */
+  --ease-press: cubic-bezier(0.32, 0.72, 0, 1);        /* press scale */
+
+  /* ---- ink-alpha scale (follows the theme through --tint) ---- */
+  --alpha-1: rgb(var(--tint) / 0.05);   /* ghost hover, skeleton */
+  --alpha-2: rgb(var(--tint) / 0.10);   /* standard border, selected */
+  --alpha-3: rgb(var(--tint) / 0.20);   /* strong border */
+  --alpha-4: rgb(var(--tint) / 0.35);   /* heavy divider */
+
+  --success: #2f7d4f;
+  --danger: #b4372b;
+  --info: #2a6fbd;
+  --warning: #9a6312;
+  /* charts: data may use the accent for the primary series; everything else in ink tones */
+  --chart-1: var(--accent);
+  --chart-2: var(--text-3);
+  --chart-3: var(--text-2);
+  --chart-grid: var(--line);
+  --chart-label: var(--text-3);
+  --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.12), 0 2px 6px rgb(0 0 0 / 0.08);
+  --shadow-composer: 0 4px 20px rgb(0 0 0 / 0.035), inset 0 0 0 1px var(--alpha-2);
+  --shadow-composer-focus: 0 4px 24px rgb(0 0 0 / 0.08), inset 0 0 0 1px var(--alpha-3), 0 0 0 1px var(--alpha-3);
+
+  interpolate-size: allow-keywords;     /* lets height: auto animate (Chromium 129+) */
+}
+/* real springs where linear() is supported (Chrome 113, Firefox 112, Safari 17.2); the cubic-bezier values above are the fallback */
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --spring-bouncy: linear(0, 0.073, 0.242, 0.446, 0.643, 0.809, 0.934, 1.018, 1.066, 1.086, 1.086, 1.075, 1.058, 1.04, 1.024, 1.011, 1.002, 0.996, 0.993, 0.992, 0.993, 0.994, 0.996, 0.997, 1);
+    --spring-snappy: linear(0, 0.047, 0.158, 0.296, 0.439, 0.572, 0.688, 0.784, 0.859, 0.916, 0.957, 0.985, 1.002, 1.013, 1.018, 1.019, 1.018, 1.016, 1.014, 1.011, 1.008, 1.006, 1.004, 1.003, 1);
+    --spring-gentle: linear(0, 0.113, 0.37, 0.66, 0.912, 1.086, 1.175, 1.194, 1.165, 1.112, 1.056, 1.01, 0.979, 0.964, 0.963, 0.97, 0.98, 0.991, 0.999, 1.005, 1.007, 1.007, 1.006, 1.003, 1);
+    --spring-heavy: linear(0, 0.22, 0.403, 0.543, 0.65, 0.732, 0.795, 0.843, 0.88, 0.908, 0.93, 0.946, 0.959, 0.969, 0.976, 0.982, 0.986, 0.989, 0.992, 0.994, 0.995, 0.996, 0.997, 0.998, 1);
+  }
+}
+[data-mode="dark"] { --success: #6cc08f; --danger: #ef8a7d; --info: #8ab6ec; --warning: #e0b264; --shadow-popover: 0 8px 24px rgb(0 0 0 / 0.5), 0 2px 6px rgb(0 0 0 / 0.3); }
+
+/* ================================================================ app shell
+ * <div class="c-app"><nav class="c-side">…</nav><main class="c-main">…</main></div>
+ */
+.c-app { display: grid; grid-template-columns: 260px 1fr; min-height: 560px; background: var(--surface-0); }
+.c-side { background: var(--surface-1); padding: 10px 8px; display: flex; flex-direction: column; gap: 2px; box-shadow: 1px 0 0 var(--line); }
+.c-side-head { display: flex; align-items: center; gap: 8px; padding: 6px 8px 12px; font: 500 16px/1 var(--font-display); }
+.c-side-label { padding: 14px 8px 6px; font-size: 12px; color: var(--text-3); }
+.c-side-item {
+  display: flex; align-items: center; gap: 8px;
+  height: 30px; padding: 0 8px; border-radius: var(--radius-md);
+  font-size: 13.5px; color: var(--text-2); text-decoration: none;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  transition: background-color 0.15s, color 0.15s;
+}
+.c-side-item:hover { background: var(--alpha-1); color: var(--text-1); }
+.c-side-item[aria-current="page"] { background: var(--alpha-2); color: var(--text-1); }
+.c-side-foot { margin-top: auto; padding-top: 8px; box-shadow: 0 -1px 0 var(--line); }
+.c-main { display: flex; flex-direction: column; min-width: 0; }
+.c-main-scroll { flex: 1; overflow-y: auto; padding: 32px clamp(16px, 4vw, 48px); }
+.c-main-dock { padding: 0 clamp(16px, 4vw, 48px) 20px; }
+.c-col { max-width: 46rem; margin-inline: auto; }
+
+
+/* ================================================================ status lights */
+.c-status-dot { width: 6px; height: 6px; border-radius: 50%; display: inline-block; flex: none; background: var(--accent); }
+.c-status-dot[data-kind="running"] { animation: c-dot-blink 1.2s ease-in-out infinite; }
+.c-status-dot[data-kind="pulse"] { animation: c-dot-pulse 1.8s infinite; }
+.c-status-dot[data-kind="breathe"] { animation: c-clay-breathe 3s ease-in-out infinite; }
+.c-status-dot[data-kind="success"] { background: var(--success); }
+.c-status-dot[data-kind="error"] { background: var(--danger); }
+.c-status-dot[data-kind="idle"] { background: var(--alpha-4); }
+@keyframes c-dot-blink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+@keyframes c-dot-pulse {
+  0%, 5% { opacity: 0.2857; animation-timing-function: var(--ease-decel); }
+  15%, 25% { opacity: 1; animation-timing-function: var(--ease-decel); }
+  65%, 100% { opacity: 0.2857; }
+}
+@keyframes c-clay-breathe { 0%, 100% { filter: brightness(0.96); transform: scale(0.86); } 50% { filter: brightness(1.06); transform: scale(1); } }
+
+/* thinking: three quiet dots rising in turn */
+.c-dots { display: inline-flex; gap: 3px; align-items: center; height: 1em; }
+.c-dots i { width: 4px; height: 4px; border-radius: 50%; background: currentColor; animation: c-quiet-dot 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+.c-dots i:nth-child(2) { animation-delay: 0.16s; }
+.c-dots i:nth-child(3) { animation-delay: 0.32s; }
+@keyframes c-quiet-dot {
+  0%, 8% { opacity: 0; transform: translateY(2px); }
+  22% { opacity: 1; transform: translateY(-2.5px); }
+  36%, 70% { opacity: 1; transform: none; }
+  90%, 100% { opacity: 0; transform: none; }
+}
+
+/* shimmer text: an accent glint sweeping across "Thinking…" */
+.c-shimmer {
+  background: linear-gradient(105deg, currentColor 0%, currentColor 35%, var(--accent) 50%, currentColor 65%, currentColor 100%) 0 0 / 200% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: c-shimmer 3s linear infinite;
+}
+@keyframes c-shimmer {
+  0%, 15% { background-position: 83.333% 0; animation-timing-function: cubic-bezier(0.714, 0.121, 0.211, 0.888); }
+  85%, 100% { background-position: 16.667% 0; }
+}
+
+/* skeleton: 105° sweep (default) or breathe */
+.c-skeleton { position: relative; overflow: hidden; border-radius: var(--radius-sm); background: var(--alpha-1); min-height: 10px; }
+.c-skeleton::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.55) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: c-skel-sweep 2s linear infinite;
+}
+[data-mode="dark"] .c-skeleton::after { background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.07) 50%, transparent 70%); }
+.c-skeleton[data-motion="breathe"]::after { display: none; }
+.c-skeleton[data-motion="breathe"] { animation: c-skel-breathe 2s ease-in-out infinite; }
+@keyframes c-skel-sweep { to { transform: translateX(100%); } }
+@keyframes c-skel-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.6; } }
+
+/* indeterminate progress */
+.c-progress { position: relative; height: 3px; border-radius: 3px; overflow: hidden; background: var(--alpha-2); }
+.c-progress::after { content: ""; position: absolute; inset: 0; width: 60%; border-radius: inherit; background: var(--accent); animation: c-progress 1.6s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+@keyframes c-progress { from { transform: translateX(-100%); } to { transform: translateX(166.67%); } }
+
+/* ================================================================ thinking accordion
+ * <details class="c-thinking" data-state="thinking" open>
+ *   <summary><span class="c-dots"><i></i><i></i><i></i></span><span class="c-thinking-label c-shimmer">Thinking…</span>
+ *            <span class="c-thinking-time">8s</span><span class="c-chev"></span></summary>
+ *   <div class="c-thinking-body">…</div>
+ * </details>
+ * data-state="done": dots hide, label becomes "Thought for 8s". Height animates via ::details-content.
+ */
+.c-thinking { border-radius: var(--radius-xl); box-shadow: 0 0 0 1px var(--line); background: var(--surface-1); color: var(--text-2); font-size: 13.5px; overflow: hidden; }
+.c-thinking > summary {
+  display: flex; align-items: center; gap: 8px;
+  padding: 9px 14px; cursor: pointer; list-style: none; user-select: none;
+  color: var(--text-2); transition: color 0.15s;
+}
+.c-thinking > summary::-webkit-details-marker { display: none; }
+.c-thinking > summary:hover { color: var(--text-1); }
+.c-thinking-label { font-weight: 500; }
+.c-thinking-time { font: 11px var(--font-mono); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.c-chev { margin-left: auto; width: 8px; height: 8px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translate(-2px, -2px); transition: transform 0.2s var(--ease-expo); opacity: 0.7; }
+.c-thinking[open] .c-chev { transform: rotate(225deg) translate(-2px, -2px); }
+.c-thinking[data-state="done"] .c-dots { display: none; }
+.c-thinking[data-state="done"] .c-shimmer { animation: none; background: none; -webkit-text-fill-color: currentColor; }
+.c-thinking-body { padding: 12px 14px 14px; border-top: 1px solid var(--line); line-height: 1.7; color: var(--text-2); }
+.c-thinking-body > p { margin: 0 0 0.6em; }
+.c-thinking-body > p:last-child { margin: 0; }
+.c-thinking::details-content { block-size: 0; overflow: hidden; transition: block-size 0.24s var(--ease-expo), content-visibility 0.24s allow-discrete; }
+.c-thinking[open]::details-content { block-size: auto; }
+
+/* ================================================================ tool call / MCP approval card
+ * <article class="c-tool" data-status="pending">   pending | running | success | error
+ *   <header class="c-tool-head"><span class="c-tool-icon">⌘</span><code class="c-tool-name">read_file</code>
+ *     <span class="c-tool-server">filesystem</span><span class="c-tool-pill"></span></header>
+ *   <details class="c-tool-sec"><summary>Parameters</summary><pre>…</pre></details>
+ *   <footer class="c-tool-actions"><button data-verdict="deny">Deny</button><button data-verdict="always">Always allow</button><button data-verdict="once">Allow once</button></footer>
+ * </article>
+ */
+.c-tool {
+  position: relative; border-radius: var(--radius-xl); overflow: hidden;
+  background: var(--surface-raised); font-size: 13px;
+  box-shadow: 0 0 0 1px var(--line);
+  transition: box-shadow 0.3s var(--ease-soft);
+}
+.c-tool[data-status="pending"] { box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 0 4px color-mix(in srgb, var(--accent) 10%, transparent); }
+.c-tool[data-status="success"] { box-shadow: 0 0 0 1px color-mix(in srgb, var(--success) 40%, var(--line)); }
+.c-tool[data-status="error"] { box-shadow: 0 0 0 1px color-mix(in srgb, var(--danger) 45%, var(--line)); }
+.c-tool[data-status="denied"] { box-shadow: 0 0 0 1px var(--line-strong); }
+.c-tool-head { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--surface-1); border-bottom: 1px solid var(--line); }
+.c-tool-icon { width: 20px; height: 20px; display: grid; place-items: center; border-radius: 6px; background: var(--alpha-1); font-size: 12px; color: var(--text-2); }
+.c-tool-name { font: 600 13px var(--font-mono); color: var(--text-1); }
+.c-tool-server { padding: 1px 6px; border-radius: 4px; background: var(--alpha-1); font: 10.5px var(--font-mono); color: var(--text-3); }
+.c-tool-pill { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 500; }
+.c-tool-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.c-tool[data-status="pending"] .c-tool-pill { color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.c-tool[data-status="pending"] .c-tool-pill::after { content: var(--l-pending, "Awaiting approval"); }
+.c-tool[data-status="pending"] .c-tool-pill::before { animation: c-dot-pulse 1.8s infinite; }
+.c-tool[data-status="running"] .c-tool-pill { color: var(--info); background: color-mix(in srgb, var(--info) 10%, transparent); }
+.c-tool[data-status="running"] .c-tool-pill::after { content: var(--l-running, "Running"); }
+.c-tool[data-status="running"] .c-tool-pill::before { animation: c-dot-blink 1.2s ease-in-out infinite; }
+.c-tool[data-status="success"] .c-tool-pill { color: var(--success); background: color-mix(in srgb, var(--success) 10%, transparent); }
+.c-tool[data-status="success"] .c-tool-pill::after { content: var(--l-success, "Done"); }
+.c-tool[data-status="error"] .c-tool-pill { color: var(--danger); background: color-mix(in srgb, var(--danger) 10%, transparent); }
+.c-tool[data-status="error"] .c-tool-pill::after { content: var(--l-error, "Failed"); }
+.c-tool[data-status="denied"] .c-tool-pill { color: var(--text-3); background: var(--alpha-1); }
+.c-tool[data-status="denied"] .c-tool-pill::after { content: var(--l-denied, "Denied"); }
+:lang(zh) .c-tool { --l-pending: "等待授权"; --l-running: "执行中"; --l-success: "已完成"; --l-error: "失败"; --l-denied: "已拒绝"; }
+/* content that should only appear after a tool call settles: <div data-c-after="#tool-id">…</div> */
+[data-c-after]:not([data-c-shown]) { display: none; }
+[data-c-after][data-c-shown] { animation: c-msg-in var(--spring-snappy-dur, 0.4s) var(--ease-overshoot, ease-out) both; }
+.c-tool-sec { padding: 0 14px; }
+.c-tool-sec + .c-tool-sec { border-top: 1px solid var(--line); }
+.c-tool-sec > summary { padding: 10px 0; cursor: pointer; color: var(--text-3); font-weight: 500; list-style: none; display: flex; align-items: center; gap: 6px; }
+.c-tool-sec > summary::-webkit-details-marker { display: none; }
+.c-tool-sec > summary::before { content: "▸"; font-size: 10px; transition: transform 0.2s; }
+.c-tool-sec[open] > summary::before { transform: rotate(90deg); }
+.c-tool-sec > summary:hover { color: var(--text-1); }
+.c-tool-sec pre { margin: 0 0 12px; max-height: 12rem; overflow: auto; }
+.c-tool-actions { display: flex; justify-content: flex-end; gap: 8px; padding: 10px 14px; background: var(--surface-1); border-top: 1px solid var(--line); }
+.c-tool:not([data-status="pending"]) .c-tool-actions { display: none; }
+.c-tool-actions .c-btn { height: 30px; font-size: 12.5px; padding: 0 12px; }
+.c-btn-danger-ghost { background: transparent; color: var(--danger); }
+.c-btn-danger-ghost:hover { background: color-mix(in srgb, var(--danger) 10%, transparent); }
+.c-btn-soft { background: var(--alpha-1); color: var(--text-1); }
+.c-btn-soft:hover { background: var(--alpha-2); }
+
+/* ================================================================ code block */
+.c-code { border-radius: var(--radius-lg); overflow: hidden; background: var(--surface-1); box-shadow: 0 0 0 1px var(--line); font-size: 13px; }
+.c-code-head { display: flex; align-items: center; justify-content: space-between; padding: 6px 8px 6px 14px; border-bottom: 1px solid var(--line); font: 12px var(--font-mono); color: var(--text-3); }
+.c-code pre, .c-pre { margin: 0; padding: 14px; overflow-x: auto; font: 12.5px/1.65 var(--font-mono); color: var(--text-1); tab-size: 2; }
+.c-pre { background: var(--surface-1); border-radius: var(--radius-md); box-shadow: inset 0 0 0 1px var(--line); }
+.c-code .k { color: var(--accent); }                 /* keyword */
+.c-code .s { color: color-mix(in srgb, var(--success) 85%, var(--text-1)); }  /* string */
+.c-code .c { color: var(--text-3); font-style: italic; } /* comment */
+.c-code .n { color: var(--info); }                   /* number / constant */
+.c-copy { height: 26px; padding: 0 8px; border: 0; border-radius: 6px; background: transparent; color: var(--text-3); font: 500 12px var(--font-body); cursor: pointer; }
+.c-copy:hover { background: var(--alpha-1); color: var(--text-1); }
+.c-copy[data-copied] { color: var(--success); }
+.c-copy[data-copied]::after { content: " ✓"; display: inline-block; animation: c-saved-decay 0.35s var(--ease-decel) 2.2s forwards; }
+@keyframes c-saved-decay { to { opacity: 0; transform: scale(0.92); } }
+:not(pre) > code:not([class]) { padding: 1px 5px; border-radius: 4px; background: var(--alpha-1); font: 0.88em var(--font-mono); }
+
+/* ================================================================ menu, model picker, segmented */
+.c-menu-wrap { position: relative; display: inline-block; }
+.c-menu {
+  position: absolute; z-index: 30; bottom: calc(100% + 6px); left: 0; min-width: 260px;
+  padding: 6px; border-radius: var(--radius-lg);
+  background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), var(--shadow-popover);
+  transform-origin: bottom left;
+  opacity: 0; transform: scale(0.96) translateY(4px); pointer-events: none;
+  transition: opacity 0.15s ease-out, transform var(--spring-snappy-dur) var(--spring-snappy);
+}
+.c-menu[data-place="below"] { bottom: auto; top: calc(100% + 6px); transform-origin: top left; }
+.c-menu-wrap[data-open] .c-menu { opacity: 1; transform: none; pointer-events: auto; }
+.c-menu-item {
+  display: grid; grid-template-columns: 1fr auto; gap: 1px 12px; align-items: center;
+  width: 100%; padding: 7px 10px; border: 0; border-radius: var(--radius-md);
+  background: transparent; color: var(--text-1); text-align: left; cursor: pointer; font: inherit;
+}
+.c-menu-item:hover, .c-menu-item:focus-visible { background: var(--alpha-1); outline: none; }
+.c-menu-item b { font-weight: 500; font-size: 13.5px; }
+.c-menu-item small { grid-column: 1; color: var(--text-3); font-size: 12px; }
+.c-menu-item[aria-checked="true"]::after { content: "✓"; grid-column: 2; grid-row: 1 / 3; color: var(--accent); }
+.c-menu-sep { height: 1px; margin: 6px 4px; background: var(--line); }
+.c-menu-label { padding: 6px 10px 4px; font-size: 12px; color: var(--text-3); }
+
+/* segmented control with a sliding thumb — pure CSS (radio inputs) */
+.c-seg { position: relative; display: inline-grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 2px; border-radius: 999px; background: var(--alpha-1); isolation: isolate; }
+.c-seg input { position: absolute; opacity: 0; pointer-events: none; }
+.c-seg label { position: relative; z-index: 1; padding: 4px 12px; border-radius: 999px; font-size: 12.5px; text-align: center; color: var(--text-3); cursor: pointer; transition: color 0.2s; white-space: nowrap; }
+.c-seg label:hover { color: var(--text-1); }
+.c-seg input:checked + label { color: var(--text-1); }
+.c-seg input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 1px; }
+.c-seg::before {
+  content: ""; position: absolute; z-index: 0; top: 2px; bottom: 2px; left: 2px;
+  width: calc((100% - 4px) / var(--n, 3)); border-radius: 999px;
+  background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line), 0 1px 2px rgb(0 0 0 / 0.06);
+  transform: translateX(calc(var(--sel, 0) * 100%));
+  transition: transform var(--spring-snappy-dur) var(--spring-snappy);
+}
+.c-seg:has(input:nth-of-type(2):checked) { --sel: 1; }
+.c-seg:has(input:nth-of-type(3):checked) { --sel: 2; }
+.c-seg:has(input:nth-of-type(4):checked) { --sel: 3; }
+
+/* ================================================================ composer extras */
+.c-composer { transition: box-shadow 0.2s var(--ease-out-expo); }
+.c-composer:focus-within { box-shadow: 0 0 0 1px var(--line-strong), 0 4px 24px rgb(0 0 0 / 0.08); }
+.c-composer textarea { max-height: 24rem; overflow-y: auto; }
+.c-composer textarea:focus-visible { outline: none; } /* the composer's own ring shows focus */
+.c-send:disabled { opacity: 0.4; cursor: default; }
+.c-model-btn { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; border: 0; border-radius: var(--radius-md); background: transparent; color: var(--text-2); font: 500 12.5px var(--font-body); cursor: pointer; }
+.c-model-btn:hover { background: var(--alpha-1); color: var(--text-1); }
+.c-model-btn::after { content: ""; width: 5px; height: 5px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); opacity: 0.6; }
+
+/* attachments */
+.c-attach {
+  display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 8px 0 4px;
+  border-radius: var(--radius-md); background: var(--surface-1); box-shadow: 0 0 0 1px var(--line);
+  font-size: 12.5px; color: var(--text-1);
+  animation: c-grow-in 250ms var(--ease-decel);
+}
+.c-attach-kind { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 6px; background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); font: 700 9px var(--font-mono); }
+.c-attach small { color: var(--text-3); font: 10.5px var(--font-mono); }
+@keyframes c-grow-in { from { opacity: 0; transform: scale(0.85); } }
+
+/* message entrance — overshooting fade-up */
+.c-msg-in { animation: c-msg-in 0.45s var(--ease-overshoot) both; }
+@keyframes c-msg-in { from { opacity: 0; transform: translateY(12px); } }
+
+/* ================================================================ dialog (<dialog class="c-dialog">) */
+.c-dialog {
+  width: min(440px, 100% - 32px); padding: 24px; border: 0; border-radius: var(--radius-xl);
+  background: var(--surface-raised); color: var(--text-1);
+  box-shadow: 0 0 0 1px var(--line), var(--shadow-popover);
+}
+.c-dialog::backdrop { background: rgb(0 0 0 / 0.25); backdrop-filter: blur(2px); }
+.c-dialog[open] { animation: c-dialog-in var(--spring-snappy-dur) var(--spring-snappy); }
+.c-dialog[open]::backdrop { animation: c-fade 0.2s ease-out; }
+@keyframes c-dialog-in { from { opacity: 0; transform: scale(0.96) translateY(6px); } }
+@keyframes c-fade { from { opacity: 0; } }
+.c-dialog h2 { margin: 0 0 8px; font: 500 20px/1.3 var(--font-display); }
+.c-dialog p { margin: 0 0 20px; color: var(--text-2); }
+.c-dialog-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.c-btn-danger { background: var(--danger); color: #fff; }
+.c-btn-danger:hover { background: color-mix(in srgb, var(--danger) 88%, #000); }
+
+/* ================================================================ scroll-fade mask (15-step, scroll-driven, zero JS)
+ * <div class="c-scroll-fade" style="max-height:300px">…</div>  — top/bottom edges fade only when there is more to scroll.
+ */
+@property --sf-top { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --sf-bottom { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.c-scroll-fade { --sf-size: 32px; overflow-y: auto; overscroll-behavior: contain; }
+@supports (animation-timeline: scroll()) {
+  .c-scroll-fade {
+    animation: c-sf-top linear both, c-sf-bottom linear both;
+    animation-timeline: scroll(self), scroll(self);
+    animation-range: 0 var(--sf-size), calc(100% - var(--sf-size)) 100%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #0000000d calc(var(--sf-top) * .15), #00000026 calc(var(--sf-top) * .3), #0000004d calc(var(--sf-top) * .45), #00000080 calc(var(--sf-top) * .6), #000000b3 calc(var(--sf-top) * .75), #000000d9 calc(var(--sf-top) * .87), #000 var(--sf-top), #000 calc(100% - var(--sf-bottom)), #000000d9 calc(100% - var(--sf-bottom) * .87), #000000b3 calc(100% - var(--sf-bottom) * .75), #00000080 calc(100% - var(--sf-bottom) * .6), #0000004d calc(100% - var(--sf-bottom) * .45), #00000026 calc(100% - var(--sf-bottom) * .3), #0000000d calc(100% - var(--sf-bottom) * .15), transparent);
+            mask-image: linear-gradient(to bottom, transparent, #0000000d calc(var(--sf-top) * .15), #00000026 calc(var(--sf-top) * .3), #0000004d calc(var(--sf-top) * .45), #00000080 calc(var(--sf-top) * .6), #000000b3 calc(var(--sf-top) * .75), #000000d9 calc(var(--sf-top) * .87), #000 var(--sf-top), #000 calc(100% - var(--sf-bottom)), #000000d9 calc(100% - var(--sf-bottom) * .87), #000000b3 calc(100% - var(--sf-bottom) * .75), #00000080 calc(100% - var(--sf-bottom) * .6), #0000004d calc(100% - var(--sf-bottom) * .45), #00000026 calc(100% - var(--sf-bottom) * .3), #0000000d calc(100% - var(--sf-bottom) * .15), transparent);
+  }
+}
+@keyframes c-sf-top { from { --sf-top: 0px; } to { --sf-top: var(--sf-size); } }
+@keyframes c-sf-bottom { from { --sf-bottom: var(--sf-size); } to { --sf-bottom: 0px; } }
+
+/* button press squish (CDS .cds-btn-squish) */
+.c-squish { transition: transform var(--spring-bouncy-dur) var(--spring-bouncy); }
+.c-squish:active { transform: scale(0.975); transition: transform 0.1s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .c-dots i, .c-shimmer, .c-skeleton, .c-skeleton::after, .c-progress::after, .c-status-dot { animation: none !important; }
+  .c-dots i { opacity: 1; }
+  .c-shimmer { -webkit-text-fill-color: currentColor; background: none; }
+}
+
+/* ================================================================ reasoning glow (long thinking / agent at work)
+ * Put .c-glow on the composer, a card or the thinking accordion while the model works; remove it when done.
+ * <div class="c-sweep"></div> = a thin bar sweeping along the bottom edge of the same container.
+ */
+.c-glow { animation: c-glow 1.8s ease-in-out infinite; }
+.c-glow[data-kind="halo"] { animation-name: c-halo; animation-duration: 2.2s; }
+@keyframes c-glow {
+  0%, 100% { box-shadow: var(--shadow-1, 0 4px 12px rgb(0 0 0 / 0.08)), 0 0 0 1.5px color-mix(in srgb, var(--accent) 70%, transparent), 0 0 14px 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+  50%      { box-shadow: var(--shadow-1, 0 4px 12px rgb(0 0 0 / 0.08)), 0 0 0 1.5px var(--accent), 0 0 18px 5px color-mix(in srgb, var(--accent) 34%, transparent); }
+}
+@keyframes c-halo {
+  0%, 100% { box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--accent) 60%, transparent), 0 0 12px 2px color-mix(in srgb, var(--accent) 18%, transparent); }
+  50%      { box-shadow: 0 0 0 1.5px var(--accent), 0 0 16px 4px color-mix(in srgb, var(--accent) 30%, transparent); }
+}
+.c-sweep { position: relative; height: 2px; overflow: hidden; border-radius: 2px; background: var(--alpha-1); }
+.c-sweep::after { content: ""; position: absolute; inset: 0; width: 30%; background: linear-gradient(90deg, transparent, var(--accent), transparent); animation: c-sweep 1.1s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+@keyframes c-sweep { from { transform: translateX(-100%); } to { transform: translateX(350%); } }
+
+/* ================================================================ status label swap
+ * Stacked labels in one cell; the one with [data-active] shows, the others leave upward.
+ * <span class="c-swap" aria-live="polite"><span data-active>正在搜索…</span><span>正在读取 3 个文件</span><span>已完成</span></span>
+ * JS: move data-active to the next span. Widths animate to the active label.
+ */
+.c-swap { display: inline-grid; vertical-align: bottom; overflow: hidden; }
+.c-swap > * { grid-area: 1 / 1; white-space: nowrap; opacity: 0; transform: translateY(0.7em); filter: blur(2px); transition: opacity 0.22s ease-out, transform 0.32s var(--ease-out-expo), filter 0.22s ease-out; pointer-events: none; visibility: hidden; }
+.c-swap > [data-active] { opacity: 1; transform: none; filter: none; pointer-events: auto; visibility: visible; transition-delay: 0.06s; }
+.c-swap > [data-was] { transform: translateY(-0.7em); visibility: visible; }
+
+/* ================================================================ interactive card (hover lift) */
+.c-card-hover { transition: box-shadow 0.2s var(--ease-out-expo), transform 0.2s var(--ease-out-expo); cursor: pointer; }
+.c-card-hover:hover { transform: translateY(-1.5px); box-shadow: 0 0 0 1px var(--line-strong), 0 6px 18px rgb(0 0 0 / 0.07); }
+.c-card-hover:active { transform: none; transition-duration: 0.08s; }
+[data-mode="dark"] .c-card-hover:hover { box-shadow: 0 0 0 1px var(--line-strong), 0 6px 18px rgb(0 0 0 / 0.35); }
+
+/* ================================================================ horizontal scroll fade (chip rows, tabs, attachment strips) */
+@property --sf-left { syntax: "<length>"; inherits: false; initial-value: 0px; }
+@property --sf-right { syntax: "<length>"; inherits: false; initial-value: 0px; }
+.c-scroll-fade-x { --sf-size: 32px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+.c-scroll-fade-x::-webkit-scrollbar { display: none; }
+@supports (animation-timeline: scroll()) {
+  .c-scroll-fade-x {
+    animation: c-sf-left linear both, c-sf-right linear both;
+    animation-timeline: scroll(self inline), scroll(self inline);
+    animation-range: 0 var(--sf-size), calc(100% - var(--sf-size)) 100%;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--sf-left), #000 calc(100% - var(--sf-right)), transparent);
+            mask-image: linear-gradient(to right, transparent, #000 var(--sf-left), #000 calc(100% - var(--sf-right)), transparent);
+  }
+}
+@keyframes c-sf-left { from { --sf-left: 0px; } to { --sf-left: var(--sf-size); } }
+@keyframes c-sf-right { from { --sf-right: var(--sf-size); } to { --sf-right: 0px; } }
+
+/* ================================================================ attachment card with thumbnail
+ * <figure class="c-attach-card" data-progress="40" style="--p:40">  (drop data-progress when uploaded)
+ *   <img src="…" alt="">  or  <span class="c-attach-kind">PDF</span>
+ *   <figcaption><b>茶单.pdf</b><small>PDF · 240 KB</small></figcaption>
+ *   <button class="c-attach-x" aria-label="移除">×</button>
+ * </figure>
+ */
+.c-attach-strip { display: flex; gap: 8px; padding: 2px 2px 6px; }
+.c-attach-card {
+  position: relative; flex: none; width: 168px; margin: 0; display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center;
+  padding: 8px 10px 8px 8px; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line);
+  animation: c-grow-in 250ms var(--ease-decel); overflow: hidden;
+}
+.c-attach-card > img, .c-attach-card > .c-attach-kind { width: 40px; height: 40px; border-radius: var(--radius-sm); object-fit: cover; font-size: 10px; }
+.c-attach-card figcaption { min-width: 0; display: grid; gap: 1px; }
+.c-attach-card b { font-weight: 500; font-size: 12.5px; color: var(--text-1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.c-attach-card small { font: 10.5px var(--font-mono); color: var(--text-3); }
+.c-attach-card[data-variant="image"] { width: 72px; height: 72px; padding: 0; display: block; }
+.c-attach-card[data-variant="image"] > img { width: 100%; height: 100%; border-radius: 0; }
+.c-attach-card[data-variant="image"] figcaption { display: none; }
+.c-attach-x { position: absolute; top: 4px; right: 4px; width: 18px; height: 18px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--text-1); color: var(--surface-0); font: 12px/1 var(--font-body); cursor: pointer; opacity: 0; transition: opacity 0.15s; }
+.c-attach-card:hover .c-attach-x, .c-attach-x:focus-visible { opacity: 1; }
+@media (hover: none) { .c-attach-x { opacity: 1; } }
+.c-attach-card[data-progress]::after { content: ""; position: absolute; left: 0; bottom: 0; height: 2px; width: calc(var(--p, 0) * 1%); background: var(--accent); transition: width 0.3s ease-out; }
+.c-attach-card[data-progress] > img { opacity: 0.55; }
+
+/* ================================================================ token / context gauge
+ * <span class="c-gauge" style="--value:62" role="meter" aria-valuenow="62" aria-valuemin="0" aria-valuemax="100" aria-label="上下文已用 62%"></span>
+ * data-level="warn" (≥ 80) / "full" (≥ 95) — set from your code.
+ */
+@property --gauge { syntax: "<number>"; inherits: false; initial-value: 0; }
+.c-gauge {
+  --gauge-color: var(--text-2); --gauge: var(--value, 0);
+  width: 16px; height: 16px; flex: none; display: inline-block; vertical-align: middle; border-radius: 50%;
+  background: conic-gradient(var(--gauge-color) calc(var(--gauge) * 1%), var(--alpha-2) 0);
+  -webkit-mask: radial-gradient(circle, transparent 4.5px, #000 5px); mask: radial-gradient(circle, transparent 4.5px, #000 5px);
+  transition: --gauge 0.6s var(--ease-out-expo);
+}
+.c-gauge[data-level="warn"] { --gauge-color: var(--warning); }
+.c-gauge[data-level="full"] { --gauge-color: var(--danger); }
+.c-gauge-row { display: flex; align-items: center; gap: 8px; padding: 6px 10px; font: 11.5px var(--font-mono); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.c-gauge-bar { flex: 1; height: 4px; border-radius: 2px; background: var(--alpha-2); overflow: hidden; }
+.c-gauge-bar > i { display: block; height: 100%; width: calc(var(--value, 0) * 1%); background: var(--text-2); border-radius: inherit; transition: width 0.6s var(--ease-out-expo); }
+.c-gauge-bar[data-level="warn"] > i { background: var(--warning); }
+.c-gauge-bar[data-level="full"] > i { background: var(--danger); }
+
+/* ================================================================ @mentions
+ * In text: <span class="c-mention">@茶单.md</span>   Suggestions: a .c-menu with .c-menu-item > .c-menu-icon
+ */
+.c-mention { display: inline-flex; align-items: center; gap: 3px; padding: 0 5px; border-radius: var(--radius-xs); background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--text-1); font-weight: 500; white-space: nowrap; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.c-menu-item:has(> .c-menu-icon) { grid-template-columns: 22px 1fr auto; }
+.c-menu-item > .c-menu-icon { grid-row: 1 / 3; width: 22px; height: 22px; display: grid; place-items: center; border-radius: var(--radius-xs); background: var(--alpha-1); color: var(--text-2); font: 600 10px var(--font-mono); }
+.c-menu-item:has(> .c-menu-icon) small { grid-column: 2; }
+.c-menu-item[aria-selected="true"] { background: var(--alpha-2); }
+.c-menu mark { background: none; color: var(--text-1); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 2px; }
+
+/* ================================================================ diff view (streams line by line)
+ * <figure class="c-diff" data-streaming>
+ *   <figcaption><code>menu/tea.md</code><span class="c-diff-add">+3</span><span class="c-diff-del">−1</span></figcaption>
+ *   <pre><span class="c-diff-line" data-op="ctx" data-n="12">…</span><span class="c-diff-line" data-op="del" data-n="13">…</span><span class="c-diff-line" data-op="add" data-n="13">…</span></pre>
+ * </figure>
+ * Append .c-diff-line nodes as they arrive; each fades in. Remove data-streaming when done.
+ */
+.c-diff { margin: 0; border-radius: var(--radius-lg); background: var(--surface-raised); box-shadow: 0 0 0 1px var(--line); overflow: hidden; font-size: 12.5px; }
+.c-diff > figcaption { display: flex; align-items: center; gap: 8px; padding: 7px 12px; border-bottom: 1px solid var(--line); background: var(--surface-1); color: var(--text-2); }
+.c-diff > figcaption code { font: 12px var(--font-mono); margin-right: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.c-diff-add, .c-diff-del { font: 500 11.5px var(--font-mono); font-variant-numeric: tabular-nums; }
+.c-diff-add { color: var(--success); }
+.c-diff-del { color: var(--danger); }
+.c-diff > pre { margin: 0; padding: 6px 0; overflow-x: auto; font: 12.5px/1.6 var(--font-mono); color: var(--text-1); }
+.c-diff-line { display: block; padding: 0 12px 0 0; white-space: pre; animation: c-diff-in 0.28s var(--ease-out-expo) both; }
+.c-diff-line::before { content: attr(data-n); display: inline-block; width: 3.2em; padding-right: 0.8em; text-align: right; color: var(--text-3); opacity: 0.7; user-select: none; }
+.c-diff-line::after { content: none; }
+.c-diff-line[data-op="add"] { background: color-mix(in srgb, var(--success) 10%, transparent); box-shadow: inset 2px 0 var(--success); }
+.c-diff-line[data-op="del"] { background: color-mix(in srgb, var(--danger) 9%, transparent); box-shadow: inset 2px 0 var(--danger); color: var(--text-2); text-decoration: line-through; text-decoration-color: color-mix(in srgb, var(--danger) 45%, transparent); }
+.c-diff[data-streaming] .c-diff-line:last-child::after { content: ""; display: inline-block; width: 0.5em; height: 1.1em; margin-left: 1px; vertical-align: text-bottom; background: var(--accent); animation: c-dot-blink 1s steps(2) infinite; }
+@keyframes c-diff-in { from { opacity: 0; transform: translateX(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .c-glow, .c-sweep::after, .c-diff-line { animation: none !important; }
+  .c-glow { box-shadow: 0 0 0 1.5px var(--accent); }
+}
+
+/* ================================================================ DASHBOARD / ADMIN KIT
+ * Shell:  <div class="c-app" data-full data-aside> nav.c-side · main.c-main (header.c-topbar + .c-main-scroll) · aside.c-aside </div>
+ * Drawers: below 1100px the aside slides in from the right, below 720px the side nav from the left;
+ *          open with [data-c-drawer="side|aside"] buttons (claude-app.js). Markup and rules: references/app.md.
+ */
+.c-app[data-full] { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
+.c-app[data-full] > .c-side { overflow-y: auto; }
+.c-app[data-full] .c-main { min-height: 0; }
+.c-app[data-aside] { grid-template-columns: 232px minmax(0, 1fr) 340px; }
+.c-main-scroll { container-type: inline-size; }
+.c-aside { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--surface-1); box-shadow: -1px 0 0 var(--line); }
+.c-aside-head { display: flex; align-items: center; gap: 8px; height: 56px; flex: none; padding: 0 12px 0 16px; border-bottom: 1px solid var(--line); font: 500 15px/1 var(--font-display); }
+.c-aside-head .c-icon-btn { margin-left: auto; }
+.c-aside-body { flex: 1; min-height: 0; overflow-y: auto; padding: 16px; display: grid; gap: 14px; align-content: start; }
+.c-aside-dock { flex: none; padding: 0 12px 12px; }
+/* compact chat for side panels */
+.c-aside .c-msg-ai { font-size: 15px; line-height: 1.65; }
+.c-aside .c-msg-user { max-width: 92%; padding: 8px 12px; font-size: 14px; border-radius: 14px; }
+.c-aside .c-composer { padding: 10px 10px 8px; border-radius: 16px; box-shadow: 0 0 0 1px var(--line); }
+.c-aside .c-composer textarea { font-size: 14px; min-height: 40px; }
+.c-aside .c-tool-actions .c-btn { height: 30px; padding: 0 10px; font-size: 13px; }
+
+/* top bar inside .c-main */
+.c-topbar { display: flex; align-items: center; gap: 12px; height: 56px; flex: none; padding: 0 clamp(12px, 3vw, 28px); border-bottom: 1px solid var(--line); background: var(--surface-0); }
+.c-topbar-actions { margin-left: auto; display: flex; align-items: center; gap: 4px; }
+.c-search { position: relative; flex: 1; max-width: 420px; }
+.c-search .c-icon { position: absolute; left: 11px; top: 50%; translate: 0 -50%; --icon: 17px; color: var(--text-3); pointer-events: none; }
+.c-search .c-input { height: 36px; padding-left: 36px; background: var(--alpha-1); box-shadow: none; }
+.c-search .c-input:focus { background: var(--surface-raised); box-shadow: inset 0 0 0 1px var(--alpha-3); }
+.c-avatar { display: inline-grid; place-items: center; flex: none; width: var(--size, 32px); height: var(--size, 32px); border-radius: 50%;
+  background: var(--surface-2); color: var(--text-2); font: 500 calc(var(--size, 32px) * 0.42) / 1 var(--font-display); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+.c-avatar > img { width: 100%; height: 100%; object-fit: cover; }
+.c-drawer-btn { display: none; }
+
+/* drawers */
+@media (max-width: 1100px) {
+  .c-app[data-aside] { grid-template-columns: 232px minmax(0, 1fr); }
+  .c-app[data-aside] > .c-aside { position: fixed; z-index: 60; top: 0; right: 0; bottom: 0; width: min(360px, 92vw); box-shadow: var(--shadow-popover, 0 8px 24px rgb(0 0 0 / .15));
+    translate: 100% 0; transition: translate var(--spring-heavy-dur) var(--spring-heavy); }
+  .c-app[data-open="aside"] > .c-aside { translate: 0 0; }
+  .c-drawer-btn[data-c-drawer="aside"] { display: inline-grid; }
+}
+@media (max-width: 720px) {
+  .c-app, .c-app[data-aside] { grid-template-columns: minmax(0, 1fr); }
+  .c-app > .c-side { position: fixed; z-index: 60; top: 0; left: 0; bottom: 0; width: min(280px, 86vw); translate: -100% 0; transition: translate var(--spring-heavy-dur) var(--spring-heavy); }
+  .c-app[data-open="side"] > .c-side { translate: 0 0; box-shadow: var(--shadow-popover, 0 8px 24px rgb(0 0 0 / .15)); }
+  .c-drawer-btn[data-c-drawer="side"] { display: inline-grid; }
+  .c-topbar .c-hide-sm { display: none; }
+}
+.c-app[data-open]::after { content: ""; position: fixed; inset: 0; z-index: 55; background: rgb(0 0 0 / 0.28); animation: c-fade-in 0.2s ease both; }
+@keyframes c-fade-in { from { opacity: 0; } }
+
+/* page header inside the main area */
+.c-page-head { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 24px; margin-bottom: 24px; }
+.c-page-head > :last-child:not(:first-child) { margin-left: auto; }
+
+/* dashboard grids — respond to the MAIN area's width (container query), not the window */
+.c-dash { display: grid; gap: 16px; }
+.c-kpis { display: grid; gap: 16px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@container (max-width: 760px) { .c-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (max-width: 400px) { .c-kpis { grid-template-columns: minmax(0, 1fr); } }
+.c-dash-2-1 { display: grid; gap: 16px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); align-items: start; }
+.c-dash-1-1 { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
+@container (max-width: 860px) { .c-dash-2-1, .c-dash-1-1 { grid-template-columns: minmax(0, 1fr); } }
+
+/* panel = dashboard card with a header row */
+.c-panel { background: var(--surface-raised); border-radius: var(--radius-xl); box-shadow: 0 0 0 1px var(--line); padding: 18px 20px 20px; min-width: 0; }
+.c-panel-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.c-panel-head > h2, .c-panel-head > h3 { margin: 0; font: 500 16px/1.3 var(--font-display); color: var(--text-1); }
+.c-panel-head > :last-child:not(:first-child) { margin-left: auto; }
+
+/* KPI tile */
+.c-kpi { background: var(--surface-raised); border-radius: var(--radius-xl); box-shadow: 0 0 0 1px var(--line); padding: 16px 18px; display: grid; gap: 6px; }
+.c-kpi-label { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-3); }
+.c-kpi-label .c-icon { --icon: 16px; }
+.c-kpi-value { font: 500 30px/1.1 var(--font-display); color: var(--text-1); font-variant-numeric: tabular-nums; }
+.c-kpi-value small { font: 400 13px var(--font-body); color: var(--text-3); margin-left: 4px; }
+.c-delta { display: inline-flex; align-items: center; gap: 3px; font-size: 12.5px; color: var(--text-3); font-variant-numeric: tabular-nums; }
+.c-delta::before { font-size: 10px; }
+.c-delta[data-dir="up"]::before { content: "▲"; } .c-delta[data-dir="down"]::before { content: "▼"; }
+.c-delta[data-dir="up"] { color: var(--success); } .c-delta[data-dir="down"] { color: var(--danger); }
+.c-delta[data-good="down"][data-dir="down"] { color: var(--success); } .c-delta[data-good="down"][data-dir="up"] { color: var(--danger); }  /* refunds, costs */
+
+/* status badge */
+.c-badge { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 999px; white-space: nowrap;
+  font-size: 12px; font-weight: 500; color: var(--tone, var(--text-2)); background: color-mix(in srgb, var(--tone, var(--text-3)) 11%, transparent); }
+.c-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.c-badge[data-tone="success"] { --tone: var(--success); }
+.c-badge[data-tone="warning"] { --tone: var(--warning); }
+.c-badge[data-tone="danger"]  { --tone: var(--danger); }
+.c-badge[data-tone="info"]    { --tone: var(--info); }
+.c-badge[data-tone="accent"]  { --tone: var(--accent); }
+
+/* meter (stock, quota, progress to target) */
+.c-meter { display: block; height: 6px; border-radius: 3px; background: var(--alpha-2); overflow: hidden; }
+.c-meter > i { display: block; height: 100%; width: var(--v, 50%); border-radius: inherit; background: var(--tone, var(--text-2)); }
+.c-meter[data-tone="danger"] { --tone: var(--danger); } .c-meter[data-tone="warning"] { --tone: var(--warning); } .c-meter[data-tone="success"] { --tone: var(--success); }
+
+/* row list (stock alerts, activity, notifications) */
+.c-rows { list-style: none; margin: 0; padding: 0; display: grid; }
+.c-rows > li { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); min-width: 0; }
+.c-rows > li:first-child { border-top: 0; padding-top: 4px; }
+.c-rows-main { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.c-rows-main > b { font-weight: 500; color: var(--text-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.c-rows-main > small { font-size: 12.5px; color: var(--text-3); }
+
+/* charts: <svg class="c-chart" viewBox="0 0 600 220"> with g.grid line, path.s1 / .s1-area / .s2, circle.dot, text */
+.c-chart { display: block; width: 100%; height: auto; overflow: visible; }
+.c-chart .grid line, .c-chart .axis { stroke: var(--chart-grid); stroke-width: 1; }
+.c-chart text { fill: var(--chart-label); font: 11px var(--font-mono); }
+.c-chart .s1 { fill: none; stroke: var(--chart-1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.c-chart .s1-area { fill: var(--chart-1); opacity: 0.08; stroke: none; }
+.c-chart .s2 { fill: none; stroke: var(--chart-2); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.c-chart .s3 { fill: none; stroke: var(--chart-3); stroke-width: 1.5; }
+.c-chart .bar { fill: var(--chart-3); opacity: 0.85; } .c-chart .bar.s1-bar { fill: var(--chart-1); opacity: 1; }
+.c-chart .dot { fill: var(--surface-raised); stroke: var(--chart-1); stroke-width: 2; }
+.c-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12.5px; color: var(--text-3); }
+.c-legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.c-legend i { width: 14px; height: 0; border-top: 2px solid var(--chart-1); }
+.c-legend i[data-s="2"] { border-top: 1.5px dashed var(--chart-2); } .c-legend i[data-s="3"] { border-top-color: var(--chart-3); }

@@ -1,0 +1,63 @@
+/*
+ * 水墨 Ink — xuan paper, five tones of ink, a single cinnabar seal.
+ * The default guofeng theme; closest to Claude (cinnabar ≈ clay shifted red).
+ * Load after claude-base.css and guofeng.css.
+ */
+[data-gf-theme="ink"] {
+  --accent: #b04530;            /* 朱砂, deepened so accent text passes 4.5:1 on xuan */
+  --accent-hover: #96382a;
+  --on-accent: #fffaf0;
+  --font-display: var(--gf-font-song);
+  --font-accent: var(--gf-font-brush);
+  --gf-seal: var(--gf-zhuhong);
+  --gf-seal-ink: #fbf3e6;
+  --gf-pattern-color: var(--gf-mo-dan);
+  --gf-mount: var(--gf-ling);
+  --gf-mountain-1: #9a8c7c;
+  --gf-mountain-2: #5d5148;
+  --gf-texture-kind: xuan;
+}
+
+[data-gf-theme="ink"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: var(--gf-xuan);
+  --surface-1: #eee5d2;
+  --surface-2: #e7dcc5;
+  --surface-raised: #faf6ec;
+  --line: #ddd1b9;
+  --line-strong: #c6b79c;
+  --text-1: var(--gf-mo-jiao);
+  --text-2: #4a4038;
+  --text-3: #6c5f50;
+  --primary: var(--gf-mo-jiao);
+  --on-primary: var(--gf-xuan);
+  --focus: var(--gf-mo-jiao);
+  --tint: 31 26 22;
+}
+
+[data-gf-theme="ink"][data-mode="dark"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #171411;
+  --surface-1: #1e1a16;
+  --surface-2: #29231d;
+  --surface-raised: #221d18;
+  --line: rgb(236 227 208 / 0.1);
+  --line-strong: rgb(236 227 208 / 0.2);
+  --text-1: #ece3d0;
+  --text-2: #c2b59f;
+  --text-3: #a09380;
+  --primary: #ece3d0;
+  --on-primary: #171411;
+  --focus: #ece3d0;
+  --tint: 236 227 208;
+  --gf-mount: #3a3229;
+  --gf-mountain-1: #6d6253;
+  --gf-mountain-2: #a39582;
+  --gf-pattern-color: var(--gf-mo-qing);
+}
+
+/* dark accent + seal at every level (dianmo keeps Claude's dark surfaces) */
+[data-gf-theme="ink"][data-mode="dark"] {
+  --accent: #e0765c;
+  --accent-hover: #ea8a72;
+  --on-accent: #1a1512;
+  --gf-seal: #e06a50;
+}

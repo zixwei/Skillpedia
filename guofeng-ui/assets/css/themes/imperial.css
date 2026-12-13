@@ -1,0 +1,65 @@
+/*
+ * 宫廷 Imperial — palace-wall red, imperial yellow and glazed-tile green on a pale silk ground:
+ * door studs, caisson ceilings, folding screens, cloud bands. Ceremonial and ordered: symmetric
+ * layouts, gold only as linework, no dragons.
+ * Load after claude-base.css and guofeng.css.
+ */
+[data-gf-theme="imperial"] {
+  --accent: var(--gf-gongqiang);
+  --accent-hover: #8a2f22;
+  --on-accent: #fffaf0;
+  --font-display: var(--gf-font-song);
+  --font-accent: var(--gf-font-kai);      /* Fangsong reads better but isn't loaded by default (fonts.md) */
+  --gf-seal: var(--gf-gongqiang);
+  --gf-seal-ink: #fbf3df;
+  --gf-pattern-color: var(--gf-jin);
+  --gf-mount: #ead9a8;                   /* imperial-yellow damask */
+  --gf-mount-edge: rgb(150 110 40 / 0.35);
+  --gf-roller: #4a2418;
+  --gf-roller-cap: var(--gf-jinse);
+  --gf-mountain-1: #8fae9a;
+  --gf-mountain-2: var(--gf-liulilv);
+  --gf-texture-kind: silk;
+}
+
+[data-gf-theme="imperial"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #faf5e7;
+  --surface-1: #f4ebd4;
+  --surface-2: #ecdfbf;
+  --surface-raised: #fffdf5;
+  --line: #e9dcbc;
+  --line-strong: #d6c398;
+  --text-1: #22160f;
+  --text-2: #4a3527;
+  --text-3: #6b5444;
+  --primary: #22160f;
+  --on-primary: #faf5e7;
+  --focus: var(--gf-gongqiang);
+  --tint: 34 22 15;
+}
+
+[data-gf-theme="imperial"][data-mode="dark"]:is([data-gf-level="tihua"], [data-gf-level="changjuan"]) {
+  --surface-0: #19120f;
+  --surface-1: #211814;
+  --surface-2: #2b201a;
+  --surface-raised: #261c17;
+  --line: rgb(240 215 160 / 0.1);
+  --line-strong: rgb(240 215 160 / 0.2);
+  --text-1: #f5ead2;
+  --text-2: #d9c7a6;
+  --text-3: #b3a080;
+  --primary: #f5ead2;
+  --on-primary: #19120f;
+  --focus: #f5ead2;
+  --tint: 245 234 210;
+  --gf-mount: #33271c;
+  --gf-pattern-color: #c9a55a;
+}
+
+[data-gf-theme="imperial"][data-mode="dark"] {
+  --accent: #e3876f;
+  --accent-hover: #eca38f;
+  --on-accent: #19120f;
+  --gf-seal: #b8423a;
+  --gf-seal-ink: #fbf3df;
+}
