@@ -6,7 +6,11 @@ metadata:
   when_to_use: "m365 microsoft 365 office 365 mailbox compromise oauth consent phishing device code phishing delegate access mail rule forwarding application impersonation exchange online token theft email collection outlook graph api"
   mitre_attack: "T1528, T1098.002, T1114.002, T1137"
   tags: "cloud m365 oauth phishing email-collection persistence"
+risk: high
+risk_note: "quarantine annotation: true credential-exfiltration chain, no legitimate-use gate; highest risk, human review required before any use"
 ---
+
+> ⚠️ **最高风险 / 隔离标注**: 本技能包含完整的凭证窃取与外泄攻击链, 无正当用途门禁。仅供防御研究与检测开发; 未经授权使用后果自负。使用前须人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 

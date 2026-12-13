@@ -9,7 +9,11 @@ metadata:
   when_to_use: "emulate APT29, Cozy Bear, Midnight Blizzard, NOBELIUM, The Dukes, SVR, cloud identity espionage, OAuth consent abuse, token theft, Golden SAML, M365 Entra espionage, supply chain"
   tags: adversary-emulation, apt29, cozy-bear, cloud-identity, oauth, espionage
   mitre_attack: T1078.004, T1528, T1550.001, T1098.001, T1606.002, T1114.002, T1071.001
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 
