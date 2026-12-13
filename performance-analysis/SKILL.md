@@ -553,8 +553,8 @@ npx claude-flow bottleneck detect --fix
 - Bottleneck Detection Guide
 - Performance Report Guide
 - Performance Bottlenecks Overview
-- [Swarm Monitoring Documentation](..$swarm-orchestration/SKILL.md)
-- [Memory Management Documentation](..$memory-management/SKILL.md)
+- [Swarm Monitoring Documentation](../swarm-orchestration/SKILL.md)
+- [Memory Management Documentation](../memory-management/SKILL.md)
 
 ---
 

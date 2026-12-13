@@ -68,9 +68,9 @@ security vulnerability report.
   crashing `crash.js` scripts, or logs) and ensure they are either uploaded to
   Buganizer or moved to a permanent location outside the worktree if requested
   by the user.
-- **Official Documentation**: Consult [SECURITY.md](../../../SECURITY.md) for
+- **Official Documentation**: Consult SECURITY.md for
   high-level threat models and entry points. Always refer to
-  [triaging.md](../../../docs/security/triaging.md) for the definitive rules on
+  triaging.md for the definitive rules on
   labeling and classification.
 - **Strict Subagent Delegation**: To maintain a lean context, the Orchestrator
   **MUST NOT** call Buganizer, Gerrit, or local execution tools directly during
@@ -250,7 +250,7 @@ Draft a short, precise synthesis based on verified subagent findings.
 
   - **Proposed Severity** (1 line): Provide the severity (e.g., `S1` or `S2`)
     and proposed priority (if it needs adjustment) based on
-    [triaging.md](../../../docs/security/triaging.md), where priority is at
+    triaging.md, where priority is at
     least the severity for active vulnerabilities, can be lower than severity
     for `Security_Impact-None` (e.g., `S1` -> `P2`), and should be lowered
     (e.g., `P2` or `P3`) when downgrading to a non-security `Bug`.

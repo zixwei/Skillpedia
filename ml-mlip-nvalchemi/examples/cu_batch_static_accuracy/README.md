@@ -111,7 +111,7 @@ venv/run mlip python skills/ml-mlip-nvalchemi/scripts/run_md_benchmark.py --env 
   forward, and about 1.4× is the ceiling for this workload with the current stack (mace-torch
   0.3.16, nvalchemi-toolkit 0.2.0, no cuEquivariance). The stored 11.1 s (June 2026, mace-torch
   0.3.15) implies a forward 3.6× faster than today's. The 2.0.0 neighbor-cache guard adds only
-  6–8 % for MACE ([verification report](../../../../docs/verification/nvalchemi-neighbor-cache.md)),
+  6–8 % for MACE (verification report),
   so it does not explain the gap. As `SKILL.md` warns, historical speedups do not certify the
   current release.
 - **TensorNet batched MD was stopped for memory safety.** GPU use jumped above 37 GB (from below

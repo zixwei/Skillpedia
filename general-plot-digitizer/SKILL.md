@@ -28,7 +28,7 @@ ${CLAUDE_SKILL_DIR}/../../venv/run cpu python ${CLAUDE_SKILL_DIR}/scripts/plot_u
 ```
 This produces `plot_grid.png` with a labeled pixel grid for precise coordinate reading.
 
-2. **Prompt the VLM** to analyze `plot_grid.png` (not the raw image). Use the built-in vision capabilities or the `notify_user` VLM inspection tool. Provide the prompt guidelines from [scripts/vlm_prompt_template.txt](scripts/vlm_prompt_template.txt).
+2. **Prompt the VLM** to analyze `plot_grid.png` (not the raw image). Use the built-in vision capabilities or the `notify_user` VLM inspection tool. Provide the prompt guidelines from scripts/vlm_prompt_template.txt.
 
 3. **Expected VLM output** — a natural-language report covering:
    - Axis labels, numeric ranges, and directions (is X reversed?).
@@ -179,7 +179,7 @@ Full flag list: `python ${CLAUDE_SKILL_DIR}/scripts/digitize_pipeline.py --help`
 ## Resources
 
 - [resources/metadata_schema.json](resources/metadata_schema.json) — full metadata schema
-- [scripts/vlm_prompt_template.txt](scripts/vlm_prompt_template.txt) — VLM prompt guidelines
+- scripts/vlm_prompt_template.txt — VLM prompt guidelines
 - [scripts/suggest_colors.py](scripts/suggest_colors.py) — dominant color detection for unknown curve colors
 
 ## Related Skills

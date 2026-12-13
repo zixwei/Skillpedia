@@ -5,7 +5,7 @@ description: Match Zotero metadata and attachments, cache text, identify duplica
 
 # Zotero Library Screening
 
-Read [shared contract](../../references/shared-contract.md) and [large-corpus workflow](../../references/large-corpus.md).
+Read shared contract and large-corpus workflow.
 
 Use the local Zotero API when available. Database access requires authorization beyond an attachment-folder-only request. Use zotero_metadata.py in read-only mode; do not bypass locks. Backup use must disclose its snapshot date and matching coverage.
 
