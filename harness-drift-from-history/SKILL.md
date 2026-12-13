@@ -62,4 +62,4 @@ Distance:              0
 
 ## Implementation
 
-[`scripts/drift-from-history.mjs`](../../scripts/drift-from-history.mjs)
+`scripts/drift-from-history.mjs`
