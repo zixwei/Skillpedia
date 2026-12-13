@@ -1,6 +1,6 @@
 # Home Scenes and Everyday Use
 
-家居场景种草与使用展示 · [Instructions](SKILL.md) · [Metadata](template.json)
+家居场景种草与使用展示 · [Instructions](SKILL.md) · Metadata
 
 <img src="https://static.popost.ai/templates/tiktok-home-product-lifestyle-scenes/cover-5bf50c323a7d.webp" width="180" alt="Animated cover">
 
