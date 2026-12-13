@@ -32,7 +32,7 @@ Assign absolute integer frame boundaries to the edit. Protect text holds indepen
 
 ## Use precise geometric primitives
 
-Import `ratio-geometry.mjs` as a plain JavaScript module. It supplies coordinates and constants without a renderer, film layout, palette, clock or soundtrack.
+Import [ratio-geometry.mjs](../scripts/ratio-geometry.mjs) as a plain JavaScript module. It supplies coordinates and constants without a renderer, film layout, palette, clock or soundtrack.
 
 | API | Contract |
 | --- | --- |

@@ -25,7 +25,7 @@ Choose only moves supported by the edit. A contour can be drawn by hand to descr
 
 ## Animate a margin independently
 
-turnWindow returns clockwise polygon points in screen pixels. Close the path for a stroke or mask. Draw captions separately at their original coordinates. For a clean exterior image, combine the polygon with the canvas rectangle using an even-odd clip, then restore the context before drawing words.
+[turnWindow](../scripts/turn-window.mjs) returns clockwise polygon points in screen pixels. Close the path for a stroke or mask. Draw captions separately at their original coordinates. For a clean exterior image, combine the polygon with the canvas rectangle using an even-odd clip, then restore the context before drawing words.
 
 ```js
 const turn = {

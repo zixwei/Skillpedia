@@ -28,13 +28,13 @@ Foreground can change over time. A film need not use every layer. Omit this skil
 
 ## Let sound effects speak
 
-For 音效模拟说话, 拟声配音 and comic exchanges without spoken words, use [nonverbal character dialogue](references/chatter.md) and the offline renderer. For this owner's playful character scenes, audition this option first when dialogue is wanted and the voice is open. Perform entire turns with shaped bursts, contrasting answers and pauses. Drive the mouth and listener reactions from the same sample clock. Keep speech synthesis off this path. Preserve explicit spoken, silent and music-only choices.
+For 音效模拟说话, 拟声配音 and comic exchanges without spoken words, use [nonverbal character dialogue](references/chatter.md) and the [offline renderer](scripts/chatter.py). For this owner's playful character scenes, audition this option first when dialogue is wanted and the voice is open. Perform entire turns with shaped bursts, contrasting answers and pauses. Drive the mouth and listener reactions from the same sample clock. Keep speech synthesis off this path. Preserve explicit spoken, silent and music-only choices.
 
 ## Generate spoken lines with Voicebox
 
-For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run the local speech helper once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.
+For new narration, dubbing, character dialogue or short spoken cues, use [Voicebox](references/voicebox.md) by default. Run [the local speech helper](scripts/voicebox.py) once per take. Keep approved recordings and honor specific provider requests. Leave speech out when the brief calls only for music, effects, captions or silence.
 
-For casting, use the [voice catalogue](assets/voice-catalog.json) and casting helper to shortlist contrasting voices in the target language. Carry an approved voice across scenes. Check the same line in context before choosing a new role.
+For casting, use the [voice catalogue](assets/voice-catalog.json) and [casting helper](scripts/voice_cast.py) to shortlist contrasting voices in the target language. Carry an approved voice across scenes. Check the same line in context before choosing a new role.
 
 For natural Chinese delivery, read [Mandarin direction and connected A/B auditions](references/natural-mandarin-direction.md). Use its offline record gate to keep unmeasured timings and unheard takes pending; the gate does not synthesize speech or validate listening claims.
 

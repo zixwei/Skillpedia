@@ -5,7 +5,7 @@ this helper for repeatable seeks, frame rendering, and playback at changing
 frame rates. It solves a damped spring with a constant target during each motion
 segment; it does not integrate one frame into the next.
 
-Use the dependency-free spring sampler. Resolve its actual package root through the director; standalone and bundled installations can live at different paths.
+Use the dependency-free [spring sampler](../scripts/spring.mjs). Resolve its actual package root through the director; standalone and bundled installations can live at different paths.
 
 ## Parameters
 

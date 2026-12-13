@@ -25,7 +25,7 @@ Keep the score, local contacts, environmental response and room tone editable. M
 
 ## Align synchronized angles
 
-Use planActionEdit for one uninterrupted action seen by cameras with known offsets or by different views of one simulation. Mark the same contact in each untrimmed view. Check a second shared landmark for clock drift. For mismatched takes, repeated actions, variable speed inside a view or an intentional time jump, use a separate time map. This helper assumes one second of action spans one second in each unretimed source.
+Use [planActionEdit](../scripts/action-edit.mjs) for one uninterrupted action seen by cameras with known offsets or by different views of one simulation. Mark the same contact in each untrimmed view. Check a second shared landmark for clock drift. For mismatched takes, repeated actions, variable speed inside a view or an intentional time jump, use a separate time map. This helper assumes one second of action spans one second in each unretimed source.
 
 ```js
 import { planActionEdit } from './scripts/action-edit.mjs';

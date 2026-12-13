@@ -93,10 +93,10 @@ ships here in the Angular reference folder.
 
 | Script | Purpose |
 |--------|---------|
-| `check-org-api-version.sh` | Precondition 4 — org supports API v68.0+ |
-| `detect-bundle-type.sh` | Precondition 5 — classify B2E / B2C / internal |
-| `check-manifest-registered.sh --framework angular` | Step 3 — every `translate` key is registered in the manifest (`--framework angular` selects the `.html` pipe/directive + `.ts` service-call grammar) |
-| `check-i18n-wired.sh` | Step 4 — the loader + `provideTranslateService` are wired, called at boot, and the manifest reaches the loader |
+| [`check-org-api-version.sh`](../../scripts/check-org-api-version.sh) | Precondition 4 — org supports API v68.0+ |
+| [`detect-bundle-type.sh`](../../scripts/detect-bundle-type.sh) | Precondition 5 — classify B2E / B2C / internal |
+| [`check-manifest-registered.sh --framework angular`](../../scripts/check-manifest-registered.sh) | Step 3 — every `translate` key is registered in the manifest (`--framework angular` selects the `.html` pipe/directive + `.ts` service-call grammar) |
+| [`check-i18n-wired.sh`](./check-i18n-wired.sh) | Step 4 — the loader + `provideTranslateService` are wired, called at boot, and the manifest reaches the loader |
 
 ## Depth docs
 

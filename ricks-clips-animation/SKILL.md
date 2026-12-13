@@ -40,5 +40,5 @@ Follow this structured interactive pipeline so timing, location pacing, elastici
 
 ## Bundled Skill Resources
 - **Engine & Starter Template:** assets/starter/ (`toon.ts`, `atmosphere.ts`, `billboard.ts`, `worldBase.ts`, `cardshade.ts`, `ink.ts`, `lensblur.ts`, `grade.ts`, `lights.ts`, `CaptionsOverlay.tsx`, `ShortComposition.tsx`, `story.ts`, `cards.ts`, `plan.json`)
-- **Validation & Render Scripts:** `scripts/validate_plan.py`, `scripts/export-cards.mjs`, `scripts/blender_render.py`, `scripts/composite_stage2.mjs`, `scripts/short_qa.py`, `scripts/sbs_sheet.py`, `scripts/render-stills.mjs`, `scripts/render-video.mjs`
+- **Validation & Render Scripts:** [scripts/validate_plan.py](scripts/validate_plan.py), [scripts/export-cards.mjs](scripts/export-cards.mjs), [scripts/blender_render.py](scripts/blender_render.py), [scripts/composite_stage2.mjs](scripts/composite_stage2.mjs), [scripts/short_qa.py](scripts/short_qa.py), [scripts/sbs_sheet.py](scripts/sbs_sheet.py), [scripts/render-stills.mjs](scripts/render-stills.mjs), [scripts/render-video.mjs](scripts/render-video.mjs)
 - **References:** [references/style-bible.md](references/style-bible.md), [references/visual-spec.md](references/visual-spec.md), [references/audio-tts.md](references/audio-tts.md)
