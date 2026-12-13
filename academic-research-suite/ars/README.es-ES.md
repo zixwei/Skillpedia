@@ -126,15 +126,15 @@ Consulta los artefactos completos de una ejecución real del pipeline: informes 
 
 | Artefacto | Descripción |
 |---|---|
-| [Final Paper (EN)](examples/showcase/full_paper_apa7.pdf) | Formateado en APA 7.0, compilado con LaTeX |
-| [Final Paper (ZH)](examples/showcase/full_paper_zh_apa7.pdf) | Versión en chino, APA 7.0 |
-| [Integrity Report — Pre-Review](examples/showcase/integrity_report_stage2.5.pdf) | Etapa 2.5: señaló 15 referencias con problemas (8 con errores bibliográficos, 6–8 probablemente fabricadas) + 3 errores estadísticos |
-| [Integrity Report — Final](examples/showcase/integrity_report_stage4.5.pdf) | Etapa 4.5: cero regresiones confirmadas |
-| [Peer Review Round 1](examples/showcase/stage3_review_report.pdf) | Journal-Fit Reviewer + 3 revisores + Devil's Advocate |
-| [Re-Review](examples/showcase/stage3prime_rereview_report.pdf) | Verificación tras las revisiones |
-| [Peer Review Round 2](examples/showcase/stage3_review_report_r2.pdf) | Revisión de seguimiento |
-| [Response to Reviewers](examples/showcase/response_to_reviewers_r2.pdf) | Respuesta puntual de los autores |
-| [Post-Publication Audit Report](examples/showcase/post_publication_audit_2026-03-09.pdf) | Auditoría de todas las referencias hecha aparte con Claude Code + WebSearch: 21 de las 68 referencias finales seguían con problemas tras 3 rondas de comprobaciones de integridad |
+| Final Paper (EN) | Formateado en APA 7.0, compilado con LaTeX |
+| Final Paper (ZH) | Versión en chino, APA 7.0 |
+| Integrity Report — Pre-Review | Etapa 2.5: señaló 15 referencias con problemas (8 con errores bibliográficos, 6–8 probablemente fabricadas) + 3 errores estadísticos |
+| Integrity Report — Final | Etapa 4.5: cero regresiones confirmadas |
+| Peer Review Round 1 | Journal-Fit Reviewer + 3 revisores + Devil's Advocate |
+| Re-Review | Verificación tras las revisiones |
+| Peer Review Round 2 | Revisión de seguimiento |
+| Response to Reviewers | Respuesta puntual de los autores |
+| Post-Publication Audit Report | Auditoría de todas las referencias hecha aparte con Claude Code + WebSearch: 21 de las 68 referencias finales seguían con problemas tras 3 rondas de comprobaciones de integridad |
 
 ---
 
