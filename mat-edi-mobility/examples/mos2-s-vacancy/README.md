@@ -17,7 +17,7 @@ are from that run.
 - **Material:** monolayer 2H-MoS2, hexagonal primitive cell
   ($a = b = 3.185$ A, $\gamma = 120^\circ$), vacuum-separated with $c = 24$ A
   cell height, `assume_isolated = '2D'`.
-  Structure: [mos2_monolayer.cif](mos2_monolayer.cif).
+  Structure: `mos2_monolayer.cif`.
 - **Defect:** one neutral sulfur vacancy in a 6x6x1 supercell — the top-layer S
   site nearest the cell center (fractional `0.5, 0.5, 0.5651` in the supercell) is
   removed, giving a 107-atom defect cell vs a 108-atom pristine cell.
@@ -84,15 +84,15 @@ tolerance; exact digit-for-digit agreement is not expected across toolchains.
 > repository sets `transport_win_max = -4.05` and `carrier_conc = 1e11`, which
 > drift from the values its own `reference/` outputs were generated with
 > (`-4.10` and `1e10`). The drift is a measured ~1% effect on the mobility here.
-> [`resources/inputs/edi_transport.in`](../../resources/inputs/edi_transport.in)
+> `resources/inputs/edi_transport.in`
 > uses the reference-aligned values; the reproduction numbers in the table were
 > produced with the drifted window/carrier and still land within Gate C.
 
 ## Outputs 1 and 2: direct vs Wannier-interpolated M
 
 Both matrix-element sets are computed on the same k-path: initial point at K
-([`ki.dat`](../../resources/inputs/ki.dat), 1 point) and a 300-point
-Gamma-K-M-Gamma final path ([`kf.dat`](../../resources/inputs/kf.dat)).
+(`ki.dat`, 1 point) and a 300-point
+Gamma-K-M-Gamma final path (`kf.dat`).
 
 - **Interpolated** M (from step 5, `edmat_interp_from_file`): `mos2_edmat_interp.dat`
   = 300 kf x 25 band pairs (Wannier-subspace band indices 1-5).
@@ -145,5 +145,5 @@ because the published figures use a different defect density and averaging
 convention.
 
 ## 3D Structures
-- [mos2_monolayer.cif](mos2_monolayer.cif) — pristine monolayer MoS2 primitive cell
+- `mos2_monolayer.cif` — pristine monolayer MoS2 primitive cell
   (the defect supercell is a 6x6x1 expansion with one S removed).

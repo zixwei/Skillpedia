@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![万花筒之外 · 随包原图](../../assets/references/beyond-the-kaleidoscope.webp)
+万花筒之外 · 随包原图
 
 ## 可见特征
 

@@ -52,7 +52,7 @@
 
 ## 可随包使用的姿势参考
 
-两张通用人台线稿来自 Shisei 自生成图像，适合提供肢体布局或比较视角。按需上传 [斜视图](../assets/references/std_P001_diag.webp) 或 [正视图](../assets/references/std_P001_front.webp)，明确只借姿态和机位。 [Shisei 固定版本](https://github.com/wquguru/shisei/tree/6e22358bab73c51eeae0615030635ace199169f8) · 本地 CC0 许可 · [上游许可](https://github.com/wquguru/shisei/blob/6e22358bab73c51eeae0615030635ace199169f8/LICENSE-images)
+两张通用人台线稿来自 Shisei 自生成图像，适合提供肢体布局或比较视角。按需上传 斜视图 或 正视图，明确只借姿态和机位。 [Shisei 固定版本](https://github.com/wquguru/shisei/tree/6e22358bab73c51eeae0615030635ace199169f8) · 本地 CC0 许可 · [上游许可](https://github.com/wquguru/shisei/blob/6e22358bab73c51eeae0615030635ace199169f8/LICENSE-images)
 
 ## 案例证据与去重
 

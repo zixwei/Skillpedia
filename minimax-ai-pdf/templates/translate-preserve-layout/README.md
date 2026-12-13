@@ -52,8 +52,8 @@ natural "layout-preserving" path.
 
 ## 5. Skeleton
 
-See [`skeleton.html`](skeleton.html) (HTML template, ~150 lines) +
-[`terminology.template.json`](terminology.template.json) (terminology schema).
+See `skeleton.html` (HTML template, ~150 lines) +
+`terminology.template.json` (terminology schema).
 
 **Quick start**:
 
@@ -81,8 +81,8 @@ out_imgs=$(pdfimages -list /tmp/translated/out.pdf | tail -n +3 | wc -l)
 For a full production trace of a rich Goldman Sachs research EML translated to Chinese while
 preserving cid chart images, links, A4 geometry, and CJK typography, load:
 
-- [`../../docs/email-translation-goldman-two-sessions-case.md`](../../docs/email-translation-goldman-two-sessions-case.md)
-- [`cases/goldman-china-two-sessions-cn.html`](cases/goldman-china-two-sessions-cn.html)
+- `../../docs/email-translation-goldman-two-sessions-case.md`
+- `cases/goldman-china-two-sessions-cn.html`
 
 Use the case when the source EML has `text/html` plus inline `cid:` images. It contains the
 optimized reusable translation prompt, Doctype-safe segment extraction, and verification gates; do

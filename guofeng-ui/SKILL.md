@@ -5,6 +5,8 @@ description: Build web pages and app UI (plain HTML + CSS custom properties, opt
 
 # Claude × 国风 frontend skill
 
+> Note: the `references/` and `assets/` files named below are not vendored in this copy of the skill; the paths refer to the upstream guofeng-ui package.
+
 Every page is **Claude underneath, Chinese on top**:
 
 1. **Claude layer** — `assets/css/claude-base.css` (claude.com: warm ivory surfaces, near-black ink, one accent, serif display type, hairline rings, slow soft motion; defines the semantic tokens every component reads) and `assets/css/claude-app.css` (the Claude app: thinking accordion, tool-approval card, status lights, shimmer, skeletons, code block, model menu, dialog, scroll-fade, sidebar shell, spring curves).

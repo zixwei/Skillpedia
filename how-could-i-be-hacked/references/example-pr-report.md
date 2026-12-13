@@ -15,10 +15,10 @@ skill through `scripts/toolkit.py report-assessment`. The upstream PR was closed
 
 ## Library contribution
 
-The [structured comparison step](../library/cases/case-a15710c157ac4ca08718fbbe62bf3464/iterations/0002/step.json)
+The structured comparison step
 informed a comparison of named outcomes between base and head. The review expanded the PR's
 **2 text-token checks into 12 combinations** of serializer, keyword, and text/byte input.
-The [public-wrapper compatibility step](../library/cases/case-e09ae020c2784f2daff359ad12e026bd/iterations/0002/step.json)
+The public-wrapper compatibility step
 supplied a general regression reminder for the existing suite.
 
 Three searches returned **15 unique steps**. All 15 were considered and **2 were selected

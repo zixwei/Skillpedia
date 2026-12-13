@@ -113,7 +113,7 @@ in order (6 reads the Wannier archive written by 5).
 Compute the ground-state charge density of the pristine primitive cell.
 `assume_isolated = '2D'` truncates the out-of-plane Coulomb tail and **must** be
 consistent across every calculation. Deck:
-[`resources/inputs/scf_primitive.in`](resources/inputs/scf_primitive.in).
+`resources/inputs/scf_primitive.in`.
 
 ```bash
 # Requires: Quantum ESPRESSO 7.5 + EDI (external MPI build)
@@ -127,7 +127,7 @@ Produce the Bloch states EDI folds into Wannier functions. The grid **must be an
 explicit `K_POINTS crystal` list** (never `automatic`) and its dimensions **must
 equal `coarse_nk1/nk2/nk3`** in the EDI input (12x12x1 here). Generate the list
 with the helper, then splice it into the NSCF deck
-([`resources/inputs/nscf_primitive.in`](resources/inputs/nscf_primitive.in)
+(`resources/inputs/nscf_primitive.in`
 already contains the 144-point 12x12x1 card):
 
 ```bash
@@ -149,8 +149,8 @@ Gamma-only SCFs of a 6x6x1 supercell (108 atoms pristine; 107 with one S vacancy
 The supercell lattice vectors **must be exact integer multiples of the primitive
 cell** and host-atom positions must fold back to the primitive sites, or $\Delta V$
 is corrupted. Relax the defect supercell before this final SCF. Decks:
-[`resources/inputs/scf_pristine_super.in`](resources/inputs/scf_pristine_super.in),
-[`resources/inputs/scf_defect_super.in`](resources/inputs/scf_defect_super.in).
+`resources/inputs/scf_pristine_super.in`,
+`resources/inputs/scf_defect_super.in`.
 
 ```bash
 # Requires: Quantum ESPRESSO 7.5 + EDI (external MPI build)
@@ -161,7 +161,7 @@ mpirun -np <ranks> pw.x < scf_defect_super.in > scf_defect_super.out
 ### 4. Extract the difference potential
 Run the serial `extract_pot.x` to write the pristine and defect local KS
 potentials as cube files (`V_p.cube`, `V_d.cube`) on the supercell real-space
-grid. Deck: [`resources/inputs/extract_pot.in`](resources/inputs/extract_pot.in).
+grid. Deck: `resources/inputs/extract_pot.in`.
 
 ```bash
 # Requires: Quantum ESPRESSO 7.5 + EDI (external MPI build)
@@ -174,7 +174,7 @@ mpirun -np 1 extract_pot.x < extract_pot.in > extract_pot.out
 Compute $M(\mathbf{k}_i, \mathbf{k}_f)$ **directly** on the coarse 12x12x1 grid,
 build $M(\mathbf{R}, \mathbf{R}')$, run the Wannier90 minimization, and write the
 Wannier archive `mos2_edmatw_2d.bin` that the transport pass reuses. Deck:
-[`resources/inputs/edi_setup.in`](resources/inputs/edi_setup.in)
+`resources/inputs/edi_setup.in`
 (`edwread = .false.`, `wannierize = .true.`, `do_transport = .false.`).
 
 ```bash
@@ -203,7 +203,7 @@ kfz  ibnd jbnd  |M|^2  Re(M)  Im(M)  |M_loc|^2  |M_nl|^2`).
 Interpolate $M$ onto the fine grid and solve the BTE for $\mu(T)$. This pass reuses
 the Wannier archive (`edwread = .true.`, `wannierize = .false.`,
 `do_transport = .true.`). Deck:
-[`resources/inputs/edi_transport.in`](resources/inputs/edi_transport.in).
+`resources/inputs/edi_transport.in`.
 
 ```bash
 # Requires: Quantum ESPRESSO 7.5 + EDI (external MPI build)
@@ -240,10 +240,10 @@ between reruns. Converge `fine_nk*` before trusting $\mu$: a 48x48 smoke grid ru
 Confirm the Wannier interpolation reproduces the directly computed $M$ (this is the
 interpolation's correctness gate, analogous to the DFPT-vs-EPW $|g|$ benchmark in
 [mat-epw-mobility](../mat-epw-mobility/SKILL.md)). Both are evaluated on the SAME
-k-path: one initial point at K ([`resources/inputs/ki.dat`](resources/inputs/ki.dat))
+k-path: one initial point at K (`resources/inputs/ki.dat`)
 and a 300-point Gamma-K-M-Gamma final path
-([`resources/inputs/kf.dat`](resources/inputs/kf.dat)). Deck:
-[`resources/inputs/edi_direct.in`](resources/inputs/edi_direct.in), which enables
+(`resources/inputs/kf.dat`). Deck:
+`resources/inputs/edi_direct.in`, which enables
 **both** `edmat_interp_from_file` and `edmat_direct_from_file` on the same path.
 
 **Direct mode needs NSCF wavefunctions at every path k-point** — the coarse

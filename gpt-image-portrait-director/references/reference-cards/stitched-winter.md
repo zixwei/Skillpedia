@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![一场被缝起来的冬天 · 随包原图](../../assets/references/stitched-winter.webp)
+一场被缝起来的冬天 · 随包原图
 
 ## 可见特征
 

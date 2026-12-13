@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![星期日的影子剧院 · 随包原图](../../assets/references/sunday-shadow-theatre.webp)
+星期日的影子剧院 · 随包原图
 
 ## 可见特征
 

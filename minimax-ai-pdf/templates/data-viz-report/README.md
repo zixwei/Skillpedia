@@ -121,7 +121,7 @@ font-family:
 
 ## 5. Skeleton
 
-See [`skeleton.html`](skeleton.html) (~520 lines self-contained — embeds every component primitive:
+See `skeleton.html` (~520 lines self-contained — embeds every component primitive:
 cover, KPI grid, chart cards for 8 chart types, data table with pill badges, versus card, recommend
 triple, dark conclusion cards, takeaway rows, timeline strip).
 

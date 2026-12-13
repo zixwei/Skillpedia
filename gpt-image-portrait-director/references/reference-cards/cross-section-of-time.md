@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![时间的剖面 · 随包原图](../../assets/references/cross-section-of-time.webp)
+时间的剖面 · 随包原图
 
 ## 可见特征
 

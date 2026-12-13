@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![随包原图](../../assets/references/chronos-zero-editorial.webp)
+随包原图
 
 ## 可见特征
 
