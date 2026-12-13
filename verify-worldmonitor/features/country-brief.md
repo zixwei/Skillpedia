@@ -37,7 +37,7 @@ Preconditions:
 
 ## Strict deterministic prediction-market flow
 
-Use the [contributor setup](../../../../CONTRIBUTING.md#development-setup) to prepare
+Use the contributor setup to prepare
 Node 24, dependencies, and Chromium. No credentials or env-file links are needed.
 
 ```bash
@@ -87,10 +87,10 @@ below explains where to investigate when that outcome fails.
 
 | Part | Existing implementation | Local proof |
 |---|---|---|
-| Interface and URL | [CountryIntelManager](../../../../src/app/country-intel.ts) opens the brief and calls `fetchCountryMarkets`. [CountryDeepDivePanel](../../../../src/components/CountryDeepDivePanel.ts) renders the cards. | The browser suite asserts country identity, exact titles, percentages, sources, links, and reload state. |
-| Client and hydration | [prediction service](../../../../src/services/prediction/index.ts) requests `country:UA` with page size 5. An available empty index suppresses fallback. Missing data can use hydrated bootstrap pools. | The browser suite controls RPC and bootstrap responses. `prediction-country-markets-pools.test.mts` exercises the service with controlled dependencies. |
-| Handler and persistence | [listPredictionMarkets](../../../../server/worldmonitor/prediction/v1/list-prediction-markets.ts) reads `prediction:markets-country-index:v1` through shared Redis helpers. Bootstrap hydration reads the separate markets-bootstrap key. | `prediction-market-rpc.test.mts` executes the handler with mocked Redis HTTP responses. This is not a live Redis check. |
-| Worker and providers | [seed-prediction-markets.mjs](../../../../scripts/seed-prediction-markets.mjs) fetches Polymarket and Kalshi, builds pools and the country index, and publishes cache and health metadata through `runSeed`. | Country-index and upstream tests use fixtures and controlled requests. They do not run the scheduled worker or publish data. |
+| Interface and URL | CountryIntelManager opens the brief and calls `fetchCountryMarkets`. CountryDeepDivePanel renders the cards. | The browser suite asserts country identity, exact titles, percentages, sources, links, and reload state. |
+| Client and hydration | prediction service requests `country:UA` with page size 5. An available empty index suppresses fallback. Missing data can use hydrated bootstrap pools. | The browser suite controls RPC and bootstrap responses. `prediction-country-markets-pools.test.mts` exercises the service with controlled dependencies. |
+| Handler and persistence | listPredictionMarkets reads `prediction:markets-country-index:v1` through shared Redis helpers. Bootstrap hydration reads the separate markets-bootstrap key. | `prediction-market-rpc.test.mts` executes the handler with mocked Redis HTTP responses. This is not a live Redis check. |
+| Worker and providers | seed-prediction-markets.mjs fetches Polymarket and Kalshi, builds pools and the country index, and publishes cache and health metadata through `runSeed`. | Country-index and upstream tests use fixtures and controlled requests. They do not run the scheduled worker or publish data. |
 
 For changes to this data path, run the existing focused checks before the browser
 suite. Run these commands sequentially from the repo root.
@@ -101,7 +101,7 @@ npm run test:e2e:country-brief
 ```
 
 The focused tests are included in `test:data`. The browser suite is included in
-`test:e2e:ci-smoke`. Both run through the existing [Test workflow](../../../../.github/workflows/test.yml)
+`test:e2e:ci-smoke`. Both run through the existing Test workflow
 when its code-change filter selects them. A docs-only PR can skip those CI jobs,
 so record any local trial separately. Live provider acceptance needs authorized
 source-health and natural worker-run evidence. Do not invoke the seeder for this trial.
