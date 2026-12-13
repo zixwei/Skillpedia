@@ -25,7 +25,7 @@ directory tree.
 
 ## Algorithm
 
-Implementation: [`scripts/mint.mjs`](../../scripts/mint.mjs).
+Implementation: `scripts/mint.mjs`.
 
 1. Validate `--name`, `--template`. Default `--host` to `claude-code`.
 2. Resolve `--target` (default: temp dir).
