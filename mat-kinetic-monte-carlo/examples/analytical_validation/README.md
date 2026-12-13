@@ -34,7 +34,7 @@ venv/run cpu python validate_random_walk.py --max_steps 500000 --n_replicas 10 \
 
 All temperatures within 5.2% of the blocking-corrected analytical result.
 
-![Validation Plot](validation_plot.png)
+Validation Plot
 
 ### Findings
 

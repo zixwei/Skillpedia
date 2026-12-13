@@ -146,7 +146,7 @@ species in a registry. If an implementation uses a numeric registry index, the
 index must remain append-only for the complete generator-schema lifetime;
 reordering or reusing an index requires a new `generatorSchemaVersion`.
 
-Use [placement-oracle.mjs](../scripts/placement-oracle.mjs) as the executable
+Use placement-oracle.mjs as the executable
 oracle for tuple serialization, collision-aware winner comparison, half-open
 chunk ownership, Matérn-II acceptance, and nested LOD rank selection.
 Its schema uses two global-seed words, two authored immutable species-ID words,

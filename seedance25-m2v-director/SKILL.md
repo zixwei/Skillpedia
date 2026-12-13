@@ -15,7 +15,7 @@ description: Seedance 2.5 全能参考/多图参考（m2v）编译引擎。承�
 1. **确认缺失参数**（已有直接复用）：
    - `aspect_ratio`（如 `16:9` / `9:16`）、`media_style`（如真人写实、国漫 3D）、`include_blocking`（默认 `false`）、`use_voice_audio`（默认 `true`；实际未传参考音频时务必设为 `false`）。
 2. **编写结构稿**：
-   - 范例见 [schema-example.json](references/schema-example.json)。
+   - 范例见 schema-example.json。
    - ≤12 组写单文件 `plan.json`；>12 组写 `plan.base.json` + `groups/01.json..N.json`（自然数字顺序合并，无锁并发；请勿在同一目录同时遗留 `plan.json` 与 `plan.base.json`）。
    - 快速抽原稿台词草稿：`python <插件根目录>/skills/seedance25-m2v-director/scripts/build.py --extract-dialogue <剧本路径>`
 3. **一键校验并渲染**：

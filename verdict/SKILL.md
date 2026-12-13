@@ -75,7 +75,7 @@ expectations*) describe, including the pilot, budget, concurrency and judge ques
 
 ## Decide
 
-Copy [`scripts/verdict.py`](scripts/verdict.py) into `relai/bin/` and record the copy in
+Copy `scripts/verdict.py` into `relai/bin/` and record the copy in
 `relai/UPSTREAM.md`. It uses `summarize.py` and `_common.py` there, so bring those up to the
 plugin's version first when they are older (upgrades).
 

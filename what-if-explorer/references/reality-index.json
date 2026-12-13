@@ -1,0 +1,1060 @@
+{
+  "name": "Reality Library",
+  "version": "0.1.2",
+  "note": "One entry per verified case. Pick cases by causal mechanism and enabling conditions, never by topic, then read only the matching files.",
+  "cases": [
+    {
+      "id": "adobe-creative-cloud-2013",
+      "title": "Adobe moves to Creative Cloud subscriptions (2013)",
+      "pattern": "Protest without exit",
+      "mechanism": "professionals depended on the tools and had few alternatives; protest was easy, while switching tools was costly",
+      "conditions": [
+        "customers deeply dependent on the product",
+        "few close substitutes",
+        "willingness to accept a short-term dip"
+      ],
+      "contexts": [
+        "SaaS and subscription pricing",
+        "Licence and renewal terms",
+        "Software purchase versus subscription decisions",
+        "Vendor lock-in in contracts"
+      ],
+      "file": "reality-cases/adobe-creative-cloud-2013.md"
+    },
+    {
+      "id": "amazon-hq2-nyc-2019",
+      "title": "Amazon HQ2 New York withdrawal (2019)",
+      "pattern": "Sweetener becomes the target",
+      "mechanism": "the incentives that made the deal attractive also made it a public target; stakeholders outside the agreement could still block or sour it",
+      "conditions": [
+        "large public subsidies",
+        "local groups not party to the deal",
+        "a deal that needs ongoing public approval"
+      ],
+      "contexts": [
+        "Government incentive and subsidy deals",
+        "Office location and lease decisions",
+        "Community and stakeholder risk",
+        "Partnership agreements"
+      ],
+      "file": "reality-cases/amazon-hq2-nyc-2019.md"
+    },
+    {
+      "id": "aol-time-warner-2001",
+      "title": "AOL Time Warner merger (2001)",
+      "pattern": "Rights lose practical value",
+      "mechanism": "the value depended on conditions outside the deal (the dot-com market, a working culture fit); when those changed, the terms held but the value disappeared",
+      "conditions": [
+        "value depends on outside market conditions",
+        "two organisations with different cultures must work as one",
+        "terms are fixed while conditions move"
+      ],
+      "contexts": [
+        "Change-of-control and acquisition clauses",
+        "Employment after acquisition",
+        "Partnership agreements",
+        "Equity and stock compensation"
+      ],
+      "file": "reality-cases/aol-time-warner-2001.md"
+    },
+    {
+      "id": "banksy-shredded",
+      "title": "Banksy's self-shredding Girl with Balloon (2018)",
+      "pattern": "Destruction increases perceived value",
+      "mechanism": "the act of destruction became part of the work's story; uniqueness and notoriety increased; value lies in meaning, not in physical condition",
+      "conditions": [
+        "value is driven by story and attention rather than function",
+        "the destruction is public and intentional"
+      ],
+      "contexts": [
+        "Asset ownership",
+        "Rental and lease agreements",
+        "Supply contracts"
+      ],
+      "file": "reality-cases/banksy-shredded.md"
+    },
+    {
+      "id": "blockbuster-netflix-2000",
+      "title": "Blockbuster declines to buy Netflix (2000)",
+      "pattern": "Incumbent dismisses the replacement",
+      "mechanism": "the incumbent earned money from the very model the newcomer made obsolete (store rentals, late fees); by the time the threat was obvious, the newcomer had the customers and the know-how",
+      "conditions": [
+        "revenue depends on a model a newcomer can bypass",
+        "the newcomer looks too small to matter",
+        "switching for customers is cheap"
+      ],
+      "contexts": [
+        "Partnership and acquisition offers",
+        "Exclusive distribution agreements",
+        "Long-term strategy and pricing reviews",
+        "Business plans that assume a stable market"
+      ],
+      "file": "reality-cases/blockbuster-netflix-2000.md"
+    },
+    {
+      "id": "braess-road-removal",
+      "title": "Braess's paradox and Seoul's Cheonggye expressway removal",
+      "pattern": "Local optimisation causes system failure",
+      "mechanism": "each actor optimises their own route; the individually best choice is collectively worse (a Nash equilibrium that is not optimal); new capacity attracts load to the wrong place",
+      "conditions": [
+        "many independent actors choosing routes",
+        "shared, congestible resources",
+        "no central coordination or pricing"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Team and workplace rules",
+        "Marketplaces and platforms"
+      ],
+      "file": "reality-cases/braess-road-removal.md"
+    },
+    {
+      "id": "bubble-wrap-wallpaper",
+      "title": "Bubble Wrap, from textured wallpaper to packaging (1957)",
+      "pattern": "Rejection points to a better use",
+      "mechanism": "the material had a property (cushioning) unimportant for the first use; repeated reframing until a fit was found",
+      "conditions": [
+        "the inventors keep experimenting with uses",
+        "the property matters to another market"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit"
+      ],
+      "file": "reality-cases/bubble-wrap-wallpaper.md"
+    },
+    {
+      "id": "bullwhip-effect",
+      "title": "The bullwhip effect in supply chains",
+      "pattern": "Local optimisation causes system failure",
+      "mechanism": "each stage adds its own safety buffer to forecasts; batching and delays amplify signals; no stage sees end demand directly",
+      "conditions": [
+        "multiple stages with delays",
+        "local forecasting from orders rather than real demand",
+        "little information sharing"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Supply contracts",
+        "Outsourcing and dependencies"
+      ],
+      "file": "reality-cases/bullwhip-effect.md"
+    },
+    {
+      "id": "cane-toads",
+      "title": "Cane toads in Queensland (1935)",
+      "pattern": "The solution becomes the problem",
+      "mechanism": "the solution did not interact with the problem as expected; no natural controls on the new species; toxicity hit unintended targets",
+      "conditions": [
+        "the intervention is self-replicating or hard to reverse",
+        "it was not tested in the real environment"
+      ],
+      "contexts": [
+        "Policy and rule changes",
+        "Employment terms",
+        "Vendor agreements",
+        "Supply contracts",
+        "Outsourcing and dependencies"
+      ],
+      "file": "reality-cases/cane-toads.md"
+    },
+    {
+      "id": "daycare-fine",
+      "title": "The Israeli day-care late-pickup fine (2000)",
+      "pattern": "A penalty becomes a price",
+      "mechanism": "the fine reframed guilt as a fee; a small price was cheaper than the social cost it replaced; the reframing persisted",
+      "conditions": [
+        "behaviour was held in check by social norms",
+        "the fine is small relative to the convenience"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Penalty and late-fee clauses",
+        "Service-level agreements",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/daycare-fine.md"
+    },
+    {
+      "id": "eu-set-aside",
+      "title": "The EC set-aside scheme (1988)",
+      "pattern": "Paying not to produce",
+      "mechanism": "earlier subsidies created over-supply; removing capacity was cheaper than storing or destroying surplus",
+      "conditions": [
+        "an over-supplied market",
+        "storage or disposal of surplus is costly",
+        "a payer who bears the surplus cost"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Penalty and late-fee clauses",
+        "Service-level agreements",
+        "Asset ownership",
+        "Rental and lease agreements"
+      ],
+      "file": "reality-cases/eu-set-aside.md"
+    },
+    {
+      "id": "four-pests-sparrows",
+      "title": "China's Four Pests campaign and the sparrows (1958)",
+      "pattern": "Removing a cost removes a hidden protection",
+      "mechanism": "the removed element played more than one role; a predator of the bigger threat was eliminated",
+      "conditions": [
+        "the element has unobserved functions",
+        "removal happens at scale and quickly"
+      ],
+      "contexts": [
+        "Policy and rule changes",
+        "Employment terms",
+        "Vendor agreements",
+        "Supply contracts",
+        "Outsourcing and dependencies"
+      ],
+      "file": "reality-cases/four-pests-sparrows.md"
+    },
+    {
+      "id": "gamestop-squeeze",
+      "title": "GameStop short squeeze (2021)",
+      "pattern": "Many small actors overwhelm a large one",
+      "mechanism": "a public focal point synchronised many small decisions; short positions created forced buying as prices rose; social media amplified momentum",
+      "conditions": [
+        "a visible, crowded position held by large players",
+        "a shared channel for coordination",
+        "low-cost access for small actors"
+      ],
+      "contexts": [
+        "Team and workplace rules",
+        "Marketplaces and platforms",
+        "Shared facilities",
+        "Supply contracts",
+        "Outsourcing and dependencies"
+      ],
+      "file": "reality-cases/gamestop-squeeze.md"
+    },
+    {
+      "id": "green-eggs-50-words",
+      "title": "Green Eggs and Ham, written with 50 words (1960)",
+      "pattern": "Constraints become strength",
+      "mechanism": "the constraint forced repetition and rhythm that suit early readers; limits remove options and focus effort",
+      "conditions": [
+        "the constraint aligns with what the audience values",
+        "the creator has skill to work within it"
+      ],
+      "contexts": [
+        "Exclusivity and non-compete clauses",
+        "Budgets and caps",
+        "Scope limits"
+      ],
+      "file": "reality-cases/green-eggs-50-words.md"
+    },
+    {
+      "id": "hanoi-rat-bounty",
+      "title": "Hanoi rat-tail bounty (1902)",
+      "pattern": "Rewarding the proxy breeds the problem",
+      "mechanism": "the reward was tied to a proxy (a tail) rather than the goal (fewer rats); producing the proxy was cheaper than achieving the goal; verification only checked the proxy",
+      "conditions": [
+        "reward paid per observable proxy",
+        "proxy can be produced without delivering the goal",
+        "weak auditing of the real outcome"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Penalty and late-fee clauses",
+        "Service-level agreements",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/hanoi-rat-bounty.md"
+    },
+    {
+      "id": "hawthorne-works",
+      "title": "Hawthorne Works studies",
+      "pattern": "Being measured changes the behaviour",
+      "mechanism": "people notice they are watched; attention itself motivates; the measured result reflects the measurement, not the normal state",
+      "conditions": [
+        "people know they are measured",
+        "a trial or probation period",
+        "results are read as the normal level"
+      ],
+      "contexts": [
+        "Probation periods",
+        "Performance reviews and KPIs",
+        "Pilot projects and trial periods"
+      ],
+      "file": "reality-cases/hawthorne-works.md"
+    },
+    {
+      "id": "hoover-free-flights-1992",
+      "title": "Hoover free flights promotion (1992)",
+      "pattern": "Reward outweighs the product",
+      "mechanism": "the reward was worth more than the product, so people bought the product to get the reward; no cap on take-up turned a marketing cost into an open liability",
+      "conditions": [
+        "a reward worth more than the purchase",
+        "no limit on redemptions",
+        "terms that are easy to meet"
+      ],
+      "contexts": [
+        "Promotions and referral programmes",
+        "Contract terms with uncapped liability",
+        "Pricing and discount offers",
+        "Partner incentive schemes"
+      ],
+      "file": "reality-cases/hoover-free-flights-1992.md"
+    },
+    {
+      "id": "ikea-effect",
+      "title": "The IKEA effect (2011)",
+      "pattern": "Effort increases perceived value",
+      "mechanism": "effort creates a feeling of ownership and competence; successful completion is part of the reward",
+      "conditions": [
+        "the task can be completed successfully",
+        "the effort is moderate, not frustrating"
+      ],
+      "contexts": [
+        "Exclusivity and non-compete clauses",
+        "Budgets and caps",
+        "Scope limits",
+        "Asset ownership",
+        "Rental and lease agreements"
+      ],
+      "file": "reality-cases/ikea-effect.md"
+    },
+    {
+      "id": "inverted-jenny",
+      "title": "The Inverted Jenny stamp (1918)",
+      "pattern": "The defect creates the value",
+      "mechanism": "the error created extreme scarcity; the story of the mistake became the value; collector markets reward rarity",
+      "conditions": [
+        "a market that values rarity and story",
+        "the defect is rare and authenticated"
+      ],
+      "contexts": [
+        "Asset ownership",
+        "Rental and lease agreements",
+        "Supply contracts"
+      ],
+      "file": "reality-cases/inverted-jenny.md"
+    },
+    {
+      "id": "jcpenney-fair-pricing-2012",
+      "title": "J. C. Penney drops sales and coupons (2012)",
+      "pattern": "Discount beats low price",
+      "mechanism": "shoppers valued the feeling of winning a discount, not only the final price; removing coupons removed the reason loyal customers visited",
+      "conditions": [
+        "customers trained by years of promotions",
+        "a sudden switch with no transition",
+        "a price that looks the same everywhere"
+      ],
+      "contexts": [
+        "Pricing strategy and discount policy",
+        "SaaS and subscription pricing",
+        "Changing terms for existing customers",
+        "Retail and promotion plans"
+      ],
+      "file": "reality-cases/jcpenney-fair-pricing-2012.md"
+    },
+    {
+      "id": "jevons-coal",
+      "title": "Jevons paradox: coal and the efficient steam engine (1865)",
+      "pattern": "Efficiency increases total use",
+      "mechanism": "efficiency lowers the effective price of the service; lower price unlocks new uses and users; demand growth outpaces the per-unit saving",
+      "conditions": [
+        "demand for the service is price-elastic",
+        "there are many latent uses",
+        "no cap on total consumption"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/jevons-coal.md"
+    },
+    {
+      "id": "jimmy-johns-noncompete",
+      "title": "Jimmy John's non-compete agreements",
+      "pattern": "Signed but unenforceable",
+      "mechanism": "the clause restricted far more than the business needed to protect; regulators treated it as unfair to workers with little bargaining power",
+      "conditions": [
+        "broad restrictions in standard contracts",
+        "workers with little bargaining power",
+        "public or regulatory attention"
+      ],
+      "contexts": [
+        "Employment contracts and non-compete clauses",
+        "Job offers",
+        "Contractor agreements",
+        "Standard terms of business"
+      ],
+      "file": "reality-cases/jimmy-johns-noncompete.md"
+    },
+    {
+      "id": "juicero-2017",
+      "title": "Juicero (2017)",
+      "pattern": "Solution without the problem",
+      "mechanism": "the expensive machine solved a problem the customer did not have; the core value was in the packs, which did not need the machine",
+      "conditions": [
+        "a product built around a technical feat",
+        "a cheaper way to get the same result",
+        "high price"
+      ],
+      "contexts": [
+        "Product ideas and startup plans",
+        "Hardware and subscription bundles",
+        "Investment decisions",
+        "Pricing of premium products"
+      ],
+      "file": "reality-cases/juicero-2017.md"
+    },
+    {
+      "id": "kodak-digital",
+      "title": "Kodak and the digital camera it invented (1975)",
+      "pattern": "The inventor adopts last",
+      "mechanism": "the new technology cannibalised a highly profitable business; internal incentives protected the existing product",
+      "conditions": [
+        "the existing business is very profitable",
+        "the new technology starts worse but improves fast"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Penalty and late-fee clauses",
+        "Service-level agreements",
+        "Partnership agreements",
+        "Product and licensing deals"
+      ],
+      "file": "reality-cases/kodak-digital.md"
+    },
+    {
+      "id": "leaning-tower",
+      "title": "The Leaning Tower of Pisa",
+      "pattern": "The flaw becomes the identity",
+      "mechanism": "distinctiveness drives attention; the flaw carries the story",
+      "conditions": [
+        "the flaw is safe enough to keep",
+        "value depends on uniqueness rather than function"
+      ],
+      "contexts": [
+        "Asset ownership",
+        "Rental and lease agreements",
+        "Supply contracts",
+        "Exclusivity and non-compete clauses",
+        "Budgets and caps"
+      ],
+      "file": "reality-cases/leaning-tower.md"
+    },
+    {
+      "id": "leonard-v-pepsico",
+      "title": "Leonard v. Pepsico (Harrier jet, 1996)",
+      "pattern": "Joke read as an offer",
+      "mechanism": "the advert showed a price and a way to pay, the shape of a real offer; the rules allowed buying points with cash, so the joke became reachable",
+      "conditions": [
+        "a public statement with a price attached",
+        "a route to actually meet the conditions",
+        "terms that do not exclude the joke"
+      ],
+      "contexts": [
+        "Marketing claims and advertising",
+        "What counts as an offer in contracts",
+        "Promotion terms and exclusions",
+        "Sales emails and quotes"
+      ],
+      "file": "reality-cases/leonard-v-pepsico.md"
+    },
+    {
+      "id": "mars-climate-orbiter-1999",
+      "title": "Mars Climate Orbiter units mismatch (1999)",
+      "pattern": "Interface mismatch",
+      "mechanism": "each team's work was right by its own standard; the interface between them was never checked against one shared rule",
+      "conditions": [
+        "work split across teams or companies",
+        "an interface specified loosely",
+        "no end-to-end check"
+      ],
+      "contexts": [
+        "Technical specifications and interfaces",
+        "Contracts split between suppliers",
+        "System integration plans",
+        "Acceptance testing clauses"
+      ],
+      "file": "reality-cases/mars-climate-orbiter-1999.md"
+    },
+    {
+      "id": "microwave-candy-bar",
+      "title": "The melted candy bar that led to the microwave oven",
+      "pattern": "A by-product opens a bigger market",
+      "mechanism": "an anomaly was noticed and investigated; the by-product (heating) was valuable in a different domain",
+      "conditions": [
+        "someone pays attention to anomalies",
+        "freedom to experiment outside the main project"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit"
+      ],
+      "file": "reality-cases/microwave-candy-bar.md"
+    },
+    {
+      "id": "millennium-bridge-wobble",
+      "title": "London's wobbling Millennium Bridge (2000)",
+      "pattern": "Individual compliance creates collective failure",
+      "mechanism": "positive feedback between the structure and people's gait; a threshold number of walkers triggered synchronisation",
+      "conditions": [
+        "many participants responding to the same signal",
+        "feedback between their behaviour and that signal",
+        "a crowd above a critical size"
+      ],
+      "contexts": [
+        "Team and workplace rules",
+        "Marketplaces and platforms",
+        "Shared facilities",
+        "Efficiency and productivity targets",
+        "Safety and compliance terms"
+      ],
+      "file": "reality-cases/millennium-bridge-wobble.md"
+    },
+    {
+      "id": "munich-abs-taxis",
+      "title": "Munich taxis with anti-lock brakes (1980s)",
+      "pattern": "Added safety is spent as added risk",
+      "mechanism": "people adjust behaviour to a target level of perceived risk; the safety gain is consumed as speed or convenience",
+      "conditions": [
+        "humans can perceive the added safety",
+        "they have room to change behaviour",
+        "the benefit of riskier behaviour is immediate"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Team and workplace rules",
+        "Marketplaces and platforms"
+      ],
+      "file": "reality-cases/munich-abs-taxis.md"
+    },
+    {
+      "id": "negative-oil-2020",
+      "title": "Negative oil prices (April 2020)",
+      "pattern": "Ownership becomes liability",
+      "mechanism": "ownership carries obligations (storage, delivery, disposal); when carrying costs exceed the asset's value, the price goes negative",
+      "conditions": [
+        "physical delivery or holding obligations",
+        "storage or disposal capacity is scarce",
+        "a deadline forcing a decision"
+      ],
+      "contexts": [
+        "Asset ownership",
+        "Rental and lease agreements",
+        "Supply contracts",
+        "Outsourcing and dependencies",
+        "Operations agreements"
+      ],
+      "file": "reality-cases/negative-oil-2020.md"
+    },
+    {
+      "id": "netflix-qwikster-2011",
+      "title": "Netflix Qwikster split and price rise (2011)",
+      "pattern": "Change felt as a loss",
+      "mechanism": "customers felt the change as a loss and a broken habit, not as a better-matched price; two changes at once (price and a split service) multiplied the friction",
+      "conditions": [
+        "a subscription customers use by habit",
+        "a visible price increase",
+        "extra effort imposed at the same time"
+      ],
+      "contexts": [
+        "Subscription and SaaS pricing changes",
+        "Contract renewals with new terms",
+        "Plan restructuring and bundling",
+        "Customer communication of changes"
+      ],
+      "file": "reality-cases/netflix-qwikster-2011.md"
+    },
+    {
+      "id": "new-coke-1985",
+      "title": "New Coke (1985)",
+      "pattern": "Test win, real-world loss",
+      "mechanism": "taste tests measured a sip, not identity, habit and attachment to the original; removing the original turned a product decision into a perceived loss",
+      "conditions": [
+        "customers attached to the existing version",
+        "the old version is withdrawn, not offered alongside",
+        "testing in a setting unlike real use"
+      ],
+      "contexts": [
+        "Product changes and replacements",
+        "Contract or plan migrations",
+        "User research and testing plans",
+        "Rebranding decisions"
+      ],
+      "file": "reality-cases/new-coke-1985.md"
+    },
+    {
+      "id": "northeast-blackout-2003",
+      "title": "Northeast blackout (2003)",
+      "pattern": "Small faults cascade when warnings fail",
+      "mechanism": "tight coupling between grid sections; loss of situational awareness from a silent alarm failure; automatic protection tripping in sequence",
+      "conditions": [
+        "highly interconnected system",
+        "operators depend on a single monitoring channel",
+        "little slack at peak load"
+      ],
+      "contexts": [
+        "Supply contracts",
+        "Outsourcing and dependencies",
+        "Operations agreements"
+      ],
+      "file": "reality-cases/northeast-blackout-2003.md"
+    },
+    {
+      "id": "open-plan-office",
+      "title": "Open-plan offices reduce face-to-face contact",
+      "pattern": "Less distance, less access",
+      "mechanism": "no privacy makes every conversation public; people protect focus and privacy by withdrawing into headphones and digital messages",
+      "conditions": [
+        "shared space with no private areas",
+        "work that needs focus or confidential talk",
+        "digital channels available as a substitute"
+      ],
+      "contexts": [
+        "Workplace and office terms",
+        "Hybrid and on-site work policies",
+        "Shared facilities"
+      ],
+      "file": "reality-cases/open-plan-office.md"
+    },
+    {
+      "id": "pepsi-number-fever-1992",
+      "title": "Pepsi Number Fever (Philippines, 1992)",
+      "pattern": "Error becomes a promise",
+      "mechanism": "the error became a promise in the hands of hundreds of thousands of people; refusing to honour it turned a cost into a public conflict",
+      "conditions": [
+        "a public promise made at scale",
+        "an error that reaches customers before it is caught",
+        "no clear rule for errors in the terms"
+      ],
+      "contexts": [
+        "Contest and promotion terms",
+        "Pricing errors and order confirmations",
+        "Contract error and mistake clauses",
+        "Crisis plans"
+      ],
+      "file": "reality-cases/pepsi-number-fever-1992.md"
+    },
+    {
+      "id": "play-doh-wallpaper",
+      "title": "Play-Doh, from wallpaper cleaner to toy",
+      "pattern": "A product survives by finding a new user",
+      "mechanism": "physical properties (soft, mouldable, non-toxic) fit another need; the original market shrank, forcing a search",
+      "conditions": [
+        "the product's properties are separable from its original purpose",
+        "a new audience with that need exists"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit"
+      ],
+      "file": "reality-cases/play-doh-wallpaper.md"
+    },
+    {
+      "id": "post-it-adhesive",
+      "title": "The weak adhesive behind Post-it Notes (1968)",
+      "pattern": "The flaw becomes the feature",
+      "mechanism": "a 'weakness' is a strength for a different job; internal sharing let someone with a different problem find it",
+      "conditions": [
+        "the failed output is kept rather than discarded",
+        "someone encounters it with a different need"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit",
+        "Asset ownership",
+        "Rental and lease agreements"
+      ],
+      "file": "reality-cases/post-it-adhesive.md"
+    },
+    {
+      "id": "ratchet-effect-targets",
+      "title": "Ratchet effect in performance targets",
+      "pattern": "Success raises the bar",
+      "mechanism": "targets are reset from past results; extra output today becomes a higher bar tomorrow; people hold back to protect their future position",
+      "conditions": [
+        "targets or quotas are reset from past performance",
+        "the same person stays in the role next period",
+        "the gain from overperforming is smaller than the cost of a higher bar"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Sales quotas",
+        "Productivity and AI-assisted work",
+        "Service-level agreements"
+      ],
+      "file": "reality-cases/ratchet-effect-targets.md"
+    },
+    {
+      "id": "ratner-speech-1991",
+      "title": "Gerald Ratner's \"total crap\" speech (1991)",
+      "pattern": "Words reprice the product",
+      "mechanism": "the remark reframed what customers had already bought; media turned an aside into the brand's defining message",
+      "conditions": [
+        "a product bought partly for what it signals",
+        "a quotable line from someone in charge",
+        "media attention"
+      ],
+      "contexts": [
+        "Public statements and investor talks",
+        "Employment and conduct clauses",
+        "Brand and reputation risk",
+        "Spokesperson agreements"
+      ],
+      "file": "reality-cases/ratner-speech-1991.md"
+    },
+    {
+      "id": "razor-and-blades",
+      "title": "Razor and blades model",
+      "pattern": "Profit moved to the refill",
+      "mechanism": "the cheap item locks in a stream of repeat purchases; profit moves from the first sale to the ongoing one",
+      "conditions": [
+        "a base product that needs refills or add-ons",
+        "control over who can supply the refills",
+        "customers who keep using it"
+      ],
+      "contexts": [
+        "Pricing strategy",
+        "Hardware and subscription bundles",
+        "Supplier lock-in in contracts",
+        "Total cost of ownership reviews"
+      ],
+      "file": "reality-cases/razor-and-blades.md"
+    },
+    {
+      "id": "reddit-api-2023",
+      "title": "Reddit API pricing change (2023)",
+      "pattern": "Free foundation withdrawn",
+      "mechanism": "the platform's interests changed (data for AI training, its own app); apps built entirely on another company's access had no fallback",
+      "conditions": [
+        "a business built on one platform's access",
+        "no contract guaranteeing the terms",
+        "a platform with new reasons to charge"
+      ],
+      "contexts": [
+        "API and platform dependencies",
+        "Technical architecture decisions",
+        "Partner and integration agreements",
+        "Startup business plans"
+      ],
+      "file": "reality-cases/reddit-api-2023.md"
+    },
+    {
+      "id": "sf-rent-control-1994",
+      "title": "San Francisco rent control expansion (1994)",
+      "pattern": "Protection shrinks what it protects",
+      "mechanism": "the protection lowers what landlords can earn; landlords convert or withdraw units; fewer rentals push up market rents for everyone not yet protected",
+      "conditions": [
+        "a cap on what one side can charge",
+        "the other side can exit or convert the asset",
+        "new entrants are not covered by the protection"
+      ],
+      "contexts": [
+        "Rental and lease agreements",
+        "Price caps and fixed-rate clauses",
+        "Employment protections"
+      ],
+      "file": "reality-cases/sf-rent-control-1994.md"
+    },
+    {
+      "id": "sildenafil-repurposed",
+      "title": "Sildenafil: from heart drug to a different market",
+      "pattern": "The side effect outgrows the purpose",
+      "mechanism": "the same mechanism acts on more than one system; trial participants reported effects nobody was looking for",
+      "conditions": [
+        "side effects are observed and recorded",
+        "someone treats the anomaly as a signal rather than noise"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit"
+      ],
+      "file": "reality-cases/sildenafil-repurposed.md"
+    },
+    {
+      "id": "slack-from-glitch",
+      "title": "Slack, built inside the failed game Glitch (2012)",
+      "pattern": "The tool outlives the product",
+      "mechanism": "internal tools solve real, repeated pain; the team was its own demanding first user",
+      "conditions": [
+        "the internal tool solves a general problem",
+        "the team recognises its value before disbanding"
+      ],
+      "contexts": [
+        "Partnership agreements",
+        "Product and licensing deals",
+        "Termination and exit",
+        "Asset ownership",
+        "Rental and lease agreements"
+      ],
+      "file": "reality-cases/slack-from-glitch.md"
+    },
+    {
+      "id": "streisand-photo",
+      "title": "The Streisand effect (2003)",
+      "pattern": "Suppression amplifies attention",
+      "mechanism": "the act of suppression is itself newsworthy; curiosity rises when something is forbidden; copies spread faster than takedowns",
+      "conditions": [
+        "the suppression attempt is visible",
+        "the information is easy to copy",
+        "an audience that finds the suppression interesting"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/streisand-photo.md"
+    },
+    {
+      "id": "suez-ever-given",
+      "title": "Ever Given blocks the Suez Canal (2021)",
+      "pattern": "Efficiency reduces resilience",
+      "mechanism": "concentration of flows on one optimal path; just-in-time schedules with little buffer; knock-on port congestion after release",
+      "conditions": [
+        "a dominant chokepoint",
+        "no cheap alternative route",
+        "tight downstream schedules"
+      ],
+      "contexts": [
+        "Supply contracts",
+        "Outsourcing and dependencies",
+        "Operations agreements",
+        "Efficiency and productivity targets",
+        "Safety and compliance terms"
+      ],
+      "file": "reality-cases/suez-ever-given.md"
+    },
+    {
+      "id": "theranos-walgreens",
+      "title": "Theranos and its retail partner",
+      "pattern": "Borrowed due diligence",
+      "mechanism": "each party relied on the others having done the checking; secrecy was accepted as protecting a trade secret",
+      "conditions": [
+        "claims that are hard for outsiders to test",
+        "prominent backers",
+        "pressure not to miss out"
+      ],
+      "contexts": [
+        "Partnership and supplier due diligence",
+        "Investment decisions",
+        "Vendor and technology contracts",
+        "Product claims in agreements"
+      ],
+      "file": "reality-cases/theranos-walgreens.md"
+    },
+    {
+      "id": "toyota-scarcity",
+      "title": "The Toyota Production System, born of scarcity",
+      "pattern": "Scarcity forces a better system",
+      "mechanism": "constraints made waste visible and expensive; small batches exposed problems early",
+      "conditions": [
+        "the constraint is persistent, not temporary",
+        "the organisation learns from the constraint instead of working around it"
+      ],
+      "contexts": [
+        "Exclusivity and non-compete clauses",
+        "Budgets and caps",
+        "Scope limits"
+      ],
+      "file": "reality-cases/toyota-scarcity.md"
+    },
+    {
+      "id": "toys-r-us-lbo",
+      "title": "Toys \"R\" Us leveraged buyout and collapse",
+      "pattern": "Fixed obligation outlasts the business case",
+      "mechanism": "fixed debt payments did not shrink when the market moved online; the debt left no room to invest when the business most needed it",
+      "conditions": [
+        "large fixed obligations",
+        "a market shifting to a new channel",
+        "little flexibility to renegotiate"
+      ],
+      "contexts": [
+        "Loans and financing agreements",
+        "Long commercial leases",
+        "Acquisition and buyout plans",
+        "Fixed-cost commitments in a business plan"
+      ],
+      "file": "reality-cases/toys-r-us-lbo.md"
+    },
+    {
+      "id": "tylenol-recall",
+      "title": "Tylenol nationwide recall (1982)",
+      "pattern": "A voluntary loss builds trust",
+      "mechanism": "a costly signal is credible because it is costly; the response changed industry standards in the company's favour",
+      "conditions": [
+        "the loss is voluntary and visible",
+        "the audience can connect the sacrifice to their safety"
+      ],
+      "contexts": [
+        "Asset ownership",
+        "Rental and lease agreements",
+        "Supply contracts",
+        "Partnership agreements",
+        "Product and licensing deals"
+      ],
+      "file": "reality-cases/tylenol-recall.md"
+    },
+    {
+      "id": "uk-leasehold-ground-rent",
+      "title": "Doubling ground rents in English leasehold homes",
+      "pattern": "A small term compounds into a large cost",
+      "mechanism": "an escalation clause compounds over decades; buyers and lenders price in the future charge; the asset becomes hard to sell",
+      "conditions": [
+        "a recurring charge with automatic escalation",
+        "a long contract term",
+        "resale depends on lenders and buyers accepting the terms"
+      ],
+      "contexts": [
+        "Rental and lease agreements",
+        "Asset ownership",
+        "Escalation and indexation clauses",
+        "Long-term service contracts"
+      ],
+      "file": "reality-cases/uk-leasehold-ground-rent.md"
+    },
+    {
+      "id": "unity-runtime-fee-2023",
+      "title": "Unity runtime fee (2023)",
+      "pattern": "Terms change after lock-in",
+      "mechanism": "the vendor kept the right to change its terms; developers had years of work locked into the platform, so switching was costly",
+      "conditions": [
+        "dependence on one vendor's platform",
+        "terms the vendor can change on its own",
+        "high switching costs"
+      ],
+      "contexts": [
+        "Software licence and platform terms",
+        "Vendor and supplier contracts",
+        "Unilateral change clauses",
+        "Technical architecture choices"
+      ],
+      "file": "reality-cases/unity-runtime-fee-2023.md"
+    },
+    {
+      "id": "wald-bombers",
+      "title": "Abraham Wald and the returning bombers (WWII)",
+      "pattern": "Visible evidence points away from the risk",
+      "mechanism": "the sample was filtered by the outcome (survival); missing data carried the key signal",
+      "conditions": [
+        "only survivors or successes are observed",
+        "failure removes cases from the data"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning"
+      ],
+      "file": "reality-cases/wald-bombers.md"
+    },
+    {
+      "id": "wells-fargo-accounts",
+      "title": "Wells Fargo cross-selling scandal (2016)",
+      "pattern": "The target destroys the goal",
+      "mechanism": "the metric (accounts opened) diverged from the goal (customer value); pressure made gaming the metric the rational choice",
+      "conditions": [
+        "a single dominant metric",
+        "high pressure and consequences tied to it",
+        "the metric can be met without the real outcome"
+      ],
+      "contexts": [
+        "Employment KPIs and bonuses",
+        "Penalty and late-fee clauses",
+        "Service-level agreements",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/wells-fargo-accounts.md"
+    },
+    {
+      "id": "wework-lease-mismatch",
+      "title": "WeWork: long leases, short memberships",
+      "pattern": "Mismatched commitments",
+      "mechanism": "the company carried long fixed obligations while its customers could leave quickly; when demand fell, the costs stayed and the income did not",
+      "conditions": [
+        "long fixed commitments on one side",
+        "short, cancellable commitments on the other",
+        "demand that can drop suddenly"
+      ],
+      "contexts": [
+        "Commercial leases and sublets",
+        "Subscription businesses with fixed costs",
+        "Coworking and flexible office contracts",
+        "Supplier contracts versus customer contracts"
+      ],
+      "file": "reality-cases/wework-lease-mismatch.md"
+    },
+    {
+      "id": "wimbledon-pandemic-insurance",
+      "title": "Wimbledon's pandemic insurance (2020)",
+      "pattern": "Rare event cover pays",
+      "mechanism": "the premium was small compared with the loss from a cancelled event; the rare event, when it came, hit everyone at once",
+      "conditions": [
+        "a rare event with a very large impact",
+        "cover bought before the risk was visible",
+        "a clause that names the event clearly"
+      ],
+      "contexts": [
+        "Force majeure and cancellation clauses",
+        "Insurance in contracts and leases",
+        "Event and venue agreements",
+        "Business continuity plans"
+      ],
+      "file": "reality-cases/wimbledon-pandemic-insurance.md"
+    },
+    {
+      "id": "yellowstone-fires-1988",
+      "title": "Yellowstone fires of 1988",
+      "pattern": "Suppressing small shocks enlarges the big one",
+      "mechanism": "small disturbances normally release accumulated pressure (fuel); suppression lets pressure build; eventual failure happens under worse conditions",
+      "conditions": [
+        "the hazard accumulates over time",
+        "small events are suppressed rather than allowed",
+        "a trigger eventually occurs"
+      ],
+      "contexts": [
+        "Efficiency and productivity targets",
+        "Safety and compliance terms",
+        "Capacity planning",
+        "Policy and rule changes",
+        "Employment terms"
+      ],
+      "file": "reality-cases/yellowstone-fires-1988.md"
+    },
+    {
+      "id": "yellowstone-wolves",
+      "title": "Wolves reintroduced to Yellowstone (1995)",
+      "pattern": "A threat can strengthen the system",
+      "mechanism": "behavioural change in prey (avoiding exposed areas); pressure redistributed across the food web",
+      "conditions": [
+        "the system had lost a regulating force",
+        "the added force interacts with many parts"
+      ],
+      "contexts": [
+        "Team and workplace rules",
+        "Marketplaces and platforms",
+        "Shared facilities",
+        "Supply contracts",
+        "Outsourcing and dependencies"
+      ],
+      "file": "reality-cases/yellowstone-wolves.md"
+    }
+  ]
+}

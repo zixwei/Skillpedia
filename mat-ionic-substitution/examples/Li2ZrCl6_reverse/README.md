@@ -43,7 +43,7 @@ venv/run cpu python skills/mat-ionic-substitution/scripts/find_structures_for_co
 
 ## Output Files
 
-- [*.cif](*.cif) — Top 5 substitution-derived candidate structures
+- *.cif — Top 5 substitution-derived candidate structures
 - `structure_manifest.json` — full provenance (precursor ID, substitution map, probability)
 
 ## Next Steps

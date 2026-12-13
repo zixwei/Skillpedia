@@ -23,4 +23,4 @@ In standard literature detailing the `ZnO-GeO2` pseudobinary system, solid-state
 The DARA automated search on our experimental dataset independently confirms this empirical consensus. Looking at `results_summary.json`, the solver successfully extracted the `Zn2GeO4_148` (space group R-3) reference profile as a primary constituent phase with high confidence alongside residual unreacted starting materials (`GeO2` and `ZnO`), matching textbook reaction expectations.
 
 ### Visual Validation
-![XRD Phase Match Analysis](phase_analysis_results/solution_0_refinement.png)
+XRD Phase Match Analysis

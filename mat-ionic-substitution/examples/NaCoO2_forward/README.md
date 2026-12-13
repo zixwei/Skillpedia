@@ -45,5 +45,5 @@ Source structure: NaCoO₂ from Materials Project (mp-1279953).
 
 ## Output Files
 
-- [*.cif](*.cif) — Representative substituted structure files (top 5 + LiCoO2)
+- *.cif — Representative substituted structure files (top 5 + LiCoO2)
 - `substitution_manifest.json` — full metadata (substitution map, probability, multi-swap flag)

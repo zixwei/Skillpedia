@@ -20,4 +20,4 @@ venv/run cpu python skills/mat-xrd-calculator/scripts/calculate_xrd.py skills/ma
 
 The calculated XRD pattern shows the characteristic peaks for the Pnma space group of LiFePO4.
 
-![LiFePO4 XRD Pattern](LiFePO4_PV_xrd.png)
+LiFePO4 XRD Pattern

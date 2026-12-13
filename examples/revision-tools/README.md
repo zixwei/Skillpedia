@@ -20,4 +20,4 @@ fixed-end line length, native dimension position and text mode, native leader
 text movement, explicit callout linking, and selected crossing-line splitting.
 A hatch and unrelated text remain present. Read `revision-report.json` and reopen
 `drawing.dxf`; a successful structural report does not prove AutoCAD grip behavior
-or constitute a DWG/PDF delivery. See [the tool guide](../../references/revision-tools-api.md).
+or constitute a DWG/PDF delivery. See the tool guide.

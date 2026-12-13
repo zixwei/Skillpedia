@@ -14,7 +14,7 @@ metadata:
 
 A **GitIngest** digest is a whole repository in one text file, usually far larger than any context. Never read it directly: the helper returns only the parts you ask for.
 
-The helper ships with this skill, at [tools/ingest.ts](tools/ingest.ts) next to this file. It needs no package, only **Node.js** 22.18 or later, which runs its TypeScript directly. Run it from the project root, pointing at wherever the skill is installed.
+The helper ships with this skill, at tools/ingest.ts next to this file. It needs no package, only **Node.js** 22.18 or later, which runs its TypeScript directly. Run it from the project root, pointing at wherever the skill is installed.
 
 ## Check first
 

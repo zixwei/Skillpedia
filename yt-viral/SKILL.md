@@ -40,7 +40,7 @@ You need at least four videos per channel or a median means nothing, and the too
 
 ## Reading the output
 
-The multiple (or the ratio) is the signal. The formula line is a judgement about the TITLE, matched against [the 21 formulas](../yt-script/scripts/hooks.json): it is not a claim about why the video worked, and you should say so when you present it. A Korean title is matched with newly written Korean patterns and marked `Korean: heuristic, not calibrated`.
+The multiple (or the ratio) is the signal. The formula line is a judgement about the TITLE, matched against the 21 formulas: it is not a claim about why the video worked, and you should say so when you present it. A Korean title is matched with newly written Korean patterns and marked `Korean: heuristic, not calibrated`.
 
 What to hand back: the top five with their multiples or ratios, the formula each used, and the ONE structural thing they share. Then the harder line: which of those the person could actually make this week, in their voice, with what they have. For a full plan built from the pattern, the `yt-benchmark` skill goes further.
 
