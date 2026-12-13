@@ -15,9 +15,9 @@ row is the source of truth for the one-line status; the README carries the fulle
 
 | Initiative | Status as of | Status (one line) | Next gate | Links |
 |---|---|---|---|---|
-| **HP-LEASE** — Meridian lease-up | [260628] | ACTIVE — execution draft circulating; all points resolved except the rent-escalation formula (CPI-floor vs fixed 3%); target signature [260715] | Resolve escalation rider; countersign | [README](../01_Initiatives/HP-LEASE_MeridianLease/_README.md) · [DECISIONS](../01_Initiatives/HP-LEASE_MeridianLease/DECISIONS.md) |
-| **HP-SOLAR** — rooftop solar | [260619] | ACTIVE, parallel track — structural load study back [260619] (roof passes with racking change); interconnection application not yet filed | File the interconnection application | [README](../01_Initiatives/HP-SOLAR_RooftopSolar/_README.md) |
-| **ZZ_Closed** | [260602] | HP-SALE (outright sale exploration) closed [260602] — lease-up economics won; closing memo written | Reactivate only if the Meridian lease fails | [Folder](../01_Initiatives/ZZ_Closed/) |
+| **HP-LEASE** — Meridian lease-up | [260628] | ACTIVE — execution draft circulating; all points resolved except the rent-escalation formula (CPI-floor vs fixed 3%); target signature [260715] | Resolve escalation rider; countersign | README · DECISIONS |
+| **HP-SOLAR** — rooftop solar | [260619] | ACTIVE, parallel track — structural load study back [260619] (roof passes with racking change); interconnection application not yet filed | File the interconnection application | README |
+| **ZZ_Closed** | [260602] | HP-SALE (outright sale exploration) closed [260602] — lease-up economics won; closing memo written | Reactivate only if the Meridian lease fails | Folder |
 
 ## Housekeeping (as of [260701])
 

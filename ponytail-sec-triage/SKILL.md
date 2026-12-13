@@ -14,8 +14,8 @@ license: MIT
 
   `/ponytail-sec-triage [IDs | pasted finding] [--scan <dir>]`
 
-  Examples: [walkthrough](../../examples/triage-controller-scan.md) ·
-  [reclassification](../../examples/triage-reclassification.md).
+  Examples: walkthrough ·
+  reclassification.
 
   ## Find and choose
 
@@ -105,7 +105,7 @@ license: MIT
 
   The main agent asks every question to the user. Build one evidence bundle
   per finding and hand it to a fresh `ponytail-sec-triage` agent
-  ([agents/ponytail-sec-triage.md](../../agents/ponytail-sec-triage.md)):
+  (agents/ponytail-sec-triage.md):
 
   - the finding's entry from `findings.json`;
   - the code at its location, with its callers and callees;

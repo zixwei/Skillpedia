@@ -18,7 +18,7 @@
 - `ethics_review_<study>.md` formatted as a committee decision letter: required revisions, recommended changes, notes for consideration, section-by-section assessment, suggested next steps, **and an explicit disclaimer that this is not institutional approval.**
 - Optional **3-reviewer panel mode**: simulates participant-advocate, methodological, and regulatory voices separately, with a chair's synthesis.
 
-**Introduced in:** [v0.2.0](../../CHANGELOG.md#020--2026-05-10).
+**Introduced in:** v0.2.0.
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -41,11 +41,11 @@ It is most valuable as a *pre-submission audit*. It cannot grant approval. Anyth
 5. Data-sharing plan absent — recommend pre-specifying.
 6. Recommend US Common Rule Subpart D considerations don't apply (no minors), but flag that recruitment in a professional forum can shade into "employees" if employer-managed groups are used — clarify.
 
-See [`examples/ethics-committee/`](../../examples/ethics-committee/) for a worked sample.
+See `examples/ethics-committee/` for a worked sample.
 
 ## Composes well with
 
-*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`methodology-advisor`** — Send the methodology output here for an ethics audit before IRB submission.
 - **`replication-designer`** — Replications often re-trigger ethics review; pair these skills when designing replications.
