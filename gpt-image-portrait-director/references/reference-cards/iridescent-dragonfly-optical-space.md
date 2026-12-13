@@ -4,7 +4,7 @@
 
 与[深海遗失的星空](deep-sea-lost-starlight.md)的“流体光学与沉浸感”相比，这张更强调透明薄膜作为前景遮挡、折射界面与色散介质；与[她在墨色中豢养太阳](ink-goldfish-abstract-fluid.md)的抽象图形不同，这张仍然保留可辨认的湖泊、水幕和生物结构，但用夸张的近远关系重写空间。
 
-![她听见了光的颜色 · 虹彩蜻蜓、光学材质与空间透视](../../assets/references/iridescent-dragonfly-optical-space.webp)
+她听见了光的颜色 · 虹彩蜻蜓、光学材质与空间透视
 
 ## 为什么这张成立
 

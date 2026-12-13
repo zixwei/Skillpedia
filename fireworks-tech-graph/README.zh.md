@@ -30,57 +30,57 @@
 
 > 动态样例统一使用已验收的 5.75 秒 settled-flow 时间线：先逐步绘制线路，再让最终拓扑中的数据流额外持续 2 秒。每张完整 GIF 为 960px 宽、20fps / 115 帧；3×4 总览压缩为 1200px 动态预览。`assets/samples/` 中仍保留 1920px 无损 PNG，作为静态回归基线。
 
-![动态 12 风格总览 — 每种风格使用独立工程场景](assets/samples/showcase-12-styles.gif)
+动态 12 风格总览 — 每种风格使用独立工程场景
 
 上方 v1.2.0 总览与下方每张完整动态样例均来自已验收回归集。12 种风格保留各自独立场景，同时统一通过几何、文字适配、线束路由和语义动效质量门禁。
 
 ### 风格 1 — 扁平图标风（默认）
 *Mem0 Memory Architecture — 个人记忆抽取、冲突消解、存储与检索*
-![风格 1 — 扁平图标风](assets/samples/sample-style1-flat.gif)
+风格 1 — 扁平图标风
 
 ### 风格 2 — 暗黑极客风
 *Tool Call Flow — 暗黑终端执行、来源 Grounding、检索与回答合成*
-![风格 2 — 暗黑极客风](assets/samples/sample-style2-dark.gif)
+风格 2 — 暗黑极客风
 
 ### 风格 3 — 工程蓝图风
 *Microservices Architecture — 工程网格、领域服务、数据存储、事件与遥测*
-![风格 3 — 工程蓝图风](assets/samples/sample-style3-blueprint.gif)
+风格 3 — 工程蓝图风
 
 ### 风格 4 — Notion 极简风
 *Agent Memory Types — 从感知和工作上下文到长期记忆的极简层级*
-![风格 4 — Notion 极简风](assets/samples/sample-style4-notion.gif)
+风格 4 — Notion 极简风
 
 ### 风格 5 — 玻璃态卡片风
 *Multi-Agent Collaboration — 协调器、专家 Agent、共享状态、评审与合成*
-![风格 5 — 玻璃态卡片风](assets/samples/sample-style5-glass.gif)
+风格 5 — 玻璃态卡片风
 
 ### 风格 6 — Claude 官方风格
 *System Architecture — 温暖的界面、Runtime、安全、记忆、工具和运维分层*
-![风格 6 — Claude 官方风格](assets/samples/sample-style6-claude.gif)
+风格 6 — Claude 官方风格
 
 ### 风格 7 — OpenAI 官方风格
 *API Integration Flow — 清晰的 SDK、Prompt、Model、Tool、交付与发布阶段*
-![风格 7 — OpenAI 官方风格](assets/samples/sample-style7-openai.gif)
+风格 7 — OpenAI 官方风格
 
 ### 风格 8 — 暗黑奢华风 *(AI 手绘)*
 *Agent Runtime Architecture — 控制平面、执行与状态分层，香槟金结构线和语义色桶*
-![风格 8 — 暗黑奢华风](assets/samples/sample-style8-dark-luxury.gif)
+风格 8 — 暗黑奢华风
 
 ### 风格 9 — C4 评审画布
 *Checkout Container Review — 单一抽象层级、明确职责、技术栈与协议*
-![风格 9 — C4 评审画布](assets/samples/sample-style9-c4-review-canvas.gif)
+风格 9 — C4 评审画布
 
 ### 风格 10 — Cloud Fabric
 *Active–Active Checkout Deployment — 全局入口、Region、VPC 归属与跨区复制*
-![风格 10 — Cloud Fabric](assets/samples/sample-style10-cloud-fabric.gif)
+风格 10 — Cloud Fabric
 
 ### 风格 11 — Event Transit
 *Checkout Event Line — Topic 轨道、处理站点、显式 Junction、DLQ 与状态投影*
-![风格 11 — Event Transit](assets/samples/sample-style11-event-transit.gif)
+风格 11 — Event Transit
 
 ### 风格 12 — Ops Pulse
 *Checkout Reliability Pulse — Golden Signals、关键路径、OTel 导出与关联 Trace*
-![风格 12 — Ops Pulse](assets/samples/sample-style12-ops-pulse.gif)
+风格 12 — Ops Pulse
 
 ---
 

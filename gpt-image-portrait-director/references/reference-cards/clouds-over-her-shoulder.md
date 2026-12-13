@@ -2,7 +2,7 @@
 
 作者原创实作成片（高度认可），关联参考：[氛围厚涂四图](painterly-atmosphere-quartet.md)。
 
-![云从她的肩头经过](../../assets/references/clouds-over-her-shoulder.webp)
+云从她的肩头经过
 
 ## 成片特征
 

@@ -66,7 +66,7 @@ font-family:
 
 ## 5. Skeleton
 
-See [`skeleton.html`](skeleton.html) (~200 lines; one representative per-country section provided —
+See `skeleton.html` (~200 lines; one representative per-country section provided —
 duplicate it per country in the loop).
 
 **Quick start**:
@@ -143,4 +143,4 @@ read as different publications, not two coats of paint on the same template.
   cover, KPI cards, compact horizontal comparison table, and source ratings. Read
   `../../docs/ai-voice-cloning-regulatory-report-case.md`
   and regenerate from
-  [`cases/ai-voice-cloning-regulatory/source.html`](cases/ai-voice-cloning-regulatory/source.html).
+  `cases/ai-voice-cloning-regulatory/source.html`.

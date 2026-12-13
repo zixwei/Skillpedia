@@ -19,7 +19,7 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 
 ## Operational rules — read before doing anything
 
-> **1. Match user query against [`docs/pitfalls-index.md`](docs/pitfalls-index.md) FIRST.** It
+> **1. Match user query against `docs/pitfalls-index.md` FIRST.** It
 > contains 10 production-ready **canonical query templates** (P1–P10), each with a
 > `Match signatures` block (sample queries) and a complete executable prompt that already encodes
 > every known pitfall, verification gate, and fall-back path. Workflow:
@@ -43,7 +43,7 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 > | **2 blind grep passes** without landing on the target                  | stop and build the heading index, regardless of page count — a 3rd / 4th / 5th keyword search is the most common time sink                      |
 > | **>200 pages**                                                         | always build a heading index up-front, even before the first grep — at this size 6-8 blind greps balloon into 30+ shell calls                   |
 >
-> See [`docs/read-guide.md`](docs/read-guide.md) §3 for the actual outline / TOC / grep recipes.
+> See `docs/read-guide.md` §3 for the actual outline / TOC / grep recipes.
 
 > **3. Chart pages and complex financial tables — vision, ONE PAGE PER CALL, mandatory.** Any page
 > with a chart / diagram / info-graphic whose values matter, **or** any page with a complex
@@ -100,7 +100,7 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 >
 > - `set_need_appearances_writer(True)`. `clone_reader_document_root`, direct `/Annots` patching,
 >   and `append_pages_from_reader` all _silently_ produce a PDF with no values written — there is no
->   error to debug. See [`docs/forms-guide.md`](docs/forms-guide.md) §B.
+>   error to debug. See `docs/forms-guide.md` §B.
 
 > **8. Header/footer discipline for generated PDFs.** For any formal or multi-page PDF (contracts,
 > reports, proposals, forms, manuals, translated documents), decide the header/footer strategy
@@ -109,7 +109,7 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 > Reserve print-space so running elements do not collide with body content, tables, signatures, or
 > charts. Verification must include a visual check of at least one body page and the
 > final/signature/table-heavy page, not only `pdftotext`. Implementation details live in
-> [`docs/html-pdf-spec.md`](docs/html-pdf-spec.md) §3.3.
+> `docs/html-pdf-spec.md` §3.3.
 
 > **9. DOCX→PDF is a DOCX-native render/export task, not an HTML task.** When the user asks to
 > convert a Word/DOCX file to PDF while preserving the Word document, route to `docx` / the DOCX
@@ -146,15 +146,15 @@ route has its own guide in `docs/`. Read the guide before authoring or running a
 
 | Intent                                                                                                                                                              | Guide                                                                                                                                                               | Entry                                                        |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| **CREATE** — author a polished PDF from scratch (cover, charts, KPI grids, branded report)                                                                          | [`docs/create-guide.md`](docs/create-guide.md) + [`docs/design-guide.md`](docs/design-guide.md) + [`templates/INDEX.md`](templates/INDEX.md)                        | `bash scripts/make.sh render --in page.html --out out.pdf`   |
-| **REFORMAT** — restyle markdown / text / pdf as a clean PDF (no charts, no design recomposition)                                                                    | [`docs/reformat-guide.md`](docs/reformat-guide.md)                                                                                                                  | `bash scripts/make.sh reformat --input src.md --out out.pdf` |
-| **FILL** — write values into a PDF form (AcroForm or visual overlay)                                                                                                | [`docs/forms-guide.md`](docs/forms-guide.md)                                                                                                                        | `bash scripts/make.sh fill probe form.pdf`                   |
-| **LATEX_THESIS** — typeset an academic thesis/dissertation with LaTeX (Chinese university template, GB/T 7714 bibliography, cover merge)                            | [`docs/latex-academic-thesis-guide.md`](docs/latex-academic-thesis-guide.md)                                                                                        | tectonic / xelatex + qpdf merge                              |
-| **LATEX_TECHNICAL_BOOK** — typeset a Chinese technical book / engineering monograph / source-code reading book with LaTeX (B5, O'Reilly-like cover, code, diagrams) | [`docs/latex-technical-book-guide.md`](docs/latex-technical-book-guide.md) + [`templates/latex-technical-book/README.md`](templates/latex-technical-book/README.md) | latexmk -xelatex                                             |
-| **MUTATE** — merge / split / rotate / crop / watermark / encrypt / annotate / sign / replace text                                                                   | [`docs/advanced-reference.md`](docs/advanced-reference.md)                                                                                                          | qpdf / pypdf / reportlab cookbook (no in-skill route)        |
+| **CREATE** — author a polished PDF from scratch (cover, charts, KPI grids, branded report)                                                                          | `docs/create-guide.md` + `docs/design-guide.md` + [`templates/INDEX.md`](templates/INDEX.md)                        | `bash scripts/make.sh render --in page.html --out out.pdf`   |
+| **REFORMAT** — restyle markdown / text / pdf as a clean PDF (no charts, no design recomposition)                                                                    | `docs/reformat-guide.md`                                                                                                                  | `bash scripts/make.sh reformat --input src.md --out out.pdf` |
+| **FILL** — write values into a PDF form (AcroForm or visual overlay)                                                                                                | `docs/forms-guide.md`                                                                                                                        | `bash scripts/make.sh fill probe form.pdf`                   |
+| **LATEX_THESIS** — typeset an academic thesis/dissertation with LaTeX (Chinese university template, GB/T 7714 bibliography, cover merge)                            | `docs/latex-academic-thesis-guide.md`                                                                                        | tectonic / xelatex + qpdf merge                              |
+| **LATEX_TECHNICAL_BOOK** — typeset a Chinese technical book / engineering monograph / source-code reading book with LaTeX (B5, O'Reilly-like cover, code, diagrams) | `docs/latex-technical-book-guide.md` + [`templates/latex-technical-book/README.md`](templates/latex-technical-book/README.md) | latexmk -xelatex                                             |
+| **MUTATE** — merge / split / rotate / crop / watermark / encrypt / annotate / sign / replace text                                                                   | `docs/advanced-reference.md`                                                                                                          | qpdf / pypdf / reportlab cookbook (no in-skill route)        |
 
 > Mechanical contract for any HTML→PDF authoring (page geometry, page-break rules, Chart.js settle,
-> CJK cascade, color fidelity) lives in [`docs/html-pdf-spec.md`](docs/html-pdf-spec.md). Read it
+> CJK cascade, color fidelity) lives in `docs/html-pdf-spec.md`. Read it
 > before writing any new HTML.
 
 ### READ a PDF
@@ -203,21 +203,21 @@ into REFORMAT or CREATE. Common patterns:
 | `docs/create-guide.md`                                                                     | CREATE route: 4-step flow, component primitive cookbook, cover archetype re-skinning, verification checklist                                                                          |
 | `docs/latex-academic-thesis-guide.md`                                       | LATEX_THESIS route: trigger signatures, input checklist, tectonic/xelatex compile chain, qpdf merge, verification gates, common pitfalls                                              |
 | `docs/latex-technical-book-guide.md`                                         | LATEX_TECHNICAL_BOOK route: Chinese technical book / engineering monograph scaffold, HTML style mapping, B5 book compile and verification                                             |
-| [`docs/markdown-static-academic-data-viz-case.md`](docs/markdown-static-academic-data-viz-case.md)                 | P3 progressive case: Markdown report → A4 print-academic PDF, preserve source hierarchy, generate Matplotlib static charts for source tables, verify images/text/no Markdown remnants |
-| [`docs/email-translation-goldman-two-sessions-case.md`](docs/email-translation-goldman-two-sessions-case.md)       | P5 progressive case: rich EML research report → Chinese A4 PDF, optimized translation prompt, cid image preservation, link/image verification evidence                                |
-| [`docs/ai-voice-cloning-regulatory-report-case.md`](docs/ai-voice-cloning-regulatory-report-case.md)               | P4 progressive case: AI voice cloning multi-jurisdiction regulatory survey → Chinese A4 PDF, bilingual research prompts, fact-check report, optimized print-academic HTML source      |
-| [`docs/reformat-guide.md`](docs/reformat-guide.md)                                                                 | REFORMAT route: input formats, title-lift, accent re-skinning, "when NOT to REFORMAT"                                                                                                 |
-| [`docs/forms-guide.md`](docs/forms-guide.md)                                                                       | FILL route: probe → AcroForm or visual overlay, JSON schemas, geometry lint                                                                                                           |
-| [`docs/read-guide.md`](docs/read-guide.md)                                                                         | READ route: pdfplumber default, library + CLI cookbook, troubleshooting                                                                                                               |
-| [`docs/vision-guide.md`](docs/vision-guide.md)                                                                     | `read_pdf_vision.py` reference — flags, JSON schema, internal chunking, time budget, error matrix                                                                                     |
-| [`docs/html-pdf-spec.md`](docs/html-pdf-spec.md)                                                                   | HTML→PDF mechanical contract — page geometry, page-break, Chart.js settle, CJK, color fidelity, quality gate                                                                          |
-| [`../xlsx/docs/superstore-multiformat-conversion-case.md`](../xlsx/docs/superstore-multiformat-conversion-case.md) | Cross-skill X8/P9 case: 10k-row Superstore Excel → CSV/JSON/HTML→PDF + XML-template CSV→XLSX                                                                                          |
-| [`docs/design-guide.md`](docs/design-guide.md)                                                                     | Aesthetic layer — palette mood table, typography pairs, cover archetypes, anti-patterns                                                                                               |
-| [`docs/advanced-reference.md`](docs/advanced-reference.md)                                                         | Mutation / annotation / signature / text replacement cookbook (qpdf, pypdf, reportlab)                                                                                                |
-| [`docs/troubleshooting.md`](docs/troubleshooting.md)                                                               | Environment / CJK / merge / verification / stale-script / read-side issues                                                                                                            |
+| `docs/markdown-static-academic-data-viz-case.md`                 | P3 progressive case: Markdown report → A4 print-academic PDF, preserve source hierarchy, generate Matplotlib static charts for source tables, verify images/text/no Markdown remnants |
+| `docs/email-translation-goldman-two-sessions-case.md`       | P5 progressive case: rich EML research report → Chinese A4 PDF, optimized translation prompt, cid image preservation, link/image verification evidence                                |
+| `docs/ai-voice-cloning-regulatory-report-case.md`               | P4 progressive case: AI voice cloning multi-jurisdiction regulatory survey → Chinese A4 PDF, bilingual research prompts, fact-check report, optimized print-academic HTML source      |
+| `docs/reformat-guide.md`                                                                 | REFORMAT route: input formats, title-lift, accent re-skinning, "when NOT to REFORMAT"                                                                                                 |
+| `docs/forms-guide.md`                                                                       | FILL route: probe → AcroForm or visual overlay, JSON schemas, geometry lint                                                                                                           |
+| `docs/read-guide.md`                                                                         | READ route: pdfplumber default, library + CLI cookbook, troubleshooting                                                                                                               |
+| `docs/vision-guide.md`                                                                     | `read_pdf_vision.py` reference — flags, JSON schema, internal chunking, time budget, error matrix                                                                                     |
+| `docs/html-pdf-spec.md`                                                                   | HTML→PDF mechanical contract — page geometry, page-break, Chart.js settle, CJK, color fidelity, quality gate                                                                          |
+| `../xlsx/docs/superstore-multiformat-conversion-case.md` | Cross-skill X8/P9 case: 10k-row Superstore Excel → CSV/JSON/HTML→PDF + XML-template CSV→XLSX                                                                                          |
+| `docs/design-guide.md`                                                                     | Aesthetic layer — palette mood table, typography pairs, cover archetypes, anti-patterns                                                                                               |
+| `docs/advanced-reference.md`                                                         | Mutation / annotation / signature / text replacement cookbook (qpdf, pypdf, reportlab)                                                                                                |
+| `docs/troubleshooting.md`                                                               | Environment / CJK / merge / verification / stale-script / read-side issues                                                                                                            |
 | [`templates/INDEX.md`](templates/INDEX.md)                                                                         | Templates index — eight skeletons + LaTeX thesis scaffold                                                                                                                             |
-| [`templates/latex-academic-thesis/source.tex`](templates/latex-academic-thesis/source.tex)                         | Compact LaTeX thesis scaffold — cover, abstract, TOC, body, refs, appendix, headers/footers, page-number breaks                                                                       |
-| [`templates/latex-technical-book/source.tex`](templates/latex-technical-book/source.tex)                           | Technical book scaffold — O'Reilly-like cover, red-number TOC, code highlighting, callouts, diagrams, B5 geometry                                                                     |
+| `templates/latex-academic-thesis/source.tex`                         | Compact LaTeX thesis scaffold — cover, abstract, TOC, body, refs, appendix, headers/footers, page-number breaks                                                                       |
+| `templates/latex-technical-book/source.tex`                           | Technical book scaffold — O'Reilly-like cover, red-number TOC, code highlighting, callouts, diagrams, B5 geometry                                                                     |
 | [`templates/latex-academic-thesis/README.md`](templates/latex-academic-thesis/README.md)                           | Template fill-in guide — structural invariants, compile commands, common patterns                                                                                                     |
 
 ## Environment
@@ -252,7 +252,7 @@ blindly.
 `read_pdf_vision.py` additionally requires local-runtime to be running with authenticated native
 Matrix tools. Managed Matrix hosts use the Mavis login token; custom `MATRIX_BASE_URL` hosts
 require `MATRIX_TOKEN` in the runtime environment.
-Details: [`docs/vision-guide.md`](docs/vision-guide.md).
+Details: `docs/vision-guide.md`.
 
 ## Windows (win32) platform notes
 

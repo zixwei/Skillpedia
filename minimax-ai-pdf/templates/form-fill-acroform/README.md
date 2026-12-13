@@ -71,7 +71,7 @@ disambiguate themselves.
 
 ## 5. Skeleton
 
-See [`field_values.template.json`](field_values.template.json) (action template schema) + the
+See `field_values.template.json` (action template schema) + the
 procedure below.
 
 The template's `writes` array carries metadata per record (source / transform / maxlen / validation

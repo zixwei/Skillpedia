@@ -44,57 +44,57 @@ If you are building agent infrastructure, AI IDEs, internal copilots, developer 
 
 > The animated previews use the user-approved 5.75-second settled-flow timeline: routes draw in first, then the final topology keeps live data moving for two additional seconds. Each full-size GIF is 960px wide at 20fps / 115 frames; the 3×4 overview is an optimized 1200px preview. Lossless 1920px PNGs remain in `assets/samples/` as static regression baselines.
 
-![Animated 12-style showcase — one distinct engineering scenario per style](assets/samples/showcase-12-styles.gif)
+Animated 12-style showcase — one distinct engineering scenario per style
 
 The v1.2.0 overview above and every full-size animated sample below come from the approved regression set. Each style keeps a distinct scenario while sharing the same geometry, text-fit, wire-routing, and semantic-motion quality gates.
 
 ### Style 1 — Flat Icon (default)
 *Mem0 Memory Architecture — personal-memory extraction, conflict resolution, storage, and retrieval*
-![Style 1 — Flat Icon](assets/samples/sample-style1-flat.gif)
+Style 1 — Flat Icon
 
 ### Style 2 — Dark Terminal
 *Tool Call Flow — dark terminal execution, source grounding, retrieval, and answer synthesis*
-![Style 2 — Dark Terminal](assets/samples/sample-style2-dark.gif)
+Style 2 — Dark Terminal
 
 ### Style 3 — Blueprint
 *Microservices Architecture — engineering grid, domain services, data stores, events, and telemetry*
-![Style 3 — Blueprint](assets/samples/sample-style3-blueprint.gif)
+Style 3 — Blueprint
 
 ### Style 4 — Notion Clean
 *Agent Memory Types — minimal hierarchy from sensory and working context to durable memory*
-![Style 4 — Notion Clean](assets/samples/sample-style4-notion.gif)
+Style 4 — Notion Clean
 
 ### Style 5 — Glassmorphism
 *Multi-Agent Collaboration — coordinator, specialists, shared state, review, and synthesis*
-![Style 5 — Glassmorphism](assets/samples/sample-style5-glass.gif)
+Style 5 — Glassmorphism
 
 ### Style 6 — Claude Official
 *System Architecture — warm interface, runtime, safety, memory, tools, and operations layers*
-![Style 6 — Claude Official](assets/samples/sample-style6-claude.gif)
+Style 6 — Claude Official
 
 ### Style 7 — OpenAI Official
 *API Integration Flow — clean SDK, prompt, model, tool, delivery, and release stages*
-![Style 7 — OpenAI Official](assets/samples/sample-style7-openai.gif)
+Style 7 — OpenAI Official
 
 ### Style 8 — Dark Luxury *(AI-authored)*
 *Agent Runtime Architecture — control plane, execution and state layers, champagne-gold structure, semantic color buckets*
-![Style 8 — Dark Luxury](assets/samples/sample-style8-dark-luxury.gif)
+Style 8 — Dark Luxury
 
 ### Style 9 — C4 Review Canvas
 *Checkout Container Review — one abstraction level, explicit responsibilities, technologies, and protocols*
-![Style 9 — C4 Review Canvas](assets/samples/sample-style9-c4-review-canvas.gif)
+Style 9 — C4 Review Canvas
 
 ### Style 10 — Cloud Fabric
 *Active–Active Checkout Deployment — global ingress, regions, VPC ownership, and cross-region replication*
-![Style 10 — Cloud Fabric](assets/samples/sample-style10-cloud-fabric.gif)
+Style 10 — Cloud Fabric
 
 ### Style 11 — Event Transit
 *Checkout Event Line — topics as rails, processors as stations, a declared junction, DLQ, and state projection*
-![Style 11 — Event Transit](assets/samples/sample-style11-event-transit.gif)
+Style 11 — Event Transit
 
 ### Style 12 — Ops Pulse
 *Checkout Reliability Pulse — golden signals, one critical path, OTel export, and a correlated trace*
-![Style 12 — Ops Pulse](assets/samples/sample-style12-ops-pulse.gif)
+Style 12 — Ops Pulse
 
 ---
 

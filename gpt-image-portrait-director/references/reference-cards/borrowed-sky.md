@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![借来的天空 · 随包原图](../../assets/references/borrowed-sky.webp)
+借来的天空 · 随包原图
 
 ## 可见特征
 

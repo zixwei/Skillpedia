@@ -88,8 +88,8 @@ Each `templates/<slug>/` contains:
 - Document is structurally close to a template → **adapt the closest one** and re-skin (palette +
   cover archetype). Faster than from-zero authoring.
 - Completely different shape → hand-author HTML following
-  [`../docs/html-pdf-spec.md`](../docs/html-pdf-spec.md) (the mechanical contract) and
-  [`../docs/design-guide.md`](../docs/design-guide.md) (the aesthetic contract). Copy individual
+  `../docs/html-pdf-spec.md` (the mechanical contract) and
+  `../docs/design-guide.md` (the aesthetic contract). Copy individual
   primitives (KPI grid, chart card, pill table, conclusion block) from
   `data-viz-report/skeleton.html`.
 - Still unsure → read a reference PDF first via the READ route:

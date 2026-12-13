@@ -1,7 +1,7 @@
 # Offline retrieval evaluation
 
 Use this optional check when changing the published library, indexed text, or ranking.
-It runs the normal offline search on the English queries in [retrieval-queries.json](retrieval-queries.json).
+It runs the normal offline search on the English queries in `retrieval-queries.json`.
 Each query labels one expected defensive step and related distractors using
 `case_id/iteration_id`, the step identity used by the index.
 

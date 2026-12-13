@@ -2,7 +2,7 @@
 
 作者原创实作成片，关联参考：[氛围厚涂四图](painterly-atmosphere-quartet.md)。
 
-![盛夏的风穿过旧车站](../../assets/references/summer-wind-old-station.webp)
+盛夏的风穿过旧车站
 
 ## 成片特征
 

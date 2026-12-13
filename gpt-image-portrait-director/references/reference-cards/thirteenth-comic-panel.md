@@ -4,7 +4,7 @@
 
 历史创作记录
 
-![第十三格漫画 · 随包原图](../../assets/references/thirteenth-comic-panel.webp)
+第十三格漫画 · 随包原图
 
 ## 可见特征
 

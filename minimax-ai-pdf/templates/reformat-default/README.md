@@ -63,7 +63,7 @@ Playwright (Chromium headless).
 
 ## 5. Skeleton
 
-See [`skeleton.html`](skeleton.html) (~150 lines, single self-contained
+See `skeleton.html` (~150 lines, single self-contained
 file).
 
 **Quick start**:
@@ -82,7 +82,7 @@ node scripts/render_html.cjs --in /tmp/page.html --out mydoc.pdf
 
 ### Legal contract round-trip case
 
-For Word/DOCX legal contracts that must become a professional A4 PDF plus Markdown/HTML and reverse DOCX verification, do **not** rely on the default prose cover. Read `../../docs/docx-contract-roundtrip-professional-case.md` and start from [`cases/pku-contract-roundtrip/source.html`](cases/pku-contract-roundtrip/source.html).
+For Word/DOCX legal contracts that must become a professional A4 PDF plus Markdown/HTML and reverse DOCX verification, do **not** rely on the default prose cover. Read `../../docs/docx-contract-roundtrip-professional-case.md` and start from `cases/pku-contract-roundtrip/source.html`.
 
 ## 6. Pitfalls
 
