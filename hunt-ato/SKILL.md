@@ -2,7 +2,6 @@
 name: hunt-ato
 description: Hunt account takeover taxonomy
 category: security
-risk: offensive
 source: https://github.com/elementalsouls/Claude-BugHunter
 source_repo: elementalsouls/Claude-BugHunter
 source_type: community
@@ -14,7 +13,12 @@ compatibility: Requires explicit written authorization for a target scope plus t
   not bundled.
 sources: hackerone_public, public_research
 report_count: 7
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
+
 > **⚠️ AUTHORIZED USE ONLY**
 > This skill is for educational purposes or authorized security assessments only.
 > You must have explicit, written permission from the system owner before using this tool.

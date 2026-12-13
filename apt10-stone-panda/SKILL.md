@@ -7,7 +7,11 @@ metadata:
   when_to_use: "APT10, Stone Panda, menuPass, POTASSIUM, Red Apollo, CVNX, HOGFISH, Cicada, BRONZE RIVERSIDE, G0045, Chinese MSS espionage emulation, Cloud Hopper MSP supply-chain, Operation Soft Cell telecom, PlugX, QuasarRAT, Poison Ivy, ChChes, UPPERCUT/ANEL, RedLeaves, DLL side-loading, credential harvesting from managed service providers, custom HTTP/DNS C2"
   tags: apt10, stone-panda, menupass, potassium, red-apollo, cvnx, cicada, china, mss, espionage, nation-state, g0045, adversary-emulation, mitre-attack, cloud-hopper, supply-chain
   mitre_attack: T1583.001, T1588.002, T1566.001, T1190, T1199, T1078, T1204.002, T1059.001, T1059.003, T1047, T1053.005, T1106, T1210, T1547.001, T1547.009, T1543.003, T1574.001, T1055.012, T1068, T1548.002, T1027, T1027.013, T1036, T1036.003, T1036.005, T1070.003, T1070.004, T1112, T1140, T1218.004, T1553.002, T1564.001, T1564.003, T1497, T1003.002, T1003.003, T1003.004, T1056.001, T1555.003, T1087.002, T1083, T1046, T1016, T1018, T1033, T1049, T1082, T1135, T1482, T1518, T1005, T1039, T1074.001, T1074.002, T1119, T1113, T1560, T1560.001, T1021.001, T1021.002, T1021.004, T1550.002, T1570, T1071.001, T1071.004, T1568.001, T1573.001, T1573.002, T1090.002, T1095, T1571, T1572, T1105, T1132.001, T1102.001, T1041, T1030, T1048
+risk: high
+risk_note: "dual-use, authorized testing only"
 ---
+
+> ⚠️ **高风险 / 双用途**: 本技能含攻击性技术内容, 仅限已获授权的安全测试与防御研究; 未经授权使用后果自负。使用前请人工审查。
 
 > 边界:仅限授权目标/自有系统的方法参考, 不对真实目标动手。
 
