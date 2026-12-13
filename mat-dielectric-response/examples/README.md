@@ -15,7 +15,7 @@ This example demonstrates calculating the frequency-dependent dielectric respons
 
 ## Results
 
-![SiC Dielectric Response](SiC_dielectric_response.png)
+SiC Dielectric Response
 
 The plot shows the real and imaginary parts of the frequency-dependent dielectric response of SiC.
 

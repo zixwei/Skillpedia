@@ -22,7 +22,7 @@ Our simulated results successfully recover the exact analytical metrics of 2D cu
 
 Below is the expected canonical Grain Shrinkage behavior output produced by our FiPy script:
 
-![Grain Growth Shrinkage](classic_shrinking_grain.gif)
+Grain Growth Shrinkage
 
 ## Implementation Note: Double-Well Potential
 The thermodynamic driving force in Allen-Cahn is the exact gradient of the local free energy $f(\phi) = W\phi^2(1-\phi)^2$. Its derivative acts as the restorative force enforcing rigid phase barriers: $\frac{\partial f}{\partial \phi} = 2W\phi(1-\phi)(1-2\phi)$.

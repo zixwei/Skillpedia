@@ -55,7 +55,7 @@ venv/run cpu+pymol python skills/drug-pocket-detection/scripts/visualize_pockets
 
 P1 sits squarely between the homodimer flaps; P2 and P3 are peripheral.
 
-![Top-3 fpocket pockets on HIV-1 protease (1HSG)](pockets_visualization.png)
+Top-3 fpocket pockets on HIV-1 protease (1HSG)
 
 ## Hand off the chosen pocket to docking
 

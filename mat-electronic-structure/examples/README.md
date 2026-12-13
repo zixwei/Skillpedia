@@ -16,7 +16,7 @@ This example demonstrates calculating the electronic band structure of crystalli
 
 ## Results
 
-![Si Band Structure](Si_band_structure.png)
+Si Band Structure
 
 **Band Gap**: 0.581 eV (indirect, Γ → (0.030,0.030,0.060))
 
@@ -48,7 +48,7 @@ Same as the band structure example (silicon, Fd-3m).
 
 ## Results
 
-![Si DOS](Si_dos.png)
+Si DOS
 
 **Band Gap**: 0.496 eV
 **Fermi Level**: 5.604 eV

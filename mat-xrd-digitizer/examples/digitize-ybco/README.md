@@ -6,7 +6,7 @@ To demonstrate how the `mat-xrd-digitizer` skill translates manually extracted v
 
 ## Instructions
 
-![Original YBCO XRD Plot](original_plot.png)
+Original YBCO XRD Plot
 *Original image source: "Preparation of YBCO Superconductor and Analysis of Factors Affecting the Material's Properties", Energy Procedia, 2016. [Link to paper](https://www.sciencedirect.com/science/article/pii/S1877705816310645?via%3Dihub)*
 
 1. **Review the JSON input**: The file `peaks.json` clearly outlines the extracted 2-theta positions, generic normalized intensities, and approximate line widths (FWHM) derived visually.
@@ -23,4 +23,4 @@ The script will smoothly synthesize a numerical array mapping to mathematical Ps
 
 **It will also automatically generate a plot of the digitized data** so you can visually verify the extraction against the original image:
 
-![Digitized YBCO XRD Plot](example_ybco.png)
+Digitized YBCO XRD Plot

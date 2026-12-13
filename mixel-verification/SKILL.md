@@ -7,7 +7,7 @@ description: Verify cold start, input and console behavior in the sandboxed play
 
 Use the approved player URL and the exact build under review. Start with a clean browser context, play through the visible menu, direct focus to the game, and send the same key or touch a player would use. Capture the change on screen. A direct call to a game start function, a successful build or a game-reported score cannot substitute for that observation.
 
-[The browser helper](helpers/browser-evidence.mjs) accepts a Playwright Browser supplied by the reviewer. It creates and closes its own browser context. It collects cold-start console and page error counts, visible menu reachability, directional movement after a real key, and p95 animation-frame intervals from the game frame. Its checks report passed, failed or unverified. Provide a frame budget chosen for the target and the device/renderer used to obtain it. These sampled intervals describe the browser run; a physical GPU or mobile device needs its own measurement.
+The browser helper accepts a Playwright Browser supplied by the reviewer. It creates and closes its own browser context. It collects cold-start console and page error counts, visible menu reachability, directional movement after a real key, and p95 animation-frame intervals from the game frame. Its checks report passed, failed or unverified. Provide a frame budget chosen for the target and the device/renderer used to obtain it. These sampled intervals describe the browser run; a physical GPU or mobile device needs its own measurement.
 
 For slow starts, stalls on first asset use or missed frame budgets during play, read [frame timing and controlled comparisons / 定位加载与帧耗时](references/frame-cost.md).
 
