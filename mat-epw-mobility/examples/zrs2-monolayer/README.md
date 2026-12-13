@@ -22,7 +22,7 @@ coupling against the DFPT ground truth.
 ## Steps
 
 Follow the numbered instructions in [`../../SKILL.md`](../../SKILL.md), using the
-decks in [`../../resources/inputs/`](../../resources/inputs/). The transport path
+decks in `../../resources/inputs/`. The transport path
 is 1 -> 2 -> 4 -> 6 -> 7 -> 9; the $|g|$ validation adds steps 5 and 8.
 
 ## Expected values per step

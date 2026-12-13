@@ -539,4 +539,4 @@ npx ruv-swarm github review-report \
   --include "summary,details,trends" \
   --email-stakeholders
 ```
-See also: [swarm-pr.md](.$swarm-pr.md), workflow-automation.md
+See also: [swarm-pr.md](../agent-swarm-pr/SKILL.md), workflow-automation.md

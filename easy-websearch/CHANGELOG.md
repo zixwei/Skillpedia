@@ -1,7 +1,7 @@
 # Changelog
 
 All notable changes are summarized here. Full notes per version live in
-[`.github/releases/`](.github/releases/) and on the
+`.github/releases/` and on the
 [Releases page](https://github.com/xinghe-labs/easy-websearch/releases).
 
 ## Version numbering

@@ -5,7 +5,7 @@ description: Create or refine mouse-operated mod menus and their HUD widgets in 
 
 # MMForge platform
 
-Build interactive menus and HUD overlays that the user can try in the local MMForge canvas. The runnable canvas source is bundled in [assets/canvas](assets/canvas/). Keep gameplay-facing controls and widget data local to the prototype. Use the user's brief, screenshots, or copied element context as the design input.
+Build interactive menus and HUD overlays that the user can try in the local MMForge canvas. The runnable canvas source is bundled in assets/canvas. Keep gameplay-facing controls and widget data local to the prototype. Use the user's brief, screenshots, or copied element context as the design input.
 
 ## Start the canvas
 
@@ -18,8 +18,8 @@ Build interactive menus and HUD overlays that the user can try in the local MMFo
 - For a new menu, identify the main task and choose a navigation structure and settings layout that suit it. For a recreation, match the reference's proportions, density, control shapes, and selected states. Carry two or three specific visual decisions through the whole menu, including open and hover states.
 - For a new menu without a screenshot, choose a layout from the menu reference based on the active page's actual controls. Work out the window proportions, navigation footprint, and control grouping before choosing the palette.
 - For an edit, locate the requested file and control. MMForge's copied context gives the design path, group hierarchy, label, and control type. Use the CSS selector when provided. Follow the imports if the actual control lives in a supporting component. Preserve the surrounding design and behavior outside the request.
-- Read [Mouse menu design](references/mouse-menu-design.md) before creating or recreating a layout or changing control patterns. For a focused edit, use the relevant section.
-- For a widget, inspect its owning menu and read the [HUD widget design reference](references/hud-widget-design.md). Decide what the player needs to read at a glance, then use the menu's visual language at the widget's scale.
+- Read Mouse menu design before creating or recreating a layout or changing control patterns. For a focused edit, use the relevant section.
+- For a widget, inspect its owning menu and read the HUD widget design reference. Decide what the player needs to read at a glance, then use the menu's visual language at the widget's scale.
 
 ## Implement in the local canvas
 

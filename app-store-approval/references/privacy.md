@@ -74,7 +74,7 @@ Source: <https://developer.apple.com/documentation/bundleresources/privacy_manif
 
 86 commonly-used SDKs must ship both a privacy manifest and a valid signature.
 Any version, and any repackaging, is covered. Mirror of Apple's list:
-[`../scripts/data/apple-sdk-manifest-list.txt`](../scripts/data/apple-sdk-manifest-list.txt).
+`../scripts/data/apple-sdk-manifest-list.txt`.
 
 The practical fix is almost always "bump the dependency" — most vendors shipped
 compliant versions in 2024. If a vendor never did, the SDK has to go.

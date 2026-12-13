@@ -23,7 +23,7 @@ baseline, or unsafe branch transition is a blocker.
 ## Slice boundaries
 
 The installed `speckit.ralph.run` command owns sliced execution and must read the
-Ralph extension's packaged [`slice-execution.md`](../../../extensions/ralph/templates/slice-execution.md)
+Ralph extension's packaged `slice-execution.md`
 when `slices=<path>` is supplied. That template is the sole detailed owner of
 canonical run/path validation, approval snapshots, `branch_prefix` composition,
 mode-specific bases, boundary checks, and slice receipts. Do not duplicate its
@@ -63,7 +63,7 @@ as blocking edges even when tasks carry `[P]`. Give the worker exactly one
 task, including the acceptance condition and relevant Spec/Plan/ADR excerpts.
 When the approved slice plan names an applicable assembly, concurrency, or
 recovery probe, keep that executable check with the behavior-changing task/slice;
-the final rollup is not a substitute. The [Delivery Slice command](../../../extensions/delivery/commands/speckit.delivery.slice.md)
+the final rollup is not a substitute. The Delivery Slice command
 owns the full probe assignment rule, so this reference links to that owner
 rather than copying it.
 
