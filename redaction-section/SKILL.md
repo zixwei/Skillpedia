@@ -13,4 +13,4 @@ Vérifie l'accès aux commandes ainsi qu'aux fichiers à lire et écrire. Si une
 
 Avant la première commande, lance `remporte --version` : il faut Remporte CLI 1.1.1 ou plus récent. S'il manque, propose la mise en route de Remporte et attends la fin de l'installation. S'il est plus ancien, propose `uv tool install --upgrade remporte`, attends l'accord de l'utilisateur, puis reprends.
 
-Applique la procédure commune de [rédaction d'une section](../../references/redaction-section.md). Si l'agent spécialisé `redacteur-section` est indisponible, transmets cette procédure, le dossier et la section à un sous-agent générique si l'environnement en propose un. Sinon, rédige la section toi-même.
+Applique la procédure commune de rédaction d'une section. Si l'agent spécialisé `redacteur-section` est indisponible, transmets cette procédure, le dossier et la section à un sous-agent générique si l'environnement en propose un. Sinon, rédige la section toi-même.

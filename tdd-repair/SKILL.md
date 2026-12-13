@@ -21,7 +21,7 @@ Surfaces the **Test-Driven Repair** loop as a ruflo skill. Use when you have a f
 
 ## Algorithm
 
-Implementation: [`scripts/tdd-repair/tdd-repair.mjs`](../../scripts/tdd-repair/tdd-repair.mjs).
+Implementation: [`scripts/tdd-repair/tdd-repair.mjs`](scripts/tdd-repair/tdd-repair.mjs).
 
 1. **Pre-flight verify** — run the test command. If it already passes, exit 2 (`test-already-passes`). Repairing a green test is either a no-op or a `--test-command` typo.
 2. **Spawn `claude -p`** with a focused prompt:

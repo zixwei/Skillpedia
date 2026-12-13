@@ -6,7 +6,7 @@ This example demonstrates a complete workflow for calculating the lithium-ion ac
 
 1.  **Structure Preparation**:
     - Query the LGPS structure (`mp-696128`) and expand to a $2 \times 2 \times 1$ supercell (~200 atoms) to ensure valid diffusion statistics and avoid self-interaction.
-    - [LGPS_221.cif](LGPS_221.cif)
+    - LGPS_221.cif
 
 2.  **Molecular Dynamics**:
     - Run 20 ps NVT simulations at 600, 700, 800, 900, and 1000 K using the `MatPES-r2SCAN` foundation potential.
@@ -40,9 +40,9 @@ This example demonstrates a complete workflow for calculating the lithium-ion ac
 - **Activation Energy ($E_a$)**: **0.152 $\pm$ 0.035 eV**
 - **RT Conductivity (300 K)**: **91.44 $\pm$ 79.18 mS/cm**
 
-![Final Arrhenius Plot](arrhenius_plot.png)
+Final Arrhenius Plot
 
 ### Files
-- [LGPS_221.cif](LGPS_221.cif): Initial supercell structure.
+- LGPS_221.cif: Initial supercell structure.
 - `arrhenius_plot.png`: Final publication-quality Arrhenius plot.
 - `msd_Li_600K.png`: Example MSD plot showing ps units and diffusive fit.

@@ -708,7 +708,7 @@ The SDK has **35+ feature controllers** (audio, video, chat, recording, particip
 ### 📖 References
 - **[references/interface-methods.md](references/interface-methods.md)** - How to implement ALL required virtual methods
 - **[references/windows-reference.md](references/windows-reference.md)** - Dependencies, Visual Studio setup
-- **[../references/authorization.md](../references/authorization.md)** - SDK JWT generation
+- **../references/authorization.md** - SDK JWT generation
 - **[../references/bot-authentication.md](../meeting-sdk/references/bot-authentication.md)** - Bot token types (ZAK, OBF, JWT)
 
 ### 🎨 Feature-Specific Guides
@@ -797,7 +797,7 @@ This skill includes comprehensive guides created from real-world debugging:
 **References:**
 - [Interface Methods](references/interface-methods.md) - All required virtual methods (6 auth + 9 meeting)
 - [Windows Reference](references/windows-reference.md) - Platform setup
-- [Authorization](../references/authorization.md) - JWT generation
+- Authorization - JWT generation
 - [Bot Authentication](../meeting-sdk/references/bot-authentication.md) - Bot token types
 - [Breakout Rooms](../meeting-sdk/references/breakout-rooms.md) - Breakout room API
 - [AI Companion](../meeting-sdk/references/ai-companion.md) - AI features
@@ -1063,7 +1063,7 @@ SDK headers have dependency bugs that cause build errors. This document provides
 ### References (Lookup Information)
 - [Interface Methods](references/interface-methods.md) - Required virtual methods
 - [Windows Reference](references/windows-reference.md) - Platform setup
-- [Authorization](../references/authorization.md) - JWT generation
+- Authorization - JWT generation
 - [Bot Authentication](../meeting-sdk/references/bot-authentication.md) - Bot tokens
 - [Breakout Rooms](../meeting-sdk/references/breakout-rooms.md) - Breakout room API
 - [AI Companion](../meeting-sdk/references/ai-companion.md) - AI features

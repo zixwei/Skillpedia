@@ -1,6 +1,6 @@
 # Method: wallet semgrep rules and lockfile integrity
 
-Use with [SKILL.md](../SKILL.md) ("Self-check workflow" step 6 and perspective 3). The pack ships [rules/wallet-dapp.yml](../rules/wallet-dapp.yml): 15 semgrep rules (14 for JavaScript/TypeScript, one for Kotlin/Java) that find wallet-specific leads. Every hit, and every lockfile result below, is a lead to verify against the WAL item it cites, never a finding by itself.
+Use with [SKILL.md](../SKILL.md) ("Self-check workflow" step 6 and perspective 3). The pack ships rules/wallet-dapp.yml: 15 semgrep rules (14 for JavaScript/TypeScript, one for Kotlin/Java) that find wallet-specific leads. Every hit, and every lockfile result below, is a lead to verify against the WAL item it cites, never a finding by itself.
 
 ## When to run
 - In Step 2 of a full audit, once, when the scope has JS/TS, React Native or Android code; hand the hits to perspective 5 (signing path and key lifecycle lens) and the other perspectives by WAL id. Budget: 5 minutes for semgrep, 5 for the lockfile checks.
