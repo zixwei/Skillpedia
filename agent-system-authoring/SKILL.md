@@ -56,4 +56,4 @@ Follow these directives to author production system prompts, multi-provider tool
 - [references/tool_schema_guide.md](references/tool_schema_guide.md) — Exact provider wire shapes, keyword matrix & tool directives (`R-TOOL-01`–`12`).
 - [references/skill_design_guide.md](references/skill_design_guide.md) — Agent Skills spec (`R-SKILL-01`–`06`), operational patterns & eval design.
 - [references/debunked_folklore.md](references/debunked_folklore.md) — Audit checklist of refuted prompting & schema myths.
-- [scripts/verify_skill.py](scripts/verify_skill.py) & [evals/evals.json](evals/evals.json) — Offline validator & Eval Suite v4 definitions.
+- `scripts/verify_skill.py` & [evals/evals.json](evals/evals.json) — Offline validator & Eval Suite v4 definitions.

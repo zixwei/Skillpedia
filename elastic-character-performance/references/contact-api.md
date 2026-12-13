@@ -1,6 +1,6 @@
 # Character contact helper
 
-Use [the dependency-free helper](../scripts/character-contact.mjs) to carry hand or foot targets with a moving support, change a prop's owner without a pose jump, solve a two-segment limb, and measure contact error. It supplies geometry for an authored scene. It does not solve forces, skinning, collisions, friction, joint-angle limits or character identity.
+Use the dependency-free helper to carry hand or foot targets with a moving support, change a prop's owner without a pose jump, solve a two-segment limb, and measure contact error. It supplies geometry for an authored scene. It does not solve forces, skinning, collisions, friction, joint-angle limits or character identity.
 
 ## Coordinates and time
 

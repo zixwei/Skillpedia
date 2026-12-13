@@ -21,7 +21,7 @@ Measure cast visibility over the full cell before shrinking it. A center-only te
 
 ### Portable implementation
 
-[The module](../scripts/cell-light.mjs) uses no dependencies. Import it relative to the technique package root. This example returns the marks for an illustrative floor under a suspended triangular panel. The caller draws the solid objects and projects the returned polygons.
+The module uses no dependencies. Import it relative to the technique package root. This example returns the marks for an illustrative floor under a suspended triangular panel. The caller draws the solid objects and projects the returned polygons.
 
 ```js
 import { createCellField, lightCell, planeShadow } from './scripts/cell-light.mjs';

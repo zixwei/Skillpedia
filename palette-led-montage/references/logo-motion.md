@@ -20,7 +20,7 @@ Shape a word as a whole before moving its parts. Preserve connected scripts, lig
 
 ## Keep a tool on the stroke
 
-Use [traceStroke](../scripts/logo-motion.mjs) for a single continuous centerline. Supply ordered local `[x, y]` points and progress in `[0,1]`. The returned `prefix` covers that fraction of path length. `tip` is its endpoint and `angle` is the tangent in radians in the same axes. Attach the tool by its contact point. Apply the same parent transform to ink and tool.
+Use traceStroke for a single continuous centerline. Supply ordered local `[x, y]` points and progress in `[0,1]`. The returned `prefix` covers that fraction of path length. `tip` is its endpoint and `angle` is the tangent in radians in the same axes. Attach the tool by its contact point. Apply the same parent transform to ink and tool.
 
 ```js
 import { traceStroke } from './scripts/logo-motion.mjs';

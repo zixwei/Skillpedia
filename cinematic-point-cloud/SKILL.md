@@ -75,7 +75,7 @@ Inspect the neutral [composition](assets/templates/reference.svg) and [morph sta
 
 ## Reusable module
 
-[scripts/point-cloud.mjs](scripts/point-cloud.mjs) exports deterministic geometry and a Canvas2D drawing helper. It has no package imports.
+`scripts/point-cloud.mjs` exports deterministic geometry and a Canvas2D drawing helper. It has no package imports.
 
 | Function | Inputs and result |
 | --- | --- |
@@ -91,7 +91,7 @@ Treat the drawing helper as a technical implementation of the bundled study. Its
 
 The drawing helper uses a 1920 × 1080 design space. Scale and position the Canvas2D context to fit the delivery canvas before calling it. Use a uniform scale with padding when preserving the composition across aspect ratios.
 
-For optional deformation, [rest-deformation.mjs](scripts/rest-deformation.mjs) evaluates `axialDeform(rest, options)` or `localControlDeform(rest, {controls, pinned})` directly from rest coordinates. The latter blends overlapping authored displacements with bounded nonnegative weights. Read the [rest-pose and periodic export rules](references/motion.md) before choosing controls, constraints and a time envelope; neither helper is a physical solver.
+For optional deformation, `rest-deformation.mjs` evaluates `axialDeform(rest, options)` or `localControlDeform(rest, {controls, pinned})` directly from rest coordinates. The latter blends overlapping authored displacements with bounded nonnegative weights. Read the [rest-pose and periodic export rules](references/motion.md) before choosing controls, constraints and a time envelope; neither helper is a physical solver.
 
 ## Acceptance
 

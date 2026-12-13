@@ -44,7 +44,7 @@ The MACE-OFF23-small barrier (0.123 eV) is in reasonable agreement with the expe
 
 ## Energy Profile
 
-![NEB barrier](output/neb_barrier_plot.png)
+NEB barrier
 
 ## Notes
 

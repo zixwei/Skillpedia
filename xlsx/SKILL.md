@@ -15,7 +15,7 @@ A pragmatic, recipe-first guide for reading, editing, creating, and
 recalculating `.xlsx` / `.xlsm` / `.csv` / `.tsv` files. The default
 pairing is **pandas for tabular data + openpyxl for formulas, styles,
 named ranges, and charts**. Recalculation through
-[`scripts/recalc.py`](scripts/recalc.py) (LibreOffice headless) is
+`scripts/recalc.py` (LibreOffice headless) is
 mandatory before delivery — openpyxl writes formulas as strings and
 never evaluates them.
 
@@ -157,7 +157,7 @@ often asked to perform end-to-end:
 - reading tabular data into pandas / polars for analysis or QA
 - creating a new workbook with formulas, styles, named ranges, and charts
 - editing an existing workbook in place (insert / delete / restyle / replace)
-- recalculating every formula via [`scripts/recalc.py`](scripts/recalc.py)
+- recalculating every formula via `scripts/recalc.py`
   and verifying `total_errors == 0` in the JSON
 - enforcing the financial-model conventions in §5 on every delivery
 - converting between tabular formats (`csv` ↔ `xlsx` ↔ `ods` ↔ `tsv`)
@@ -407,7 +407,7 @@ examples in `docs/conventions-guide.md` §3.
 When updating someone else's template, observe before editing — colors,
 column widths, fonts, merged cells, number formats, and conditional
 formatting from the existing file all override this skill's defaults.
-Checklist in [`docs/conventions-guide.md`](docs/conventions-guide.md) §5.
+Checklist in `docs/conventions-guide.md` §5.
 
 ---
 
@@ -415,13 +415,13 @@ Checklist in [`docs/conventions-guide.md`](docs/conventions-guide.md) §5.
 
 | File | Purpose |
 |---|---|
-| [`docs/pitfalls-index.md`](docs/pitfalls-index.md) | **Read first when the task matches a known case.** 8 evaluation cases keyed by task signature → past failure → recommended trace |
-| [`docs/superstore-multiformat-conversion-case.md`](docs/superstore-multiformat-conversion-case.md) | X8 progressive case: Superstore Excel → CSV/JSON/HTML→PDF + XML-template CSV→XLSX reverse validation |
-| [`docs/create-edit-guide.md`](docs/create-edit-guide.md) | openpyxl create / edit / chart recipes plus merged-cell and shared-strings gotchas |
-| [`docs/recalc-guide.md`](docs/recalc-guide.md) | `recalc.py` reference — macro path, JSON schema, AF_UNIX shim, timeouts, alternatives |
-| [`docs/conventions-guide.md`](docs/conventions-guide.md) | Color coding, number formats, formula construction, hardcode source documentation |
-| [`docs/raw-xml-escape-hatch.md`](docs/raw-xml-escape-hatch.md) | Surgical XML escape hatch via `scripts/office/{pack,unpack}.py` for the few files openpyxl can't safely round-trip (VBA, pivot caches, slicers, connections, externalLinks) |
-| [`docs/advanced-reference.md`](docs/advanced-reference.md) | polars / duckdb / xlcalculator / pyexcel / extract-text / large-file / CI workflows |
+| `docs/pitfalls-index.md` | **Read first when the task matches a known case.** 8 evaluation cases keyed by task signature → past failure → recommended trace |
+| `docs/superstore-multiformat-conversion-case.md` | X8 progressive case: Superstore Excel → CSV/JSON/HTML→PDF + XML-template CSV→XLSX reverse validation |
+| `docs/create-edit-guide.md` | openpyxl create / edit / chart recipes plus merged-cell and shared-strings gotchas |
+| `docs/recalc-guide.md` | `recalc.py` reference — macro path, JSON schema, AF_UNIX shim, timeouts, alternatives |
+| `docs/conventions-guide.md` | Color coding, number formats, formula construction, hardcode source documentation |
+| `docs/raw-xml-escape-hatch.md` | Surgical XML escape hatch via `scripts/office/{pack,unpack}.py` for the few files openpyxl can't safely round-trip (VBA, pivot caches, slicers, connections, externalLinks) |
+| `docs/advanced-reference.md` | polars / duckdb / xlcalculator / pyexcel / extract-text / large-file / CI workflows |
 | `scripts/recalc.py` | LibreOffice-driven recalculation entry point — mandatory final step |
 | `scripts/office/soffice.py` | Sandbox-friendly LibreOffice runner with AF_UNIX shim |
 | `scripts/office/{pack,unpack,validate}.py` | DOCX / PPTX / XLSX zip helpers + XSD validate (cross-format; schemas live under `office/schemas/`) |
@@ -464,7 +464,7 @@ when the host sandbox denies AF_UNIX (macOS App Sandbox, Linux seccomp);
 
 For long-running batch jobs (hundreds of workbooks per hour), swap
 `soffice` per-call for [`unoserver`](https://github.com/unoconv/unoserver) —
-see [`docs/recalc-guide.md`](docs/recalc-guide.md) §7.
+see `docs/recalc-guide.md` §7.
 
 ## Windows (win32) platform notes
 
