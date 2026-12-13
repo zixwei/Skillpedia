@@ -12,7 +12,7 @@ strategies of private universities in Taiwan. Help me from start to finish.
 This is my first time writing an academic paper and I'm not sure about the process.
 ```
 
-Pi was started with discovered extensions, skills, prompt templates, and context files disabled. Only the wrapper, four original ARS skills, original ARS commands, and `/skill:websearch` were explicitly loaded. [`runtime/ars-pi-doctor.txt`](runtime/ars-pi-doctor.txt) recorded:
+Pi was started with discovered extensions, skills, prompt templates, and context files disabled. Only the wrapper, four original ARS skills, original ARS commands, and `/skill:websearch` were explicitly loaded. `runtime/ars-pi-doctor.txt` recorded:
 
 ```text
 Orchestration: none; sequential/degraded mode
