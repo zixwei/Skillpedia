@@ -19,9 +19,9 @@
 - `audit` — `audits/vault_audit_<date>.md` with 🔴/🟡/🟢 findings + a chat summary. **Reports drift; does not auto-edit.**
 - `add` / `resolve` — updated `knowledge/` notes + manifest + README.
 
-**Introduced in:** v0.11.1 (knowledge layer); the visible templated project folder landed in v0.11.2.
+**Introduced in:** [v0.11.1](../../CHANGELOG.md) (knowledge layer); the visible templated project folder landed in [v0.11.2](../../CHANGELOG.md).
 
-**Spec:** [SKILL.md](./SKILL.md) · canonical vault contract: `docs/research-vault.md`
+**Spec:** [SKILL.md](./SKILL.md) · canonical vault contract: [`docs/research-vault.md`](../../docs/research-vault.md)
 
 ## When to use this
 
@@ -43,7 +43,7 @@ Plus suggested next steps. The audit reports; you decide what to fix.
 
 ## Composes well with
 
-*The home for the skill network. Full contract: the research vault spec.*
+*The home for the [skill network](../../docs/skill-network.md). Full contract: the [research vault spec](../../docs/research-vault.md).*
 
 - **Every skill** — they read the vault at intake (facts, bibliography, glossary, voice profile) and file their output into the right stage folder at output.
 - **`/research` (conductor)** — runs `vault init` at project start, `organize` to keep it tidy, and `vault audit` before the pre-submission stage.

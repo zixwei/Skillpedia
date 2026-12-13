@@ -20,7 +20,7 @@
 - Themes report (`qualitative_findings_<project>.md`) with theme names, essences, illustrative quotes (with participant IDs), prevalence, disconfirming cases, and reflexivity statement.
 - For NLP-assisted work: a separate report distinguishing model-generated outputs from hand-validated codes.
 
-**Introduced in:** v0.1.0.
+**Introduced in:** [v0.1.0](../../CHANGELOG.md).
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -43,11 +43,11 @@ It is not a substitute for the interpretive labor of a careful qualitative resea
 5. Theme construction into 5 candidate themes; iteration after reviewing against the full corpus.
 6. Final report with theme essences, illustrative quotes, prevalence (which themes appeared in how many participants), disconfirming cases addressed explicitly, and a reflexivity statement.
 
-See `examples/qualitative-coding/` for a worked sample.
+See [`examples/qualitative-coding/`](../../examples/qualitative-coding/) for a worked sample.
 
 ## Composes well with
 
-*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`literature-review`** — Lit-review identifies the theoretical framework that informs deductive coding (e.g., a Job Demands-Resources lens).
 - **`methodology-advisor`** — Methodology specifies the qualitative tradition; this skill executes within it.

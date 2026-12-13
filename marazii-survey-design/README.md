@@ -17,7 +17,7 @@
 
 - `survey_<topic>.md` with: goal / population / mode / target N / completion time / constructs measured (with validated-scale citations where applicable) / the survey instrument itself (sections, items, response scales, skip logic) / pilot plan (expert review + cognitive interviews + quant pilot) / analysis-plan preview / translation guidance if multilingual.
 
-**Introduced in:** v0.1.0.
+**Introduced in:** [v0.1.0](../../CHANGELOG.md).
 
 **Spec:** [SKILL.md](./SKILL.md)
 
@@ -40,11 +40,11 @@ It is opinionated about preferring validated scales when they exist. The constru
 5. **Pilot plan** — expert review (3 named experts), cognitive interviews (5-10 nurses), quant pilot (30-50), iteration plan, then field.
 6. **Burden estimate** — completion time ~8 minutes; drop-off acceptable for web-survey norms.
 
-See `examples/survey-design/` for a worked sample.
+See [`examples/survey-design/`](../../examples/survey-design/) for a worked sample.
 
 ## Composes well with
 
-*Part of the skill network — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
+*Part of the [skill network](../../docs/skill-network.md) — the lifecycle DAG and the `research/<project>/` vault live there. The pairings below are the human-readable view of this skill's `## Handoffs` section in its SKILL.md.*
 
 - **`methodology-advisor`** — Survey-design produces the instrument; methodology-advisor specifies the study design that fields it.
 - **`ethics-committee`** — Ethics-committee audits the protocol that uses the survey.

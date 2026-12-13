@@ -294,7 +294,7 @@ For an **ethics statement** (paper or grant) rather than a decision letter, prod
 
 ## Handoffs
 
-Part of the research-co-pilot skill network. See `docs/skill-network.md` for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
+Part of the research-co-pilot skill network. See [`docs/skill-network.md`](../../docs/skill-network.md) for the full map, the `research/<project>/` workspace + manifest contract, and the human-gate rule.
 
 **Lifecycle position:** Ethics — after study design, before data collection. Acts as a gate.
 
@@ -312,7 +312,7 @@ Part of the research-co-pilot skill network. See `docs/skill-network.md` for the
 - **Claude Code:** typically invoked *by* methodology-advisor or replication-designer. On completion with required revisions, offer to invoke `Skill(methodology-advisor)` to adjust the design (ask first).
 - **claude.ai:** advise "revise the design (/methodology) per the required revisions, then re-run /ethics."
 
-**Vault** (see `docs/research-vault.md`):
+**Vault** (see [`docs/research-vault.md`](../../docs/research-vault.md)):
 - *Read at intake:* `facts` (sample size, population) and the methodology.
 - *Write at output:* once approval details exist, deposit the `irb_number` fact (+ consent/data-plan facts) with provenance; append ethics-relevant decisions to `decisions.md`.
 - *PII reminder:* the vault never holds participant identifiers. Real names → the off-system key (as qualitative-coding requires); `entities.md` holds pseudonyms only. If the protocol's data plan would put identifiers anywhere in `research/<project>/`, flag it.
