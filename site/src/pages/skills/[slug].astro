@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs';
 import { marked } from 'marked';
 import { CATEGORIES_YML_PATH, skillMdPath } from '../../lib/site-paths.mjs';
 import { sanitizeHtml } from '../../lib/sanitize-html.mjs';
-import starMap from '../../lib/star-map.json';
+import { buildStarCreateUrl } from '../../lib/star.mjs';
 
 export async function getStaticPaths() {
   const skills = await getCollection('skills');
@@ -42,14 +42,16 @@ const category = resolveCategory({
 const raw = readFileSync(skillMdPath(entry.id), 'utf8');
 const body = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
 const bodyHtml = sanitizeHtml(marked.parse(body));
-// Star pilot: only skills with a Discussion in zixwei/skillpedia-stars
-// (star-map.json, slug -> discussion number) get a star button. Counts
-// come from the stars.json pipeline in that repo, fetched client-side;
-// until it is live the number stays hidden.
-const starDiscussion = (starMap as Record<string, number>)[entry.id];
-const starUrl = starDiscussion
-  ? `https://github.com/zixwei/skillpedia-stars/discussions/${starDiscussion}`
-  : null;
+// Star button: rendered on EVERY skill page (full-library coverage,
+// owner decision 2026-12-14; see src/lib/star.mjs). The server-side
+// href is a prefilled new-discussion form; the client script below
+// upgrades it to the skill's discussion and fills in the count when
+// stars.json has the slug. Discussions are pre-created by the sync
+// workflow in zixwei/skillpedia-stars, so the prefilled form only
+// serves skills ingested since the last sync run. New skills need no
+// registration here: page generation is automatic and counting finds
+// discussions by their `star:<slug>` title.
+const starCreateUrl = buildStarCreateUrl(entry.id, norm.description);
 ---
 
 <StarlightPage
@@ -80,22 +82,18 @@ const starUrl = starDiscussion
         )
       }
     </p>
-    {
-      starUrl && (
-        <p>
-          <a
-            class="star-button"
-            href={starUrl}
-            target="_blank"
-            rel="noopener"
-            data-star-slug={entry.id}
-            title="Star this skill: react with a thumbs-up on GitHub"
-          >
-            &#9733; Star<span class="star-count" hidden></span>
-          </a>
-        </p>
-      )
-    }
+    <p>
+      <a
+        class="star-button"
+        href={starCreateUrl}
+        target="_blank"
+        rel="noopener"
+        data-star-slug={entry.id}
+        title="Star this skill: react with a thumbs-up on GitHub"
+      >
+        &#9733; Star<span class="star-count" hidden></span>
+      </a>
+    </p>
     <div set:html={bodyHtml} />
   </div>
   <hr />
@@ -123,31 +121,25 @@ const starUrl = starDiscussion
 </style>
 
 <script>
-  // Fill in the star count from the counting pipeline. Any failure
-  // (pipeline not live yet, network, unknown shape) leaves the number
-  // hidden; the button itself always links to the Discussion.
+  // Upgrade the star button from stars.json: point it at the skill's
+  // discussion and show the count. Any failure (network, unknown
+  // shape, slug not counted yet) leaves the prefilled create-discussion
+  // href in place and the number hidden.
+  import { resolveStarEntry, STARS_JSON_URL } from '../../lib/star.mjs';
+
   const btn = document.querySelector('[data-star-slug]');
   if (btn) {
     const slug = btn.getAttribute('data-star-slug');
-    fetch('https://raw.githubusercontent.com/zixwei/skillpedia-stars/main/stars.json')
+    fetch(STARS_JSON_URL)
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
-        if (!data || !slug) return;
-        const table = data.stars ?? data.counts ?? data;
-        let count;
-        if (Array.isArray(table)) {
-          const row = table.find((x) => x && (x.slug === slug || x.name === slug));
-          count = row?.count ?? row?.stars;
-        } else if (table && typeof table === 'object') {
-          const v = table[slug];
-          count = typeof v === 'number' ? v : v?.count ?? v?.stars;
-        }
-        if (typeof count === 'number') {
-          const el = btn.querySelector('.star-count');
-          if (el) {
-            el.textContent = String(count);
-            el.hidden = false;
-          }
+        const entry = resolveStarEntry(data, slug);
+        if (!entry) return;
+        if (entry.url) btn.setAttribute('href', entry.url);
+        const el = btn.querySelector('.star-count');
+        if (el) {
+          el.textContent = String(entry.count);
+          el.hidden = false;
         }
       })
       .catch(() => {});
