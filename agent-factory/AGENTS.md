@@ -1,0 +1,27 @@
+# agent-factory（L1）
+
+> 2026-12-11 · 仓库根目录就是 skill 目录
+
+| 路径 | 放什么 |
+|---|---|
+| `agents/openai.yaml` | Codex 技能显示名和调用提示 |
+| `SKILL.md` | 入口：谁做什么、遇到什么读哪份 |
+| `references/` | 原则、分场景流程、验收守则、候选教训（`candidates.md`）；`plan/` 是开工前几步的做法 |
+| `scripts/` | `fac` 和它调用的脚本；`engines/` 工人启动脚本和接法说明，`box/` 沙箱 |
+| `scripts/selfcheck.sh` | 自检。改了任何文件都跑 `fac selfcheck` |
+| `scripts/install.mjs`、`update.sh`、`release` | npx 安装、更新、维护者发版 |
+| `scripts/repo-check.py` | 仓库体检，`fac repo` 调用 |
+| `assets/` | `templates/` 任务书模板（`plan/` 是开工前几步的交付模板），`commands/` 快捷命令，`images/` README 配图（AI 生成，`-en` 是英文版），`swimlane/` 业务图泳道图的生成脚本和样例，`examples/` 开工前几步的写法、图的规范和一套填完的示例 |
+| `fac` | 快捷入口，转给 `scripts/fac` |
+| `README.md`、`README.en.md` | 中英文说明，改一份就同步另一份 |
+
+规矩：不收任何项目专属的内容，收录门槛见 `references/learn.md`；`_tmp/` 不进 Git。新加的规范、模板、示例、脚本，要在用到它的那一步的文件里写上路径，从 `SKILL.md`、`fac`、快捷命令能顺着找到；找不到的是孤儿，自检会报（`scripts/orphans.py`）。
+
+## 发版
+- `main` 永远是正式版，用户装的就是它，只由 `scripts/release` 推（`stable` 同步跟着，给老用户留的）。平时改完推 `beta`。攒够一批，先发测试版：版本号改成 `x.y.z-beta.n`，CI 绿了跑 `scripts/release`。
+- 测试版用满 3 天、没再改功能，才去掉 `-beta.n` 发正式版，命令一样。
+- **修 bug 的升末位，直接发正式版**（如 `0.6.1`），不等测试期，免得用户一直用坏的；审查、自检、CI 照做。一律从 `main` 开 `hotfix` 分支修，不带 `beta` 上的新功能；发完把 `main` 合回 `beta`，删掉 `hotfix`。
+- 只做规整的（文档、目录、排版，功能没变）可以不等测试期，直接发正式版：`scripts/release --now <理由>`。
+- **每次发版都更新 README**，中英文一起：装法、命令、效果、限制，对着这一版过一遍。上一版之后动了功能却没改，`scripts/release` 不让发。
+- **合进别人的 PR，那一版就把他加上贡献者墙**（中英文 README 各一行：头像、名字、做了什么、PR 号），CHANGELOG 里点名感谢。没加 `scripts/release` 不让发。
+- 版本号写在 `SKILL.md`、`package.json`、`CHANGELOG.md` 三处，自检会核对。修 bug 升末位，加功能升中间一位。
