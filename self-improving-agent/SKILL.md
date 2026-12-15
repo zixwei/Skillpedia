@@ -1,4 +1,11 @@
 ---
+name: self-improving-agent
+description: "Captures and maintains learnings, errors, and corrections. Use when a command fails, the user corrects an assumption, a capability is missing, knowledge is outdated, or a better approach is found. Review relevant saved guidance before major tasks, reuse, and promotion; revalidate it according to what could change and how quickly."
+version: "4.0.5"
+metadata:
+---
+> Source: https://github.com/pskoett/self-improving-agent (no LICENSE file in source repo at check time 2026-12-15, noted NO LICENSE). Risk: medium, writes learning logs to workspace files, review before enabling hooks or automatic promotion.
+
 
 # Self-Improvement Skill
 
@@ -12,9 +19,7 @@ Before logging anything, ensure the `.learnings/` directory and files exist in t
 
 ```bash
 mkdir -p .learnings
-[ -f .learnings/LEARNINGS.md ] || printf "# Learnings\n\nCorrections, insights, and knowledge gaps captured during development.\n\n**Categories**: correction | insight | knowledge_gap | best_practice\n\n---
-> Source: https://github.com/pskoett/self-improving-agent (no LICENSE file in source repo at check time 2026-12-15, noted NO LICENSE). Risk: medium, writes learning logs to workspace files, review before enabling hooks or automatic promotion.
-\n" > .learnings/LEARNINGS.md
+[ -f .learnings/LEARNINGS.md ] || printf "# Learnings\n\nCorrections, insights, and knowledge gaps captured during development.\n\n**Categories**: correction | insight | knowledge_gap | best_practice\n\n---\n" > .learnings/LEARNINGS.md
 [ -f .learnings/ERRORS.md ] || printf "# Errors\n\nCommand failures and integration errors.\n\n---\n" > .learnings/ERRORS.md
 [ -f .learnings/FEATURE_REQUESTS.md ] || printf "# Feature Requests\n\nCapabilities requested by the user.\n\n---\n" > .learnings/FEATURE_REQUESTS.md
 ```
