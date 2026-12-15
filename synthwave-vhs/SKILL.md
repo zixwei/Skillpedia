@@ -1,6 +1,6 @@
 ---
 name: reel-skills-synthwave-vhs
-description: Synthwave + VHS look for vertical (9:16) video. Striped sun, neon grid floor, silhouettes, scanlines, colour fringing and tape noise. Good for: Music, hype, 80s topics. Not for: Detailed information.
+description: "Synthwave + VHS look for vertical (9:16) video. Striped sun, neon grid floor, silhouettes, scanlines, colour fringing and tape noise. Good for: Music, hype, 80s topics. Not for: Detailed information."
 ---
 
 # Synthwave + VHS

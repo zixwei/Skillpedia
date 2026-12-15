@@ -1,6 +1,6 @@
 ---
 name: reel-skills-cartoon-3d
-description: Toon 3D look for vertical (9:16) video. Cel-shaded 3D with a hard terminator, ink outline, rim light and chibi proportions. Good for: Character stories, friendly explainers. Not for: Realism.
+description: "Toon 3D look for vertical (9:16) video. Cel-shaded 3D with a hard terminator, ink outline, rim light and chibi proportions. Good for: Character stories, friendly explainers. Not for: Realism."
 ---
 
 # Toon 3D

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-lego-brick
-description: Brick toy look for vertical (9:16) video. Everything built from studded bricks and plates, glossy plastic, on a baseplate. Good for: Playful explainers, build-up stories. Not for: Organic subjects.
+description: "Brick toy look for vertical (9:16) video. Everything built from studded bricks and plates, glossy plastic, on a baseplate. Good for: Playful explainers, build-up stories. Not for: Organic subjects."
 ---
 
 # Brick toy

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-data-3d
-description: Data in 3D look for vertical (9:16) video. Extruded bars or stacks in perspective with a slow camera drift. Good for: Comparing a handful of magnitudes when you want a premium, tactile feel. Not for: Precise reading of small differences. Perspective distorts comparison.
+description: "Data in 3D look for vertical (9:16) video. Extruded bars or stacks in perspective with a slow camera drift. Good for: Comparing a handful of magnitudes when you want a premium, tactile feel. Not for: Precise reading of small differences. Perspective distorts comparison."
 ---
 
 # Data in 3D

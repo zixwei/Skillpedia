@@ -1,6 +1,6 @@
 ---
 name: reel-skills-isometric-2-5d
-description: Isometric 2.5D look for vertical (9:16) video. A tiny world on a floating slab, 30-degree projection, no vanishing point. Good for: Systems, cities, server rooms, "how a place works". Not for: Anything with a camera move through space.
+description: "Isometric 2.5D look for vertical (9:16) video. A tiny world on a floating slab, 30-degree projection, no vanishing point. Good for: Systems, cities, server rooms, \"how a place works\". Not for: Anything with a camera move through space."
 ---
 
 # Isometric 2.5D

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-glow-particles
-description: Glow particles look for vertical (9:16) video. Thousands of additive points that form the subject, with a spiral tail and bloom. Good for: Science, energy, galaxy and atom topics. Not for: Anything that needs crisp edges.
+description: "Glow particles look for vertical (9:16) video. Thousands of additive points that form the subject, with a spiral tail and bloom. Good for: Science, energy, galaxy and atom topics. Not for: Anything that needs crisp edges."
 ---
 
 # Glow particles

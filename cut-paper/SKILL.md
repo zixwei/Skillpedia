@@ -1,6 +1,6 @@
 ---
 name: reel-skills-cut-paper
-description: Cut paper look for vertical (9:16) video. Every shape is a sheet of paper with a hard drop shadow, torn edges and visible grain. Good for: Warm, human explainers. Fast and cheap to build. Not for: Crisp technical diagrams.
+description: "Cut paper look for vertical (9:16) video. Every shape is a sheet of paper with a hard drop shadow, torn edges and visible grain. Good for: Warm, human explainers. Fast and cheap to build. Not for: Crisp technical diagrams."
 ---
 
 # Cut paper

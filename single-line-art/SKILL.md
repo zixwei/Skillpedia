@@ -1,6 +1,6 @@
 ---
 name: reel-skills-single-line-art
-description: Single line art look for vertical (9:16) video. The whole picture is one hairline that never lifts; the dot at its end is the pen. Good for: Minimal, elegant, abstract concepts and transitions. Not for: Busy information.
+description: "Single line art look for vertical (9:16) video. The whole picture is one hairline that never lifts; the dot at its end is the pen. Good for: Minimal, elegant, abstract concepts and transitions. Not for: Busy information."
 ---
 
 # Single line art

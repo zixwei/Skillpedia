@@ -1,6 +1,6 @@
 ---
 name: reel-skills-ps2-y2k
-description: PS2 / Y2K chrome look for vertical (9:16) video. Liquid chrome, acid green, silver sparkles, a fake OS window and a bitmap title. Good for: Early-web nostalgia, tech and gadget topics. Not for: Anything serious or minimal.
+description: "PS2 / Y2K chrome look for vertical (9:16) video. Liquid chrome, acid green, silver sparkles, a fake OS window and a bitmap title. Good for: Early-web nostalgia, tech and gadget topics. Not for: Anything serious or minimal."
 ---
 
 # PS2 / Y2K chrome

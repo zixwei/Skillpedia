@@ -1,6 +1,6 @@
 ---
 name: reel-skills-landing-replay
-description: Event replay look for vertical (9:16) video. A low-detail 3D reconstruction: the path as a dotted line, ghost positions at fixed intervals, a replay HUD. Good for: Incident reconstructions, sports plays, "how it unfolded". Not for: Content that must look photographic.
+description: "Event replay look for vertical (9:16) video. A low-detail 3D reconstruction: the path as a dotted line, ghost positions at fixed intervals, a replay HUD. Good for: Incident reconstructions, sports plays, \"how it unfolded\". Not for: Content that must look photographic."
 ---
 
 # Event replay

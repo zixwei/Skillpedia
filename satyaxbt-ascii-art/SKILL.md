@@ -1,6 +1,6 @@
 ---
 name: reel-skills-ascii-art
-description: ASCII art look for vertical (9:16) video. The frame converted to characters by brightness, one glyph per cell, light on black. Good for: Developer, hacker and retro-computing topics. Not for: Fast motion or fine detail.
+description: "ASCII art look for vertical (9:16) video. The frame converted to characters by brightness, one glyph per cell, light on black. Good for: Developer, hacker and retro-computing topics. Not for: Fast motion or fine detail."
 ---
 
 # ASCII art

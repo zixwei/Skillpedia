@@ -1,6 +1,6 @@
 ---
 name: reel-skills-collage-annotated
-description: Annotated collage look for vertical (9:16) video. Vintage paper cut-outs, each moving part boxed like an object detector with its animation parameter. Good for: Showing how an animation or system is built. Meta, nerdy, shareable. Not for: Non-technical audiences.
+description: "Annotated collage look for vertical (9:16) video. Vintage paper cut-outs, each moving part boxed like an object detector with its animation parameter. Good for: Showing how an animation or system is built. Meta, nerdy, shareable. Not for: Non-technical audiences."
 ---
 
 # Annotated collage

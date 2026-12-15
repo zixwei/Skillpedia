@@ -1,6 +1,6 @@
 ---
 name: reel-skills-liminal-horror
-description: Liminal space look for vertical (9:16) video. An empty, over-lit corridor with a vanishing point and wrong-coloured carpet; the subject tiny and far. Good for: Unease, "something is off" stories, backrooms-style hooks. Not for: Gore or real-place claims.
+description: "Liminal space look for vertical (9:16) video. An empty, over-lit corridor with a vanishing point and wrong-coloured carpet; the subject tiny and far. Good for: Unease, \"something is off\" stories, backrooms-style hooks. Not for: Gore or real-place claims."
 ---
 
 # Liminal space

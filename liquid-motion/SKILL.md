@@ -1,6 +1,6 @@
 ---
 name: reel-skills-liquid-motion
-description: Liquid motion look for vertical (9:16) video. Iridescent blobs and a ribbon with glossy reflections and slow gradients. Good for: Abstract openers, transitions, brand moments. Not for: Anything literal.
+description: "Liquid motion look for vertical (9:16) video. Iridescent blobs and a ribbon with glossy reflections and slow gradients. Good for: Abstract openers, transitions, brand moments. Not for: Anything literal."
 ---
 
 # Liquid motion

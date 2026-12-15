@@ -1,6 +1,6 @@
 ---
 name: reel-skills-billboard-2-5d
-description: 2.5D billboards look for vertical (9:16) video. Flat 2D sprites standing in a real 3D world; the camera moves and layers slide at different speeds. Good for: Animated 2D characters in a world with depth. Cheap but rich. Not for: Camera moves that look behind the sprites.
+description: "2.5D billboards look for vertical (9:16) video. Flat 2D sprites standing in a real 3D world; the camera moves and layers slide at different speeds. Good for: Animated 2D characters in a world with depth. Cheap but rich. Not for: Camera moves that look behind the sprites."
 ---
 
 # 2.5D billboards

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-timeline-rail
-description: Timeline rail look for vertical (9:16) video. A vertical rail where the current event glows and the others dim. Good for: Step-by-step sequences: countdowns, histories, checklists. Not for: Events with no clear order.
+description: "Timeline rail look for vertical (9:16) video. A vertical rail where the current event glows and the others dim. Good for: Step-by-step sequences: countdowns, histories, checklists. Not for: Events with no clear order."
 ---
 
 # Timeline rail
