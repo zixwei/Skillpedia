@@ -11,7 +11,7 @@ metadata:
   source: 基于 blader/humanizer v3.0.0 和 Humanizer-zh PR 39 的结构修订；参考 hardikpandya/stop-slop
   revision: "2026-09-23"
 ---
-> Source: https://github.com/op7418/Humanizer-zh (MIT, Copyright (c) 2026 Guizang). Risk: low, text editing only, no scripts, no network, no credentials.
+> Source: https://github.com/op7418/Humanizer-zh (MIT, Copyright (c) 2026 Guizang), based also on https://github.com/blader/humanizer (MIT, Copyright (c) 2025 Siqi Chen) and referencing https://github.com/hardikpandya/stop-slop (MIT, Copyright (c) 2025 Hardik Pandya). Full MIT permission notices: see LICENSE.upstream in this directory. Risk: low, text editing only, no scripts, no network, no credentials.
 
 
 # Humanizer-zh
