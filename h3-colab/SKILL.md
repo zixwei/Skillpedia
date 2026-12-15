@@ -1,6 +1,6 @@
 ---
 name: h3-colab
-description: Use when generating video clips with MiniMax-H3 (open weights) in ComfyUI on a Google Colab GPU from your own machine: setting up the Colab session, models and tunnel, writing an H3 Ref2VA / I2VA prompt, choosing size, length and seed, queuing several clips, or keeping Colab compute costs under control.
+description: "Use when generating video clips with MiniMax-H3 (open weights) in ComfyUI on a Google Colab GPU from your own machine: setting up the Colab session, models and tunnel, writing an H3 Ref2VA / I2VA prompt, choosing size, length and seed, queuing several clips, or keeping Colab compute costs under control."
 ---
 
 # MiniMax-H3 on Colab (ComfyUI, driven from your machine)
