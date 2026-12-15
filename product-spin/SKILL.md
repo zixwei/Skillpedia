@@ -1,6 +1,6 @@
 ---
 name: reel-skills-product-spin
-description: Product spin look for vertical (9:16) video. Glossy metal hero on a seamless dark backdrop, big soft key light and a faint floor reflection. Good for: Product reveals, ads, launches. Not for: Matte, shapeless objects.
+description: "Product spin look for vertical (9:16) video. Glossy metal hero on a seamless dark backdrop, big soft key light and a faint floor reflection. Good for: Product reveals, ads, launches. Not for: Matte, shapeless objects."
 ---
 
 # Product spin

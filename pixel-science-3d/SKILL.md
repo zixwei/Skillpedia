@@ -1,6 +1,6 @@
 ---
 name: reel-skills-pixel-science-3d
-description: Pixel science 3D look for vertical (9:16) video. A small 3D render snapped to a 16-colour palette, with one pixel gauge per step and a typed subtitle. Good for: Science and machines (engines, rockets, circuits) with a gamer feel. Not for: Fine detail.
+description: "Pixel science 3D look for vertical (9:16) video. A small 3D render snapped to a 16-colour palette, with one pixel gauge per step and a typed subtitle. Good for: Science and machines (engines, rockets, circuits) with a gamer feel. Not for: Fine detail."
 ---
 
 # Pixel science 3D

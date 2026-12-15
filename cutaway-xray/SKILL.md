@@ -1,6 +1,6 @@
 ---
 name: reel-skills-cutaway-xray
-description: Cutaway / X-ray look for vertical (9:16) video. The hull is sliced open to show tanks and the engine, with glowing inner parts and labels. Good for: How something works inside. Machines, products, vehicles. Not for: Anything with no interesting interior.
+description: "Cutaway / X-ray look for vertical (9:16) video. The hull is sliced open to show tanks and the engine, with glowing inner parts and labels. Good for: How something works inside. Machines, products, vehicles. Not for: Anything with no interesting interior."
 ---
 
 # Cutaway / X-ray

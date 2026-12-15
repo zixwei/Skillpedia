@@ -1,6 +1,6 @@
 ---
 name: reel-skills-game-story-shorts
-description: Voxel game shorts look for vertical (9:16) video. Voxel world of cubes with per-block colour noise and chunky outlined HUD text. Good for: Story shorts set in blocky game worlds. Not for: Brand-sensitive content. Do not use real game assets.
+description: "Voxel game shorts look for vertical (9:16) video. Voxel world of cubes with per-block colour noise and chunky outlined HUD text. Good for: Story shorts set in blocky game worlds. Not for: Brand-sensitive content. Do not use real game assets."
 ---
 
 # Voxel game shorts

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-cyber-hud
-description: Cyber HUD look for vertical (9:16) video. Neon wireframe subject, target-lock brackets, radar sweep, one large readout, a faint grid. Good for: Security, AI, defence-flavoured tech topics. Not for: Warm human stories.
+description: "Cyber HUD look for vertical (9:16) video. Neon wireframe subject, target-lock brackets, radar sweep, one large readout, a faint grid. Good for: Security, AI, defence-flavoured tech topics. Not for: Warm human stories."
 ---
 
 # Cyber HUD

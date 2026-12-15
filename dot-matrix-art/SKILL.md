@@ -1,6 +1,6 @@
 ---
 name: reel-skills-dot-matrix-art
-description: Dot-matrix art look for vertical (9:16) video. A painting drawn into a grid of round LED dots on black, brightness mapped to dot size. Good for: Art-forward explainers, LED-board nostalgia. Not for: Small text.
+description: "Dot-matrix art look for vertical (9:16) video. A painting drawn into a grid of round LED dots on black, brightness mapped to dot size. Good for: Art-forward explainers, LED-board nostalgia. Not for: Small text."
 ---
 
 # Dot-matrix art

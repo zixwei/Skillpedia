@@ -1,6 +1,6 @@
 ---
 name: reel-skills-roblox-blocky
-description: Roblox-style 3D look for vertical (9:16) video. Soft rounded blocky avatars with dot faces on smooth plastic parts, neon trim, one strong light and bloom. Good for: Story shorts and "this happened in game" skits told with captions. Not for: Realistic subjects, long dialogue.
+description: "Roblox-style 3D look for vertical (9:16) video. Soft rounded blocky avatars with dot faces on smooth plastic parts, neon trim, one strong light and bloom. Good for: Story shorts and \"this happened in game\" skits told with captions. Not for: Realistic subjects, long dialogue."
 ---
 
 # Roblox-style 3D

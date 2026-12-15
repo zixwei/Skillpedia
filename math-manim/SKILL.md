@@ -1,6 +1,6 @@
 ---
 name: reel-skills-math-manim
-description: Math lecture look for vertical (9:16) video. Equation, curve and construction lines drawn like a short proof. Good for: Physics, finance maths, short proofs, anything with a formula behind it. Not for: Audiences who skim past formulas, unless the formula is the hook.
+description: "Math lecture look for vertical (9:16) video. Equation, curve and construction lines drawn like a short proof. Good for: Physics, finance maths, short proofs, anything with a formula behind it. Not for: Audiences who skim past formulas, unless the formula is the hook."
 ---
 
 # Math lecture

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-house-rules
-description: Baseline rules for any vertical short video (Reels, Shorts, TikTok): format, safe area, captions, audio level, deterministic rendering, facts and assets. Read first, before any reel-skills style pack.
+description: "Baseline rules for any vertical short video (Reels, Shorts, TikTok): format, safe area, captions, audio level, deterministic rendering, facts and assets. Read first, before any reel-skills style pack."
 ---
 
 # House rules

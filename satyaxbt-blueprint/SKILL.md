@@ -1,6 +1,6 @@
 ---
 name: reel-skills-blueprint
-description: Blueprint look for vertical (9:16) video. Cyanotype blue, white drafting lines, dimension arrows, centre lines and a title block. Good for: Engineering, how-it-is-built, mechanisms. Not for: Anything soft or emotional.
+description: "Blueprint look for vertical (9:16) video. Cyanotype blue, white drafting lines, dimension arrows, centre lines and a title block. Good for: Engineering, how-it-is-built, mechanisms. Not for: Anything soft or emotional."
 ---
 
 # Blueprint

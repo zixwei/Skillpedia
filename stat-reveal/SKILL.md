@@ -1,6 +1,6 @@
 ---
 name: reel-skills-stat-reveal
-description: Stat reveal look for vertical (9:16) video. One giant number with a unit, backed by a crowd of icons that makes the scale physical. Good for: A single shocking figure. Not for: Two or more competing numbers.
+description: "Stat reveal look for vertical (9:16) video. One giant number with a unit, backed by a crowd of icons that makes the scale physical. Good for: A single shocking figure. Not for: Two or more competing numbers."
 ---
 
 # Stat reveal

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-bar-race
-description: Bar chart race look for vertical (9:16) video. Bars overtake each other step by step while the year ticks as a huge ghost number. Good for: Rankings over time: brands, countries, launches per agency. Not for: Fewer than 3 entities or fewer than 6 time steps.
+description: "Bar chart race look for vertical (9:16) video. Bars overtake each other step by step while the year ticks as a huge ghost number. Good for: Rankings over time: brands, countries, launches per agency. Not for: Fewer than 3 entities or fewer than 6 time steps."
 ---
 
 # Bar chart race

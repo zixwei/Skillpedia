@@ -1,6 +1,6 @@
 ---
 name: reel-skills-ui-launch
-description: UI launch look for vertical (9:16) video. A floating dashboard card with a rising chart, KPI chips and a primary button, soft gradient, cursor about to click. Good for: App and product launches, SaaS explainers. Not for: Anything that is not software.
+description: "UI launch look for vertical (9:16) video. A floating dashboard card with a rising chart, KPI chips and a primary button, soft gradient, cursor about to click. Good for: App and product launches, SaaS explainers. Not for: Anything that is not software."
 ---
 
 # UI launch

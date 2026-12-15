@@ -1,6 +1,6 @@
 ---
 name: reel-skills-crt-matrix
-description: CRT matrix green look for vertical (9:16) video. Digital rain behind, the subject built of bright characters, phosphor glow, scanlines. Good for: Hacking, code, systems, "behind the screen". Not for: Friendly consumer topics.
+description: "CRT matrix green look for vertical (9:16) video. Digital rain behind, the subject built of bright characters, phosphor glow, scanlines. Good for: Hacking, code, systems, \"behind the screen\". Not for: Friendly consumer topics."
 ---
 
 # CRT matrix green
