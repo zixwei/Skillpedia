@@ -1,0 +1,42 @@
+name: Index link guard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'SKILLS-INDEX.md'
+      - 'scripts/index_link_guard.py'
+      - '.github/workflows/index-link-guard.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'SKILLS-INDEX.md'
+      - 'scripts/index_link_guard.py'
+      - '.github/workflows/index-link-guard.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  index-link-guard:
+    runs-on: ubuntu-latest
+    steps:
+      # Full checkout: the guard judges links by target existence.
+      - uses: actions/checkout@v4
+      - name: Guard self-test
+        run: |
+          python3 - <<'EOF'
+          import sys
+          sys.path.insert(0, 'scripts')
+          from index_link_guard import sanitize_desc, check
+          assert check('[x](docs/language-policy.md)') == []
+          assert check('[x](references/missing.md)') == ['references/missing.md']
+          assert sanitize_desc('[x](references/missing.md)') == 'x'
+          assert sanitize_desc('[x](docs/language-policy.md)') == '[x](docs/language-policy.md)'
+          assert sanitize_desc('[x](../exam-cram/SKILL.md)') == 'x'
+          assert sanitize_desc('[x](exam-cram/SKILL.md)') == '[x](exam-cram/SKILL.md)'
+          print('guard self-test ok')
+          EOF
+      - name: Check SKILLS-INDEX excerpt links
+        run: python3 scripts/index_link_guard.py SKILLS-INDEX.md
