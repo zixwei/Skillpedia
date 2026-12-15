@@ -1,6 +1,6 @@
 ---
 name: reel-skills-low-poly-city
-description: Low-poly city look for vertical (9:16) video. Faceted towers in a few flat colours, thick fog, sunset, the subject above the skyline. Good for: Cities, travel, scale, transitions. Not for: Fine detail.
+description: "Low-poly city look for vertical (9:16) video. Faceted towers in a few flat colours, thick fog, sunset, the subject above the skyline. Good for: Cities, travel, scale, transitions. Not for: Fine detail."
 ---
 
 # Low-poly city

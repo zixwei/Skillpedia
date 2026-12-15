@@ -1,6 +1,6 @@
 ---
 name: reel-skills-bauhaus-beat
-description: Bauhaus beat look for vertical (9:16) video. Circle, triangle and square in primaries on a strict grid; the beat counter fills with the music. Good for: Music-led edits, design topics, rhythm. Not for: Content that needs detail.
+description: "Bauhaus beat look for vertical (9:16) video. Circle, triangle and square in primaries on a strict grid; the beat counter fills with the music. Good for: Music-led edits, design topics, rhythm. Not for: Content that needs detail."
 ---
 
 # Bauhaus beat

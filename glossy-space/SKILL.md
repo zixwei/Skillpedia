@@ -1,6 +1,6 @@
 ---
 name: reel-skills-glossy-space
-description: Glossy space look for vertical (9:16) video. Chrome and pearl planets, a glass ring and a glossy toy-like subject on a deep gradient. Good for: Space, futures, premium tech. Not for: Realistic astronomy.
+description: "Glossy space look for vertical (9:16) video. Chrome and pearl planets, a glass ring and a glossy toy-like subject on a deep gradient. Good for: Space, futures, premium tech. Not for: Realistic astronomy."
 ---
 
 # Glossy space

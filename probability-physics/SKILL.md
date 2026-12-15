@@ -1,6 +1,6 @@
 ---
 name: reel-skills-probability-physics
-description: Probability & physics sim look for vertical (9:16) video. Thousands of simulated paths fan out and the pile becomes the distribution. Good for: Risk, randomness, "what are the odds" topics. Not for: Anything that needs one exact number.
+description: "Probability & physics sim look for vertical (9:16) video. Thousands of simulated paths fan out and the pile becomes the distribution. Good for: Risk, randomness, \"what are the odds\" topics. Not for: Anything that needs one exact number."
 ---
 
 # Probability & physics sim

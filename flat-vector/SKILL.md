@@ -1,6 +1,6 @@
 ---
 name: reel-skills-flat-vector
-description: Flat vector look for vertical (9:16) video. Solid colour blocks, no outlines, geometric shapes only. Good for: The safe default for explainers, tech and product. Not for: Emotional, tactile subjects.
+description: "Flat vector look for vertical (9:16) video. Solid colour blocks, no outlines, geometric shapes only. Good for: The safe default for explainers, tech and product. Not for: Emotional, tactile subjects."
 ---
 
 # Flat vector

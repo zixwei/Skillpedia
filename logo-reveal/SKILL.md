@@ -1,6 +1,6 @@
 ---
 name: reel-skills-logo-reveal
-description: Logo reveal look for vertical (9:16) video. Mark and wordmark come out of darkness with a light sweep, ring burst and hairline underline. Good for: A logo opener, an end card, chapter marks of one series. Not for: Anything over 3 seconds.
+description: "Logo reveal look for vertical (9:16) video. Mark and wordmark come out of darkness with a light sweep, ring burst and hairline underline. Good for: A logo opener, an end card, chapter marks of one series. Not for: Anything over 3 seconds."
 ---
 
 # Logo reveal

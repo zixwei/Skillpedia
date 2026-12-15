@@ -1,6 +1,6 @@
 ---
 name: reel-skills-ps1-lowpoly
-description: PS1 low-poly look for vertical (9:16) video. Cheap geometry, careful paint: 10-sided hulls with tiny hand-painted textures, vertex light, affine warp, fog, 15-bit dither. Good for: Nostalgic, game-world explainers; characters acting out a topic. Not for: Clean corporate content.
+description: "PS1 low-poly look for vertical (9:16) video. Cheap geometry, careful paint: 10-sided hulls with tiny hand-painted textures, vertex light, affine warp, fog, 15-bit dither. Good for: Nostalgic, game-world explainers; characters acting out a topic. Not for: Clean corporate content."
 ---
 
 # PS1 low-poly

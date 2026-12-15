@@ -1,6 +1,6 @@
 ---
 name: reel-skills-claymation
-description: Claymation look for vertical (9:16) video. Lumpy matte plasticine, fingerprint bumps, warm soft light, slightly crooked shapes. Good for: Warm, funny, handmade stories. Not for: Precision and tech detail.
+description: "Claymation look for vertical (9:16) video. Lumpy matte plasticine, fingerprint bumps, warm soft light, slightly crooked shapes. Good for: Warm, funny, handmade stories. Not for: Precision and tech detail."
 ---
 
 # Claymation

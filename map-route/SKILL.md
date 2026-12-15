@@ -1,6 +1,6 @@
 ---
 name: reel-skills-map-route
-description: Map route look for vertical (9:16) video. A glowing route draws across a dark map; pins pop on arrival and an ETA chip updates. Good for: Journeys, supply chains, flights, launches, anything with a path. Not for: Real borders where accuracy matters, unless you use a real map source.
+description: "Map route look for vertical (9:16) video. A glowing route draws across a dark map; pins pop on arrival and an ETA chip updates. Good for: Journeys, supply chains, flights, launches, anything with a path. Not for: Real borders where accuracy matters, unless you use a real map source."
 ---
 
 # Map route

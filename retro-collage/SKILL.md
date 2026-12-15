@@ -1,6 +1,6 @@
 ---
 name: reel-skills-retro-collage
-description: Retro collage look for vertical (9:16) video. Torn newsprint, a halftone photo cut-out, tape, a stamped red circle and a wrong-sized headline. Good for: History, opinion, culture, anything vintage. Not for: Clean corporate topics.
+description: "Retro collage look for vertical (9:16) video. Torn newsprint, a halftone photo cut-out, tape, a stamped red circle and a wrong-sized headline. Good for: History, opinion, culture, anything vintage. Not for: Clean corporate topics."
 ---
 
 # Retro collage

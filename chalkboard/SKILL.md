@@ -1,6 +1,6 @@
 ---
 name: reel-skills-chalkboard
-description: Chalkboard look for vertical (9:16) video. White chalk with a dusty edge on a dark green board, smudges and handwriting. Good for: Teaching, formulas, "how it works" with steps. Not for: Fast, glossy topics.
+description: "Chalkboard look for vertical (9:16) video. White chalk with a dusty edge on a dark green board, smudges and handwriting. Good for: Teaching, formulas, \"how it works\" with steps. Not for: Fast, glossy topics."
 ---
 
 # Chalkboard

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-tool-reel-host
-description: Tool reel with a host look for vertical (9:16) video. A creator's tool roundup: numbered cards with hard shadows, a progress bar, karaoke captions and a robot host who reacts to every card. Good for: Listicles, tool roundups and product picks where a face adds personality and every item deserves its own card. Not for: One long argument with no items, or a serious subject where a cartoon host would undercut the message.
+description: "Tool reel with a host look for vertical (9:16) video. A creator's tool roundup: numbered cards with hard shadows, a progress bar, karaoke captions and a robot host who reacts to every card. Good for: Listicles, tool roundups and product picks where a face adds personality and every item deserves its own card. Not for: One long argument with no items, or a serious subject where a cartoon host would undercut the message."
 ---
 
 # Tool reel with a host

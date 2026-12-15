@@ -1,6 +1,6 @@
 ---
 name: reel-skills-versus
-description: Versus look for vertical (9:16) video. Two sides, two colours, one metric at a time. Good for: A against B comparisons with 3 metrics. Not for: Comparing more than two things.
+description: "Versus look for vertical (9:16) video. Two sides, two colours, one metric at a time. Good for: A against B comparisons with 3 metrics. Not for: Comparing more than two things."
 ---
 
 # Versus

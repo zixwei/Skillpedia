@@ -1,6 +1,6 @@
 ---
 name: reel-skills-code-live-split
-description: Code live split look for vertical (9:16) video. The result renders on top while the code that makes it types out underneath, a small mascot in the corner. Good for: Coding explainers and "how I built it". Not for: Non-technical viewers.
+description: "Code live split look for vertical (9:16) video. The result renders on top while the code that makes it types out underneath, a small mascot in the corner. Good for: Coding explainers and \"how I built it\". Not for: Non-technical viewers."
 ---
 
 # Code live split

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-pixel-diorama
-description: Pixel diorama look for vertical (9:16) video. A floating isometric island built from blocks, drawn at 160 × 284 and snapped to the palette. Good for: Places, systems, "tiny world" stories. Not for: Fast action.
+description: "Pixel diorama look for vertical (9:16) video. A floating isometric island built from blocks, drawn at 160 × 284 and snapped to the palette. Good for: Places, systems, \"tiny world\" stories. Not for: Fast action."
 ---
 
 # Pixel diorama

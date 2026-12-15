@@ -1,6 +1,6 @@
 ---
 name: reel-skills-stickman
-description: Stickman look for vertical (9:16) video. 2.5D stickman: a real perspective ground and painted backdrops that parallax, ink-drawn stick people standing in it as billboards, a camera that moves. Good for: Fast faceless storytelling and humour. Not for: Anything that needs realistic emotion.
+description: "Stickman look for vertical (9:16) video. 2.5D stickman: a real perspective ground and painted backdrops that parallax, ink-drawn stick people standing in it as billboards, a camera that moves. Good for: Fast faceless storytelling and humour. Not for: Anything that needs realistic emotion."
 ---
 
 # Stickman

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-cartoon-explainer
-description: Cartoon explainer look for vertical (9:16) video. Thick black outlines, a face on the subject, bouncy sky, speech bubble. Good for: Kids, finance for beginners, lighthearted topics. Not for: Serious or premium subjects.
+description: "Cartoon explainer look for vertical (9:16) video. Thick black outlines, a face on the subject, bouncy sky, speech bubble. Good for: Kids, finance for beginners, lighthearted topics. Not for: Serious or premium subjects."
 ---
 
 # Cartoon explainer

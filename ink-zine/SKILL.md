@@ -1,6 +1,6 @@
 ---
 name: reel-skills-ink-zine
-description: Ink zine (riso) look for vertical (9:16) video. Three inks printed one after another on cream paper, slightly off register. Good for: Indie, editorial, culture and opinion pieces. Not for: Anything that needs precise colour.
+description: "Ink zine (riso) look for vertical (9:16) video. Three inks printed one after another on cream paper, slightly off register. Good for: Indie, editorial, culture and opinion pieces. Not for: Anything that needs precise colour."
 ---
 
 # Ink zine (riso)

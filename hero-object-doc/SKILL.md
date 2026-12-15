@@ -1,6 +1,6 @@
 ---
 name: reel-skills-hero-object-doc
-description: Hero object (documentary) look for vertical (9:16) video. One calm object on a pale seamless background with hairline callouts and small-caps labels. Good for: Product or object explainers, museum-style. Not for: Fast edits.
+description: "Hero object (documentary) look for vertical (9:16) video. One calm object on a pale seamless background with hairline callouts and small-caps labels. Good for: Product or object explainers, museum-style. Not for: Fast edits."
 ---
 
 # Hero object (documentary)

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-city-night-glow
-description: City night glow look for vertical (9:16) video. Dark towers with lit windows, a halo bloom, one bright trail climbing into the sky. Good for: Cities, tech, nightlife, urban stories. Not for: Anything needing daylight clarity.
+description: "City night glow look for vertical (9:16) video. Dark towers with lit windows, a halo bloom, one bright trail climbing into the sky. Good for: Cities, tech, nightlife, urban stories. Not for: Anything needing daylight clarity."
 ---
 
 # City night glow

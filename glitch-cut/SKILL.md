@@ -1,6 +1,6 @@
 ---
 name: reel-skills-glitch-cut
-description: Glitch cut look for vertical (9:16) video. RGB channel split, horizontal slice displacement and block corruption on a hard cut. Good for: Transitions and shock moments, used briefly. Not for: Anything sustained longer than about 12 frames.
+description: "Glitch cut look for vertical (9:16) video. RGB channel split, horizontal slice displacement and block corruption on a hard cut. Good for: Transitions and shock moments, used briefly. Not for: Anything sustained longer than about 12 frames."
 ---
 
 # Glitch cut

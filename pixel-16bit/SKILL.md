@@ -1,6 +1,6 @@
 ---
 name: reel-skills-pixel-16bit
-description: 16-bit pixel art look for vertical (9:16) video. Drawn small, snapped to a 16-colour palette with ordered dither, scaled up hard. Good for: Retro games, indie stories, anything cute. Not for: Fine detail or small text.
+description: "16-bit pixel art look for vertical (9:16) video. Drawn small, snapped to a 16-colour palette with ordered dither, scaled up hard. Good for: Retro games, indie stories, anything cute. Not for: Fine detail or small text."
 ---
 
 # 16-bit pixel art

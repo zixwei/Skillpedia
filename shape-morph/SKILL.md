@@ -1,6 +1,6 @@
 ---
 name: reel-skills-shape-morph
-description: Shape morph look for vertical (9:16) video. One shape turns into the next; the trail shows the in-between states. Good for: Transformations: idea → product, stage 1 → stage 2. Not for: Literal, detailed subjects.
+description: "Shape morph look for vertical (9:16) video. One shape turns into the next; the trail shows the in-between states. Good for: Transformations: idea → product, stage 1 → stage 2. Not for: Literal, detailed subjects."
 ---
 
 # Shape morph

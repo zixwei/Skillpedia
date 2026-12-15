@@ -1,6 +1,6 @@
 ---
 name: reel-skills-sticker-explainer
-description: Sticker explainer look for vertical (9:16) video. Cut-out objects with a thick white border scattered on one big canvas with notes and arrows. Good for: Listicles and tool roundups. Pairs well with a host in the corner. Not for: Single-subject deep dives.
+description: "Sticker explainer look for vertical (9:16) video. Cut-out objects with a thick white border scattered on one big canvas with notes and arrows. Good for: Listicles and tool roundups. Pairs well with a host in the corner. Not for: Single-subject deep dives."
 ---
 
 # Sticker explainer

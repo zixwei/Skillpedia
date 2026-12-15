@@ -1,6 +1,6 @@
 ---
 name: reel-skills-process-3d-host
-description: Glowing process + host look for vertical (9:16) video. A translucent sphere with a tiny model inside, a backlit stage; a host sits in a corner and captions highlight per word. Good for: How something is made: factories, materials, assembly. Not for: Abstract topics.
+description: "Glowing process + host look for vertical (9:16) video. A translucent sphere with a tiny model inside, a backlit stage; a host sits in a corner and captions highlight per word. Good for: How something is made: factories, materials, assembly. Not for: Abstract topics."
 ---
 
 # Glowing process + host
