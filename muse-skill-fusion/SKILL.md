@@ -1,6 +1,6 @@
 ---
 name: bailian
-description: 百炼（Bailian）：给 AI Agent 换工具、升级技能的验收流水线——缺工具先去 GitHub 找现成，兼容不了就合并升级：包装不替换、双门审计、隔离 staging、十五道机器门、验收三测严格更好才 keep、回滚演练、观测窗、记账。Use on: 百炼, 合并升级, 工具升级, 技能升级, GitHub 找工具, 借鉴开源, merge upgrade, skill upgrade, 验收三测, 严格更好.
+description: "百炼（Bailian）：给 AI Agent 换工具、升级技能的验收流水线——缺工具先去 GitHub 找现成，兼容不了就合并升级：包装不替换、双门审计、隔离 staging、十五道机器门、验收三测严格更好才 keep、回滚演练、观测窗、记账。Use on: 百炼, 合并升级, 工具升级, 技能升级, GitHub 找工具, 借鉴开源, merge upgrade, skill upgrade, 验收三测, 严格更好."
 ---
 
 # 百炼（Bailian）

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-boil-line
-description: Boiling line look for vertical (9:16) video. Hand-drawn outlines that wobble every frame over flat colour that sits slightly off the ink. Good for: Playful, handmade explainers and kids content. Not for: Any scene that needs a steady, calm read.
+description: "Boiling line look for vertical (9:16) video. Hand-drawn outlines that wobble every frame over flat colour that sits slightly off the ink. Good for: Playful, handmade explainers and kids content. Not for: Any scene that needs a steady, calm read."
 ---
 
 # Boiling line

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-line-graph
-description: Line graph look for vertical (9:16) video. One line draws itself across a chart, event dots get callouts, the headline number counts with the line head. Good for: Prices, rates, growth, anything with a history and a few turning points. Not for: More than ~4 series, or data you have not verified.
+description: "Line graph look for vertical (9:16) video. One line draws itself across a chart, event dots get callouts, the headline number counts with the line head. Good for: Prices, rates, growth, anything with a history and a few turning points. Not for: More than ~4 series, or data you have not verified."
 ---
 
 # Line graph

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-aurora-glass
-description: Aurora & glass look for vertical (9:16) video. Huge blurred colour fields with frosted cards that blur what is behind them. Good for: Premium, calm tech and AI content. Not for: Busy information.
+description: "Aurora & glass look for vertical (9:16) video. Huge blurred colour fields with frosted cards that blur what is behind them. Good for: Premium, calm tech and AI content. Not for: Busy information."
 ---
 
 # Aurora & glass

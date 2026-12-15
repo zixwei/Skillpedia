@@ -1,6 +1,6 @@
 ---
 name: reel-skills-variety-captions
-description: Variety-show captions look for vertical (9:16) video. Huge rounded text with layered outlines, stickers, bursts and a sound-effect word. Good for: Reactions, comedy, anything where the caption IS the content. Not for: Serious or premium topics.
+description: "Variety-show captions look for vertical (9:16) video. Huge rounded text with layered outlines, stickers, bursts and a sound-effect word. Good for: Reactions, comedy, anything where the caption IS the content. Not for: Serious or premium topics."
 ---
 
 # Variety-show captions

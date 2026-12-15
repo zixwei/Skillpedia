@@ -1,6 +1,6 @@
 ---
 name: reel-skills-paper-relief-map
-description: Paper relief map look for vertical (9:16) video. Contours as stacked sheets of paper with real shadows, a dotted route, a pop-up label. Good for: Places, terrain, spread of something over land. Not for: Anything not geographic.
+description: "Paper relief map look for vertical (9:16) video. Contours as stacked sheets of paper with real shadows, a dotted route, a pop-up label. Good for: Places, terrain, spread of something over land. Not for: Anything not geographic."
 ---
 
 # Paper relief map

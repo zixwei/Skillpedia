@@ -1,6 +1,6 @@
 ---
 name: reel-skills-terrain-flyover
-description: Terrain flyover look for vertical (9:16) video. A big gradient sky with a sun disc, layered fog ridges in atmospheric perspective, a tiny focal subject. Good for: Scale, journey, landscape, big-picture openers. Not for: Detail work.
+description: "Terrain flyover look for vertical (9:16) video. A big gradient sky with a sun disc, layered fog ridges in atmospheric perspective, a tiny focal subject. Good for: Scale, journey, landscape, big-picture openers. Not for: Detail work."
 ---
 
 # Terrain flyover

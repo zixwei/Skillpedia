@@ -1,6 +1,6 @@
 ---
 name: reel-skills-kinetic-black
-description: Kinetic type on black look for vertical (9:16) video. Black canvas, huge type that lands word by word with the voice, one word in the accent colour. Good for: Talking-head-free explainers and hooks. The cheapest style that still feels edited. Not for: Anything that needs a picture to make sense.
+description: "Kinetic type on black look for vertical (9:16) video. Black canvas, huge type that lands word by word with the voice, one word in the accent colour. Good for: Talking-head-free explainers and hooks. The cheapest style that still feels edited. Not for: Anything that needs a picture to make sense."
 ---
 
 # Kinetic type on black

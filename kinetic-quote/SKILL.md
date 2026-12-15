@@ -1,6 +1,6 @@
 ---
 name: reel-skills-kinetic-quote
-description: Kinetic quote look for vertical (9:16) video. A short quote set huge, one word in colour, a lower third with name and role. Good for: A strong sentence, an opening line, a real quotation with a source. Not for: Long text.
+description: "Kinetic quote look for vertical (9:16) video. A short quote set huge, one word in colour, a lower third with name and role. Good for: A strong sentence, an opening line, a real quotation with a source. Not for: Long text."
 ---
 
 # Kinetic quote

@@ -1,6 +1,6 @@
 ---
 name: reel-skills-miniature-room
-description: Miniature diorama look for vertical (9:16) video. Tilt-shift blur on a tiny model world, saturated colour, warm light, tiny people. Good for: Systems and places that benefit from "toy world" charm. Not for: Serious or realistic topics.
+description: "Miniature diorama look for vertical (9:16) video. Tilt-shift blur on a tiny model world, saturated colour, warm light, tiny people. Good for: Systems and places that benefit from \"toy world\" charm. Not for: Serious or realistic topics."
 ---
 
 # Miniature diorama

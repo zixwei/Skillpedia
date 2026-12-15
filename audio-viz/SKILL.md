@@ -1,6 +1,6 @@
 ---
 name: reel-skills-audio-viz
-description: Audio visualiser look for vertical (9:16) video. Radial spectrum bars around a centre disc, a mirrored waveform and a beat counter. Good for: Music, podcasts, voice-led clips. Not for: Silent content.
+description: "Audio visualiser look for vertical (9:16) video. Radial spectrum bars around a centre disc, a mirrored waveform and a beat counter. Good for: Music, podcasts, voice-led clips. Not for: Silent content."
 ---
 
 # Audio visualiser

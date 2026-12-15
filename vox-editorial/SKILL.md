@@ -1,6 +1,6 @@
 ---
 name: reel-skills-vox-editorial
-description: Vox editorial collage look for vertical (9:16) video. Separate hand-cut paper pieces on a bold flat colour, assembled piece by piece: headline strips slap in, props fly in, the camera whips between beats. Good for: Narrated explainers, "how does X work" videos and short ads, one collage per beat. Not for: Real people or brand logos in the pieces, dense charts, long on-screen text.
+description: "Vox editorial collage look for vertical (9:16) video. Separate hand-cut paper pieces on a bold flat colour, assembled piece by piece: headline strips slap in, props fly in, the camera whips between beats. Good for: Narrated explainers, \"how does X work\" videos and short ads, one collage per beat. Not for: Real people or brand logos in the pieces, dense charts, long on-screen text."
 ---
 
 # Vox editorial collage

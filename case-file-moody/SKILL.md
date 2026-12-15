@@ -1,6 +1,6 @@
 ---
 name: reel-skills-case-file-moody
-description: Moody case file look for vertical (9:16) video. Low-key light, one hard beam, fog, a desaturated grade and evidence-board red string. Good for: Mysteries, investigations, true-crime and "what really happened". Not for: Light topics.
+description: "Moody case file look for vertical (9:16) video. Low-key light, one hard beam, fog, a desaturated grade and evidence-board red string. Good for: Mysteries, investigations, true-crime and \"what really happened\". Not for: Light topics."
 ---
 
 # Moody case file
