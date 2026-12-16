@@ -2,12 +2,14 @@
 import { getCollection } from 'astro:content';
 import { normalizeSkill, categoryUrl } from '../lib/skills';
 import { createResolver } from '../lib/categorize.mjs';
+import { shelfCounts } from '../lib/human-categories.mjs';
 import { BRAND } from '../lib/brand.mjs';
 import { resolveSiteUrl } from '../lib/site-url.mjs';
 import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import '../styles/custom.css';
+import logoImg from '../assets/logo.webp';
 
 // A Reference Desk home (card #pmwz33): one-line what-this-is, search
 // first (also the mobile first screen), category entry, and the agent
@@ -32,9 +34,7 @@ for (const entry of skills) {
   });
   counts.set(cat, (counts.get(cat) ?? 0) + 1);
 }
-const topCategories = [...counts.entries()]
-  .sort((a, b) => b[1] - a[1])
-  .slice(0, 12);
+const shelves = shelfCounts(counts);
 const uncategorizedCount = counts.get('uncategorized') ?? 0;
 ---
 
@@ -42,13 +42,14 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/webp" href={`${base}favicon.webp`} />
     <title>{BRAND.name} — {BRAND.tagline}</title>
     <meta name="description" content={`${BRAND.name} is the free skill library for agents: searchable, categorized, reusable skills with visible risk labels.`} />
   </head>
   <body class="sp-body">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}>{BRAND.name}</a>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="46" height="46" />{BRAND.name}</a>
         <nav>
           <a href={`${base}skills/`}>Browse skills</a>
           <a href={`${base}category/`}>Categories</a>
@@ -78,18 +79,18 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
       </section>
       <div class="sp-cols">
         <section>
-          <h2>Browse by task domain</h2>
+          <h2>Browse by category</h2>
           <ul class="sp-cats">
-            {topCategories.map(([name, n]) => (
-              <li><a href={categoryUrl(name)}>{name}</a> <span class="n">({n.toLocaleString()})</span></li>
+            {shelves.map((shelf) => (
+              <li><a href={categoryUrl(shelf.key)}>{shelf.label}</a> <span class="n">({shelf.count.toLocaleString()})</span><br /><span class="sp-shelf-blurb">{shelf.blurb}</span></li>
             ))}
           </ul>
           <p class="sp-note">
-            Categories follow a three-level task taxonomy (domain,
-            direction, topic). Skills that do not match it yet stay in an
-            explicit "uncategorized" group
-            ({uncategorizedCount.toLocaleString()} in this build) until
-            they are classified; they are listed and searchable, not hidden.
+            Categories above are written for people browsing. Agents use
+            their own machine categories through the API and MCP channels.
+            Skills the auto-classifier has not placed yet stay in
+            "Not yet sorted" ({uncategorizedCount.toLocaleString()} in
+            this build), listed and searchable, not hidden.
           </p>
           <h2>Risk labels, always visible</h2>
           <p>
