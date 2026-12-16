@@ -36,7 +36,7 @@ test('uncategorized group is explicit, not claimed away or hidden', () => {
 
 test('agent commands carry full origins and encoded slugs', () => {
   const detail = read('src/pages/skills/[slug].astro');
-  assert.match(detail, /curl \{siteUrl\}api\/skills\/\{encodedSlug\}\.md/);
+  assert.match(detail, /curl https:\/\/raw\.githubusercontent\.com\/\{BRAND\.repoSlug\}\/main\/\{encodedSlug\}\/SKILL\.md/);
   assert.match(detail, /GET \{BRAND\.hubOrigin\}\/skills\/\{encodedSlug\}/);
   assert.doesNotMatch(allPages, /GET \/skills\//);
   assert.doesNotMatch(allPages, /GET \/api\//);
