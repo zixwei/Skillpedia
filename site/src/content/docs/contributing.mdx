@@ -7,8 +7,7 @@ import { BRAND } from '../../lib/brand.mjs';
 
 # Contributing
 
-{BRAND.name} is the free skill library for agents. Text submissions are
-published after review.
+{BRAND.name} is the free skill library for agents. Submissions are published after review.
 
 ## Adding a skill
 
@@ -45,3 +44,16 @@ page links to its edit URL on GitHub.
 Categories are curated in `site/categories.yml`. If a batch of new skills
 does not fit any existing category, propose a new entry there (with tags
 and/or slug prefixes) in the same pull request.
+
+## Attaching files
+
+A skill may carry reference files (scripts, images, videos, archives,
+binaries, effect/result images). Put them in `<slug>/attachments/`
+with an `attachments.json` manifest (name, sha256, one-line
+description per file); the [submit page](/submit/) builds the
+manifest in your browser. Attachments are stored in this repository,
+never as external links, and are not copied into the published site.
+Limits: 20 files, 50 MB per file, 100 MB total. CI audits the
+manifest against the files, and a reviewer checks attachments before
+publishing. Scripts, archives, and binaries carry a download warning
+on the skill page.

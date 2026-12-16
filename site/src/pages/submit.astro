@@ -1,0 +1,125 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { BRAND } from '../lib/brand.mjs';
+import {
+  DOWNLOAD_WARNING,
+  MAX_FILE_BYTES,
+  MAX_FILES,
+  MAX_TOTAL_BYTES,
+  formatBytes,
+} from '../lib/attachments.mjs';
+---
+
+<StarlightPage frontmatter={{ title: 'Submit a skill with attachments' }}>
+  <p>
+    A skill is a <code>SKILL.md</code> text file. You may also attach
+    reference files: scripts, images, videos, archives, binaries, and
+    effect/result images. Attachments are stored in the {BRAND.name}
+    repository itself, next to the skill, so they keep working without
+    external links. External download links are not accepted.
+  </p>
+  <p role="note"><strong>Risk warning:</strong> {DOWNLOAD_WARNING}</p>
+  <h2>How submission works</h2>
+  <ol>
+    <li>
+      Pick your attachment files below. This page checks them in your
+      browser and builds the <code>attachments.json</code> manifest
+      (name, size, sha256, description, risk label). Nothing is
+      uploaded from this page.
+    </li>
+    <li>
+      Open a pull request that adds <code>&lt;slug&gt;/SKILL.md</code>,
+      the files under <code>&lt;slug&gt;/attachments/</code>, and the
+      manifest. Limits: at most {MAX_FILES} files, {formatBytes(MAX_FILE_BYTES)}
+      per file, {formatBytes(MAX_TOTAL_BYTES)} in total.
+    </li>
+    <li>
+      Review before publishing: CI audits the manifest against the
+      files, and a reviewer checks the skill and its attachments.
+      Scripts, archives, and binaries are labelled with a download
+      warning on the skill page; risky skills are marked, not hidden.
+    </li>
+  </ol>
+  <h2>Build your attachments manifest</h2>
+  <p>
+    <label>
+      Skill slug
+      <input id="sp-slug" type="text" placeholder="my-new-skill" />
+    </label>
+  </p>
+  <p><input id="sp-files" type="file" multiple /></p>
+  <div id="sp-report" aria-live="polite"></div>
+  <p>
+    <button id="sp-download" type="button" disabled>
+      Download attachments.json
+    </button>
+    <a href={`${BRAND.repoUrl}/compare`} target="_blank" rel="noopener">
+      Open a pull request on GitHub
+    </a>
+  </p>
+  <script>
+    import {
+      attachmentKind,
+      attachmentRisk,
+      formatBytes,
+      isSafeAttachmentName,
+      MAX_FILE_BYTES,
+      MAX_FILES,
+      MAX_TOTAL_BYTES,
+    } from '../lib/attachments.mjs';
+
+    const slugInput = document.getElementById('sp-slug');
+    const fileInput = document.getElementById('sp-files');
+    const report = document.getElementById('sp-report');
+    const downloadBtn = document.getElementById('sp-download');
+    let manifest = null;
+
+    async function sha256Hex(file) {
+      const buf = await crypto.subtle.digest('SHA-256', await file.arrayBuffer());
+      return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    }
+
+    async function refresh() {
+      const files = [...fileInput.files];
+      const errors = [];
+      if (files.length > MAX_FILES) errors.push(`Too many files: ${files.length} > ${MAX_FILES}.`);
+      let total = 0;
+      const rows = [];
+      const items = [];
+      for (const file of files) {
+        total += file.size;
+        if (!isSafeAttachmentName(file.name)) errors.push(`Unsafe file name: ${file.name}`);
+        if (file.size > MAX_FILE_BYTES) {
+          errors.push(`${file.name} is ${formatBytes(file.size)}, over the ${formatBytes(MAX_FILE_BYTES)} limit.`);
+        }
+        const sha256 = await sha256Hex(file);
+        items.push({ name: file.name, sha256, description: '' });
+        rows.push(
+          `<li>${file.name} — ${attachmentKind(file.name)}, ${formatBytes(file.size)}, ` +
+            `risk: ${attachmentRisk(file.name)}<br><code>sha256 ${sha256}</code></li>`,
+        );
+      }
+      if (total > MAX_TOTAL_BYTES) {
+        errors.push(`Total ${formatBytes(total)} is over the ${formatBytes(MAX_TOTAL_BYTES)} limit.`);
+      }
+      manifest = errors.length === 0 && files.length > 0 ? { files: items } : null;
+      downloadBtn.disabled = !manifest;
+      report.innerHTML =
+        (errors.length ? `<p><strong>Fix before submitting:</strong></p><ul>${errors.map((e) => `<li>${e}</li>`).join('')}</ul>` : '') +
+        (rows.length
+          ? `<ul>${rows.join('')}</ul><p>Add a one-line description per file in the downloaded manifest before opening the pull request. Put the files in <code>${slugInput.value || '<slug>'}/attachments/</code>.</p>`
+          : '');
+    }
+    fileInput.addEventListener('change', refresh);
+    slugInput.addEventListener('input', refresh);
+    downloadBtn.addEventListener('click', () => {
+      if (!manifest) return;
+      const blob = new Blob([JSON.stringify(manifest, null, 2) + '\n'], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'attachments.json';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    });
+  </script>
+</StarlightPage>
