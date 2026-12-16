@@ -11,7 +11,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: BRAND.name,
-      favicon: '/favicon.webp',
+      favicon: '/favicon.png',
       description: BRAND.tagline,
       logo: {
         src: './src/assets/logo.webp',
