@@ -5,11 +5,13 @@ import { createResolver } from '../../../lib/categorize.mjs';
 import { resolveRisk, riskSealText } from '../../../lib/risk.mjs';
 import { resolveSiteUrl } from '../../../lib/site-url.mjs';
 import { BRAND } from '../../../lib/brand.mjs';
+import { humanLabel, HUMAN_SHELVES } from '../../../lib/human-categories.mjs';
 import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH, RISK_REVIEWS_YML_PATH } from '../../../lib/site-paths.mjs';
 import type { Page } from 'astro';
 import '../../../styles/custom.css';
+import logoImg from '../../../assets/logo.webp';
 
 export async function getStaticPaths({ paginate }) {
   const skills = await getCollection('skills');
@@ -32,6 +34,13 @@ export async function getStaticPaths({ paginate }) {
       risk: resolveRisk(reviews, norm.slug, norm.declaredRisk),
     });
   }
+  // Human shelf pages aggregate their machine categories, so the
+  // count a person sees on the shelf is the count they land on.
+  for (const shelf of HUMAN_SHELVES) {
+    if (byCategory.has(shelf.key)) continue;
+    const items = shelf.machine.flatMap((m) => byCategory.get(m) ?? []);
+    if (items.length > 0 || shelf.key === 'not-yet-sorted') byCategory.set(shelf.key, items);
+  }
   const paths = [];
   for (const [name, items] of byCategory) {
     items.sort((a, b) => a.title.localeCompare(b.title));
@@ -50,12 +59,13 @@ const siteUrl = resolveSiteUrl(process.env);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Category: {name} — {BRAND.name}</title>
+    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <title>{humanLabel(name)} — {BRAND.name}</title>
   </head>
   <body class="sp-body">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}>{BRAND.name}</a>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="46" height="46" />{BRAND.name}</a>
         <nav><a href={`${base}category/`}>Categories</a><a href={`${base}search/`}>Search</a></nav>
       </header>
       <p class="sp-agent-strip">
@@ -63,11 +73,11 @@ const siteUrl = resolveSiteUrl(process.env);
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
         <code>npx -y {BRAND.mcpPackage}</code>
       </p>
-      <h1>Category: {name}</h1>
-      {name === 'uncategorized' && (
-        <p class="sp-note">These skills do not match the taxonomy yet.
-        They stay in this explicit group, listed and searchable, until
-        they are classified.</p>
+      <h1>{humanLabel(name)}</h1>
+      {(name === 'uncategorized' || name === 'not-yet-sorted') && (
+        <p class="sp-note">These skills have not been sorted yet. They
+        stay in this group, listed and searchable, until the
+        auto-classifier places them.</p>
       )}
       <p>{page.total.toLocaleString()} skills · page {page.currentPage} of {page.lastPage}.
         Listed by title. Stars are a recognition signal only — not a safety signal.</p>
@@ -92,7 +102,7 @@ const siteUrl = resolveSiteUrl(process.env);
           <h2>Agent quick view</h2>
           <dl>
             <dt>Fetch one skill</dt>
-            <dd><code>GET {siteUrl}api/skills/&lt;slug&gt;.md</code> (replace &lt;slug&gt;, URL-encoded)</dd>
+            <dd><code>GET the md URL from api/index.json for &lt;slug&gt;</code> (replace &lt;slug&gt;, URL-encoded)</dd>
             <dt>MCP (local)</dt>
             <dd><code>npx -y {BRAND.mcpPackage}</code></dd>
             <dt>{BRAND.hub} Hub</dt>

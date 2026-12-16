@@ -36,7 +36,7 @@ test('uncategorized group is explicit, not claimed away or hidden', () => {
 
 test('agent commands carry full origins and encoded slugs', () => {
   const detail = read('src/pages/skills/[slug].astro');
-  assert.match(detail, /curl \{siteUrl\}api\/skills\/\{encodedSlug\}\.md/);
+  assert.match(detail, /curl https:\/\/raw\.githubusercontent\.com\/\{BRAND\.repoSlug\}\/main\/\{encodedSlug\}\/SKILL\.md/);
   assert.match(detail, /GET \{BRAND\.hubOrigin\}\/skills\/\{encodedSlug\}/);
   assert.doesNotMatch(allPages, /GET \/skills\//);
   assert.doesNotMatch(allPages, /GET \/api\//);
@@ -54,7 +54,7 @@ test('visible brand goes through brand.mjs tokens', () => {
 test('detail rail sets explicit foreground with its light background', () => {
   const css = read('src/styles/custom.css');
   const rail = css.match(/\.sp-rail \{([^}]*)\}/)[1];
-  assert.match(rail, /background: #fbfcfd/);
+  assert.match(rail, /background: #fffaf0/);
   assert.match(rail, /color: #14181d/);
 });
 
@@ -67,4 +67,12 @@ test('build-api threads SITE_URL/SITE_BASE instead of hardcoding origin', () => 
   const buildApi = read('scripts/build-api.mjs');
   assert.match(buildApi, /resolveSiteUrl\(process\.env\)/);
   assert.doesNotMatch(buildApi, /zixwei\.github\.io/);
+});
+
+test('approved logo and logo-cream paper, no placeholder mark', () => {
+  const css = read('src/styles/custom.css');
+  assert.match(css, /--sp-paper: #f9f2e2/);
+  assert.doesNotMatch(css, /sp-brand::before/);
+  assert.match(allPages, /assets\/logo\.webp/);
+  assert.match(read('astro.config.mjs'), /logo\.webp/);
 });

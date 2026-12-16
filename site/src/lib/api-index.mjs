@@ -216,7 +216,7 @@ export function splitTrailer(buf) {
  * the file small (16k+ entries).
  */
 export function buildEntry({
-  slug, fm, category, risk, review, siteUrl, sha256, bytes, scripts = [], file = 'SKILL.md',
+  slug, fm, category, risk, review, siteUrl, sha256, bytes, scripts = [], file = 'SKILL.md', commit, repoUrl,
 }) {
   const enc = encodeURIComponent(slug);
   const desc = truncateDescription(fm.description);
@@ -228,7 +228,10 @@ export function buildEntry({
     tags: fm.tags,
     risk,
     url: `${siteUrl}skills/${enc}/`,
-    md: `${siteUrl}api/skills/${enc}.md`,
+    // dist guard (950 MB) was breached at 20k+ skills (1047 MB,
+    // 2026-12-16): per-skill .md copies are no longer published.
+    // md points at the pinned raw original; sha256 still verifies it.
+    md: `${(repoUrl ?? BRAND.repoUrl).replace(/^https:\/\/github\.com\//, 'https://raw.githubusercontent.com/')}/${/^[0-9a-f]{40}$/.test(commit ?? '') ? commit : 'main'}/${enc}/${file}`,
     sha256,
     bytes,
     ...(desc.truncated ? { descriptionTruncated: true } : {}),
@@ -332,7 +335,7 @@ Build: commit ${c}, generated ${generatedAt}. Source: ${repoUrl}
 
 - [Skill index](${siteUrl}api/index.json): JSON, one entry per skill: slug, name, description (max ${DESCRIPTION_MAX} chars), category, tags, risk, url, md, sha256, bytes; optional declaredRisk, declaredSource, scripts, scriptCount, review. Top level: schema "${API_SCHEMA}", commit, count, generatedAt.
 - [Compact index](${siteUrl}api/index-compact.json): same skills as tuple rows [slug, nameOrEmpty, description (max ${COMPACT_DESCRIPTION_MAX} chars), categoryIndex, riskIndex, tagsJoined, declaredRisk] with top-level categories/risks dictionaries, schema "${COMPACT_SCHEMA}", under 5 MB for size-limited runtimes (Forge/Rovo). Rebuild url/md from the slug.
-- Skill text: \`${siteUrl}api/skills/<slug>.md\` (slug URL-encoded). The original SKILL.md byte for byte, followed by an HTML-comment trailer starting with "<!-- skillpedia-api v1" that records slug, commit, source URL, sha256 and risk. sha256 covers only the bytes before the trailer.
+- Skill text: each entry's \`md\` URL is the pinned raw original on GitHub (per-skill copies are no longer published in dist, size guard). Verify it against the entry's sha256 and bytes.
 - Pinned original on GitHub: \`${rawBase}/<commit>/<slug>/SKILL.md\`.
 
 ## MCP server

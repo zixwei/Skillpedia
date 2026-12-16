@@ -1,4 +1,4 @@
-/* Skillpedia UI (card #pmwz33): A Reference Desk skeleton (white,
+/* Skillpedia UI (card #pmwz33): A Reference Desk skeleton (logo-cream paper #f9f2e2,
    black text, classic blue links, structured infoboxes, Times New
    Roman) + C full-width risk seal + B right-hand Agent quick-view
    rail. Brand names come from src/lib/brand.mjs; no letterforms are
@@ -9,21 +9,20 @@
   --sl-color-accent-low: #dbe7f7;
   --sl-font: "Times New Roman", Times, serif;
   --sp-ink: #14181d;
-  --sp-paper: #ffffff;
+  --sp-paper: #f9f2e2; /* exact background of the approved logo (edge-pixel median/mode of skillpedia-logo-square.webp) */
   --sp-muted: #5a6470;
   --sp-line: #d8dde3;
   --sp-link: #0645ad;
-  --sp-agent-bg: #eef4fc;
+  --sp-agent-bg: #f1e8d2;
   --sp-high-bg: #b3261e;
   --sp-medium-bg: #b45309;
   --sp-low-bg: #2f5d50;
-  --sp-unreviewed-bg: #eceff2;
+  --sp-unreviewed-bg: #e8e0cb;
 }
 .sp-body { font-family: "Times New Roman", Times, serif; margin: 0; background: var(--sp-paper); color: var(--sp-ink); line-height: 1.45; }
 .sp-main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
 .sp-topbar { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; padding: 18px 0 12px; border-bottom: 3px double var(--sp-ink); }
-.sp-brand { font-size: 1.7rem; font-weight: 700; color: var(--sp-ink); text-decoration: none; }
-.sp-brand::before { content: ""; display: inline-block; width: 0.72em; height: 0.72em; margin-right: 0.35em; border: 2px solid var(--sp-ink); border-radius: 50%; box-shadow: inset 0 0 0 3px var(--sp-paper), inset 0 0 0 5px var(--sp-ink); vertical-align: -0.08em; }
+.sp-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.7rem; font-weight: 700; color: var(--sp-ink); text-decoration: none; }
 .sp-topbar nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .sp-topbar a, .sp-main a { color: var(--sp-link); }
 .sp-agent-strip { background: var(--sp-agent-bg); border-bottom: 1px solid var(--sp-line); padding: 8px 0; font-size: 0.98rem; }
@@ -40,7 +39,7 @@
 /* Rail keeps its own light infobox colors in both themes: explicit
    foreground with the near-white background, so Starlight dark mode
    cannot render light inherited text on it. */
-.sp-rail { border: 1px solid var(--sp-line); background: #fbfcfd; color: #14181d; padding: 16px 18px; position: sticky; top: 16px; font-size: 1rem; }
+.sp-rail { border: 1px solid var(--sp-line); background: #fffaf0; color: #14181d; padding: 16px 18px; position: sticky; top: 16px; font-size: 1rem; }
 .sp-rail a { color: #0645ad; }
 .sp-rail .sp-note { color: #5a6470; }
 .sp-rail pre { color: #14181d; }
@@ -82,3 +81,7 @@
   .sp-search button { width: 100%; }
   .sp-topbar nav { margin-left: 0; }
 }
+
+.sp-brand img { height: 46px; width: auto; display: block; }
+.sp-shelf-blurb { color: var(--sp-muted); }
+:root:not([data-theme="dark"]) { --sl-color-bg: #f9f2e2; --sl-color-bg-nav: #f9f2e2; --sl-color-bg-sidebar: #f9f2e2; }

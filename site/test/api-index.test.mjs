@@ -116,7 +116,7 @@ test('buildEntry encodes slugs and omits empty optional fields', () => {
   const fm = normalizeFrontmatter('grim:council', { name: 'Grim', description: 'd' });
   const e = buildEntry({ slug: 'grim:council', fm, category: 'productivity', risk: RISK_DEFAULT, siteUrl: SITE, sha256: 's', bytes: 3 });
   assert.equal(e.url, `${SITE}skills/grim%3Acouncil/`);
-  assert.equal(e.md, `${SITE}api/skills/grim%3Acouncil.md`);
+  assert.ok(e.md.startsWith('https://raw.githubusercontent.com/') && e.md.endsWith('/grim%3Acouncil/SKILL.md'), e.md);
   for (const k of ['declaredRisk', 'declaredSource', 'scripts', 'scriptCount', 'review', 'descriptionTruncated', 'file']) {
     assert.equal(k in e, false, k);
   }
@@ -192,7 +192,7 @@ function runBuildApi(fx, env = {}) {
   });
 }
 
-test('build-api writes index.json, per-skill .md and llms.txt', () => {
+test('build-api writes index.json and llms.txt, md via pinned raw (dist guard)', () => {
   const fx = makeFixture();
   try {
     const r = runBuildApi(fx);
@@ -212,16 +212,13 @@ test('build-api writes index.json, per-skill .md and llms.txt', () => {
     assert.equal(risky.risk, 'unreviewed'); // frontmatter risk: critical is NOT a review
     assert.equal(risky.declaredRisk, 'critical');
     assert.deepEqual(risky.scripts, ['scripts/run.sh']);
-    // .md = original bytes + trailer; sha256 matches index
-    const md = readFileSync(join(fx.dist, 'api', 'skills', 'risky.md'));
-    const { original, trailer } = splitTrailer(md);
-    assert.ok(original.equals(readFileSync(join(fx.repo, 'risky', 'SKILL.md'))));
+    // Per-skill .md copies are not published (dist guard); md is the
+    // pinned raw original and sha256/bytes verify it.
+    assert.equal(existsSync(join(fx.dist, 'api', 'skills', 'risky.md')), false);
+    assert.ok(risky.md.includes('raw.githubusercontent.com'), risky.md);
+    const original = readFileSync(join(fx.repo, 'risky', 'SKILL.md'));
     assert.equal(sha256Hex(original), risky.sha256);
     assert.equal(original.length, risky.bytes);
-    assert.ok(trailer.includes('commit: unknown'));
-    assert.ok(existsSync(join(fx.dist, 'api', 'skills', 'grim:council.md')));
-    assert.equal(existsSync(join(fx.dist, 'api', 'skills', 'nofm.md')), false);
-    assert.equal(existsSync(join(fx.dist, 'api', 'skills', '_template.md')), false); // count standard: templates excluded
     const llms = readFileSync(join(fx.dist, 'llms.txt'), 'utf8');
     assert.ok(llms.includes('3 skills'));
     // Compact index: tuple rows, human risk preserved, under 5 MB.
@@ -315,7 +312,7 @@ test('build-api root-base (Amplify) URLs use SITE_URL, not GitHub Pages', () => 
     assert.equal(doc.site, 'https://main.example.amplifyapp.com/');
     for (const skill of doc.skills) {
       assert.ok(skill.url.startsWith('https://main.example.amplifyapp.com/skills/'), skill.url);
-      assert.ok(skill.md.startsWith('https://main.example.amplifyapp.com/api/skills/'), skill.md);
+      assert.ok(skill.md.startsWith('https://raw.githubusercontent.com/'), skill.md);
     }
     const llms = readFileSync(join(fx.dist, 'llms.txt'), 'utf8');
     assert.ok(llms.includes('https://main.example.amplifyapp.com/api/index.json'));

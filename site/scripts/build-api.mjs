@@ -198,14 +198,13 @@ async function main() {
     const { risk, review } = resolveRisk(dir, reviews);
     const sha256 = sha256Hex(skill.buf);
     const scripts = findScriptFiles(await listFiles(join(REPO_ROOT, dir)));
-    const trailer = buildTrailer({ slug: dir, commit, sha256, risk, repoUrl: REPO_URL, file: skill.file });
-    const body = Buffer.concat([skill.buf, Buffer.from(trailer, 'utf8')]);
-    await writeFile(join(outSkills, `${dir}.md`), body);
-    mdBytes += body.length;
+    // Per-skill .md copies stopped 2026-12-16: dist hit 1047 MB over
+    // the 950 MB guard. md URLs point at the pinned raw original.
+    mdBytes += skill.buf.length;
     skills.push(
       buildEntry({
         slug: dir, fm, category, risk, review, siteUrl: SITE_URL,
-        sha256, bytes: skill.buf.length, scripts, file: skill.file,
+        sha256, bytes: skill.buf.length, scripts, file: skill.file, commit, repoUrl: REPO_URL,
       }),
     );
   }
@@ -247,7 +246,7 @@ async function main() {
   const mb = (n) => (n / 1024 / 1024).toFixed(1) + 'MB';
   console.log(`build-api: ${skills.length} skills (skipped ${skipped} dirs without a parseable SKILL.md)`);
   console.log(`build-api: commit ${doc.commit} (source: ${commitSource}${dirty ? ', working tree DIRTY' : ''})`);
-  console.log(`build-api: api/index.json ${mb(Buffer.byteLength(indexJson))}, api/index-compact.json ${mb(compactBytes)}, api/skills/*.md ${mb(mdBytes)} in ${skills.length} files`);
+  console.log(`build-api: api/index.json ${mb(Buffer.byteLength(indexJson))}, api/index-compact.json ${mb(compactBytes)}, skill text ${mb(mdBytes)} served via pinned raw URLs, not dist`);
   console.log(`build-api: ${withScripts} skills list script files (never served by the API)`);
   console.log(`build-api: done in ${((Date.now() - started) / 1000).toFixed(1)}s`);
 }

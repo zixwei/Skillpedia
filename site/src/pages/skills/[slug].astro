@@ -132,7 +132,7 @@ const quotedSlug = JSON.stringify(norm.slug);
           <dd><a href={categoryUrl(category)}>{category}</a></dd>
           {norm.tags.length > 0 && (<><dt>Tags</dt><dd>{norm.tags.join(', ')}</dd></>)}
           <dt>Fetch the skill text</dt>
-          <dd><pre>curl {siteUrl}api/skills/{encodedSlug}.md</pre></dd>
+          <dd><pre>curl https://raw.githubusercontent.com/{BRAND.repoSlug}/main/{encodedSlug}/SKILL.md</pre></dd>
           <dt>MCP (local)</dt>
           <dd><pre>npx -y {BRAND.mcpPackage}
 get_skill {quotedSlug}</pre></dd>
