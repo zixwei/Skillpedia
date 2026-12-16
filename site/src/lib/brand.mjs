@@ -9,6 +9,7 @@ export const BRAND = {
   name: 'Skillpedia',
   hub: 'Octopus',
   tagline: 'The free skill library for agents.',
+  logoTagline: 'The Free Skill Library',
   repoSlug: 'zixwei/Skillpedia',
   repoUrl: 'https://github.com/zixwei/Skillpedia',
   mcpPackage: 'skillpedia-mcp',
