@@ -4,9 +4,12 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { normalizeSkill, categoryUrl } from '../../lib/skills';
 import { createResolver } from '../../lib/categorize.mjs';
 import yaml from 'js-yaml';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 import { marked } from 'marked';
-import { CATEGORIES_YML_PATH, RISK_REVIEWS_YML_PATH, skillMdPath } from '../../lib/site-paths.mjs';
+import { CATEGORIES_YML_PATH, RISK_REVIEWS_YML_PATH, skillMdPath, attachmentsDirPath } from '../../lib/site-paths.mjs';
+import { DOWNLOAD_WARNING, MANIFEST_NAME, formatBytes, validateManifest } from '../../lib/attachments.mjs';
 import { resolveRisk } from '../../lib/risk.mjs';
 import { BRAND } from '../../lib/brand.mjs';
 import { resolveSiteUrl } from '../../lib/site-url.mjs';
@@ -60,6 +63,18 @@ const starCreateUrl = buildStarCreateUrl(entry.id, norm.description);
 // a default, not a safety conclusion. Declared risk is author-only.
 const reviews = yaml.load(readFileSync(RISK_REVIEWS_YML_PATH, 'utf8'))?.reviews;
 const risk = resolveRisk(reviews, norm.slug, norm.declaredRisk);
+// Attachments live in the repository under <slug>/attachments/ and are
+// only listed here (never copied into dist, keeping the size guard).
+let attachments = [];
+const attDir = attachmentsDirPath(entry.id);
+if (existsSync(join(attDir, MANIFEST_NAME))) {
+  const files = readdirSync(attDir).map((name) => {
+    const buf = readFileSync(join(attDir, name));
+    return { name, size: statSync(join(attDir, name)).size, sha256: createHash('sha256').update(buf).digest('hex') };
+  });
+  const manifest = JSON.parse(readFileSync(join(attDir, MANIFEST_NAME), 'utf8'));
+  attachments = validateManifest(manifest, files).entries;
+}
 const siteUrl = resolveSiteUrl(process.env);
 const encodedSlug = encodeURIComponent(norm.slug);
 const quotedSlug = JSON.stringify(norm.slug);
@@ -120,6 +135,24 @@ const quotedSlug = JSON.stringify(norm.slug);
           <span class="sp-note"> Stars are a recognition signal only — not a safety signal, and not used to sort lists.</span>
         </p>
         <div set:html={bodyHtml} />
+        {attachments.length > 0 && (
+          <section>
+            <h2>Attachments</h2>
+            <p role="note"><strong>Download warning:</strong> {DOWNLOAD_WARNING}</p>
+            <ul>
+              {attachments.map((a) => (
+                <li>
+                  <a href={`https://raw.githubusercontent.com/${BRAND.repoSlug}/main/${encodedSlug}/attachments/${encodeURIComponent(a.name)}`}>
+                    {a.name}
+                  </a>
+                  {' '}— {a.kind}, {formatBytes(a.size)}, risk: {a.risk}
+                  {a.description && <> · {a.description}</>}
+                  <br /><code>sha256 {a.sha256}</code>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
       <aside class="sp-rail">
         <h2>Agent quick view</h2>
