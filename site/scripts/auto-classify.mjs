@@ -49,7 +49,10 @@ export function withCategory(text, category) {
     const end = text.indexOf('\n---', 3);
     const head = text.slice(0, end);
     if (/^category:.*$/m.test(head)) {
-      return text.replace(/^category:.*$/m, line);
+      // List-typed category (category:\n  - x) must not leave orphan
+      // list items behind: replace the key line plus its indented
+      // list continuation lines (wuse review F2, PR #81).
+      return text.replace(/^category:.*(?:\r?\n[ \t]+-.*)*/m, line);
     }
     return `${head}\n${line}${text.slice(end)}`;
   }
@@ -61,7 +64,9 @@ export function classifySkillDir(dir, resolver, { force = false } = {}) {
   if (!existsSync(file)) return { dir, status: 'skip', reason: 'no SKILL.md' };
   const text = readFileSync(file, 'utf8');
   const { data } = parseFrontmatter(text);
-  const existing = extractCategory(data);
+  const rawCat = data.category;
+  const existing = extractCategory(data) ??
+    (Array.isArray(rawCat) && typeof rawCat[0] === 'string' ? rawCat[0] : undefined);
   const slug = basename(resolve(dir));
   const resolved = resolver.resolveCategory({
     frontmatterCategory: existing,
