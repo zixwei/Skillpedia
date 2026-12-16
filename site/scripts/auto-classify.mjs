@@ -42,17 +42,22 @@ export function parseFrontmatter(text) {
   return { data, body: text.slice(m[0].length), hasFrontmatter: true };
 }
 
-/** Set/replace the top-level `category:` line, preserving the rest. */
+/** Set/replace the top-level `category:` node, preserving the rest.
+ *  Whole-node replacement: scalar, indented/zero-indent list, object
+ *  and block-scalar forms all span until the next top-level key, so
+ *  no orphan continuation lines survive (wuse F2, PR #81). */
 export function withCategory(text, category) {
   const line = `category: ${category}`;
   if (/^---\r?\n/.test(text)) {
     const end = text.indexOf('\n---', 3);
     const head = text.slice(0, end);
-    if (/^category:.*$/m.test(head)) {
-      // List-typed category (category:\n  - x) must not leave orphan
-      // list items behind: replace the key line plus its indented
-      // list continuation lines (wuse review F2, PR #81).
-      return text.replace(/^category:.*(?:\r?\n[ \t]+-.*)*/m, line);
+    const lines = head.split('\n');
+    const start = lines.findIndex((l) => /^category:/.test(l));
+    if (start >= 0) {
+      let stop = start + 1;
+      while (stop < lines.length && !/^[A-Za-z0-9_-]+:/.test(lines[stop])) stop++;
+      lines.splice(start, stop - start, line);
+      return lines.join('\n') + text.slice(end);
     }
     return `${head}\n${line}${text.slice(end)}`;
   }
