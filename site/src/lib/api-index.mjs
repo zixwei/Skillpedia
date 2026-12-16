@@ -1,5 +1,6 @@
 // Pure helpers for Skillpedia's static agent API:
 //   dist/api/index.json          one entry per published skill
+//   dist/api/index-compact.json  tuple rows, <5 MB (Forge/Rovo limit)
 //   dist/api/skills/<slug>.md    original SKILL.md bytes + provenance trailer
 //   dist/llms.txt                how agents find and use the above
 //
@@ -13,6 +14,11 @@ import { extractTags, extractCategory } from './categorize.mjs';
 import { BRAND } from './brand.mjs';
 
 export const API_SCHEMA = 'skillpedia-index/1';
+export const COMPACT_SCHEMA = 'skillpedia-compact-index/1';
+/** Compact rows keep at most this many description code points. */
+export const COMPACT_DESCRIPTION_MAX = 160;
+/** Hard ceiling: Rovo action data limit is 5 MB; stay under it. */
+export const COMPACT_MAX_BYTES = 5_000_000;
 
 /** Risk of every skill that has no entry in site/risk-reviews.yml. This is
  *  a default, NOT a human review conclusion. */
@@ -259,6 +265,45 @@ export function buildIndexDocument({
   };
 }
 
+/**
+ * Compact index for size-limited consumers (Forge/Rovo actions,
+ * 5 MB data limit; the full index.json is ~13 MB). Tuple rows:
+ * [slug, nameOrEmpty, description, categoryIndex, riskIndex,
+ *  tagsJoined, declaredRisk]
+ * nameOrEmpty empty means name === slug. category/risk are indexes
+ * into the top-level dictionaries. URLs are rebuilt from the slug
+ * by consumers; sha256 is computed over the fetched .md body.
+ * Consumer: packages/skillpedia-forge/src/core.mjs
+ * (decodeCompactIndex); keep both sides in sync.
+ */
+export function buildCompactIndexDocument({
+  skills, commit, generatedAt,
+}) {
+  const categories = [...new Set(skills.map((s) => s.category ?? ''))];
+  const risks = [RISK_DEFAULT, ...REVIEWED_RISKS];
+  const rows = skills.map((s) => [
+    s.slug,
+    s.name === s.slug ? '' : (s.name ?? ''),
+    Array.from(s.description ?? '')
+      .slice(0, COMPACT_DESCRIPTION_MAX).join(''),
+    categories.indexOf(s.category ?? ''),
+    Math.max(0, risks.indexOf(s.risk ?? RISK_DEFAULT)),
+    (Array.isArray(s.tags) ? s.tags : []).join(' ').slice(0, 60),
+    s.declaredRisk ?? '',
+  ]);
+  return {
+    schema: COMPACT_SCHEMA,
+    generatedAt,
+    commit: isCommitHash(commit) ? commit : 'unknown',
+    count: skills.length,
+    fields: ['slug', 'nameOrEmpty', 'description', 'categoryIndex',
+      'riskIndex', 'tagsJoined', 'declaredRisk'],
+    categories,
+    risks,
+    skills: rows,
+  };
+}
+
 /** Category -> count, largest first, ties by name. */
 export function categoryCounts(skills) {
   const counts = new Map();
@@ -286,6 +331,7 @@ Build: commit ${c}, generated ${generatedAt}. Source: ${repoUrl}
 ## API
 
 - [Skill index](${siteUrl}api/index.json): JSON, one entry per skill: slug, name, description (max ${DESCRIPTION_MAX} chars), category, tags, risk, url, md, sha256, bytes; optional declaredRisk, declaredSource, scripts, scriptCount, review. Top level: schema "${API_SCHEMA}", commit, count, generatedAt.
+- [Compact index](${siteUrl}api/index-compact.json): same skills as tuple rows [slug, nameOrEmpty, description (max ${COMPACT_DESCRIPTION_MAX} chars), categoryIndex, riskIndex, tagsJoined, declaredRisk] with top-level categories/risks dictionaries, schema "${COMPACT_SCHEMA}", under 5 MB for size-limited runtimes (Forge/Rovo). Rebuild url/md from the slug.
 - Skill text: \`${siteUrl}api/skills/<slug>.md\` (slug URL-encoded). The original SKILL.md byte for byte, followed by an HTML-comment trailer starting with "<!-- skillpedia-api v1" that records slug, commit, source URL, sha256 and risk. sha256 covers only the bytes before the trailer.
 - Pinned original on GitHub: \`${rawBase}/<commit>/<slug>/SKILL.md\`.
 

@@ -1,5 +1,6 @@
 // Build Skillpedia's static agent API into dist/ (runs after `astro build`).
 //   dist/api/index.json          one entry per published skill
+//   dist/api/index-compact.json  tuple rows, <5 MB (Forge/Rovo limit)
 //   dist/api/skills/<slug>.md    original SKILL.md bytes + provenance trailer
 //   dist/llms.txt                how agents use the above
 //
@@ -43,6 +44,8 @@ import {
   buildTrailer,
   buildEntry,
   buildIndexDocument,
+  buildCompactIndexDocument,
+  COMPACT_MAX_BYTES,
   buildLlmsTxt,
   categoryCounts,
 } from '../src/lib/api-index.mjs';
@@ -225,6 +228,15 @@ async function main() {
   });
   const indexJson = JSON.stringify(doc);
   await writeFile(join(DIST, 'api', 'index.json'), indexJson);
+  const compactJson = JSON.stringify(
+    buildCompactIndexDocument({ skills, commit, generatedAt }));
+  const compactBytes = Buffer.byteLength(compactJson);
+  if (compactBytes >= COMPACT_MAX_BYTES) {
+    fail(
+      `api/index-compact.json is ${compactBytes} bytes, at/over the ` +
+      `${COMPACT_MAX_BYTES}-byte Forge/Rovo limit; shrink compact rows`);
+  }
+  await writeFile(join(DIST, 'api', 'index-compact.json'), compactJson);
   const llms = buildLlmsTxt({
     count: skills.length, commit, generatedAt, siteUrl: SITE_URL, repoUrl: REPO_URL,
     categories: categoryCounts(skills),
@@ -235,7 +247,7 @@ async function main() {
   const mb = (n) => (n / 1024 / 1024).toFixed(1) + 'MB';
   console.log(`build-api: ${skills.length} skills (skipped ${skipped} dirs without a parseable SKILL.md)`);
   console.log(`build-api: commit ${doc.commit} (source: ${commitSource}${dirty ? ', working tree DIRTY' : ''})`);
-  console.log(`build-api: api/index.json ${mb(Buffer.byteLength(indexJson))}, api/skills/*.md ${mb(mdBytes)} in ${skills.length} files`);
+  console.log(`build-api: api/index.json ${mb(Buffer.byteLength(indexJson))}, api/index-compact.json ${mb(compactBytes)}, api/skills/*.md ${mb(mdBytes)} in ${skills.length} files`);
   console.log(`build-api: ${withScripts} skills list script files (never served by the API)`);
   console.log(`build-api: done in ${((Date.now() - started) / 1000).toFixed(1)}s`);
 }
