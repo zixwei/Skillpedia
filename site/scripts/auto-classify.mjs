@@ -36,9 +36,13 @@ const REPO_ROOT = resolve(SITE_DIR, '..');
 export function parseFrontmatter(text) {
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   if (!m) return { data: {}, body: text, hasFrontmatter: false };
-  let data = {};
-  try { data = yaml.load(m[1]) ?? {}; } catch { data = {}; }
-  if (!data || typeof data !== 'object' || Array.isArray(data)) data = {};
+  let data;
+  try { data = yaml.load(m[1]); } catch (err) {
+    return { data: {}, body: text.slice(m[0].length), hasFrontmatter: true, parseError: String(err?.message ?? err) };
+  }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+    return { data: {}, body: text.slice(m[0].length), hasFrontmatter: true, parseError: 'frontmatter is not a mapping' };
+  }
   return { data, body: text.slice(m[0].length), hasFrontmatter: true };
 }
 
@@ -78,9 +82,12 @@ export function withCategory(text, category) {
       // of silently deleting fields.
       const before = parseFrontmatter(text).data;
       const after = parseFrontmatter(spliced).data;
-      const intact = after.category === category && Object.keys(before)
-        .filter((k) => k !== 'category')
-        .every((k) => JSON.stringify(after[k]) === JSON.stringify(before[k]));
+      const beforeKeys = new Set([...Object.keys(before), 'category']);
+      const intact = after.category === category &&
+        Object.keys(after).length === beforeKeys.size &&
+        Object.keys(after).every((k) => beforeKeys.has(k)) &&
+        Object.keys(before).filter((k) => k !== 'category')
+          .every((k) => JSON.stringify(after[k]) === JSON.stringify(before[k]));
       if (intact) return spliced;
       const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
       return `---\n${rewritten}---\n${text.slice(end + 4)}`;
@@ -94,7 +101,11 @@ export function classifySkillDir(dir, resolver, { force = false } = {}) {
   const file = join(dir, 'SKILL.md');
   if (!existsSync(file)) return { dir, status: 'skip', reason: 'no SKILL.md' };
   const text = readFileSync(file, 'utf8');
-  const { data } = parseFrontmatter(text);
+  const parsed = parseFrontmatter(text);
+  if (parsed.parseError) {
+    return { dir, slug: basename(resolve(dir)), status: 'skip', reason: `unparseable frontmatter: ${parsed.parseError}` };
+  }
+  const { data } = parsed;
   const rawCat = data.category;
   const existing = extractCategory(data) ??
     (Array.isArray(rawCat) && typeof rawCat[0] === 'string' ? rawCat[0] : undefined);
