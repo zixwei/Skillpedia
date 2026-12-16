@@ -1,0 +1,20 @@
+# Inference methods
+
+## LRU-01 — Inference warrant
+State the material conclusion and the premises/rule connecting evidence to it. Separate premise truth/source quality, representation fidelity and validity. For strict inference derive the implication; for induction bind population, selection and supported extrapolation; for abduction compare plausible explanations of the same observations and identify an observation discriminating them. A plausible explanation need not be true; a valid argument can have false premises; a true conclusion can have invalid justification. Do not manufacture unsupported premises, probabilities or normative authorization.
+
+## LRU-02 — Entailment and countermodels
+For a faithful bounded model define nonempty admissible states and target predicate. All satisfy => entailed in scope; all violate => refuted; actual witnesses of each => underdetermined. One admissible counterexample defeats a universal assertion without proving its negation universally. Empty state set requires consistency diagnosis. A sound overapproximation can prove universal truth if every state in it satisfies the predicate and actual scope is nonempty; an abstract counterexample may be spurious. No found counterexample is not proof unless search/derivation is complete. Solver UNKNOWN/timeouts are not UNSAT. Distinguish necessity, sufficiency, quantifier order and observation-time information. If every state has some feasible action it does not imply one action works for all states. Use simple direct argument instead of formalizing routine inference.
+
+## LRU-03 — Defeaters and revision
+On new evidence identify the affected premise, scope, inference/warrant and support lineage. A rebutter supports an incompatible conclusion; an undercutter defeats the relevance or reliability of an inference; a premise correction/supersession changes its input; evidence becoming unavailable need not establish falsity. Recompute only affected paths, retain independent surviving support, preserve disagreement where unresolved. The same evidence may play multiple roles depending on the inference. Example: a tool receipt is found to refer to another artifact; the delivery claim loses that warrant, but a separate actual readback may still establish delivery. Preserve historical observations rather than rewrite them as current fact.
+
+## LRU-04 — Conflict localization and repair
+Align entities, times, modalities, exception scope and authority. In a faithful finite constraint model, test satisfiability. For inconsistency identify a sufficient conflicting subset; where useful test inclusion-minimality by removing each member. A returned core need not be minimal; inclusion-minimal is not minimum-cardinality. Seek independent/overlapping cores when material. Recheck the entire constraint set after a proposed repair. Minimal correction set, least cost, feasible and authorized repair are different. Repair encoding errors before proposing changes to accepted obligations. Do not discard a hard requirement merely to make a model satisfiable.
+
+Example: P, not-P, Q, Q implies R, not-R have two independent minimal conflicts {P, not-P} and {Q, Q implies R, not-R}. Removing not-P alone leaves contradiction. Removing both not-P and not-R yields a satisfying assignment P=Q=R=true, if these deletions are actually permitted.
+
+## LRU-05 — Proof and representation fidelity
+Trace intended property to premises/encoding, trigger/reachability, test/proof oracle, actual execution and intended claim. Compare old/new normative predicates in both directions when preservation is required. A conditional property can hold vacuously when its trigger never occurs; this does not establish required reachability or functional success. Safety-only implication can be valid without reachability; don't impose unrelated liveness. A proof establishes the encoded theorem under its assumptions, not necessarily the real-world property. Preserve existing verification and specification owners.
+
+Finish with a usable result, the relevant warrant and limits; stop when the result is decision-sufficient. No generic critical-thinking checklist.
