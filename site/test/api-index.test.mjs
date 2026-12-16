@@ -116,7 +116,7 @@ test('buildEntry encodes slugs and omits empty optional fields', () => {
   const fm = normalizeFrontmatter('grim:council', { name: 'Grim', description: 'd' });
   const e = buildEntry({ slug: 'grim:council', fm, category: 'productivity', risk: RISK_DEFAULT, siteUrl: SITE, sha256: 's', bytes: 3 });
   assert.equal(e.url, `${SITE}skills/grim%3Acouncil/`);
-  assert.equal(e.md, `${SITE}api/skills/grim%3Acouncil.md`);
+  assert.ok(e.md.startsWith('https://raw.githubusercontent.com/') && e.md.endsWith('/grim%3Acouncil/SKILL.md'), e.md);
   for (const k of ['declaredRisk', 'declaredSource', 'scripts', 'scriptCount', 'review', 'descriptionTruncated', 'file']) {
     assert.equal(k in e, false, k);
   }
