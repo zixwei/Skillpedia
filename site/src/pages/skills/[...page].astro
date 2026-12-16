@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { RISK_REVIEWS_YML_PATH } from '../../lib/site-paths.mjs';
 import type { Page } from 'astro';
 import '../../styles/custom.css';
-import logoImg from '../../assets/logo.webp';
+import logoImg from '../../assets/logo-globe.webp';
 
 // A list skeleton + C risk seal per row + B Agent quick-view rail
 // (card #pmwz33). Risk is visible in the list, never folded away.
@@ -40,7 +40,7 @@ const siteUrl = resolveSiteUrl(process.env);
   <body class="sp-body">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="46" height="46" />{BRAND.name}</a>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
         <nav>
           <a href={`${base}category/`}>Categories</a>
           <a href={`${base}search/`}>Search</a>
