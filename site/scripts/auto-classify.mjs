@@ -70,7 +70,20 @@ export function withCategory(text, category) {
         stop++;
       }
       lines.splice(start, stop - start, line);
-      return lines.join('\n') + text.slice(end);
+      const spliced = lines.join('\n') + text.slice(end);
+      // Safety net (wuse F2-R2): reparse and verify every original
+      // key except category survives unchanged. Brackets inside
+      // quotes/comments/block scalars can fool span detection; on
+      // any loss, rewrite frontmatter from the parsed data instead
+      // of silently deleting fields.
+      const before = parseFrontmatter(text).data;
+      const after = parseFrontmatter(spliced).data;
+      const intact = after.category === category && Object.keys(before)
+        .filter((k) => k !== 'category')
+        .every((k) => JSON.stringify(after[k]) === JSON.stringify(before[k]));
+      if (intact) return spliced;
+      const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
+      return `---\n${rewritten}---\n${text.slice(end + 4)}`;
     }
     return `${head}\n${line}${text.slice(end)}`;
   }
