@@ -12,4 +12,5 @@ import { dirname, join } from 'node:path';
 const SITE_ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 export const REPO_ROOT = join(SITE_ROOT, '..');
 export const CATEGORIES_YML_PATH = join(SITE_ROOT, 'categories.yml');
+export const RISK_REVIEWS_YML_PATH = join(SITE_ROOT, 'risk-reviews.yml');
 export const skillMdPath = (slug) => join(REPO_ROOT, slug, 'SKILL.md');

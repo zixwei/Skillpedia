@@ -31,6 +31,8 @@ import { execFileSync } from 'node:child_process';
 import { parseArgs } from 'node:util';
 import yaml from 'js-yaml';
 import { createResolver, validateCategories } from '../src/lib/categorize.mjs';
+import { resolveSiteUrl } from '../src/lib/site-url.mjs';
+import { BRAND } from '../src/lib/brand.mjs';
 import { isCandidateSkillDir } from '../src/lib/skill-dirs.mjs';
 import {
   normalizeFrontmatter,
@@ -48,9 +50,12 @@ import {
   categoryCounts,
 } from '../src/lib/api-index.mjs';
 
-// Keep in sync with astro.config.mjs (site + base) and src/lib/skills.ts.
-const SITE_URL = 'https://zixwei.github.io/Skillpedia/';
-const REPO_URL = 'https://github.com/zixwei/Skillpedia';
+// Same configured origin+base as astro.config.mjs and the pages:
+// SITE_URL/SITE_BASE env (Amplify sets SITE_BASE=/ + its origin), so
+// api/index.json and llms.txt never point at the GitHub Pages origin
+// when the build is deployed elsewhere.
+const SITE_URL = resolveSiteUrl(process.env);
+const REPO_URL = BRAND.repoUrl;
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const { values: args } = parseArgs({
