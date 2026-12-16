@@ -6,11 +6,13 @@ on:
     paths:
       - 'site/**'
       - '*/SKILL.md'
+      - '.github/workflows/deploy.yml'
   pull_request:
     branches: [main]
     paths:
       - 'site/**'
       - '*/SKILL.md'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
@@ -53,7 +55,9 @@ jobs:
       - name: Static API smoke check
         run: |
           test -s site/dist/llms.txt
-          node -e "const i=require('./site/dist/api/index.json'); if(i.schema!=='skillpedia-index/1'||!(i.count>0)||i.count!==i.skills.length) process.exit(1); console.log('api skills:', i.count, 'commit:', i.commit, 'dirty:', i.dirty)"
+          test -s site/dist/api/index.json
+          test -s site/dist/api/index-compact.json
+          node -e "const fs=require('fs'); const i=require('./site/dist/api/index.json'); if(i.schema!=='skillpedia-index/1'||!(i.count>0)||i.count!==i.skills.length) process.exit(1); const c=require('./site/dist/api/index-compact.json'); const bytes=fs.statSync('./site/dist/api/index-compact.json').size; if(c.schema!=='skillpedia-compact-index/1'||c.count!==i.count||!Array.isArray(c.skills)||c.skills.length!==i.count||bytes>=5000000) { console.error('compact index gate FAIL', {schema:c.schema,count:c.count,rows:c.skills&&c.skills.length,bytes}); process.exit(1); } console.log('api skills:', i.count, 'commit:', i.commit, 'dirty:', i.dirty, 'compact bytes:', bytes)"
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -71,3 +75,18 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Verify live static API (index + compact)
+        run: |
+          for path in api/index-compact.json api/index.json; do
+            ok=0
+            for attempt in $(seq 1 18); do
+              code=$(curl -s -o /tmp/live-check.json -w '%{http_code}' "https://zixwei.github.io/Skillpedia/${path}?deploy=${GITHUB_RUN_ID}" || echo 000)
+              if [ "$code" = "200" ] && grep -q 'skillpedia-' /tmp/live-check.json; then
+                echo "live OK ${path} HTTP 200 bytes=$(wc -c < /tmp/live-check.json) attempt=${attempt}"
+                ok=1; break
+              fi
+              echo "live wait ${path} HTTP ${code} attempt=${attempt}"
+              sleep 10
+            done
+            if [ "$ok" != "1" ]; then echo "::error::live ${path} not 200 after deploy"; exit 1; fi
+          done
