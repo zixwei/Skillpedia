@@ -1,0 +1,38 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import yaml from 'js-yaml';
+import { HUMAN_SHELVES, humanLabel, shelfCounts } from '../src/lib/human-categories.mjs';
+import { withCategory, parseFrontmatter } from '../scripts/auto-classify.mjs';
+import { createResolver } from '../src/lib/categorize.mjs';
+
+test('every machine category maps to exactly one human shelf', () => {
+  const yml = yaml.load(readFileSync(new URL('../categories.yml', import.meta.url), 'utf8'));
+  const mapped = HUMAN_SHELVES.flatMap((s) => s.machine);
+  for (const c of yml.categories) assert.ok(mapped.includes(c.name), c.name);
+  assert.equal(new Set(mapped).size, mapped.length);
+  assert.ok(mapped.includes('uncategorized'));
+});
+
+test('human labels are plain language, uncategorized is honest', () => {
+  assert.equal(humanLabel('data-ai'), 'AI & Data');
+  assert.equal(humanLabel('uncategorized'), 'Not yet sorted');
+  assert.equal(humanLabel('money-business'), 'Money & Business');
+  const shelves = shelfCounts(new Map([['finance', 3], ['business-operations', 2]]));
+  assert.equal(shelves.find((s) => s.key === 'money-business').count, 5);
+  assert.ok(shelves.some((s) => s.key === 'not-yet-sorted'));
+});
+
+test('auto-classify writes category into frontmatter, re-runnable', () => {
+  const yml = yaml.load(readFileSync(new URL('../categories.yml', import.meta.url), 'utf8'));
+  const { resolveCategory } = createResolver(yml.categories, yml.overrides);
+  const cat = resolveCategory({ slug: 'video-thumbnail-maker', name: 'video-thumbnail-maker', tags: ['video'], description: 'Make YouTube video thumbnails' });
+  assert.equal(cat, 'design-media');
+  const once = withCategory('---\nname: x\n---\n\nBody\n', cat);
+  assert.equal(parseFrontmatter(once).data.category, 'design-media');
+  const twice = withCategory(once, 'marketing');
+  assert.equal(parseFrontmatter(twice).data.category, 'marketing');
+  assert.equal((twice.match(/^category:/gm) ?? []).length, 1);
+  const bare = withCategory('No frontmatter body\n', 'uncategorized');
+  assert.equal(parseFrontmatter(bare).data.category, 'uncategorized');
+});
