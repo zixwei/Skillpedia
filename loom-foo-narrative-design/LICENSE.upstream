@@ -1,0 +1,40 @@
+Loom-foo Community License 1.0
+
+Copyright © 2026 Viktor Cherniavskyi
+Licensor: Viktor Cherniavskyi
+
+1. Scope
+This license applies to the entire Loom-foo release distributed under it, including its skills, documentation and supporting materials ("Loom-foo"), and to later releases distributed under the same license. The Licensor grants permissions only under copyright, applicable sui generis rights in computer-generated objects and comparable exclusive rights that the Licensor has authority to license.
+
+2. Free use
+The Licensor grants you a worldwide, nonexclusive, royalty-free license for the duration of those rights to use, reproduce, store, execute, translate and adapt Loom-foo, and to distribute and make it available as permitted below. You may:
+- Use Loom-foo for personal, educational, research and professional work, including paid work and internal business operations.
+- Create, deliver and sell ordinary work products and professional services using Loom-foo as an internal tool.
+- Privately evaluate a potential commercial integration without offering its agent functionality to external customers.
+- Share Loom-foo and adaptations free of charge for noncommercial purposes, subject to section 4.
+
+Employees, contractors and service providers may process Loom-foo on your behalf for these permitted purposes. General-purpose AI hosts may provide ordinary paid hosting, inference and tools for users' lawfully obtained copies. The Licensor may authorize official distribution through repositories, directories or marketplaces, including paid general-purpose platforms, when Loom-foo itself is offered free of charge with its notices intact. Such authorization does not grant independent commercial embedding or resale rights.
+
+3. Commercial licensing
+Except for uses permitted by section 2 or independently authorized under applicable law or another valid grant, this license does not permit the following uses of protected material without separate written or electronic permission from the Licensor:
+- Sell, commercially redistribute, or bundle Loom-foo or adaptations as part of a monetized offering, even without a separate charge.
+- Embed Loom-foo or adaptations in a commercial product or service that provides external customers with an integrated skill-driven agent capability, whether hosted, downloadable, API-based, white-label or otherwise.
+
+A monetized offering includes paid plans, their free tiers, advertising-funded products and bundled paid services. Unrelated voluntary donations alone do not make an offering commercial.
+
+Ordinary professional services and work products, including automated internal production and delivery through a portal or API, are permitted. So are paid configuration, training and support services for a client's own lawful copy. These permissions do not extend to commercially supplying Loom-foo itself or offering its integrated agent capability as a product feature; human review alone does not exempt such a feature.
+
+No automatic fee or debt arises under this license.
+
+4. Redistribution and outputs
+When sharing Loom-foo or adaptations under this license, retain applicable copyright and license notices, include this license, identify material modifications, and offer Loom-foo and any distributed adaptation under the same terms to the extent you control the necessary rights, without imposing additional restrictions on the permissions granted here. Independently created separable material may have its own terms. Do not imply endorsement or official status. No disclosure of private modifications is required.
+
+The Licensor claims no ownership, attribution or royalty solely because Loom-foo was used to produce an output. Reproduced protected material and third-party rights remain subject to applicable permissions. Ordinary inference, caching and retrieval for permitted uses are allowed. This license imposes no separate blanket training ban or claim over model weights, learned facts, ideas or independently implemented methods.
+
+5. Prior rights and duration
+Previously granted MIT and other valid permissions remain effective, including for earlier material repeated in later releases. The new release is offered as a whole under this license; earlier permissions are not revoked. Nothing here overrides third-party rights, statutory exceptions, nonwaivable rights or separate valid platform permissions, or grants patent or trademark rights by implication.
+
+The grant is irrevocable for its duration, subject to termination for material breach and mandatory law. For a first material breach, the affected grant is automatically restored if you cease the breach and take reasonable corrective steps within 30 days after awareness or written notice, whichever comes first. Restoration does not waive otherwise valid claims for earlier infringement. Compliant recipients retain their independent grants. Future license changes do not revoke permissions already validly granted. Exercising rights in reliance on this license constitutes acceptance to the extent required by law.
+
+6. Disclaimer
+To the maximum extent permitted by law, Loom-foo is provided AS IS, without warranties, including merchantability, fitness, non-infringement, reliability or accuracy. The Licensor is not liable for damages arising from its use to the extent permitted by law. Mandatory consumer rights and liability that cannot lawfully be excluded remain unaffected. An unenforceable provision is ineffective only to the extent necessary; the remaining terms apply where legally possible. The English text controls subject to mandatory law.
