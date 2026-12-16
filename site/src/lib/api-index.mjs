@@ -231,7 +231,7 @@ export function buildEntry({
     // dist guard (950 MB) was breached at 20k+ skills (1047 MB,
     // 2026-12-16): per-skill .md copies are no longer published.
     // md points at the pinned raw original; sha256 still verifies it.
-    md: `${(repoUrl ?? BRAND.repoUrl).replace(/^https:\/\/github\.com\//, 'https://raw.githubusercontent.com/')}/${commit ?? 'main'}/${enc}/${file}`,
+    md: `${(repoUrl ?? BRAND.repoUrl).replace(/^https:\/\/github\.com\//, 'https://raw.githubusercontent.com/')}/${/^[0-9a-f]{40}$/.test(commit ?? '') ? commit : 'main'}/${enc}/${file}`,
     sha256,
     bytes,
     ...(desc.truncated ? { descriptionTruncated: true } : {}),
