@@ -25,6 +25,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, basename, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
 import yaml from 'js-yaml';
 import { createResolver, extractTags, extractCategory, UNCATEGORIZED } from '../src/lib/categorize.mjs';
 import { humanLabel } from '../src/lib/human-categories.mjs';
@@ -89,7 +90,7 @@ export function withCategory(text, category) {
         Object.keys(after).length === beforeKeys.size &&
         Object.keys(after).every((k) => beforeKeys.has(k)) &&
         Object.keys(before).filter((k) => k !== 'category')
-          .every((k) => JSON.stringify(after[k]) === JSON.stringify(before[k]));
+          .every((k) => isDeepStrictEqual(after[k], before[k]));
       if (intact) return spliced;
       const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
       return `---\n${rewritten}---\n${text.slice(end + 4)}`;
@@ -104,7 +105,7 @@ export function withCategory(text, category) {
     const intact = !after.parseError && after.data.category === category &&
       Object.keys(after.data).length === beforeKeys.size &&
       Object.keys(before).every((k) =>
-        JSON.stringify(after.data[k]) === JSON.stringify(before[k]));
+        isDeepStrictEqual(after.data[k], before[k]));
     if (intact) return appended;
     const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
     return `---\n${rewritten}---\n${text.slice(end + 4)}`;
