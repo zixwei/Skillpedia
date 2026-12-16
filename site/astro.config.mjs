@@ -2,8 +2,11 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://zixwei.github.io',
-  base: '/Skillpedia',
+  // GitHub Pages serves under /Skillpedia; AWS Amplify serves the
+  // same build at the domain root. amplify.yml sets SITE_BASE=/ and
+  // SITE_URL to the Amplify origin (card #pmwz33).
+  site: process.env.SITE_URL || 'https://zixwei.github.io',
+  base: process.env.SITE_BASE || '/Skillpedia',
   integrations: [
     starlight({
       title: 'Skillpedia',

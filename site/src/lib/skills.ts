@@ -3,7 +3,14 @@
 // fall back to the directory slug, tags are accepted in several shapes.
 
 export const REPO_URL = 'https://github.com/zixwei/Skillpedia';
-export const SITE_BASE = '/Skillpedia';
+// Deployment base: GitHub Pages serves under /Skillpedia, AWS Amplify
+// serves the same build at the domain root (SITE_BASE=/, see
+// amplify.yml). Empty string means root, so `${SITE_BASE}/skills/...`
+// stays correct in both.
+export const SITE_BASE = (process.env.SITE_BASE ?? '/Skillpedia').replace(
+  /\/$/,
+  '',
+);
 
 export interface NormalizedSkill {
   slug: string;
@@ -11,6 +18,8 @@ export interface NormalizedSkill {
   description: string;
   tags: string[];
   category: string | undefined;
+  /** Frontmatter `risk:` — author-declared only, never a review. */
+  declaredRisk: string | undefined;
   editUrl: string;
   url: string;
 }
@@ -90,6 +99,7 @@ export function normalizeSkill(
     description,
     tags: normalizeTags(data),
     category,
+    declaredRisk: asString(data.risk),
     editUrl: `${REPO_URL}/edit/main/${slug}/SKILL.md`,
     url: `${SITE_BASE}/skills/${slug}/`,
   };

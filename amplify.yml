@@ -1,0 +1,22 @@
+# AWS Amplify Hosting build spec (card #pmwz33): the Skillpedia new
+# front end is the Amplify hackathon artifact (deadline 2027-01-15).
+# Same Astro build as GitHub Pages, served at the domain root:
+# SITE_BASE=/ makes every link base-relative to root instead of
+# /Skillpedia/. Set SITE_URL in the Amplify console to the app origin
+# (https://<branch>.<app-id>.amplifyapp.com) for canonical URLs.
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - cd site && npm ci
+    build:
+      commands:
+        - cd site && SITE_BASE=/ npm run build
+  artifacts:
+    baseDirectory: site/dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - site/node_modules/**/*
