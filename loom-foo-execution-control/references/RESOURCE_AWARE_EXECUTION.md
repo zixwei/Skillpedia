@@ -1,0 +1,19 @@
+# Resource-aware execution
+
+Use before substantial repeated/parallel operations on a potentially constrained resource or when actual resource pressure changes the feasible route. Examples: external APIs, connector quotas, token/context budgets, compute, storage, time and cost. No mandatory per-call ledger, new runtime, global router or automatic scheduling.
+
+## Before consuming a scarce resource
+
+1. Identify the actual outcome, necessary fresh observations, existing source-bound evidence, and known or unknown limits. Distinguish a tool invocation from underlying provider requests, shared project/user/endpoint quotas from the agent's own consumption, and read from write limits. Do not infer global headroom from a successful request or blame a local caller from a shared-quota error.
+2. Reduce demand first: reuse valid snapshots by identity/revision, fidelity and scope; deduplicate identical requests and extract multiple needed properties from one response where possible. Use provider-supported batch/field filters and incremental queries where meaningful; do not assume batching reduces provider quota cost. Keep freshness, permissions, consistency, dependency coverage and required verification gates. A plaintext cache cannot establish rich hyperlink/format fidelity; stale evidence cannot prove current authority or state.
+3. Choose conservative initial concurrency and pace when limits, hidden fan-out or other consumers are unknown. Prefer sequential calls initially for a constrained endpoint; use a small bounded batch only when justified by observed capacity or real native controls. Set an explicit local budget or stopping condition if material, using known capacity and reserve rather than inventing universal thresholds. Use host-native rate limiting, cancellation and metering where actually available; never claim behavioral instructions enforce them.
+
+## Pressure and recovery
+
+- Distinguish throttling/quota (e.g. 429 or explicit quota reason), transient service faults, permissions, cost/credit exhaustion, and local limits. On rate-limit/quota error stop dispatching new calls in the affected quota domain; do not assume in-flight calls were canceled. Preserve results and reconcile uncertain effects, especially writes, using exact IDs or supported idempotency guarantees before retry. Avoid switching identities or endpoints to evade controls.
+- Respect Retry-After or provider reset guidance when available. If timing and retry capabilities exist, use bounded truncated exponential backoff with jitter, one minimal recovery probe and reduced load after success. If waiting, metering, cancellation or retry scheduling is unavailable, do not simulate them or promise later execution. Checkpoint and resume only in an actual subsequent execution opportunity; if quota remains unavailable, stop the affected branch. Do not repeat the whole batch or retry endlessly.
+- Continue independently safe work from authorized existing evidence or an independently available resource, without circumventing the provider restriction or lowering fidelity. Reassess if evidence becomes stale; obtain the smallest necessary live preflight before external mutations. Keep completed versus pending stages, actual errors, unknown attribution and recovery conditions explicit. Avoid changing accepted scope, sharing, permissions or spending authority.
+
+## Finish / resume
+
+Record only material limits, actual observations, completed IDs/effects, outstanding gates, and the smallest legitimate resumption action. Never invent telemetry, reset times, total API request counts, cost savings, or host enforcement. Preserve existing checkpoints and exact acceptance. Ordinary successful low-volume tasks use the fast path without added reporting or mandatory resource planning. This reference guides judgment; infrastructure-level rate control belongs to the actual harness, connector and provider.
