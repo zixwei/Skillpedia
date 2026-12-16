@@ -6,11 +6,13 @@ on:
     paths:
       - 'site/**'
       - '*/SKILL.md'
+      - '.github/workflows/deploy.yml'
   pull_request:
     branches: [main]
     paths:
       - 'site/**'
       - '*/SKILL.md'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 
 permissions:
