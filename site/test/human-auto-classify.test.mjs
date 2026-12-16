@@ -104,6 +104,9 @@ test('auto-classify writes category into frontmatter, re-runnable', () => {
     assert.deepEqual(data.tags, ['video'], variant);
     assert.equal(parseFrontmatter(withCategory(fixed, 'design-media')).data.name, 'x');
   }
+  const recursive = withCategory('---\nname: x\nself: &a\n  me: *a\ntags: [video]\n---\n\nBody\n', 'design-media');
+  assert.equal(parseFrontmatter(recursive).data.category, 'design-media');
+  assert.equal(parseFrontmatter(recursive).data.name, 'x');
   const bare = withCategory('No frontmatter body\n', 'uncategorized');
   assert.equal(parseFrontmatter(bare).data.category, 'uncategorized');
 });
