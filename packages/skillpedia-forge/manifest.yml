@@ -1,0 +1,152 @@
+# Skillpedia Scout — Codegeist Forge app.
+# One set of actions, two surfaces: a Rovo agent for people in
+# Jira/Confluence, and rovo:mcp tools for customer-built agents.
+# Before first deploy, register the app so Forge fills in app.id:
+#   forge register   (or create the app with `forge create`)
+modules:
+  rovo:agent:
+    - key: skillpedia-scout
+      name: Skillpedia Scout
+      description: >
+        Finds the right agent skill for a task from Skillpedia
+        (18k+ skills), labels each candidate's risk, and returns an
+        installable package only when the risk gate allows it.
+      prompt: >
+        You are Skillpedia Scout. When a user describes a task, or
+        asks which skill/agent capability to use, call search-skills
+        with their task. When they name a Jira issue, call
+        search-skills-for-issue with its key. Present candidates with
+        their risk verdict (ok / warn / strong-warning / block) and
+        the evidence behind it. Never recommend a blocked skill.
+        For a strong-warning (money/trade) skill, ask the three
+        confirmation questions in order — allow money skills at all,
+        spending cap, confirm this exact execution — and only then
+        call get-skill-package with confirmations set to 3. Never ask
+        the user to paste raw passwords, API keys, or tokens; tell
+        them to use a secure channel. When you hand over a package,
+        include its slug, install path, and sha256 so the user can
+        verify what they install.
+      conversationStarters:
+        - Find me a skill to build a landing page
+        - Which skill should I use for this Jira issue?
+        - Find a safe skill for analysing a CSV report
+      actions:
+        - search-skills
+        - get-skill-package
+        - search-skills-for-issue
+  rovo:mcp:
+    - key: skillpedia-mcp
+      name: Skillpedia MCP
+      tools:
+        - search-skills
+        - get-skill-package
+        - search-skills-for-issue
+  action:
+    - key: search-skills
+      name: Search Skillpedia skills
+      function: searchSkills
+      actionVerb: GET
+      description: >
+        Search Skillpedia's 18k+ agent skills for a task. Returns
+        ranked candidates, each with a risk verdict from a full-text
+        scan of its SKILL.md (ok / warn / strong-warning / block),
+        evidence snippets, and an installable package manifest
+        (slug, source URL, sha256, install path) for candidates the
+        risk gate allows. Blocked skills never get a package;
+        strong-warning (money/trade) skills only after three
+        confirmations.
+      inputs:
+        task:
+          title: Task
+          type: string
+          required: true
+          description: The task to find a skill for, in the user's words.
+        limit:
+          title: Limit
+          type: integer
+          required: false
+          description: Max candidates to return (1-10, default 5).
+        confirmations:
+          title: Confirmations
+          type: integer
+          required: false
+          description: >
+            How many of the three money/trade confirmations the user
+            has explicitly given (0-3). Only set to 3 after the user
+            answered all three confirmation questions.
+    - key: get-skill-package
+      name: Get installable skill package
+      function: getSkillPackage
+      actionVerb: GET
+      description: >
+        Fetch one Skillpedia skill by slug as an installable package:
+        manifest (source URL, sha256, bytes, install path) plus the
+        SKILL.md body. Refuses blocked skills outright, and
+        strong-warning (money/trade) skills until confirmations is 3.
+      inputs:
+        slug:
+          title: Skill slug
+          type: string
+          required: true
+          description: The Skillpedia slug, e.g. brand-landingpage.
+        confirmations:
+          title: Confirmations
+          type: integer
+          required: false
+          description: >
+            How many of the three money/trade confirmations the user
+            has explicitly given (0-3).
+    - key: search-skills-for-issue
+      name: Search skills for a Jira issue
+      function: searchSkillsForIssue
+      actionVerb: GET
+      description: >
+        Read a Jira issue (summary, description, labels) as the
+        invoking user and search Skillpedia for skills that fit that
+        work, with the same risk gate and installable packages as
+        search-skills.
+      inputs:
+        issueKey:
+          title: Jira issue key
+          type: string
+          required: true
+          description: The Jira issue key, for example PROJ-123.
+        limit:
+          title: Limit
+          type: integer
+          required: false
+          description: Max candidates to return (1-10, default 5).
+        confirmations:
+          title: Confirmations
+          type: integer
+          required: false
+          description: >
+            How many of the three money/trade confirmations the user
+            has explicitly given (0-3).
+  function:
+    - key: searchSkills
+      handler: index.searchSkills
+    - key: getSkillPackage
+      handler: index.getSkillPackage
+    - key: searchSkillsForIssue
+      handler: index.searchSkillsForIssue
+permissions:
+  scopes:
+    - read:jira-work
+  external:
+    fetch:
+      backend:
+        - 'https://zixwei.github.io'
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 512
+    architecture: arm64
+  rovo:
+    tag: scout
+    description: >
+      Search Skillpedia's 18k+ agent skills with a risk gate and
+      installable, sha256-verified packages.
+    keywords: [skillpedia, skills, search, risk, mcp, agent]
+  # Filled in by `forge register` / `forge create` for your site.
+  id: '<your-app-id>'

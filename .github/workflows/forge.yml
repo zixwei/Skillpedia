@@ -1,0 +1,42 @@
+name: skillpedia-forge tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'packages/skillpedia-forge/**'
+      - '.github/workflows/forge.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'packages/skillpedia-forge/**'
+      - '.github/workflows/forge.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [22, 24]
+    steps:
+      # Sparse checkout: the 18k skill directories are not needed here.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            packages/skillpedia-forge
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Test
+        working-directory: packages/skillpedia-forge
+        run: npm test
+      - name: Manifest sanity
+        working-directory: packages/skillpedia-forge
+        run: |
+          grep -q 'rovo:agent:' manifest.yml
+          grep -q 'rovo:mcp:' manifest.yml
+          grep -q 'search-skills-for-issue' manifest.yml
