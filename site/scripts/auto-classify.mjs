@@ -34,13 +34,14 @@ const SITE_DIR = fileURLToPath(new URL('..', import.meta.url));
 const REPO_ROOT = resolve(SITE_DIR, '..');
 
 export function parseFrontmatter(text) {
+  text = text.replace(/^\uFEFF/, '');
   const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
   if (!m) return { data: {}, body: text, hasFrontmatter: false };
   let data;
   try { data = yaml.load(m[1]); } catch (err) {
     return { data: {}, body: text.slice(m[0].length), hasFrontmatter: true, parseError: String(err?.message ?? err) };
   }
-  if (!data || typeof data !== 'object' || Array.isArray(data)) {
+  if (!data || typeof data !== 'object' || Array.isArray(data) || Object.getPrototypeOf(data) !== Object.prototype) {
     return { data: {}, body: text.slice(m[0].length), hasFrontmatter: true, parseError: 'frontmatter is not a mapping' };
   }
   return { data, body: text.slice(m[0].length), hasFrontmatter: true };
@@ -51,6 +52,7 @@ export function parseFrontmatter(text) {
  *  and block-scalar forms all span until the next top-level key, so
  *  no orphan continuation lines survive (wuse F2, PR #81). */
 export function withCategory(text, category) {
+  text = text.replace(/^\uFEFF/, '');
   const line = `category: ${category}`;
   if (/^---\r?\n/.test(text)) {
     const end = text.indexOf('\n---', 3);
@@ -89,6 +91,14 @@ export function withCategory(text, category) {
         Object.keys(before).filter((k) => k !== 'category')
           .every((k) => JSON.stringify(after[k]) === JSON.stringify(before[k]));
       if (intact) return spliced;
+      const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
+      return `---\n${rewritten}---\n${text.slice(end + 4)}`;
+    }
+    // Append path: if parsed data already has a category the line
+    // search missed (quoted/spaced/explicit key, whole flow map),
+    // appending would duplicate the key. Rewrite instead (F2-R4).
+    const before = parseFrontmatter(text).data;
+    if ('category' in before) {
       const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
       return `---\n${rewritten}---\n${text.slice(end + 4)}`;
     }
