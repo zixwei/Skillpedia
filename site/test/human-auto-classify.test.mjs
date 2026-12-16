@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import yaml from 'js-yaml';
 import { HUMAN_SHELVES, humanLabel, shelfCounts } from '../src/lib/human-categories.mjs';
-import { withCategory, parseFrontmatter } from '../scripts/auto-classify.mjs';
+import { withCategory, parseFrontmatter, classifySkillDir } from '../scripts/auto-classify.mjs';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { createResolver } from '../src/lib/categorize.mjs';
 
 test('every machine category maps to exactly one human shelf', () => {
@@ -69,6 +72,14 @@ test('auto-classify writes category into frontmatter, re-runnable', () => {
     assert.equal(data.name, 'x', variant);
     assert.ok(data.tags || data['-foo'], variant);
   }
+  const tricky = withCategory('---\nname: x\ncategory: {note: "}", primary: security}\ntags: [video]\n---\n\nBody\n', 'design-media');
+  assert.deepEqual(Object.keys(parseFrontmatter(tricky).data).sort(), ['category', 'name', 'tags']);
+  const dupDir = mkdtempSync(join(tmpdir(), 'sp-dup-'));
+  writeFileSync(join(dupDir, 'SKILL.md'), '---\nname: x\nname: y\ntags: [video]\n---\n\nBody\n');
+  const yml2 = yaml.load(readFileSync(new URL('../categories.yml', import.meta.url), 'utf8'));
+  const r = classifySkillDir(dupDir, createResolver(yml2.categories, yml2.overrides));
+  assert.equal(r.status, 'skip');
+  assert.match(readFileSync(join(dupDir, 'SKILL.md'), 'utf8'), /name: y/);
   const bare = withCategory('No frontmatter body\n', 'uncategorized');
   assert.equal(parseFrontmatter(bare).data.category, 'uncategorized');
 });
