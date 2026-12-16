@@ -180,6 +180,9 @@ function makeFixture() {
 function runBuildApi(fx, env = {}) {
   const childEnv = { ...process.env, ...env };
   if (!('GITHUB_SHA' in env)) delete childEnv.GITHUB_SHA;
+  // Deterministic site origin unless a test sets it explicitly.
+  if (!('SITE_URL' in env)) delete childEnv.SITE_URL;
+  if (!('SITE_BASE' in env)) delete childEnv.SITE_BASE;
   return spawnSync(process.execPath, [BUILD_API, '--repo-root', fx.repo, '--site-dir', fx.site, '--dist', fx.dist], {
     env: childEnv,
     encoding: 'utf8',
@@ -260,6 +263,29 @@ test('build-api fails on a bad risk review', () => {
     const r = runBuildApi(fx);
     assert.equal(r.status, 1);
     assert.match(r.stderr, /risk-reviews\.yml/);
+  } finally {
+    rmSync(fx.root, { recursive: true, force: true });
+  }
+});
+
+test('build-api root-base (Amplify) URLs use SITE_URL, not GitHub Pages', () => {
+  const fx = makeFixture();
+  try {
+    const r = runBuildApi(fx, {
+      SITE_URL: 'https://main.example.amplifyapp.com',
+      SITE_BASE: '/',
+    });
+    assert.equal(r.status, 0, r.stderr);
+    const doc = JSON.parse(readFileSync(join(fx.dist, 'api', 'index.json'), 'utf8'));
+    assert.equal(doc.site, 'https://main.example.amplifyapp.com/');
+    for (const skill of doc.skills) {
+      assert.ok(skill.url.startsWith('https://main.example.amplifyapp.com/skills/'), skill.url);
+      assert.ok(skill.md.startsWith('https://main.example.amplifyapp.com/api/skills/'), skill.md);
+    }
+    const llms = readFileSync(join(fx.dist, 'llms.txt'), 'utf8');
+    assert.ok(llms.includes('https://main.example.amplifyapp.com/api/index.json'));
+    assert.ok(!llms.includes('zixwei.github.io'), 'llms.txt leaked GitHub Pages origin');
+    assert.ok(!JSON.stringify(doc).includes('zixwei.github.io'), 'index.json leaked GitHub Pages origin');
   } finally {
     rmSync(fx.root, { recursive: true, force: true });
   }
