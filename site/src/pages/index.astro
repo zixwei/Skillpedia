@@ -113,7 +113,7 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
             <dt>Read the entry spec</dt>
             <dd><a href={`${base}llms.txt`}>{siteUrl}llms.txt</a> (no key)</dd>
             <dt>Static API</dt>
-            <dd><a href={`${base}api/index.json`}>{siteUrl}api/index.json</a>, then fetch <code>{siteUrl}api/skills/&lt;slug&gt;.md</code> (replace &lt;slug&gt;, URL-encoded)</dd>
+            <dd><a href={`${base}api/index.json`}>{siteUrl}api/index.json</a>, then fetch the entry's <code>md</code> URL (pinned raw original, sha256-verified)</dd>
             <dt>MCP (local)</dt>
             <dd><code>npx -y {BRAND.mcpPackage}</code> — search_skills / get_skill / list_categories</dd>
             <dt>{BRAND.hub} Hub</dt>
