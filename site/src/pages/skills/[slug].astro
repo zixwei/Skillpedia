@@ -9,6 +9,7 @@ import { marked } from 'marked';
 import { CATEGORIES_YML_PATH, RISK_REVIEWS_YML_PATH, skillMdPath } from '../../lib/site-paths.mjs';
 import { resolveRisk } from '../../lib/risk.mjs';
 import { BRAND } from '../../lib/brand.mjs';
+import { resolveSiteUrl } from '../../lib/site-url.mjs';
 import { sanitizeHtml } from '../../lib/sanitize-html.mjs';
 import { buildStarCreateUrl } from '../../lib/star.mjs';
 
@@ -59,7 +60,9 @@ const starCreateUrl = buildStarCreateUrl(entry.id, norm.description);
 // a default, not a safety conclusion. Declared risk is author-only.
 const reviews = yaml.load(readFileSync(RISK_REVIEWS_YML_PATH, 'utf8'))?.reviews;
 const risk = resolveRisk(reviews, norm.slug, norm.declaredRisk);
-const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const siteUrl = resolveSiteUrl(process.env);
+const encodedSlug = encodeURIComponent(norm.slug);
+const quotedSlug = JSON.stringify(norm.slug);
 ---
 
 <StarlightPage
@@ -94,7 +97,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <div class="sp-cols">
       <div>
         <p>
-          <a href={categoryUrl(category)}>Category: {category}</a>
+          <a href={categoryUrl(category)}>Category: {category}{category === 'uncategorized' ? ' (not yet classified)' : ''}</a>
           {
             norm.tags.length > 0 && (
               <span>
@@ -114,7 +117,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           >
             &#9733; Star<span class="star-count" hidden></span>
           </a>
-          <span class="sp-note"> Stars are a recognition and sort signal only — not a safety signal.</span>
+          <span class="sp-note"> Stars are a recognition signal only — not a safety signal, and not used to sort lists.</span>
         </p>
         <div set:html={bodyHtml} />
       </div>
@@ -129,12 +132,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <dd><a href={categoryUrl(category)}>{category}</a></dd>
           {norm.tags.length > 0 && (<><dt>Tags</dt><dd>{norm.tags.join(', ')}</dd></>)}
           <dt>Fetch the skill text</dt>
-          <dd><pre>curl {base}api/skills/{norm.slug}.md</pre></dd>
+          <dd><pre>curl {siteUrl}api/skills/{encodedSlug}.md</pre></dd>
           <dt>MCP (local)</dt>
-          <dd><pre>npx -y skillpedia-mcp
-get_skill "{norm.slug}"</pre></dd>
+          <dd><pre>npx -y {BRAND.mcpPackage}
+get_skill {quotedSlug}</pre></dd>
           <dt>{BRAND.hub} Hub</dt>
-          <dd><code>GET /skills/{norm.slug}</code> for connected agents</dd>
+          <dd><code>GET {BRAND.hubOrigin}/skills/{encodedSlug}</code> for connected agents</dd>
           <dt>Source</dt>
           <dd><a href={norm.editUrl}>SKILL.md on GitHub</a></dd>
         </dl>

@@ -2,7 +2,9 @@
 // skills is inconsistent, so everything here is defensive: missing fields
 // fall back to the directory slug, tags are accepted in several shapes.
 
-export const REPO_URL = 'https://github.com/zixwei/Skillpedia';
+import { BRAND } from './brand.mjs';
+
+export const REPO_URL = BRAND.repoUrl;
 // Deployment base: GitHub Pages serves under /Skillpedia, AWS Amplify
 // serves the same build at the domain root (SITE_BASE=/, see
 // amplify.yml). Empty string means root, so `${SITE_BASE}/skills/...`

@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { BRAND } from './src/lib/brand.mjs';
 
 export default defineConfig({
   // GitHub Pages serves under /Skillpedia; AWS Amplify serves the
@@ -9,17 +10,17 @@ export default defineConfig({
   base: process.env.SITE_BASE || '/Skillpedia',
   integrations: [
     starlight({
-      title: 'Skillpedia',
-      description: 'The free skill library for agents.',
+      title: BRAND.name,
+      description: BRAND.tagline,
       logo: {
         src: './src/assets/logo.svg',
-        alt: 'Skillpedia',
+        alt: BRAND.name,
       },
       social: [
         {
           icon: 'github',
           label: 'GitHub',
-          href: 'https://github.com/zixwei/Skillpedia',
+          href: BRAND.repoUrl,
         },
       ],
       // The sidebar must stay short: it never lists all 16k skills.
@@ -31,7 +32,7 @@ export default defineConfig({
         { label: 'Contributing', link: '/contributing/' },
       ],
       editLink: {
-        baseUrl: 'https://github.com/zixwei/Skillpedia/edit/main/site/',
+        baseUrl: `${BRAND.repoUrl}/edit/main/site/`,
       },
       // Pagefind is built separately in 2 batches (see
       // scripts/build-pagefind-batches.mjs): a single in-build Pagefind

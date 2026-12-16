@@ -10,6 +10,7 @@
 // sides agree.
 import { createHash } from 'node:crypto';
 import { extractTags, extractCategory } from './categorize.mjs';
+import { BRAND } from './brand.mjs';
 
 export const API_SCHEMA = 'skillpedia-index/1';
 
@@ -269,9 +270,9 @@ export function categoryCounts(skills) {
 export function buildLlmsTxt({ count, commit, generatedAt, siteUrl, repoUrl, categories }) {
   const c = isCommitHash(commit) ? commit : 'unknown';
   const rawBase = repoUrl.replace(/^https:\/\/github\.com\//, 'https://raw.githubusercontent.com/');
-  return `# Skillpedia
+  return `# ${BRAND.name}
 
-> Skillpedia is a free, open skill library for agents: ${count.toLocaleString('en-US')} skills, each a SKILL.md with step-by-step instructions. This file tells agents how to search and read them without scraping the website.
+> ${BRAND.name} is a free-to-read skill library for agents: ${count.toLocaleString('en-US')} skills, each a SKILL.md with step-by-step instructions. This file tells agents how to search and read them without scraping the website.
 
 Build: commit ${c}, generated ${generatedAt}. Source: ${repoUrl}
 
@@ -290,7 +291,7 @@ Build: commit ${c}, generated ${generatedAt}. Source: ${repoUrl}
 
 ## MCP server
 
-- skillpedia-mcp (packages/skillpedia-mcp in the repo): a local stdio MCP server with search_skills(query, category?), get_skill(slug) and list_categories(). It downloads ${siteUrl}api/index.json, searches it locally and verifies each skill's sha256.
+- ${BRAND.mcpPackage} (packages/${BRAND.mcpPackage} in the repo): a local stdio MCP server with search_skills(query, category?), get_skill(slug) and list_categories(). It downloads ${siteUrl}api/index.json, searches it locally and verifies each skill's sha256.
 
 ## Categories
 

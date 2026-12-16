@@ -37,7 +37,13 @@
 .sp-search input { flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: 12px 14px; border: 2px solid var(--sp-ink); border-radius: 4px; }
 .sp-search button { font: inherit; font-size: 1.1rem; font-weight: 700; cursor: pointer; padding: 12px 22px; border: 2px solid var(--sp-ink); border-radius: 4px; background: var(--sp-ink); color: #fff; }
 .sp-cols { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 36px; align-items: start; }
-.sp-rail { border: 1px solid var(--sp-line); background: #fbfcfd; padding: 16px 18px; position: sticky; top: 16px; font-size: 1rem; }
+/* Rail keeps its own light infobox colors in both themes: explicit
+   foreground with the near-white background, so Starlight dark mode
+   cannot render light inherited text on it. */
+.sp-rail { border: 1px solid var(--sp-line); background: #fbfcfd; color: #14181d; padding: 16px 18px; position: sticky; top: 16px; font-size: 1rem; }
+.sp-rail a { color: #0645ad; }
+.sp-rail .sp-note { color: #5a6470; }
+.sp-rail pre { color: #14181d; }
 .sp-rail h2 { font-size: 1.15rem; margin: 0 0 10px; border-bottom: 1px solid var(--sp-line); padding-bottom: 6px; }
 .sp-rail dl { margin: 0; }
 .sp-rail dt { font-weight: 700; margin-top: 10px; }

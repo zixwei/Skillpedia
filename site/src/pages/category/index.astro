@@ -25,6 +25,7 @@ for (const entry of skills) {
   counts.set(cat, (counts.get(cat) ?? 0) + 1);
 }
 const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+const uncategorizedCount = counts.get('uncategorized') ?? 0;
 ---
 
 <html lang="en">
@@ -42,11 +43,14 @@ const sorted = [...counts.entries()].sort((a, b) => b[1] - a[1]);
       <p class="sp-agent-strip">
         For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
-        <code>npx -y skillpedia-mcp</code>
+        <code>npx -y {BRAND.mcpPackage}</code>
       </p>
       <h1>Categories</h1>
-      <p>{skills.length.toLocaleString()} skills across {sorted.length} task domains.
-        Three-level taxonomy (domain, direction, topic); no "uncategorized" bucket.</p>
+      <p>{skills.length.toLocaleString()} skills across {sorted.length} groups.
+        Categories follow a three-level taxonomy (domain, direction,
+        topic); {uncategorizedCount.toLocaleString()} skills do not match
+        it yet and stay in the explicit "uncategorized" group below until
+        classified.</p>
       <ul class="sp-cats">
         {sorted.map(([name, n]) => (
           <li><a href={categoryUrl(name)}>{name}</a> <span class="n">({n.toLocaleString()})</span></li>

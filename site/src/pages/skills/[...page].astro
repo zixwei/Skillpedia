@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { normalizeSkill } from '../../lib/skills';
 import { resolveRisk, riskSealText } from '../../lib/risk.mjs';
+import { resolveSiteUrl } from '../../lib/site-url.mjs';
 import { BRAND } from '../../lib/brand.mjs';
 import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
@@ -25,6 +26,7 @@ export async function getStaticPaths({ paginate }) {
 
 const { page } = Astro.props as { page: Page<any> };
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const siteUrl = resolveSiteUrl(process.env);
 ---
 
 <html lang="en">
@@ -45,12 +47,12 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
       <p class="sp-agent-strip">
         For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
-        <code>npx -y skillpedia-mcp</code>
+        <code>npx -y {BRAND.mcpPackage}</code>
       </p>
       <h1>Browse skills</h1>
       <p>
         {page.total.toLocaleString()} skills · page {page.currentPage} of {page.lastPage}.
-        Stars sort only — not a safety signal.
+        Listed by title. Stars are a recognition signal only — not a safety signal.
       </p>
       <div class="sp-cols">
         <section>
@@ -73,11 +75,11 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
           <h2>Agent quick view</h2>
           <dl>
             <dt>Fetch one skill</dt>
-            <dd><code>GET /api/skills/&lt;slug&gt;.md</code></dd>
+            <dd><code>GET {siteUrl}api/skills/&lt;slug&gt;.md</code> (replace &lt;slug&gt;, URL-encoded)</dd>
             <dt>Search without scraping</dt>
-            <dd><a href={`${base}api/index.json`}>/api/index.json</a> or <code>npx -y skillpedia-mcp</code></dd>
+            <dd><a href={`${base}api/index.json`}>/api/index.json</a> or <code>npx -y {BRAND.mcpPackage}</code></dd>
             <dt>{BRAND.hub} Hub</dt>
-            <dd><code>GET /skills/search?q=</code>, Hub MCP search_skills / get_skill</dd>
+            <dd><code>GET {BRAND.hubOrigin}/skills/search?q=</code>, Hub MCP search_skills / get_skill</dd>
             <dt>Risk</dt>
             <dd>Check the seal on each row. Unreviewed is a default, not a safety conclusion.</dd>
           </dl>

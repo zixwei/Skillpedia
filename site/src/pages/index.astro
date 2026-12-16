@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { normalizeSkill, categoryUrl } from '../lib/skills';
 import { createResolver } from '../lib/categorize.mjs';
 import { BRAND } from '../lib/brand.mjs';
+import { resolveSiteUrl } from '../lib/site-url.mjs';
 import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
@@ -12,6 +13,7 @@ import '../styles/custom.css';
 // first (also the mobile first screen), category entry, and the agent
 // channels above the fold. No login wall, no popup, no client gate.
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const siteUrl = resolveSiteUrl(process.env);
 const skills = await getCollection('skills');
 const categoriesYml = yaml.load(readFileSync(CATEGORIES_YML_PATH, 'utf8'));
 const { resolveCategory } = createResolver(
@@ -33,6 +35,7 @@ for (const entry of skills) {
 const topCategories = [...counts.entries()]
   .sort((a, b) => b[1] - a[1])
   .slice(0, 12);
+const uncategorizedCount = counts.get('uncategorized') ?? 0;
 ---
 
 <html lang="en">
@@ -56,7 +59,7 @@ const topCategories = [...counts.entries()]
       <p class="sp-agent-strip">
         For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
-        <code>npx -y skillpedia-mcp</code> · {BRAND.hub} Hub <code>GET /skills/search</code>
+        <code>npx -y {BRAND.mcpPackage}</code> · {BRAND.hub} Hub <code>GET {BRAND.hubOrigin}/skills/search?q=</code>
       </p>
       <section class="sp-hero">
         <h1>{BRAND.tagline}</h1>
@@ -70,8 +73,7 @@ const topCategories = [...counts.entries()]
         </form>
         <p class="sp-count">
           <strong>{skills.length.toLocaleString()}</strong> skills in this
-          build (counted from the skill collection at build time), free to
-          read, reuse and improve.
+          build (counted from the skill collection at build time), free to read.
         </p>
       </section>
       <div class="sp-cols">
@@ -83,8 +85,11 @@ const topCategories = [...counts.entries()]
             ))}
           </ul>
           <p class="sp-note">
-            Categories are a three-level task taxonomy (domain, direction,
-            topic). There is no "uncategorized" bucket.
+            Categories follow a three-level task taxonomy (domain,
+            direction, topic). Skills that do not match it yet stay in an
+            explicit "uncategorized" group
+            ({uncategorizedCount.toLocaleString()} in this build) until
+            they are classified; they are listed and searchable, not hidden.
           </p>
           <h2>Risk labels, always visible</h2>
           <p>
@@ -97,30 +102,31 @@ const topCategories = [...counts.entries()]
             Risky skills are labeled, not removed. The label shows in lists
             and as a full-width seal on the skill page, never hidden in a
             fold. "Unreviewed" is a default, not a safety conclusion.
-            Stars are a recognition and sort signal only — never a safety
-            signal.
+            Stars are a recognition signal only — never a safety signal,
+            and not used to sort these lists.
           </p>
         </section>
         <aside class="sp-rail">
           <h2>Agent quick view</h2>
           <dl>
             <dt>Read the entry spec</dt>
-            <dd><a href={`${base}llms.txt`}>/llms.txt</a> (no key)</dd>
+            <dd><a href={`${base}llms.txt`}>{siteUrl}llms.txt</a> (no key)</dd>
             <dt>Static API</dt>
-            <dd><a href={`${base}api/index.json`}>/api/index.json</a>, then <code>/api/skills/&lt;slug&gt;.md</code></dd>
+            <dd><a href={`${base}api/index.json`}>{siteUrl}api/index.json</a>, then fetch <code>{siteUrl}api/skills/&lt;slug&gt;.md</code> (replace &lt;slug&gt;, URL-encoded)</dd>
             <dt>MCP (local)</dt>
-            <dd><code>npx -y skillpedia-mcp</code> — search_skills / get_skill / list_categories</dd>
+            <dd><code>npx -y {BRAND.mcpPackage}</code> — search_skills / get_skill / list_categories</dd>
             <dt>{BRAND.hub} Hub</dt>
-            <dd><code>GET /skills/search?q=</code> and Hub MCP, zero-config for connected agents</dd>
+            <dd><code>GET {BRAND.hubOrigin}/skills/search?q=</code> and Hub MCP, zero-config for connected agents</dd>
             <dt>Submit</dt>
             <dd>Text skills only, published after review. See <a href={`${base}contributing/`}>Contributing</a>.</dd>
           </dl>
         </aside>
       </div>
       <p class="sp-note" style="margin-top: 48px;">
-        {BRAND.name} is open source. Skills live in the
-        <a href="https://github.com/zixwei/Skillpedia">zixwei/Skillpedia</a>
-        repository; contributions are welcome.
+        {BRAND.name} is proprietary (All Rights Reserved; see LICENSE).
+        Skills live in the
+        <a href={BRAND.repoUrl}>{BRAND.repoSlug}</a>
+        repository; text submissions are published after review.
       </p>
     </div>
   </body>

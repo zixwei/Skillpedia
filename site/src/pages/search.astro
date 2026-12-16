@@ -12,6 +12,9 @@ import '../styles/custom.css';
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const categories = yaml.load(readFileSync(CATEGORIES_YML_PATH, 'utf8')).categories;
 const filterValues = Object.fromEntries(categories.map((c) => [c.name, c.name]));
+// Skills that match no taxonomy category yet are indexed as
+// "uncategorized"; keep them filterable instead of hiding the group.
+filterValues.uncategorized = 'uncategorized (not yet classified)';
 ---
 
 <html lang="en">
@@ -30,12 +33,13 @@ const filterValues = Object.fromEntries(categories.map((c) => [c.name, c.name]))
       <p class="sp-agent-strip">
         For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
-        <code>npx -y skillpedia-mcp</code> · {BRAND.hub} Hub <code>GET /skills/search</code>
+        <code>npx -y {BRAND.mcpPackage}</code> · {BRAND.hub} Hub <code>GET {BRAND.hubOrigin}/skills/search?q=</code>
       </p>
       <h1>Search skills</h1>
       <p class="sp-note">
         Open a result to see its full-width risk seal before use.
-        Stars sort only — not a safety signal.
+        Results are ranked by search relevance. Stars are a recognition
+        signal only — not a safety signal.
       </p>
       <div id="search"></div>
       <p><a href={base}>← Home</a></p>
