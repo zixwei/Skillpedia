@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import { BRAND } from '../lib/brand.mjs';
 import '../styles/custom.css';
+import logoImg from '../assets/logo.webp';
 
 // Search page (A skeleton, card #pmwz33). Pagefind is generated at
 // build time into <base>pagefind/; the UI loads at runtime so this
@@ -21,13 +22,14 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/webp" href={`${base}favicon.webp`} />
     <title>Search — {BRAND.name}</title>
     <link href={`${base}pagefind/pagefind-ui.css`} rel="stylesheet" />
   </head>
   <body class="sp-body">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}>{BRAND.name}</a>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="46" height="46" />{BRAND.name}</a>
         <nav><a href={`${base}skills/`}>Browse skills</a><a href={`${base}category/`}>Categories</a></nav>
       </header>
       <p class="sp-agent-strip">
