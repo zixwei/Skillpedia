@@ -46,6 +46,16 @@ test('auto-classify writes category into frontmatter, re-runnable', () => {
     assert.deepEqual(parseFrontmatter(fixed).data.tags, ['video']);
     assert.equal(parseFrontmatter(fixed).data.name, 'x');
   }
+  for (const [variant, key, val] of [
+    ['---\nname: x\ncategory:\n  - security\nfoo.bar: keep\n---\n\nBody\n', 'foo.bar', 'keep'],
+    ['---\nname: x\ncategory:\n  - security\n"quoted key": keep\n---\n\nBody\n', 'quoted key', 'keep'],
+    ['---\nname: x\ncategory:\n  - security\n分类备注: keep\n---\n\nBody\n', '分类备注', 'keep'],
+    ['---\nname: x\ncategory: {primary: security,\nsecondary: finance}\ntags: [video]\n---\n\nBody\n', 'tags', ['video']],
+  ]) {
+    const fixed = withCategory(variant, 'design-media');
+    assert.equal(parseFrontmatter(fixed).data.category, 'design-media');
+    assert.deepEqual(parseFrontmatter(fixed).data[key], val);
+  }
   const bare = withCategory('No frontmatter body\n', 'uncategorized');
   assert.equal(parseFrontmatter(bare).data.category, 'uncategorized');
 });
