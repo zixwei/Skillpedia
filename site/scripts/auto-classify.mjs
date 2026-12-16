@@ -98,11 +98,16 @@ export function withCategory(text, category) {
     // search missed (quoted/spaced/explicit key, whole flow map),
     // appending would duplicate the key. Rewrite instead (F2-R4).
     const before = parseFrontmatter(text).data;
-    if ('category' in before) {
-      const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
-      return `---\n${rewritten}---\n${text.slice(end + 4)}`;
-    }
-    return `${head}\n${line}${text.slice(end)}`;
+    const appended = `${head}\n${line}${text.slice(end)}`;
+    const after = parseFrontmatter(appended);
+    const beforeKeys = new Set([...Object.keys(before), 'category']);
+    const intact = !after.parseError && after.data.category === category &&
+      Object.keys(after.data).length === beforeKeys.size &&
+      Object.keys(before).every((k) =>
+        JSON.stringify(after.data[k]) === JSON.stringify(before[k]));
+    if (intact) return appended;
+    const rewritten = yaml.dump({ ...before, category }, { lineWidth: -1 });
+    return `---\n${rewritten}---\n${text.slice(end + 4)}`;
   }
   return `---\n${line}\n---\n\n${text}`;
 }
