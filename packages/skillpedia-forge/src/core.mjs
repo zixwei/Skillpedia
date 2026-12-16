@@ -6,15 +6,28 @@
 //
 // Risk policy (same as octopus-skill-router): money/trade skills are
 // not banned; they carry a strong warning and pass only after three
-// explicit confirmations. Delete-data / raw-credentials / insider
-// skills are blocked and never get a package. Execute-code /
-// publish-external are warned. Nothing risky is silently routed.
+// explicit confirmations on the Rovo (human chat) surface. The MCP
+// surface never releases a strong-warning package: a caller-supplied
+// confirmations integer there is forgeable by the calling agent.
+// Delete-data / raw-credentials / insider skills are blocked and
+// never get a package. Execute-code / publish-external are warned.
+// Human risk reviews in the index (skill.risk) win over the regex
+// scan: high is blocked outright, medium floors the verdict at warn,
+// low/unreviewed are surfaced as-is. Nothing risky is silently routed.
 import { createHash } from 'node:crypto';
 
-export const INDEX_URL =
-  'https://zixwei.github.io/Skillpedia/api/index.json';
+// Compact index only: the full api/index.json is ~13 MB, over the
+// 5 MB Rovo action data limit. api/index-compact.json carries tuple
+// rows (see decodeCompactIndex) and is asserted < MAX_INDEX_BYTES
+// before parsing, on every cold fetch (no warm-cache reliance).
+export const COMPACT_INDEX_URL =
+  'https://zixwei.github.io/Skillpedia/api/index-compact.json';
+export const INDEX_URL = COMPACT_INDEX_URL;
+export const COMPACT_SCHEMA = 'skillpedia-compact-index/1';
+export const MAX_INDEX_BYTES = 5_000_000;
 export const SKILL_MD_PREFIX =
   'https://zixwei.github.io/Skillpedia/api/skills/';
+export const PAGE_PREFIX = 'https://zixwei.github.io/Skillpedia/skills/';
 
 // task type -> keyword expansion (zh + en; descriptions are mostly en)
 const TASK_TYPES = [
@@ -115,8 +128,28 @@ function scan(bodyText, source) {
   return hits;
 }
 
+const HUMAN_RISKS = ['unreviewed', 'low', 'medium', 'high'];
+
+// Human review recorded in the index (site/risk-reviews.yml ->
+// skill.risk). Missing/invalid values are unreviewed, never "safe".
+// declaredRisk (contributor frontmatter) is a different field and
+// is never read here.
+export function humanRiskOf(skill) {
+  const raw = skill && typeof skill.risk === 'string'
+    ? skill.risk.trim().toLowerCase() : '';
+  return HUMAN_RISKS.includes(raw) ? raw : 'unreviewed';
+}
+
+export function humanRiskNote(humanRisk) {
+  return humanRisk === 'unreviewed'
+    ? 'no human has reviewed this skill; unreviewed is a default, ' +
+      'not a safety conclusion'
+    : `human review on file: ${humanRisk} risk`;
+}
+
 // body: SKILL.md text, or null when the fetch failed (verdict then
-// falls back to the index scan and says so, never a silent pass).
+// falls back to the index scan and says so, never a silent pass;
+// buildResult also refuses to recommend such a candidate).
 export function riskOf(skill, body) {
   const s = skill && typeof skill === 'object' ? skill : {};
   const tags = Array.isArray(s.tags)
@@ -129,17 +162,36 @@ export function riskOf(skill, body) {
     const labels = new Set(bodyHits.map((h) => h.label));
     hits = [...bodyHits, ...hits.filter((h) => !labels.has(h.label))];
     scanStatus = 'fulltext';
-  } else if (body === null) {
+  } else {
     scanStatus = 'fulltext-failed; index verdict used';
   }
+  // Human review wins over the regex scan.
+  const humanRisk = humanRiskOf(s);
+  if (humanRisk === 'high') {
+    hits.push({
+      label: 'human-review-high', action: 'block', source: 'human-review',
+      evidence: 'index risk: high (human review); never recommended ' +
+        'or packaged',
+    });
+  } else if (humanRisk === 'medium') {
+    hits.push({
+      label: 'human-review-medium', action: 'warn',
+      source: 'human-review',
+      evidence: 'index risk: medium (human review)',
+    });
+  }
   hits.sort((a, b) =>
+    (a.source !== 'human-review') - (b.source !== 'human-review') ||
     (a.source !== 'fulltext') - (b.source !== 'fulltext') ||
     a.label.localeCompare(b.label));
   const actions = new Set(hits.map((h) => h.action));
   const verdict = actions.has('block') ? 'block'
     : actions.has('strong-warning') ? 'strong-warning'
     : hits.length ? 'warn' : 'ok';
-  return { verdict, hits, scanStatus };
+  return {
+    verdict, hits, scanStatus,
+    humanRisk, humanRiskNote: humanRiskNote(humanRisk),
+  };
 }
 
 export function packageManifest(skill, body, verdict) {
@@ -148,6 +200,9 @@ export function packageManifest(skill, body, verdict) {
   }
   if (!skill || typeof skill !== 'object' || !validSlug(skill.slug)) {
     throw new Error('unsafe skill slug; refusing package');
+  }
+  if (humanRiskOf(skill) === 'high') {
+    throw new Error('human-reviewed high risk; refusing package');
   }
   if (typeof body !== 'string' || body.length === 0) {
     throw new Error('empty SKILL.md body; nothing to package');
@@ -158,10 +213,11 @@ export function packageManifest(skill, body, verdict) {
     slug: skill.slug,
     name: skill.name ?? null,
     source_url: skillMdUrl(skill),
-    page_url: skill.url ?? null,
+    page_url: pageUrl(skill),
     sha256: createHash('sha256').update(raw).digest('hex'),
     bytes: raw.length,
     risk_verdict: verdict,
+    human_risk: humanRiskOf(skill),
     install_path: `${skill.slug}/SKILL.md`,
     install: 'Copy this directory into your agent skills folder, ' +
       'or paste SKILL.md into the agent context. Verify sha256 ' +
@@ -169,12 +225,19 @@ export function packageManifest(skill, body, verdict) {
   };
 }
 
-// Only ever fetch SKILL.md bodies from the Skillpedia site itself,
-// whatever the index entry claims (egress allowlist is the same host).
+// URLs are rebuilt from the validated slug only. Index md/url are
+// never trusted: slug A must not package or link slug B's body/page,
+// on-site or off.
 export function skillMdUrl(skill) {
-  const md = skill && typeof skill.md === 'string' ? skill.md : '';
-  if (md.startsWith(SKILL_MD_PREFIX) && md.endsWith('.md')) return md;
-  return `${SKILL_MD_PREFIX}${encodeURIComponent(skill.slug)}.md`;
+  const slug = skill && typeof skill === 'object' ? skill.slug : skill;
+  if (!validSlug(slug)) throw new Error('unsafe skill slug; no SKILL.md URL');
+  return `${SKILL_MD_PREFIX}${encodeURIComponent(slug)}.md`;
+}
+
+export function pageUrl(skill) {
+  const slug = skill && typeof skill === 'object' ? skill.slug : skill;
+  if (!validSlug(slug)) throw new Error('unsafe skill slug; no page URL');
+  return `${PAGE_PREFIX}${encodeURIComponent(slug)}/`;
 }
 
 export function checkConfirmations(confirmations) {
@@ -183,6 +246,60 @@ export function checkConfirmations(confirmations) {
     throw new Error('confirmations must be a non-negative integer');
   }
   return confirmations;
+}
+
+// Confirmations are only honoured on the Rovo surface, where a
+// human answers in chat. On MCP the calling agent could forge the
+// integer, so it is ignored entirely (never releases a package).
+export function resolveConfirmations(payload, surface) {
+  if (surface !== 'rovo') return 0;
+  return checkConfirmations(payload?.confirmations);
+}
+
+// Compact index rows: [slug, nameOrEmpty, description<=160 chars,
+// categoryIndex, riskIndex, tagsJoined, declaredRisk]. nameOrEmpty
+// empty means name === slug. URLs/md/sha are not stored: URLs are
+// rebuilt from the slug, sha256 is computed over the fetched body.
+export function decodeCompactIndex(doc) {
+  if (!doc || typeof doc !== 'object' || doc.schema !== COMPACT_SCHEMA ||
+      !Array.isArray(doc.skills) || !Array.isArray(doc.categories) ||
+      !Array.isArray(doc.risks)) {
+    throw new Error(`unexpected compact index schema: ${doc?.schema}`);
+  }
+  const skills = doc.skills.map((row) => {
+    if (!Array.isArray(row) || row.length < 7 ||
+        typeof row[0] !== 'string') return null;
+    const [slug, name, description, catIdx, riskIdx, tags, declaredRisk] =
+      row;
+    return {
+      slug,
+      name: typeof name === 'string' && name ? name : slug,
+      description: typeof description === 'string' ? description : '',
+      category: doc.categories[catIdx] ?? '',
+      risk: HUMAN_RISKS.includes(doc.risks[riskIdx])
+        ? doc.risks[riskIdx] : 'unreviewed',
+      tags: typeof tags === 'string' && tags ? tags.split(' ') : [],
+      ...(typeof declaredRisk === 'string' && declaredRisk
+        ? { declaredRisk } : {}),
+    };
+  });
+  return {
+    count: Number.isInteger(doc.count) ? doc.count : skills.length,
+    generatedAt: doc.generatedAt ?? null,
+    commit: doc.commit ?? null,
+    skills,
+  };
+}
+
+// Size gate runs before JSON.parse so an oversized (e.g. full 13 MB)
+// index can never be parsed inside the action.
+export function parseCompactIndexText(text) {
+  const bytes = Buffer.byteLength(text, 'utf8');
+  if (bytes >= MAX_INDEX_BYTES) {
+    throw new Error(
+      `compact index too large: ${bytes} bytes >= ${MAX_INDEX_BYTES}`);
+  }
+  return { ...decodeCompactIndex(JSON.parse(text)), indexBytes: bytes };
 }
 
 export function clampLimit(limit) {
@@ -209,7 +326,8 @@ export function rankSkills(index, task, limit) {
     }
     seen.add(s.slug);
     const name = text(s.name).toLowerCase();
-    const hay = `${name} ${text(s.description)} ${text(s.category)}`
+    const tags = Array.isArray(s.tags) ? s.tags.join(' ') : '';
+    const hay = `${name} ${text(s.description)} ${text(s.category)} ${tags}`
       .toLowerCase();
     let score = 0;
     for (const k of keywords) {
@@ -229,38 +347,61 @@ export function rankSkills(index, task, limit) {
 }
 
 // bodies: Map slug -> SKILL.md text, or null when that fetch failed.
-export function buildResult(task, ranking, bodies, confirmations) {
-  const conf = checkConfirmations(confirmations);
+// options.allowConfirmations: true only on the Rovo surface. Default
+// false, so an MCP caller passing confirmations:3 gets no package.
+export function buildResult(task, ranking, bodies, confirmations, options) {
+  const allowConf = options?.allowConfirmations === true;
+  const conf = allowConf ? checkConfirmations(confirmations) : 0;
   const candidates = ranking.ranked.map(({ score, skill: s }) => {
     const body = bodies.get(s.slug) ?? null;
-    const { verdict, hits, scanStatus } = riskOf(s, body);
+    const { verdict, hits, scanStatus, humanRisk, humanRiskNote: note } =
+      riskOf(s, body);
+    const fulltext = scanStatus === 'fulltext' &&
+      typeof body === 'string' && body.length > 0;
     const c = {
       slug: s.slug,
       name: text(s.name),
       score,
       description: text(s.description).slice(0, 200),
-      url: s.url ?? null,
+      url: pageUrl(s),
+      page_url: pageUrl(s),
+      human_risk: humanRisk,
+      human_risk_note: note,
       declared_risk: s.declaredRisk ?? null,
       action: verdict,
       risk_verdict: verdict,
       risk_hits: hits,
       risk_scan: scanStatus,
+      // No full-text scan -> never the recommendation, never a package.
+      eligible_for_recommendation:
+        fulltext && (verdict === 'ok' || verdict === 'warn'),
     };
+    if (!fulltext) {
+      c.not_recommended_reason =
+        'SKILL.md full-text scan unavailable; index verdict only';
+    }
     if (verdict === 'strong-warning') {
       c.confirmations_required = 3;
       c.confirmation_questions = CONFIRM_QUESTIONS;
+      if (!allowConf) {
+        c.confirmation_note =
+          'MCP surface cannot release strong-warning packages; a ' +
+          'human must confirm in Rovo chat (three questions) first';
+      }
     }
     if (hits.some((h) => h.label === 'credentials')) {
       c.credentials_note = CREDENTIALS_NOTE;
     }
-    if (body && (verdict === 'ok' || verdict === 'warn' ||
-        (verdict === 'strong-warning' && conf >= 3))) {
+    if (fulltext && (verdict === 'ok' || verdict === 'warn' ||
+        (verdict === 'strong-warning' && allowConf && conf >= 3))) {
       c.package = packageManifest(s, body, verdict);
     }
     return c;
   });
-  const direct = candidates.filter(
-    (c) => c.action === 'ok' || c.action === 'warn');
+  const eligible = candidates.filter(
+    (c) => c.eligible_for_recommendation);
+  const recommended =
+    eligible.find((c) => c.action === 'ok') ?? eligible[0] ?? null;
   const pending = candidates.filter(
     (c) => c.action === 'strong-warning');
   return {
@@ -270,25 +411,33 @@ export function buildResult(task, ranking, bodies, confirmations) {
     index_count: ranking.indexCount,
     skipped_malformed_entries: ranking.skippedMalformed,
     candidates,
-    recommended: direct.length ? direct[0].slug : null,
+    recommended: recommended ? recommended.slug : null,
     pending_confirmation: pending.map((c) => c.slug),
     blocked_count: candidates.filter((c) => c.action === 'block').length,
   };
 }
 
 // One skill, gated: blocked never returns a body; strong-warning
-// only after three confirmations. Body is capped for the action
-// payload limit; sha256/bytes in the manifest cover the full body.
-export function gatedPackage(skill, body, confirmations) {
-  const conf = checkConfirmations(confirmations);
+// only after three confirmations AND only when the caller surface
+// may honour them (Rovo). MCP (default) never releases it. Body is
+// capped for the action payload limit; sha256/bytes in the manifest
+// cover the full body.
+export function gatedPackage(skill, body, confirmations, options) {
+  const allowConf = options?.allowConfirmations === true;
+  const conf = allowConf ? checkConfirmations(confirmations) : 0;
   if (!skill || typeof skill !== 'object' || !validSlug(skill.slug)) {
     return { error: 'unsafe or unknown skill slug; refusing package' };
   }
-  const { verdict, hits, scanStatus } = riskOf(skill, body);
+  const { verdict, hits, scanStatus, humanRisk, humanRiskNote: note } =
+    riskOf(skill, body);
   const base = {
     slug: skill.slug,
     name: text(skill.name),
-    url: skill.url ?? null,
+    url: pageUrl(skill),
+    page_url: pageUrl(skill),
+    human_risk: humanRisk,
+    human_risk_note: note,
+    declared_risk: skill.declaredRisk ?? null,
     risk_verdict: verdict,
     risk_hits: hits,
     risk_scan: scanStatus,
@@ -296,10 +445,13 @@ export function gatedPackage(skill, body, confirmations) {
   if (verdict === 'block') {
     return { ...base, error: 'blocked by the risk gate; not installable' };
   }
-  if (verdict === 'strong-warning' && conf < 3) {
+  if (verdict === 'strong-warning' && !(allowConf && conf >= 3)) {
     return {
       ...base,
-      error: `needs three confirmations before install (got ${conf})`,
+      error: allowConf
+        ? `needs three confirmations before install (got ${conf})`
+        : 'strong-warning packages are not released on the MCP ' +
+          'surface; a human must confirm in Rovo chat first',
       confirmations_required: 3,
       confirmation_questions: CONFIRM_QUESTIONS,
     };

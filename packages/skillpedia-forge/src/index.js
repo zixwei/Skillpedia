@@ -1,19 +1,24 @@
 // Skillpedia Scout — Forge wrapper. All logic lives in core.mjs;
 // this file only does I/O through @forge/api:
-//   - fetch the public Skillpedia index (cached per warm container)
+//   - fetch the compact Skillpedia index (<5 MB, size-asserted
+//     before parse on every cold fetch; warm cache is an
+//     optimisation, not the size argument)
 //   - fetch candidate SKILL.md bodies for the full-text risk scan
 //   - read one Jira issue as the invoking user
-// The same three actions back the Rovo agent and the rovo:mcp tools.
+// Two surfaces, separate handlers: Rovo agent actions (*Rovo) may
+// honour three human confirmations; rovo:mcp tools never do, because
+// a calling agent could forge a confirmations integer.
 import api, { route } from '@forge/api';
 import {
-  INDEX_URL,
+  COMPACT_INDEX_URL,
   adfToText,
   buildResult,
-  checkConfirmations,
   clampLimit,
   findSkill,
   gatedPackage,
+  parseCompactIndexText,
   rankSkills,
+  resolveConfirmations,
   skillMdUrl,
   validSlug,
 } from './core.mjs';
@@ -23,11 +28,13 @@ let indexPromise = null;
 function loadIndex() {
   if (!indexPromise) {
     indexPromise = (async () => {
-      const res = await api.fetch(INDEX_URL);
+      const res = await api.fetch(COMPACT_INDEX_URL);
       if (!res.ok) {
-        throw new Error(`Skillpedia index fetch failed: HTTP ${res.status}`);
+        throw new Error(
+          `Skillpedia compact index fetch failed: HTTP ${res.status}`);
       }
-      return res.json();
+      // parseCompactIndexText asserts byte length < 5 MB pre-parse.
+      return parseCompactIndexText(await res.text());
     })();
     // A failed cold fetch must not poison the warm cache forever.
     indexPromise.catch(() => { indexPromise = null; });
@@ -39,13 +46,17 @@ async function fetchBody(skill) {
   try {
     const res = await api.fetch(skillMdUrl(skill));
     if (!res.ok) return null;
-    return await res.text();
+    const body = await res.text();
+    return body.length > 0 ? body : null;
   } catch {
     return null;
   }
 }
 
-async function search(task, limit, confirmations) {
+async function search(task, limit, confirmations, surface) {
+  if (typeof task !== 'string' || !task.trim()) {
+    throw new Error('task must be a non-empty string');
+  }
   const index = await loadIndex();
   const ranking = rankSkills(index, task, clampLimit(limit));
   const bodies = new Map(
@@ -54,17 +65,14 @@ async function search(task, limit, confirmations) {
       await fetchBody(skill),
     ])),
   );
-  return buildResult(task, ranking, bodies, confirmations);
+  return buildResult(task, ranking, bodies, confirmations, {
+    allowConfirmations: surface === 'rovo',
+  });
 }
 
-export async function searchSkills(payload) {
-  const task = payload?.task ?? payload?.query ?? '';
-  return search(task, payload?.limit, payload?.confirmations);
-}
-
-export async function getSkillPackage(payload) {
+async function getPackage(payload, surface) {
   const slug = payload?.slug ?? '';
-  const confirmations = checkConfirmations(payload?.confirmations);
+  const confirmations = resolveConfirmations(payload, surface);
   if (!validSlug(slug)) {
     return { slug: String(slug), error: 'unsafe skill slug; refusing' };
   }
@@ -72,10 +80,12 @@ export async function getSkillPackage(payload) {
   const skill = findSkill(index, slug);
   if (!skill) return { slug, error: 'skill not found in Skillpedia index' };
   const body = await fetchBody(skill);
-  return gatedPackage(skill, body, confirmations);
+  return gatedPackage(skill, body, confirmations, {
+    allowConfirmations: surface === 'rovo',
+  });
 }
 
-export async function searchSkillsForIssue(payload) {
+async function searchForIssue(payload, surface) {
   const issueKey = String(
     payload?.issueKey ?? payload?.context?.jira?.issueKey ?? '');
   if (!/^[A-Z][A-Z0-9_]*-\d+$/.test(issueKey)) {
@@ -93,6 +103,33 @@ export async function searchSkillsForIssue(payload) {
   const labels = Array.isArray(issue?.fields?.labels)
     ? issue.fields.labels.join(' ') : '';
   const task = `${summary} ${labels} ${description}`.trim();
-  const result = await search(task, payload?.limit, payload?.confirmations);
+  const confirmations = resolveConfirmations(payload, surface);
+  const result = await search(task, payload?.limit, confirmations, surface);
   return { issueKey, issue_summary: summary, ...result };
+}
+
+// rovo:mcp tools: confirmations in the payload are ignored.
+export async function searchSkills(payload) {
+  const task = payload?.task ?? payload?.query ?? '';
+  return search(task, payload?.limit, 0, 'mcp');
+}
+export async function getSkillPackage(payload) {
+  return getPackage(payload, 'mcp');
+}
+export async function searchSkillsForIssue(payload) {
+  return searchForIssue(payload, 'mcp');
+}
+
+// Rovo agent actions: a human answers the three questions in chat,
+// then the agent may pass confirmations: 3.
+export async function searchSkillsRovo(payload) {
+  const task = payload?.task ?? payload?.query ?? '';
+  return search(
+    task, payload?.limit, resolveConfirmations(payload, 'rovo'), 'rovo');
+}
+export async function getSkillPackageRovo(payload) {
+  return getPackage(payload, 'rovo');
+}
+export async function searchSkillsForIssueRovo(payload) {
+  return searchForIssue(payload, 'rovo');
 }

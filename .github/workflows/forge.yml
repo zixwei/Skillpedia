@@ -5,11 +5,17 @@ on:
     branches: [main]
     paths:
       - 'packages/skillpedia-forge/**'
+      - 'site/src/lib/api-index.mjs'
+      - 'site/scripts/build-api.mjs'
+      - 'site/test/api-index.test.mjs'
       - '.github/workflows/forge.yml'
   pull_request:
     branches: [main]
     paths:
       - 'packages/skillpedia-forge/**'
+      - 'site/src/lib/api-index.mjs'
+      - 'site/scripts/build-api.mjs'
+      - 'site/test/api-index.test.mjs'
       - '.github/workflows/forge.yml'
   workflow_dispatch:
 
@@ -28,15 +34,32 @@ jobs:
         with:
           sparse-checkout: |
             packages/skillpedia-forge
+            site/src/lib
+            site/scripts/build-api.mjs
+            site/test/api-index.test.mjs
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
-      - name: Test
+          cache: npm
+          cache-dependency-path: packages/skillpedia-forge/package-lock.json
+      - name: Install dependencies
+        working-directory: packages/skillpedia-forge
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Unit tests (risk gate, compact index, MCP confirmations)
         working-directory: packages/skillpedia-forge
         run: npm test
-      - name: Manifest sanity
+      - name: Forge manifest structure validation (offline)
         working-directory: packages/skillpedia-forge
+        run: npm run validate
+      - name: src/index.js smoke (real @forge/api installed)
+        working-directory: packages/skillpedia-forge
+        run: npm run smoke
+      - name: Compact index builder tests (site api)
         run: |
-          grep -q 'rovo:agent:' manifest.yml
-          grep -q 'rovo:mcp:' manifest.yml
-          grep -q 'search-skills-for-issue' manifest.yml
+          ln -sfn "$PWD/packages/skillpedia-forge/node_modules" site/node_modules
+          node --test site/test/api-index.test.mjs
+      - name: Real deploy status
+        run: |
+          echo "UNKNOWN: real forge deploy/install, Rovo conversation," \
+            "MCP endpoint, judges' installation link, demo video." \
+            "Offline validation above is not a deploy smoke."

@@ -16,7 +16,13 @@ candidate through a risk gate, and returns an **installable package**
 | **Skillpedia Scout** agent | `rovo:agent` | People chatting in Rovo / Jira / Confluence |
 | **Skillpedia MCP** tools | `rovo:mcp` | Customer-built agents in Rovo Studio, via the Atlassian MCP server (`https://mcp.atlassian.com/forge/<appId>`) |
 
-Actions (shared by both):
+The surfaces use separate actions on purpose: the Rovo variants
+(`*-rovo`) may honour three human confirmations given in chat; the
+MCP tools have no `confirmations` input at all, because a calling
+agent could forge that integer. MCP never releases a
+strong-warning package.
+
+Actions:
 
 - `search-skills` — task in, ranked candidates out. Each candidate
   carries a risk verdict from a **full-text scan of its SKILL.md**
@@ -36,17 +42,22 @@ Actions (shared by both):
 |---|---|---|
 | `ok` | no risk signals | yes |
 | `warn` | executes code / publishes externally | yes, labelled |
-| `strong-warning` | spends money / trades | only after **three explicit confirmations** (allow money skills? spending cap? confirm this exact execution?) |
-| `block` | deletes data / handles raw credentials / insider or illegal | **never** |
+| `strong-warning` | spends money / trades | Rovo only, after **three explicit human confirmations**; never on MCP |
+| `block` | deletes data / handles raw credentials / insider or illegal, **or human-reviewed `risk: high`** | **never** |
 
 Money skills are not banned — AI spending is a trend — but they are
 never silently routed: they sit in `pending_confirmation` until a
-human answers all three questions. The body scan uses action phrases
-(`permanently delete`, `paste your api key`, `pay now`), a negation
-filter (`never delete …` does not count), and a destructive-scope
-requirement for delete-data (deleting scratch files is housekeeping,
-not a block). If a body fetch fails, the candidate keeps its index
-verdict and `risk_scan` says so — never a silent pass.
+human answers all three questions in Rovo chat. The human review in
+the index (`risk: high/medium/low/unreviewed`) wins over the regex
+scan: high is blocked, medium floors the verdict at `warn`, and
+low/unreviewed are returned as `human_risk` with a note (unreviewed
+means nobody reviewed it, not that it is safe). The body scan uses
+action phrases (`permanently delete`, `paste your api key`,
+`pay now`), a negation filter (`never delete …` does not count),
+and a destructive-scope requirement for delete-data (deleting
+scratch files is housekeeping, not a block). If a body fetch fails,
+the candidate keeps its index verdict, `risk_scan` says so, and it
+is never the recommendation and never gets a package.
 
 The gate and package format are the same ones proven in
 [octopus-skill-router](https://github.com/zixwei/octopus-skill-router)
@@ -88,19 +99,31 @@ MCP: after install, the same tools are exposed at
 ## Develop
 
 ```bash
-npm test   # pure-logic tests, no Forge runtime needed
+npm ci
+npm test          # pure-logic tests, no Forge runtime needed
+npm run validate  # offline manifest structure + safety invariants
+npm run smoke     # src/index.js loads with real @forge/api; guard paths
 ```
+
+Real `forge deploy` / install / Rovo conversation / MCP endpoint
+smoke needs an Atlassian site and is **UNKNOWN** until done; the
+offline checks above do not imply it.
 
 Layout: `src/core.mjs` is all logic (search, risk gate, packaging)
 with zero Forge imports; `src/index.js` is the thin `@forge/api`
-wrapper (index fetch cached per warm container, body fetch,
-Jira read). Egress is allowlisted to `https://zixwei.github.io`
-only, and SKILL.md URLs are rebuilt on that host whatever the index
-entry claims. The only Atlassian scope is `read:jira-work`.
+wrapper (compact-index fetch, body fetch, Jira read). Egress is
+allowlisted to `https://zixwei.github.io` only, and SKILL.md/page
+URLs are rebuilt from the validated slug whatever the index entry
+claims. The only Atlassian scope is `read:jira-work`.
 
-Known limits, honestly: the public index is ~13 MB, so a cold
-container pays one fetch+parse before the first answer (warm calls
-reuse the cache); search is keyword scoring, not embeddings; the
-risk gate is pattern-based evidence, not a safety certification —
-`declaredRisk` from the index is reported alongside, never trusted
-as the verdict.
+Index size: the full `api/index.json` is ~13 MB, over the 5 MB
+Rovo action data limit, so the app fetches
+`api/index-compact.json` (tuple rows, descriptions capped at 160
+chars; ~3.8 MB at 18,435 skills, measured 2026-12-16 ET) and
+asserts the byte length is under 5 MB before parsing, on every
+cold fetch. The site build fails if the compact index ever reaches
+5 MB. Search is keyword scoring, not embeddings; the risk gate is
+pattern-based evidence plus the human review, not a safety
+certification — `declaredRisk` is reported alongside, never
+trusted as the verdict. License: UNLICENSED, matching the root
+proprietary LICENSE.

@@ -18,7 +18,10 @@ import {
   splitTrailer,
   sha256Hex,
   buildEntry,
+  buildCompactIndexDocument,
   buildLlmsTxt,
+  COMPACT_SCHEMA,
+  COMPACT_MAX_BYTES,
   categoryCounts,
   TRAILER_MARKER,
   NOTICE_ZH,
@@ -218,6 +221,17 @@ test('build-api writes index.json, per-skill .md and llms.txt', () => {
     assert.equal(existsSync(join(fx.dist, 'api', 'skills', '_template.md')), false); // count standard: templates excluded
     const llms = readFileSync(join(fx.dist, 'llms.txt'), 'utf8');
     assert.ok(llms.includes('3 skills'));
+    // Compact index: tuple rows, human risk preserved, under 5 MB.
+    const compact = JSON.parse(
+      readFileSync(join(fx.dist, 'api', 'index-compact.json'), 'utf8'));
+    assert.equal(compact.schema, COMPACT_SCHEMA);
+    assert.equal(compact.count, 3);
+    assert.deepEqual(compact.risks, ['unreviewed', 'low', 'medium', 'high']);
+    const alphaRow = compact.skills.find((r) => r[0] === 'alpha');
+    assert.equal(compact.risks[alphaRow[4]], 'low');
+    assert.ok(
+      readFileSync(join(fx.dist, 'api', 'index-compact.json')).length <
+        COMPACT_MAX_BYTES);
   } finally {
     rmSync(fx.root, { recursive: true, force: true });
   }
@@ -263,4 +277,25 @@ test('build-api fails on a bad risk review', () => {
   } finally {
     rmSync(fx.root, { recursive: true, force: true });
   }
+});
+
+test('buildCompactIndexDocument: tuple rows under the 5 MB ceiling', () => {
+  const skills = Array.from({ length: 18435 }, (_, i) => ({
+    slug: `skill-${i}`,
+    name: `skill-${i}`,
+    description: 'x'.repeat(500),
+    category: 'development',
+    tags: ['a', 'b'],
+    risk: i === 0 ? 'high' : 'unreviewed',
+    declaredRisk: 'safe',
+  }));
+  const doc = buildCompactIndexDocument({
+    skills, commit: 'a'.repeat(40), generatedAt: '2026-12-16T00:00:00Z',
+  });
+  assert.equal(doc.schema, COMPACT_SCHEMA);
+  assert.equal(doc.skills[0][1], ''); // name === slug
+  assert.equal(Array.from(doc.skills[0][2]).length, 160);
+  assert.equal(doc.risks[doc.skills[0][4]], 'high');
+  const bytes = Buffer.byteLength(JSON.stringify(doc));
+  assert.ok(bytes < COMPACT_MAX_BYTES, `${bytes} bytes at live scale`);
 });
