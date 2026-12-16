@@ -9,7 +9,7 @@ import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import '../styles/custom.css';
-import logoImg from '../assets/logo.webp';
+import logoImg from '../assets/logo-globe.webp';
 
 // A Reference Desk home (card #pmwz33): one-line what-this-is, search
 // first (also the mobile first screen), category entry, and the agent
@@ -49,7 +49,7 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
   <body class="sp-body">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="46" height="46" />{BRAND.name}</a>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
         <nav>
           <a href={`${base}skills/`}>Browse skills</a>
           <a href={`${base}category/`}>Categories</a>

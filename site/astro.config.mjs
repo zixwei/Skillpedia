@@ -14,7 +14,7 @@ export default defineConfig({
       favicon: '/favicon.png',
       description: BRAND.tagline,
       logo: {
-        src: './src/assets/logo.webp',
+        src: './src/assets/logo-globe.webp',
         alt: BRAND.name,
       },
       social: [

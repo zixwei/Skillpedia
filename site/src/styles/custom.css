@@ -22,7 +22,10 @@
 .sp-body { font-family: "Times New Roman", Times, serif; margin: 0; background: var(--sp-paper); color: var(--sp-ink); line-height: 1.45; }
 .sp-main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
 .sp-topbar { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; padding: 18px 0 12px; border-bottom: 3px double var(--sp-ink); }
-.sp-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.7rem; font-weight: 700; color: var(--sp-ink); text-decoration: none; }
+.sp-brand { display: inline-flex; align-items: center; gap: 16px; color: var(--sp-ink); text-decoration: none; }
+.sp-brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.sp-brand-name { font-size: 2.6rem; font-weight: 700; color: #122a5e; }
+.sp-brand-tagline { font-size: 1.3rem; font-weight: 700; letter-spacing: 0.04em; color: #7c4d0a; }
 .sp-topbar nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .sp-topbar a, .sp-main a { color: var(--sp-link); }
 .sp-agent-strip { background: var(--sp-agent-bg); border-bottom: 1px solid var(--sp-line); padding: 8px 0; font-size: 0.98rem; }
@@ -73,6 +76,9 @@
 .sp-risk-banner p { margin: 4px 0 0; }
 .sp-note { color: var(--sp-muted); font-size: 0.98rem; }
 .sp-pager { margin: 22px 0; font-size: 1.1rem; }
+.sp-brand img { height: 104px; width: auto; display: block; }
+/* Starlight header logo: globe crop, larger than the 2rem default. */
+.site-title img { height: 3.2rem; width: auto; }
 @media (max-width: 820px) {
   .sp-cols { grid-template-columns: minmax(0, 1fr); }
   .sp-rail { position: static; order: 2; }
@@ -80,8 +86,10 @@
   .sp-search { flex-direction: column; }
   .sp-search button { width: 100%; }
   .sp-topbar nav { margin-left: 0; }
+  .sp-brand img { height: 76px; }
+  .sp-brand-name { font-size: 2rem; }
+  .sp-brand-tagline { font-size: 1.12rem; }
 }
 
-.sp-brand img { height: 46px; width: auto; display: block; }
 .sp-shelf-blurb { color: var(--sp-muted); }
 :root:not([data-theme="dark"]) { --sl-color-bg: #f9f2e2; --sl-color-bg-nav: #f9f2e2; --sl-color-bg-sidebar: #f9f2e2; }

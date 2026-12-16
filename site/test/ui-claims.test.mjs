@@ -73,6 +73,9 @@ test('approved logo and logo-cream paper, no placeholder mark', () => {
   const css = read('src/styles/custom.css');
   assert.match(css, /--sp-paper: #f9f2e2/);
   assert.doesNotMatch(css, /sp-brand::before/);
-  assert.match(allPages, /assets\/logo\.webp/);
-  assert.match(read('astro.config.mjs'), /logo\.webp/);
+  assert.match(allPages, /assets\/logo-globe\.webp/);
+  assert.match(read('astro.config.mjs'), /logo-globe\.webp/);
+  assert.match(css, /\.sp-brand img \{ height: 104px/);
+  assert.match(css, /\.sp-brand-tagline \{[^}]*font-size: 1\.3rem/);
+  assert.match(allPages, /sp-brand-tagline/);
 });
