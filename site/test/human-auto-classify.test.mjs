@@ -80,6 +80,19 @@ test('auto-classify writes category into frontmatter, re-runnable', () => {
   const r = classifySkillDir(dupDir, createResolver(yml2.categories, yml2.overrides));
   assert.equal(r.status, 'skip');
   assert.match(readFileSync(join(dupDir, 'SKILL.md'), 'utf8'), /name: y/);
+  for (const variant of [
+    '---\nname: x\n"category": security\ntags: [video]\n---\n\nBody\n',
+    '---\nname: x\ncategory : security\ntags: [video]\n---\n\nBody\n',
+    '---\n{name: x, category: security, tags: [video]}\n---\n\nBody\n',
+    '\uFEFF---\nname: x\ntags: [video]\n---\n\nBody\n',
+  ]) {
+    const fixed = withCategory(variant, 'design-media');
+    const data = parseFrontmatter(fixed).data;
+    assert.equal(data.category, 'design-media', variant);
+    assert.equal(data.name, 'x', variant);
+    assert.deepEqual(data.tags, ['video'], variant);
+  }
+  assert.ok(parseFrontmatter('---\n2026-01-01\n---\nBody\n').parseError);
   const bare = withCategory('No frontmatter body\n', 'uncategorized');
   assert.equal(parseFrontmatter(bare).data.category, 'uncategorized');
 });
