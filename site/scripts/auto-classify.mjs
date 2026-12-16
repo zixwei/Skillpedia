@@ -54,8 +54,21 @@ export function withCategory(text, category) {
     const lines = head.split('\n');
     const start = lines.findIndex((l) => /^category:/.test(l));
     if (start >= 0) {
+      // Span ends at the next top-level key of any shape (dotted,
+      // quoted, unicode, spaced) once flow-collection depth is back
+      // to zero, so col-0 flow continuations are not fake keys and
+      // no valid field is swallowed (wuse F2-R, PR #81).
       let stop = start + 1;
-      while (stop < lines.length && !/^[A-Za-z0-9_-]+:/.test(lines[stop])) stop++;
+      let depth = 0;
+      const flowDelta = (l) => (l.match(/[[{]/g) ?? []).length - (l.match(/[\]}]/g) ?? []).length;
+      depth += flowDelta(lines[start].replace(/^category:/, ''));
+      while (stop < lines.length) {
+        const l = lines[stop];
+        const isTopKey = depth <= 0 && /^[^ \t#-]/.test(l) && /:(\s|$)/.test(l);
+        if (isTopKey) break;
+        depth += flowDelta(l);
+        stop++;
+      }
       lines.splice(start, stop - start, line);
       return lines.join('\n') + text.slice(end);
     }
