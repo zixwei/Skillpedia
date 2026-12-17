@@ -170,15 +170,66 @@ test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => 
 // matching a later rule), so these guards parse rule blocks and
 // declarations and return violation strings; [] means the claim holds.
 // The mutation-fixture test at the bottom pins every bypass class.
-const stripCssComments = (css) => css.replace(/\/\*[\s\S]*?\*\//g, ' ');
+// Length-preserving so rule offsets stay comparable to the segment
+// marker offset in the original text.
+const stripCssComments = (css) => css.replace(/\/\*[\s\S]*?\*\//g,
+  (m) => m.replace(/[^\n]/g, ' '));
 
 // Browsers honor CSS escapes in selectors, property names and values
 // (trans\\ition, .sp-c\\61ts, or\\61nge), so decode before matching.
 function decodeCssEscapes(s) {
   return s
-    .replace(/\\([0-9a-fA-F]{1,6})[ \t\n\r\f]?/g,
-      (_, h) => String.fromCodePoint(parseInt(h, 16) || 0xfffd))
+    .replace(/\\([0-9a-fA-F]{1,6})[ \t\n\r\f]?/g, (_, h) => {
+      const cp = parseInt(h, 16);
+      // Escape overflow / NUL: replacement char, never a throw (C7 minor).
+      return String.fromCodePoint(cp === 0 || cp > 0x10ffff ? 0xfffd : cp);
+    })
     .replace(/\\([\s\S])/g, '$1');
+}
+
+// C7: parse anomalies fail closed. An unterminated comment consumes
+// the rest of the sheet in a browser (the whole segment drops), an
+// unterminated string/brace drops rules, @import/@property pull in
+// unmodeled rules, and a backslash escape anywhere outside a string
+// is a non-canonical spelling of a selector/property/value (incl.
+// escaped custom-property names like --sp-\63 ard) that this guard
+// refuses rather than trying to out-decode the browser.
+function cssParseViolations(css) {
+  const violations = [];
+  let quote = null; let depth = 0;
+  for (let i = 0; i < css.length; i++) {
+    const ch = css[i]; const next = css[i + 1] ?? '';
+    if (quote) {
+      if (ch === '\\') i++;
+      else if (ch === quote) quote = null;
+      else if (ch === '\n') { violations.push('unterminated string in CSS'); quote = null; }
+      continue;
+    }
+    if (ch === '/' && next === '*') {
+      const end = css.indexOf('*/', i + 2);
+      if (end === -1) { violations.push('unterminated comment in CSS'); break; }
+      // A second /* before the close means the first comment was
+      // meant to run on (CSS comments do not nest): the text
+      // between is swallowed in a browser, so fail closed.
+      if (css.slice(i + 2, end).includes('/*')) {
+        violations.push('nested/unterminated comment start in CSS');
+      }
+      i = end + 1; continue;
+    }
+    if (ch === '"' || ch === "'") { quote = ch; continue; }
+    if (ch === '\\') violations.push('CSS escape (backslash) not allowed in custom.css');
+    if (ch === '\0') violations.push('NUL byte in CSS');
+    if (ch === '{') depth++;
+    if (ch === '}') { depth--; if (depth < 0) { violations.push('unbalanced closing brace in CSS'); depth = 0; } }
+  }
+  if (quote) violations.push('unterminated string in CSS');
+  if (depth !== 0) violations.push('unbalanced braces in CSS');
+  const bare = stripCssComments(css).replace(/"[^"]*"|'[^']*'/g, ' ');
+  if (/@(import|property|font-face|namespace)\b/i.test(decodeCssEscapes(bare))) {
+    violations.push('@import/@property/@font-face/@namespace not allowed in custom.css');
+  }
+  if (bare.includes('<!--')) violations.push('CDO token in CSS');
+  return [...new Set(violations)];
 }
 
 // Split on a separator that is not inside (), [] or a string.
@@ -213,13 +264,14 @@ function valueTokens(s) {
 // rules; style rules carry declarations. context lists enclosing
 // at-rule preludes so e.g. reduced-motion rules are told apart from
 // the base rules they override.
-function parseCssRules(css, context = []) {
+function parseCssRules(css, context = [], baseOffset = 0) {
   const rules = []; let i = 0;
   while (i < css.length) {
     const open = css.indexOf('{', i);
     const semi = css.indexOf(';', i);
     if (open === -1) break;
     if (semi !== -1 && semi < open) { i = semi + 1; continue; } // @import etc.
+    const offset = baseOffset + i;
     const prelude = decodeCssEscapes(css.slice(i, open).trim()).replace(/\s+/g, ' ');
     let depth = 1; let j = open + 1; let quote = null;
     while (j < css.length && depth > 0) {
@@ -231,10 +283,10 @@ function parseCssRules(css, context = []) {
       j++;
     }
     const body = css.slice(open + 1, j - 1);
-    if (/^@(media|supports|layer|keyframes|-webkit-keyframes|-moz-keyframes)\b/i.test(prelude)) {
-      rules.push({ prelude, body, context, children: parseCssRules(body, [...context, prelude]) });
+    if (/^@(media|supports|layer|container|keyframes|-webkit-keyframes|-moz-keyframes)\b/i.test(prelude)) {
+      rules.push({ prelude, body, context, offset, children: parseCssRules(body, [...context, prelude], baseOffset + open + 1) });
     } else {
-      rules.push({ prelude, body, context, children: null });
+      rules.push({ prelude, body, context, offset, children: null });
     }
     i = j;
   }
@@ -253,7 +305,12 @@ const selectorsOf = (rule) => splitTopLevel(rule.prelude, ',').map((s) => s.repl
 function declarationsOf(rule) {
   return splitTopLevel(rule.body, ';').map((d) => {
     const k = d.indexOf(':');
-    return k === -1 ? null : { prop: decodeCssEscapes(d.slice(0, k).trim()).toLowerCase(), value: decodeCssEscapes(d.slice(k + 1).trim()) };
+    return k === -1 ? null : {
+      prop: decodeCssEscapes(d.slice(0, k).trim()).toLowerCase(),
+      value: decodeCssEscapes(d.slice(k + 1).trim()),
+      rawProp: d.slice(0, k).trim(),
+      rawValue: d.slice(k + 1).trim(),
+    };
   }).filter(Boolean);
 }
 const normValue = (v) => v.toLowerCase().replace(/\s+/g, ' ').replace(/\s*!\s*important$/, '').trim();
@@ -305,7 +362,9 @@ function rgbToHueSat(r, g, b) { // channels 0..255; returns HSV hue deg + satura
 }
 const isOrangeRgb = (r, g, b) => {
   const { hue, sat, val } = rgbToHueSat(r, g, b);
-  return hue >= 12 && hue <= 48 && sat >= 0.30 && val >= 0.2;
+  // Band reaches 52 so the gold keyword (#ffd700, hue 51) is caught
+  // pre-segment too; shipped warm literals pass only via allowlist.
+  return hue >= 12 && hue <= 52 && sat >= 0.30 && val >= 0.2;
 };
 function hslToRgb(h, s, l) { // h deg, s/l 0..1
   const c = (1 - Math.abs(2 * l - 1)) * s; const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
@@ -320,15 +379,55 @@ const parseAngle = (t) => {
 };
 const parseChannel = (t) => t.endsWith('%') ? parseFloat(t) * 2.55 : parseFloat(t);
 
+// C5: XML entities inside an SVG data-URI decode before rendering
+// (fill='&#35;ff8c00' is #ff8c00), including base64-wrapped and
+// double-encoded forms, so decode entities/percent in a loop.
+const XML_NAMED_ENTITIES = {
+  num: '#', colon: ':', semi: ';', sol: '/', lpar: '(', rpar: ')',
+  quot: '"', apos: "'", amp: '&', lt: '<', gt: '>', equals: '=',
+  percnt: '%', plus: '+', comma: ',', period: '.', hyphen: '-',
+  lowbar: '_', dollar: '$', ast: '*', excl: '!', quest: '?', at: '@',
+  lsqb: '[', rsqb: ']', lcub: '{', rcub: '}', verbar: '|',
+  grave: '`', hat: '^', tilde: '~', bsol: '\\',
+};
+function decodeXmlEntities(s) {
+  return s
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => {
+      const cp = parseInt(h, 16);
+      return String.fromCodePoint(cp === 0 || cp > 0x10ffff ? 0xfffd : cp);
+    })
+    .replace(/&#(\d+);?/g, (_, d) => {
+      const cp = parseInt(d, 10);
+      return String.fromCodePoint(cp === 0 || cp > 0x10ffff ? 0xfffd : cp);
+    })
+    .replace(/&([a-z]+);/gi, (m, name) => XML_NAMED_ENTITIES[name.toLowerCase()] ?? m);
+}
+
 // Colors hidden in url()/data-URI payloads (an SVG fill='%23ff8c00'
 // renders orange): percent- and base64-decode the payload and scan it.
 function payloadColors(payload, depth) {
   let text = payload;
   const b64 = /^data:[^,]*;base64,([\s\S]*)$/i.exec(payload);
+  const charset = /^data:[^,]*;charset=([^;,]+)/i.exec(payload)?.[1]?.toLowerCase();
+  if (charset && !['utf-8', 'utf8', 'us-ascii'].includes(charset)) {
+    return [{ raw: 'url(data:charset-' + charset + ')', orange: true }];
+  }
   try {
-    text = b64 ? Buffer.from(b64[1], 'base64').toString('utf8')
+    text = b64 ? Buffer.from(b64[1].replace(/\s/g, ''), 'base64').toString('utf8')
       : decodeURIComponent(payload);
   } catch { return [{ raw: 'url(data:undecodable)', orange: true }]; }
+  for (let i = 0; i < 3; i++) {
+    const decoded = decodeXmlEntities(text);
+    let next = decoded;
+    try { next = decodeURIComponent(decoded); } catch { /* keep entity-decoded */ }
+    if (next === text) break;
+    text = next;
+  }
+  // C6 inside payloads: an SVG gradient red->yellow computes orange
+  // at the midpoint even though both stops scan clean.
+  if (/gradient|color-mix/i.test(text)) {
+    return [{ raw: 'url(data:gradient)', orange: true }, ...colorsInValue(text, depth + 1)];
+  }
   return colorsInValue(text, depth + 1);
 }
 function urlPayloadColors(value, depth) {
@@ -417,11 +516,22 @@ const SEGMENT_ALLOWLIST = new Set(['#f1e8d2', '#fffdf8', '#122a5e', '#7c4d0a', '
 const SEGMENT_MARKER = '/* Warm ivory card tray';
 
 function orangeViolations(css) {
-  const violations = [];
+  const violations = [...cssParseViolations(css)];
   const markerAt = css.indexOf(SEGMENT_MARKER);
   if (markerAt === -1) violations.push('warm-ivory segment marker missing');
   for (const rule of styleRules(css)) {
     for (const d of declarationsOf(rule)) {
+      // C6: computed orange. color-mix(red, yellow) and a
+      // red->yellow gradient are orange although every literal in
+      // them scans clean; url() loads unscanned external paint.
+      // None of these functions appear in the shipped sheet, so
+      // they are banned fail-closed everywhere, segment or not.
+      if (/gradient\s*\(|color-mix\s*\(|light-dark\s*\(|cross-fade\s*\(|image-set\s*\(/i.test(d.value)) {
+        violations.push(`computed-color function banned in ${rule.prelude} { ${d.prop}: ${d.value} }`);
+      }
+      if (/url\s*\(/i.test(d.value)) {
+        violations.push(`url() banned in custom.css in ${rule.prelude} { ${d.prop} }`);
+      }
       for (const c of colorsInValue(d.value)) {
         if (c.orange && !ORANGE_ALLOWLIST.has(c.raw)) {
           violations.push(`orange color ${c.raw} in ${rule.prelude} { ${d.prop} }`);
@@ -465,7 +575,7 @@ function transitionShorthandViolations(value, where, customProps, depth = 0) {
   const violations = [];
   if (depth > 4) return [`${where}: transition var() chain too deep`];
   for (const part of splitTopLevel(value, ',')) {
-    const tokens = valueTokens(part.toLowerCase());
+    const tokens = valueTokens(part.toLowerCase()).filter((t) => t !== '!important');
     const varTok = tokens.find((t) => t.startsWith('var('));
     if (varTok) {
       const name = /var\(\s*(--[a-z0-9-]+)/.exec(varTok)?.[1];
@@ -497,7 +607,7 @@ function transitionShorthandViolations(value, where, customProps, depth = 0) {
 }
 
 function motionViolations(css) {
-  const violations = [];
+  const violations = [...cssParseViolations(css), ...selectorEquivalenceViolations(css)];
   const rules = styleRules(css);
   const customProps = {};
   for (const rule of rules) {
@@ -578,9 +688,21 @@ function motionViolations(css) {
 // selector is rejected outright: their cascade order is not modeled.
 const SLOT_OF = {
   background: 'background', 'background-color': 'background',
+  'background-image': 'background-image',
   'box-shadow': 'box-shadow', transform: 'transform',
+  translate: 'translate', rotate: 'rotate', scale: 'scale',
+  opacity: 'opacity', visibility: 'visibility', filter: 'filter',
+  'clip-path': 'clip-path', animation: 'animation',
+  'animation-name': 'animation-name',
   'border-radius': 'border-radius',
   transition: 'transition', 'transition-property': 'transition-property',
+};
+// C4 slots whose shipped value is the initial value: unset passes,
+// any non-initial effective value fails.
+const INITIAL_SLOTS = {
+  'background-image': 'none', translate: 'none', rotate: 'none',
+  scale: 'none', opacity: '1', visibility: 'visible', filter: 'none',
+  'clip-path': 'none', animation: 'none', 'animation-name': 'none',
 };
 const ALL_SLOTS = [...new Set(Object.values(SLOT_OF))];
 function declSlots(d) {
@@ -654,7 +776,9 @@ function cascadeOverrideViolations(css, expected, rm, label) {
           violations.push(`${label}: @layer/@supports wraps guarded ${guarded} (${sel})`);
           continue;
         }
-        if (!exact && specificity(sel) < specificity(guarded)) continue;
+        // C2: low specificity only excuses a normal declaration;
+        // !important wins at any specificity, so it is never skipped.
+        const lowSpec = !exact && specificity(sel) < specificity(guarded);
         // Exact rules inside the modeled cascade are judged by
         // cascadeEffective; only conditional exact rules outside it
         // (media other than RM / shipped mobile) need flagging here.
@@ -664,6 +788,7 @@ function cascadeOverrideViolations(css, expected, rm, label) {
         if (exact && !conditional) continue;
         if (exact && rm && inReducedMotion(rule)) continue;
         for (const d of declarationsOf(rule)) {
+          if (lowSpec && !isImportant(d.value)) continue;
           for (const [slot, value] of declSlots(d)) {
             if (slots.has(slot) && value !== slots.get(slot)) {
               violations.push(`${label}: ${sel} overrides ${guarded} ${slot} to ${value}`);
@@ -685,21 +810,24 @@ const RM_TRANSFORM_SELECTORS = [
   '.sp-pager-btn:hover', '.sp-pager-btn:focus-visible',
 ];
 function reducedMotionViolations(css) {
-  const violations = [];
+  const violations = [...cssParseViolations(css), ...selectorEquivalenceViolations(css)];
   if (!styleRules(css).some(inReducedMotion)) {
-    return ['no @media (prefers-reduced-motion: reduce) rules'];
+    return [...violations, 'no @media (prefers-reduced-motion: reduce) rules'];
   }
   const expected = new Map();
   for (const s of RM_TRANSITION_SELECTORS) {
-    expected.set(s, new Map([['transition-property', 'none']]));
+    // C4: RM must not restore motion via translate/rotate/scale or
+    // hide via opacity/visibility/background-image either.
+    expected.set(s, new Map([['transition-property', 'none'], ...Object.entries(INITIAL_SLOTS)]));
   }
   for (const s of RM_TRANSFORM_SELECTORS) {
-    expected.set(s, new Map([['transform', 'none']]));
+    expected.set(s, new Map([['transform', 'none'], ...Object.entries(INITIAL_SLOTS)]));
   }
   const eff = cascadeEffective(css, true);
   for (const [sel, slots] of expected) {
     for (const [slot, want] of slots) {
       const got = eff.get(sel + '|' + slot)?.value;
+      if (got === undefined && slot in INITIAL_SLOTS) continue;
       if (got !== want) {
         violations.push(`reduced-motion: ${sel} effective ${slot} is ${got ?? 'unset'}, want ${want}`);
       }
@@ -717,30 +845,34 @@ const LIFT_SELECTORS = [
   '.sp-pager-btn:hover',
 ];
 function hoverViolations(css) {
-  const violations = [];
+  const violations = [...cssParseViolations(css), ...selectorEquivalenceViolations(css)];
   const expected = new Map();
   for (const s of LIFT_SELECTORS) {
     expected.set(s, new Map([
       ['background', 'var(--sp-card-selected)'],
       ['box-shadow', 'var(--sp-card-shadow)'],
       ['transform', 'translatey(-2px)'],
+      ...Object.entries(INITIAL_SLOTS),
     ]));
   }
   // Search button lifts without a background swap (navy fill stays).
   expected.set('.sp-search button:hover', new Map([
     ['box-shadow', 'var(--sp-card-shadow)'],
     ['transform', 'translatey(-2px)'],
+    ...Object.entries(INITIAL_SLOTS),
   ]));
   for (const s of ['.sp-cats', '.sp-rows']) {
     expected.set(s, new Map([
       ['background', 'var(--sp-tray)'],
       ['border-radius', '24px'],
+      ...Object.entries(INITIAL_SLOTS),
     ]));
   }
   const eff = cascadeEffective(css, false);
   for (const [sel, slots] of expected) {
     for (const [slot, want] of slots) {
       const got = eff.get(sel + '|' + slot)?.value;
+      if (got === undefined && slot in INITIAL_SLOTS) continue;
       if (got !== want) {
         violations.push(`hover lift: ${sel} effective ${slot} is ${got ?? 'unset'}, want ${want}`);
       }
@@ -749,6 +881,728 @@ function hoverViolations(css) {
   violations.push(...cascadeOverrideViolations(css, expected, false, 'hover lift'));
   return violations;
 }
+// --- selector-equivalence guard (C1-C4, custom-property pin) --------
+// Guards that match selector *text* miss equivalent selectors that
+// match the same DOM element (ul.sp-cats li:hover, .sp-cats > li,
+// [class~=sp-cats] li, *.sp-cats li, :is(.sp-cats li), generic li,
+// low-specificity !important, the same rule inside the mobile media
+// block). This guard instead asks, for every rule, whether the
+// selector *may match* a guarded element (tray, tray item, nav /
+// search / pager button, search input/form, rail, tray/rail link).
+// If it may, every declaration must be either an exact shipped
+// tuple (snapshot below: context, canonical selector, property,
+// value, importance, and pre-segment tuples only before the segment
+// marker, so re-appending a superseded rule at the end cannot win)
+// or a value in the allowed table for that element, state and every
+// context the rule applies in (a normal-context rule also applies
+// on mobile and under reduced motion, so e.g. a foreign-selector
+// transition: var(--sp-lift) or hover transform fails the RM column
+// even though the value looks right on desktop). Anything else --
+// unmodeled visual slots (background-image, translate/rotate/scale,
+// opacity, visibility, filter, ...), animation, layout props with
+// non-shipped values, @layer/@supports/@container wrapping -- fails
+// closed. Custom-property definitions are pinned the same way: only
+// the shipped :root tuples may define a custom property, so an
+// escaped or foreign-selector redefinition (--sp-\63 ard,
+// html { --sp-card-selected: ... }) cannot repaint the lift.
+const SHIPPED_TUPLES = new Set((`
+pre|mobile|.site-title img|height|2.4rem|0
+pre|mobile|.sp-brand img|height|24vw|0
+pre|mobile|.sp-brand img|height|56px|0
+pre|mobile|.sp-brand img|max-height|118px|0
+pre|mobile|.sp-cats li a|display|inline-block|0
+pre|mobile|.sp-cats li a|padding|10px 0 2px|0
+pre|mobile|.sp-cats li|padding|2px 0|0
+pre|mobile|.sp-nav-btn .sp-icon|height|1.3em|0
+pre|mobile|.sp-nav-btn .sp-icon|width|1.3em|0
+pre|mobile|.sp-nav-btn|box-sizing|border-box|0
+pre|mobile|.sp-nav-btn|font-size|1.05rem|0
+pre|mobile|.sp-nav-btn|justify-content|center|0
+pre|mobile|.sp-nav-btn|min-height|52px|0
+pre|mobile|.sp-nav-btn|padding|10px 6px|0
+pre|mobile|.sp-pager a|align-items|center|0
+pre|mobile|.sp-pager a|display|inline-flex|0
+pre|mobile|.sp-pager a|min-height|44px|0
+pre|mobile|.sp-pager a|padding|6px 10px|0
+pre|mobile|.sp-pager-btn|box-sizing|border-box|0
+pre|mobile|.sp-pager-btn|min-height|48px|0
+pre|mobile|.sp-rail|padding|14px|0
+pre|mobile|.sp-rows li > a|display|inline-block|0
+pre|mobile|.sp-rows li > a|font-size|1.08rem|0
+pre|mobile|.sp-rows li > a|padding|6px 0|0
+pre|mobile|.sp-rows li|padding|10px 0 10px 12px|0
+pre|mobile|.sp-search button|min-height|48px|0
+pre|mobile|.sp-search input|box-sizing|border-box|0
+pre|mobile|.sp-search input|font-size|16px|0
+pre|mobile|.sp-search input|min-height|48px|0
+pre|mobile|.sp-search input|width|100%|0
+pre|mobile|.sp-topbar nav a|align-items|center|0
+pre|mobile|.sp-topbar nav a|display|inline-flex|0
+pre|mobile|.sp-topbar nav a|min-height|44px|0
+pre|mobile|.sp-topbar nav a|padding|6px 8px|0
+pre|normal|#sp-download .sp-icon|vertical-align|0|0
+pre|normal|.site-title img|height|3.2rem|0
+pre|normal|.site-title img|width|auto|0
+pre|normal|.sl-markdown-content img|height|auto|0
+pre|normal|.sl-markdown-content img|max-width|100%|0
+pre|normal|.sp-brand img|display|block|0
+pre|normal|.sp-brand img|height|104px|0
+pre|normal|.sp-brand img|width|auto|0
+pre|normal|.sp-cats li|border-bottom|1px dotted var(--sp-line)|0
+pre|normal|.sp-cats li|break-inside|avoid|0
+pre|normal|.sp-cats li|padding|5px 0|0
+pre|normal|.sp-cats|columns|2|0
+pre|normal|.sp-cats|list-style|none|0
+pre|normal|.sp-cats|margin|0|0
+pre|normal|.sp-cats|padding|0|0
+pre|normal|.sp-icon|flex|none|0
+pre|normal|.sp-icon|height|1.15em|0
+pre|normal|.sp-icon|vertical-align|-0.2em|0
+pre|normal|.sp-icon|width|1.15em|0
+pre|normal|.sp-main a|color|var(--sp-link)|0
+pre|normal|.sp-nav-btn .sp-icon|color|#122a5e|0
+pre|normal|.sp-nav-btn:hover|background|var(--sp-agent-bg)|0
+pre|normal|.sp-nav-btn|align-items|center|0
+pre|normal|.sp-nav-btn|background|#fffaf0|0
+pre|normal|.sp-nav-btn|border-radius|8px|0
+pre|normal|.sp-nav-btn|border|2px solid var(--sp-ink)|0
+pre|normal|.sp-nav-btn|color|var(--sp-ink)|1
+pre|normal|.sp-nav-btn|display|inline-flex|0
+pre|normal|.sp-nav-btn|font-weight|700|0
+pre|normal|.sp-nav-btn|gap|8px|0
+pre|normal|.sp-nav-btn|padding|9px 14px|0
+pre|normal|.sp-nav-btn|text-decoration|none|0
+pre|normal|.sp-pager-btn|align-items|center|0
+pre|normal|.sp-pager-btn|background|#fffaf0|0
+pre|normal|.sp-pager-btn|border-radius|8px|0
+pre|normal|.sp-pager-btn|border|2px solid var(--sp-ink)|0
+pre|normal|.sp-pager-btn|display|inline-flex|0
+pre|normal|.sp-pager-btn|font-weight|700|0
+pre|normal|.sp-pager-btn|gap|6px|0
+pre|normal|.sp-pager-btn|padding|8px 14px|0
+pre|normal|.sp-pager-btn|text-decoration|none|0
+pre|normal|.sp-rail a|color|#0645ad|0
+pre|normal|.sp-rail|background|#fffaf0|0
+pre|normal|.sp-rail|border|1px solid var(--sp-line)|0
+pre|normal|.sp-rail|color|#14181d|0
+pre|normal|.sp-rail|font-size|1rem|0
+pre|normal|.sp-rail|padding|16px 18px|0
+pre|normal|.sp-rail|position|sticky|0
+pre|normal|.sp-rail|top|16px|0
+pre|normal|.sp-rows li > a|overflow-wrap|anywhere|0
+pre|normal|.sp-rows li.risk-high|border-left-color|var(--sp-high-bg)|0
+pre|normal|.sp-rows li.risk-low|border-left-color|var(--sp-low-bg)|0
+pre|normal|.sp-rows li.risk-medium|border-left-color|var(--sp-medium-bg)|0
+pre|normal|.sp-rows li|border-bottom|1px solid var(--sp-line)|0
+pre|normal|.sp-rows li|border-left|6px solid var(--sp-line)|0
+pre|normal|.sp-rows li|padding|12px 0 12px 14px|0
+pre|normal|.sp-rows|list-style|none|0
+pre|normal|.sp-rows|margin|0|0
+pre|normal|.sp-rows|padding|0|0
+pre|normal|.sp-search button .sp-icon|vertical-align|0|0
+pre|normal|.sp-search button|align-items|center|0
+pre|normal|.sp-search button|background|var(--sp-ink)|0
+pre|normal|.sp-search button|border-radius|4px|0
+pre|normal|.sp-search button|border|2px solid var(--sp-ink)|0
+pre|normal|.sp-search button|color|#fff|0
+pre|normal|.sp-search button|cursor|pointer|0
+pre|normal|.sp-search button|display|inline-flex|0
+pre|normal|.sp-search button|font-size|1.1rem|0
+pre|normal|.sp-search button|font-weight|700|0
+pre|normal|.sp-search button|font|inherit|0
+pre|normal|.sp-search button|gap|8px|0
+pre|normal|.sp-search button|justify-content|center|0
+pre|normal|.sp-search button|padding|12px 22px|0
+pre|normal|.sp-search input|border-radius|4px|0
+pre|normal|.sp-search input|border|2px solid var(--sp-ink)|0
+pre|normal|.sp-search input|flex|1|0
+pre|normal|.sp-search input|font-size|1.15rem|0
+pre|normal|.sp-search input|font|inherit|0
+pre|normal|.sp-search input|min-width|0|0
+pre|normal|.sp-search input|padding|12px 14px|0
+pre|normal|.sp-search|display|flex|0
+pre|normal|.sp-search|gap|8px|0
+pre|normal|.sp-search|max-width|720px|0
+pre|normal|.sp-shelf-link|align-items|center|0
+pre|normal|.sp-shelf-link|display|inline-flex|0
+pre|normal|.sp-shelf-link|font-weight|700|0
+pre|normal|.sp-shelf-link|gap|7px|0
+pre|normal|.sp-topbar a|color|var(--sp-link)|0
+pre|other|.sp-brand img|height|76px|0
+pre|other|.sp-cats|columns|1|0
+pre|other|.sp-rail|order|2|0
+pre|other|.sp-rail|position|static|0
+pre|other|.sp-search button|width|100%|0
+pre|other|.sp-search|flex-direction|column|0
+seg|mobile|.sp-cats li|padding|12px|0
+seg|mobile|.sp-cats|border-radius|20px|0
+seg|mobile|.sp-cats|padding|10px 12px|0
+seg|mobile|.sp-rows li|padding|12px|0
+seg|mobile|.sp-rows|border-radius|20px|0
+seg|mobile|.sp-rows|padding|10px 12px|0
+seg|normal|.sp-cats li:focus-within|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-cats li:focus-within|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-cats li:focus-within|transform|translatey(-2px)|0
+seg|normal|.sp-cats li:hover|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-cats li:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-cats li:hover|transform|translatey(-2px)|0
+seg|normal|.sp-cats li|background-color|transparent|0
+seg|normal|.sp-cats li|border-bottom|none|0
+seg|normal|.sp-cats li|border-radius|16px|0
+seg|normal|.sp-cats li|box-shadow|none|0
+seg|normal|.sp-cats li|margin|4px 0|0
+seg|normal|.sp-cats li|padding|12px 14px|0
+seg|normal|.sp-cats li|transform|translatey(0)|0
+seg|normal|.sp-cats li|transition|var(--sp-lift)|0
+seg|normal|.sp-cats|background|var(--sp-tray)|0
+seg|normal|.sp-cats|border-radius|24px|0
+seg|normal|.sp-cats|box-sizing|border-box|0
+seg|normal|.sp-cats|padding|14px 18px|0
+seg|normal|.sp-nav-btn:focus-visible|background|var(--sp-card-selected)|0
+seg|normal|.sp-nav-btn:focus-visible|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-nav-btn:focus-visible|outline-offset|2px|0
+seg|normal|.sp-nav-btn:focus-visible|outline|3px solid var(--sp-gold)|0
+seg|normal|.sp-nav-btn:focus-visible|transform|translatey(-2px)|0
+seg|normal|.sp-nav-btn:hover|background|var(--sp-card-selected)|0
+seg|normal|.sp-nav-btn:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-nav-btn:hover|transform|translatey(-2px)|0
+seg|normal|.sp-nav-btn|border-color|var(--sp-navy)|0
+seg|normal|.sp-nav-btn|border-radius|999px|0
+seg|normal|.sp-nav-btn|transition|var(--sp-lift)|0
+seg|normal|.sp-pager-btn:focus-visible|outline-offset|2px|0
+seg|normal|.sp-pager-btn:focus-visible|outline|3px solid var(--sp-gold)|0
+seg|normal|.sp-pager-btn:hover|background|var(--sp-card-selected)|0
+seg|normal|.sp-pager-btn:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-pager-btn:hover|transform|translatey(-2px)|0
+seg|normal|.sp-pager-btn|border-radius|999px|0
+seg|normal|.sp-pager-btn|transition|var(--sp-lift)|0
+seg|normal|.sp-rail|border-radius|24px|0
+seg|normal|.sp-rail|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:focus-within|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-rows li:focus-within|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:focus-within|transform|translatey(-2px)|0
+seg|normal|.sp-rows li:hover|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-rows li:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:hover|transform|translatey(-2px)|0
+seg|normal|.sp-rows li|background-color|transparent|0
+seg|normal|.sp-rows li|border-bottom|none|0
+seg|normal|.sp-rows li|border-radius|16px|0
+seg|normal|.sp-rows li|box-shadow|none|0
+seg|normal|.sp-rows li|margin|4px 0|0
+seg|normal|.sp-rows li|padding-left|14px|0
+seg|normal|.sp-rows li|padding|12px 14px|0
+seg|normal|.sp-rows li|transform|translatey(0)|0
+seg|normal|.sp-rows li|transition|var(--sp-lift)|0
+seg|normal|.sp-rows|background|var(--sp-tray)|0
+seg|normal|.sp-rows|border-radius|24px|0
+seg|normal|.sp-rows|box-sizing|border-box|0
+seg|normal|.sp-rows|padding|14px 18px|0
+seg|normal|.sp-search button:focus-visible|outline-offset|2px|0
+seg|normal|.sp-search button:focus-visible|outline|3px solid var(--sp-gold)|0
+seg|normal|.sp-search button:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-search button:hover|transform|translatey(-2px)|0
+seg|normal|.sp-search button|background|var(--sp-navy)|0
+seg|normal|.sp-search button|border-color|var(--sp-navy)|0
+seg|normal|.sp-search button|border-radius|999px|0
+seg|normal|.sp-search button|transition|var(--sp-lift)|0
+seg|normal|.sp-search input|background|var(--sp-card-selected)|0
+seg|normal|.sp-search input|border-color|var(--sp-navy)|0
+seg|normal|.sp-search input|border-radius|999px|0
+seg|rm|.sp-cats li:focus-within|transform|none|0
+seg|rm|.sp-cats li:hover|transform|none|0
+seg|rm|.sp-cats li|transition|none|0
+seg|rm|.sp-nav-btn:focus-visible|transform|none|0
+seg|rm|.sp-nav-btn:hover|transform|none|0
+seg|rm|.sp-nav-btn|transition|none|0
+seg|rm|.sp-pager-btn:focus-visible|transform|none|0
+seg|rm|.sp-pager-btn:hover|transform|none|0
+seg|rm|.sp-pager-btn|transition|none|0
+seg|rm|.sp-rows li:focus-within|transform|none|0
+seg|rm|.sp-rows li:hover|transform|none|0
+seg|rm|.sp-rows li|transition|none|0
+seg|rm|.sp-search button:focus-visible|transform|none|0
+seg|rm|.sp-search button:hover|transform|none|0
+seg|rm|.sp-search button|transition|none|0
+`).trim().split('\n').filter(Boolean));
+const CUSTOM_PROP_TUPLES = new Set((`
+normal|:root:not([data-theme="dark"])|--sl-color-bg-nav|#f9f2e2|0
+normal|:root:not([data-theme="dark"])|--sl-color-bg-sidebar|#f9f2e2|0
+normal|:root:not([data-theme="dark"])|--sl-color-bg|#f9f2e2|0
+normal|:root|--sl-color-accent-high|#0b57d0|0
+normal|:root|--sl-color-accent-low|#dbe7f7|0
+normal|:root|--sl-color-accent|#0645ad|0
+normal|:root|--sl-font|"times new roman", times, serif|0
+normal|:root|--sp-agent-bg|#f1e8d2|0
+normal|:root|--sp-card-selected|#fffdf8|0
+normal|:root|--sp-card-shadow|0 24px 48px rgba(60, 45, 25, 0.14)|0
+normal|:root|--sp-gold|#7c4d0a|0
+normal|:root|--sp-high-bg|#b3261e|0
+normal|:root|--sp-ink|#14181d|0
+normal|:root|--sp-lift|background-color 300ms ease-out, box-shadow 300ms ease-out, transform 300ms ease-out|0
+normal|:root|--sp-line|#d8dde3|0
+normal|:root|--sp-link|#0645ad|0
+normal|:root|--sp-low-bg|#2f5d50|0
+normal|:root|--sp-medium-bg|#b45309|0
+normal|:root|--sp-muted|#5a6470|0
+normal|:root|--sp-navy|#122a5e|0
+normal|:root|--sp-paper|#f9f2e2|0
+normal|:root|--sp-tray|#f1e8d2|0
+normal|:root|--sp-unreviewed-bg|#e8e0cb|0
+`).trim().split('\n').filter(Boolean));
+
+// Allowed non-snapshot values per target. Shape:
+// prop -> { base: [...], hover: [...], rmBase: [...], rmHover: [...],
+//           mobileBase: [...], mobileHover: [...] }
+// Missing state/context keys fall back to base/hover. Values are
+// normValue()-normalized (lowercase, !important stripped).
+const LIFT_TRANSITION = { base: ['var(--sp-lift)'], rmBase: ['none'], rmHover: ['none'] };
+const LIFT_TRANSFORM = {
+  base: ['none', 'translatey(0)'], hover: ['translatey(-2px)'],
+  rmBase: ['none', 'translatey(0)'], rmHover: ['none'],
+};
+const INITIAL_PROPS = {
+  'background-image': ['none'], translate: ['none'], rotate: ['none'],
+  scale: ['none'], opacity: ['1'], visibility: ['visible'],
+  filter: ['none'], 'backdrop-filter': ['none'], 'clip-path': ['none'],
+  mask: ['none'], 'mask-image': ['none'], animation: ['none'],
+  'animation-name': ['none'], 'animation-duration': ['0s', '0ms'],
+  'animation-delay': ['0s', '0ms'], 'animation-iteration-count': ['1'],
+  'animation-direction': ['normal'], 'animation-fill-mode': ['none'],
+  'animation-play-state': ['running'], 'animation-timing-function': ['ease'],
+  'box-sizing': ['border-box'], content: ['normal', 'none'],
+  'pointer-events': ['auto'], position: ['static'], 'z-index': ['auto'],
+  top: ['auto'], right: ['auto'], bottom: ['auto'], left: ['auto'],
+  inset: ['auto'], float: ['none'], clear: ['none'],
+  'transform-origin': ['50% 50%', 'center', '50%'], 'will-change': ['auto'],
+  contain: ['none'], isolation: ['auto'], 'mix-blend-mode': ['normal'],
+  'background-blend-mode': ['normal'], overflow: ['visible'],
+  'overflow-x': ['visible'], 'overflow-y': ['visible'],
+  'user-select': ['auto', 'text'], 'text-transform': ['none'],
+  'letter-spacing': ['normal', '0'], 'vertical-align': ['baseline', 'middle'],
+  'outline-offset': ['0', '2px'],
+};
+const FOCUS_RING = { base: ['none', '0'], hover: ['none', '0'], focus: ['3px solid var(--sp-gold)'] };
+const NO_OUTLINE = { base: ['none', '0'] };
+const TARGET_ALLOWED = {
+  catsItem: {
+    background: { base: ['transparent', 'none'], hover: ['var(--sp-card-selected)'] },
+    'background-color': { base: ['transparent'], hover: ['var(--sp-card-selected)'] },
+    'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
+    transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
+    'border-radius': ['16px'], color: ['inherit', 'var(--sp-ink)', '#14181d'],
+    outline: NO_OUTLINE, padding: ['12px 14px'], margin: ['4px 0'],
+    display: ['list-item', 'block'], cursor: ['auto', 'default'],
+    'font-weight': ['inherit', 'normal', '400'], 'line-height': ['inherit', 'normal', '1.45'],
+    'text-align': ['left', 'start', 'inherit'], 'list-style': ['none', 'inherit'],
+    'border-bottom': ['none', '0'], 'border-color': ['var(--sp-line)', 'transparent'],
+  },
+  rowsItem: {
+    background: { base: ['transparent', 'none'], hover: ['var(--sp-card-selected)'] },
+    'background-color': { base: ['transparent'], hover: ['var(--sp-card-selected)'] },
+    'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
+    transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
+    'border-radius': ['16px'], color: ['inherit', 'var(--sp-ink)', '#14181d'],
+    outline: NO_OUTLINE, padding: ['12px 14px'], margin: ['4px 0'],
+    display: ['list-item', 'block'], cursor: ['auto', 'default'],
+    'font-weight': ['inherit', 'normal', '400'], 'line-height': ['inherit', 'normal', '1.45'],
+    'text-align': ['left', 'start', 'inherit'], 'list-style': ['none', 'inherit'],
+    'border-bottom': ['none', '0'],
+    'border-left-color': ['var(--sp-line)', 'var(--sp-high-bg)', 'var(--sp-medium-bg)', 'var(--sp-low-bg)'],
+    'border-color': ['var(--sp-line)', 'transparent'],
+  },
+  navBtn: {
+    background: { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
+    'background-color': { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
+    'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
+    transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
+    'border-radius': ['999px'], color: ['var(--sp-ink)', 'var(--sp-link)', 'inherit'],
+    outline: FOCUS_RING, padding: ['9px 14px'], margin: ['0'],
+    display: ['inline-flex'], cursor: ['pointer'],
+    'font-weight': ['700', 'bold'], 'text-decoration': ['none'],
+    'border-color': ['var(--sp-navy)'], 'align-items': ['center'],
+    'justify-content': ['center', 'flex-start'], gap: ['8px'],
+  },
+  searchBtn: {
+    background: { base: ['var(--sp-navy)'], hover: ['var(--sp-navy)'] },
+    'background-color': { base: ['var(--sp-navy)'], hover: ['var(--sp-navy)'] },
+    'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
+    transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
+    'border-radius': ['999px'], color: ['#fff', '#ffffff', 'white'],
+    outline: FOCUS_RING, padding: ['12px 22px'], margin: ['0'],
+    display: ['inline-flex'], cursor: ['pointer'],
+    'font-weight': ['700', 'bold'], 'border-color': ['var(--sp-navy)'],
+    'align-items': ['center'], 'justify-content': ['center'], gap: ['8px'],
+  },
+  pagerBtn: {
+    background: { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
+    'background-color': { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
+    'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
+    transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
+    'border-radius': ['999px'], color: ['inherit', 'var(--sp-ink)', 'var(--sp-link)'],
+    outline: FOCUS_RING, padding: ['8px 14px'], margin: ['0'],
+    display: ['inline-flex'], cursor: ['pointer'],
+    'font-weight': ['700', 'bold'], 'text-decoration': ['none'],
+    'border-color': ['var(--sp-ink)'], 'align-items': ['center'], gap: ['6px'],
+  },
+  catsTray: {
+    background: ['var(--sp-tray)'], 'background-color': ['var(--sp-tray)'],
+    'box-shadow': ['none'], transform: ['none'],
+    transition: { base: ['none'] },
+    'border-radius': { base: ['24px'], mobileBase: ['20px'], mobileHover: ['20px'] },
+    color: ['inherit', 'var(--sp-ink)'], outline: NO_OUTLINE,
+    padding: { base: ['14px 18px'], mobileBase: ['10px 12px'], mobileHover: ['10px 12px'] },
+    margin: ['0'], display: ['block'], 'list-style': ['none'],
+  },
+  rowsTray: {
+    background: ['var(--sp-tray)'], 'background-color': ['var(--sp-tray)'],
+    'box-shadow': ['none'], transform: ['none'],
+    transition: { base: ['none'] },
+    'border-radius': { base: ['24px'], mobileBase: ['20px'], mobileHover: ['20px'] },
+    color: ['inherit', 'var(--sp-ink)'], outline: NO_OUTLINE,
+    padding: { base: ['14px 18px'], mobileBase: ['10px 12px'], mobileHover: ['10px 12px'] },
+    margin: ['0'], display: ['block'], 'list-style': ['none'],
+  },
+  searchInput: {
+    background: ['var(--sp-card-selected)'], 'background-color': ['var(--sp-card-selected)'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    'border-radius': ['999px'], color: ['inherit', 'var(--sp-ink)'],
+    outline: FOCUS_RING, padding: ['12px 14px'], margin: ['0'],
+    'border-color': ['var(--sp-navy)'], cursor: ['text', 'auto'],
+    'font-size': ['1.15rem', '16px'],
+  },
+  searchForm: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    'border-radius': ['0', 'none'], color: ['inherit', 'var(--sp-ink)'],
+    outline: NO_OUTLINE, display: ['flex'], gap: ['8px'], margin: ['0'],
+  },
+  rail: {
+    background: ['#fffaf0'], 'background-color': ['#fffaf0'],
+    'box-shadow': ['var(--sp-card-shadow)'], transform: ['none'],
+    transition: { base: ['none'] }, 'border-radius': ['24px'],
+    color: ['#14181d', 'var(--sp-ink)'], outline: NO_OUTLINE,
+    padding: { base: ['16px 18px'], mobileBase: ['14px'], mobileHover: ['14px'] },
+    margin: ['0'], display: ['block'], 'border-color': ['var(--sp-line)'],
+  },
+  trayLink: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    'border-radius': ['0', 'none'], color: ['var(--sp-link)', '#0645ad'],
+    outline: FOCUS_RING, display: ['inline', 'inline-block', 'inline-flex'],
+    cursor: ['pointer'], 'text-decoration': ['underline', 'none'],
+    'font-weight': ['inherit', 'normal', '400', '700', 'bold'],
+  },
+  railLink: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    'border-radius': ['0', 'none'], color: ['var(--sp-link)', '#0645ad'],
+    outline: FOCUS_RING, display: ['inline', 'inline-block', 'inline-flex'],
+    cursor: ['pointer'], 'text-decoration': ['underline', 'none'],
+  },
+  icon: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    color: ['var(--sp-navy)', '#122a5e', 'currentcolor', 'inherit'],
+    fill: ['none', 'currentcolor'], stroke: ['currentcolor', 'none'],
+    display: ['inline', 'inline-block', 'block'], flex: ['none'],
+    'vertical-align': ['-0.2em', '0', 'middle', 'baseline'],
+  },
+  image: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    display: ['block', 'inline', 'inline-block'], width: ['auto', '100%'],
+    height: ['auto'], 'max-width': ['100%'],
+  },
+};
+function allowedFor(target, prop, state, context) {
+  const table = TARGET_ALLOWED[target] ?? {};
+  let spec = table[prop];
+  if (spec === undefined && INITIAL_PROPS[prop]) spec = INITIAL_PROPS[prop];
+  if (spec === undefined) {
+    // Transition longhands that keep the 300ms ease-out lift.
+    if (prop === 'transition-duration') spec = { base: ['300ms', '0.3s', '.3s'], rmBase: ['0s', '0ms'], rmHover: ['0s', '0ms'] };
+    else if (prop === 'transition-timing-function') spec = ['ease-out'];
+    else if (prop === 'transition-delay') spec = ['0s', '0ms'];
+    else if (prop === 'transition-property') {
+      spec = {
+        base: ['background-color, box-shadow, transform', 'background-color,box-shadow,transform'],
+        rmBase: ['none'], rmHover: ['none'],
+      };
+    } else if (/^border-(top|right|bottom|left)-radius$/.test(prop)) {
+      return allowedFor(target, 'border-radius', state, context);
+    } else return null;
+  }
+  if (Array.isArray(spec)) return spec;
+  const ctxKey = context === 'rm' ? 'rm' : context === 'mobile' ? 'mobile' : '';
+  const cap = state[0].toUpperCase() + state.slice(1);
+  return spec[ctxKey + cap] ?? (ctxKey ? spec[ctxKey + 'Base'] : undefined)
+    ?? spec[state] ?? (state === 'focus' ? spec.hover : undefined)
+    ?? spec.base ?? null;
+}
+
+// Expand :is()/:where()/:matches()/:any() alternatives (also nested
+// inside a compound, e.g. .sp-cats :is(li:hover)).
+function expandSelectorAlternatives(sel, depth = 0) {
+  if (depth > 4) return [sel];
+  const m = /:(?:is|where|matches|any|-webkit-any|-moz-any)\(/i.exec(sel);
+  if (!m) return [sel];
+  const open = m.index + m[0].length - 1;
+  let d = 1; let j = open + 1; let quote = null;
+  while (j < sel.length && d > 0) {
+    const ch = sel[j];
+    if (quote) { if (ch === quote) quote = null; }
+    else if (ch === '"' || ch === "'") quote = ch;
+    else if (ch === '(') d++;
+    else if (ch === ')') d--;
+    j++;
+  }
+  const inner = sel.slice(open + 1, j - 1);
+  const out = [];
+  for (const alt of splitTopLevel(inner, ',')) {
+    out.push(...expandSelectorAlternatives(sel.slice(0, m.index) + alt + sel.slice(j), depth + 1));
+  }
+  return out;
+}
+// Compounds with the combinator that precedes each.
+function splitCompounds(sel) {
+  const parts = []; let cur = ''; let depth = 0; let quote = null; let comb = null;
+  const flush = () => { if (cur.trim()) parts.push({ compound: cur.trim(), comb }); cur = ''; };
+  for (let i = 0; i < sel.length; i++) {
+    const ch = sel[i];
+    if (quote) { cur += ch; if (ch === quote) quote = null; continue; }
+    if (ch === '"' || ch === "'") { quote = ch; cur += ch; continue; }
+    if (ch === '(' || ch === '[') depth++;
+    if (ch === ')' || ch === ']') depth--;
+    if (depth === 0 && (ch === '>' || ch === '+' || ch === '~')) {
+      flush(); comb = ch; continue;
+    }
+    if (depth === 0 && /\s/.test(ch)) {
+      if (cur.trim()) { flush(); comb = ' '; }
+      continue;
+    }
+    cur += ch;
+  }
+  flush();
+  return parts;
+}
+function parseCompound(compound) {
+  let rest = compound;
+  let restricted = false;
+  // :not()/:has() restrict the match set; strip them for matching
+  // (fail closed: the rule may still match a guarded element) and
+  // mark the selector subset-restricted.
+  for (;;) {
+    const m = /:(?:not|has)\(/i.exec(rest);
+    if (!m) break;
+    restricted = true;
+    const open = m.index + m[0].length - 1;
+    let d = 1; let j = open + 1;
+    while (j < rest.length && d > 0) {
+      if (rest[j] === '(') d++;
+      if (rest[j] === ')') d--;
+      j++;
+    }
+    rest = rest.slice(0, m.index) + rest.slice(j);
+  }
+  const pseudoElement = /::([\w-]+)/.exec(rest)?.[1]?.toLowerCase() ?? null;
+  const pseudos = [...rest.replace(/::[\w-]+(\([^)]*\))?/g, ' ')
+    .matchAll(/:([\w-]+)/g)].map((x) => x[1].toLowerCase());
+  const classes = [...rest.matchAll(/\.([\w-]+)/g)].map((x) => x[1]);
+  const attrs = [...rest.matchAll(/\[([^\]]+)\]/g)].map((x) => {
+    const am = /^\s*([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?/.exec(x[1]);
+    return am ? { name: am[1].toLowerCase(), op: am[2] ?? null, value: am[3] ?? am[4] ?? am[5] ?? null } : null;
+  }).filter(Boolean);
+  for (const a of attrs) {
+    if (a.name === 'class' && a.value && (a.op === '~=' || a.op === '=')) {
+      classes.push(...a.value.split(/\s+/).filter(Boolean));
+    }
+  }
+  const fuzzyClass = attrs.some((a) => a.name === 'class' && a.value
+    && ['*=', '^=', '$=', '|='].includes(a.op)
+    && ['sp-cats', 'sp-rows', 'sp-nav-btn', 'sp-pager-btn', 'sp-rail', 'sp-search']
+      .some((g) => g.includes(a.value) || a.value.includes(g)));
+  const id = /#([\w-]+)/.exec(rest)?.[1] ?? null;
+  const element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
+  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass };
+}
+const KNOWN_ANCESTOR_CLASSES = new Set(['sp-main', 'sp-cols', 'sp-body', 'sp-topbar',
+  'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail']);
+function selectorTargets(sel) {
+  const targets = new Set();
+  for (const expanded of expandSelectorAlternatives(sel)) {
+    const parts = splitCompounds(expanded);
+    if (!parts.length) continue;
+    const parsed = parts.map((p) => ({ ...parseCompound(p.compound), comb: p.comb }));
+    const final = parsed[parsed.length - 1];
+    // Ancestor chain: compounds after the last sibling combinator.
+    let start = 0;
+    parsed.forEach((p, i) => { if (i > 0 && (p.comb === '+' || p.comb === '~')) start = i; });
+    const ancestors = parsed.slice(start, -1);
+    const ancClasses = new Set(ancestors.flatMap((a) => a.classes));
+    const ancUnknown = ancestors.some((a) => a.classes.some((c) => !KNOWN_ANCESTOR_CLASSES.has(c))
+      || a.id);
+    const ancFuzzy = ancestors.some((a) => a.fuzzyClass);
+    const allPseudos = [...ancestors, final].flatMap((p) => p.pseudos);
+    const state = allPseudos.some((x) => ['focus-visible', 'focus'].includes(x)) ? 'focus'
+      : allPseudos.some((x) => ['hover', 'focus-within', 'active'].includes(x)) ? 'hover' : 'base';
+    const restricted = parsed.some((p) => p.restricted
+      || p.pseudos.some((x) => !['hover', 'focus-within', 'focus-visible', 'focus', 'active',
+        'link', 'visited', 'any-link', 'root'].includes(x)));
+    const add = (t) => targets.add(t + '|' + state + (restricted ? '|restricted' : '')
+      + (final.pseudoElement ? '|pseudo' : ''));
+    const fc = new Set(final.classes);
+    if (final.fuzzyClass) { add('catsTray'); add('rowsTray'); add('navBtn'); add('pagerBtn'); add('rail'); }
+    if (fc.has('sp-cats')) add('catsTray');
+    if (fc.has('sp-rows')) add('rowsTray');
+    if (fc.has('sp-nav-btn')) add('navBtn');
+    if (fc.has('sp-pager-btn')) add('pagerBtn');
+    if (fc.has('sp-rail')) add('rail');
+    if (fc.has('sp-shelf-link')) add('trayLink');
+    if (fc.has('sp-icon')) add('icon');
+    if (final.element === 'svg') add('icon');
+    if (final.element === 'img') add('image');
+    if (fc.has('sp-search') && final.element !== 'button' && final.element !== 'input') add('searchForm');
+    const el = final.element;
+    const attr = (n) => final.attrs.find((a) => a.name === n);
+    if (el === 'li') {
+      if (!ancUnknown) {
+        if (ancFuzzy) { add('catsItem'); add('rowsItem'); }
+        else if (ancClasses.has('sp-cats')) add('catsItem');
+        else if (ancClasses.has('sp-rows')) add('rowsItem');
+        else if (![...ancClasses].some((c) => ['sp-nav', 'sp-topbar', 'sp-pager', 'sp-rail', 'sp-search'].includes(c))) {
+          add('catsItem'); add('rowsItem');
+        }
+      }
+    }
+    if (el === 'ul' && !ancUnknown
+      && ![...ancClasses].some((c) => ['sp-nav', 'sp-topbar', 'sp-pager', 'sp-rail', 'sp-search', 'sp-cats', 'sp-rows'].includes(c))) {
+      add('catsTray'); add('rowsTray');
+    }
+    if (el === 'a' || (el === null && attr('href'))) {
+      if (ancFuzzy) { add('trayLink'); add('navBtn'); add('pagerBtn'); }
+      else if (ancClasses.has('sp-cats') || ancClasses.has('sp-rows')
+        || ancestors.some((a) => a.element === 'li')) add('trayLink');
+      else if (ancClasses.has('sp-pager')) add('pagerBtn');
+      else if (ancClasses.has('sp-nav') || ancClasses.has('sp-topbar')) add('navBtn');
+      else if (ancClasses.has('sp-rail')) add('railLink');
+      else if (!ancUnknown
+        && ![...ancClasses].some((c) => ['sp-search'].includes(c))) {
+        add('navBtn'); add('pagerBtn'); add('trayLink'); add('railLink');
+      }
+    }
+    if (el === 'button' || attr('type')?.value === 'submit' || attr('type')?.value === 'button'
+      || attr('role')?.value === 'button') {
+      if (!ancUnknown
+        && ![...ancClasses].some((c) => ['sp-cats', 'sp-rows', 'sp-nav', 'sp-topbar', 'sp-pager', 'sp-rail'].includes(c))) {
+        add('searchBtn');
+      }
+    }
+    if (el === 'input' && !['checkbox', 'radio', 'hidden', 'submit', 'button', 'file']
+      .includes(attr('type')?.value ?? '')) {
+      if (!ancUnknown
+        && ![...ancClasses].some((c) => ['sp-cats', 'sp-rows', 'sp-nav', 'sp-topbar', 'sp-pager', 'sp-rail'].includes(c))) {
+        add('searchInput');
+      }
+    }
+    if (el === 'form' && !ancUnknown) add('searchForm');
+    if (el === 'aside' && !ancUnknown) add('rail');
+    if (el === '*' && fc.size === 0 && !final.id) {
+      for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+    if (el === null && fc.size === 0 && !final.id && final.attrs.length === 0
+      && final.pseudos.length > 0 && !final.pseudos.includes('root')) {
+      // Bare pseudo-class (:hover, :focus-visible) matches guarded
+      // elements in that state.
+      for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+  }
+  return [...targets];
+}
+function canonicalSelector(sel) {
+  return sel.replace(/\[class~?=\s*(?:"([^"]*)"|'([^']*)'|([^\]]+))\]/g,
+    (_, a, b, c) => '.' + (a ?? b ?? c).trim().split(/\s+/).join('.'))
+    .replace(/\*\./g, '.')
+    .replace(/\s*([>+~])\s*/g, ' $1 ')
+    .replace(/\s+/g, ' ').trim();
+}
+function contextClass(rule) {
+  if (inReducedMotion(rule)) return 'rm';
+  if (rule.context.some((c) => /max-width\s*:\s*640px/i.test(c))) return 'mobile';
+  if (rule.context.length) return 'other';
+  return 'normal';
+}
+function selectorEquivalenceViolations(css) {
+  const violations = [];
+  const markerAt = css.indexOf(SEGMENT_MARKER);
+  for (const rule of styleRules(css)) {
+    if (rule.context.some((c) => /keyframes/i.test(c))) continue;
+    const ctx = contextClass(rule);
+    const layered = rule.context.some((c) => /^@(layer|supports|container)\b/i.test(c));
+    const origin = markerAt !== -1 && rule.offset >= markerAt ? 'seg' : 'pre';
+    for (const sel of selectorsOf(rule)) {
+      const canon = canonicalSelector(sel);
+      const targets = selectorTargets(sel);
+      for (const d of declarationsOf(rule)) {
+        const prop = d.prop.replace(/^-(webkit|moz|ms|o)-/, '');
+        const value = normValue(d.value);
+        const imp = isImportant(d.value) ? '1' : '0';
+        // Custom-property names are case-sensitive: var(--SP-...)
+        // is undefined and invalidates the declaration in a browser,
+        // although normValue() lowercases it into the allowed value.
+        if (/var\(\s*--[^)]*[A-Z]/.test(d.rawValue)) {
+          violations.push(`case-mismatched var() name in ${sel} { ${d.rawProp}: ${d.rawValue} }`);
+          continue;
+        }
+        if (d.prop.startsWith('--')) {
+          // Custom-property pin: shipped :root tuples only, exact
+          // selector/value/context; escaped spellings already fail
+          // cssParseViolations, foreign redefinitions fail here.
+          const tuple = [ctx, canon, d.prop, value, imp].join('|');
+          if (!CUSTOM_PROP_TUPLES.has(tuple)) {
+            violations.push(`custom property redefinition not shipped: ${sel} { ${d.rawProp}: ${d.value} }`);
+          }
+          continue;
+        }
+        if (!targets.length) continue;
+        if (layered) {
+          violations.push(`@layer/@supports/@container wraps guarded ${sel} { ${prop} }`);
+          continue;
+        }
+        const tuple = [origin, ctx, canon, prop, value, imp].join('|');
+        if (SHIPPED_TUPLES.has(tuple)) continue;
+        // A pre-segment tuple re-appended after the marker is the
+        // superseded rule winning again: not in the snapshot under
+        // this origin, and judged by the allowed table below.
+        const contexts = ctx === 'rm' ? ['rm']
+          : ctx === 'mobile' ? ['mobile', 'rm'] : ['normal', 'mobile', 'rm'];
+        for (const t of targets) {
+          const [target, state, ...flags] = t.split('|');
+          // C2: a base-state !important also beats the hover rule,
+          // so its value must be allowed in base and hover alike.
+          const states = flags.includes('restricted') || (imp === '1' && state === 'base')
+            ? ['base', 'hover', 'focus'] : [state];
+          let ok = true;
+          if (flags.includes('pseudo')) {
+            ok = (prop === 'content' && ['none', 'normal'].includes(value))
+              || (prop === 'display' && value === 'none');
+          } else {
+            for (const st of states) {
+              for (const c of contexts) {
+                const allowed = allowedFor(target, prop, st, c);
+                if (!allowed || !allowed.includes(value)) ok = false;
+              }
+            }
+          }
+          if (!ok) {
+            violations.push(`guarded ${target} ${state} ${ctx}: ${sel} { ${prop}: ${d.value} } not shipped/allowed`);
+          }
+        }
+      }
+    }
+  }
+  return violations;
+}
+
 // --- warm-ivory guards end ---
 
 test('warm ivory card tray: cream dominant, blue/gold accents, 300ms lift', () => {
@@ -922,5 +1776,104 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   // Minor: muted orange-brown pre-segment.
   assert.notDeepEqual(orangeViolations(beforeSegment('.probe { color: #a98a72; }')), [],
     'muted orange-brown caught');
+
+  // 10. Round-3 C1: selector equivalence. Equivalent selectors that
+  //     match the same tray element must not slip past text matching,
+  //     for the lift or for the tray-animation ban.
+  for (const rule of [
+    'ul.sp-cats li:hover { transform: none; }',
+    '.sp-cats > li:hover { transform: none; }',
+    '[class~="sp-cats"] li:hover { transform: none; }',
+    '*.sp-cats li:hover { transform: none; }',
+    ':where(.sp-cats li:hover) { transform: none; }',
+    'li:hover { transform: none; }',
+    '.sp-main .sp-cats li { animation: grow 1s; }',
+    '.sp-cats > li { animation: grow 1s; }',
+    ':is(.sp-cats li) { animation: grow 1s; }',
+    'li { animation: grow 1s; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'C1 caught: ' + rule);
+    assert.notDeepEqual(motionViolations(appended(rule)), [], 'C1 motion caught: ' + rule);
+  }
+  // 11. Round-3 C2: low-specificity !important wins at any
+  //     specificity, including over the reduced-motion block.
+  for (const rule of [
+    'li:hover { transform: none !important; }',
+    'li { transition: var(--sp-lift) !important; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'C2 caught: ' + rule);
+    assert.notDeepEqual(reducedMotionViolations(appended(rule)), [], 'C2 RM caught: ' + rule);
+  }
+  // 12. Round-3 C3: the mobile media block is not an exemption;
+  //     only the shipped mobile declarations pass there.
+  assert.notDeepEqual(hoverViolations(appended(
+    '@media (max-width: 640px) { .sp-cats li:hover { transform: none; } }')), [],
+  'C3 mobile hover override caught');
+  assert.notDeepEqual(reducedMotionViolations(appended(
+    '@media (max-width: 640px) { .sp-cats li { transition: var(--sp-lift); } }')), [],
+  'C3 mobile transition restore caught');
+  // 13. Round-3 C4: unmodeled visual slots on guarded selectors,
+  //     including reduced-motion restore via translate.
+  for (const decl of [
+    'background-image: linear-gradient(#122a5e, #122a5e)',
+    'scale: 0', 'translate: 0 2px', 'opacity: 0', 'rotate: 180deg',
+    'visibility: hidden',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(`.sp-cats li:hover { ${decl}; }`)), [],
+      'C4 caught: ' + decl);
+  }
+  assert.notDeepEqual(reducedMotionViolations(appended(
+    '@media (prefers-reduced-motion: reduce) { .sp-cats li:hover { translate: 0 -2px; } }')), [],
+  'C4 RM translate restore caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    '.sp-nav-btn:focus-visible { outline: none; }')), [],
+  'C4 focus-ring removal caught');
+  // 14. Round-3 C5: XML entities in data-URI payloads, percent and
+  //     base64 wrapped, decode to the orange literal.
+  const svgEntity = "%3Csvg%3E%3Crect fill='&#35;ff8c00'/%3E%3C/svg%3E";
+  assert.notDeepEqual(orangeViolations(beforeSegment(
+    `.probe { background-image: url("data:image/svg+xml,${svgEntity}"); }`)), [],
+  'C5 entity data-URI orange caught');
+  assert.notDeepEqual(orangeViolations(beforeSegment(
+    `.probe { background-image: url("data:image/svg+xml,%3Crect fill='&#x23;ff8c00'/%3E"); }`)), [],
+  'C5 hex-entity data-URI orange caught');
+  const b64Entity = Buffer.from("<svg><rect fill='&#35;ff8c00'/></svg>").toString('base64');
+  assert.notDeepEqual(orangeViolations(beforeSegment(
+    `.probe { background-image: url("data:image/svg+xml;base64,${b64Entity}"); }`)), [],
+  'C5 base64 entity data-URI orange caught');
+  // 15. Round-3 C6: computed orange via color-mix / gradient, and
+  //     the gold keyword, pre-segment and in the segment.
+  for (const rule of [
+    '.probe { color: color-mix(in srgb, red 50%, yellow 50%); }',
+    '.probe { background-image: linear-gradient(red, yellow); }',
+  ]) {
+    assert.notDeepEqual(orangeViolations(beforeSegment(rule)), [], 'C6 caught: ' + rule);
+    assert.notDeepEqual(orangeViolations(appended(rule)), [], 'C6 segment caught: ' + rule);
+  }
+  assert.notDeepEqual(orangeViolations(beforeSegment('.probe { color: gold; }')), [],
+    'C6 gold keyword caught');
+  // 16. Round-3 C7: unterminated comment before/inside the segment
+  //     fails closed instead of silently dropping it in a browser.
+  assert.notDeepEqual(orangeViolations(css.slice(0, marker) + '/* oops\n' + css.slice(marker)), [],
+    'C7 unterminated comment before segment caught');
+  assert.notDeepEqual(hoverViolations(appended('/* oops')), [],
+    'C7 unterminated comment at EOF caught');
+  assert.notDeepEqual(orangeViolations(beforeSegment('@import "x.css";')), [],
+    'C7 @import caught');
+  // 17. Custom-property redefinition, escaped or foreign-selector,
+  //     cannot repaint the lift tokens.
+  for (const rule of [
+    ':root { --sp-\\63 ard-selected: #122a5e; }',
+    ':root { --sp-\\63ard-selected: #122a5e; }',
+    ':root { --sp-card-selected: #122a5e; }',
+    'html { --sp-card-selected: #122a5e; }',
+    '.sp-cats { --sp-card-selected: #122a5e; }',
+    ':root { --sp-lift: transform 300ms ease-out; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'custom-prop caught: ' + rule);
+  }
+  // Legal baselines stay green under the equivalence guard.
+  assert.deepEqual(hoverViolations(appended('.probe { transition: transform 300ms ease-out; }')), []);
+  assert.deepEqual(hoverViolations(appended('.probe li { animation: grow 1s; }')), []);
 });
 
