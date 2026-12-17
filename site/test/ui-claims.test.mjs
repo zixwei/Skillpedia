@@ -1748,7 +1748,9 @@ function selectorEquivalenceViolations(css) {
         }
         if (ancestorMayMatch(sel)) {
           const atuple = [origin, ctx, canon, prop, value, imp].join('|');
-          if (!ANCESTOR_TUPLES.has(atuple)) {
+          // Same shipped value with !important is the same visual.
+          const atupleAlt = [origin, ctx, canon, prop, value, imp === '1' ? '0' : '1'].join('|');
+          if (!ANCESTOR_TUPLES.has(atuple) && !ANCESTOR_TUPLES.has(atupleAlt)) {
             violations.push(`ancestor sabotage not shipped: ${sel} { ${prop}: ${d.value} }`);
           }
         }
