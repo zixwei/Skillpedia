@@ -1202,11 +1202,11 @@ const TARGET_ALLOWED = {
     'background-color': { base: ['transparent'], hover: ['var(--sp-card-selected)'] },
     'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
     transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
-    'border-radius': ['16px'], color: ['inherit', 'var(--sp-ink)', '#14181d'],
+    'border-radius': ['16px'], color: ['var(--sp-ink)', '#14181d'],
     outline: NO_OUTLINE, padding: ['12px 14px'], margin: ['4px 0'],
     display: ['list-item', 'block'], cursor: ['auto', 'default'],
-    'font-weight': ['inherit', 'normal', '400'], 'line-height': ['inherit', 'normal', '1.45'],
-    'text-align': ['left', 'start', 'inherit'], 'list-style': ['none', 'inherit'],
+    'font-weight': ['normal', '400'], 'line-height': ['normal', '1.45'],
+    'text-align': ['left', 'start'], 'list-style': ['none'],
     'border-bottom': ['none', '0'], 'border-color': ['var(--sp-line)', 'transparent'],
   },
   rowsItem: {
@@ -1214,11 +1214,11 @@ const TARGET_ALLOWED = {
     'background-color': { base: ['transparent'], hover: ['var(--sp-card-selected)'] },
     'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
     transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
-    'border-radius': ['16px'], color: ['inherit', 'var(--sp-ink)', '#14181d'],
+    'border-radius': ['16px'], color: ['var(--sp-ink)', '#14181d'],
     outline: NO_OUTLINE, padding: ['12px 14px'], margin: ['4px 0'],
     display: ['list-item', 'block'], cursor: ['auto', 'default'],
-    'font-weight': ['inherit', 'normal', '400'], 'line-height': ['inherit', 'normal', '1.45'],
-    'text-align': ['left', 'start', 'inherit'], 'list-style': ['none', 'inherit'],
+    'font-weight': ['normal', '400'], 'line-height': ['normal', '1.45'],
+    'text-align': ['left', 'start'], 'list-style': ['none'],
     'border-bottom': ['none', '0'],
     'border-left-color': ['var(--sp-line)', 'var(--sp-high-bg)', 'var(--sp-medium-bg)', 'var(--sp-low-bg)'],
     'border-color': ['var(--sp-line)', 'transparent'],
@@ -1228,7 +1228,7 @@ const TARGET_ALLOWED = {
     'background-color': { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
     'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
     transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
-    'border-radius': ['999px'], color: ['var(--sp-ink)', 'var(--sp-link)', 'inherit'],
+    'border-radius': ['999px'], color: ['var(--sp-ink)', 'var(--sp-link)'],
     outline: FOCUS_RING, padding: ['9px 14px'], margin: ['0'],
     display: ['inline-flex'], cursor: ['pointer'],
     'font-weight': ['700', 'bold'], 'text-decoration': ['none'],
@@ -1251,7 +1251,7 @@ const TARGET_ALLOWED = {
     'background-color': { base: ['#fffaf0'], hover: ['var(--sp-card-selected)'] },
     'box-shadow': { base: ['none'], hover: ['var(--sp-card-shadow)'] },
     transform: LIFT_TRANSFORM, transition: LIFT_TRANSITION,
-    'border-radius': ['999px'], color: ['inherit', 'var(--sp-ink)', 'var(--sp-link)'],
+    'border-radius': ['999px'], color: ['var(--sp-ink)', 'var(--sp-link)'],
     outline: FOCUS_RING, padding: ['8px 14px'], margin: ['0'],
     display: ['inline-flex'], cursor: ['pointer'],
     'font-weight': ['700', 'bold'], 'text-decoration': ['none'],
@@ -1262,7 +1262,7 @@ const TARGET_ALLOWED = {
     'box-shadow': ['none'], transform: ['none'],
     transition: { base: ['none'] },
     'border-radius': { base: ['24px'], mobileBase: ['20px'], mobileHover: ['20px'] },
-    color: ['inherit', 'var(--sp-ink)'], outline: NO_OUTLINE,
+    color: ['var(--sp-ink)'], outline: NO_OUTLINE,
     padding: { base: ['14px 18px'], mobileBase: ['10px 12px'], mobileHover: ['10px 12px'] },
     margin: ['0'], display: ['block'], 'list-style': ['none'],
   },
@@ -1271,14 +1271,14 @@ const TARGET_ALLOWED = {
     'box-shadow': ['none'], transform: ['none'],
     transition: { base: ['none'] },
     'border-radius': { base: ['24px'], mobileBase: ['20px'], mobileHover: ['20px'] },
-    color: ['inherit', 'var(--sp-ink)'], outline: NO_OUTLINE,
+    color: ['var(--sp-ink)'], outline: NO_OUTLINE,
     padding: { base: ['14px 18px'], mobileBase: ['10px 12px'], mobileHover: ['10px 12px'] },
     margin: ['0'], display: ['block'], 'list-style': ['none'],
   },
   searchInput: {
     background: ['var(--sp-card-selected)'], 'background-color': ['var(--sp-card-selected)'],
     'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
-    'border-radius': ['999px'], color: ['inherit', 'var(--sp-ink)'],
+    'border-radius': ['999px'], color: ['var(--sp-ink)'],
     outline: FOCUS_RING, padding: ['12px 14px'], margin: ['0'],
     'border-color': ['var(--sp-navy)'], cursor: ['text', 'auto'],
     'font-size': ['1.15rem', '16px'],
@@ -1286,7 +1286,7 @@ const TARGET_ALLOWED = {
   searchForm: {
     background: ['transparent', 'none'], 'background-color': ['transparent'],
     'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
-    'border-radius': ['0', 'none'], color: ['inherit', 'var(--sp-ink)'],
+    'border-radius': ['0', 'none'], color: ['var(--sp-ink)'],
     outline: NO_OUTLINE, display: ['flex'], gap: ['8px'], margin: ['0'],
   },
   rail: {
@@ -1303,7 +1303,7 @@ const TARGET_ALLOWED = {
     'border-radius': ['0', 'none'], color: ['var(--sp-link)', '#0645ad'],
     outline: FOCUS_RING, display: ['inline', 'inline-block', 'inline-flex'],
     cursor: ['pointer'], 'text-decoration': ['underline', 'none'],
-    'font-weight': ['inherit', 'normal', '400', '700', 'bold'],
+    'font-weight': ['normal', '400', '700', 'bold'],
   },
   railLink: {
     background: ['transparent', 'none'], 'background-color': ['transparent'],
@@ -1315,7 +1315,7 @@ const TARGET_ALLOWED = {
   icon: {
     background: ['transparent', 'none'], 'background-color': ['transparent'],
     'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
-    color: ['var(--sp-navy)', '#122a5e', 'currentcolor', 'inherit'],
+    color: ['var(--sp-navy)', '#122a5e', 'currentcolor'],
     fill: ['none', 'currentcolor'], stroke: ['currentcolor', 'none'],
     display: ['inline', 'inline-block', 'block'], flex: ['none'],
     'vertical-align': ['-0.2em', '0', 'middle', 'baseline'],
@@ -1323,10 +1323,10 @@ const TARGET_ALLOWED = {
   descendantContent: {
     background: ['transparent', 'none'], 'background-color': ['transparent'],
     'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
-    color: ['inherit', 'var(--sp-ink)', 'var(--sp-muted)', 'var(--sp-link)', '#14181d'],
+    color: ['var(--sp-ink)', 'var(--sp-muted)', 'var(--sp-link)', '#14181d'],
     display: ['inline', 'inline-block', 'block', 'list-item', 'table-cell'],
-    'font-weight': ['inherit', 'normal', '400', '700', 'bold'],
-    'font-size': ['inherit', '1rem'],
+    'font-weight': ['normal', '400', '700', 'bold'],
+    'font-size': ['1rem'],
     'overflow-wrap': ['anywhere', 'normal', 'break-word'],
     fill: ['none', 'currentcolor'], stroke: ['currentcolor', 'none'],
   },
@@ -1479,7 +1479,19 @@ const DOM_TAGS = new Set(('table thead tbody tfoot tr td th caption blockquote '
   + 'aside body button dialog footer header html main mobile-starlight-toc '
   + 'nav path select site-search sl-sidebar-pane sl-sidebar-restore '
   + 'sl-sidebar-state-persist starlight-lang-select starlight-menu-button '
-  + 'starlight-theme-select starlight-toc svg time').split(' '));
+  + 'starlight-theme-select starlight-toc svg time '
+  // I1: rendered foreign content. Inline SVG/MathML elements are
+  // real DOM on tray pages (icons) or markdown pages, so their
+  // local names belong to the inventory once any namespace prefix
+  // is stripped in parseCompound (svg|path, math|mi). Tags in no
+  // rendered source (canvas/iframe/...) stay foreign (non-blocking
+  // adjudication, review 6398271569).
+  + 'animate animatemotion animatetransform clippath desc filter '
+  + 'foreignobject image lineargradient marker mask metadata mpath '
+  + 'pattern radialgradient set stop switch textpath title tspan view '
+  + 'math mi mo mn ms mtext mrow mfrac msqrt mroot msub msup msubsup '
+  + 'munder mover munderover mtable mtr mtd mspace mpadded mphantom '
+  + 'merror mstyle semantics annotation annotation-xml').split(' '));
 function harvestDom(text, { strip = false } = {}) {
   const t = strip
     ? text.replace(/^---[\s\S]*?\n---/, ' ')
@@ -1575,10 +1587,9 @@ const fuzzyAgainst = (value, tokens, modifier) => {
 // it carries at least one identifying token and every one is
 // foreign. Bare pseudo/universal/attr-only compounds never restrict.
 function compoundRestrictsAway(c) {
-  // H7: a named namespace prefix (svg|span, [svg|href]) can never
-  // match this DOM -- @namespace is banned by cssParseViolations,
-  // so the prefix is undeclared and browsers drop the rule.
-  if (c.foreignNamespace) return true;
+  // I1: namespace prefixes are stripped in parseCompound, so a
+  // named-namespace compound restricts away only when its local
+  // tokens are all foreign (foo|canvas), never on the prefix.
   if (c.universalImplied || c.fuzzyClass || c.fuzzyId) return false;
   const tokens = [
     ...c.classes.map((x) => knownClass(x)),
@@ -1612,22 +1623,21 @@ function parseCompound(compound) {
     }
     rest = rest.slice(0, m.index) + rest.slice(j);
   }
-  // H7 namespace normalization: |tag and *|tag match the HTML
-  // inventory exactly like tag; a named prefix (svg|span) is a
-  // foreign namespace and restricts away (see
-  // compoundRestrictsAway). |.sp-seal / *|.sp-seal keep their
-  // class tokens. Attribute names normalize the same way
-  // ([*|class~=...], [|id=...]); a named attribute namespace
-  // ([svg|href]) is likewise foreign.
-  let foreignNamespace = false;
+  // I1 namespace normalization (review 6398271569): ANY namespace
+  // prefix -- empty (|tag), universal (*|tag) or named (svg|path,
+  // foo|path, math|mi, SVG|PATH) -- is stripped in this layer and
+  // the local name matches the DOM inventory exactly like the bare
+  // tag (ns|* -> *). @namespace is banned, but the guard fails
+  // closed: inline SVG icons (path/rect/circle) render on every
+  // tray page, so svg|path must judge as path, never restrict
+  // away on the prefix. |.sp-seal / svg|*.sp-seal keep their class
+  // tokens; attribute names strip the same way ([foo|class~=...],
+  // [svg|href] -> href).
   let element = null;
-  const nsMatch = /^(\*|[a-z][\w-]*)?\|/.exec(rest);
+  const nsMatch = /^(\*|[a-z][\w-]*)?\|/i.exec(rest);
   if (nsMatch && !rest.startsWith('[')) {
-    const prefix = nsMatch[1] ?? '';
-    if (prefix && prefix !== '*') foreignNamespace = true;
     const after = rest.slice(nsMatch[0].length);
     element = /^([a-z][\w-]*|\*)/i.exec(after)?.[1]?.toLowerCase() ?? null;
-    if (foreignNamespace) element = null;
   } else {
     element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
   }
@@ -1646,7 +1656,7 @@ function parseCompound(compound) {
     // the pipe.
     const am = /^\s*(?:(\*|[a-z][\w-]*)?\|)?([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?\s*([is])?\s*$/i.exec(x[1]);
     if (!am) return null;
-    if (am[1] && am[1] !== '*') foreignNamespace = true;
+    // I1: attribute namespace prefix stripped, local name judged.
     const name = am[2].toLowerCase();
     const modifier = am[7]?.toLowerCase() ?? null;
     let value = am[4] ?? am[5] ?? am[6] ?? null;
@@ -1685,7 +1695,7 @@ function parseCompound(compound) {
   // Fail closed as universal-may-match.
   const universalImplied = restricted && !element && classes.length === 0
     && !id && attrs.length === 0 && pseudos.length === 0;
-  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, fuzzyId, foreignFuzzy, universalImplied, foreignNamespace };
+  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, fuzzyId, foreignFuzzy, universalImplied };
 }
 function selectorTargets(sel) {
   const targets = new Set();
@@ -1694,8 +1704,6 @@ function selectorTargets(sel) {
     if (!parts.length) continue;
     const parsed = parts.map((p) => ({ ...parseCompound(p.compound), comb: p.comb }));
     const final = parsed[parsed.length - 1];
-    // H7: named-namespace final (svg|span) never matches this DOM.
-    if (final.foreignNamespace) continue;
     // Ancestor chain: compounds after the last sibling combinator.
     let start = 0;
     parsed.forEach((p, i) => { if (i > 0 && (p.comb === '+' || p.comb === '~')) start = i; });
@@ -1714,7 +1722,7 @@ function selectorTargets(sel) {
       || p.pseudos.some((x) => !['hover', 'focus-within', 'focus-visible', 'focus', 'active',
         'link', 'visited', 'any-link', 'root'].includes(x)));
     const add = (t) => targets.add(t + '|' + state + (restricted ? '|restricted' : '')
-      + (final.pseudoElement ? '|pseudo' : ''));
+      + (final.pseudoElement ? '|pseudo-' + final.pseudoElement : ''));
     const fc = new Set(final.classes);
     if (final.fuzzyClass) { add('catsTray'); add('rowsTray'); add('navBtn'); add('pagerBtn'); add('rail'); }
     if (fc.has('sp-cats')) add('catsTray');
@@ -2188,7 +2196,6 @@ function ancestorMayMatch(sel) {
     // genuinely foreign ancestor compound restricts away.
     if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
     const final = parsed[parsed.length - 1];
-    if (final.foreignNamespace) continue;
     // [class*="probe"] alone matches no inventory element.
     if (final.foreignFuzzy && final.classes.every((c) => !knownClass(c))
       && !final.id && (!final.element || !knownTag(final.element))) continue;
@@ -2236,7 +2243,6 @@ function riskBackgroundViolation(sel, prop, value) {
     const parsed = parts.map((x) => parseCompound(x.compound));
     if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
     const final = parsed[parsed.length - 1];
-    if (final.foreignNamespace) continue;
     const fc = new Set(final.classes);
     const level = [...fc].map((c) => /^risk-(high|medium|low|unreviewed)$/.exec(c)?.[1])
       .find(Boolean) ?? null;
@@ -2253,6 +2259,55 @@ function riskBackgroundViolation(sel, prop, value) {
     if (!allowed.includes(value)) return true;
   }
   return false;
+}
+// I2 CSS-wide value family (review 6398271569): inherit/initial/
+// unset/revert/revert-layer are one family, modeled here in the
+// normalization layer -- not as per-selector allowed-table entries.
+// A CSS-wide value on a may-match selector passes only as an exact
+// shipped tuple (font: inherit on .sp-search input/button,
+// .sp-sort select); bare tags (span{color:inherit}), shipped-class
+// overrides (.sp-seal{color:inherit}) and universal forms judge
+// exactly like initial/unset. Foreign selectors never reach here.
+const CSS_WIDE_VALUES = new Set(['inherit', 'initial', 'unset',
+  'revert', 'revert-layer']);
+// I3 ::selection value modeling: selection paint is legal when
+// visible (color: red on .sp-cats::selection is a legal style);
+// only the invisible value family is blocked (transparent /
+// alpha-0 colors, background none/transparent), plus hiding
+// declarations (opacity/visibility/...) via the pseudo branch.
+function isInvisibleColor(value) {
+  if (value === 'transparent') return true;
+  if (/^#(?:[0-9a-f]{4}|[0-9a-f]{8})$/.test(value)
+    && /0{1,2}$/.test(value.slice(value.length === 5 ? 4 : 7))) return true;
+  const fn = /^(?:rgba?|hsla?)\(([^)]*)\)$/.exec(value);
+  if (fn) {
+    const alpha = /(?:,|\/)\s*([\d.]+%?)\s*$/.exec(fn[1])?.[1];
+    if (alpha !== undefined && parseFloat(alpha) === 0) return true;
+  }
+  return false;
+}
+function selectionLegalPaint(prop, value) {
+  if (['color', '-webkit-text-fill-color', 'text-decoration-color'].includes(prop)) {
+    return !isInvisibleColor(value);
+  }
+  if (prop === 'background' || prop === 'background-color') {
+    return value !== 'none' && !isInvisibleColor(value)
+      && !value.split(/\s+/).some(isInvisibleColor);
+  }
+  return false;
+}
+// Final pseudo-element of a selector (after :is expansion), or
+// null; a genuinely foreign ancestor chain restricts away first.
+function finalPseudoElement(sel) {
+  for (const expanded of expandSelectorAlternatives(sel)) {
+    const parts = splitCompounds(expanded);
+    if (!parts.length) continue;
+    const parsed = parts.map((x) => parseCompound(x.compound));
+    if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
+    const final = parsed[parsed.length - 1];
+    if (final.pseudoElement) return final.pseudoElement;
+  }
+  return null;
 }
 function selectorEquivalenceViolations(css) {
   const violations = [];
@@ -2286,6 +2341,12 @@ function selectorEquivalenceViolations(css) {
           }
           continue;
         }
+        // I3: visible ::selection paint is legal even on guarded
+        // ancestors (.sp-cats::selection{color:red}); invisible
+        // selection values fall through and fail closed below.
+        const selectionPaint = finalPseudoElement(sel) === 'selection'
+          && selectionLegalPaint(prop, value);
+        if (selectionPaint) continue;
         if (ancestorMayMatch(sel)) {
           const atuple = [origin, ctx, canon, prop, value, imp].join('|');
           // Same shipped value with !important is the same visual.
@@ -2305,6 +2366,13 @@ function selectorEquivalenceViolations(css) {
         const tuple = [origin, ctx, canon, prop, value, imp].join('|');
         if (SHIPPED_TUPLES.has(tuple) || E_TUPLES.has(tuple)
           || ANCESTOR_TUPLES.has(tuple) || DOM_TUPLES.has(tuple)) continue;
+        // I2: CSS-wide family, exact shipped tuples already passed
+        // above; anything else on a may-match selector fails closed
+        // (selection paint exempted earlier: visible by modeling).
+        if (CSS_WIDE_VALUES.has(value)) {
+          violations.push(`css-wide value not shipped: ${sel} { ${prop}: ${d.value} }`);
+          continue;
+        }
         // H6: risk background slot pinned to shipped risk values
         // (transparent/none/inherit/... erasure fails closed even
         // though descendantContent allows transparent generally).
@@ -2324,9 +2392,13 @@ function selectorEquivalenceViolations(css) {
           const states = flags.includes('restricted') || (imp === '1' && state === 'base')
             ? ['base', 'hover', 'focus'] : [state];
           let ok = true;
-          if (flags.includes('pseudo')) {
+          const pseudoFlag = flags.find((f) => f.startsWith('pseudo-'));
+          if (pseudoFlag) {
             ok = (prop === 'content' && ['none', 'normal'].includes(value))
-              || (prop === 'display' && value === 'none');
+              || (prop === 'display' && value === 'none')
+              // I3: ::selection visible paint legal, invisible blocked.
+              || (pseudoFlag === 'pseudo-selection'
+                && selectionLegalPaint(prop, value));
           } else {
             for (const st of states) {
               for (const c of contexts) {
@@ -2848,6 +2920,51 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     '[*|id="search"] span { opacity: 0; }',
     '.sp-main |span { opacity: 0; }',
   ]) caught(rule);
+  // 25. Round-8 I1-I3 (review 6398271569): namespace stripping,
+  //     CSS-wide value family, ::selection invisible-value model.
+  for (const rule of [
+    // I1 originals: named namespace prefixes strip to local name
+    'svg|path { display: none; }', 'svg|rect { opacity: 0; }',
+    'svg|circle { opacity: 0; }', 'svg|svg { opacity: 0; }',
+    'svg|* { opacity: 0; }', 'foo|path { display: none; }',
+    'math|mi { opacity: 0; }',
+    // I1 siblings: family x tag, ancestors, :is, attr ns, case
+    'svg|span { opacity: 0; }', 'svg|div { opacity: 0; }',
+    'foo|span { opacity: 0; }', 'math|span { opacity: 0; }',
+    'foo|* { opacity: 0; }', 'math|* { opacity: 0; }',
+    'svg|image { opacity: 0; }', 'svg|text { opacity: 0; }',
+    'math|mo { opacity: 0; }', 'math|mfrac { opacity: 0; }',
+    'SVG|PATH { opacity: 0; }', 'Svg|Rect { opacity: 0; }',
+    'svg|div span { opacity: 0; }', 'div svg|span { opacity: 0; }',
+    'svg|ul li { opacity: 0; }', '.sp-main svg|path { opacity: 0; }',
+    ':is(svg|path) { opacity: 0; }', ':where(foo|span) { opacity: 0; }',
+    'svg|*.sp-seal { opacity: 0; }', 'foo|span.sp-seal { opacity: 0; }',
+    '[svg|href] { opacity: 0; }', '[foo|class~="sp-seal"] { opacity: 0; }',
+    '[math|id="search"] span { opacity: 0; }',
+    'svg|path { fill: transparent; }', 'svg|span { color: inherit; }',
+    // I2 originals + value family x tag cross
+    'span { color: inherit; }', 'span { color: initial; }',
+    'span { color: unset; }', 'span { color: revert; }',
+    'span { color: revert-layer; }', 'span { all: inherit; }',
+    'div { color: inherit; }', 'a { color: inherit; }',
+    'li { color: inherit; }', 'strong { color: inherit; }',
+    'code { color: inherit; }', 'p { color: revert; }',
+    'span { font-weight: inherit; }', 'span { font-size: inherit; }',
+    'span { background: inherit; }', 'span { all: initial; }',
+    'span { all: unset; }', '.sp-seal { color: inherit; }',
+    '.sp-cats li { color: inherit; }', '* { color: inherit; }',
+    'span { color: inherit !important; }',
+    '.sp-main span { color: inherit; }',
+    // I3 caught: invisible selection values only
+    '::selection { color: transparent; }',
+    '::selection { background: transparent; }',
+    '::selection { background-color: transparent; }',
+    '.sp-cats::selection { color: transparent; }',
+    '.sp-cats::selection { background: none; }',
+    '::selection { color: rgba(0, 0, 0, 0); }',
+    '::selection { opacity: 0; }',
+    '::selection { visibility: hidden; }',
+  ]) caught(rule);
   // Inventory loop: every real class, id-ancestor and tag fails
   // closed under a hiding declaration, no hand list involved.
   // Variant classes with a colon (lg:sl-flex) cannot be spelled
@@ -2868,9 +2985,12 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   assert.deepEqual(hoverViolations(appended('#probe span { opacity: 0; }')), []);
   assert.deepEqual(hoverViolations(appended('.probe { opacity: 0; }')), []);
   assert.deepEqual(hoverViolations(appended('.probe::before { content: ""; }')), []);
-  // H1/H2/H4/H7 legal foreign: s-flag case mismatch, i-flag
-  // foreign values, single-dash lookalikes, non-schema tags and
-  // named-namespace selectors never match this DOM.
+  // H1/H2/H4 legal foreign: s-flag case mismatch, i-flag foreign
+  // values, single-dash lookalikes and non-schema tags never match
+  // this DOM. I1: a namespace prefix on a foreign local name
+  // (foo|canvas) stays legal exactly like the bare foreign tag;
+  // I3: visible ::selection paint is legal on guarded and foreign
+  // selectors alike.
   for (const rule of [
     '[class="SP-SEAL" s] { opacity: 0; }',
     '[class="PROBE" i] { opacity: 0; }',
@@ -2886,9 +3006,15 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     'menu { opacity: 0; }', 'search { opacity: 0; }',
     'data { opacity: 0; }', 'output { opacity: 0; }',
     'bdo { opacity: 0; }',
-    'svg|span { opacity: 0; }', 'svg|div { opacity: 0; }',
+    'foo|canvas { opacity: 0; }', 'svg|canvas { opacity: 0; }',
+    'math|canvas { opacity: 0; }', 'foo|probe { opacity: 0; }',
     '.probe::selection { color: transparent; }',
-    'span { display: inline; }', 'span { color: inherit; }',
+    '.probe::selection { color: red; }',
+    '.sp-cats::selection { color: red; }',
+    '::selection { color: red; }',
+    '::selection { background: #f1e8d2; }',
+    '.sp-rows::selection { background-color: #122a5e; color: #fff; }',
+    'span { display: inline; }',
     'path { fill: none; }', 'code { font-weight: 700; }',
     '.probe .sp-seal { background: transparent; }',
     '.probe { background: transparent; }',
