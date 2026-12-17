@@ -282,7 +282,7 @@ get_skill {quotedSlug}</pre></dd>
         if (!authorsDoc || !stars) return;
         const author = (authorsDoc.authors ?? []).find((a) => a.slug === authorSlug);
         if (!author) return;
-        const total = sumAuthorStars(stars, author.skills ?? [], resolveStarEntry);
+        const total = sumAuthorStars(stars, author.skills, resolveStarEntry);
         if (total === null) return;
         for (const el of totalEls) el.textContent = String(total);
       })

@@ -40,7 +40,19 @@ export function normalizeAuthor(data) {
     if (names.length > 0) return names.join(', ');
   }
   const meta = data.metadata;
-  if (meta && typeof meta === 'object') return clean(meta.author);
+  if (meta && typeof meta === 'object') {
+    for (const src of [meta, meta.hermes]) {
+      if (!src || typeof src !== 'object') continue;
+      const one = clean(src.author) ?? clean(src.authors);
+      if (one) return one;
+      for (const list of [src.author, src.authors]) {
+        if (Array.isArray(list)) {
+          const names = list.map(clean).filter(Boolean);
+          if (names.length > 0) return names.join(', ');
+        }
+      }
+    }
+  }
   return undefined;
 }
 

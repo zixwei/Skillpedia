@@ -11,11 +11,12 @@ import { fileURLToPath } from 'node:url';
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (rel) => readFileSync(join(SITE, rel), 'utf8');
 const pages = [];
+const pageFiles = [];
 (function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, e.name);
     if (e.isDirectory()) walk(p);
-    else if (e.name.endsWith('.astro')) pages.push(readFileSync(p, 'utf8'));
+    else if (e.name.endsWith('.astro')) { const text = readFileSync(p, 'utf8'); pages.push(text); pageFiles.push({ rel: p.slice(SITE.length + 1), text }); }
   }
 })(join(SITE, 'src/pages'));
 const allPages = pages.join('\n');
@@ -133,22 +134,29 @@ test('author surfaces wrap unbroken tokens; relevance restore is node snapshot',
 });
 
 test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => {
-  // B3 guard: concatenated-pages regex let author pages ship the old
-  // plain-text nav. Assert the pattern on each page individually.
-  for (const rel of [
-    'src/pages/index.astro',
-    'src/pages/search.astro',
-    'src/pages/category/index.astro',
-    'src/pages/authors/index.astro',
-    'src/pages/authors/[author].astro',
-  ]) {
-    let page;
-    try { page = read(rel); } catch { continue; }
-    if (!page.includes('sp-topbar')) continue;
+  // B3 guard: derive the page set by walking src/pages (no hand list to
+  // drift), hard-fail on unreadable pages (walk above throws), and assert
+  // icon+label+href inside each individual button block so removing one
+  // button's icon cannot lazy-match across </a> to a neighbour's svg.
+  const expected = [
+    ['Browse skills', 'skills/'],
+    ['Categories', 'category/'],
+    ['Authors', 'authors/'],
+    ['Search', 'search/'],
+    ['Submit a skill', 'contributing/'],
+  ];
+  const topbarPages = pageFiles.filter(({ text }) => text.includes('sp-topbar'));
+  assert.ok(topbarPages.length >= 7, 'topbar page set derived, got ' + topbarPages.length);
+  for (const { rel, text: page } of topbarPages) {
     assert.match(page, /<nav class="sp-nav"/, rel + ' uses sp-nav');
-    for (const label of ['Browse skills', 'Categories', 'Authors', 'Search', 'Submit a skill']) {
-      assert.match(page, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span>' + label + '</span>'), rel + ' has icon+text ' + label);
-    }
     assert.doesNotMatch(page, /<nav>\s*<a /, rel + ' has no plain-text nav');
+    const blocks = [...page.matchAll(/<a class="sp-nav-btn"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+    assert.equal(blocks.length, expected.length, rel + ' has ' + expected.length + ' nav buttons');
+    blocks.forEach((block, i) => {
+      const [label, href] = expected[i];
+      assert.ok(block.includes('href={`${base}' + href + '`}'), rel + ' button ' + i + ' href ' + href);
+      assert.match(block, /<svg class="sp-icon"/, rel + ' button ' + label + ' has its own icon');
+      assert.ok(block.includes('<span>' + label + '</span>'), rel + ' button ' + i + ' label ' + label);
+    });
   }
 });

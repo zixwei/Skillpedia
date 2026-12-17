@@ -169,7 +169,13 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
             fetch(STARS_JSON_URL)
               .then((r) => (r.ok ? r.json() : null))
               .then((data) => {
-                if (data) {
+                // Malformed-shape 200 must not claim "Sorted by stars"
+                // while relevance is kept (M5 residual): only a payload
+                // with a stars/counts table counts as usable.
+                const usable = data && typeof data === 'object' && !Array.isArray(data) &&
+                  ((data.stars && typeof data.stars === 'object') ||
+                   (data.counts && typeof data.counts === 'object'));
+                if (usable) {
                   starsData = data;
                   if (select.value === 'stars') { note.hidden = false; applyStarSort(); }
                 } else {

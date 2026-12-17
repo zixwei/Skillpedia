@@ -90,10 +90,10 @@ export function resolveStarEntry(starsJson, slug) {
   if (!table) return null;
   const entry = table[slug];
   if (entry === undefined || entry === null) return { url: null, count: 0 };
-  if (typeof entry === 'number') return { url: null, count: entry };
+  if (typeof entry === 'number') return Number.isFinite(entry) && entry >= 0 ? { url: null, count: entry } : null;
   if (typeof entry !== 'object') return null;
   const count = entry.stars ?? entry.count;
-  if (typeof count !== 'number') return null;
+  if (typeof count !== 'number' || !Number.isFinite(count) || count < 0) return null;
   return {
     url: typeof entry.discussion === 'string' ? entry.discussion : null,
     count,

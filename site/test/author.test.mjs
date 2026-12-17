@@ -131,3 +131,24 @@ test('api entry and authors document carry stated author', () => {
   assert.deepEqual(doc.authors[0].skills, ['s1']);
   assert.match(doc.note, /recognition signal only/);
 });
+
+test('M3/M4/M6 pinned: casing tie both orders, author shapes, non-array', () => {
+  for (const skills of [
+    [{ slug: 'a', author: 'Renat' }, { slug: 'b', author: 'renat' }],
+    [{ slug: 'b', author: 'renat' }, { slug: 'a', author: 'Renat' }],
+  ]) {
+    const { authors } = buildAuthorIndex(skills);
+    assert.equal([...authors.values()][0].name, 'Renat');
+  }
+  assert.equal(normalizeAuthor({ author: ['a', ' b '] }), 'a, b');
+  assert.equal(normalizeAuthor({ authors: 'a, b' }), 'a, b');
+  assert.equal(normalizeAuthor({ metadata: { author: ['x', 'y'] } }), 'x, y');
+  assert.equal(normalizeAuthor({ metadata: { authors: 'z' } }), 'z');
+  assert.equal(normalizeAuthor({ metadata: { hermes: { author: 'h' } } }), 'h');
+  assert.equal(normalizeAuthor({ author: { name: 'nope' } }), undefined);
+  for (const bad of [null, 42, 'x', {}]) {
+    const { authors, bySkill } = buildAuthorIndex(bad);
+    assert.equal(authors.size, 0);
+    assert.equal(bySkill.size, 0);
+  }
+});
