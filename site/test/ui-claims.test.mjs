@@ -162,3 +162,22 @@ test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => 
     });
   }
 });
+
+test('warm ivory card tray: cream dominant, blue/gold accents, 300ms lift', () => {
+  const css = read('src/styles/custom.css');
+  assert.match(css, /--sp-paper: #f9f2e2/);
+  assert.match(css, /--sp-tray: #f1e8d2/);
+  assert.match(css, /--sp-card-selected: #fffdf8/);
+  assert.match(css, /--sp-navy: #122a5e/);
+  assert.match(css, /--sp-gold: #7c4d0a/);
+  // Accents come from the logo; the reference site orange never lands.
+  assert.doesNotMatch(css, /#e86a2c|#f25a1d/i);
+  // Tray + idle-flat + hover/focus lift, paint-only motion.
+  assert.match(css, /\.sp-cats, \.sp-rows \{[^}]*background: var\(--sp-tray\); border-radius: 24px/);
+  assert.match(css, /--sp-lift: background-color 300ms ease-out, box-shadow 300ms ease-out, transform 300ms ease-out/);
+  assert.match(css, /\.sp-cats li:hover, \.sp-cats li:focus-within,[\s\S]*?background-color: var\(--sp-card-selected\);[\s\S]*?box-shadow: var\(--sp-card-shadow\);[\s\S]*?transform: translateY\(-2px\)/);
+  assert.doesNotMatch(css, /transition:[^;]*(width|height|padding|margin|top|left)/);
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
+  // Icon + text nav survives the restyle (labels asserted per page above).
+  assert.match(css, /\.sp-nav-btn \{[^}]*border-radius: 999px/);
+});
