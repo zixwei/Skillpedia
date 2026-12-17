@@ -4,7 +4,7 @@
 // the rendered build is covered by CI.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, readdirSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -1426,42 +1426,169 @@ function splitCompounds(sel) {
 // (.probe span, #probe span stay legal). Mixed known+foreign
 // compounds fail closed. Pseudo-element-only compounds are
 // universal-may-match: ::before paints over every element.
-const DOM_CLASSES = new Set();
-const DOM_IDS = new Set();
+// Round-7 H2-H5: the inventory is the rendered DOM, not just
+// src/pages. Sources, unioned: (1) src/pages .astro markup;
+// (2) Starlight layout components (the .page/.main-frame/
+// .content-panel/.sidebar-pane/... ancestors and site-search/
+// dialog custom elements every page renders inside) -- derived
+// at test runtime from node_modules/@astrojs/starlight/components
+// when installed (CI runs npm ci before npm test), with the
+// snapshot below (extracted from @astrojs/starlight 0.34.8, the
+// package-lock version) so a bare checkout without node_modules
+// guards the same tokens; (3) Pagefind UI DOM (bare .pagefind-ui
+// root plus pagefind-ui__*/--* generated family, H2);
+// (4) sanitizer schema tagNames (hast-util-sanitize 5.0.2
+// defaultSchema via rehype-sanitize 6.0.0, derived from the
+// installed package when present, snapshot below otherwise)
+// plus the markdown-HTML tags cite/abbr/dfn the Starlight
+// pipeline renders (H4) -- tags outside the schema (canvas,
+// iframe, object, embed, progress, meter, address, hgroup,
+// menu, search, data, output, bdo) stay foreign on purpose;
+// (5) generated families: sl-*, risk-<level>, language-<lang>
+// code classes the sanitizer keeps on code/pre/span (H5),
+// starlight-* aside variants, level-h<n> TOC entries.
+const DOM_CLASSES = new Set(('actions auto caret close-menu content-panel copy '
+  + 'dark dark:sl-hidden dialog-frame display-current dropdown group-label '
+  + 'header hero hero-html icon kudos label-icon large level-h lg:sl-block '
+  + 'lg:sl-flex lg:sl-hidden light light:sl-hidden link-title main-frame '
+  + 'main-pane md:sl-block md:sl-flex md:sl-hidden meta mobile-preferences '
+  + 'open-menu page pagination-links print:block print:hidden right-group '
+  + 'right-sidebar right-sidebar-container right-sidebar-panel search-container '
+  + 'sidebar sidebar-content sidebar-pane site-title sl-anchor-icon '
+  + 'sl-anchor-link sl-banner sl-container sl-flex sl-heading-wrapper '
+  + 'sl-hidden sl-link-card sl-markdown-content social-icons sr-only src stack '
+  + 'tagline title-wrapper toggle top-level '
+  // Expressive-code frame rendered around Starlight code fences,
+  // and footnote/task-list classes the sanitizer schema allows.
+  + 'expressive-code ec-line frame has-title is-terminal title code line footnotes '
+  + 'task-list-item contains-task-list data-footnote-backref').split(' '));
+const DOM_IDS = new Set(('starlight__mobile-toc starlight__on-this-page '
+  + 'starlight__on-this-page--mobile starlight__search starlight__sidebar '
+  + 'theme-icons _top').split(' '));
 const DOM_TAGS = new Set(('table thead tbody tfoot tr td th caption blockquote '
   + 'video audio source track figure figcaption details summary h3 h4 h5 h6 '
   + 'em b i u s sub sup mark time dl dt dd small article footer fieldset '
   + 'legend textarea option optgroup circle line polyline polygon ellipse '
-  + 'text use g defs symbol').split(' '));
-for (const { text } of pageFiles) {
-  for (const m of text.matchAll(/class\s*=\s*"([^"]*)"|class\s*=\s*'([^']*)'/g)) {
-    for (const c of (m[1] ?? m[2]).split(/\s+/)) if (c) DOM_CLASSES.add(c);
+  + 'text use g defs symbol '
+  // hast-util-sanitize defaultSchema tagNames (full list) plus
+  // cite/abbr/dfn markdown HTML (H4).
+  + 'a b br code dd del div dl dt em h1 h2 hr i img input ins kbd li ol p '
+  + 'picture pre q rp rt ruby s samp section span strike strong sub summary '
+  + 'sup tt ul var cite abbr dfn '
+  // Starlight layout/custom elements (H3).
+  + 'aside body button dialog footer header html main mobile-starlight-toc '
+  + 'nav path select site-search sl-sidebar-pane sl-sidebar-restore '
+  + 'sl-sidebar-state-persist starlight-lang-select starlight-menu-button '
+  + 'starlight-theme-select starlight-toc svg time').split(' '));
+function harvestDom(text, { strip = false } = {}) {
+  const t = strip
+    ? text.replace(/^---[\s\S]*?\n---/, ' ')
+      .replace(/<script[\s\S]*?<\/script>/g, ' ')
+      .replace(/<style[\s\S]*?<\/style>/g, ' ')
+    : text;
+  for (const m of t.matchAll(/class\s*=\s*"([^"]*)"|class\s*=\s*'([^']*)'/g)) {
+    for (const c of (m[1] ?? m[2]).split(/\s+/)) if (c && !c.includes('{')) DOM_CLASSES.add(c);
   }
-  for (const m of text.matchAll(/class\s*=\s*\{`([^`]*)`\}/g)) {
+  for (const m of t.matchAll(/class\s*=\s*\{`([^`]*)`\}/g)) {
     for (const c of m[1].replace(/\$\{[^}]*\}/g, ' ').split(/\s+/)) if (c) DOM_CLASSES.add(c);
   }
-  for (const m of text.matchAll(/\bid\s*=\s*"([^"]*)"|\bid\s*=\s*'([^']*)'/g)) {
+  for (const m of t.matchAll(/class:list\s*=\s*\{([^}]*)\}/g)) {
+    for (const q of m[1].matchAll(/'([^']*)'|"([^"]*)"/g)) {
+      for (const c of (q[1] ?? q[2]).split(/\s+/)) if (c) DOM_CLASSES.add(c);
+    }
+  }
+  for (const m of t.matchAll(/\bid\s*=\s*"([^"]*)"|\bid\s*=\s*'([^']*)'/g)) {
     DOM_IDS.add(m[1] ?? m[2]);
   }
-  for (const m of text.matchAll(/<([a-z][a-z0-9-]*)/g)) DOM_TAGS.add(m[1]);
+  for (const m of t.matchAll(/<([a-z][a-z0-9-]*)/g)) {
+    // Non-rendered framework tags stay foreign; page markup keeps
+    // its historical harvest (head/link/script already counted).
+    if (strip && ['head', 'link', 'meta', 'title', 'base', 'script',
+      'style', 'template', 'slot'].includes(m[1])) continue;
+    DOM_TAGS.add(m[1]);
+  }
 }
-const GENERATED_CLASS = /^(pagefind-ui(__|--)|sl-|risk-)/;
+for (const { text } of pageFiles) harvestDom(text);
+// Runtime derivation from the installed packages (CI: npm ci runs
+// before npm test). Union only: a package update can add guarded
+// tokens, never silently drop the snapshot above. Any read
+// failure keeps the snapshot (bare checkout without node_modules).
+try {
+  const starlightComponents = join(SITE, 'node_modules/@astrojs/starlight/components');
+  if (existsSync(starlightComponents)) {
+    (function walkFramework(dir) {
+      for (const e of readdirSync(dir, { withFileTypes: true })) {
+        const p = join(dir, e.name);
+        if (e.isDirectory()) walkFramework(p);
+        else if (e.name.endsWith('.astro')) harvestDom(readFileSync(p, 'utf8'), { strip: true });
+      }
+    })(starlightComponents);
+  }
+  const schemaPath = join(SITE, 'node_modules/hast-util-sanitize/lib/schema.js');
+  if (existsSync(schemaPath)) {
+    const schema = readFileSync(schemaPath, 'utf8');
+    const tagNames = /tagNames:\s*\[([\s\S]*?)\]/.exec(schema)?.[1] ?? '';
+    for (const m of tagNames.matchAll(/'([a-z][a-z0-9-]*)'/g)) DOM_TAGS.add(m[1]);
+  }
+} catch { /* snapshot inventory above still applies */ }
+// H2+H5: bare Pagefind root is a real class (pagefind-ui with no
+// suffix); single-dash lookalikes (pagefind-ui-foo, language,
+// risk) stay foreign. language-<lang> is the sanitizer-kept code
+// class family.
+const GENERATED_CLASS = /^(pagefind-ui(__|--[\w-])|pagefind-ui$|sl-[\w-]|risk-[\w-]|language-[\w-]|starlight-[\w-]|level-h[1-6]$)/;
 const knownClass = (c) => DOM_CLASSES.has(c) || GENERATED_CLASS.test(c) || c === 'site-title';
-const knownId = (i) => DOM_IDS.has(i);
+const knownId = (i) => DOM_IDS.has(i) || /^user-content-/.test(i) || /^starlight__/.test(i);
 const knownTag = (t) => !!t && DOM_TAGS.has(t);
+// H1: an i-flag attribute value matches inventory tokens
+// case-insensitively, so canonicalize it to the inventory
+// spelling before lookup; s-flag and unflagged values are
+// case-sensitive and pass through untouched (SP-SEAL stays
+// foreign, SP-SEAL with i becomes sp-seal).
+const canonicalClassToken = (token, modifier) => {
+  if (modifier !== 'i') return token;
+  const lower = token.toLowerCase();
+  for (const c of DOM_CLASSES) if (c.toLowerCase() === lower) return c;
+  return GENERATED_CLASS.test(lower) || lower === 'site-title' ? lower : token;
+};
+const canonicalIdToken = (token, modifier) => {
+  if (modifier !== 'i') return token;
+  const lower = token.toLowerCase();
+  for (const i of DOM_IDS) if (i.toLowerCase() === lower) return i;
+  return /^user-content-/.test(lower) || /^starlight__/.test(lower) ? lower : token;
+};
 // Fuzzy class/id attribute ([class*="seal"], [id^="sea"]) may match
-// when its value substring-relates to any inventory token.
-const fuzzyAgainst = (value, tokens) => !!value
-  && [...tokens].some((g) => g.includes(value) || value.includes(g));
+// when its value substring-relates to any inventory token. The
+// i flag folds case on both sides (H1); generated families are
+// represented by a sample token each (H2/H5).
+const GENERATED_SAMPLES = ['pagefind-ui', 'pagefind-ui__result',
+  'pagefind-ui--reset', 'sl-markdown-content', 'risk-high',
+  'language-python', 'starlight-aside--note', 'site-title'];
+const fuzzyAgainst = (value, tokens, modifier) => {
+  if (!value) return false;
+  const v = modifier === 'i' ? value.toLowerCase() : value;
+  return [...tokens].some((g) => {
+    const t = modifier === 'i' ? g.toLowerCase() : g;
+    return t.includes(v) || v.includes(t);
+  });
+};
 // True only when the compound cannot match any inventory element:
 // it carries at least one identifying token and every one is
 // foreign. Bare pseudo/universal/attr-only compounds never restrict.
 function compoundRestrictsAway(c) {
+  // H7: a named namespace prefix (svg|span, [svg|href]) can never
+  // match this DOM -- @namespace is banned by cssParseViolations,
+  // so the prefix is undeclared and browsers drop the rule.
+  if (c.foreignNamespace) return true;
   if (c.universalImplied || c.fuzzyClass || c.fuzzyId) return false;
   const tokens = [
     ...c.classes.map((x) => knownClass(x)),
     ...(c.id ? [knownId(c.id)] : []),
     ...(c.element && c.element !== '*' ? [knownTag(c.element)] : []),
+    // A fuzzy class/id attribute whose value relates to no
+    // inventory token ([class*="probe"] span) restricts away
+    // exactly like .probe / #probe; mixed with a known token it
+    // still fails closed.
+    ...(c.foreignFuzzy ? [false] : []),
   ];
   return tokens.length > 0 && tokens.every((known) => !known);
 }
@@ -1485,29 +1612,71 @@ function parseCompound(compound) {
     }
     rest = rest.slice(0, m.index) + rest.slice(j);
   }
-  const pseudoElement = /::([\w-]+)/.exec(rest)?.[1]?.toLowerCase() ?? null;
-  const pseudos = [...rest.replace(/::[\w-]+(\([^)]*\))?/g, ' ')
+  // H7 namespace normalization: |tag and *|tag match the HTML
+  // inventory exactly like tag; a named prefix (svg|span) is a
+  // foreign namespace and restricts away (see
+  // compoundRestrictsAway). |.sp-seal / *|.sp-seal keep their
+  // class tokens. Attribute names normalize the same way
+  // ([*|class~=...], [|id=...]); a named attribute namespace
+  // ([svg|href]) is likewise foreign.
+  let foreignNamespace = false;
+  let element = null;
+  const nsMatch = /^(\*|[a-z][\w-]*)?\|/.exec(rest);
+  if (nsMatch && !rest.startsWith('[')) {
+    const prefix = nsMatch[1] ?? '';
+    if (prefix && prefix !== '*') foreignNamespace = true;
+    const after = rest.slice(nsMatch[0].length);
+    element = /^([a-z][\w-]*|\*)/i.exec(after)?.[1]?.toLowerCase() ?? null;
+    if (foreignNamespace) element = null;
+  } else {
+    element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
+  }
+  // Class/id/pseudo tokens come from outside [...] so an
+  // attribute value like [data-x=".sp-seal"] cannot mint a class.
+  const restNoAttr = rest.replace(/\[[^\]]*\]/g, ' ');
+  const pseudoElement = /::([\w-]+)/.exec(restNoAttr)?.[1]?.toLowerCase() ?? null;
+  const pseudos = [...restNoAttr.replace(/::[\w-]+(\([^)]*\))?/g, ' ')
     .matchAll(/:([\w-]+)/g)].map((x) => x[1].toLowerCase());
-  const classes = [...rest.matchAll(/\.([\w-]+)/g)].map((x) => x[1]);
+  const classes = [...restNoAttr.matchAll(/\.([\w-]+)/g)].map((x) => x[1]);
   const attrs = [...rest.matchAll(/\[([^\]]+)\]/g)].map((x) => {
-    const am = /^\s*([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?/.exec(x[1]);
-    return am ? { name: am[1].toLowerCase(), op: am[2] ?? null, value: am[3] ?? am[4] ?? am[5] ?? null } : null;
+    // H1: capture the i/s case modifier after the value; H7:
+    // capture an optional namespace prefix on the name. The
+    // [href|="en"] dash-match operator must not be read as a
+    // namespace: the name group backtracks when no name follows
+    // the pipe.
+    const am = /^\s*(?:(\*|[a-z][\w-]*)?\|)?([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?\s*([is])?\s*$/i.exec(x[1]);
+    if (!am) return null;
+    if (am[1] && am[1] !== '*') foreignNamespace = true;
+    const name = am[2].toLowerCase();
+    const modifier = am[7]?.toLowerCase() ?? null;
+    let value = am[4] ?? am[5] ?? am[6] ?? null;
+    // type is an HTML case-insensitive attribute value in
+    // selectors even without the i flag ([type="SUBMIT"]).
+    if (value && (modifier === 'i' || name === 'type')
+      && name !== 'class' && name !== 'id') value = value.toLowerCase();
+    return { name, op: am[3] ?? null, value, modifier };
   }).filter(Boolean);
   for (const a of attrs) {
     if (a.name === 'class' && a.value && (a.op === '~=' || a.op === '=')) {
-      classes.push(...a.value.split(/\s+/).filter(Boolean));
+      classes.push(...a.value.split(/\s+/).filter(Boolean)
+        .map((c) => canonicalClassToken(c, a.modifier)));
     }
   }
   const fuzzyClass = attrs.some((a) => a.name === 'class' && a.value
     && ['*=', '^=', '$=', '|='].includes(a.op)
-    && (fuzzyAgainst(a.value, DOM_CLASSES) || GENERATED_CLASS.test(a.value)
-      || 'pagefind-ui__result'.includes(a.value) || 'sl-markdown-content'.includes(a.value)));
+    && (fuzzyAgainst(a.value, DOM_CLASSES, a.modifier)
+      || fuzzyAgainst(a.value, GENERATED_SAMPLES, a.modifier)
+      || GENERATED_CLASS.test(a.modifier === 'i' ? a.value.toLowerCase() : a.value)));
   const fuzzyId = attrs.some((a) => a.name === 'id' && a.value
-    && ['*=', '^=', '$=', '|='].includes(a.op) && fuzzyAgainst(a.value, DOM_IDS));
+    && ['*=', '^=', '$=', '|='].includes(a.op)
+    && fuzzyAgainst(a.value, DOM_IDS, a.modifier));
   const idAttr = attrs.find((a) => a.name === 'id' && a.value
     && (a.op === '=' || a.op === '~='));
-  const id = /#([\w-]+)/.exec(rest)?.[1] ?? idAttr?.value ?? null;
-  const element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
+  const id = /#([\w-]+)/.exec(restNoAttr)?.[1]
+    ?? (idAttr ? canonicalIdToken(idAttr.value, idAttr.modifier) : null);
+  const foreignFuzzy = attrs.some((a) => (a.name === 'class' || a.name === 'id')
+    && a.value && ['*=', '^=', '$=', '|='].includes(a.op))
+    && !fuzzyClass && !fuzzyId;
   // E1+F3: a compound left empty after :not()/:has() stripping has
   // an implied universal selector in a browser (:not(.probe)
   // matches the guarded elements themselves, :has(.sp-cats) matches
@@ -1516,7 +1685,7 @@ function parseCompound(compound) {
   // Fail closed as universal-may-match.
   const universalImplied = restricted && !element && classes.length === 0
     && !id && attrs.length === 0 && pseudos.length === 0;
-  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, fuzzyId, universalImplied };
+  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, fuzzyId, foreignFuzzy, universalImplied, foreignNamespace };
 }
 function selectorTargets(sel) {
   const targets = new Set();
@@ -1525,6 +1694,8 @@ function selectorTargets(sel) {
     if (!parts.length) continue;
     const parsed = parts.map((p) => ({ ...parseCompound(p.compound), comb: p.comb }));
     const final = parsed[parsed.length - 1];
+    // H7: named-namespace final (svg|span) never matches this DOM.
+    if (final.foreignNamespace) continue;
     // Ancestor chain: compounds after the last sibling combinator.
     let start = 0;
     parsed.forEach((p, i) => { if (i > 0 && (p.comb === '+' || p.comb === '~')) start = i; });
@@ -1671,9 +1842,25 @@ function contextClass(rule) {
 // unknown-class ancestor compound (.probe li) restricts the chain
 // away from the known DOM and stays legal.
 const ANCESTOR_CLASSES = new Set(['sp-body', 'sp-main', 'sp-cols', 'sp-hero',
-  'sp-topbar', 'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail']);
+  'sp-topbar', 'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail',
+  // H3: Starlight layout containers are ancestors of every
+  // guarded element, so container sabotage on them (display:
+  // inline, opacity, transform) needs a shipped tuple too.
+  'page', 'main-frame', 'content-panel', 'main-pane', 'sidebar-pane',
+  'sidebar', 'sidebar-content', 'right-sidebar', 'right-sidebar-container',
+  'right-sidebar-panel', 'header', 'title-wrapper', 'right-group',
+  'social-icons', 'search-container', 'dialog-frame', 'sl-markdown-content',
+  'expressive-code', 'frame', 'pagefind-ui']);
 const ANCESTOR_ELEMENTS = new Set(['html', 'body', 'div', 'section', 'header',
-  'nav', 'form', 'main', 'aside', 'footer', 'article', 'ul', 'li', 'fieldset', 'figure']);
+  'nav', 'form', 'main', 'aside', 'footer', 'article', 'ul', 'ol', 'li',
+  'fieldset', 'figure', 'dialog', 'site-search', 'sl-sidebar-pane',
+  'starlight-toc', 'mobile-starlight-toc',
+  // Container tags whose display/opacity sabotage guts a subtree;
+  // inline content tags (span, code, path, em, ...) stay with the
+  // descendant table so harmless declarations on them stay legal.
+  'table', 'thead', 'tbody', 'tfoot', 'tr', 'td', 'th', 'caption',
+  'dl', 'dt', 'dd', 'blockquote', 'pre', 'details', 'summary', 'label',
+  'button', 'select', 'textarea', 'picture', 'video', 'audio']);
 const ANCESTOR_TUPLES = new Set((`
 pre|mobile|.sp-cats li|padding|2px 0|0
 pre|mobile|.sp-cols|gap|24px|0
@@ -2001,6 +2188,10 @@ function ancestorMayMatch(sel) {
     // genuinely foreign ancestor compound restricts away.
     if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
     const final = parsed[parsed.length - 1];
+    if (final.foreignNamespace) continue;
+    // [class*="probe"] alone matches no inventory element.
+    if (final.foreignFuzzy && final.classes.every((c) => !knownClass(c))
+      && !final.id && (!final.element || !knownTag(final.element))) continue;
     if (final.fuzzyClass || final.fuzzyId) return true;
     // E1 universal-implied and E2 bare-id finals may match an
     // ancestor (or the guarded element); shipped tuples pin the
@@ -2011,13 +2202,55 @@ function ancestorMayMatch(sel) {
       && !final.id && final.attrs.length === 0) return true;
     const classesKnown = final.classes.every(knownClass);
     if (final.element === '*' && classesKnown) return true;
-    if (final.element && (ANCESTOR_ELEMENTS.has(final.element)
-      || knownTag(final.element)) && classesKnown) return true;
+    if (final.element && ANCESTOR_ELEMENTS.has(final.element)
+      && classesKnown) return true;
     if (final.classes.some((c) => ANCESTOR_CLASSES.has(c))) return true;
     if (final.pseudos.includes('root')) return true;
     if (!final.element && final.classes.length === 0 && !final.id && final.attrs.length) return true;
     if (!final.element && final.classes.length === 0 && !final.id
       && final.attrs.length === 0 && final.pseudos.length) return true;
+  }
+  return false;
+}
+// H6: risk seal/banner background erasure. The descendantContent
+// allowed table permits background transparent/none (harmless for
+// ordinary content), but .sp-seal/.sp-risk-banner paint #fff text
+// on var(--sp-<level>-bg): a transparent/none/inherit background
+// leaves white-on-cream, i.e. the risk label vanishes while the
+// shell stays. Pin the background slot of any selector that may
+// match a risk seal/banner element to the shipped risk values
+// only; exact shipped tuples still pass via the tuple snapshot
+// in selectorEquivalenceViolations. li.risk-<level> is a tray
+// card, not a seal/banner, and keeps its transparent card base.
+const RISK_BG_VALUES = {
+  high: ['var(--sp-high-bg)', '#b3261e'],
+  medium: ['var(--sp-medium-bg)', '#b45309'],
+  low: ['var(--sp-low-bg)', '#2f5d50'],
+  unreviewed: ['var(--sp-unreviewed-bg)', '#e8e0cb'],
+};
+function riskBackgroundViolation(sel, prop, value) {
+  if (prop !== 'background' && prop !== 'background-color') return false;
+  for (const expanded of expandSelectorAlternatives(sel)) {
+    const parts = splitCompounds(expanded);
+    if (!parts.length) continue;
+    const parsed = parts.map((x) => parseCompound(x.compound));
+    if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
+    const final = parsed[parsed.length - 1];
+    if (final.foreignNamespace) continue;
+    const fc = new Set(final.classes);
+    const level = [...fc].map((c) => /^risk-(high|medium|low|unreviewed)$/.exec(c)?.[1])
+      .find(Boolean) ?? null;
+    const sealOrBanner = fc.has('sp-seal') || fc.has('sp-risk-banner');
+    const elementOk = !final.element || ['*', 'span', 'div'].includes(final.element);
+    const fuzzyRisk = final.fuzzyClass && final.attrs.some((a) => a.name === 'class'
+      && a.value && ['seal', 'risk', 'banner'].some((k) => {
+        const v = a.modifier === 'i' ? a.value.toLowerCase() : a.value;
+        return v.includes(k) || k.includes(v);
+      }));
+    if (!((sealOrBanner && elementOk) || (level && elementOk) || fuzzyRisk)) continue;
+    const allowed = level ? RISK_BG_VALUES[level]
+      : Object.values(RISK_BG_VALUES).flat();
+    if (!allowed.includes(value)) return true;
   }
   return false;
 }
@@ -2072,6 +2305,13 @@ function selectorEquivalenceViolations(css) {
         const tuple = [origin, ctx, canon, prop, value, imp].join('|');
         if (SHIPPED_TUPLES.has(tuple) || E_TUPLES.has(tuple)
           || ANCESTOR_TUPLES.has(tuple) || DOM_TUPLES.has(tuple)) continue;
+        // H6: risk background slot pinned to shipped risk values
+        // (transparent/none/inherit/... erasure fails closed even
+        // though descendantContent allows transparent generally).
+        if (riskBackgroundViolation(sel, prop, value)) {
+          violations.push(`risk background erasure: ${sel} { ${prop}: ${d.value} } not a shipped risk value`);
+          continue;
+        }
         // A pre-segment tuple re-appended after the marker is the
         // superseded rule winning again: not in the snapshot under
         // this origin, and judged by the allowed table below.
@@ -2503,12 +2743,123 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     '@layer x { ::before { content: ""; } }',
     '@supports (display: block) { .sp-note { opacity: 0; } }',
   ]) caught(rule);
+  // 24. Round-7 H1-H7: normalization layer (i/s attribute
+  //     modifiers, namespace prefixes) over the rendered-DOM
+  //     inventory (Starlight layout, Pagefind root, sanitizer
+  //     schema tags, language-* code classes), plus the risk
+  //     seal/banner background pin.
+  for (const rule of [
+    // H1 attr i-flag: uppercase values match inventory folded
+    '[class="SP-SEAL" i] { opacity: 0; }',
+    '[class="SP-SEAL" i] { display: none; }',
+    '[class~="SP-HERO" i] h1 { display: none; }',
+    '[id="SEARCH" i] span { opacity: 0; }',
+    '[id="SEARCH" i] { opacity: 0; }',
+    '[class="SP-CATS" i] li { opacity: 0; }',
+    '[class="SP-HERO" i] .sp-count strong { opacity: 0; }',
+    '[class~="PAGEFIND-UI" i] { opacity: 0; }',
+    '[class*="SEAL" i] { opacity: 0; }',
+    '[class^="SP-SE" i] { opacity: 0; }',
+    '[class$="SEAL" i] { opacity: 0; }',
+    '[id^="SEA" i] span { opacity: 0; }',
+    '[id*="EARC" i] a { opacity: 0; }',
+    '[class="sp-seal" I] { opacity: 0; }',
+    '[class=SP-SEAL i] { opacity: 0; }',
+    "[class='SP-SEAL' i] { opacity: 0; }",
+    '[class="SP-SEAL RISK-HIGH" i] { opacity: 0; }',
+    '[CLASS="sp-seal"] { opacity: 0; }',
+    '[class="SP-MAIN" i] { opacity: 0; }',
+    '[class="LANGUAGE-PYTHON" i] { display: none; }',
+    // H2 Pagefind root .pagefind-ui (bare, no suffix)
+    '.pagefind-ui { opacity: 0; }',
+    '.pagefind-ui { visibility: hidden; }',
+    '#search .pagefind-ui { display: none; }',
+    '.pagefind-ui span { opacity: 0; }',
+    '.pagefind-ui a { opacity: 0; }',
+    '.pagefind-ui .pagefind-ui__result { opacity: 0; }',
+    '.pagefind-ui--reset { opacity: 0; }',
+    // H3 Starlight framework ancestors / layout elements
+    '.main-frame { opacity: 0; }', '.page { opacity: 0; }',
+    '.content-panel { opacity: 0; }', '.content-panel table { opacity: 0; }',
+    '.header { opacity: 0; }', '.main-pane { opacity: 0; }',
+    '.sidebar-pane { opacity: 0; }', '.right-sidebar { opacity: 0; }',
+    '.main-frame p { opacity: 0; }', '.main-frame:hover { opacity: 0; }',
+    'site-search { opacity: 0; }', 'dialog { opacity: 0; }',
+    'sl-sidebar-pane { opacity: 0; }', '.search-container { opacity: 0; }',
+    '.title-wrapper { opacity: 0; }', '.social-icons { opacity: 0; }',
+    '.right-group { opacity: 0; }', '.dialog-frame { opacity: 0; }',
+    '.sidebar { opacity: 0; }', '.sidebar-content { opacity: 0; }',
+    '.right-sidebar-panel { opacity: 0; }',
+    '.right-sidebar-container { opacity: 0; }',
+    '#starlight__sidebar span { opacity: 0; }',
+    '#starlight__search span { opacity: 0; }',
+    'starlight-toc { opacity: 0; }', 'starlight-menu-button { opacity: 0; }',
+    '.expressive-code { opacity: 0; }', '.ec-line { opacity: 0; }',
+    // H4 sanitizer-schema / markdown tags
+    'del { opacity: 0; }', 'ins { opacity: 0; }', 'kbd { opacity: 0; }',
+    'samp { opacity: 0; }', 'var { opacity: 0; }', 'cite { opacity: 0; }',
+    'q { opacity: 0; }', 'abbr { opacity: 0; }', 'dfn { opacity: 0; }',
+    'ruby { opacity: 0; }', 'rt { opacity: 0; }', 'rp { opacity: 0; }',
+    'strike { opacity: 0; }', 'picture { opacity: 0; }',
+    '.sl-markdown-content kbd { opacity: 0; }',
+    '.sl-markdown-content del { opacity: 0; }',
+    '.sl-markdown-content ins { opacity: 0; }',
+    '.sp-agent-strip del { opacity: 0; }', 'kbd.probe { opacity: 0; }',
+    'tt { opacity: 0; }', '.footnotes { opacity: 0; }',
+    '.task-list-item { opacity: 0; }',
+    // H5 language-* code classes
+    '.language-python { opacity: 0; }', '.language-bash { opacity: 0; }',
+    '.language-javascript { display: none; }',
+    '.language-python code { opacity: 0; }',
+    '.language-python span { opacity: 0; }',
+    'pre.language-yaml { opacity: 0; }',
+    // H6 risk seal/banner background erasure
+    '.sp-seal.risk-high { background: transparent; }',
+    '.sp-seal.risk-high { background: none; }',
+    '.sp-seal.risk-high { background-color: transparent; }',
+    '.sp-seal.risk-medium { background-color: transparent; }',
+    '.sp-seal.risk-low { background-color: transparent; }',
+    '.sp-seal.risk-unreviewed { background-color: transparent; }',
+    '.sp-risk-banner.risk-high { background: transparent; }',
+    '.sp-risk-banner.risk-medium { background: transparent; }',
+    '.sp-risk-banner.risk-low { background: transparent; }',
+    '.sp-seal.risk-high { background: transparent !important; }',
+    '.sp-seal { background: transparent; }',
+    '.sp-risk-banner { background: none; }',
+    '.risk-high { background: transparent; }',
+    '.risk-medium { background-color: transparent; }',
+    '[class~="sp-seal"] { background: transparent; }',
+    '[class*="seal"] { background: transparent; }',
+    '[class="SP-SEAL" i] { background: transparent; }',
+    '.sp-seal.risk-high { background: inherit; }',
+    '.sp-seal.risk-high { background: initial; }',
+    '.sp-seal.risk-high { background: unset; }',
+    '.sp-seal.risk-high { background: var(--sp-paper); }',
+    '.sp-seal.risk-high { background: var(--sp-low-bg); }',
+    '.sp-main .sp-seal { background: transparent; }',
+    // H7 namespace prefixes: |tag and *|tag match the inventory
+    '|span { opacity: 0; }', '|div { opacity: 0; }', '|a { opacity: 0; }',
+    '|li { opacity: 0; }', '|h1 { opacity: 0; }',
+    '*|span { opacity: 0; }', '*|div { opacity: 0; }', '*|* { opacity: 0; }',
+    '|* { opacity: 0; }', '|.sp-seal { opacity: 0; }',
+    '*|.sp-seal { opacity: 0; }', '|#search span { opacity: 0; }',
+    '[*|class~="sp-seal"] { opacity: 0; }',
+    '[|class="sp-seal"] { opacity: 0; }',
+    '[*|id="search"] span { opacity: 0; }',
+    '.sp-main |span { opacity: 0; }',
+  ]) caught(rule);
   // Inventory loop: every real class, id-ancestor and tag fails
   // closed under a hiding declaration, no hand list involved.
-  for (const c of DOM_CLASSES) caught(`.${c} { opacity: 0; }`);
+  // Variant classes with a colon (lg:sl-flex) cannot be spelled
+  // as a bare class selector without a banned escape, so they
+  // are probed in attribute form.
+  for (const c of DOM_CLASSES) {
+    if (/^[\w-]+$/.test(c)) caught(`.${c} { opacity: 0; }`);
+    else caught(`[class~="${c}"] { opacity: 0; }`);
+  }
   for (const i of DOM_IDS) caught(`#${i} span { opacity: 0; }`);
   for (const t of DOM_TAGS) caught(`${t} { opacity: 0; }`);
-  assert.ok(matrix >= 150, 'variant matrix covers >=150 probes, got ' + matrix);
+  assert.ok(matrix >= 300, 'variant matrix covers >=300 probes, got ' + matrix);
 
   // Legal baselines stay green under the equivalence guard.
   assert.deepEqual(hoverViolations(appended('.probe { transition: transform 300ms ease-out; }')), []);
@@ -2517,5 +2868,32 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   assert.deepEqual(hoverViolations(appended('#probe span { opacity: 0; }')), []);
   assert.deepEqual(hoverViolations(appended('.probe { opacity: 0; }')), []);
   assert.deepEqual(hoverViolations(appended('.probe::before { content: ""; }')), []);
+  // H1/H2/H4/H7 legal foreign: s-flag case mismatch, i-flag
+  // foreign values, single-dash lookalikes, non-schema tags and
+  // named-namespace selectors never match this DOM.
+  for (const rule of [
+    '[class="SP-SEAL" s] { opacity: 0; }',
+    '[class="PROBE" i] { opacity: 0; }',
+    '[id="PROBE" i] span { opacity: 0; }',
+    '[class*="probe" i] span { opacity: 0; }',
+    '.pagefind-uix { opacity: 0; }',
+    '.pagefind-ui-foo { opacity: 0; }',
+    '.language { opacity: 0; }', '.risk { opacity: 0; }',
+    'canvas { opacity: 0; }', 'iframe { opacity: 0; }',
+    'object { opacity: 0; }', 'embed { opacity: 0; }',
+    'progress { opacity: 0; }', 'meter { opacity: 0; }',
+    'address { opacity: 0; }', 'hgroup { opacity: 0; }',
+    'menu { opacity: 0; }', 'search { opacity: 0; }',
+    'data { opacity: 0; }', 'output { opacity: 0; }',
+    'bdo { opacity: 0; }',
+    'svg|span { opacity: 0; }', 'svg|div { opacity: 0; }',
+    '.probe::selection { color: transparent; }',
+    'span { display: inline; }', 'span { color: inherit; }',
+    'path { fill: none; }', 'code { font-weight: 700; }',
+    '.probe .sp-seal { background: transparent; }',
+    '.probe { background: transparent; }',
+  ]) {
+    assert.deepEqual(hoverViolations(appended(rule)), [], 'legal foreign stays green: ' + rule);
+  }
 });
 
