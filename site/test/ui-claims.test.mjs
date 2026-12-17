@@ -172,6 +172,15 @@ test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => 
 // The mutation-fixture test at the bottom pins every bypass class.
 const stripCssComments = (css) => css.replace(/\/\*[\s\S]*?\*\//g, ' ');
 
+// Browsers honor CSS escapes in selectors, property names and values
+// (trans\\ition, .sp-c\\61ts, or\\61nge), so decode before matching.
+function decodeCssEscapes(s) {
+  return s
+    .replace(/\\([0-9a-fA-F]{1,6})[ \t\n\r\f]?/g,
+      (_, h) => String.fromCodePoint(parseInt(h, 16) || 0xfffd))
+    .replace(/\\([\s\S])/g, '$1');
+}
+
 // Split on a separator that is not inside (), [] or a string.
 function splitTopLevel(s, sep) {
   const out = []; let depth = 0; let cur = ''; let quote = null;
@@ -211,7 +220,7 @@ function parseCssRules(css, context = []) {
     const semi = css.indexOf(';', i);
     if (open === -1) break;
     if (semi !== -1 && semi < open) { i = semi + 1; continue; } // @import etc.
-    const prelude = css.slice(i, open).trim().replace(/\s+/g, ' ');
+    const prelude = decodeCssEscapes(css.slice(i, open).trim()).replace(/\s+/g, ' ');
     let depth = 1; let j = open + 1; let quote = null;
     while (j < css.length && depth > 0) {
       const ch = css[j];
@@ -244,10 +253,11 @@ const selectorsOf = (rule) => splitTopLevel(rule.prelude, ',').map((s) => s.repl
 function declarationsOf(rule) {
   return splitTopLevel(rule.body, ';').map((d) => {
     const k = d.indexOf(':');
-    return k === -1 ? null : { prop: d.slice(0, k).trim().toLowerCase(), value: d.slice(k + 1).trim() };
+    return k === -1 ? null : { prop: decodeCssEscapes(d.slice(0, k).trim()).toLowerCase(), value: decodeCssEscapes(d.slice(k + 1).trim()) };
   }).filter(Boolean);
 }
-const normValue = (v) => v.toLowerCase().replace(/\s+/g, ' ').replace(/\s*!important$/, '').trim();
+const normValue = (v) => v.toLowerCase().replace(/\s+/g, ' ').replace(/\s*!\s*important$/, '').trim();
+const isImportant = (v) => /!\s*important\s*$/i.test(v);
 const inReducedMotion = (rule) => rule.context.some((c) => /prefers-reduced-motion\s*:\s*reduce/i.test(c));
 
 // --- orange guard -----------------------------------------------------
@@ -295,7 +305,7 @@ function rgbToHueSat(r, g, b) { // channels 0..255; returns HSV hue deg + satura
 }
 const isOrangeRgb = (r, g, b) => {
   const { hue, sat, val } = rgbToHueSat(r, g, b);
-  return hue >= 12 && hue <= 48 && sat >= 0.35 && val >= 0.2;
+  return hue >= 12 && hue <= 48 && sat >= 0.30 && val >= 0.2;
 };
 function hslToRgb(h, s, l) { // h deg, s/l 0..1
   const c = (1 - Math.abs(2 * l - 1)) * s; const x = c * (1 - Math.abs(((h / 60) % 2) - 1));
@@ -310,15 +320,42 @@ const parseAngle = (t) => {
 };
 const parseChannel = (t) => t.endsWith('%') ? parseFloat(t) * 2.55 : parseFloat(t);
 
+// Colors hidden in url()/data-URI payloads (an SVG fill='%23ff8c00'
+// renders orange): percent- and base64-decode the payload and scan it.
+function payloadColors(payload, depth) {
+  let text = payload;
+  const b64 = /^data:[^,]*;base64,([\s\S]*)$/i.exec(payload);
+  try {
+    text = b64 ? Buffer.from(b64[1], 'base64').toString('utf8')
+      : decodeURIComponent(payload);
+  } catch { return [{ raw: 'url(data:undecodable)', orange: true }]; }
+  return colorsInValue(text, depth + 1);
+}
+function urlPayloadColors(value, depth) {
+  if (depth > 3) return [{ raw: 'url(nested-too-deep)', orange: true }];
+  const found = [];
+  const v = decodeCssEscapes(value);
+  for (const m of v.matchAll(/url\(\s*(?:"([^"]*)"|'([^']*)'|([^)]*))\)/gi)) {
+    found.push(...payloadColors((m[1] ?? m[2] ?? m[3] ?? '').trim(), depth));
+  }
+  for (const m of v.matchAll(/["'](data:[^"']*)["']/gi)) {
+    found.push(...payloadColors(m[1], depth));
+  }
+  return found;
+}
+
 // Every color literal in a declaration value, as {raw, orange}.
 // var() names are dropped but fallbacks stay (var(--x, orange) counts);
-// url()/strings cannot smuggle a color past the scan either way.
-function colorsInValue(value) {
-  const v = value.toLowerCase()
-    .replace(/url\([^)]*\)/g, ' ')
-    .replace(/"[^"]*"|'[^']*'/g, ' ')
-    .replace(/var\(\s*--[a-z0-9-]+/g, 'var(');
-  const found = [];
+// url() payloads are decoded and scanned, never stripped unscanned.
+function colorsInValue(value, depth = 0) {
+  // Inside a decoded payload, quoted attribute values ARE the colors
+  // (fill="#ff8c00"), so strings are only stripped at the top level.
+  const v = depth > 0 ? decodeCssEscapes(value).toLowerCase()
+    : decodeCssEscapes(value).toLowerCase()
+      .replace(/url\([^)]*\)/g, ' ')
+      .replace(/"[^"]*"|'[^']*'/g, ' ')
+      .replace(/var\(\s*--[a-z0-9-]+/g, 'var(');
+  const found = [...urlPayloadColors(value, depth)];
   for (const m of v.matchAll(/#[0-9a-f]{3,8}\b/g)) {
     let h = m[0].slice(1);
     if (h.length === 3 || h.length === 4) h = [...h].map((c) => c + c).join('');
@@ -395,6 +432,9 @@ function orangeViolations(css) {
   if (markerAt !== -1) {
     for (const rule of styleRules(css.slice(markerAt))) {
       for (const d of declarationsOf(rule)) {
+        if (/url\s*\(/i.test(d.value)) {
+          violations.push(`warm-ivory segment url() banned in ${rule.prelude} { ${d.prop} }`);
+        }
         for (const c of colorsInValue(d.value)) {
           if (!SEGMENT_ALLOWLIST.has(c.raw)) {
             violations.push(`warm-ivory segment color ${c.raw} not allowlisted in ${rule.prelude} { ${d.prop} }`);
@@ -470,7 +510,24 @@ function motionViolations(css) {
   else violations.push(...transitionShorthandViolations(customProps['--sp-lift'], '--sp-lift', customProps));
   for (const rule of rules) {
     const inKeyframes = rule.context.some((c) => /keyframes/i.test(c));
-    for (const d of declarationsOf(rule)) {
+    const decls = declarationsOf(rule);
+    // transition-duration/-timing-function/-delay alone enable layout
+    // transitions: initial transition-property is all. They pass only
+    // when the same block pins the property list (valid shorthand or
+    // allowlisted transition-property).
+    const pinned = decls.some((d) => {
+      const p = d.prop.replace(/^-(webkit|moz|ms|o)-/, '');
+      if (p === 'transition') return transitionShorthandViolations(d.value, 'pin', customProps).length === 0;
+      if (p === 'transition-property') {
+        return splitTopLevel(d.value.toLowerCase(), ',')
+          .every((x) => x === 'none' || TRANSITION_ALLOWLIST.has(x.replace(/^-(webkit|moz|ms|o)-/, '')));
+      }
+      return false;
+    });
+    if (selectorsOf(rule).some((sel) => sel.includes('&')) || rule.body.includes('{')) {
+      violations.push(`CSS nesting not modeled by guards: ${rule.prelude}`);
+    }
+    for (const d of decls) {
       const prop = d.prop.replace(/^-(webkit|moz|ms|o)-/, '');
       const where = `${rule.prelude} { ${d.prop} }`;
       if (inKeyframes) {
@@ -489,6 +546,11 @@ function motionViolations(css) {
             violations.push(`${where}: transition-property ${p} not allowlisted`);
           }
         }
+      } else if (['transition-duration', 'transition-timing-function', 'transition-delay'].includes(prop)) {
+        if (!pinned) violations.push(`${where}: ${prop} without pinned transition-property (defaults to all)`);
+      } else if (prop === 'all') {
+        const guarded = selectorsOf(rule).some((sel) => TRAY_SELECTORS.some((t) => sel.includes(t)));
+        if (guarded) violations.push(`${where}: all shorthand on tray element`);
       } else if (prop === 'transition-behavior') {
         // allow-discrete would let non-animatable (layout) properties
         // flip discretely, outside the paint-only whitelist.
@@ -506,7 +568,114 @@ function motionViolations(css) {
   return violations;
 }
 
-// --- reduced-motion guard ---------------------------------------------
+// --- cascade-aware guards (reduced-motion + hover lift) ---------------
+// Presence of a good rule proves nothing: a later rule of equal or
+// higher specificity wins. These guards compute last-wins per exact
+// selector per slot, honoring !important and source order, and flag
+// foreign selectors (e.g. .sp-main .sp-cats li:hover, :is(...)) that
+// contain a guarded selector at >= specificity and set a guarded slot
+// to a non-expected value. @layer/@supports wrapping a guarded
+// selector is rejected outright: their cascade order is not modeled.
+const SLOT_OF = {
+  background: 'background', 'background-color': 'background',
+  'box-shadow': 'box-shadow', transform: 'transform',
+  'border-radius': 'border-radius',
+  transition: 'transition', 'transition-property': 'transition-property',
+};
+const ALL_SLOTS = [...new Set(Object.values(SLOT_OF))];
+function declSlots(d) {
+  const prop = d.prop.replace(/^-(webkit|moz|ms|o)-/, '');
+  if (prop === 'all') return ALL_SLOTS.map((slot) => [slot, normValue(d.value)]);
+  if (!SLOT_OF[prop]) return [];
+  const out = [[SLOT_OF[prop], normValue(d.value)]];
+  // The shorthand also resets the property list.
+  if (prop === 'transition') {
+    out.push(['transition-property', normValue(d.value) === 'none' ? 'none' : 'shorthand']);
+  }
+  return out;
+}
+const specificity = (sel) => (sel.match(/#/g) || []).length * 100
+  + (sel.match(/\.|:[\w-]+|\[/g) || []).length * 10
+  + (sel.replace(/[#.:][\w-]+/g, ' ').match(/[a-z]+/gi) || []).length;
+
+// Last-wins effective value per `${selector}|${slot}`.
+// rm=true: reduced-motion-effective cascade (normal + RM rules, in
+// source order, so a normal rule appended after the RM block wins).
+// rm=false: normal cascade; RM rules and the shipped mobile
+// max-width block are excluded, other conditional rules count.
+function cascadeEffective(css, rm) {
+  const eff = new Map();
+  for (const rule of styleRules(css)) {
+    if (rule.context.some((c) => /keyframes/i.test(c))) continue;
+    if (!rm && inReducedMotion(rule)) continue;
+    if (!rm && rule.context.some((c) => /max-width\s*:\s*640px/i.test(c))) continue;
+    for (const sel of selectorsOf(rule)) {
+      for (const d of declarationsOf(rule)) {
+        for (const [slot, value] of declSlots(d)) {
+          const key = sel + '|' + slot;
+          const prev = eff.get(key);
+          const imp = isImportant(d.value);
+          if (!prev || imp === prev.imp || (imp && !prev.imp)) {
+            eff.set(key, { value, imp });
+          }
+        }
+      }
+    }
+  }
+  return eff;
+}
+
+// A foreign selector targets the guarded element only if the guarded
+// selector ends its compound chain (descendants like .sp-cats li are
+// a different element from .sp-cats and must not false-positive).
+function sameElement(sel, guarded) {
+  const idx = sel.lastIndexOf(guarded);
+  if (idx === -1) return false;
+  const before = idx === 0 ? '' : sel[idx - 1];
+  if (before && !/[\s>+~(,]/.test(before)) return false;
+  const suffix = sel.slice(idx + guarded.length);
+  return /^(:[\w-]+(\([^)]*\))?)*\)?$/.test(suffix);
+}
+
+// expected: Map selector -> Map slot -> expected effective value.
+// Flags exact-selector conditional overrides outside the modeled
+// cascade and foreign higher/equal-specificity overrides.
+function cascadeOverrideViolations(css, expected, rm, label) {
+  const violations = [];
+  for (const rule of styleRules(css)) {
+    if (rule.context.some((c) => /keyframes/i.test(c))) continue;
+    if (!rm && inReducedMotion(rule)) continue;
+    const layered = rule.context.some((c) => /^@(layer|supports)\b/i.test(c));
+    for (const sel of selectorsOf(rule)) {
+      for (const [guarded, slots] of expected) {
+        const exact = sel === guarded;
+        if (!exact && !sameElement(sel, guarded)) continue;
+        if (layered) {
+          violations.push(`${label}: @layer/@supports wraps guarded ${guarded} (${sel})`);
+          continue;
+        }
+        if (!exact && specificity(sel) < specificity(guarded)) continue;
+        // Exact rules inside the modeled cascade are judged by
+        // cascadeEffective; only conditional exact rules outside it
+        // (media other than RM / shipped mobile) need flagging here.
+        const conditional = rule.context.length > 0
+          && !inReducedMotion(rule)
+          && !rule.context.some((c) => /max-width\s*:\s*640px/i.test(c));
+        if (exact && !conditional) continue;
+        if (exact && rm && inReducedMotion(rule)) continue;
+        for (const d of declarationsOf(rule)) {
+          for (const [slot, value] of declSlots(d)) {
+            if (slots.has(slot) && value !== slots.get(slot)) {
+              violations.push(`${label}: ${sel} overrides ${guarded} ${slot} to ${value}`);
+            }
+          }
+        }
+      }
+    }
+  }
+  return violations;
+}
+
 const RM_TRANSITION_SELECTORS = ['.sp-cats li', '.sp-rows li', '.sp-nav-btn', '.sp-search button', '.sp-pager-btn'];
 const RM_TRANSFORM_SELECTORS = [
   '.sp-cats li:hover', '.sp-cats li:focus-within',
@@ -517,20 +686,30 @@ const RM_TRANSFORM_SELECTORS = [
 ];
 function reducedMotionViolations(css) {
   const violations = [];
-  const rmRules = styleRules(css).filter(inReducedMotion);
-  if (rmRules.length === 0) return ['no @media (prefers-reduced-motion: reduce) rules'];
-  const covered = (selector, prop) => rmRules.some((rule) => selectorsOf(rule).includes(selector)
-    && declarationsOf(rule).some((d) => d.prop === prop && normValue(d.value) === 'none'));
+  if (!styleRules(css).some(inReducedMotion)) {
+    return ['no @media (prefers-reduced-motion: reduce) rules'];
+  }
+  const expected = new Map();
   for (const s of RM_TRANSITION_SELECTORS) {
-    if (!covered(s, 'transition')) violations.push(`reduced-motion: ${s} lacks transition: none`);
+    expected.set(s, new Map([['transition-property', 'none']]));
   }
   for (const s of RM_TRANSFORM_SELECTORS) {
-    if (!covered(s, 'transform')) violations.push(`reduced-motion: ${s} lacks transform: none`);
+    expected.set(s, new Map([['transform', 'none']]));
   }
+  const eff = cascadeEffective(css, true);
+  for (const [sel, slots] of expected) {
+    for (const [slot, want] of slots) {
+      const got = eff.get(sel + '|' + slot)?.value;
+      if (got !== want) {
+        violations.push(`reduced-motion: ${sel} effective ${slot} is ${got ?? 'unset'}, want ${want}`);
+      }
+    }
+  }
+  violations.push(...cascadeOverrideViolations(css, expected, true, 'reduced-motion'));
   return violations;
 }
 
-// --- hover/focus lift guard (per rule block, per selector) ------------
+// --- hover/focus lift guard (cascade last-wins) -----------------------
 const LIFT_SELECTORS = [
   '.sp-cats li:hover', '.sp-cats li:focus-within',
   '.sp-rows li:hover', '.sp-rows li:focus-within',
@@ -539,37 +718,35 @@ const LIFT_SELECTORS = [
 ];
 function hoverViolations(css) {
   const violations = [];
-  const rules = styleRules(css).filter((r) => !inReducedMotion(r)
-    && !r.context.some((c) => /keyframes/i.test(c)));
-  const blockFor = (selector) => rules.filter((r) => selectorsOf(r).includes(selector));
-  const declIn = (rule, props, value) => declarationsOf(rule)
-    .some((d) => props.includes(d.prop) && normValue(d.value) === value);
+  const expected = new Map();
   for (const s of LIFT_SELECTORS) {
-    const blocks = blockFor(s);
-    if (blocks.length === 0) { violations.push(`hover lift: no rule block for ${s}`); continue; }
-    if (!blocks.some((b) => declIn(b, ['background-color', 'background'], 'var(--sp-card-selected)'))) {
-      violations.push(`hover lift: ${s} block lacks warm-white background`);
-    }
-    if (!blocks.some((b) => declIn(b, ['box-shadow'], 'var(--sp-card-shadow)'))) {
-      violations.push(`hover lift: ${s} block lacks card shadow`);
-    }
-    if (!blocks.some((b) => declIn(b, ['transform'], 'translatey(-2px)'))) {
-      violations.push(`hover lift: ${s} block lacks translateY(-2px)`);
-    }
+    expected.set(s, new Map([
+      ['background', 'var(--sp-card-selected)'],
+      ['box-shadow', 'var(--sp-card-shadow)'],
+      ['transform', 'translatey(-2px)'],
+    ]));
   }
   // Search button lifts without a background swap (navy fill stays).
-  const searchBlocks = blockFor('.sp-search button:hover');
-  if (!searchBlocks.some((b) => declIn(b, ['box-shadow'], 'var(--sp-card-shadow)')
-    && declIn(b, ['transform'], 'translatey(-2px)'))) {
-    violations.push('hover lift: .sp-search button:hover block lacks shadow/transform');
-  }
+  expected.set('.sp-search button:hover', new Map([
+    ['box-shadow', 'var(--sp-card-shadow)'],
+    ['transform', 'translatey(-2px)'],
+  ]));
   for (const s of ['.sp-cats', '.sp-rows']) {
-    const blocks = blockFor(s);
-    if (!blocks.some((b) => declIn(b, ['background', 'background-color'], 'var(--sp-tray)')
-      && declIn(b, ['border-radius'], '24px'))) {
-      violations.push(`tray: ${s} block lacks tray background / 24px radius`);
+    expected.set(s, new Map([
+      ['background', 'var(--sp-tray)'],
+      ['border-radius', '24px'],
+    ]));
+  }
+  const eff = cascadeEffective(css, false);
+  for (const [sel, slots] of expected) {
+    for (const [slot, want] of slots) {
+      const got = eff.get(sel + '|' + slot)?.value;
+      if (got !== want) {
+        violations.push(`hover lift: ${sel} effective ${slot} is ${got ?? 'unset'}, want ${want}`);
+      }
     }
   }
+  violations.push(...cascadeOverrideViolations(css, expected, false, 'hover lift'));
   return violations;
 }
 // --- warm-ivory guards end ---
@@ -671,4 +848,79 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   assert.notDeepEqual(hoverViolations(css.replace('transform: translateY(-2px);\n}\n.sp-nav-btn {',
     'transform: none;\n}\n.sp-nav-btn {')), [],
   'cats/rows transform removal caught');
+
+  // 6. Round-2 B1: CSS escapes in property, selector and value are
+  //    honored by browsers, so guards decode before matching.
+  assert.notDeepEqual(motionViolations(appended(
+    '.sp-cats li { trans\\ition: all 300ms; }')), [], 'escaped transition property caught');
+  assert.notDeepEqual(motionViolations(appended(
+    '.sp-c\\61ts li { animation: grow 1s; }')), [], 'escaped tray selector caught');
+  assert.notDeepEqual(orangeViolations(appended(
+    '.sp-cats li:hover { color: or\\61nge; }')), [], 'escaped orange keyword caught');
+  assert.notDeepEqual(orangeViolations(beforeSegment(
+    '.probe { color: #ff8c00; }'.replace('#', '\\#'))), [], 'escaped hash orange caught');
+
+  // 7. Round-2 B2: transition longhands alone default property to
+  //    all; pinned in the same block they are legal.
+  for (const lh of ['transition-duration: 300ms', 'transition-timing-function: ease-out',
+    'transition-delay: 10ms', '-webkit-transition-duration: 300ms']) {
+    assert.notDeepEqual(motionViolations(appended(`.probe { ${lh}; }`)), [],
+      'unpinned longhand caught: ' + lh);
+  }
+  assert.deepEqual(motionViolations(appended(
+    '.probe { transition-property: transform; transition-duration: 300ms; }')), []);
+  assert.deepEqual(motionViolations(appended(
+    '.probe { transition: transform 300ms ease-out; transition-duration: 200ms; }')), []);
+
+  // 8. Round-2 B3: cascade overrides after the good rules. Presence
+  //    of the shipped rule must not keep the guard green.
+  assert.notDeepEqual(reducedMotionViolations(appended(
+    '.sp-cats li { transition: var(--sp-lift); }')), [],
+  'post-RM transition restore caught');
+  assert.notDeepEqual(reducedMotionViolations(appended(
+    '.sp-cats li { transition-property: transform; }')), [],
+  'post-RM transition-property restore caught');
+  assert.notDeepEqual(reducedMotionViolations(appended(
+    '.sp-main .sp-cats li { transition: var(--sp-lift); }')), [],
+  'foreign higher-specificity RM override caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    '.sp-cats li:hover { transform: none; background-color: transparent; box-shadow: none; }')), [],
+  'post-hover lift deletion caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    '.sp-main .sp-cats li:hover { transform: none; }')), [],
+  'foreign higher-specificity hover override caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    ':is(.sp-cats li:hover) { transform: none; }')), [],
+  ':is() hover override caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    '.sp-cats li:hover { all: unset; }')), [], 'all:unset lift deletion caught');
+  assert.notDeepEqual(hoverViolations(appended(
+    '@media (min-width: 0px) { .sp-cats li:hover { transform: none; } }')), [],
+  'conditional hover override caught');
+  assert.notDeepEqual(motionViolations(appended(
+    '.sp-cats li { &:hover { transform: none; } }')), [], 'CSS nesting caught');
+  // !important in the RM block really does win over a later normal
+  // rule in browsers, so this construct stays green.
+  assert.deepEqual(reducedMotionViolations(css
+    + '\n@media (prefers-reduced-motion: reduce) { .sp-cats li { transition: none !important; } }'
+    + '\n.sp-cats li { transition: var(--sp-lift); }\n'), []);
+
+  // 9. Round-2 B4: orange inside data-URI payloads, percent and
+  //    base64; url() banned in the segment even when navy.
+  const svgOrange = '%3Csvg xmlns=%22http://www.w3.org/2000/svg%22%3E'
+    + '%3Crect fill=%27%23ff8c00%27/%3E%3C/svg%3E';
+  assert.notDeepEqual(orangeViolations(appended(
+    `.sp-cats li:hover { background-image: url("data:image/svg+xml,${svgOrange}"); }`)), [],
+  'percent data-URI orange caught');
+  const b64 = Buffer.from('<svg><rect fill="#ff8c00"/></svg>').toString('base64');
+  assert.notDeepEqual(orangeViolations(beforeSegment(
+    `.probe { background-image: url("data:image/svg+xml;base64,${b64}"); }`)), [],
+  'base64 data-URI orange caught');
+  assert.notDeepEqual(orangeViolations(appended(
+    '.sp-cats li:hover { background-image: url("data:image/svg+xml,%3Crect fill=%27%23122a5e%27/%3E"); }')), [],
+  'segment url() banned even when navy');
+  // Minor: muted orange-brown pre-segment.
+  assert.notDeepEqual(orangeViolations(beforeSegment('.probe { color: #a98a72; }')), [],
+    'muted orange-brown caught');
 });
+
