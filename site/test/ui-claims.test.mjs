@@ -315,7 +315,20 @@ function declarationsOf(rule) {
 }
 const normValue = (v) => v.toLowerCase().replace(/\s+/g, ' ').replace(/\s*!\s*important$/, '').trim();
 const isImportant = (v) => /!\s*important\s*$/i.test(v);
-const inReducedMotion = (rule) => rule.context.some((c) => /prefers-reduced-motion\s*:\s*reduce/i.test(c));
+// D2: a media query list is reduced-motion-only only when EVERY
+// comma branch requires reduce. OR lists, not() negations and
+// no-preference branches apply outside RM, so substring matching
+// misclassifies them; parse branches and fail closed.
+function mediaRequiresReduce(prelude) {
+  const m = /^@media\b([\s\S]*)$/i.exec(prelude.trim());
+  if (!m) return false;
+  const branches = splitTopLevel(m[1].trim(), ',').map((b) => b.trim()).filter(Boolean);
+  return branches.length > 0 && branches.every((b) =>
+    /prefers-reduced-motion\s*:\s*reduce/i.test(b)
+    && !/\bnot\b/i.test(b) && !/\bor\b/i.test(b)
+    && !/no-preference/i.test(b));
+}
+const inReducedMotion = (rule) => rule.context.some(mediaRequiresReduce);
 
 // --- orange guard -----------------------------------------------------
 // Warm named colors (keyword form of orange and its neighbours) with
@@ -1531,6 +1544,176 @@ function contextClass(rule) {
   if (rule.context.length) return 'other';
   return 'normal';
 }
+// D1 ancestor sabotage: rules matching an ancestor of a guarded
+// element (.sp-main{opacity:0}, body{visibility:hidden},
+// div{opacity:0}, section{transform:scale(0)}, html{font-size:0})
+// hide the tray without touching it. A selector that may match an
+// ancestor (html/body/:root, container elements, ancestor classes,
+// universal, fuzzy class attribute, attr-only, bare pseudo) must
+// carry an exact shipped tuple; anything else fails closed. An
+// unknown-class ancestor compound (.probe li) restricts the chain
+// away from the known DOM and stays legal.
+const ANCESTOR_CLASSES = new Set(['sp-body', 'sp-main', 'sp-cols', 'sp-hero',
+  'sp-topbar', 'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail']);
+const ANCESTOR_ELEMENTS = new Set(['html', 'body', 'div', 'section', 'header',
+  'nav', 'form', 'main', 'aside', 'footer', 'article', 'ul', 'li', 'fieldset', 'figure']);
+const ANCESTOR_TUPLES = new Set((`
+pre|mobile|.sp-cats li|padding|2px 0|0
+pre|mobile|.sp-cols|gap|24px|0
+pre|mobile|.sp-hero|padding|20px 0 4px|0
+pre|mobile|.sp-main|padding|0 14px 48px|0
+pre|mobile|.sp-rail|padding|14px|0
+pre|mobile|.sp-rows li|padding|10px 0 10px 12px|0
+pre|mobile|.sp-topbar nav.sp-nav|display|grid|0
+pre|mobile|.sp-topbar nav.sp-nav|gap|8px|0
+pre|mobile|.sp-topbar nav.sp-nav|grid-template-columns|1fr 1fr|0
+pre|mobile|.sp-topbar nav.sp-nav|margin-left|0|0
+pre|mobile|.sp-topbar nav.sp-nav|width|100%|0
+pre|mobile|.sp-topbar nav|gap|2px 6px|0
+pre|mobile|.sp-topbar nav|width|100%|0
+pre|mobile|.sp-topbar|align-items|stretch|0
+pre|mobile|.sp-topbar|flex-direction|column|0
+pre|mobile|.sp-topbar|gap|6px 12px|0
+pre|mobile|.sp-topbar|padding|12px 0 10px|0
+pre|normal|.sp-body|background|var(--sp-paper)|0
+pre|normal|.sp-body|color|var(--sp-ink)|0
+pre|normal|.sp-body|font-family|"times new roman", times, serif|0
+pre|normal|.sp-body|line-height|1.45|0
+pre|normal|.sp-body|margin|0|0
+pre|normal|.sp-cats li|border-bottom|1px dotted var(--sp-line)|0
+pre|normal|.sp-cats li|break-inside|avoid|0
+pre|normal|.sp-cats li|padding|5px 0|0
+pre|normal|.sp-cats|columns|2|0
+pre|normal|.sp-cats|list-style|none|0
+pre|normal|.sp-cats|margin|0|0
+pre|normal|.sp-cats|padding|0|0
+pre|normal|.sp-cols|align-items|start|0
+pre|normal|.sp-cols|display|grid|0
+pre|normal|.sp-cols|gap|36px|0
+pre|normal|.sp-cols|grid-template-columns|minmax(0, 1fr) 320px|0
+pre|normal|.sp-hero|padding|36px 0 8px|0
+pre|normal|.sp-main|margin|0 auto|0
+pre|normal|.sp-main|max-width|1180px|0
+pre|normal|.sp-main|padding|0 20px 64px|0
+pre|normal|.sp-pager|font-size|1.1rem|0
+pre|normal|.sp-pager|margin|22px 0|0
+pre|normal|.sp-rail|background|#fffaf0|0
+pre|normal|.sp-rail|border|1px solid var(--sp-line)|0
+pre|normal|.sp-rail|color|#14181d|0
+pre|normal|.sp-rail|font-size|1rem|0
+pre|normal|.sp-rail|padding|16px 18px|0
+pre|normal|.sp-rail|position|sticky|0
+pre|normal|.sp-rail|top|16px|0
+pre|normal|.sp-rows li.risk-high|border-left-color|var(--sp-high-bg)|0
+pre|normal|.sp-rows li.risk-low|border-left-color|var(--sp-low-bg)|0
+pre|normal|.sp-rows li.risk-medium|border-left-color|var(--sp-medium-bg)|0
+pre|normal|.sp-rows li|border-bottom|1px solid var(--sp-line)|0
+pre|normal|.sp-rows li|border-left|6px solid var(--sp-line)|0
+pre|normal|.sp-rows li|padding|12px 0 12px 14px|0
+pre|normal|.sp-rows|list-style|none|0
+pre|normal|.sp-rows|margin|0|0
+pre|normal|.sp-rows|padding|0|0
+pre|normal|.sp-search|display|flex|0
+pre|normal|.sp-search|gap|8px|0
+pre|normal|.sp-search|max-width|720px|0
+pre|normal|.sp-topbar nav.sp-nav|display|flex|0
+pre|normal|.sp-topbar nav.sp-nav|flex-wrap|wrap|0
+pre|normal|.sp-topbar nav.sp-nav|gap|8px|0
+pre|normal|.sp-topbar nav.sp-nav|margin-left|auto|0
+pre|normal|.sp-topbar nav|display|flex|0
+pre|normal|.sp-topbar nav|flex-wrap|wrap|0
+pre|normal|.sp-topbar nav|gap|4px 16px|0
+pre|normal|.sp-topbar nav|margin-left|auto|0
+pre|normal|.sp-topbar|align-items|baseline|0
+pre|normal|.sp-topbar|border-bottom|3px double var(--sp-ink)|0
+pre|normal|.sp-topbar|display|flex|0
+pre|normal|.sp-topbar|flex-wrap|wrap|0
+pre|normal|.sp-topbar|gap|8px 20px|0
+pre|normal|.sp-topbar|padding|18px 0 12px|0
+pre|other|.sp-cats|columns|1|0
+pre|other|.sp-cols|grid-template-columns|minmax(0, 1fr)|0
+pre|other|.sp-rail|order|2|0
+pre|other|.sp-rail|position|static|0
+pre|other|.sp-search|flex-direction|column|0
+pre|other|.sp-topbar nav|margin-left|0|0
+seg|mobile|.sp-cats li|padding|12px|0
+seg|mobile|.sp-cats|border-radius|20px|0
+seg|mobile|.sp-cats|padding|10px 12px|0
+seg|mobile|.sp-rows li|padding|12px|0
+seg|mobile|.sp-rows|border-radius|20px|0
+seg|mobile|.sp-rows|padding|10px 12px|0
+seg|normal|.sp-cats li:focus-within|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-cats li:focus-within|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-cats li:focus-within|transform|translatey(-2px)|0
+seg|normal|.sp-cats li:hover|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-cats li:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-cats li:hover|transform|translatey(-2px)|0
+seg|normal|.sp-cats li|background-color|transparent|0
+seg|normal|.sp-cats li|border-bottom|none|0
+seg|normal|.sp-cats li|border-radius|16px|0
+seg|normal|.sp-cats li|box-shadow|none|0
+seg|normal|.sp-cats li|margin|4px 0|0
+seg|normal|.sp-cats li|padding|12px 14px|0
+seg|normal|.sp-cats li|transform|translatey(0)|0
+seg|normal|.sp-cats li|transition|var(--sp-lift)|0
+seg|normal|.sp-cats|background|var(--sp-tray)|0
+seg|normal|.sp-cats|border-radius|24px|0
+seg|normal|.sp-cats|box-sizing|border-box|0
+seg|normal|.sp-cats|padding|14px 18px|0
+seg|normal|.sp-rail|border-radius|24px|0
+seg|normal|.sp-rail|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:focus-within|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-rows li:focus-within|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:focus-within|transform|translatey(-2px)|0
+seg|normal|.sp-rows li:hover|background-color|var(--sp-card-selected)|0
+seg|normal|.sp-rows li:hover|box-shadow|var(--sp-card-shadow)|0
+seg|normal|.sp-rows li:hover|transform|translatey(-2px)|0
+seg|normal|.sp-rows li|background-color|transparent|0
+seg|normal|.sp-rows li|border-bottom|none|0
+seg|normal|.sp-rows li|border-radius|16px|0
+seg|normal|.sp-rows li|box-shadow|none|0
+seg|normal|.sp-rows li|margin|4px 0|0
+seg|normal|.sp-rows li|padding-left|14px|0
+seg|normal|.sp-rows li|padding|12px 14px|0
+seg|normal|.sp-rows li|transform|translatey(0)|0
+seg|normal|.sp-rows li|transition|var(--sp-lift)|0
+seg|normal|.sp-rows|background|var(--sp-tray)|0
+seg|normal|.sp-rows|border-radius|24px|0
+seg|normal|.sp-rows|box-sizing|border-box|0
+seg|normal|.sp-rows|padding|14px 18px|0
+seg|rm|.sp-cats li:focus-within|transform|none|0
+seg|rm|.sp-cats li:hover|transform|none|0
+seg|rm|.sp-cats li|transition|none|0
+seg|rm|.sp-rows li:focus-within|transform|none|0
+seg|rm|.sp-rows li:hover|transform|none|0
+seg|rm|.sp-rows li|transition|none|0
+`).trim().split('\n'));
+function ancestorMayMatch(sel) {
+  const knownClass = (c) => c.startsWith('sp-') || c.startsWith('risk-')
+    || ANCESTOR_CLASSES.has(c);
+  for (const expanded of expandSelectorAlternatives(sel)) {
+    const parts = splitCompounds(expanded);
+    if (!parts.length) continue;
+    const parsed = parts.map((x) => parseCompound(x.compound));
+    const ancUnknown = parsed.slice(0, -1).some((a) =>
+      a.classes.some((c) => !knownClass(c)) || a.id);
+    if (ancUnknown) continue;
+    const final = parsed[parsed.length - 1];
+    const fuzzy = final.attrs.some((a) => a.name === 'class' && a.value
+      && ['*=', '^=', '$=', '|='].includes(a.op)
+      && [...ANCESTOR_CLASSES].some((g) => g.includes(a.value) || a.value.includes(g)));
+    if (fuzzy) return true;
+    const classesKnown = final.classes.every(knownClass);
+    if (final.element === '*' && classesKnown) return true;
+    if (final.element && ANCESTOR_ELEMENTS.has(final.element) && classesKnown) return true;
+    if (final.classes.some((c) => ANCESTOR_CLASSES.has(c))) return true;
+    if (final.pseudos.includes('root')) return true;
+    if (!final.element && final.classes.length === 0 && !final.id && final.attrs.length) return true;
+    if (!final.element && final.classes.length === 0 && !final.id
+      && final.attrs.length === 0 && final.pseudos.length) return true;
+  }
+  return false;
+}
 function selectorEquivalenceViolations(css) {
   const violations = [];
   const markerAt = css.indexOf(SEGMENT_MARKER);
@@ -1562,6 +1745,12 @@ function selectorEquivalenceViolations(css) {
             violations.push(`custom property redefinition not shipped: ${sel} { ${d.rawProp}: ${d.value} }`);
           }
           continue;
+        }
+        if (ancestorMayMatch(sel)) {
+          const atuple = [origin, ctx, canon, prop, value, imp].join('|');
+          if (!ANCESTOR_TUPLES.has(atuple)) {
+            violations.push(`ancestor sabotage not shipped: ${sel} { ${prop}: ${d.value} }`);
+          }
         }
         if (!targets.length) continue;
         if (layered) {
@@ -1871,6 +2060,38 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     ':root { --sp-lift: transform 300ms ease-out; }',
   ]) {
     assert.notDeepEqual(hoverViolations(appended(rule)), [], 'custom-prop caught: ' + rule);
+  }
+  // 18. Round-4 D1: ancestor sabotage hides the tray without
+  //     touching a guarded element.
+  for (const rule of [
+    '.sp-main { opacity: 0; }', '.sp-cols { visibility: hidden; }',
+    'body { visibility: hidden; }', 'html { font-size: 0; }',
+    ':root { font-size: 0; }', 'section { transform: scale(0); }',
+    '.sp-body { display: none; }', '.sp-main { filter: blur(8px); }',
+    '.sp-hero { opacity: 0; }', '.sp-topbar { opacity: 0; }',
+    'div { opacity: 0; }', '.sp-cols { content-visibility: hidden; }',
+    '.sp-cols > section { opacity: 0; }', 'body > div { opacity: 0; }',
+    '.sp-main { clip-path: circle(0); }', '.sp-cols { filter: blur(100px); }',
+    ':is(.sp-main) { opacity: 0; }', '[class*="sp-main"] { opacity: 0; }',
+    'html:has(.sp-main) { opacity: 0; }', '* { opacity: 0; }',
+    '.sp-main { opacity: 0 !important; }',
+    '@media (max-width: 640px) { .sp-main { opacity: 0; } }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'D1 caught: ' + rule);
+  }
+  // 19. Round-4 D2: media OR lists / negations are not RM-only.
+  for (const rule of [
+    '@media (prefers-reduced-motion: reduce), (min-width: 0px) { .sp-cats li:hover { transform: none; } }',
+    '@media (prefers-reduced-motion: reduce), (max-width: 640px) { .sp-cats li:hover { transform: none; } }',
+    '@media not (prefers-reduced-motion: reduce) { .sp-cats li:hover { transform: none; } }',
+    '@media not all and (prefers-reduced-motion: reduce) { .sp-cats li:hover { transform: none; } }',
+    '@media (prefers-reduced-motion: reduce) or (hover: hover) { .sp-cats li:hover { transform: none; } }',
+    '@media (prefers-reduced-motion: reduce), (prefers-reduced-motion: no-preference) { .sp-cats li:hover { transform: none; } }',
+    '@media (prefers-reduced-motion: reduce) and (max-width: 640px), (hover: hover) { .sp-cats li:hover { transform: none; } }',
+    '@media (prefers-reduced-motion: reduce), (min-width: 0px) { .sp-cats li { transition: none; } }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'D2 caught: ' + rule);
+    assert.notDeepEqual(reducedMotionViolations(appended(rule)), [], 'D2 RM caught: ' + rule);
   }
   // Legal baselines stay green under the equivalence guard.
   assert.deepEqual(hoverViolations(appended('.probe { transition: transform 300ms ease-out; }')), []);
