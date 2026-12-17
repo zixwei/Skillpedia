@@ -131,3 +131,24 @@ test('author surfaces wrap unbroken tokens; relevance restore is node snapshot',
   assert.doesNotMatch(search, /Restore relevance ranking by re-running/);
   assert.match(search, /currently loaded results/);
 });
+
+test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => {
+  // B3 guard: concatenated-pages regex let author pages ship the old
+  // plain-text nav. Assert the pattern on each page individually.
+  for (const rel of [
+    'src/pages/index.astro',
+    'src/pages/search.astro',
+    'src/pages/category/index.astro',
+    'src/pages/authors/index.astro',
+    'src/pages/authors/[author].astro',
+  ]) {
+    let page;
+    try { page = read(rel); } catch { continue; }
+    if (!page.includes('sp-topbar')) continue;
+    assert.match(page, /<nav class="sp-nav"/, rel + ' uses sp-nav');
+    for (const label of ['Browse skills', 'Categories', 'Authors', 'Search', 'Submit a skill']) {
+      assert.match(page, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span>' + label + '</span>'), rel + ' has icon+text ' + label);
+    }
+    assert.doesNotMatch(page, /<nav>\s*<a /, rel + ' has no plain-text nav');
+  }
+});
