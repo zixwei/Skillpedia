@@ -98,7 +98,7 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
       // nodes by live star count (ties keep relevance order), and
       // choosing relevance again restores the snapshotted
       // relevance node order. Stars are recognition only, not safety.
-      import { resolveStarEntry, STARS_JSON_URL } from '../lib/star.mjs';
+      import { resolveStarEntry, starsPayloadUsable, STARS_JSON_URL } from '../lib/star.mjs';
       import { extractSkillSlug, sortByStars } from '../lib/author.mjs';
 
       const select = document.getElementById('sp-sort-select');
@@ -141,6 +141,14 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
         trackRelevance();
         const nodes = resultNodes();
         if (nodes.length < 2) return;
+        // Note follows actual sortability: if any loaded result
+        // cannot resolve, relevance is kept and the note hides.
+        const sortable = relevanceOrder.every((n) => {
+          const slug = slugOf(n);
+          return !slug || resolveStarEntry(starsData, slug) !== null;
+        });
+        note.hidden = !sortable;
+        if (!sortable) return;
         const sorted = sortByStars(relevanceOrder, slugOf, starsData, resolveStarEntry);
         if (sorted.every((node, i) => node === nodes[i])) return;
         reorder(sorted);
@@ -169,12 +177,11 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
             fetch(STARS_JSON_URL)
               .then((r) => (r.ok ? r.json() : null))
               .then((data) => {
-                // Malformed-shape 200 must not claim "Sorted by stars"
-                // while relevance is kept (M5 residual): only a payload
-                // with a stars/counts table counts as usable.
-                const usable = data && typeof data === 'object' && !Array.isArray(data) &&
-                  ((data.stars && typeof data.stars === 'object') ||
-                   (data.counts && typeof data.counts === 'object'));
+                // Malformed 200 must not claim "Sorted by stars" while
+                // relevance is kept (M5): the gate validates every
+                // table entry, not just the table's presence, and
+                // rejects array tables.
+                const usable = starsPayloadUsable(data);
                 if (usable) {
                   starsData = data;
                   if (select.value === 'stars') { note.hidden = false; applyStarSort(); }

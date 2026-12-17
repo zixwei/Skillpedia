@@ -66,6 +66,8 @@ test('stars are recognition only; search sort is optional, default relevance', (
   const search = read('src/pages/search.astro');
   assert.match(search, /<option value="relevance" selected>Relevance \(default\)<\/option>/);
   assert.match(search, /<option value="stars">★ Most stars<\/option>/);
+  // M5: Sorted note gate validates entries, not just table presence.
+  assert.match(search, /starsPayloadUsable\(data\)/);
   assert.match(search, /recognition\s+signal only — not a safety signal/);
   // Author byline + total on detail, author pages exist, risk seal stays.
   const detail = read('src/pages/skills/[slug].astro');
