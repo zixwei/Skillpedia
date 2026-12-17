@@ -83,7 +83,12 @@ test('approved logo and logo-cream paper, no placeholder mark', () => {
 test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', () => {
   const css = read('src/styles/custom.css');
   assert.match(css, /@media \(max-width: 640px\)/);
-  assert.match(css, /\.sp-brand img \{ height: 56px/);
+  assert.match(css, /\.sp-brand img \{ height: 24vw/);
+  assert.match(css, /\.sp-brand-name \{ font-size: clamp\(2rem, 11\.5vw/);
+  assert.match(css, /\.sp-nav-btn \{[^}]*display: inline-flex/);
+  for (const label of ['Browse skills', 'Categories', 'Search', 'Submit a skill']) {
+    assert.match(allPages, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span>' + label + '</span>'));
+  }
   assert.match(css, /min-height: 44px/);
   assert.match(css, /\.sl-markdown-content table \{[^}]*overflow-x: auto/);
   assert.match(css, /\.sl-markdown-content pre \{[^}]*overflow-x: auto/);
