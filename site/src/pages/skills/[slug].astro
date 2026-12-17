@@ -112,7 +112,7 @@ const quotedSlug = JSON.stringify(norm.slug);
     <div class="sp-cols">
       <div>
         <p>
-          <a href={categoryUrl(category)}>Category: {category}{category === 'uncategorized' ? ' (not yet classified)' : ''}</a>
+          <a class="sp-shelf-link" href={categoryUrl(category)}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Category: {category}{category === 'uncategorized' ? ' (not yet classified)' : ''}</span></a>
           {
             norm.tags.length > 0 && (
               <span>

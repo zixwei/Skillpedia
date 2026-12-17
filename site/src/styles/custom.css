@@ -136,3 +136,35 @@
   .pagefind-ui__result { padding: 14px 0; }
   .site-title img { height: 2.4rem; }
 }
+
+/* Icon + text options, identical on desktop and mobile (2026-12-17):
+   same icons, same functions, only the scale differs. */
+.sp-icon { width: 1.15em; height: 1.15em; flex: none; vertical-align: -0.2em; }
+.sp-topbar nav.sp-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.sp-nav-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border: 2px solid var(--sp-ink); border-radius: 8px; background: #fffaf0; color: var(--sp-ink) !important; font-weight: 700; text-decoration: none; }
+.sp-nav-btn:hover { background: var(--sp-agent-bg); }
+.sp-nav-btn .sp-icon { color: #122a5e; }
+.sp-search button, #sp-download { display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+.sp-pager-btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 2px solid var(--sp-ink); border-radius: 8px; background: #fffaf0; font-weight: 700; text-decoration: none; }
+.sp-shelf-link { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; }
+#sp-download .sp-icon, .sp-search button .sp-icon { vertical-align: 0; }
+@media (max-width: 640px) {
+  /* Header fills the phone width: logo, name and tagline scale with vw. */
+  .sp-topbar { flex-direction: column; align-items: stretch; }
+  .sp-brand { width: 100%; gap: 4vw; }
+  .sp-brand img { height: 24vw; max-height: 118px; }
+  .sp-brand-name { font-size: clamp(2rem, 11.5vw, 3rem); white-space: nowrap; }
+  .sp-brand-tagline { font-size: clamp(1rem, 5.1vw, 1.45rem); white-space: nowrap; letter-spacing: 0.01em; }
+  .sp-topbar nav.sp-nav { width: 100%; margin-left: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .sp-nav-btn { min-height: 52px; justify-content: center; font-size: 1.05rem; padding: 10px 6px; box-sizing: border-box; }
+  .sp-nav-btn .sp-icon { width: 1.3em; height: 1.3em; }
+  .sp-pager-btn { min-height: 48px; box-sizing: border-box; }
+}
+@media (max-width: 640px) {
+  /* B1 fix: tagline gets its own full-width row under logo+name, so it
+     fills the phone width without overflowing at 320-480px. */
+  .sp-brand { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 4vw; row-gap: 2px; }
+  .sp-brand-text { display: contents; }
+  .sp-brand-name { grid-column: 2; }
+  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.05rem, 5.8vw, 1.7rem); white-space: nowrap; }
+}
