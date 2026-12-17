@@ -51,7 +51,8 @@ CREATE TABLE payout_accounts (
   created_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
   updated_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
   UNIQUE (provider, provider_account_id),
-  UNIQUE (author_user_id, provider)
+  UNIQUE (author_user_id, provider),
+  CHECK (status <> 'active' OR kyc_completed_at IS NOT NULL)
 );
 
 -- Skill listings: public metadata only. Paid payload stays in Hub storage.
@@ -117,6 +118,9 @@ CREATE TABLE orders (
   CHECK (status NOT IN ('paid','partially_refunded','refunded','disputed')
          OR (paid_at IS NOT NULL AND provider_payment_id IS NOT NULL)),
   CHECK (buyer_user_id <> author_user_id),
+  CHECK (tax_cents <= amount_cents),
+  CHECK (gateway_fee_cents IS NULL OR gateway_fee_cents <= amount_cents - tax_cents),
+  CHECK (status NOT IN ('pending','expired','failed','canceled') OR (paid_at IS NULL AND provider_payment_id IS NULL)),
   UNIQUE (buyer_user_id, idempotency_key),
   UNIQUE (id, buyer_user_id, listing_id),
   UNIQUE (id, provider),
@@ -139,7 +143,8 @@ CREATE TABLE payment_events (
   provider          payout_provider NOT NULL,
   provider_event_id TEXT NOT NULL,
   event_type        TEXT NOT NULL,
-  order_id          UUID REFERENCES orders(id),
+  order_id          UUID,
+  FOREIGN KEY (order_id, provider) REFERENCES orders(id, provider),
   payload_sha256    TEXT NOT NULL,  -- hash only, payload archived in Hub vault storage
   received_at       TIMESTAMPTZ NOT NULL DEFAULT now(),
   processed_at      TIMESTAMPTZ,
@@ -157,6 +162,7 @@ CREATE TABLE entitlements (
   revoked_at    TIMESTAMPTZ,
   revoke_reason TEXT,
   CHECK (status <> 'revoked' OR revoked_at IS NOT NULL),
+  CHECK (status = 'revoked' OR revoked_at IS NULL),
   UNIQUE (id, buyer_user_id, listing_id),
   FOREIGN KEY (order_id, buyer_user_id, listing_id)
     REFERENCES orders(id, buyer_user_id, listing_id)
@@ -170,7 +176,8 @@ CREATE INDEX entitlements_buyer_idx ON entitlements (buyer_user_id, status);
 -- Refunds: executed from the author gateway account, never platform funds.
 CREATE TABLE refunds (
   id                 UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  order_id           UUID NOT NULL REFERENCES orders(id),
+  order_id           UUID NOT NULL,
+  provider           payout_provider NOT NULL,
   requested_by       UUID NOT NULL REFERENCES users(id),
   reason             TEXT NOT NULL,
   amount_cents       INTEGER NOT NULL CHECK (amount_cents > 0),
@@ -181,8 +188,10 @@ CREATE TABLE refunds (
   executed_at        TIMESTAMPTZ,
   created_at         TIMESTAMPTZ NOT NULL DEFAULT now(),
   UNIQUE (order_id, idempotency_key),
+  FOREIGN KEY (order_id, provider) REFERENCES orders(id, provider),
   CHECK (status NOT IN ('approved','rejected','executed') OR decided_at IS NOT NULL),
-  CHECK (status <> 'executed' OR executed_at IS NOT NULL)
+  CHECK (status <> 'executed' OR (executed_at IS NOT NULL AND provider_refund_id IS NOT NULL)),
+  CHECK (status <> 'requested' OR (decided_at IS NULL AND executed_at IS NULL))
 );
 
 -- Disputes (chargebacks): entitlement suspends on open, revokes on lost.
@@ -213,6 +222,7 @@ CREATE TABLE download_audit (
   FOREIGN KEY (entitlement_id, buyer_user_id, listing_id)
     REFERENCES entitlements(id, buyer_user_id, listing_id)
 );
+CREATE UNIQUE INDEX refunds_provider_refund_idx ON refunds (provider, provider_refund_id) WHERE provider_refund_id IS NOT NULL;
 CREATE INDEX download_audit_entitlement_idx ON download_audit (entitlement_id, downloaded_at);
 
 -- B1/M2: order snapshot must equal its price version, listing must be
@@ -223,15 +233,58 @@ CREATE INDEX download_audit_entitlement_idx ON download_audit (entitlement_id, d
 CREATE FUNCTION orders_snapshot_guard() RETURNS trigger AS $$
 DECLARE pv RECORD; li RECORD; pa RECORD;
 BEGIN
+  IF TG_OP = 'UPDATE' THEN
+    -- B1-R1: identity/snapshot columns immutable after insert.
+    IF (NEW.buyer_user_id, NEW.listing_id, NEW.price_version_id,
+        NEW.author_user_id, NEW.amount_cents, NEW.tax_cents,
+        NEW.platform_fee_cents, NEW.currency, NEW.provider,
+        NEW.license_terms_version, NEW.updates_policy_snapshot,
+        NEW.idempotency_key, NEW.created_at)
+       IS DISTINCT FROM
+       (OLD.buyer_user_id, OLD.listing_id, OLD.price_version_id,
+        OLD.author_user_id, OLD.amount_cents, OLD.tax_cents,
+        OLD.platform_fee_cents, OLD.currency, OLD.provider,
+        OLD.license_terms_version, OLD.updates_policy_snapshot,
+        OLD.idempotency_key, OLD.created_at) THEN
+      RAISE EXCEPTION 'order snapshot immutable';
+    END IF;
+    -- One-time writes only (NULL -> value), never rewritten.
+    IF (OLD.paid_at IS NOT NULL AND NEW.paid_at IS DISTINCT FROM OLD.paid_at)
+       OR (OLD.provider_payment_id IS NOT NULL AND NEW.provider_payment_id IS DISTINCT FROM OLD.provider_payment_id)
+       OR (OLD.provider_checkout_id IS NOT NULL AND NEW.provider_checkout_id IS DISTINCT FROM OLD.provider_checkout_id)
+       OR (OLD.gateway_fee_cents IS NOT NULL AND NEW.gateway_fee_cents IS DISTINCT FROM OLD.gateway_fee_cents) THEN
+      RAISE EXCEPTION 'order payment fields write-once';
+    END IF;
+    -- Status only moves forward (design section 5).
+    IF NEW.status <> OLD.status AND NOT (
+      (OLD.status = 'pending' AND NEW.status IN ('paid','expired','failed','canceled')) OR
+      (OLD.status = 'paid' AND NEW.status IN ('partially_refunded','refunded','disputed')) OR
+      (OLD.status = 'partially_refunded' AND NEW.status IN ('refunded','disputed')) OR
+      (OLD.status = 'disputed' AND NEW.status IN ('paid','partially_refunded','refunded'))) THEN
+      RAISE EXCEPTION 'illegal order status transition % -> %', OLD.status, NEW.status;
+    END IF;
+    RETURN NEW;
+  END IF;
   SELECT * INTO pv FROM skill_price_versions WHERE id = NEW.price_version_id;
   SELECT * INTO li FROM skill_listings WHERE id = NEW.listing_id;
   SELECT * INTO pa FROM payout_accounts
    WHERE author_user_id = NEW.author_user_id AND provider = NEW.provider;
-  IF li.pricing_mode <> 'paid' THEN
-    RAISE EXCEPTION 'orders only for paid listings';
+  IF li.pricing_mode <> 'paid' OR NOT li.listed THEN
+    RAISE EXCEPTION 'orders only for listed paid listings';
   END IF;
   IF pv.amount_cents <> NEW.amount_cents OR pv.currency <> NEW.currency THEN
     RAISE EXCEPTION 'order snapshot differs from price version';
+  END IF;
+  IF NEW.updates_policy_snapshot <> li.updates_policy THEN
+    RAISE EXCEPTION 'updates policy snapshot differs from listing';
+  END IF;
+  -- Price version must be the currently effective one (B1-R3).
+  IF pv.effective_from > now() OR EXISTS (
+       SELECT 1 FROM skill_price_versions newer
+        WHERE newer.listing_id = pv.listing_id
+          AND newer.effective_from > pv.effective_from
+          AND newer.effective_from <= now()) THEN
+    RAISE EXCEPTION 'price version not currently effective';
   END IF;
   IF pa.status <> 'active' THEN
     RAISE EXCEPTION 'author payout account not active';
@@ -239,8 +292,137 @@ BEGIN
   RETURN NEW;
 END $$ LANGUAGE plpgsql;
 CREATE TRIGGER orders_snapshot_guard_t
-  BEFORE INSERT ON orders
+  BEFORE INSERT OR UPDATE ON orders
   FOR EACH ROW EXECUTE FUNCTION orders_snapshot_guard();
+
+-- B1-R3: free listings cannot be priced (flip to paid needs a new version).
+CREATE FUNCTION price_version_guard() RETURNS trigger AS $$
+DECLARE li RECORD;
+BEGIN
+  SELECT * INTO li FROM skill_listings WHERE id = NEW.listing_id;
+  IF li.pricing_mode <> 'paid' THEN
+    RAISE EXCEPTION 'price versions only for paid listings';
+  END IF;
+  RETURN NEW;
+END $$ LANGUAGE plpgsql;
+CREATE TRIGGER price_version_guard_t
+  BEFORE INSERT ON skill_price_versions
+  FOR EACH ROW EXECUTE FUNCTION price_version_guard();
+
+-- B1-R2: entitlement state must match order paid-state; revoked terminal;
+-- a revoked order cannot re-grant (repurchase needs a new paid order).
+CREATE FUNCTION entitlements_guard() RETURNS trigger AS $$
+DECLARE o RECORD;
+BEGIN
+  SELECT * INTO o FROM orders WHERE id = NEW.order_id;
+  IF TG_OP = 'UPDATE' THEN
+    IF (NEW.buyer_user_id, NEW.listing_id, NEW.order_id, NEW.granted_at)
+       IS DISTINCT FROM (OLD.buyer_user_id, OLD.listing_id, OLD.order_id, OLD.granted_at) THEN
+      RAISE EXCEPTION 'entitlement identity immutable';
+    END IF;
+    IF OLD.status = 'revoked' AND NEW.status <> 'revoked' THEN
+      RAISE EXCEPTION 'revoked entitlement is terminal';
+    END IF;
+    IF NEW.status <> OLD.status AND NOT (
+      (OLD.status = 'active' AND NEW.status IN ('suspended','revoked')) OR
+      (OLD.status = 'suspended' AND NEW.status IN ('active','revoked'))) THEN
+      RAISE EXCEPTION 'illegal entitlement transition';
+    END IF;
+  END IF;
+  IF NEW.status = 'active' AND NOT (o.status IN ('paid','partially_refunded') AND o.paid_at IS NOT NULL) THEN
+    RAISE EXCEPTION 'active entitlement requires paid order';
+  END IF;
+  IF NEW.status = 'suspended' AND o.status <> 'disputed' THEN
+    RAISE EXCEPTION 'suspended entitlement requires disputed order';
+  END IF;
+  IF NEW.status = 'revoked' AND o.status NOT IN ('refunded','disputed') THEN
+    RAISE EXCEPTION 'revoked entitlement requires refunded/disputed order';
+  END IF;
+  IF TG_OP = 'INSERT' AND NEW.status = 'active' AND EXISTS (
+       SELECT 1 FROM entitlements e
+        WHERE e.order_id = NEW.order_id AND e.status = 'revoked') THEN
+    RAISE EXCEPTION 'revoked order cannot re-grant; repurchase required';
+  END IF;
+  RETURN NEW;
+END $$ LANGUAGE plpgsql;
+CREATE TRIGGER entitlements_guard_t
+  BEFORE INSERT OR UPDATE ON entitlements
+  FOR EACH ROW EXECUTE FUNCTION entitlements_guard();
+
+-- B1-R4: refunds/disputes only on paid-state orders; author cannot
+-- request own refund; executed refund row immutable; dispute cap.
+CREATE FUNCTION refunds_guard() RETURNS trigger AS $$
+DECLARE o RECORD;
+BEGIN
+  SELECT * INTO o FROM orders WHERE id = NEW.order_id;
+  IF TG_OP = 'INSERT' THEN
+    IF o.status NOT IN ('paid','partially_refunded','disputed') THEN
+      RAISE EXCEPTION 'refund requires paid-state order';
+    END IF;
+    IF NEW.requested_by = o.author_user_id THEN
+      RAISE EXCEPTION 'author cannot request own refund';
+    END IF;
+  ELSE
+    IF OLD.status = 'executed' THEN
+      RAISE EXCEPTION 'executed refund immutable';
+    END IF;
+    IF (NEW.order_id, NEW.provider, NEW.requested_by, NEW.amount_cents, NEW.idempotency_key)
+       IS DISTINCT FROM (OLD.order_id, OLD.provider, OLD.requested_by, OLD.amount_cents, OLD.idempotency_key) THEN
+      RAISE EXCEPTION 'refund identity immutable';
+    END IF;
+    IF NEW.status <> OLD.status AND NOT (
+      (OLD.status = 'requested' AND NEW.status IN ('approved','rejected')) OR
+      (OLD.status = 'approved' AND NEW.status IN ('executed','failed'))) THEN
+      RAISE EXCEPTION 'illegal refund transition';
+    END IF;
+  END IF;
+  RETURN NEW;
+END $$ LANGUAGE plpgsql;
+CREATE TRIGGER refunds_guard_t
+  BEFORE INSERT OR UPDATE ON refunds
+  FOR EACH ROW EXECUTE FUNCTION refunds_guard();
+
+CREATE FUNCTION disputes_guard() RETURNS trigger AS $$
+DECLARE o RECORD;
+BEGIN
+  SELECT * INTO o FROM orders WHERE id = NEW.order_id;
+  IF TG_OP = 'INSERT' THEN
+    IF o.status NOT IN ('paid','partially_refunded','disputed') THEN
+      RAISE EXCEPTION 'dispute requires paid-state order';
+    END IF;
+    IF NEW.amount_cents > o.amount_cents THEN
+      RAISE EXCEPTION 'dispute amount exceeds order amount';
+    END IF;
+  ELSE
+    IF (NEW.order_id, NEW.provider, NEW.provider_dispute_id, NEW.amount_cents)
+       IS DISTINCT FROM (OLD.order_id, OLD.provider, OLD.provider_dispute_id, OLD.amount_cents) THEN
+      RAISE EXCEPTION 'dispute identity immutable';
+    END IF;
+    IF NEW.status <> OLD.status AND NOT (
+      (OLD.status = 'open' AND NEW.status IN ('evidence_submitted','won','lost','closed')) OR
+      (OLD.status = 'evidence_submitted' AND NEW.status IN ('won','lost','closed'))) THEN
+      RAISE EXCEPTION 'illegal dispute transition';
+    END IF;
+  END IF;
+  RETURN NEW;
+END $$ LANGUAGE plpgsql;
+CREATE TRIGGER disputes_guard_t
+  BEFORE INSERT OR UPDATE ON disputes
+  FOR EACH ROW EXECUTE FUNCTION disputes_guard();
+
+-- Download audit records successful downloads only (active entitlement).
+CREATE FUNCTION download_audit_guard() RETURNS trigger AS $$
+DECLARE e RECORD;
+BEGIN
+  SELECT * INTO e FROM entitlements WHERE id = NEW.entitlement_id;
+  IF e.status <> 'active' OR NEW.downloaded_at < e.granted_at THEN
+    RAISE EXCEPTION 'download audit requires active entitlement';
+  END IF;
+  RETURN NEW;
+END $$ LANGUAGE plpgsql;
+CREATE TRIGGER download_audit_guard_t
+  BEFORE INSERT ON download_audit
+  FOR EACH ROW EXECUTE FUNCTION download_audit_guard();
 
 -- M4: executed+approved refunds for an order may not exceed its amount.
 -- Serialized per order row to close the concurrent-sum race.
