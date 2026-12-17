@@ -1,6 +1,6 @@
 ---
 name: sound-taste
-description: Sound taste for videos led by a person talking, mixed with denkocut: cleaning voices, levelling takes and speakers, crossfades and J and L cuts, music and sound effects under speech, and loudness for export, with target numbers and what to measure. Use before any change to sound (volume, voice clean-up, music, sound effects, crossfades, J and L cuts) and when reviewing a cut's sound.
+description: "Sound taste for videos led by a person talking, mixed with denkocut: cleaning voices, levelling takes and speakers, crossfades and J and L cuts, music and sound effects under speech, and loudness for export, with target numbers and what to measure. Use before any change to sound (volume, voice clean-up, music, sound effects, crossfades, J and L cuts) and when reviewing a cut's sound."
 license: Apache-2.0
 ---
 

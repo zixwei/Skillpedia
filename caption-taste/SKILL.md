@@ -1,6 +1,6 @@
 ---
 name: caption-taste
-description: Caption taste for videos led by a person talking, edited with denkocut: getting the words right, where captions break, how many words, timing, the style, case, size and place for 16:9 and 9:16, emphasis, the spoken-word highlight, and keeping captions off faces and screens, with default numbers. Use before turning captions on or changing them, and when reviewing a cut's captions.
+description: "Caption taste for videos led by a person talking, edited with denkocut: getting the words right, where captions break, how many words, timing, the style, case, size and place for 16:9 and 9:16, emphasis, the spoken-word highlight, and keeping captions off faces and screens, with default numbers. Use before turning captions on or changing them, and when reviewing a cut's captions."
 license: Apache-2.0
 ---
 

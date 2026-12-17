@@ -1,6 +1,6 @@
 ---
 name: color-taste
-description: Colour taste for videos led by a person talking, graded with denkocut: setting how each clip was recorded, exposure, white balance, skin, matching takes and cameras, a light look, and keeping screens and brand colours true, with target numbers and what to measure. Use before any grade, match, LUT or look, and when reviewing a cut's colour.
+description: "Colour taste for videos led by a person talking, graded with denkocut: setting how each clip was recorded, exposure, white balance, skin, matching takes and cameras, a light look, and keeping screens and brand colours true, with target numbers and what to measure. Use before any grade, match, LUT or look, and when reviewing a cut's colour."
 license: Apache-2.0
 ---
 
