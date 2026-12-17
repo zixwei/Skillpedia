@@ -166,5 +166,5 @@
   .sp-brand { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 4vw; row-gap: 2px; }
   .sp-brand-text { display: contents; }
   .sp-brand-name { grid-column: 2; }
-  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.15rem, 6.4vw, 1.7rem); white-space: nowrap; }
+  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.05rem, 5.8vw, 1.7rem); white-space: nowrap; }
 }
