@@ -79,3 +79,13 @@ test('approved logo and logo-cream paper, no placeholder mark', () => {
   assert.match(css, /\.sp-brand-tagline \{[^}]*font-size: 1\.3rem/);
   assert.match(allPages, /sp-brand-tagline/);
 });
+
+test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', () => {
+  const css = read('src/styles/custom.css');
+  assert.match(css, /@media \(max-width: 640px\)/);
+  assert.match(css, /\.sp-brand img \{ height: 56px/);
+  assert.match(css, /min-height: 44px/);
+  assert.match(css, /\.sl-markdown-content table \{[^}]*overflow-x: auto/);
+  assert.match(css, /\.sl-markdown-content pre \{[^}]*overflow-x: auto/);
+  assert.match(css, /#sp-slug, #sp-files \{[^}]*font-size: 16px/);
+});
