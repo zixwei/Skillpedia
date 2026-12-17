@@ -1,0 +1,14 @@
+name: paid-skills-check
+on:
+  pull_request:
+    paths:
+      - "docs/paid-skills-*"
+      - "scripts/paid_skills_schema_check.py"
+      - ".github/workflows/paid-skills-check.yml"
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/paid_skills_schema_check.py
+      - run: python3 scripts/paid_skills_schema_check.py --selftest
