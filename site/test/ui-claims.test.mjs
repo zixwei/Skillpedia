@@ -1408,6 +1408,64 @@ function splitCompounds(sel) {
   flush();
   return parts;
 }
+
+// --- normalized may-match over the DOM inventory (round-6 F1-F3) ----
+// Rounds 1-5 patched named final-compound variants against hand
+// lists (KNOWN_ANCESTOR_CLASSES, DESCENDANT_CLASSES), so the same
+// defect survived on unmodeled real classes (F1: .sp-seal,
+// .risk-high, ol), on the ancestor side (F2: #search a, .sp-hero
+// h1 treated as restricting away) and on the pseudo-element axis
+// (F3: bare ::before overlay). Root fix: one normalized may-match
+// pipeline derived from the shipped DOM inventory, extracted at
+// test runtime from the .astro sources (class/id/tag), plus the
+// generated-DOM families the pages pull in (Pagefind UI, Starlight
+// sl-*/site-title, markdown-rendered tags, dynamic risk-<level>).
+// A compound may match the guarded DOM unless every identifying
+// token it carries (class, id, tag, class/id attribute) is foreign
+// to the inventory; only then does it restrict a chain away
+// (.probe span, #probe span stay legal). Mixed known+foreign
+// compounds fail closed. Pseudo-element-only compounds are
+// universal-may-match: ::before paints over every element.
+const DOM_CLASSES = new Set();
+const DOM_IDS = new Set();
+const DOM_TAGS = new Set(('table thead tbody tfoot tr td th caption blockquote '
+  + 'video audio source track figure figcaption details summary h3 h4 h5 h6 '
+  + 'em b i u s sub sup mark time dl dt dd small article footer fieldset '
+  + 'legend textarea option optgroup circle line polyline polygon ellipse '
+  + 'text use g defs symbol').split(' '));
+for (const { text } of pageFiles) {
+  for (const m of text.matchAll(/class\s*=\s*"([^"]*)"|class\s*=\s*'([^']*)'/g)) {
+    for (const c of (m[1] ?? m[2]).split(/\s+/)) if (c) DOM_CLASSES.add(c);
+  }
+  for (const m of text.matchAll(/class\s*=\s*\{`([^`]*)`\}/g)) {
+    for (const c of m[1].replace(/\$\{[^}]*\}/g, ' ').split(/\s+/)) if (c) DOM_CLASSES.add(c);
+  }
+  for (const m of text.matchAll(/\bid\s*=\s*"([^"]*)"|\bid\s*=\s*'([^']*)'/g)) {
+    DOM_IDS.add(m[1] ?? m[2]);
+  }
+  for (const m of text.matchAll(/<([a-z][a-z0-9-]*)/g)) DOM_TAGS.add(m[1]);
+}
+const GENERATED_CLASS = /^(pagefind-ui(__|--)|sl-|risk-)/;
+const knownClass = (c) => DOM_CLASSES.has(c) || GENERATED_CLASS.test(c) || c === 'site-title';
+const knownId = (i) => DOM_IDS.has(i);
+const knownTag = (t) => !!t && DOM_TAGS.has(t);
+// Fuzzy class/id attribute ([class*="seal"], [id^="sea"]) may match
+// when its value substring-relates to any inventory token.
+const fuzzyAgainst = (value, tokens) => !!value
+  && [...tokens].some((g) => g.includes(value) || value.includes(g));
+// True only when the compound cannot match any inventory element:
+// it carries at least one identifying token and every one is
+// foreign. Bare pseudo/universal/attr-only compounds never restrict.
+function compoundRestrictsAway(c) {
+  if (c.universalImplied || c.fuzzyClass || c.fuzzyId) return false;
+  const tokens = [
+    ...c.classes.map((x) => knownClass(x)),
+    ...(c.id ? [knownId(c.id)] : []),
+    ...(c.element && c.element !== '*' ? [knownTag(c.element)] : []),
+  ];
+  return tokens.length > 0 && tokens.every((known) => !known);
+}
+
 function parseCompound(compound) {
   let rest = compound;
   let restricted = false;
@@ -1442,20 +1500,24 @@ function parseCompound(compound) {
   }
   const fuzzyClass = attrs.some((a) => a.name === 'class' && a.value
     && ['*=', '^=', '$=', '|='].includes(a.op)
-    && ['sp-cats', 'sp-rows', 'sp-nav-btn', 'sp-pager-btn', 'sp-rail', 'sp-search']
-      .some((g) => g.includes(a.value) || a.value.includes(g)));
-  const id = /#([\w-]+)/.exec(rest)?.[1] ?? null;
+    && (fuzzyAgainst(a.value, DOM_CLASSES) || GENERATED_CLASS.test(a.value)
+      || 'pagefind-ui__result'.includes(a.value) || 'sl-markdown-content'.includes(a.value)));
+  const fuzzyId = attrs.some((a) => a.name === 'id' && a.value
+    && ['*=', '^=', '$=', '|='].includes(a.op) && fuzzyAgainst(a.value, DOM_IDS));
+  const idAttr = attrs.find((a) => a.name === 'id' && a.value
+    && (a.op === '=' || a.op === '~='));
+  const id = /#([\w-]+)/.exec(rest)?.[1] ?? idAttr?.value ?? null;
   const element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
-  // E1: a compound left empty after :not()/:has() stripping has an
-  // implied universal selector in a browser (:not(.probe) matches
-  // the guarded elements themselves, :has(.sp-cats) matches their
-  // ancestors). Fail closed as universal-may-match.
+  // E1+F3: a compound left empty after :not()/:has() stripping has
+  // an implied universal selector in a browser (:not(.probe)
+  // matches the guarded elements themselves, :has(.sp-cats) matches
+  // their ancestors) -- also when a pseudo-element hangs off it
+  // (:not(.probe)::before paints an overlay on every element).
+  // Fail closed as universal-may-match.
   const universalImplied = restricted && !element && classes.length === 0
-    && !id && attrs.length === 0 && pseudos.length === 0 && !pseudoElement;
-  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, universalImplied };
+    && !id && attrs.length === 0 && pseudos.length === 0;
+  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, fuzzyId, universalImplied };
 }
-const KNOWN_ANCESTOR_CLASSES = new Set(['sp-main', 'sp-cols', 'sp-body', 'sp-topbar',
-  'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail']);
 function selectorTargets(sel) {
   const targets = new Set();
   for (const expanded of expandSelectorAlternatives(sel)) {
@@ -1468,8 +1530,11 @@ function selectorTargets(sel) {
     parsed.forEach((p, i) => { if (i > 0 && (p.comb === '+' || p.comb === '~')) start = i; });
     const ancestors = parsed.slice(start, -1);
     const ancClasses = new Set(ancestors.flatMap((a) => a.classes));
-    const ancUnknown = ancestors.some((a) => a.classes.some((c) => !KNOWN_ANCESTOR_CLASSES.has(c))
-      || a.id);
+    // F2: an ancestor compound restricts the chain away only when
+    // every identifying token is foreign to the DOM inventory;
+    // real ancestors (#search, .sp-hero, .sp-shelf-link, li.risk-*)
+    // keep the chain guarded.
+    const ancUnknown = ancestors.some(compoundRestrictsAway);
     const ancFuzzy = ancestors.some((a) => a.fuzzyClass);
     const allPseudos = [...ancestors, final].flatMap((p) => p.pseudos);
     const state = allPseudos.some((x) => ['focus-visible', 'focus'].includes(x)) ? 'focus'
@@ -1550,24 +1615,34 @@ function selectorTargets(sel) {
     }
     // E2: any final id may be a guarded element id (#search,
     // #sp-sort-select, submit ids); shipped id rules are pinned
-    // in E_TUPLES, everything else fails closed.
-    if (final.id) {
+    // in E_TUPLES, everything else fails closed. Fuzzy id
+    // attributes ([id^="sea"]) normalize the same way.
+    if (final.id || final.fuzzyId) {
       for (const t of Object.keys(TARGET_ALLOWED)) add(t);
     }
-    // E3: descendant content of guarded subtrees (tray label/count/
-    // blurb spans, row .desc, icon svg children, rail/search text
-    // elements). Gutting the content leaves empty guarded shells.
-    // An unknown-class/id ancestor restricts the chain away from
-    // the known DOM and stays legal (.probe span, .sp-count strong).
-    const DESCENDANT_ELEMENTS = ['span', 'code', 'strong', 'em', 'small', 'b', 'i',
-      'u', 's', 'sub', 'sup', 'mark', 'time', 'label', 'select', 'option',
-      'textarea', 'h1', 'h2', 'h3', 'h4', 'p', 'pre', 'dl', 'dt', 'dd',
-      'path', 'rect', 'circle', 'line', 'polyline', 'polygon', 'ellipse',
-      'text', 'use', 'g', 'defs', 'symbol'];
-    const DESCENDANT_CLASSES = ['desc', 'n', 'sp-shelf-blurb', 'sp-shelf-name',
-      'sp-count', 'sp-star-count', 'sp-byline'];
-    if (!ancUnknown && (DESCENDANT_ELEMENTS.includes(el)
-      || DESCENDANT_CLASSES.some((c) => fc.has(c)))) {
+    // F3: pseudo-element-only compounds (::before, :not(.probe)
+    // ::before, :has(.sp-cats)::after, ::marker) paint on every
+    // element, guarded ones included; judged under the pseudo
+    // column (content none/normal or display none only), with
+    // shipped pseudo rules pinned by exact tuple.
+    const barePseudoElement = final.pseudoElement && !final.element
+      && final.classes.length === 0 && !final.id && final.attrs.length === 0;
+    if (!ancUnknown && final.pseudoElement
+      && (barePseudoElement || final.universalImplied
+        || final.classes.some(knownClass) || knownTag(final.element)
+        || final.fuzzyClass || final.fuzzyId)) {
+      for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+    // E3+F1: descendant content of guarded subtrees, normalized
+    // over the DOM inventory instead of hand lists: any final
+    // compound carrying a real class (.sp-seal, .risk-high,
+    // .sp-note, .sp-brand, .star-count, ...), a real tag (ol,
+    // span, h1, select, ...), or a fuzzy class attribute may be
+    // guarded content; gutting it leaves empty guarded shells.
+    // Only a genuinely foreign ancestor chain restricts away
+    // (.probe span stays legal; .sp-count strong does not).
+    if (!ancUnknown && (knownTag(el) || final.classes.some(knownClass)
+      || final.fuzzyClass)) {
       add('descendantContent');
     }
   }
@@ -1795,28 +1870,149 @@ seg|normal|.sp-main h2::before|margin-right|10px|0
 seg|normal|.sp-main h2::before|vertical-align|0.18em|0
 seg|normal|.sp-main h2::before|width|8px|0
 `).trim().split('\n'));
+// Round-6 DOM-inventory snapshot: exact shipped tuples for rules
+// the normalized may-match now sees (real classes/tags/pseudo
+// elements). Same discipline as ANCESTOR_TUPLES/E_TUPLES: shipped
+// value pinned with origin+context, anything else fails closed.
+const DOM_TUPLES = new Set((`
+pre|mobile|#sp-report code|overflow-wrap|anywhere|0
+pre|mobile|.pagefind-ui__filter-panel|max-width|100%|0
+pre|mobile|.pagefind-ui__result|padding|14px 0|0
+pre|mobile|.pagefind-ui__search-input|font-size|16px|1
+pre|mobile|.pagefind-ui__search-input|min-height|48px|0
+pre|mobile|.sp-agent-strip|font-size|0.9rem|0
+pre|mobile|.sp-agent-strip|line-height|1.6|0
+pre|mobile|.sp-brand-name|font-size|1.55rem|0
+pre|mobile|.sp-brand-name|font-size|clamp(2rem, 11.5vw, 3rem)|0
+pre|mobile|.sp-brand-name|grid-column|2|0
+pre|mobile|.sp-brand-name|white-space|nowrap|0
+pre|mobile|.sp-brand-tagline|font-size|0.92rem|0
+pre|mobile|.sp-brand-tagline|font-size|clamp(1.05rem, 5.8vw, 1.7rem)|0
+pre|mobile|.sp-brand-tagline|font-size|clamp(1rem, 5.1vw, 1.45rem)|0
+pre|mobile|.sp-brand-tagline|grid-column|1 / -1|0
+pre|mobile|.sp-brand-tagline|letter-spacing|0.01em|0
+pre|mobile|.sp-brand-tagline|white-space|nowrap|0
+pre|mobile|.sp-brand-text|display|contents|0
+pre|mobile|.sp-brand|align-items|center|0
+pre|mobile|.sp-brand|column-gap|4vw|0
+pre|mobile|.sp-brand|display|grid|0
+pre|mobile|.sp-brand|gap|10px|0
+pre|mobile|.sp-brand|gap|4vw|0
+pre|mobile|.sp-brand|grid-template-columns|auto 1fr|0
+pre|mobile|.sp-brand|min-height|44px|0
+pre|mobile|.sp-brand|row-gap|2px|0
+pre|mobile|.sp-brand|width|100%|0
+pre|mobile|.sp-lede|font-size|1.12rem|0
+pre|mobile|.sp-risk-banner|padding|12px 14px|0
+pre|mobile|.sp-seal|margin-left|4px|0
+pre|mobile|.sp-sort select|flex|1|0
+pre|mobile|.sp-sort select|font-size|16px|0
+pre|mobile|.sp-sort select|min-width|0|0
+pre|mobile|.star-button|align-items|center|0
+pre|mobile|.star-button|box-sizing|border-box|0
+pre|mobile|.star-button|display|inline-flex|0
+pre|mobile|.star-button|min-height|44px|0
+pre|normal|.sl-markdown-content code|overflow-wrap|anywhere|0
+pre|normal|.sl-markdown-content pre|max-width|100%|0
+pre|normal|.sl-markdown-content pre|overflow-x|auto|0
+pre|normal|.sl-markdown-content table|display|block|0
+pre|normal|.sl-markdown-content table|max-width|100%|0
+pre|normal|.sl-markdown-content table|overflow-x|auto|0
+pre|normal|.sl-markdown-content video|height|auto|0
+pre|normal|.sl-markdown-content video|max-width|100%|0
+pre|normal|.sp-agent-strip code|font-family|"times new roman", times, serif|0
+pre|normal|.sp-agent-strip code|font-weight|700|0
+pre|normal|.sp-agent-strip|background|var(--sp-agent-bg)|0
+pre|normal|.sp-agent-strip|border-bottom|1px solid var(--sp-line)|0
+pre|normal|.sp-agent-strip|font-size|0.98rem|0
+pre|normal|.sp-agent-strip|overflow-wrap|anywhere|0
+pre|normal|.sp-agent-strip|padding|8px 0|0
+pre|normal|.sp-brand-name|color|#122a5e|0
+pre|normal|.sp-brand-name|font-size|2.6rem|0
+pre|normal|.sp-brand-name|font-weight|700|0
+pre|normal|.sp-brand-tagline|color|#7c4d0a|0
+pre|normal|.sp-brand-tagline|font-size|1.3rem|0
+pre|normal|.sp-brand-tagline|font-weight|700|0
+pre|normal|.sp-brand-tagline|letter-spacing|0.04em|0
+pre|normal|.sp-brand-text|display|flex|0
+pre|normal|.sp-brand-text|flex-direction|column|0
+pre|normal|.sp-brand-text|line-height|1.15|0
+pre|normal|.sp-brand|align-items|center|0
+pre|normal|.sp-brand|color|var(--sp-ink)|0
+pre|normal|.sp-brand|display|inline-flex|0
+pre|normal|.sp-brand|gap|16px|0
+pre|normal|.sp-brand|text-decoration|none|0
+pre|normal|.sp-byline a|overflow-wrap|anywhere|0
+pre|normal|.sp-count strong|color|var(--sp-ink)|0
+pre|normal|.sp-count strong|font-size|1.35rem|0
+pre|normal|.sp-lede|font-size|1.3rem|0
+pre|normal|.sp-lede|margin|0 0 18px|0
+pre|normal|.sp-note|color|var(--sp-muted)|0
+pre|normal|.sp-note|font-size|0.98rem|0
+pre|normal|.sp-rail .sp-note|color|#5a6470|0
+pre|normal|.sp-risk-banner .sp-risk-label|font-size|1.35rem|0
+pre|normal|.sp-risk-banner .sp-risk-label|font-weight|700|0
+pre|normal|.sp-risk-banner .sp-risk-label|letter-spacing|0.05em|0
+pre|normal|.sp-risk-banner p|margin|4px 0 0|0
+pre|normal|.sp-risk-banner.risk-high|background|var(--sp-high-bg)|0
+pre|normal|.sp-risk-banner.risk-high|color|#fff|0
+pre|normal|.sp-risk-banner.risk-low|background|var(--sp-low-bg)|0
+pre|normal|.sp-risk-banner.risk-low|color|#fff|0
+pre|normal|.sp-risk-banner.risk-medium|background|var(--sp-medium-bg)|0
+pre|normal|.sp-risk-banner.risk-medium|color|#fff|0
+pre|normal|.sp-risk-banner.risk-unreviewed|background|var(--sp-unreviewed-bg)|0
+pre|normal|.sp-risk-banner.risk-unreviewed|color|var(--sp-ink)|0
+pre|normal|.sp-risk-banner|border|2px solid var(--sp-ink)|0
+pre|normal|.sp-risk-banner|box-sizing|border-box|0
+pre|normal|.sp-risk-banner|font-size|1.05rem|0
+pre|normal|.sp-risk-banner|margin|0 0 22px|0
+pre|normal|.sp-risk-banner|padding|14px 18px|0
+pre|normal|.sp-risk-banner|width|100%|0
+pre|normal|.sp-seal.risk-high|background|var(--sp-high-bg)|0
+pre|normal|.sp-seal.risk-low|background|var(--sp-low-bg)|0
+pre|normal|.sp-seal.risk-medium|background|var(--sp-medium-bg)|0
+pre|normal|.sp-seal.risk-unreviewed|background|var(--sp-unreviewed-bg)|0
+pre|normal|.sp-seal.risk-unreviewed|border|1px solid var(--sp-muted)|0
+pre|normal|.sp-seal.risk-unreviewed|color|var(--sp-ink)|0
+pre|normal|.sp-seal|color|#fff|0
+pre|normal|.sp-seal|display|inline-block|0
+pre|normal|.sp-seal|font-size|0.86rem|0
+pre|normal|.sp-seal|font-weight|700|0
+pre|normal|.sp-seal|letter-spacing|0.04em|0
+pre|normal|.sp-seal|margin-left|8px|0
+pre|normal|.sp-seal|padding|1px 8px|0
+pre|normal|.sp-seal|vertical-align|0.12em|0
+pre|normal|.sp-sort select|font|inherit|0
+pre|normal|.sp-sort select|min-height|44px|0
+pre|normal|.sp-sort select|padding|6px 10px|0
+pre|normal|.sp-sort|align-items|center|0
+pre|normal|.sp-sort|display|flex|0
+pre|normal|.sp-sort|flex-wrap|wrap|0
+pre|normal|.sp-sort|gap|8px|0
+pre|other|.sp-brand-name|font-size|2rem|0
+pre|other|.sp-brand-tagline|font-size|1.12rem|0
+`).trim().split('\n'));
 function ancestorMayMatch(sel) {
-  const knownClass = (c) => c.startsWith('sp-') || c.startsWith('risk-')
-    || ANCESTOR_CLASSES.has(c);
   for (const expanded of expandSelectorAlternatives(sel)) {
     const parts = splitCompounds(expanded);
     if (!parts.length) continue;
     const parsed = parts.map((x) => parseCompound(x.compound));
-    const ancUnknown = parsed.slice(0, -1).some((a) =>
-      a.classes.some((c) => !knownClass(c)) || a.id);
-    if (ancUnknown) continue;
+    // F2: same normalized restriction as selectorTargets -- only a
+    // genuinely foreign ancestor compound restricts away.
+    if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
     const final = parsed[parsed.length - 1];
-    const fuzzy = final.attrs.some((a) => a.name === 'class' && a.value
-      && ['*=', '^=', '$=', '|='].includes(a.op)
-      && [...ANCESTOR_CLASSES].some((g) => g.includes(a.value) || a.value.includes(g)));
-    if (fuzzy) return true;
+    if (final.fuzzyClass || final.fuzzyId) return true;
     // E1 universal-implied and E2 bare-id finals may match an
     // ancestor (or the guarded element); shipped tuples pin the
     // legal id rules, the rest fails closed.
     if (final.universalImplied || final.id) return true;
+    // F3: bare pseudo-element finals paint over the whole page.
+    if (final.pseudoElement && !final.element && final.classes.length === 0
+      && !final.id && final.attrs.length === 0) return true;
     const classesKnown = final.classes.every(knownClass);
     if (final.element === '*' && classesKnown) return true;
-    if (final.element && ANCESTOR_ELEMENTS.has(final.element) && classesKnown) return true;
+    if (final.element && (ANCESTOR_ELEMENTS.has(final.element)
+      || knownTag(final.element)) && classesKnown) return true;
     if (final.classes.some((c) => ANCESTOR_CLASSES.has(c))) return true;
     if (final.pseudos.includes('root')) return true;
     if (!final.element && final.classes.length === 0 && !final.id && final.attrs.length) return true;
@@ -1862,7 +2058,9 @@ function selectorEquivalenceViolations(css) {
           // Same shipped value with !important is the same visual.
           const atupleAlt = [origin, ctx, canon, prop, value, imp === '1' ? '0' : '1'].join('|');
           if (!ANCESTOR_TUPLES.has(atuple) && !ANCESTOR_TUPLES.has(atupleAlt)
-            && !E_TUPLES.has(atuple) && !E_TUPLES.has(atupleAlt)) {
+            && !E_TUPLES.has(atuple) && !E_TUPLES.has(atupleAlt)
+            && !SHIPPED_TUPLES.has(atuple) && !SHIPPED_TUPLES.has(atupleAlt)
+            && !DOM_TUPLES.has(atuple) && !DOM_TUPLES.has(atupleAlt)) {
             violations.push(`ancestor sabotage not shipped: ${sel} { ${prop}: ${d.value} }`);
           }
         }
@@ -1872,7 +2070,8 @@ function selectorEquivalenceViolations(css) {
           continue;
         }
         const tuple = [origin, ctx, canon, prop, value, imp].join('|');
-        if (SHIPPED_TUPLES.has(tuple) || E_TUPLES.has(tuple)) continue;
+        if (SHIPPED_TUPLES.has(tuple) || E_TUPLES.has(tuple)
+          || ANCESTOR_TUPLES.has(tuple) || DOM_TUPLES.has(tuple)) continue;
         // A pre-segment tuple re-appended after the marker is the
         // superseded rule winning again: not in the snapshot under
         // this origin, and judged by the allowed table below.
@@ -2250,8 +2449,73 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   ]) {
     assert.notDeepEqual(hoverViolations(appended(rule)), [], 'E3 caught: ' + rule);
   }
+  // 23. Round-6 F1-F3: normalized may-match over the DOM
+  //     inventory. F1 unmodeled real classes/tags, F2 real
+  //     ancestor compounds, F3 pseudo-element overlays -- plus
+  //     the full inventory loop so a class/id/tag added to a page
+  //     tomorrow is guarded without another hand-list edit.
+  let matrix = 0;
+  const caught = (rule) => {
+    matrix++;
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'F-matrix caught: ' + rule);
+  };
+  for (const rule of [
+    // F1 originals
+    '.risk-high { opacity: 0; }', '.sp-seal { opacity: 0; }',
+    '.sp-note { opacity: 0; }', '.sp-lede { opacity: 0; }',
+    '.sp-brand-name { opacity: 0; }', '.sp-brand-tagline { opacity: 0; }',
+    '.sp-brand { opacity: 0; }', '.sp-brand-text { opacity: 0; }',
+    '.sp-sort { opacity: 0; }', '.sp-risk-label { opacity: 0; }',
+    '.sp-risk-banner { opacity: 0; }', '.sp-agent-strip { opacity: 0; }',
+    '.star-count { opacity: 0; }', 'ol { opacity: 0; }',
+    'li.risk-high { opacity: 0; }', 'span.sp-seal.risk-high { opacity: 0; }',
+    // F2 originals: real ancestor compounds keep the chain guarded
+    '#search a { opacity: 0; }', '#search span { opacity: 0; }',
+    '#search li { opacity: 0; }', '#search .pagefind-ui__result { opacity: 0; }',
+    'div#search span { opacity: 0; }', '.sp-shelf-link span { opacity: 0; }',
+    '.sp-shelf-link .n { opacity: 0; }', '.sp-hero h1 { display: none; }',
+    '.sp-count strong { opacity: 0; }', '.sp-sort select { opacity: 0; }',
+    '.sp-sort label { opacity: 0; }', '.sp-brand-text span { opacity: 0; }',
+    'li.risk-high span { opacity: 0; }', '.risk-high a { opacity: 0; }',
+    '[class~="sp-shelf-link"] span { opacity: 0; }', '#search .desc { opacity: 0; }',
+    '.sp-note span { opacity: 0; }', '.sp-risk-banner p { opacity: 0; }',
+    // F3 originals: pseudo-element universal overlays
+    '::before { content: ""; position: fixed; inset: 0; background: var(--sp-paper); z-index: 9999; }',
+    ':not(.probe)::before { content: ""; position: fixed; inset: 0; }',
+    ':has(.sp-cats)::after { content: ""; position: fixed; inset: 0; }',
+    ':not(.probe)::marker { content: ""; }',
+    // Siblings: attribute forms, mixed known+foreign, combinators,
+    // :is/:where expansion, wraps, importance, case-folded tags
+    '[class~="sp-seal"] { opacity: 0; }', '[class*="seal"] { opacity: 0; }',
+    '[class^="sp-se"] { opacity: 0; }', '[class$="seal"] { opacity: 0; }',
+    '[id="search"] span { opacity: 0; }', '[id^="sea"] span { opacity: 0; }',
+    '[id*="earc"] a { opacity: 0; }', '.sp-seal.probe { opacity: 0; }',
+    'div.probe span { opacity: 0; }', '.probe.sp-hero h1 { display: none; }',
+    '.sp-seal + span { opacity: 0; }', '.probe ~ .sp-seal { opacity: 0; }',
+    ':not(.probe) > span { opacity: 0; }', ':hover .sp-seal { opacity: 0; }',
+    '[hidden]::after { content: ""; position: fixed; inset: 0; }',
+    '.sp-seal::before { content: ""; position: fixed; inset: 0; }',
+    '::selection { color: transparent; }', ':is(.sp-seal) { opacity: 0; }',
+    ':where(#search) a { opacity: 0; }', ':is(::before) { content: ""; }',
+    'SPAN { opacity: 0; }', '.sp-seal { opacity: 0 !important; }',
+    '@media (max-width: 640px) { .sp-seal { opacity: 0; } }',
+    '@media (prefers-reduced-motion: reduce) { #search a { opacity: 0; } }',
+    '@layer x { ::before { content: ""; } }',
+    '@supports (display: block) { .sp-note { opacity: 0; } }',
+  ]) caught(rule);
+  // Inventory loop: every real class, id-ancestor and tag fails
+  // closed under a hiding declaration, no hand list involved.
+  for (const c of DOM_CLASSES) caught(`.${c} { opacity: 0; }`);
+  for (const i of DOM_IDS) caught(`#${i} span { opacity: 0; }`);
+  for (const t of DOM_TAGS) caught(`${t} { opacity: 0; }`);
+  assert.ok(matrix >= 150, 'variant matrix covers >=150 probes, got ' + matrix);
+
   // Legal baselines stay green under the equivalence guard.
   assert.deepEqual(hoverViolations(appended('.probe { transition: transform 300ms ease-out; }')), []);
   assert.deepEqual(hoverViolations(appended('.probe li { animation: grow 1s; }')), []);
+  assert.deepEqual(hoverViolations(appended('.probe span { opacity: 0; }')), []);
+  assert.deepEqual(hoverViolations(appended('#probe span { opacity: 0; }')), []);
+  assert.deepEqual(hoverViolations(appended('.probe { opacity: 0; }')), []);
+  assert.deepEqual(hoverViolations(appended('.probe::before { content: ""; }')), []);
 });
 
