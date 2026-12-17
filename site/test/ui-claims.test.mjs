@@ -1320,6 +1320,16 @@ const TARGET_ALLOWED = {
     display: ['inline', 'inline-block', 'block'], flex: ['none'],
     'vertical-align': ['-0.2em', '0', 'middle', 'baseline'],
   },
+  descendantContent: {
+    background: ['transparent', 'none'], 'background-color': ['transparent'],
+    'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
+    color: ['inherit', 'var(--sp-ink)', 'var(--sp-muted)', 'var(--sp-link)', '#14181d'],
+    display: ['inline', 'inline-block', 'block', 'list-item', 'table-cell'],
+    'font-weight': ['inherit', 'normal', '400', '700', 'bold'],
+    'font-size': ['inherit', '1rem'],
+    'overflow-wrap': ['anywhere', 'normal', 'break-word'],
+    fill: ['none', 'currentcolor'], stroke: ['currentcolor', 'none'],
+  },
   image: {
     background: ['transparent', 'none'], 'background-color': ['transparent'],
     'box-shadow': ['none'], transform: ['none'], transition: { base: ['none'] },
@@ -1436,7 +1446,13 @@ function parseCompound(compound) {
       .some((g) => g.includes(a.value) || a.value.includes(g)));
   const id = /#([\w-]+)/.exec(rest)?.[1] ?? null;
   const element = /^([a-z][\w-]*|\*)/i.exec(rest)?.[1]?.toLowerCase() ?? null;
-  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass };
+  // E1: a compound left empty after :not()/:has() stripping has an
+  // implied universal selector in a browser (:not(.probe) matches
+  // the guarded elements themselves, :has(.sp-cats) matches their
+  // ancestors). Fail closed as universal-may-match.
+  const universalImplied = restricted && !element && classes.length === 0
+    && !id && attrs.length === 0 && pseudos.length === 0 && !pseudoElement;
+  return { element, classes, attrs, id, pseudos, pseudoElement, restricted, fuzzyClass, universalImplied };
 }
 const KNOWN_ANCESTOR_CLASSES = new Set(['sp-main', 'sp-cols', 'sp-body', 'sp-topbar',
   'sp-nav', 'sp-pager', 'sp-search', 'sp-cats', 'sp-rows', 'sp-rail']);
@@ -1527,6 +1543,32 @@ function selectorTargets(sel) {
       // Bare pseudo-class (:hover, :focus-visible) matches guarded
       // elements in that state.
       for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+    // E1: universal-implied :not()/:has() final compound.
+    if (final.universalImplied) {
+      for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+    // E2: any final id may be a guarded element id (#search,
+    // #sp-sort-select, submit ids); shipped id rules are pinned
+    // in E_TUPLES, everything else fails closed.
+    if (final.id) {
+      for (const t of Object.keys(TARGET_ALLOWED)) add(t);
+    }
+    // E3: descendant content of guarded subtrees (tray label/count/
+    // blurb spans, row .desc, icon svg children, rail/search text
+    // elements). Gutting the content leaves empty guarded shells.
+    // An unknown-class/id ancestor restricts the chain away from
+    // the known DOM and stays legal (.probe span, .sp-count strong).
+    const DESCENDANT_ELEMENTS = ['span', 'code', 'strong', 'em', 'small', 'b', 'i',
+      'u', 's', 'sub', 'sup', 'mark', 'time', 'label', 'select', 'option',
+      'textarea', 'h1', 'h2', 'h3', 'h4', 'p', 'pre', 'dl', 'dt', 'dd',
+      'path', 'rect', 'circle', 'line', 'polyline', 'polygon', 'ellipse',
+      'text', 'use', 'g', 'defs', 'symbol'];
+    const DESCENDANT_CLASSES = ['desc', 'n', 'sp-shelf-blurb', 'sp-shelf-name',
+      'sp-count', 'sp-star-count', 'sp-byline'];
+    if (!ancUnknown && (DESCENDANT_ELEMENTS.includes(el)
+      || DESCENDANT_CLASSES.some((c) => fc.has(c)))) {
+      add('descendantContent');
     }
   }
   return [...targets];
@@ -1688,6 +1730,71 @@ seg|rm|.sp-rows li:focus-within|transform|none|0
 seg|rm|.sp-rows li:hover|transform|none|0
 seg|rm|.sp-rows li|transition|none|0
 `).trim().split('\n'));
+// E1-E3 shipped snapshot: exact tuples for shipped id/descendant
+// rules the widened guards now see. Anything else on those
+// selectors fails closed (same discipline as ANCESTOR_TUPLES).
+const E_TUPLES = new Set((`
+pre|mobile|#sp-download|font-size|1rem|0
+pre|mobile|#sp-download|min-height|48px|0
+pre|mobile|#sp-download|padding|10px 18px|0
+pre|mobile|#sp-files|box-sizing|border-box|0
+pre|mobile|#sp-files|font-size|16px|0
+pre|mobile|#sp-files|min-height|48px|0
+pre|mobile|#sp-files|padding|10px|0
+pre|mobile|#sp-files|width|100%|0
+pre|mobile|#sp-slug|box-sizing|border-box|0
+pre|mobile|#sp-slug|font-size|16px|0
+pre|mobile|#sp-slug|min-height|48px|0
+pre|mobile|#sp-slug|padding|10px|0
+pre|mobile|#sp-slug|width|100%|0
+pre|normal|#sp-download|align-items|center|0
+pre|normal|#sp-download|display|inline-flex|0
+pre|normal|#sp-download|gap|8px|0
+pre|normal|#sp-download|justify-content|center|0
+pre|normal|.sp-cats .n|color|var(--sp-muted)|0
+pre|mobile|.sp-star-count|margin-left|4px|0
+pre|normal|.sp-byline|font-size|1.05rem|0
+pre|normal|.sp-count|color|var(--sp-muted)|0
+pre|normal|.sp-count|margin|0 0 22px|0
+pre|normal|.sp-star-count|font-weight|700|0
+pre|normal|.sp-star-count|margin-left|8px|0
+pre|normal|.sp-star-count|white-space|nowrap|0
+pre|normal|.sp-hero h1|font-size|clamp(2rem, 6vw, 3.2rem)|0
+pre|normal|.sp-hero h1|line-height|1.1|0
+pre|normal|.sp-hero h1|margin|0 0 6px|0
+pre|normal|.sp-main h1|overflow-wrap|anywhere|0
+pre|normal|.sp-rail code|font-family|"times new roman", times, serif|0
+pre|normal|.sp-rail code|font-weight|700|0
+pre|normal|.sp-rail dd|margin|2px 0 0|0
+pre|normal|.sp-rail dd|overflow-wrap|anywhere|0
+pre|normal|.sp-rail dl|margin|0|0
+pre|normal|.sp-rail dt|font-weight|700|0
+pre|normal|.sp-rail dt|margin-top|10px|0
+pre|normal|.sp-rail h2|border-bottom|1px solid var(--sp-line)|0
+pre|normal|.sp-rail h2|font-size|1.15rem|0
+pre|normal|.sp-rail h2|margin|0 0 10px|0
+pre|normal|.sp-rail h2|padding-bottom|6px|0
+pre|normal|.sp-rail pre|background|var(--sp-agent-bg)|0
+pre|normal|.sp-rail pre|border|1px solid var(--sp-line)|0
+pre|normal|.sp-rail pre|color|#14181d|0
+pre|normal|.sp-rail pre|font-family|"times new roman", times, serif|0
+pre|normal|.sp-rail pre|overflow-wrap|anywhere|0
+pre|normal|.sp-rail pre|padding|8px 10px|0
+pre|normal|.sp-rail pre|white-space|pre-wrap|0
+pre|normal|.sp-rows .desc|color|var(--sp-muted)|0
+pre|normal|.sp-shelf-blurb|color|var(--sp-muted)|0
+seg|normal|.sp-hero h1|color|var(--sp-navy)|0
+seg|normal|.sp-hero h1|font-weight|800|0
+seg|normal|.sp-hero h1|letter-spacing|-0.01em|0
+seg|normal|.sp-main h2::before|background|var(--sp-gold)|0
+seg|normal|.sp-main h2::before|border-radius|50%|0
+seg|normal|.sp-main h2::before|content|""|0
+seg|normal|.sp-main h2::before|display|inline-block|0
+seg|normal|.sp-main h2::before|height|8px|0
+seg|normal|.sp-main h2::before|margin-right|10px|0
+seg|normal|.sp-main h2::before|vertical-align|0.18em|0
+seg|normal|.sp-main h2::before|width|8px|0
+`).trim().split('\n'));
 function ancestorMayMatch(sel) {
   const knownClass = (c) => c.startsWith('sp-') || c.startsWith('risk-')
     || ANCESTOR_CLASSES.has(c);
@@ -1703,6 +1810,10 @@ function ancestorMayMatch(sel) {
       && ['*=', '^=', '$=', '|='].includes(a.op)
       && [...ANCESTOR_CLASSES].some((g) => g.includes(a.value) || a.value.includes(g)));
     if (fuzzy) return true;
+    // E1 universal-implied and E2 bare-id finals may match an
+    // ancestor (or the guarded element); shipped tuples pin the
+    // legal id rules, the rest fails closed.
+    if (final.universalImplied || final.id) return true;
     const classesKnown = final.classes.every(knownClass);
     if (final.element === '*' && classesKnown) return true;
     if (final.element && ANCESTOR_ELEMENTS.has(final.element) && classesKnown) return true;
@@ -1750,7 +1861,8 @@ function selectorEquivalenceViolations(css) {
           const atuple = [origin, ctx, canon, prop, value, imp].join('|');
           // Same shipped value with !important is the same visual.
           const atupleAlt = [origin, ctx, canon, prop, value, imp === '1' ? '0' : '1'].join('|');
-          if (!ANCESTOR_TUPLES.has(atuple) && !ANCESTOR_TUPLES.has(atupleAlt)) {
+          if (!ANCESTOR_TUPLES.has(atuple) && !ANCESTOR_TUPLES.has(atupleAlt)
+            && !E_TUPLES.has(atuple) && !E_TUPLES.has(atupleAlt)) {
             violations.push(`ancestor sabotage not shipped: ${sel} { ${prop}: ${d.value} }`);
           }
         }
@@ -1760,7 +1872,7 @@ function selectorEquivalenceViolations(css) {
           continue;
         }
         const tuple = [origin, ctx, canon, prop, value, imp].join('|');
-        if (SHIPPED_TUPLES.has(tuple)) continue;
+        if (SHIPPED_TUPLES.has(tuple) || E_TUPLES.has(tuple)) continue;
         // A pre-segment tuple re-appended after the marker is the
         // superseded rule winning again: not in the snapshot under
         // this origin, and judged by the allowed table below.
@@ -2094,6 +2206,49 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   ]) {
     assert.notDeepEqual(hoverViolations(appended(rule)), [], 'D2 caught: ' + rule);
     assert.notDeepEqual(reducedMotionViolations(appended(rule)), [], 'D2 RM caught: ' + rule);
+  }
+  // 20. Round-5 E1: universal-implied :not()/:has() finals.
+  for (const rule of [
+    ':not(.probe) { opacity: 0; }',
+    ':has(.sp-cats) { opacity: 0; }',
+    'body :not(.probe) { opacity: 0; }',
+    ':is(:not(.probe)) { visibility: hidden; }',
+    ':not(.sp-cats) { opacity: 0; }',
+    ':has(> .sp-cats) { opacity: 0; }',
+    ':not(.probe):hover { transform: none; }',
+    '.sp-main :has(.sp-rows) { display: none; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'E1 caught: ' + rule);
+  }
+  // 21. Round-5 E2: bare ID selectors on guarded UI ids.
+  for (const rule of [
+    '#search { opacity: 0; }',
+    '#sp-sort-select { opacity: 0; }',
+    '#sp-sort-note { display: none; }',
+    '#sp-slug { opacity: 0; }',
+    'div #search { visibility: hidden; }',
+    '#search:hover { transform: none; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'E2 caught: ' + rule);
+  }
+  // 22. Round-5 E3: descendant content sabotage.
+  for (const rule of [
+    'span { opacity: 0; }',
+    '.sp-cats li span { opacity: 0; }',
+    '.sp-shelf-blurb { opacity: 0; }',
+    'div.desc { opacity: 0; }',
+    '.desc { display: none; }',
+    '.n { visibility: hidden; }',
+    'path { display: none; }',
+    'svg path { opacity: 0; }',
+    'rect { fill: transparent; }',
+    'code { font-size: 0; }',
+    'select { opacity: 0; }',
+    '.sp-rail h2 { display: none; }',
+    'strong { color: transparent; }',
+    'span { animation: grow 1s; }',
+  ]) {
+    assert.notDeepEqual(hoverViolations(appended(rule)), [], 'E3 caught: ' + rule);
   }
   // Legal baselines stay green under the equivalence guard.
   assert.deepEqual(hoverViolations(appended('.probe { transition: transform 300ms ease-out; }')), []);
