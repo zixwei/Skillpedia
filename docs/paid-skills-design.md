@@ -89,8 +89,8 @@
 - 订单状态机: `pending -> paid -> (refunded | partially_refunded | disputed)`,
   以及 `pending -> expired / failed / canceled`. 状态只前进, 终态不回退.
 - 授权状态机: `active -> suspended (争议中) -> active (争议赢) 或 revoked (退款/争议输)`.
-- 同一买家同一 listing 只一条 entitlement (唯一约束), 重复下单先查已有授权.
-- 幂等: 建单, webhook 处理, 退款三处都带幂等键, 重放不重复发货不重复退款.
+- 同一买家同一 listing 同时只一条未撤销 entitlement (部分唯一索引 `WHERE status <> 'revoked'`); 退款撤销后可复购生成新授权, 旧授权行保留审计不删. 重复下单先查已有未撤销授权.
+- 幂等: 建单, webhook 处理, 退款三处都带幂等键, 重放不重复发货不重复退款. 幂等键分域唯一: 订单按 (buyer, key), 退款按 (order, key), 防跨用户碰撞.
 - 下载: Hub 校验 entitlement 后发短时签名链接 (建议 10 分钟), 每次下载写审计日志
   (时间, 买家, listing, IP 哈希), 作为拒付举证材料. IP 只存哈希, 不存原文.
 
@@ -185,6 +185,29 @@ PUT  /api/paid/listings/:id/price  作者改价 (生成新价格版本)
 - 欧盟数字内容撤销权文案和各国 VAT 注册门槛.
 - 首期币种, 最低/最高定价, 高风险类目是否禁售, 均待主人拍板.
 - Hub 现有账号体系与 Google sub 的映射细节, 须与 Octopus 侧对齐后再定表.
+
+## 13.5 资金与授权绑定 (wuse 复审 B1-B4 修复口径)
+
+- 复合外键全覆盖: 订单的价格版本必须属于同一 listing, 收款作者必须等于
+  listing 作者, 价格版本只能由 listing 作者创建, 授权的 (订单, 买家,
+  listing) 三者必须同源, 下载审计同理, 订单的 (作者, provider) 必须有
+  对应收款账号行. 单列外键拼凑不出跨人授权.
+- 订单快照一致性由 trigger 校验: 快照金额/币种等于价格版本, listing 为
+  paid, 作者该 provider 收款账号 status=active, 三者任一不满足拒绝建单.
+- 金额口径: `amount_cents` 为买家支付总额 (含 `tax_cents`), 网关实收 =
+  amount_cents, 作者净额 = amount_cents - tax_cents - gateway_fee_cents.
+- 退款合计守卫: 同一订单 approved+executed 退款合计不得超过订单金额,
+  trigger 内对订单行加锁串行化求和, 防并发超退.
+- 退款代发起: `requested_by` 可为买家本人或平台客服代发起; 代发起须有
+  买家工单记录并在审计中标明, 作者不得代买家发起.
+- disputes 带 provider 列并以 (provider, provider_dispute_id) 唯一,
+  争议证据按原网关提交.
+- 不可变性: 价格版本禁止 UPDATE/DELETE, 订单/退款/支付事件禁止 DELETE
+  (trigger 强制); 建表时应用角色对账本表不授 DELETE. 生命周期事务边界:
+  webhook 处理在一个事务内完成订单状态, 授权写入和事件标记; 退款执行与
+  授权撤销同一事务.
+- 账号软删后同 google_sub 重新注册: 复活原 users 行并清 deleted_at,
+  不新建行, 历史订单归属不变.
 
 ## 14. 验收标准 (本设计稿)
 
