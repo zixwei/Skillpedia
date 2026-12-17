@@ -29,6 +29,12 @@ export function normalizeAuthor(data) {
   if (!data || typeof data !== 'object') return undefined;
   const direct = clean(data.author);
   if (direct) return direct;
+  if (Array.isArray(data.author)) {
+    const names = data.author.map(clean).filter(Boolean);
+    if (names.length > 0) return names.join(', ');
+  }
+  const authorsStr = clean(data.authors);
+  if (authorsStr) return authorsStr;
   if (Array.isArray(data.authors)) {
     const names = data.authors.map(clean).filter(Boolean);
     if (names.length > 0) return names.join(', ');
@@ -77,12 +83,13 @@ export function authorSlugBase(name) {
  *
  * Grouping is case-insensitive ("Renat" and "renat" are one author);
  * the display name is the most frequent original casing, ties broken
- * by first appearance in input order. Slug assignment is deterministic:
+ * by casing string order (input-order independent, so api and pages agree). Slug assignment is deterministic:
  * authors are processed sorted by (slug base, lowercased name), the
  * first keeps the base, later collisions get -2, -3, ... (skipping any
  * suffix that is itself another author's base).
  */
 export function buildAuthorIndex(skills) {
+  if (!Array.isArray(skills)) return { authors: new Map(), bySkill: new Map() };
   const groups = new Map(); // lowercased name -> group
   skills.forEach((skill, idx) => {
     const name = clean(skill?.author);
@@ -101,7 +108,7 @@ export function buildAuthorIndex(skills) {
 
   const entries = [...groups.values()].map((group) => {
     const display = [...group.casings.entries()].sort(
-      (a, b) => b[1].count - a[1].count || a[1].first - b[1].first,
+      (a, b) => b[1].count - a[1].count || (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0),
     )[0][0];
     return {
       key: group.key,
