@@ -30,8 +30,7 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
     <div class="sp-main">
       <header class="sp-topbar">
         <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
-        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>
-      </header>
+        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>      </header>
       <p class="sp-agent-strip">
         For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
@@ -40,8 +39,21 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
       <h1>Search skills</h1>
       <p class="sp-note">
         Open a result to see its full-width risk seal before use.
-        Results are ranked by search relevance. Stars are a recognition
+        Results are ranked by search relevance by default; you can
+        optionally sort them by ★ stars. Stars are a recognition
         signal only — not a safety signal.
+      </p>
+      <p class="sp-sort">
+        <label for="sp-sort-select">Sort results:</label>
+        <select id="sp-sort-select">
+          <option value="relevance" selected>Relevance (default)</option>
+          <option value="stars">★ Most stars</option>
+        </select>
+        <span class="sp-note" id="sp-sort-note" hidden>
+          Sorted by ★ stars among currently loaded results (recognition
+          only — not a safety signal). Ties keep relevance order;
+          "Load more" results join the sort when they load.
+        </span>
       </p>
       <div id="search"></div>
       <p><a href={base}>← Home</a></p>
@@ -77,6 +89,99 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
             input.value = q;
             input.dispatchEvent(new Event('input', { bubbles: true }));
           }
+        }
+      });
+    </script>
+    <script>
+      // Optional ★ sort for search results. Default stays Pagefind
+      // relevance; choosing "Most stars" reorders the rendered result
+      // nodes by live star count (ties keep relevance order), and
+      // choosing relevance again restores the snapshotted
+      // relevance node order. Stars are recognition only, not safety.
+      import { resolveStarEntry, STARS_JSON_URL } from '../lib/star.mjs';
+      import { extractSkillSlug, sortByStars } from '../lib/author.mjs';
+
+      const select = document.getElementById('sp-sort-select');
+      const note = document.getElementById('sp-sort-note');
+      const container = document.getElementById('search');
+      let starsData = null;
+      let starsFailed = false;
+      let sorting = false;
+      // Snapshot of Pagefind relevance order. Switching back restores
+      // these exact nodes (a synthetic input event with an unchanged
+      // value does not make Pagefind re-render).
+      let relevanceOrder = [];
+
+      function resultNodes() {
+        return [...container.querySelectorAll('.pagefind-ui__result')];
+      }
+      function slugOf(node) {
+        const link = node.querySelector('a[href]');
+        return link ? extractSkillSlug(link.getAttribute('href') || '') : null;
+      }
+      function trackRelevance() {
+        const nodes = resultNodes();
+        if (select.value === 'relevance') {
+          relevanceOrder = nodes;
+        } else {
+          // Load-more arrivals join relevance order at the end.
+          for (const n of nodes) if (!relevanceOrder.includes(n)) relevanceOrder.push(n);
+          relevanceOrder = relevanceOrder.filter((n) => nodes.includes(n));
+        }
+      }
+      function reorder(nodes) {
+        if (!nodes.length) return;
+        sorting = true;
+        const parent = nodes[0].parentNode;
+        for (const node of nodes) parent.appendChild(node);
+        sorting = false;
+      }
+      function applyStarSort() {
+        if (!starsData || select.value !== 'stars' || sorting) return;
+        trackRelevance();
+        const nodes = resultNodes();
+        if (nodes.length < 2) return;
+        const sorted = sortByStars(relevanceOrder, slugOf, starsData, resolveStarEntry);
+        if (sorted.every((node, i) => node === nodes[i])) return;
+        reorder(sorted);
+      }
+      function restoreRelevance() {
+        const nodes = resultNodes();
+        const ordered = relevanceOrder.filter((n) => nodes.includes(n));
+        for (const n of nodes) if (!ordered.includes(n)) ordered.push(n);
+        if (ordered.every((node, i) => node === nodes[i])) return;
+        reorder(ordered);
+      }
+      new MutationObserver(() => {
+        if (sorting) return;
+        if (select.value === 'stars') applyStarSort();
+        else trackRelevance();
+      }).observe(container, { childList: true, subtree: true });
+      select.addEventListener('change', () => {
+        if (select.value === 'stars') {
+          trackRelevance();
+          if (starsData) {
+            note.hidden = false;
+            applyStarSort();
+          } else if (starsFailed) {
+            note.hidden = true;
+          } else {
+            fetch(STARS_JSON_URL)
+              .then((r) => (r.ok ? r.json() : null))
+              .then((data) => {
+                if (data) {
+                  starsData = data;
+                  if (select.value === 'stars') { note.hidden = false; applyStarSort(); }
+                } else {
+                  starsFailed = true;
+                  note.hidden = true;
+                }
+              })
+              .catch(() => { starsFailed = true; note.hidden = true; });
+          }
+        } else {
+          note.hidden = true;
+          restoreRelevance();
         }
       });
     </script>

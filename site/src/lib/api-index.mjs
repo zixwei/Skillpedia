@@ -12,6 +12,7 @@
 import { createHash } from 'node:crypto';
 import { extractTags, extractCategory } from './categorize.mjs';
 import { BRAND } from './brand.mjs';
+import { normalizeAuthor } from './author.mjs';
 
 export const API_SCHEMA = 'skillpedia-index/1';
 export const COMPACT_SCHEMA = 'skillpedia-compact-index/1';
@@ -64,6 +65,8 @@ export function normalizeFrontmatter(slug, data) {
     // Written by the contributor; informational only, never a review.
     declaredRisk: asString(data.risk),
     declaredSource: asString(data.source),
+    // Stated author only (frontmatter); undefined when not stated.
+    author: normalizeAuthor(data),
   };
 }
 
@@ -216,7 +219,7 @@ export function splitTrailer(buf) {
  * the file small (16k+ entries).
  */
 export function buildEntry({
-  slug, fm, category, risk, review, siteUrl, sha256, bytes, scripts = [], file = 'SKILL.md', commit, repoUrl,
+  slug, fm, category, risk, review, siteUrl, sha256, bytes, scripts = [], file = 'SKILL.md', commit, repoUrl, authorSlug,
 }) {
   const enc = encodeURIComponent(slug);
   const desc = truncateDescription(fm.description);
@@ -238,6 +241,14 @@ export function buildEntry({
     ...(file !== 'SKILL.md' ? { file } : {}),
     ...(fm.declaredRisk ? { declaredRisk: fm.declaredRisk } : {}),
     ...(fm.declaredSource ? { declaredSource: fm.declaredSource } : {}),
+    ...(fm.author
+      ? {
+          author: fm.author,
+          ...(authorSlug
+            ? { authorSlug, authorUrl: `${siteUrl}authors/${encodeURIComponent(authorSlug)}/` }
+            : {}),
+        }
+      : {}),
     ...(review ? { review } : {}),
     ...(scripts.length > 0
       ? { scripts: scripts.slice(0, SCRIPT_LIST_MAX), scriptCount: scripts.length }
@@ -307,6 +318,35 @@ export function buildCompactIndexDocument({
   };
 }
 
+export const AUTHORS_SCHEMA = 'skillpedia-authors/1';
+
+/**
+ * dist/api/authors.json: every stated author, their skills, and their
+ * author-page URL. Star totals are NOT baked in: counts live in
+ * skillpedia-stars/stars.json and change without a site rebuild, so
+ * pages sum them client-side (sumAuthorStars in src/lib/author.mjs).
+ * Stars are recognition only, never a safety signal.
+ */
+export function buildAuthorsDocument({ authors, commit, generatedAt, siteUrl }) {
+  const list = [...authors.values()]
+    .map((a) => ({
+      slug: a.slug,
+      name: a.name,
+      url: `${siteUrl}authors/${encodeURIComponent(a.slug)}/`,
+      skillCount: a.skills.length,
+      skills: a.skills.map((s) => s.slug),
+    }))
+    .sort((x, y) => y.skillCount - x.skillCount || (x.slug < y.slug ? -1 : 1));
+  return {
+    schema: AUTHORS_SCHEMA,
+    generatedAt,
+    commit: isCommitHash(commit) ? commit : 'unknown',
+    count: list.length,
+    note: 'Authors are taken only from SKILL.md frontmatter; skills that state no author appear under no author. Star totals are summed client-side from skillpedia-stars stars.json and are a recognition signal only, never a safety signal.',
+    authors: list,
+  };
+}
+
 /** Category -> count, largest first, ties by name. */
 export function categoryCounts(skills) {
   const counts = new Map();
@@ -334,7 +374,7 @@ Build: commit ${c}, generated ${generatedAt}. Source: ${repoUrl}
 ## API
 
 - [Skill index](${siteUrl}api/index.json): JSON, one entry per skill: slug, name, description (max ${DESCRIPTION_MAX} chars), category, tags, risk, url, md, sha256, bytes; optional declaredRisk, declaredSource, scripts, scriptCount, review. Top level: schema "${API_SCHEMA}", commit, count, generatedAt.
-- [Compact index](${siteUrl}api/index-compact.json): same skills as tuple rows [slug, nameOrEmpty, description (max ${COMPACT_DESCRIPTION_MAX} chars), categoryIndex, riskIndex, tagsJoined, declaredRisk] with top-level categories/risks dictionaries, schema "${COMPACT_SCHEMA}", under 5 MB for size-limited runtimes (Forge/Rovo). Rebuild url/md from the slug.
+- [Authors](${siteUrl}api/authors.json): JSON, one entry per stated author (frontmatter only): slug, name, url, skillCount, skills[]. Star totals are summed from skillpedia-stars stars.json; stars are recognition only, never a safety signal. Skill entries in index.json carry author/authorSlug/authorUrl when stated.\n- [Compact index](${siteUrl}api/index-compact.json): same skills as tuple rows [slug, nameOrEmpty, description (max ${COMPACT_DESCRIPTION_MAX} chars), categoryIndex, riskIndex, tagsJoined, declaredRisk] with top-level categories/risks dictionaries, schema "${COMPACT_SCHEMA}", under 5 MB for size-limited runtimes (Forge/Rovo). Rebuild url/md from the slug.
 - Skill text: each entry's \`md\` URL is the pinned raw original on GitHub (per-skill copies are no longer published in dist, size guard). Verify it against the entry's sha256 and bytes.
 - Pinned original on GitHub: \`${rawBase}/<commit>/<slug>/SKILL.md\`.
 

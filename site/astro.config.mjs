@@ -29,6 +29,7 @@ export default defineConfig({
         { label: 'Home', link: '/' },
         { label: 'Browse skills', link: '/skills/' },
         { label: 'Categories', link: '/category/' },
+        { label: '★ Authors', link: '/authors/' },
         { label: 'Search', link: '/search/' },
         { label: 'Submit a skill', link: '/submit/' },
         { label: 'Contributing', link: '/contributing/' },

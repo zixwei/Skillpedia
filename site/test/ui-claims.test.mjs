@@ -58,9 +58,22 @@ test('detail rail sets explicit foreground with its light background', () => {
   assert.match(rail, /color: #14181d/);
 });
 
-test('stars are recognition only, never claimed to sort', () => {
-  assert.doesNotMatch(allPages, /Stars sort|sort signal/);
+test('stars are recognition only; search sort is optional, default relevance', () => {
+  assert.doesNotMatch(allPages, /safety signal[^.]*sort|sort[^.]*safety signal(?!\))/);
   assert.match(allPages, /recognition signal only/);
+  // Default ranking unchanged; star sort is an explicit opt-in.
+  const search = read('src/pages/search.astro');
+  assert.match(search, /<option value="relevance" selected>Relevance \(default\)<\/option>/);
+  assert.match(search, /<option value="stars">★ Most stars<\/option>/);
+  assert.match(search, /recognition\s+signal only — not a safety signal/);
+  // Author byline + total on detail, author pages exist, risk seal stays.
+  const detail = read('src/pages/skills/[slug].astro');
+  assert.match(detail, /data-author-total-for/);
+  assert.match(detail, /Author: not stated/);
+  assert.match(detail, /sp-risk-banner/);
+  const authorPage = read('src/pages/authors/[author].astro');
+  assert.match(authorPage, /data-author-total/);
+  assert.match(authorPage, /recognition signal only — not a safety signal/);
 });
 
 test('build-api threads SITE_URL/SITE_BASE instead of hardcoding origin', () => {
@@ -107,4 +120,14 @@ test('mobile tagline fits 320/360/390px (layout guard)', () => {
     const textPx = fontPx * 0.463 * 32;
     assert.ok(textPx <= w - 28, `tagline ${textPx.toFixed(1)}px fits ${w}px column ${w - 28}px`);
   }
+});
+
+test('author surfaces wrap unbroken tokens; relevance restore is node snapshot', () => {
+  const css = read('src/styles/custom.css');
+  assert.match(css, /\.sp-main h1, \.sp-rows li > a, \.sp-byline a \{ overflow-wrap: anywhere; \}/);
+  const search = read('src/pages/search.astro');
+  assert.match(search, /relevanceOrder/);
+  assert.match(search, /restoreRelevance\(\)/);
+  assert.doesNotMatch(search, /Restore relevance ranking by re-running/);
+  assert.match(search, /currently loaded results/);
 });
