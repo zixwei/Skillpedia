@@ -163,9 +163,9 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
           if (starsData) {
             note.hidden = false;
             applyStarSort();
-          } else if (starsFailed) {
-            note.hidden = true;
           } else {
+            // Retry on re-select: a transient fetch failure must not
+            // disable star sort until reload (M5).
             fetch(STARS_JSON_URL)
               .then((r) => (r.ok ? r.json() : null))
               .then((data) => {
