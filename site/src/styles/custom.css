@@ -160,3 +160,11 @@
   .sp-nav-btn .sp-icon { width: 1.3em; height: 1.3em; }
   .sp-pager-btn { min-height: 48px; box-sizing: border-box; }
 }
+@media (max-width: 640px) {
+  /* B1 fix: tagline gets its own full-width row under logo+name, so it
+     fills the phone width without overflowing at 320-480px. */
+  .sp-brand { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 4vw; row-gap: 2px; }
+  .sp-brand-text { display: contents; }
+  .sp-brand-name { grid-column: 2; }
+  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.15rem, 6.4vw, 1.7rem); white-space: nowrap; }
+}
