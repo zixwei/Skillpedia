@@ -252,6 +252,9 @@
 @media (prefers-reduced-motion: reduce) {
   .sp-cats li, .sp-rows li, .sp-nav-btn,
   .sp-search button, .sp-pager-btn { transition: none; }
-  .sp-cats li:hover, .sp-rows li:hover, .sp-nav-btn:hover,
-  .sp-search button:hover, .sp-pager-btn:hover { transform: none; }
+  .sp-cats li:hover, .sp-cats li:focus-within,
+  .sp-rows li:hover, .sp-rows li:focus-within,
+  .sp-nav-btn:hover, .sp-nav-btn:focus-visible,
+  .sp-search button:hover, .sp-search button:focus-visible,
+  .sp-pager-btn:hover, .sp-pager-btn:focus-visible { transform: none; }
 }
