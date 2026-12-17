@@ -194,7 +194,7 @@ function defaultLog(message) {
 }
 
 const HELP = `skillpedia-mcp ${VERSION}
-Read-only MCP server (stdio) for Skillpedia, the free skill library for agents.
+Read-only MCP server (stdio) for Skillpedia, the skill encyclopedia for agents.
 
 Usage: npx -y skillpedia-mcp        (started by an MCP client, speaks MCP on stdin/stdout)
        npx -y skillpedia-mcp --version | --help
