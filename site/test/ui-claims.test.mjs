@@ -94,3 +94,17 @@ test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', 
   assert.match(css, /\.sl-markdown-content pre \{[^}]*overflow-x: auto/);
   assert.match(css, /#sp-slug, #sp-files \{[^}]*font-size: 16px/);
 });
+
+test('mobile tagline fits 320/360/390px (layout guard)', () => {
+  const css = read('src/styles/custom.css');
+  const m = css.match(/\.sp-brand-tagline \{ grid-column: 1 \/ -1; font-size: clamp\([\d.]+rem, ([\d.]+)vw/);
+  assert.ok(m, 'full-width tagline rule present');
+  const vw = parseFloat(m[1]);
+  // Liberation Serif Bold metric probe: tagline text width ~= 0.463em per
+  // char avg over 32 chars; column = viewport - 28px page padding.
+  for (const w of [320, 360, 390]) {
+    const fontPx = Math.min(Math.max(1.05 * 16, (vw / 100) * w), 1.7 * 16);
+    const textPx = fontPx * 0.463 * 32;
+    assert.ok(textPx <= w - 28, `tagline ${textPx.toFixed(1)}px fits ${w}px column ${w - 28}px`);
+  }
+});
