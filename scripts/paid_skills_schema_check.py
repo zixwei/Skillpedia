@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Read-only checks for docs/paid-skills-schema.sql (design only).
 
+B2-R2 fix (wuse FAIL 6393029497 on c99be764): CREATE TABLE trailing
+clauses after the closing paren (INHERITS/PARTITION BY/WITH/
+TABLESPACE/USING/...) are rejected; only the semicolon may follow.
 B2-R residual fix (wuse exact-head FAIL on b13bd1a): the checker no
 longer anchors only RAISE message strings. Every guard function is
 pinned by (a) its complete normalized guard-condition predicates and
@@ -23,6 +26,7 @@ import hashlib
 import pathlib
 import re
 import sys
+import unicodedata
 import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -764,6 +768,8 @@ def invisible_chars(text):
 
 
 def check(sql_raw, design_raw):
+    if not isinstance(sql_raw, str) or not isinstance(design_raw, str):
+        return ["check inputs must be str"]
     failures = []
     for label, raw in (("schema", sql_raw), ("design doc", design_raw)):
         bad = invisible_chars(raw)
@@ -783,6 +789,19 @@ def check(sql_raw, design_raw):
             continue
         elif m:
             seen["table"].append(m.group(1)); blocks[m.group(1)] = stmt
+            depth = 0; close = None
+            for j in range(stmt.index("("), len(stmt)):
+                if stmt[j] == "(":
+                    depth += 1
+                elif stmt[j] == ")":
+                    depth -= 1
+                    if depth == 0:
+                        close = j; break
+            trailing = "" if close is None else stmt[close + 1:].strip()
+            if close is None or trailing:
+                failures.append(
+                    f"create table {m.group(1)} trailing clause "
+                    f"not allowed: {trailing[:60]!r}")
         elif (m := re.match(r"create type ([a-z_][a-z0-9_]*) as enum", low)):
             seen["type"].append(m.group(1)); type_defs[m.group(1)] = norm(stmt)
         elif (m := re.match(r"create (unique )?index ([a-z_][a-z0-9_]*) "
@@ -882,11 +901,19 @@ def check(sql_raw, design_raw):
             failures.append(f"forbidden pattern in schema: {pattern}")
     # C54: gate switch exactly once in the raw doc (comments included),
     # value false; invisible characters already rejected above.
-    occurrences = len(re.findall(r"PAID_SKILLS_ENABLED", design_raw, re.I))
+    folded = unicodedata.normalize("NFKC", design_raw)
+    for src, dst in (("\u0410", "A"), ("\u0430", "a"), ("\u0415", "E"),
+                     ("\u0435", "e"), ("\u041e", "O"), ("\u043e", "o"),
+                     ("\u0420", "P"), ("\u0440", "p"), ("\u0421", "C"),
+                     ("\u0441", "c"), ("\u0425", "X"), ("\u0445", "x"),
+                     ("\u0406", "I"), ("\u0456", "i"), ("\u0405", "S"),
+                     ("\u0455", "s")):
+        folded = folded.replace(src, dst)
+    occurrences = len(re.findall(r"PAID_SKILLS_ENABLED", folded, re.I))
     # ENABLED alone must also occur once: a homoglyph-mangled second
     # gate line (e.g. Cyrillic A in PAID) still contains ENABLED.
-    enabled_occurrences = len(re.findall(r"ENABLED", design_raw, re.I))
-    values = re.findall(r"PAID_SKILLS_ENABLED\s*=\s*([A-Za-z]+)", design_raw)
+    enabled_occurrences = len(re.findall(r"ENABLED", folded, re.I))
+    values = re.findall(r"PAID_SKILLS_ENABLED\s*=\s*([A-Za-z]+)", folded)
     if occurrences != 1 or enabled_occurrences != 1 or values != ["false"]:
         failures.append(f"design gate must occur exactly once as "
                         f"PAID_SKILLS_ENABLED=false: occurrences="
@@ -904,6 +931,29 @@ def selftest(sql, design):
         print("SELFTEST FAIL: baseline does not pass:", base)
         return 1
     probes = {
+
+        # B2-R2: CREATE TABLE trailing clauses, one probe per clause.
+        "trailing INHERITS": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) INHERITS (users);", 1),
+        "trailing PARTITION BY": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) PARTITION BY RANGE (created_at);", 1),
+        "trailing WITH": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) WITH (fillfactor = 70);", 1),
+        "trailing TABLESPACE": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) TABLESPACE pg_default;", 1),
+        "trailing USING": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) USING heap;", 1),
+        "trailing ON COMMIT": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) ON COMMIT DROP;", 1),
+        "trailing comment INHERITS": sql.replace(
+            "    REFERENCES payout_accounts(author_user_id, provider)\n);",
+            "    REFERENCES payout_accounts(author_user_id, provider)\n) /*x*/ INHERITS (users);", 1),
         "fee weakened": sql.replace("CHECK (platform_fee_cents = 0)",
                                     "CHECK (platform_fee_cents >= 0)"),
         "alter add card": sql + "\nALTER TABLE orders ADD COLUMN card_pan TEXT;",
