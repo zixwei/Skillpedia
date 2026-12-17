@@ -489,6 +489,12 @@ function motionViolations(css) {
             violations.push(`${where}: transition-property ${p} not allowlisted`);
           }
         }
+      } else if (prop === 'transition-behavior') {
+        // allow-discrete would let non-animatable (layout) properties
+        // flip discretely, outside the paint-only whitelist.
+        if (normValue(d.value) !== 'normal') {
+          violations.push(`${where}: transition-behavior ${d.value} not allowed`);
+        }
       } else if (prop === 'animation' || prop === 'animation-name') {
         const animated = selectorsOf(rule).some((s) => TRAY_SELECTORS.some((t) => s === t || s.startsWith(t + ':') || s.startsWith(t + ' ')));
         if (animated && normValue(d.value) !== 'none') {
@@ -628,6 +634,9 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     '.sp-nav-btn { animation-name: grow; }',
     ':root { --sp-lift: all 300ms ease-out; }',
     '.sp-cats li { transition: var(--undefined-lift); }',
+    '.sp-cats li { transition: unset; }',
+    '.sp-cats li { transition: all 300ms ease-out !important; }',
+    '.sp-cats li { transition-behavior: allow-discrete; }',
   ]) {
     assert.notDeepEqual(motionViolations(appended(rule)), [], 'motion caught: ' + rule);
   }
