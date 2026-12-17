@@ -1,7 +1,7 @@
 # skillpedia-mcp
 
 A read-only [MCP](https://modelcontextprotocol.io) server for
-[Skillpedia](https://zixwei.github.io/Skillpedia/), the free skill library
+[Skillpedia](https://zixwei.github.io/Skillpedia/), the skill encyclopedia for agents
 for agents. It runs locally over stdio and gives an agent three tools:
 
 | Tool | What it does |

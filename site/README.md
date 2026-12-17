@@ -1,7 +1,7 @@
 # Skillpedia website
 
 Static site for [Skillpedia](https://github.com/zixwei/Skillpedia) — the
-free skill library for agents. Built with
+skill encyclopedia for agents. Built with
 [Astro Starlight](https://starlight.astro.build/) and
 [Pagefind](https://pagefind.app/) search, deployed to GitHub Pages at
 <https://zixwei.github.io/Skillpedia/>.
