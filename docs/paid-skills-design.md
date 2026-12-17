@@ -209,6 +209,20 @@ PUT  /api/paid/listings/:id/price  作者改价 (生成新价格版本)
 - 账号软删后同 google_sub 重新注册: 复活原 users 行并清 deleted_at,
   不新建行, 历史订单归属不变.
 
+- UPDATE/状态机守卫 (B1-R1/R2/R4): 订单快照列插入后不可变, 支付字段
+  一次性写入, 订单/退款/争议/授权四状态机迁移白名单 trigger 强制,
+  executed 退款行不可变; entitlement active 须 paid-state 订单,
+  revoked 终态且同订单不得再授权, 复购须新 paid 订单; refunds/
+  disputes 仅 paid-state 订单可建, 作者不得发起自己订单退款,
+  payment_events 以 (order_id, provider) 复合 FK 绑订单 provider,
+  executed 退款 provider_refund_id 非空且按 provider 唯一.
+- 创建快照完整 (B1-R3): 订单须 listed paid listing, updates 快照与
+  listing 一致, 价格版本须当前生效版, tax <= amount, free listing
+  不可建价格版本.
+- checker (B2-R): 词法感知 (嵌套注释/字符串/dollar-quote) + 语句
+  白名单 + 对象/列闭集 + trigger/函数守卫锚点, selftest 先断言
+  基线 PASS; CI workflow 覆盖 schema/checker 路径真跑.
+
 ## 14. 验收标准 (本设计稿)
 
 - 架构, 流程, 风控, 退款争议, 税务提示五部分齐全.
