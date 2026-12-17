@@ -93,3 +93,46 @@
 
 .sp-shelf-blurb { color: var(--sp-muted); }
 :root:not([data-theme="dark"]) { --sl-color-bg: #f9f2e2; --sl-color-bg-nav: #f9f2e2; --sl-color-bg-sidebar: #f9f2e2; }
+
+/* Mobile adaptation (2026-12-17): narrow screens only, desktop
+   layout above is untouched. Long skill bodies must never push the
+   page sideways: tables/code scroll inside their own box, media and
+   long URLs shrink or wrap. */
+.sl-markdown-content img, .sl-markdown-content video { max-width: 100%; height: auto; }
+.sl-markdown-content table { display: block; max-width: 100%; overflow-x: auto; }
+.sl-markdown-content pre { max-width: 100%; overflow-x: auto; }
+.sl-markdown-content code, .sp-agent-strip, .sp-rail dd { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .sp-main { padding: 0 14px 48px; }
+  .sp-topbar { padding: 12px 0 10px; gap: 6px 12px; }
+  .sp-brand { gap: 10px; min-height: 44px; }
+  .sp-brand img { height: 56px; }
+  .sp-brand-name { font-size: 1.55rem; }
+  .sp-brand-tagline { font-size: 0.92rem; letter-spacing: 0.01em; }
+  .sp-topbar nav { width: 100%; gap: 2px 6px; }
+  .sp-topbar nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 8px; }
+  .sp-agent-strip { font-size: 0.9rem; line-height: 1.6; }
+  .sp-hero { padding: 20px 0 4px; }
+  .sp-lede { font-size: 1.12rem; }
+  .sp-search input { font-size: 16px; min-height: 48px; box-sizing: border-box; width: 100%; }
+  .sp-search button { min-height: 48px; }
+  .sp-cols { gap: 24px; }
+  .sp-rail { padding: 14px; }
+  .sp-cats li { padding: 2px 0; }
+  .sp-cats li a { display: inline-block; padding: 10px 0 2px; }
+  .sp-rows li { padding: 10px 0 10px 12px; }
+  .sp-rows li > a { display: inline-block; padding: 6px 0; font-size: 1.08rem; }
+  .sp-seal { margin-left: 4px; }
+  .sp-pager a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 10px; }
+  .sp-risk-banner { padding: 12px 14px; }
+  .star-button { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
+  /* Submit page form controls: full width, 16px text stops iOS zoom. */
+  #sp-slug, #sp-files { width: 100%; box-sizing: border-box; font-size: 16px; min-height: 48px; padding: 10px; }
+  #sp-download { min-height: 48px; padding: 10px 18px; font-size: 1rem; }
+  #sp-report code { overflow-wrap: anywhere; }
+  /* Pagefind search UI on the search page. */
+  .pagefind-ui__search-input { font-size: 16px !important; min-height: 48px; }
+  .pagefind-ui__filter-panel { max-width: 100%; }
+  .pagefind-ui__result { padding: 14px 0; }
+  .site-title img { height: 2.4rem; }
+}
