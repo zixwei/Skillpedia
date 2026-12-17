@@ -71,6 +71,31 @@ export function buildStarCreateUrl(slug, description) {
  * its discussion on the next run); null when the payload itself is
  * missing or malformed.
  */
+/**
+ * True only when a stars payload can actually drive a star sort:
+ * a non-array stars/counts table whose every entry resolves to a
+ * valid count. Entry-malformed or array-table payloads are not
+ * usable, so callers must not claim "Sorted by stars" for them
+ * (sortByStars keeps relevance order when an entry resolves null).
+ * An empty table is usable: every slug resolves to count 0 and
+ * ties keep relevance, which the note states.
+ */
+export function starsPayloadUsable(starsJson) {
+  if (!starsJson || typeof starsJson !== 'object' || Array.isArray(starsJson)) return false;
+  let table = null;
+  if (starsJson.stars && typeof starsJson.stars === 'object' && !Array.isArray(starsJson.stars)) {
+    table = starsJson.stars;
+  } else if (
+    starsJson.counts &&
+    typeof starsJson.counts === 'object' &&
+    !Array.isArray(starsJson.counts)
+  ) {
+    table = starsJson.counts;
+  }
+  if (!table) return false;
+  return Object.keys(table).every((slug) => resolveStarEntry(starsJson, slug) !== null);
+}
+
 export function resolveStarEntry(starsJson, slug) {
   if (!starsJson || typeof starsJson !== 'object' || Array.isArray(starsJson) || !slug) {
     return null;
@@ -90,10 +115,10 @@ export function resolveStarEntry(starsJson, slug) {
   if (!table) return null;
   const entry = table[slug];
   if (entry === undefined || entry === null) return { url: null, count: 0 };
-  if (typeof entry === 'number') return { url: null, count: entry };
+  if (typeof entry === 'number') return Number.isFinite(entry) && entry >= 0 ? { url: null, count: entry } : null;
   if (typeof entry !== 'object') return null;
   const count = entry.stars ?? entry.count;
-  if (typeof count !== 'number') return null;
+  if (typeof count !== 'number' || !Number.isFinite(count) || count < 0) return null;
   return {
     url: typeof entry.discussion === 'string' ? entry.discussion : null,
     count,

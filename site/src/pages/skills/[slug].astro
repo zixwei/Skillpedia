@@ -1,7 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { normalizeSkill, categoryUrl } from '../../lib/skills';
+import { normalizeSkill, categoryUrl, authorUrl } from '../../lib/skills';
+import { buildAuthorIndex } from '../../lib/author.mjs';
 import { createResolver } from '../../lib/categorize.mjs';
 import yaml from 'js-yaml';
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
@@ -18,10 +19,25 @@ import { buildStarCreateUrl } from '../../lib/star.mjs';
 
 export async function getStaticPaths() {
   const skills = await getCollection('skills');
-  return skills.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  // Author slugs are collision-resolved over the whole library (same
+  // buildAuthorIndex as the author pages and api/authors.json).
+  const { authors, bySkill } = buildAuthorIndex(
+    skills.map((entry) => normalizeSkill(entry.id, entry.data)),
+  );
+  return skills.map((entry) => {
+    const authorSlug = bySkill.get(entry.id);
+    return {
+      params: { slug: entry.id },
+      props: {
+        entry,
+        authorSlug,
+        authorSkillCount: authorSlug ? authors.get(authorSlug).skills.length : 0,
+      },
+    };
+  });
 }
 
-const { entry } = Astro.props;
+const { entry, authorSlug, authorSkillCount } = Astro.props;
 const norm = normalizeSkill(entry.id, entry.data);
 const categoriesYml = yaml.load(
   readFileSync(CATEGORIES_YML_PATH, 'utf8'),
@@ -121,6 +137,19 @@ const quotedSlug = JSON.stringify(norm.slug);
             )
           }
         </p>
+        <p class="sp-byline">
+          {norm.author && authorSlug ? (
+            <>
+              By <a href={authorUrl(authorSlug)}>★ {norm.author}</a>
+              {' '}· ★ <span data-author-total-for={authorSlug}>…</span> total
+              stars across {authorSkillCount.toLocaleString()}
+              {authorSkillCount === 1 ? ' skill' : ' skills'}
+              <span class="sp-note"> (recognition only — not a safety signal)</span>
+            </>
+          ) : (
+            <span class="sp-note">Author: not stated in SKILL.md frontmatter.</span>
+          )}
+        </p>
         <p>
           <a
             class="star-button"
@@ -132,7 +161,7 @@ const quotedSlug = JSON.stringify(norm.slug);
           >
             &#9733; Star<span class="star-count" hidden></span>
           </a>
-          <span class="sp-note"> Stars are a recognition signal only — not a safety signal, and not used to sort lists.</span>
+          <span class="sp-note"> Stars are a recognition signal only — not a safety signal. Search can optionally sort by stars; lists stay in title order.</span>
         </p>
         <div set:html={bodyHtml} />
         {attachments.length > 0 && (
@@ -161,6 +190,9 @@ const quotedSlug = JSON.stringify(norm.slug);
           <dd><code>{norm.slug}</code></dd>
           <dt>Risk</dt>
           <dd>{risk.label}{risk.declaredRisk && ` · author-declared: ${risk.declaredRisk} (not a review)`}</dd>
+          {norm.author && authorSlug && (
+            <><dt>Author</dt><dd><a href={authorUrl(authorSlug)}>★ {norm.author}</a> · ★ <span data-author-total-for={authorSlug}>…</span> total stars (recognition only, not safety)</dd></>
+          )}
           <dt>Category</dt>
           <dd><a href={categoryUrl(category)}>{category}</a></dd>
           {norm.tags.length > 0 && (<><dt>Tags</dt><dd>{norm.tags.join(', ')}</dd></>)}
@@ -212,6 +244,8 @@ get_skill {quotedSlug}</pre></dd>
   // href in place and the number hidden.
   import { resolveStarEntry, STARS_JSON_URL } from '../../lib/star.mjs';
 
+  import { sumAuthorStars } from '../../lib/author.mjs';
+
   const btn = document.querySelector('[data-star-slug]');
   if (btn) {
     const slug = btn.getAttribute('data-star-slug');
@@ -226,6 +260,31 @@ get_skill {quotedSlug}</pre></dd>
           el.textContent = String(entry.count);
           el.hidden = false;
         }
+      })
+      .catch(() => {});
+  }
+
+  // Author total stars: api/authors.json maps the author slug to their
+  // skill slugs; stars.json carries the live counts. Failure leaves
+  // the "…" placeholder instead of an invented 0.
+  const totalEls = [...document.querySelectorAll('[data-author-total-for]')];
+  if (totalEls.length > 0) {
+    const authorSlug = totalEls[0].getAttribute('data-author-total-for');
+    const authorsUrl = new URL(
+      (import.meta.env.BASE_URL.replace(/\/?$/, '/')) + 'api/authors.json',
+      location.origin,
+    );
+    Promise.all([
+      fetch(authorsUrl).then((r) => (r.ok ? r.json() : null)),
+      fetch(STARS_JSON_URL).then((r) => (r.ok ? r.json() : null)),
+    ])
+      .then(([authorsDoc, stars]) => {
+        if (!authorsDoc || !stars) return;
+        const author = (authorsDoc.authors ?? []).find((a) => a.slug === authorSlug);
+        if (!author) return;
+        const total = sumAuthorStars(stars, author.skills, resolveStarEntry);
+        if (total === null) return;
+        for (const el of totalEls) el.textContent = String(total);
       })
       .catch(() => {});
   }

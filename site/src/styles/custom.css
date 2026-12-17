@@ -166,5 +166,16 @@
   .sp-brand { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 4vw; row-gap: 2px; }
   .sp-brand-text { display: contents; }
   .sp-brand-name { grid-column: 2; }
-  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.05rem, 5.8vw, 1.7rem); white-space: nowrap; }
+  .sp-brand-tagline { grid-column: 1 / -1; font-size: clamp(1.05rem, 5.8vw, 1.7rem); white-space: nowrap; }}
+
+/* Author pages + optional star sort. Unbroken author tokens
+   (email/URL-shaped frontmatter) must wrap, not overflow mobile. */
+.sp-byline { font-size: 1.05rem; }
+.sp-main h1, .sp-rows li > a, .sp-byline a { overflow-wrap: anywhere; }
+.sp-star-count { margin-left: 8px; font-weight: 700; white-space: nowrap; }
+.sp-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.sp-sort select { font: inherit; min-height: 44px; padding: 6px 10px; }
+@media (max-width: 640px) {
+  .sp-sort select { flex: 1; min-width: 0; font-size: 16px; }
+  .sp-star-count { margin-left: 4px; }
 }

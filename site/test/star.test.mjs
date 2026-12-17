@@ -7,6 +7,7 @@ import {
   starDiscussionBody,
   buildStarCreateUrl,
   resolveStarEntry,
+  starsPayloadUsable,
   SITE_SKILL_BASE,
   STAR_BODY_MAX_DESC,
 } from '../src/lib/star.mjs';
@@ -106,4 +107,25 @@ test('resolveStarEntry tolerates legacy shapes', () => {
     url: 'd',
     count: 1,
   });
+});
+
+test('starsPayloadUsable: entry-malformed and array tables are not usable (M5)', () => {
+  // Reviewer matrix: note must not show for any of these.
+  assert.equal(starsPayloadUsable({ stars: { a: { stars: 'x' }, b: { stars: 9 } } }), false);
+  assert.equal(starsPayloadUsable({ stars: [] }), false);
+  assert.equal(starsPayloadUsable({ counts: { a: { count: 'x' }, b: { count: 9 } } }), false);
+  assert.equal(starsPayloadUsable({ counts: [] }), false);
+  assert.equal(starsPayloadUsable({ stars: { a: { stars: -1 }, b: { stars: 9 } } }), false);
+  assert.equal(starsPayloadUsable({ stars: { a: { stars: NaN } } }), false);
+  assert.equal(starsPayloadUsable({ stars: { a: 'x' } }), false);
+  assert.equal(starsPayloadUsable({ foo: 1 }), false);
+  assert.equal(starsPayloadUsable('x'), false);
+  assert.equal(starsPayloadUsable([]), false);
+  assert.equal(starsPayloadUsable(null), false);
+  assert.equal(starsPayloadUsable({ stars: 'x' }), false);
+  // Usable: valid entries, bare numbers, empty table (ties keep relevance).
+  assert.equal(starsPayloadUsable({ stars: { a: { stars: 1 }, b: { stars: 9 } } }), true);
+  assert.equal(starsPayloadUsable({ stars: { a: 3 } }), true);
+  assert.equal(starsPayloadUsable({ counts: { a: { count: 2 } } }), true);
+  assert.equal(starsPayloadUsable({ stars: {} }), true);
 });

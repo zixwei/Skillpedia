@@ -3,6 +3,7 @@
 // fall back to the directory slug, tags are accepted in several shapes.
 
 import { BRAND } from './brand.mjs';
+import { normalizeAuthor } from './author.mjs';
 
 export const REPO_URL = BRAND.repoUrl;
 // Deployment base: GitHub Pages serves under /Skillpedia, AWS Amplify
@@ -22,6 +23,9 @@ export interface NormalizedSkill {
   category: string | undefined;
   /** Frontmatter `risk:` — author-declared only, never a review. */
   declaredRisk: string | undefined;
+  /** Stated author from frontmatter, undefined when none is stated.
+   *  Never inferred; see src/lib/author.mjs. */
+  author: string | undefined;
   editUrl: string;
   url: string;
 }
@@ -102,6 +106,7 @@ export function normalizeSkill(
     tags: normalizeTags(data),
     category,
     declaredRisk: asString(data.risk),
+    author: normalizeAuthor(data),
     editUrl: `${REPO_URL}/edit/main/${slug}/SKILL.md`,
     url: `${SITE_BASE}/skills/${slug}/`,
   };
@@ -109,6 +114,10 @@ export function normalizeSkill(
 
 export function categoryUrl(name: string): string {
   return `${SITE_BASE}/category/${encodeURIComponent(name)}/`;
+}
+
+export function authorUrl(authorSlug: string): string {
+  return `${SITE_BASE}/authors/${encodeURIComponent(authorSlug)}/`;
 }
 
 /** Throws if the same slug appears more than once (e.g. a directory and a

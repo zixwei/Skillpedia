@@ -1,0 +1,105 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill, authorUrl } from '../../lib/skills';
+import { buildAuthorIndex } from '../../lib/author.mjs';
+import { BRAND } from '../../lib/brand.mjs';
+import '../../styles/custom.css';
+import logoImg from '../../assets/logo-globe.webp';
+
+// Author index (author ecosystem #1). Only authors stated in SKILL.md
+// frontmatter appear here; skills stating no author are counted
+// honestly below, not assigned to anyone. Stars are a recognition
+// signal only — never a safety signal.
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const skills = await getCollection('skills');
+const norms = skills.map((entry) => normalizeSkill(entry.id, entry.data));
+const { authors } = buildAuthorIndex(norms);
+const authorList = [...authors.values()].sort(
+  (a, b) => b.skills.length - a.skills.length || a.name.localeCompare(b.name),
+);
+const withAuthor = norms.filter((s) => s.author).length;
+const withoutAuthor = norms.length - withAuthor;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <title>Authors — {BRAND.name}</title>
+    <meta
+      name="description"
+      content={`Authors stated in skill frontmatter on ${BRAND.name}, with skill counts and total stars. Stars are a recognition signal only, not a safety signal.`}
+    />
+  </head>
+  <body class="sp-body">
+    <div class="sp-main">
+      <header class="sp-topbar">
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
+        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>
+      </header>
+      <p class="sp-agent-strip">
+        For agents (no key, no login): <a href={`${base}api/authors.json`}><code>/api/authors.json</code></a> ·
+        <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
+        <code>npx -y {BRAND.mcpPackage}</code>
+      </p>
+      <h1>★ Authors</h1>
+      <p>
+        <strong>{authorList.length.toLocaleString()}</strong> authors
+        stated in SKILL.md frontmatter, covering
+        {withAuthor.toLocaleString()} of {norms.length.toLocaleString()}
+        skills. The other {withoutAuthor.toLocaleString()} skills state
+        no author and are not assigned to anyone.
+      </p>
+      <p class="sp-note">
+        ★ totals are the sum of an author's skill stars. Stars are a
+        recognition signal only — not a safety signal. Check each
+        skill's risk seal before use.
+      </p>
+      <ul class="sp-rows">
+        {authorList.map((author) => (
+          <li>
+            <a href={authorUrl(author.slug)}>★ {author.name}</a>
+            <span class="n">
+              {' '}({author.skills.length.toLocaleString()}
+              {author.skills.length === 1 ? ' skill' : ' skills'})
+            </span>
+            <span
+              class="sp-star-count"
+              data-author-total-for={author.slug}
+              data-author-skills={JSON.stringify(author.skills.map((s) => s.slug))}
+              hidden
+            ></span>
+          </li>
+        ))}
+      </ul>
+      <p><a href={base}>← Home</a></p>
+    </div>
+    <script>
+      // Fill each author's total stars from stars.json. Failure leaves
+      // totals hidden rather than showing invented zeros.
+      import { resolveStarEntry, STARS_JSON_URL } from '../../lib/star.mjs';
+      import { sumAuthorStars } from '../../lib/author.mjs';
+
+      const els = [...document.querySelectorAll('[data-author-total-for]')];
+      fetch(STARS_JSON_URL)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (!data) return;
+          for (const el of els) {
+            let slugs = null;
+            try {
+              const raw = el.getAttribute('data-author-skills');
+              slugs = raw ? JSON.parse(raw) : null;
+            } catch {}
+            const total = sumAuthorStars(data, slugs, resolveStarEntry);
+            if (total !== null) {
+              el.textContent = `★ ${total} total`;
+              el.hidden = false;
+            }
+          }
+        })
+        .catch(() => {});
+    </script>
+  </body>
+</html>

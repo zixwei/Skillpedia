@@ -1,0 +1,119 @@
+---
+import { getCollection } from 'astro:content';
+import { normalizeSkill } from '../../lib/skills';
+import { buildAuthorIndex } from '../../lib/author.mjs';
+import { resolveRisk, riskSealText } from '../../lib/risk.mjs';
+import { BRAND } from '../../lib/brand.mjs';
+import yaml from 'js-yaml';
+import { readFileSync } from 'node:fs';
+import { RISK_REVIEWS_YML_PATH } from '../../lib/site-paths.mjs';
+import '../../styles/custom.css';
+import logoImg from '../../assets/logo-globe.webp';
+
+// Author page (author ecosystem #1): every skill whose SKILL.md
+// frontmatter states this author, with the author's total stars.
+// Authorship is never inferred — skills stating no author appear on
+// no author page. Stars are recognition only, never a safety signal;
+// each row keeps its risk seal and the skill page keeps its full-width
+// risk banner.
+export async function getStaticPaths() {
+  const skills = await getCollection('skills');
+  const reviews = yaml.load(readFileSync(RISK_REVIEWS_YML_PATH, 'utf8'))?.reviews;
+  const norms = skills.map((entry) => normalizeSkill(entry.id, entry.data));
+  const { authors } = buildAuthorIndex(norms);
+  return [...authors.values()].map((author) => ({
+    params: { author: author.slug },
+    props: {
+      author: {
+        slug: author.slug,
+        name: author.name,
+        skills: author.skills
+          .map((s) => ({
+            ...s,
+            risk: resolveRisk(reviews, s.slug, s.declaredRisk),
+          }))
+          .sort((a, b) => a.title.localeCompare(b.title)),
+      },
+    },
+  }));
+}
+
+const { author } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <title>{author.name} — Authors — {BRAND.name}</title>
+    <meta
+      name="description"
+      content={`Skills by ${author.name} on ${BRAND.name}, with total stars. Stars are a recognition signal only, not a safety signal.`}
+    />
+  </head>
+  <body class="sp-body">
+    <div class="sp-main">
+      <header class="sp-topbar">
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
+        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>
+      </header>
+      <p class="sp-agent-strip">
+        For agents (no key, no login): <a href={`${base}api/authors.json`}><code>/api/authors.json</code></a> ·
+        <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
+        <code>npx -y {BRAND.mcpPackage}</code>
+      </p>
+      <h1>★ {author.name}</h1>
+      <p>
+        <strong>{author.skills.length.toLocaleString()}</strong>
+        {author.skills.length === 1 ? 'skill' : 'skills'} stating this
+        author in SKILL.md frontmatter ·
+        <strong>★ <span data-author-total>…</span></strong> total stars
+        across them.
+      </p>
+      <p class="sp-note">
+        Stars are a recognition signal only — not a safety signal.
+        Check the risk seal on each skill before use; "unreviewed" is a
+        default, not a safety conclusion. Listed by title.
+      </p>
+      <ul class="sp-rows">
+        {author.skills.map((skill) => (
+          <li class={`risk-${skill.risk.level}`}>
+            <a href={skill.url}>{skill.title}</a>
+            <span class={`sp-seal risk-${skill.risk.level}`}>{riskSealText(skill.risk)}</span>
+            <span class="sp-star-count" data-star-count-for={skill.slug} hidden></span>
+            {skill.description && <div class="desc">{skill.description}</div>}
+          </li>
+        ))}
+      </ul>
+      <p><a href={`${base}authors/`}>← All authors</a> · <a href={base}>← Home</a></p>
+    </div>
+    <script>
+      // Fill per-skill counts and the author total from stars.json.
+      // Any failure leaves counts hidden and the total as "…" rather
+      // than showing an invented 0.
+      import { resolveStarEntry, STARS_JSON_URL } from '../../lib/star.mjs';
+      import { sumAuthorStars } from '../../lib/author.mjs';
+
+      const rows = [...document.querySelectorAll('[data-star-count-for]')];
+      const slugs = rows.map((el) => el.getAttribute('data-star-count-for'));
+      fetch(STARS_JSON_URL)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          if (!data) return;
+          for (const el of rows) {
+            const entry = resolveStarEntry(data, el.getAttribute('data-star-count-for'));
+            if (entry) {
+              el.textContent = `★ ${entry.count}`;
+              el.hidden = false;
+            }
+          }
+          const total = sumAuthorStars(data, slugs, resolveStarEntry);
+          const totalEl = document.querySelector('[data-author-total]');
+          if (totalEl && total !== null) totalEl.textContent = String(total);
+        })
+        .catch(() => {});
+    </script>
+  </body>
+</html>

@@ -11,11 +11,12 @@ import { fileURLToPath } from 'node:url';
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (rel) => readFileSync(join(SITE, rel), 'utf8');
 const pages = [];
+const pageFiles = [];
 (function walk(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const p = join(dir, e.name);
     if (e.isDirectory()) walk(p);
-    else if (e.name.endsWith('.astro')) pages.push(readFileSync(p, 'utf8'));
+    else if (e.name.endsWith('.astro')) { const text = readFileSync(p, 'utf8'); pages.push(text); pageFiles.push({ rel: p.slice(SITE.length + 1), text }); }
   }
 })(join(SITE, 'src/pages'));
 const allPages = pages.join('\n');
@@ -58,9 +59,24 @@ test('detail rail sets explicit foreground with its light background', () => {
   assert.match(rail, /color: #14181d/);
 });
 
-test('stars are recognition only, never claimed to sort', () => {
-  assert.doesNotMatch(allPages, /Stars sort|sort signal/);
+test('stars are recognition only; search sort is optional, default relevance', () => {
+  assert.doesNotMatch(allPages, /safety signal[^.]*sort|sort[^.]*safety signal(?!\))/);
   assert.match(allPages, /recognition signal only/);
+  // Default ranking unchanged; star sort is an explicit opt-in.
+  const search = read('src/pages/search.astro');
+  assert.match(search, /<option value="relevance" selected>Relevance \(default\)<\/option>/);
+  assert.match(search, /<option value="stars">★ Most stars<\/option>/);
+  // M5: Sorted note gate validates entries, not just table presence.
+  assert.match(search, /starsPayloadUsable\(data\)/);
+  assert.match(search, /recognition\s+signal only — not a safety signal/);
+  // Author byline + total on detail, author pages exist, risk seal stays.
+  const detail = read('src/pages/skills/[slug].astro');
+  assert.match(detail, /data-author-total-for/);
+  assert.match(detail, /Author: not stated/);
+  assert.match(detail, /sp-risk-banner/);
+  const authorPage = read('src/pages/authors/[author].astro');
+  assert.match(authorPage, /data-author-total/);
+  assert.match(authorPage, /recognition signal only — not a safety signal/);
 });
 
 test('build-api threads SITE_URL/SITE_BASE instead of hardcoding origin', () => {
@@ -106,5 +122,43 @@ test('mobile tagline fits 320/360/390px (layout guard)', () => {
     const fontPx = Math.min(Math.max(1.05 * 16, (vw / 100) * w), 1.7 * 16);
     const textPx = fontPx * 0.463 * 32;
     assert.ok(textPx <= w - 28, `tagline ${textPx.toFixed(1)}px fits ${w}px column ${w - 28}px`);
+  }
+});
+
+test('author surfaces wrap unbroken tokens; relevance restore is node snapshot', () => {
+  const css = read('src/styles/custom.css');
+  assert.match(css, /\.sp-main h1, \.sp-rows li > a, \.sp-byline a \{ overflow-wrap: anywhere; \}/);
+  const search = read('src/pages/search.astro');
+  assert.match(search, /relevanceOrder/);
+  assert.match(search, /restoreRelevance\(\)/);
+  assert.doesNotMatch(search, /Restore relevance ranking by re-running/);
+  assert.match(search, /currently loaded results/);
+});
+
+test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => {
+  // B3 guard: derive the page set by walking src/pages (no hand list to
+  // drift), hard-fail on unreadable pages (walk above throws), and assert
+  // icon+label+href inside each individual button block so removing one
+  // button's icon cannot lazy-match across </a> to a neighbour's svg.
+  const expected = [
+    ['Browse skills', 'skills/'],
+    ['Categories', 'category/'],
+    ['Authors', 'authors/'],
+    ['Search', 'search/'],
+    ['Submit a skill', 'contributing/'],
+  ];
+  const topbarPages = pageFiles.filter(({ text }) => text.includes('sp-topbar'));
+  assert.ok(topbarPages.length >= 7, 'topbar page set derived, got ' + topbarPages.length);
+  for (const { rel, text: page } of topbarPages) {
+    assert.match(page, /<nav class="sp-nav"/, rel + ' uses sp-nav');
+    assert.doesNotMatch(page, /<nav>\s*<a /, rel + ' has no plain-text nav');
+    const blocks = [...page.matchAll(/<a class="sp-nav-btn"[^>]*>[\s\S]*?<\/a>/g)].map((m) => m[0]);
+    assert.equal(blocks.length, expected.length, rel + ' has ' + expected.length + ' nav buttons');
+    blocks.forEach((block, i) => {
+      const [label, href] = expected[i];
+      assert.ok(block.includes('href={`${base}' + href + '`}'), rel + ' button ' + i + ' href ' + href);
+      assert.match(block, /<svg class="sp-icon"/, rel + ' button ' + label + ' has its own icon');
+      assert.ok(block.includes('<span>' + label + '</span>'), rel + ' button ' + i + ' label ' + label);
+    });
   }
 });

@@ -5,8 +5,9 @@
 // with no entry is `unreviewed`: a default meaning nobody has reviewed
 // it, NOT a safety conclusion. Frontmatter `risk:` written by the
 // contributor is author-declared only and never counts as a review.
-// Stars are a recognition signal only: never a safety signal, and
-// not used to sort any list (lists sort by title, search by relevance).
+// Stars are a recognition signal only: never a safety signal. Lists
+// sort by title and search by relevance by default; search offers an
+// optional sort by stars, which never changes risk labels.
 
 export const RISK_LEVELS = ['high', 'medium', 'low', 'unreviewed'];
 

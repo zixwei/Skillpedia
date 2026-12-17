@@ -48,7 +48,9 @@ import {
   COMPACT_MAX_BYTES,
   buildLlmsTxt,
   categoryCounts,
+  buildAuthorsDocument,
 } from '../src/lib/api-index.mjs';
+import { buildAuthorIndex } from '../src/lib/author.mjs';
 
 // Same configured origin+base as astro.config.mjs and the pages:
 // SITE_URL/SITE_BASE env (Amplify sets SITE_BASE=/ + its origin), so
@@ -179,6 +181,7 @@ async function main() {
 
   const dirs = await listSkillDirs();
   const skills = [];
+  const authorInputs = [];
   let skipped = 0;
   let mdBytes = 0;
   for (const dir of dirs) {
@@ -201,12 +204,21 @@ async function main() {
     // Per-skill .md copies stopped 2026-12-16: dist hit 1047 MB over
     // the 950 MB guard. md URLs point at the pinned raw original.
     mdBytes += skill.buf.length;
-    skills.push(
-      buildEntry({
-        slug: dir, fm, category, risk, review, siteUrl: SITE_URL,
-        sha256, bytes: skill.buf.length, scripts, file: skill.file, commit, repoUrl: REPO_URL,
-      }),
-    );
+    authorInputs.push({ slug: dir, title: fm.title, description: fm.description, author: fm.author });
+    skills.push({ slug: dir, fm, category, risk, review, sha256, bytes: skill.buf.length, scripts, file: skill.file });
+  }
+
+  // Author slugs are collision-resolved over the whole library, so
+  // entries are finalized only after every author is known. The same
+  // buildAuthorIndex drives the author pages, so API and site agree.
+  const { authors, bySkill } = buildAuthorIndex(authorInputs);
+  for (let i = 0; i < skills.length; i++) {
+    const p = skills[i];
+    skills[i] = buildEntry({
+      slug: p.slug, fm: p.fm, category: p.category, risk: p.risk, review: p.review,
+      siteUrl: SITE_URL, sha256: p.sha256, bytes: p.bytes, scripts: p.scripts,
+      file: p.file, commit, repoUrl: REPO_URL, authorSlug: bySkill.get(p.slug),
+    });
   }
 
   const reviewErrors = validateRiskReviews(reviews, new Set(skills.map((s) => s.slug)));
@@ -241,6 +253,8 @@ async function main() {
     categories: categoryCounts(skills),
   });
   await writeFile(join(DIST, 'llms.txt'), llms);
+  const authorsDoc = buildAuthorsDocument({ authors, commit, generatedAt, siteUrl: SITE_URL });
+  await writeFile(join(DIST, 'api', 'authors.json'), JSON.stringify(authorsDoc));
 
   const withScripts = skills.filter((s) => s.scriptCount).length;
   const mb = (n) => (n / 1024 / 1024).toFixed(1) + 'MB';
@@ -248,6 +262,7 @@ async function main() {
   console.log(`build-api: commit ${doc.commit} (source: ${commitSource}${dirty ? ', working tree DIRTY' : ''})`);
   console.log(`build-api: api/index.json ${mb(Buffer.byteLength(indexJson))}, api/index-compact.json ${mb(compactBytes)}, skill text ${mb(mdBytes)} served via pinned raw URLs, not dist`);
   console.log(`build-api: ${withScripts} skills list script files (never served by the API)`);
+  console.log(`build-api: ${authorsDoc.count} stated authors, ${skills.filter((s) => s.author).length} skills with a stated author (api/authors.json)`);
   console.log(`build-api: done in ${((Date.now() - started) / 1000).toFixed(1)}s`);
 }
 
