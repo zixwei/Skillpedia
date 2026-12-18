@@ -558,6 +558,19 @@ function orangeViolations(css) {
         if (/url\s*\(/i.test(d.value)) {
           violations.push(`warm-ivory segment url() banned in ${rule.prelude} { ${d.prop} }`);
         }
+        // J1: selection paint exemption unified into this branch,
+        // same pipeline as selectorEquivalenceViolations: visible
+        // ::selection/::-moz-selection paint skips the segment
+        // allowlist (the global orange scan above still applies,
+        // so orange selection paint stays banned). Every selector
+        // in the list must be selection-final -- a mixed list
+        // (.probe, ::selection) also paints the non-selection
+        // selector and stays allowlist-judged.
+        const segProp = d.prop.replace(/^-(webkit|moz|ms|o)-/, '');
+        if (selectionLegalPaint(segProp, normValue(d.value))
+          && selectorsOf(rule).every((sel) => finalPseudoElement(sel) === 'selection')) {
+          continue;
+        }
         for (const c of colorsInValue(d.value)) {
           if (!SEGMENT_ALLOWLIST.has(c.raw)) {
             violations.push(`warm-ivory segment color ${c.raw} not allowlisted in ${rule.prelude} { ${d.prop} }`);
@@ -1634,7 +1647,7 @@ function parseCompound(compound) {
   // tokens; attribute names strip the same way ([foo|class~=...],
   // [svg|href] -> href).
   let element = null;
-  const nsMatch = /^(\*|[a-z][\w-]*)?\|/i.exec(rest);
+  const nsMatch = /^(\*|-{0,2}(?:[a-z_]|[^\x00-\x7f])(?:[\w-]|[^\x00-\x7f])*)?\|/i.exec(rest);
   if (nsMatch && !rest.startsWith('[')) {
     const after = rest.slice(nsMatch[0].length);
     element = /^([a-z][\w-]*|\*)/i.exec(after)?.[1]?.toLowerCase() ?? null;
@@ -1644,7 +1657,11 @@ function parseCompound(compound) {
   // Class/id/pseudo tokens come from outside [...] so an
   // attribute value like [data-x=".sp-seal"] cannot mint a class.
   const restNoAttr = rest.replace(/\[[^\]]*\]/g, ' ');
-  const pseudoElement = /::([\w-]+)/.exec(restNoAttr)?.[1]?.toLowerCase() ?? null;
+  // J1: ::-moz-selection is the same pseudo-element as
+  // ::selection in Firefox; normalize here so finalPseudoElement,
+  // selectorTargets and the pseudo branch all model it alike.
+  const pseudoRaw = /::([\w-]+)/.exec(restNoAttr)?.[1]?.toLowerCase() ?? null;
+  const pseudoElement = pseudoRaw === '-moz-selection' ? 'selection' : pseudoRaw;
   const pseudos = [...restNoAttr.replace(/::[\w-]+(\([^)]*\))?/g, ' ')
     .matchAll(/:([\w-]+)/g)].map((x) => x[1].toLowerCase());
   const classes = [...restNoAttr.matchAll(/\.([\w-]+)/g)].map((x) => x[1]);
@@ -1654,7 +1671,7 @@ function parseCompound(compound) {
     // [href|="en"] dash-match operator must not be read as a
     // namespace: the name group backtracks when no name follows
     // the pipe.
-    const am = /^\s*(?:(\*|[a-z][\w-]*)?\|)?([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?\s*([is])?\s*$/i.exec(x[1]);
+    const am = /^\s*(?:(\*|-{0,2}(?:[a-z_]|[^\x00-\x7f])(?:[\w-]|[^\x00-\x7f])*)?\|)?([\w-]+)\s*(?:([~|^$*]?=)\s*(?:"([^"]*)"|'([^']*)'|([^\s\]]+)))?\s*([is])?\s*$/i.exec(x[1]);
     if (!am) return null;
     // I1: attribute namespace prefix stripped, local name judged.
     const name = am[2].toLowerCase();
@@ -2275,24 +2292,64 @@ const CSS_WIDE_VALUES = new Set(['inherit', 'initial', 'unset',
 // only the invisible value family is blocked (transparent /
 // alpha-0 colors, background none/transparent), plus hiding
 // declarations (opacity/visibility/...) via the pseudo branch.
+// J1 alpha threshold, explicit: alpha <= 1% (0.01 / 1% / hex
+// alpha byte <= 2) counts as invisible paint, above 1% visible.
+// rgba(0,0,0,0.01) and rgba(0,0,0,0.5%) are therefore blocked
+// as selection erasure, rgba(0,0,0,0.02) is legal paint.
+const ALPHA_INVISIBLE_MAX = 0.01;
+function alphaInvisible(alpha) {
+  if (alpha === undefined) return false;
+  const n = parseFloat(alpha);
+  return Number.isNaN(n) || (alpha.endsWith('%') ? n / 100 : n) <= ALPHA_INVISIBLE_MAX;
+}
 function isInvisibleColor(value) {
   if (value === 'transparent') return true;
-  if (/^#(?:[0-9a-f]{4}|[0-9a-f]{8})$/.test(value)
-    && /0{1,2}$/.test(value.slice(value.length === 5 ? 4 : 7))) return true;
-  const fn = /^(?:rgba?|hsla?)\(([^)]*)\)$/.exec(value);
+  const hex = /^#([0-9a-f]{4}|[0-9a-f]{8})$/.exec(value);
+  if (hex) {
+    const a = hex[1].length === 4
+      ? parseInt(hex[1][3] + hex[1][3], 16)
+      : parseInt(hex[1].slice(6), 16);
+    return a / 255 <= ALPHA_INVISIBLE_MAX;
+  }
+  const fn = /^[a-z-]+\(([^)]*)\)$/.exec(value);
   if (fn) {
-    const alpha = /(?:,|\/)\s*([\d.]+%?)\s*$/.exec(fn[1])?.[1];
-    if (alpha !== undefined && parseFloat(alpha) === 0) return true;
+    const alpha = /(?:,|\/)\s*([+-]?[\d.]+(?:e[+-]?\d+)?%?)\s*$/.exec(fn[1])?.[1];
+    if (alphaInvisible(alpha)) return true;
+  }
+  return false;
+}
+// Any invisible color token inside a shorthand value (background,
+// text-shadow): transparent keyword, near-alpha function, or
+// near-alpha hex, wherever it sits in the value.
+function hasInvisibleColor(value) {
+  if (/(^|[^\w-])transparent([^\w-]|$)/.test(value)) return true;
+  for (const m of value.matchAll(/#[0-9a-f]{4}(?:[0-9a-f]{4})?\b/g)) {
+    if (isInvisibleColor(m[0])) return true;
+  }
+  for (const m of value.matchAll(/[a-z-]+\(([^)]*)\)/g)) {
+    const alpha = /(?:,|\/)\s*([+-]?[\d.]+(?:e[+-]?\d+)?%?)\s*$/.exec(m[1])?.[1];
+    if (alphaInvisible(alpha)) return true;
   }
   return false;
 }
 function selectionLegalPaint(prop, value) {
-  if (['color', '-webkit-text-fill-color', 'text-decoration-color'].includes(prop)) {
+  // text-fill-color arrives vendor-stripped from the equivalence
+  // branch and raw (-webkit-) from the orange branch; both spell.
+  if (['color', 'text-fill-color', '-webkit-text-fill-color',
+    'text-decoration-color'].includes(prop)) {
     return !isInvisibleColor(value);
   }
   if (prop === 'background' || prop === 'background-color') {
-    return value !== 'none' && !isInvisibleColor(value)
-      && !value.split(/\s+/).some(isInvisibleColor);
+    return value !== 'none' && !hasInvisibleColor(value);
+  }
+  // J1: text-shadow is selection paint too; legal when at least
+  // one shadow paints visibly (explicit visible color, or no
+  // color = currentColor), blocked when none / all invisible.
+  if (prop === 'text-shadow') {
+    return splitTopLevel(value, ',').some((shadow) => {
+      const v = shadow.trim();
+      return v !== 'none' && v !== '' && !hasInvisibleColor(v);
+    });
   }
   return false;
 }
@@ -3019,7 +3076,83 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     '.probe .sp-seal { background: transparent; }',
     '.probe { background: transparent; }',
   ]) {
-    assert.deepEqual(hoverViolations(appended(rule)), [], 'legal foreign stays green: ' + rule);
+    // J1: legal baselines asserted under the full guard set
+    // (hover + orange + motion + reducedMotion), not hover only --
+    // the segment allowlist branch is where selection paint was
+    // false-blocked while hoverViolations stayed green.
+    for (const guard of [hoverViolations, orangeViolations,
+      motionViolations, reducedMotionViolations]) {
+      assert.deepEqual(guard(appended(rule)), [],
+        'legal foreign stays green: ' + rule);
+    }
+  }
+  // 26. J1 (FAIL 6400646195, list 7821767600): ::selection
+  //     modeling unified across branches. Legal visible paint
+  //     (segment, @media, hover, moz, text-shadow) stays green
+  //     under every guard; invisible paint stays caught.
+  for (const rule of [
+    '.sp-cats::selection { color: red; }',
+    '.probe::selection { color: red; }',
+    '::selection { color: red; }',
+    '::selection { color: #fff; }',
+    '.sp-rows::selection { background-color: #122a5e; color: #fff; }',
+    '::selection { text-decoration-color: red; }',
+    '::selection { -webkit-text-fill-color: red; }',
+    '@media (min-width: 1px) { ::selection { color: red; } }',
+    '.sp-cats:hover::selection { color: red; }',
+    '::-moz-selection { color: red; }',
+    '::-moz-selection { color: #122a5e; }',
+    '::-moz-selection { background: #f1e8d2; }',
+    '::-moz-selection { color: currentColor; }',
+    '.sp-cats::-moz-selection { color: red; }',
+    '::-moz-selection { text-shadow: 0 0 1px #122a5e; }',
+    '::selection { text-shadow: 0 0 1px #122a5e; }',
+    '::selection { text-shadow: 0 0 1px; }',
+    '::selection { color: rgba(0, 0, 0, 0.02); }',
+    '::selection { color: rgba(0, 0, 0, 50%); }',
+    '.probe::selection, .sp-cats::selection { color: red; }',
+    '-foo|canvas { opacity: 0; }', '_foo|canvas { opacity: 0; }',
+  ]) {
+    for (const guard of [hoverViolations, orangeViolations,
+      motionViolations, reducedMotionViolations]) {
+      assert.deepEqual(guard(appended(rule)), [],
+        'J1 legal selection paint stays green: ' + rule);
+    }
+  }
+  for (const rule of [
+    '::-moz-selection { color: transparent; }',
+    '::-moz-selection { background: transparent; }',
+    '::-moz-selection { background-color: transparent; }',
+    '.sp-cats::-moz-selection { color: transparent; }',
+    '.sp-cats::-moz-selection { background: none; }',
+    '::-moz-selection { opacity: 0; }',
+    '::-moz-selection { visibility: hidden; }',
+    '::selection { color: rgba(0, 0, 0, 0.01); }',
+    '::selection { color: rgba(0, 0, 0, 0.5%); }',
+    '::selection { color: rgba(0, 0, 0, 1%); }',
+    '::selection { color: rgba(0, 0, 0, 1e-2); }',
+    '::selection { color: rgba(0, 0, 0, +0.01); }',
+    '::selection { color: rgb(0 0 0 / 1e-2); }',
+    '::selection { color: #00000002; }',
+    '::selection { background: rgba(0, 0, 0, 0.01); }',
+    '::selection { text-shadow: none; }',
+    '::selection { text-shadow: 0 0 1px transparent; }',
+    '::selection { text-shadow: 0 0 1px rgba(0, 0, 0, 0.01); }',
+    '::selection { -webkit-text-fill-color: transparent; }',
+    '-foo|path { opacity: 0; }', '_foo|span { opacity: 0; }',
+    '[-foo|class~="sp-seal"] { opacity: 0; }',
+    '[-foo|id="search"] span { opacity: 0; }',
+  ]) caught(rule);
+  // Orange selection paint and mixed selector lists stay caught
+  // by the orange branch (exemption skips only the segment
+  // allowlist, never the global orange scan).
+  for (const rule of [
+    '::selection { color: orange; }',
+    '::-moz-selection { color: orange; }',
+    '.probe, ::selection { color: red; }',
+  ]) {
+    assert.notDeepEqual(orangeViolations(appended(rule)), [],
+      'J1 orange/mixed selection caught: ' + rule);
   }
 });
 
