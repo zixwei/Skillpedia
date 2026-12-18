@@ -99,8 +99,8 @@ test('approved logo and logo-cream paper, no placeholder mark', () => {
 test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', () => {
   const css = read('src/styles/custom.css');
   assert.match(css, /@media \(max-width: 640px\)/);
-  assert.match(css, /\.sp-brand img \{ height: 24vw/);
-  assert.match(css, /\.sp-brand-name \{ font-size: clamp\(2rem, 11\.5vw/);
+  assert.match(css, /\.sp-brand img \{ width: 100%; height: auto/);
+  assert.match(css, /\.sp-brand-name \{[^}]*font-size: calc\(64cqw \/ 4\.28\)/);
   assert.match(css, /\.sp-nav-btn \{[^}]*display: inline-flex/);
   for (const label of ['Browse skills', 'Categories', 'Search', 'Submit a skill']) {
     assert.match(allPages, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span[^>]*>' + label + '</span>'));
@@ -111,17 +111,27 @@ test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', 
   assert.match(css, /#sp-slug, #sp-files \{[^}]*font-size: 16px/);
 });
 
-test('mobile tagline fits 320/360/390px (layout guard)', () => {
+test('mobile hero fills column width, tagline one line (layout guard)', () => {
   const css = read('src/styles/custom.css');
-  const m = css.match(/\.sp-brand-tagline \{ grid-column: 1 \/ -1; font-size: clamp\([\d.]+rem, ([\d.]+)vw/);
+  // Brand column is the container; logo 32% + gap 4% + name track
+  // 64% = 100% of the column (viewport - 28px page padding) at any
+  // phone width. Name font 64cqw/4.28: "Skillpedia" is 4.28em in
+  // Liberation Serif Bold metrics, so the name fills its track.
+  assert.match(css, /\.sp-brand \{ container-type: inline-size; display: grid; width: 100%; grid-template-columns: 32% minmax\(0, 1fr\);[^}]*column-gap: 4%/);
+  assert.match(css, /\.sp-brand-name \{[^}]*font-size: calc\(64cqw \/ 4\.28\); white-space: nowrap/);
+  // Gold tagline: own row, nowrap, font 98cqw/14.48 (English
+  // tagline 14.48em) + justify spread = one full-width line in
+  // English and Chinese; 2% headroom for font-metric variance.
+  const m = css.match(/\.sp-brand-tagline \{ grid-column: 1 \/ -1; grid-row: 2; width: 100%; font-size: calc\((\d+)cqw \/ ([\d.]+)\); letter-spacing: 0; white-space: nowrap; text-align: justify; text-align-last: justify; \}/);
   assert.ok(m, 'full-width tagline rule present');
-  const vw = parseFloat(m[1]);
-  // Liberation Serif Bold metric probe: tagline text width ~= 0.463em per
-  // char avg over 32 chars; column = viewport - 28px page padding.
-  for (const w of [320, 360, 390]) {
-    const fontPx = Math.min(Math.max(1.05 * 16, (vw / 100) * w), 1.7 * 16);
-    const textPx = fontPx * 0.463 * 32;
-    assert.ok(textPx <= w - 28, `tagline ${textPx.toFixed(1)}px fits ${w}px column ${w - 28}px`);
+  const [cqw, em] = [parseFloat(m[1]), parseFloat(m[2])];
+  for (const w of [320, 360, 390, 430, 480]) {
+    const col = w - 28;
+    const logoRow = col * (0.32 + 0.04 + 0.64);
+    assert.ok(Math.abs(logoRow - col) < 0.01, `logo row fills ${w}px column`);
+    const fontPx = (cqw / 100) * col / em;
+    assert.ok(fontPx * em <= col, `tagline ${fontPx.toFixed(1)}px font fits ${w}px column ${col}px`);
+    assert.ok(fontPx * em >= col * 0.95, `tagline fills >=95% of ${w}px column before justify spread`);
   }
 });
 
@@ -1416,9 +1426,10 @@ function hoverViolations(css) {
 // html { --sp-card-selected: ... }) cannot repaint the lift.
 const SHIPPED_TUPLES = new Set((`
 pre|mobile|.site-title img|height|2.4rem|0
-pre|mobile|.sp-brand img|height|24vw|0
+pre|mobile|.sp-brand img|height|auto|0
 pre|mobile|.sp-brand img|height|56px|0
-pre|mobile|.sp-brand img|max-height|118px|0
+pre|mobile|.sp-brand img|max-height|none|0
+pre|mobile|.sp-brand img|width|100%|0
 pre|mobile|.sp-cats li a|display|inline-block|0
 pre|mobile|.sp-cats li a|padding|10px 0 2px|0
 pre|mobile|.sp-cats li|padding|2px 0|0
@@ -2578,22 +2589,27 @@ pre|mobile|.pagefind-ui__search-input|min-height|48px|0
 pre|mobile|.sp-agent-strip|font-size|0.9rem|0
 pre|mobile|.sp-agent-strip|line-height|1.6|0
 pre|mobile|.sp-brand-name|font-size|1.55rem|0
-pre|mobile|.sp-brand-name|font-size|clamp(2rem, 11.5vw, 3rem)|0
+pre|mobile|.sp-brand-name|font-size|calc(64cqw / 4.28)|0
+pre|mobile|.sp-brand-name|grid-row|1|0
+pre|mobile|.sp-brand-name|min-width|0|0
 pre|mobile|.sp-brand-name|grid-column|2|0
 pre|mobile|.sp-brand-name|white-space|nowrap|0
 pre|mobile|.sp-brand-tagline|font-size|0.92rem|0
-pre|mobile|.sp-brand-tagline|font-size|clamp(1.05rem, 5.8vw, 1.7rem)|0
-pre|mobile|.sp-brand-tagline|font-size|clamp(1rem, 5.1vw, 1.45rem)|0
+pre|mobile|.sp-brand-tagline|font-size|calc(98cqw / 14.48)|0
+pre|mobile|.sp-brand-tagline|grid-row|2|0
+pre|mobile|.sp-brand-tagline|text-align-last|justify|0
+pre|mobile|.sp-brand-tagline|text-align|justify|0
+pre|mobile|.sp-brand-tagline|width|100%|0
 pre|mobile|.sp-brand-tagline|grid-column|1 / -1|0
-pre|mobile|.sp-brand-tagline|letter-spacing|0.01em|0
+pre|mobile|.sp-brand-tagline|letter-spacing|0|0
 pre|mobile|.sp-brand-tagline|white-space|nowrap|0
 pre|mobile|.sp-brand-text|display|contents|0
 pre|mobile|.sp-brand|align-items|center|0
-pre|mobile|.sp-brand|column-gap|4vw|0
+pre|mobile|.sp-brand|column-gap|4%|0
+pre|mobile|.sp-brand|container-type|inline-size|0
 pre|mobile|.sp-brand|display|grid|0
 pre|mobile|.sp-brand|gap|10px|0
-pre|mobile|.sp-brand|gap|4vw|0
-pre|mobile|.sp-brand|grid-template-columns|auto 1fr|0
+pre|mobile|.sp-brand|grid-template-columns|32% minmax(0, 1fr)|0
 pre|mobile|.sp-brand|min-height|44px|0
 pre|mobile|.sp-brand|row-gap|2px|0
 pre|mobile|.sp-brand|width|100%|0
