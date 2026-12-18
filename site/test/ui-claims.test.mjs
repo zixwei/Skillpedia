@@ -2602,6 +2602,7 @@ pre|mobile|.sp-brand-tagline|text-align|justify|0
 pre|mobile|.sp-brand-tagline|width|100%|0
 pre|mobile|.sp-brand-tagline|grid-column|1 / -1|0
 pre|mobile|.sp-brand-tagline|letter-spacing|0|0
+pre|mobile|.sp-brand-tagline|letter-spacing|0.01em|0
 pre|mobile|.sp-brand-tagline|white-space|nowrap|0
 pre|mobile|.sp-brand-text|display|contents|0
 pre|mobile|.sp-brand|align-items|center|0
