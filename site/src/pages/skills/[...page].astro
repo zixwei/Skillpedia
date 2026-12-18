@@ -10,6 +10,7 @@ import { RISK_REVIEWS_YML_PATH } from '../../lib/site-paths.mjs';
 import type { Page } from 'astro';
 import '../../styles/custom.css';
 import logoImg from '../../assets/logo-globe.webp';
+import LangToggle from '../../components/LangToggle.astro';
 
 // A list skeleton + C risk seal per row + B Agent quick-view rail
 // (card #pmwz33). Risk is visible in the list, never folded away.
@@ -37,53 +38,50 @@ const siteUrl = resolveSiteUrl(process.env);
     <link rel="icon" type="image/png" href={`${base}favicon.png`} />
     <title>Browse skills — {BRAND.name}</title>
   </head>
-  <body class="sp-body">
+  <body class="sp-body" data-i18n-title="list.browseTitle" data-i18n-title-suffix="Skillpedia">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
-        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>      </header>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline" data-i18n="home.logoTagline">{BRAND.logoTagline}</span></span></a>
+        <nav class="sp-nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span data-i18n="nav.browse">Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span data-i18n="nav.categories">Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span data-i18n="nav.authors">Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="nav.search">Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review" data-i18n-attr="title:nav.submitTitle"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span data-i18n="nav.submit">Submit a skill</span></a><LangToggle /></nav>      </header>
       <p class="sp-agent-strip">
-        For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
+        <span data-i18n="agent.strip">For agents (no key, no login):</span> <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
         <code>npx -y {BRAND.mcpPackage}</code>
       </p>
-      <h1>Browse skills</h1>
-      <p>
-        {page.total.toLocaleString()} skills · page {page.currentPage} of {page.lastPage}.
-        Listed by title. Stars are a recognition signal only — not a safety signal.
-      </p>
+      <h1 data-i18n="list.browseTitle">Browse skills</h1>
+      <p data-i18n="list.summary" data-i18n-var-count={page.total.toLocaleString()} data-i18n-var-page={page.currentPage} data-i18n-var-pages={page.lastPage}>{page.total.toLocaleString()} skills · page {page.currentPage} of {page.lastPage}. Listed by title. Stars are a recognition signal only — not a safety signal.</p>
       <div class="sp-cols">
         <section>
           <ul class="sp-rows">
             {page.data.map((skill) => (
               <li class={`risk-${skill.risk.level}`}>
                 <a href={skill.url}>{skill.title}</a>
-                <span class={`sp-seal risk-${skill.risk.level}`}>{riskSealText(skill.risk)}</span>
+                <span class={`sp-seal risk-${skill.risk.level}`} data-i18n={`risk.${skill.risk.level}`}>{riskSealText(skill.risk)}</span>
                 {skill.description && <div class="desc">{skill.description}</div>}
               </li>
             ))}
           </ul>
           <p class="sp-pager">
-            {page.url.prev && <a href={page.url.prev} class="sp-pager-btn"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span>Previous</span></a>}
+            {page.url.prev && <a href={page.url.prev} class="sp-pager-btn"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span data-i18n="list.previous">Previous</span></a>}
             {' '}
-            {page.url.next && <a href={page.url.next} class="sp-pager-btn"><span>Next</span><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>}
+            {page.url.next && <a href={page.url.next} class="sp-pager-btn"><span data-i18n="list.next">Next</span><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>}
           </p>
         </section>
         <aside class="sp-rail">
-          <h2>Agent quick view</h2>
+          <h2 data-i18n="rail.title">Agent quick view</h2>
           <dl>
-            <dt>Fetch one skill</dt>
-            <dd><code>GET the md URL from api/index.json for &lt;slug&gt;</code> (replace &lt;slug&gt;, URL-encoded)</dd>
-            <dt>Search without scraping</dt>
+            <dt data-i18n="list.fetchOne">Fetch one skill</dt>
+            <dd><code>GET the md URL from api/index.json for &lt;slug&gt;</code> <span data-i18n="list.fetchOneNote">(replace &lt;slug&gt;, URL-encoded)</span></dd>
+            <dt data-i18n="list.searchNoScrape">Search without scraping</dt>
             <dd><a href={`${base}api/index.json`}>/api/index.json</a> or <code>npx -y {BRAND.mcpPackage}</code></dd>
             <dt>{BRAND.hub} Hub</dt>
             <dd><code>GET {BRAND.hubOrigin}/skills/search?q=</code>, Hub MCP search_skills / get_skill</dd>
-            <dt>Risk</dt>
-            <dd>Check the seal on each row. Unreviewed is a default, not a safety conclusion.</dd>
+            <dt data-i18n="list.risk">Risk</dt>
+            <dd data-i18n="list.riskNoteBrowse">Check the seal on each row. Unreviewed is a default, not a safety conclusion.</dd>
           </dl>
         </aside>
       </div>
-      <p><a href={base}>← Home</a></p>
+      <p><a href={base} data-i18n="nav.home">← Home</a></p>
     </div>
   </body>
 </html>

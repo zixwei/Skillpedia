@@ -5,6 +5,7 @@ import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import { BRAND } from '../lib/brand.mjs';
 import '../styles/custom.css';
 import logoImg from '../assets/logo-globe.webp';
+import LangToggle from '../components/LangToggle.astro';
 
 // Search page (A skeleton, card #pmwz33). Pagefind is generated at
 // build time into <base>pagefind/; the UI loads at runtime so this
@@ -26,43 +27,44 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
     <title>Search — {BRAND.name}</title>
     <link href={`${base}pagefind/pagefind-ui.css`} rel="stylesheet" />
   </head>
-  <body class="sp-body">
+  <body class="sp-body" data-i18n-title="search.title" data-i18n-title-suffix="Skillpedia">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
-        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>      </header>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline" data-i18n="home.logoTagline">{BRAND.logoTagline}</span></span></a>
+        <nav class="sp-nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span data-i18n="nav.browse">Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span data-i18n="nav.categories">Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span data-i18n="nav.authors">Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="nav.search">Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review" data-i18n-attr="title:nav.submitTitle"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span data-i18n="nav.submit">Submit a skill</span></a><LangToggle /></nav>      </header>
       <p class="sp-agent-strip">
-        For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
+        <span data-i18n="agent.strip">For agents (no key, no login):</span> <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
         <code>npx -y {BRAND.mcpPackage}</code> · {BRAND.hub} Hub <code>GET {BRAND.hubOrigin}/skills/search?q=</code>
       </p>
-      <h1>Search skills</h1>
-      <p class="sp-note">
-        Open a result to see its full-width risk seal before use.
-        Results are ranked by search relevance by default; you can
-        optionally sort them by ★ stars. Stars are a recognition
-        signal only — not a safety signal.
-      </p>
+      <h1 data-i18n="search.title">Search skills</h1>
+      <p class="sp-note" data-i18n="search.note">Open a result to see its full-width risk seal before use. Results are ranked by search relevance by default; you can optionally sort them by ★ stars. Stars are a recognition signal only — not a safety signal.</p>
       <p class="sp-sort">
-        <label for="sp-sort-select">Sort results:</label>
+        <label for="sp-sort-select" data-i18n="search.sort">Sort results:</label>
         <select id="sp-sort-select">
-          <option value="relevance" selected>Relevance (default)</option>
-          <option value="stars">★ Most stars</option>
+          <option value="relevance" selected data-i18n="search.relevance">Relevance (default)</option>
+          <option value="stars" data-i18n="search.mostStars">★ Most stars</option>
         </select>
-        <span class="sp-note" id="sp-sort-note" hidden>
-          Sorted by ★ stars among currently loaded results (recognition
-          only — not a safety signal). Ties keep relevance order;
-          "Load more" results join the sort when they load.
-        </span>
+        <span class="sp-note" id="sp-sort-note" hidden data-i18n="search.sortNote">Sorted by ★ stars among currently loaded results (recognition only — not a safety signal). Ties keep relevance order; "Load more" results join the sort when they load.</span>
       </p>
       <div id="search"></div>
-      <p><a href={base}>← Home</a></p>
+      <p><a href={base} data-i18n="nav.home">← Home</a></p>
     </div>
     <script src={`${base}pagefind/pagefind-ui.js`} type="text/javascript"></script>
+    <script>
+      // Pagefind UI strings follow the site language; PagefindUI has
+      // no retranslate API, so a language switch reloads this page
+      // (choice already persisted by initI18n).
+      import { pagefindTranslations } from '../lib/i18n.mjs';
+      import { currentLang } from '../lib/i18n-client.mjs';
+      window.__spPagefindTranslations = pagefindTranslations(currentLang());
+      window.addEventListener('sp-lang', () => location.reload());
+    </script>
     <script type="text/javascript" define:vars={{ filterValues, base }}>
       window.addEventListener('DOMContentLoaded', () => {
         new PagefindUI({
           element: '#search',
+          translations: window.__spPagefindTranslations || undefined,
           showSubResults: true,
           showImages: false,
           filters: { category: filterValues },
