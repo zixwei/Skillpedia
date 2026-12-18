@@ -1,6 +1,7 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { BRAND } from '../lib/brand.mjs';
+import LangToggle from '../components/LangToggle.astro';
 import {
   DOWNLOAD_WARNING,
   MAX_FILE_BYTES,
@@ -11,39 +12,20 @@ import {
 ---
 
 <StarlightPage frontmatter={{ title: 'Submit a skill with attachments' }}>
-  <p>
-    A skill is a <code>SKILL.md</code> text file. You may also attach
-    reference files: scripts, images, videos, archives, binaries, and
-    effect/result images. Attachments are stored in the {BRAND.name}
-    repository itself, next to the skill, so they keep working without
-    external links. External download links are not accepted.
-  </p>
-  <p role="note"><strong>Risk warning:</strong> {DOWNLOAD_WARNING}</p>
-  <h2>How submission works</h2>
+  <p><LangToggle /></p>
+  <p data-i18n="submit.intro">
+A skill is a SKILL.md text file. You may also attach reference files: scripts, images, videos, archives, binaries, and effect/result images. Attachments are stored in the Skillpedia repository itself, next to the skill, so they keep working without external links. External download links are not accepted.</p>
+  <p role="note"><strong data-i18n="submit.riskWarning">Risk warning:</strong> <span data-i18n="attachments.warning">{DOWNLOAD_WARNING}</span></p>
+  <h2 data-i18n="submit.how">How submission works</h2>
   <ol>
-    <li>
-      Pick your attachment files below. This page checks them in your
-      browser and builds the <code>attachments.json</code> manifest
-      (name, size, sha256, description, risk label). Nothing is
-      uploaded from this page.
-    </li>
-    <li>
-      Open a pull request that adds <code>&lt;slug&gt;/SKILL.md</code>,
-      the files under <code>&lt;slug&gt;/attachments/</code>, and the
-      manifest. Limits: at most {MAX_FILES} files, {formatBytes(MAX_FILE_BYTES)}
-      per file, {formatBytes(MAX_TOTAL_BYTES)} in total.
-    </li>
-    <li>
-      Review before publishing: CI audits the manifest against the
-      files, and a reviewer checks the skill and its attachments.
-      Scripts, archives, and binaries are labelled with a download
-      warning on the skill page; risky skills are marked, not hidden.
-    </li>
+<li data-i18n="submit.step1">Pick your attachment files below. This page checks them in your browser and builds the attachments.json manifest (name, size, sha256, description, risk label). Nothing is uploaded from this page.</li>
+<li data-i18n="submit.step2" data-i18n-var-maxfiles={MAX_FILES} data-i18n-var-maxfile={formatBytes(MAX_FILE_BYTES)} data-i18n-var-maxtotal={formatBytes(MAX_TOTAL_BYTES)}>Open a pull request that adds &lt;slug&gt;/SKILL.md, the files under &lt;slug&gt;/attachments/, and the manifest. Limits: at most {MAX_FILES} files, {formatBytes(MAX_FILE_BYTES)} per file, {formatBytes(MAX_TOTAL_BYTES)} in total.</li>
+<li data-i18n="submit.step3">Review before publishing: CI audits the manifest against the files, and a reviewer checks the skill and its attachments. Scripts, archives, and binaries are labelled with a download warning on the skill page; risky skills are marked, not hidden.</li>
   </ol>
-  <h2>Build your attachments manifest</h2>
+  <h2 data-i18n="submit.build">Build your attachments manifest</h2>
   <p>
     <label>
-      Skill slug
+      <span data-i18n="submit.slug">Skill slug</span>
       <input id="sp-slug" type="text" placeholder="my-new-skill" />
     </label>
   </p>
@@ -51,10 +33,10 @@ import {
   <div id="sp-report" aria-live="polite"></div>
   <p>
     <button id="sp-download" type="button" disabled>
-      <svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span>Download attachments.json</span>
+      <svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg><span data-i18n="submit.download">Download attachments.json</span>
     </button>
     <a href={`${BRAND.repoUrl}/compare`} target="_blank" rel="noopener">
-      <svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M18 15a9 9 0 0 1-9-9"/></svg><span>Open a pull request on GitHub</span>
+      <svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M6 9v6"/><path d="M18 15a9 9 0 0 1-9-9"/></svg><span data-i18n="submit.openPr">Open a pull request on GitHub</span>
     </a>
   </p>
   <script>
@@ -67,6 +49,9 @@ import {
       MAX_FILES,
       MAX_TOTAL_BYTES,
     } from '../lib/attachments.mjs';
+    import { t } from '../lib/i18n.mjs';
+    import { currentLang } from '../lib/i18n-client.mjs';
+    const tr = (key, vars) => t(currentLang(), key, vars);
 
     const slugInput = document.getElementById('sp-slug');
     const fileInput = document.getElementById('sp-files');
@@ -82,32 +67,32 @@ import {
     async function refresh() {
       const files = [...fileInput.files];
       const errors = [];
-      if (files.length > MAX_FILES) errors.push(`Too many files: ${files.length} > ${MAX_FILES}.`);
+      if (files.length > MAX_FILES) errors.push(tr('submit.tooMany', { count: files.length, max: MAX_FILES }));
       let total = 0;
       const rows = [];
       const items = [];
       for (const file of files) {
         total += file.size;
-        if (!isSafeAttachmentName(file.name)) errors.push(`Unsafe file name: ${file.name}`);
+        if (!isSafeAttachmentName(file.name)) errors.push(tr('submit.unsafeName', { name: file.name }));
         if (file.size > MAX_FILE_BYTES) {
-          errors.push(`${file.name} is ${formatBytes(file.size)}, over the ${formatBytes(MAX_FILE_BYTES)} limit.`);
+          errors.push(tr('submit.overLimit', { name: file.name, size: formatBytes(file.size), limit: formatBytes(MAX_FILE_BYTES) }));
         }
         const sha256 = await sha256Hex(file);
         items.push({ name: file.name, sha256, description: '' });
         rows.push(
           `<li>${file.name} — ${attachmentKind(file.name)}, ${formatBytes(file.size)}, ` +
-            `risk: ${attachmentRisk(file.name)}<br><code>sha256 ${sha256}</code></li>`,
+            `${tr('submit.riskWord', { risk: attachmentRisk(file.name) })}<br><code>sha256 ${sha256}</code></li>`,
         );
       }
       if (total > MAX_TOTAL_BYTES) {
-        errors.push(`Total ${formatBytes(total)} is over the ${formatBytes(MAX_TOTAL_BYTES)} limit.`);
+        errors.push(tr('submit.totalOver', { size: formatBytes(total), limit: formatBytes(MAX_TOTAL_BYTES) }));
       }
       manifest = errors.length === 0 && files.length > 0 ? { files: items } : null;
       downloadBtn.disabled = !manifest;
       report.innerHTML =
-        (errors.length ? `<p><strong>Fix before submitting:</strong></p><ul>${errors.map((e) => `<li>${e}</li>`).join('')}</ul>` : '') +
+        (errors.length ? `<p><strong>${tr('submit.fixBefore')}</strong></p><ul>${errors.map((e) => `<li>${e}</li>`).join('')}</ul>` : '') +
         (rows.length
-          ? `<ul>${rows.join('')}</ul><p>Add a one-line description per file in the downloaded manifest before opening the pull request. Put the files in <code>${slugInput.value || '<slug>'}/attachments/</code>.</p>`
+          ? `<ul>${rows.join('')}</ul><p>${tr('submit.manifestNote', { slug: slugInput.value || '<slug>' })}</p>`
           : '');
     }
     fileInput.addEventListener('change', refresh);

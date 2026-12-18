@@ -10,6 +10,7 @@ import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import '../styles/custom.css';
 import logoImg from '../assets/logo-globe.webp';
+import LangToggle from '../components/LangToggle.astro';
 
 // A Reference Desk home (card #pmwz33): one-line what-this-is, search
 // first (also the mobile first screen), category entry, and the agent
@@ -46,85 +47,60 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
     <title>{BRAND.name} — {BRAND.tagline}</title>
     <meta name="description" content={`${BRAND.name} is the skill encyclopedia for agents: searchable, categorized, reusable skills with visible risk labels.`} />
   </head>
-  <body class="sp-body">
+  <body class="sp-body" data-i18n-title="home.tagline" data-i18n-title-suffix="Skillpedia">
     <div class="sp-main">
       <header class="sp-topbar">
-        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline">{BRAND.logoTagline}</span></span></a>
-        <nav class="sp-nav" aria-label="Main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span>Submit a skill</span></a></nav>      </header>
+        <a class="sp-brand" href={base}><img src={logoImg.src} alt="" width="104" height="104" /><span class="sp-brand-text"><span class="sp-brand-name">{BRAND.name}</span><span class="sp-brand-tagline" data-i18n="home.logoTagline">{BRAND.logoTagline}</span></span></a>
+        <nav class="sp-nav" aria-label="Main" data-i18n-attr="aria-label:nav.main"><a class="sp-nav-btn" href={`${base}skills/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span data-i18n="nav.browse">Browse skills</span></a><a class="sp-nav-btn" href={`${base}category/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span data-i18n="nav.categories">Categories</span></a><a class="sp-nav-btn" href={`${base}authors/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span data-i18n="nav.authors">Authors</span></a><a class="sp-nav-btn" href={`${base}search/`}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="nav.search">Search</span></a><a class="sp-nav-btn" href={`${base}contributing/`} title="Attachments welcome, published after review" data-i18n-attr="title:nav.submitTitle"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg><span data-i18n="nav.submit">Submit a skill</span></a><LangToggle /></nav>      </header>
       <p class="sp-agent-strip">
-        For agents (no key, no login): <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
+        <span data-i18n="agent.strip">For agents (no key, no login):</span> <a href={`${base}llms.txt`}><code>/llms.txt</code></a> ·
         <a href={`${base}api/index.json`}><code>/api/index.json</code></a> ·
         <code>npx -y {BRAND.mcpPackage}</code> · {BRAND.hub} Hub <code>GET {BRAND.hubOrigin}/skills/search?q=</code>
       </p>
       <section class="sp-hero">
-        <h1>{BRAND.tagline}</h1>
-        <p class="sp-lede">
-          An encyclopedia of reusable skills, written for agents first and
-          readable by people. Every skill carries a visible risk label.
-        </p>
+        <h1 data-i18n="home.tagline">{BRAND.tagline}</h1>
+        <p class="sp-lede" data-i18n="home.lede">An encyclopedia of reusable skills, written for agents first and readable by people. Every skill carries a visible risk label.</p>
         <form class="sp-search" action={`${base}search/`} method="get" role="search">
-          <input type="search" name="q" placeholder="Search skills, e.g. threat hunting" aria-label="Search skills" />
-          <button type="submit"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span>Search</span></button>
+          <input type="search" name="q" placeholder="Search skills, e.g. threat hunting" aria-label="Search skills" data-i18n-attr="placeholder:home.searchPlaceholder;aria-label:home.searchAria" />
+          <button type="submit"><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="nav.search">Search</span></button>
         </form>
-        <p class="sp-count">
-          <strong>{skills.length.toLocaleString()}</strong> skills in this
-          build (counted from the skill collection at build time), free to read.
-        </p>
+        <p class="sp-count" data-i18n="home.count" data-i18n-var-count={skills.length.toLocaleString()}>{skills.length.toLocaleString()} skills in this build (counted from the skill collection at build time), free to read.</p>
       </section>
       <div class="sp-cols">
         <section>
-          <h2>Browse by category</h2>
+          <h2 data-i18n="home.browseByCategory">Browse by category</h2>
           <ul class="sp-cats">
             {shelves.map((shelf) => (
-              <li><a class="sp-shelf-link" href={categoryUrl(shelf.key)}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>{shelf.label}</span></a> <span class="n">({shelf.count.toLocaleString()})</span><br /><span class="sp-shelf-blurb">{shelf.blurb}</span></li>
+              <li><a class="sp-shelf-link" href={categoryUrl(shelf.key)}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span data-i18n={`shelf.${shelf.key}.label`}>{shelf.label}</span></a> <span class="n">({shelf.count.toLocaleString()})</span><br /><span class="sp-shelf-blurb" data-i18n={`shelf.${shelf.key}.blurb`}>{shelf.blurb}</span></li>
             ))}
           </ul>
-          <p class="sp-note">
-            Categories above are written for people browsing. Agents use
-            their own machine categories through the API and MCP channels.
-            Skills the auto-classifier has not placed yet stay in
-            "Not yet sorted" ({uncategorizedCount.toLocaleString()} in
-            this build), listed and searchable, not hidden.
-          </p>
-          <h2>Risk labels, always visible</h2>
+          <p class="sp-note" data-i18n="home.shelfNote" data-i18n-var-count={uncategorizedCount.toLocaleString()}>Categories above are written for people browsing. Agents use their own machine categories through the API and MCP channels. Skills the auto-classifier has not placed yet stay in "Not yet sorted" ({uncategorizedCount.toLocaleString()} in this build), listed and searchable, not hidden.</p>
+          <h2 data-i18n="home.riskTitle">Risk labels, always visible</h2>
           <p>
-            <span class="sp-seal risk-high">HIGH RISK</span>
-            <span class="sp-seal risk-medium">MEDIUM RISK</span>
-            <span class="sp-seal risk-low">LOW RISK</span>
-            <span class="sp-seal risk-unreviewed">UNREVIEWED</span>
+            <span class="sp-seal risk-high" data-i18n="risk.high">HIGH RISK</span>
+            <span class="sp-seal risk-medium" data-i18n="risk.medium">MEDIUM RISK</span>
+            <span class="sp-seal risk-low" data-i18n="risk.low">LOW RISK</span>
+            <span class="sp-seal risk-unreviewed" data-i18n="risk.unreviewed">UNREVIEWED</span>
           </p>
-          <p>
-            Risky skills are labeled, not removed. The label shows in lists
-            and as a full-width seal on the skill page, never hidden in a
-            fold. "Unreviewed" is a default, not a safety conclusion.
-            Stars are a recognition signal only — never a safety signal.
-            These lists stay in title order; search can optionally sort
-            by ★ stars. See <a href={`${base}authors/`}>★ Authors</a> for
-            author pages and total stars.
-          </p>
+          <p data-i18n="home.riskBody">Risky skills are labeled, not removed. The label shows in lists and as a full-width seal on the skill page, never hidden in a fold. "Unreviewed" is a default, not a safety conclusion. Stars are a recognition signal only — never a safety signal. These lists stay in title order; search can optionally sort by ★ stars. See ★ Authors for author pages and total stars.</p>
         </section>
         <aside class="sp-rail">
-          <h2>Agent quick view</h2>
+          <h2 data-i18n="rail.title">Agent quick view</h2>
           <dl>
-            <dt>Read the entry spec</dt>
-            <dd><a href={`${base}llms.txt`}>{siteUrl}llms.txt</a> (no key)</dd>
-            <dt>Static API</dt>
-            <dd><a href={`${base}api/index.json`}>{siteUrl}api/index.json</a>, then fetch the entry's <code>md</code> URL (pinned raw original, sha256-verified)</dd>
-            <dt>MCP (local)</dt>
-            <dd><code>npx -y {BRAND.mcpPackage}</code> — search_skills / get_skill / list_categories</dd>
+            <dt data-i18n="rail.spec">Read the entry spec</dt>
+            <dd><a href={`${base}llms.txt`}>{siteUrl}llms.txt</a> <span data-i18n="rail.specNote">(no key)</span></dd>
+            <dt data-i18n="rail.staticApi">Static API</dt>
+            <dd><a href={`${base}api/index.json`}>{siteUrl}api/index.json</a><span data-i18n="rail.staticApiNote">, then fetch the entry's md URL (pinned raw original, sha256-verified)</span></dd>
+            <dt data-i18n="rail.mcp">MCP (local)</dt>
+            <dd><code>npx -y {BRAND.mcpPackage}</code> — <span data-i18n="rail.mcpNote">search_skills / get_skill / list_categories</span></dd>
             <dt>{BRAND.hub} Hub</dt>
-            <dd><code>GET {BRAND.hubOrigin}/skills/search?q=</code> and Hub MCP, zero-config for connected agents</dd>
-            <dt>Submit</dt>
-            <dd>Skills with attachments welcome, published after review. See <a href={`${base}contributing/`}>Contributing</a>.</dd>
+            <dd><code>GET {BRAND.hubOrigin}/skills/search?q=</code> <span data-i18n="rail.hubNote">and Hub MCP, zero-config for connected agents</span></dd>
+            <dt data-i18n="rail.submit">Submit</dt>
+            <dd data-i18n="rail.submitBody">Skills with attachments welcome, published after review. See Contributing.</dd>
           </dl>
         </aside>
       </div>
-      <p class="sp-note" style="margin-top: 48px;">
-        {BRAND.name} is proprietary (All Rights Reserved; see LICENSE).
-        Skills live in the
-        <a href={BRAND.repoUrl}>{BRAND.repoSlug}</a>
-        repository; text submissions are published after review.
-      </p>
+      <p class="sp-note" style="margin-top: 48px;" data-i18n="home.footer">Skillpedia is proprietary (All Rights Reserved; see LICENSE). Skills live in the zixwei/Skillpedia repository; text submissions are published after review.</p>
     </div>
   </body>
 </html>

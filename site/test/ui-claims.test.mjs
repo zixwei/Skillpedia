@@ -64,8 +64,8 @@ test('stars are recognition only; search sort is optional, default relevance', (
   assert.match(allPages, /recognition signal only/);
   // Default ranking unchanged; star sort is an explicit opt-in.
   const search = read('src/pages/search.astro');
-  assert.match(search, /<option value="relevance" selected>Relevance \(default\)<\/option>/);
-  assert.match(search, /<option value="stars">★ Most stars<\/option>/);
+  assert.match(search, /<option value="relevance" selected[^>]*>Relevance \(default\)<\/option>/);
+  assert.match(search, /<option value="stars"[^>]*>★ Most stars<\/option>/);
   // M5: Sorted note gate validates entries, not just table presence.
   assert.match(search, /starsPayloadUsable\(data\)/);
   assert.match(search, /recognition\s+signal only — not a safety signal/);
@@ -103,7 +103,7 @@ test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', 
   assert.match(css, /\.sp-brand-name \{ font-size: clamp\(2rem, 11\.5vw/);
   assert.match(css, /\.sp-nav-btn \{[^}]*display: inline-flex/);
   for (const label of ['Browse skills', 'Categories', 'Search', 'Submit a skill']) {
-    assert.match(allPages, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span>' + label + '</span>'));
+    assert.match(allPages, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span[^>]*>' + label + '</span>'));
   }
   assert.match(css, /min-height: 44px/);
   assert.match(css, /\.sl-markdown-content table \{[^}]*overflow-x: auto/);
@@ -158,7 +158,7 @@ test('every page with a topbar uses sp-nav icon+text buttons (per page)', () => 
       const [label, href] = expected[i];
       assert.ok(block.includes('href={`${base}' + href + '`}'), rel + ' button ' + i + ' href ' + href);
       assert.match(block, /<svg class="sp-icon"/, rel + ' button ' + label + ' has its own icon');
-      assert.ok(block.includes('<span>' + label + '</span>'), rel + ' button ' + i + ' label ' + label);
+      assert.match(block, new RegExp('<span[^>]*>' + label + '</span>'), rel + ' button ' + i + ' label ' + label);
     });
   }
 });

@@ -4,7 +4,11 @@ description: How to contribute a skill.
 ---
 
 import { BRAND } from '../../lib/brand.mjs';
+import LangToggle from '../../components/LangToggle.astro';
 
+<LangToggle />
+
+<div data-lang-block="en">
 # Contributing
 
 {BRAND.name} is the skill encyclopedia for agents. Submissions are published after review.
@@ -57,3 +61,61 @@ Limits: 20 files, 50 MB per file, 100 MB total. CI audits the
 manifest against the files, and a reviewer checks attachments before
 publishing. Scripts, archives, and binaries carry a download warning
 on the skill page.
+
+</div>
+
+<div data-lang-block="zh" hidden>
+
+# 参与贡献
+
+{BRAND.name} 是面向智能体的技能百科。提交的内容经审核后发布。
+
+## 添加技能
+
+1. 在仓库根目录下创建一个以技能 slug 命名的目录
+   （小写，单词之间用连字符分隔，例如 `my-new-skill/`）。
+2. 在其中添加一个 `SKILL.md`，顶部包含 YAML frontmatter：
+
+```yaml
+---
+name: My New Skill
+description: One sentence saying what this skill does and when to use it.
+tags: [coding, testing]
+category: coding
+---
+```
+
+- `name` 和 `description` 为必填项。
+- `tags` 是简短关键词的列表（或用逗号分隔的字符串）。
+- `category` 为可选项；如果它指定了 `site/categories.yml` 中的某个分类，
+  则使用该分类，否则分类将根据 tags 和 slug 推导得出。
+
+3. 将技能正文写成清晰、自包含的指令，使智能体能够直接遵循，
+   并在有帮助之处提供示例。
+4. 提交一个 pull request。站点审核会在每个 PR 上运行，仅在
+   slug 重复或 frontmatter 无法解析时失败。
+
+## 改进技能
+
+就地编辑技能的 `SKILL.md` 并提交一个 pull request。每个技能
+页面都会链接到其在 GitHub 上的编辑 URL。
+
+## 分类
+
+分类在 `site/categories.yml` 中统一维护。如果一批新技能
+不符合任何现有分类，请在同一 pull request 中在那里提议新增条目（包含 tags
+和/或 slug 前缀）。
+
+## 附加文件
+
+技能可以附带参考文件（脚本、图片、视频、压缩包、
+二进制文件、效果/结果图片）。将它们放入 `<slug>/attachments/`，
+并附带一个 `attachments.json` 清单（每个文件包含 name、sha256 和一行
+描述）；[提交页面](/submit/) 会在你的浏览器中构建该
+清单。附件存储在本仓库中，
+绝不使用外部链接，也不会被复制到已发布的站点中。
+限制：20 个文件，每个文件 50 MB，总计 100 MB。CI 会根据
+文件审核清单，审核人员在发布前会检查附件。脚本、压缩包和
+二进制文件在技能页面上会带有下载警告。
+
+</div>

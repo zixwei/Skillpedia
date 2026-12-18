@@ -1,4 +1,5 @@
 ---
+import LangToggle from '../../components/LangToggle.astro';
 import { getCollection } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { normalizeSkill, categoryUrl, authorUrl } from '../../lib/skills';
@@ -109,30 +110,31 @@ const quotedSlug = JSON.stringify(norm.slug);
     skips the /skills/N/ listing pages the batch script copies along
     (they have no marker).
   */}
+  <p><LangToggle /></p>
   <div data-pagefind-body>
     <div data-pagefind-meta="title" style="display: none;">{norm.title}</div>
     <div data-pagefind-filter="category" data-pagefind-filter-value={category} style="display: none;">
       {category}
     </div>
     <div class={`sp-risk-banner risk-${risk.level}`} role="note" aria-label={`Risk: ${risk.label}`}>
-      <span class="sp-risk-label">{risk.label}</span>
-      <p>{risk.summary}</p>
-      {risk.note && <p>Reviewer note: {risk.note}</p>}
+      <span class="sp-risk-label" data-i18n={`risk.${risk.level}`}>{risk.label}</span>
+      <p data-i18n={`risk.summary.${risk.level}`}>{risk.summary}</p>
+      {risk.note && <p data-i18n="skill.reviewerNote" data-i18n-var-note={risk.note}>Reviewer note: {risk.note}</p>}
       {risk.reviewedBy && (
-        <p>Reviewed by {risk.reviewedBy}{risk.reviewedAt && ` on ${risk.reviewedAt}`}.</p>
+        <p><span data-i18n="skill.reviewedBy" data-i18n-var-by={risk.reviewedBy}>Reviewed by {risk.reviewedBy}</span>{risk.reviewedAt && <span data-i18n="skill.reviewedOn" data-i18n-var-date={risk.reviewedAt}> on {risk.reviewedAt}</span>}.</p>
       )}
       {risk.declaredRisk && (
-        <p>Author-declared risk: {risk.declaredRisk} (not a review).</p>
+        <p data-i18n="skill.declaredRisk" data-i18n-var-risk={risk.declaredRisk}>Author-declared risk: {risk.declaredRisk} (not a review).</p>
       )}
     </div>
     <div class="sp-cols">
       <div>
         <p>
-          <a class="sp-shelf-link" href={categoryUrl(category)}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span>Category: {category}{category === 'uncategorized' ? ' (not yet classified)' : ''}</span></a>
+          <a class="sp-shelf-link" href={categoryUrl(category)}><svg class="sp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg><span data-i18n="skill.category" data-i18n-var-category={category}>Category: {category}</span>{category === 'uncategorized' && <span data-i18n="skill.notClassified"> (not yet classified)</span>}</a>
           {
             norm.tags.length > 0 && (
               <span>
-                {' · '}Tags: {norm.tags.join(', ')}
+                {' · '}<span data-i18n="skill.tags" data-i18n-var-tags={norm.tags.join(', ')}>Tags: {norm.tags.join(', ')}</span>
               </span>
             )
           }
@@ -141,13 +143,11 @@ const quotedSlug = JSON.stringify(norm.slug);
           {norm.author && authorSlug ? (
             <>
               By <a href={authorUrl(authorSlug)}>★ {norm.author}</a>
-              {' '}· ★ <span data-author-total-for={authorSlug}>…</span> total
-              stars across {authorSkillCount.toLocaleString()}
-              {authorSkillCount === 1 ? ' skill' : ' skills'}
-              <span class="sp-note"> (recognition only — not a safety signal)</span>
+              {' '}· ★ <span data-author-total-for={authorSlug}>…</span> <span data-i18n="skill.bylineStars" data-i18n-var-count={authorSkillCount.toLocaleString()}>total stars across {authorSkillCount.toLocaleString()} skills</span>
+              <span class="sp-note" data-i18n="skill.recognitionOnly"> (recognition only — not a safety signal)</span>
             </>
           ) : (
-            <span class="sp-note">Author: not stated in SKILL.md frontmatter.</span>
+            <span class="sp-note" data-i18n="skill.authorUnknown">Author: not stated in SKILL.md frontmatter.</span>
           )}
         </p>
         <p>
@@ -157,17 +157,17 @@ const quotedSlug = JSON.stringify(norm.slug);
             target="_blank"
             rel="noopener"
             data-star-slug={entry.id}
-            title="Star this skill: react with a thumbs-up on GitHub"
+            title="Star this skill: react with a thumbs-up on GitHub" data-i18n-attr="title:skill.starTitle"
           >
-            &#9733; Star<span class="star-count" hidden></span>
+            <span data-i18n="skill.star">&#9733; Star</span><span class="star-count" hidden></span>
           </a>
-          <span class="sp-note"> Stars are a recognition signal only — not a safety signal. Search can optionally sort by stars; lists stay in title order.</span>
+          <span class="sp-note" data-i18n="skill.starNote"> Stars are a recognition signal only — not a safety signal. Search can optionally sort by stars; lists stay in title order.</span>
         </p>
         <div set:html={bodyHtml} />
         {attachments.length > 0 && (
           <section>
-            <h2>Attachments</h2>
-            <p role="note"><strong>Download warning:</strong> {DOWNLOAD_WARNING}</p>
+            <h2 data-i18n="skill.attachments">Attachments</h2>
+            <p role="note"><strong data-i18n="skill.downloadWarning">Download warning:</strong> <span data-i18n="attachments.warning">{DOWNLOAD_WARNING}</span></p>
             <ul>
               {attachments.map((a) => (
                 <li>
@@ -184,38 +184,35 @@ const quotedSlug = JSON.stringify(norm.slug);
         )}
       </div>
       <aside class="sp-rail">
-        <h2>Agent quick view</h2>
+        <h2 data-i18n="rail.title">Agent quick view</h2>
         <dl>
-          <dt>Slug</dt>
+          <dt data-i18n="skill.slug">Slug</dt>
           <dd><code>{norm.slug}</code></dd>
-          <dt>Risk</dt>
-          <dd>{risk.label}{risk.declaredRisk && ` · author-declared: ${risk.declaredRisk} (not a review)`}</dd>
+          <dt data-i18n="list.risk">Risk</dt>
+          <dd><span data-i18n={`risk.${risk.level}`}>{risk.label}</span>{risk.declaredRisk && <span data-i18n="risk.declaredSuffix" data-i18n-var-risk={risk.declaredRisk}> · author-declared: {risk.declaredRisk} (not a review)</span>}</dd>
           {norm.author && authorSlug && (
-            <><dt>Author</dt><dd><a href={authorUrl(authorSlug)}>★ {norm.author}</a> · ★ <span data-author-total-for={authorSlug}>…</span> total stars (recognition only, not safety)</dd></>
+            <><dt data-i18n="skill.author">Author</dt><dd><a href={authorUrl(authorSlug)}>★ {norm.author}</a> · ★ <span data-author-total-for={authorSlug}>…</span> <span data-i18n="skill.totalStarsNote">total stars (recognition only, not safety)</span></dd></>
           )}
-          <dt>Category</dt>
+          <dt data-i18n="skill.categoryLabel">Category</dt>
           <dd><a href={categoryUrl(category)}>{category}</a></dd>
-          {norm.tags.length > 0 && (<><dt>Tags</dt><dd>{norm.tags.join(', ')}</dd></>)}
-          <dt>Fetch the skill text</dt>
+          {norm.tags.length > 0 && (<><dt data-i18n="skill.tagsLabel">Tags</dt><dd>{norm.tags.join(', ')}</dd></>)}
+          <dt data-i18n="skill.fetchText">Fetch the skill text</dt>
           <dd><pre>curl https://raw.githubusercontent.com/{BRAND.repoSlug}/main/{encodedSlug}/SKILL.md</pre></dd>
-          <dt>MCP (local)</dt>
+          <dt data-i18n="rail.mcp">MCP (local)</dt>
           <dd><pre>npx -y {BRAND.mcpPackage}
 get_skill {quotedSlug}</pre></dd>
           <dt>{BRAND.hub} Hub</dt>
-          <dd><code>GET {BRAND.hubOrigin}/skills/{encodedSlug}</code> for connected agents</dd>
-          <dt>Source</dt>
-          <dd><a href={norm.editUrl}>SKILL.md on GitHub</a></dd>
+          <dd><code>GET {BRAND.hubOrigin}/skills/{encodedSlug}</code> <span data-i18n="skill.hubNote">for connected agents</span></dd>
+          <dt data-i18n="skill.source">Source</dt>
+          <dd><a href={norm.editUrl} data-i18n="skill.sourceLink">SKILL.md on GitHub</a></dd>
         </dl>
-        <p class="sp-note">
-          Hand it to an agent as-is: the skill text is self-contained.
-          Check the risk seal above before anything runs.
-        </p>
+<p class="sp-note" data-i18n="skill.railNote">Hand it to an agent as-is: the skill text is self-contained. Check the risk seal above before anything runs.</p>
       </aside>
     </div>
   </div>
   <hr />
   <p>
-    <a href={norm.editUrl}>Improve this skill on GitHub</a>
+    <a href={norm.editUrl} data-i18n="skill.improve">Improve this skill on GitHub</a>
   </p>
 </StarlightPage>
 
