@@ -1,6 +1,6 @@
 ---
 name: editing-taste
-description: Editing taste for videos led by a person talking, edited with denkocut: how to plan and stage the work, how tight to cut, which pauses to hold, when pictures and graphics arrive, captions, music, openings and endings, with default numbers. Use when editing a video where a person talks (to camera, over a screen or their own clips, in an interview or conversation, a documentary, a vlog or a short) and their editing preferences leave a choice open, or when reviewing a cut before showing it.
+description: "Editing taste for videos led by a person talking, edited with denkocut: how to plan and stage the work, how tight to cut, which pauses to hold, when pictures and graphics arrive, captions, music, openings and endings, with default numbers. Use when editing a video where a person talks (to camera, over a screen or their own clips, in an interview or conversation, a documentary, a vlog or a short) and their editing preferences leave a choice open, or when reviewing a cut before showing it."
 license: Apache-2.0
 ---
 

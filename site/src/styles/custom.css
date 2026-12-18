@@ -179,3 +179,82 @@
   .sp-sort select { flex: 1; min-width: 0; font-size: 16px; }
   .sp-star-count { margin-left: 4px; }
 }
+
+/* Warm ivory card tray (2026-12-17, warm-ivory-card-ui spec):
+   cream paper stays dominant (#f9f2e2 logo cream); navy #122a5e and
+   gold #7c4d0a from the logo are accents only (dots, rings, icons),
+   never large fills and never orange. One beige tray, idle cards flat
+   on it, hover/focus card warm white lifting with a soft warm shadow.
+   Motion is 300ms ease-out on background-color/box-shadow/transform
+   only, so neighbours never reflow. Icon + text options unchanged. */
+:root {
+  --sp-tray: #f1e8d2;
+  --sp-card-selected: #fffdf8;
+  --sp-navy: #122a5e;
+  --sp-gold: #7c4d0a;
+  --sp-card-shadow: 0 24px 48px rgba(60, 45, 25, 0.14);
+  --sp-lift: background-color 300ms ease-out, box-shadow 300ms ease-out, transform 300ms ease-out;
+}
+.sp-main h2::before {
+  content: ""; display: inline-block; width: 8px; height: 8px;
+  border-radius: 50%; background: var(--sp-gold);
+  margin-right: 10px; vertical-align: 0.18em;
+}
+.sp-hero h1 { font-weight: 800; letter-spacing: -0.01em; color: var(--sp-navy); }
+.sp-cats, .sp-rows {
+  background: var(--sp-tray); border-radius: 24px;
+  padding: 14px 18px; box-sizing: border-box;
+}
+.sp-cats li, .sp-rows li {
+  border-bottom: none; border-radius: 16px;
+  padding: 12px 14px; margin: 4px 0;
+  background-color: transparent; box-shadow: none;
+  transform: translateY(0); transition: var(--sp-lift);
+}
+.sp-rows li { padding-left: 14px; }
+.sp-cats li:hover, .sp-cats li:focus-within,
+.sp-rows li:hover, .sp-rows li:focus-within {
+  background-color: var(--sp-card-selected);
+  box-shadow: var(--sp-card-shadow);
+  transform: translateY(-2px);
+}
+.sp-nav-btn {
+  border-radius: 999px; border-color: var(--sp-navy);
+  transition: var(--sp-lift);
+}
+.sp-nav-btn:hover, .sp-nav-btn:focus-visible {
+  background: var(--sp-card-selected);
+  box-shadow: var(--sp-card-shadow);
+  transform: translateY(-2px);
+}
+.sp-nav-btn:focus-visible, .sp-search button:focus-visible,
+.sp-pager-btn:focus-visible {
+  outline: 3px solid var(--sp-gold); outline-offset: 2px;
+}
+.sp-search input { border-radius: 999px; border-color: var(--sp-navy); background: var(--sp-card-selected); }
+.sp-search button {
+  border-radius: 999px; border-color: var(--sp-navy);
+  background: var(--sp-navy); transition: var(--sp-lift);
+}
+.sp-search button:hover {
+  box-shadow: var(--sp-card-shadow); transform: translateY(-2px);
+}
+.sp-rail { border-radius: 24px; box-shadow: var(--sp-card-shadow); }
+.sp-pager-btn { border-radius: 999px; transition: var(--sp-lift); }
+.sp-pager-btn:hover {
+  background: var(--sp-card-selected);
+  box-shadow: var(--sp-card-shadow); transform: translateY(-2px);
+}
+@media (max-width: 640px) {
+  .sp-cats, .sp-rows { border-radius: 20px; padding: 10px 12px; }
+  .sp-cats li, .sp-rows li { padding: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-cats li, .sp-rows li, .sp-nav-btn,
+  .sp-search button, .sp-pager-btn { transition: none; }
+  .sp-cats li:hover, .sp-cats li:focus-within,
+  .sp-rows li:hover, .sp-rows li:focus-within,
+  .sp-nav-btn:hover, .sp-nav-btn:focus-visible,
+  .sp-search button:hover, .sp-search button:focus-visible,
+  .sp-pager-btn:hover, .sp-pager-btn:focus-visible { transform: none; }
+}

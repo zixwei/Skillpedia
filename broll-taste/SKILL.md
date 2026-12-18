@@ -1,6 +1,6 @@
 ---
 name: broll-taste
-description: B-roll and graphics taste for videos led by a person talking, edited with denkocut: which lines get a picture, what each picture shows (the person's own material first, then graphics built from their real numbers, names and words), the words on screen, the look, timing on the word, and a check against templated, generic graphics. Use before placing any picture or graphic, choosing a graphics style, or reviewing a cut's B-roll.
+description: "B-roll and graphics taste for videos led by a person talking, edited with denkocut: which lines get a picture, what each picture shows (the person's own material first, then graphics built from their real numbers, names and words), the words on screen, the look, timing on the word, and a check against templated, generic graphics. Use before placing any picture or graphic, choosing a graphics style, or reviewing a cut's B-roll."
 license: Apache-2.0
 ---
 

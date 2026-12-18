@@ -1,6 +1,6 @@
 ---
 name: free-home-line
-description: 家宽自由：0 预算真家宽出口打法——URnetwork 住宅出口四门筛选/四档纯净标准/绑定/巡逻自愈 + PaaS 中转入口层 + 机房兜底竞速，一份订阅三组分流。Use on: 家宽自由, 家宽出口, 住宅IP, URnetwork, 出口筛选, 免费节点, 中转入口, 节点巡逻, residential exit, free cloud nodes.
+description: "家宽自由：0 预算真家宽出口打法——URnetwork 住宅出口四门筛选/四档纯净标准/绑定/巡逻自愈 + PaaS 中转入口层 + 机房兜底竞速，一份订阅三组分流。Use on: 家宽自由, 家宽出口, 住宅IP, URnetwork, 出口筛选, 免费节点, 中转入口, 节点巡逻, residential exit, free cloud nodes."
 ---
 
 > 边界:仅限自有线路/自有账号的方法参考, 节点凭证/订阅链接不入库, 不得用于绕过网络管制。
