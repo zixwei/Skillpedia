@@ -292,11 +292,67 @@ function parseCssRules(css, context = [], baseOffset = 0) {
   }
   return rules;
 }
+// J1-R2: nested style rules expanded in the normalization layer:
+// & replaced by each parent selector, bare nested selector is an
+// implicit descendant, leading combinator attaches to the parent.
+// Declarations interleaved with nested rules stay on the parent.
+function expandNestedRule(rule) {
+  if (!rule.body.includes('{')) return [rule];
+  const decls = []; const nested = [];
+  let i = 0;
+  while (i < rule.body.length) {
+    let depth = 0; let quote = null; let j = i; let kind = null;
+    while (j < rule.body.length) {
+      const ch = rule.body[j];
+      if (quote) { if (ch === quote) quote = null; }
+      else if (ch === '"' || ch === "'") quote = ch;
+      else if (ch === '(' || ch === '[') depth++;
+      else if (ch === ')' || ch === ']') depth--;
+      else if (depth === 0 && ch === ';') { kind = ';'; break; }
+      else if (depth === 0 && ch === '{') { kind = '{'; break; }
+      j++;
+    }
+    if (kind === ';' || kind === null) {
+      const chunk = rule.body.slice(i, j).trim();
+      if (chunk) decls.push(chunk);
+      i = j + 1; continue;
+    }
+    const prelude = decodeCssEscapes(rule.body.slice(i, j).trim()).replace(/\s+/g, ' ');
+    let d = 1; let k = j + 1; quote = null;
+    while (k < rule.body.length && d > 0) {
+      const ch = rule.body[k];
+      if (quote) { if (ch === quote) quote = null; }
+      else if (ch === '"' || ch === "'") quote = ch;
+      else if (ch === '{') d++;
+      else if (ch === '}') d--;
+      k++;
+    }
+    const innerBody = rule.body.slice(j + 1, k - 1);
+    if (/^@(media|supports|layer|container)\b/i.test(prelude)) {
+      // Conditional group inside a style rule: children keep the
+      // parent selector, context gains the at-rule.
+      for (const child of parseCssRules(innerBody, [...rule.context, prelude], rule.offset)) {
+        nested.push(...expandNestedRule({ ...child, prelude: child.children ? child.prelude
+          : selectorsOf(rule).flatMap((par) => selectorsOf(child).map((sel) =>
+            sel.includes('&') ? sel.replaceAll('&', par) : `${par} ${sel}`)).join(', ') }));
+      }
+    } else {
+      const sels = selectorsOf(rule).flatMap((par) =>
+        splitTopLevel(prelude, ',').map((sel) => sel.includes('&')
+          ? sel.replaceAll('&', par)
+          : /^[>+~]/.test(sel) ? `${par} ${sel}` : `${par} ${sel}`));
+      nested.push(...expandNestedRule({ prelude: sels.join(', '), body: innerBody,
+        context: rule.context, offset: rule.offset, children: null }));
+    }
+    i = k;
+  }
+  return [{ ...rule, body: decls.join('; ') }, ...nested];
+}
 function flattenRules(rules) {
   const out = [];
   for (const r of rules) {
     if (r.children) out.push(...flattenRules(r.children));
-    else out.push(r);
+    else out.push(...expandNestedRule(r));
   }
   return out;
 }
@@ -539,7 +595,15 @@ function orangeViolations(css) {
       // them scans clean; url() loads unscanned external paint.
       // None of these functions appear in the shipped sheet, so
       // they are banned fail-closed everywhere, segment or not.
-      if (/gradient\s*\(|color-mix\s*\(|light-dark\s*\(|cross-fade\s*\(|image-set\s*\(/i.test(d.value)) {
+      // J1-R4: all-visible computed color is legal selection
+      // paint (token visibility via selectionLegalPaint); the
+      // blanket ban stays for non-selection rules and for
+      // cross-fade/image-set everywhere.
+      const selPaint = selectionLegalPaint(
+        d.prop.replace(/^-(webkit|moz|ms|o)-/, ''), normValue(d.value))
+        && selectorsOf(rule).every((sel) => finalPseudoElement(sel) === 'selection');
+      if (/cross-fade\s*\(|image-set\s*\(/i.test(d.value)
+        || (!selPaint && /gradient\s*\(|color-mix\s*\(|light-dark\s*\(/i.test(d.value))) {
         violations.push(`computed-color function banned in ${rule.prelude} { ${d.prop}: ${d.value} }`);
       }
       if (/url\s*\(/i.test(d.value)) {
@@ -2297,38 +2361,192 @@ const CSS_WIDE_VALUES = new Set(['inherit', 'initial', 'unset',
 // rgba(0,0,0,0.01) and rgba(0,0,0,0.5%) are therefore blocked
 // as selection erasure, rgba(0,0,0,0.02) is legal paint.
 const ALPHA_INVISIBLE_MAX = 0.01;
+// J1-R1: one alpha evaluator for every alpha entry point. Literal
+// number/percent and math functions (calc/min/max/clamp, nested)
+// evaluate to a fraction; math that cannot prove > 1% fails closed
+// as invisible. var() alpha stays legal (undefined var invalidates
+// at computed time, cannot erase; defined vars are pinned by the
+// custom-property guard) -- non-blocking定案, review 6406374506.
+function evalAlphaExpr(expr) {
+  const e = expr.trim().toLowerCase();
+  if (/var\(/.test(e)) return null; // legal, unjudged
+  let pos = 0;
+  const peek = () => e[pos];
+  function parseExpr() {
+    let v = parseTerm();
+    while (peek() === '+' || peek() === '-') {
+      const op = e[pos++]; skipWs();
+      const rhs = parseTerm();
+      v = (v === null || rhs === null) ? null : (op === '+' ? v + rhs : v - rhs);
+    }
+    return v;
+  }
+  function parseTerm() {
+    let v = parseFactor();
+    for (;;) {
+      skipWs();
+      if (peek() !== '*' && peek() !== '/') return v;
+      const op = e[pos++]; skipWs();
+      const rhs = parseFactor();
+      v = (v === null || rhs === null || (op === '/' && rhs === 0))
+        ? null : (op === '*' ? v * rhs : v / rhs);
+    }
+  }
+  function skipWs() { while (e[pos] === ' ') pos++; }
+  function parseFactor() {
+    skipWs();
+    if (peek() === '+' || peek() === '-') {
+      const sign = e[pos++] === '-' ? -1 : 1;
+      const v = parseFactor();
+      return v === null ? null : sign * v;
+    }
+    if (peek() === '(') {
+      pos++; const v = parseExpr(); skipWs();
+      if (peek() !== ')') return null;
+      pos++; return v;
+    }
+    const fn = /^(calc|min|max|clamp)\(/.exec(e.slice(pos));
+    if (fn) {
+      pos += fn[0].length;
+      const args = [];
+      for (;;) {
+        args.push(parseExpr()); skipWs();
+        if (peek() === ',') { pos++; continue; }
+        break;
+      }
+      if (peek() !== ')') return null;
+      pos++;
+      if (args.some((a) => a === null)) return null;
+      if (fn[1] === 'calc') return args.length === 1 ? args[0] : null;
+      if (fn[1] === 'min') return Math.min(...args);
+      if (fn[1] === 'max') return Math.max(...args);
+      return args.length === 3
+        ? Math.max(args[0], Math.min(args[1], args[2])) : null;
+    }
+    const num = /^(\d*\.?\d+(?:e[+-]?\d+)?)(%?)/.exec(e.slice(pos));
+    if (num) {
+      pos += num[0].length;
+      const n = parseFloat(num[1]);
+      return num[2] === '%' ? n / 100 : n;
+    }
+    return null;
+  }
+  const v = parseExpr();
+  skipWs();
+  return pos === e.length ? v : null;
+}
 function alphaInvisible(alpha) {
   if (alpha === undefined) return false;
-  const n = parseFloat(alpha);
-  return Number.isNaN(n) || (alpha.endsWith('%') ? n / 100 : n) <= ALPHA_INVISIBLE_MAX;
+  if (/var\(/.test(alpha)) return false;
+  const v = evalAlphaExpr(alpha);
+  return v === null || v <= ALPHA_INVISIBLE_MAX;
 }
+// Balanced function calls in a value: [{name, inner, start, end}].
+function fnCalls(value) {
+  const out = [];
+  const re = /([a-z][a-z0-9-]*)\(/g;
+  let m;
+  while ((m = re.exec(value))) {
+    let d = 1; let j = re.lastIndex;
+    while (j < value.length && d > 0) {
+      if (value[j] === '(') d++;
+      else if (value[j] === ')') d--;
+      j++;
+    }
+    if (d !== 0) break;
+    out.push({ name: m[1], inner: value.slice(re.lastIndex, j - 1),
+      start: m.index, end: j });
+    re.lastIndex = m.index + m[1].length + 1; // nested calls too
+  }
+  return out;
+}
+// Alpha token of a color function body: after top-level '/', or
+// legacy comma form's 4th component. Math alpha kept whole.
+function colorFnAlpha(inner) {
+  let depth = 0;
+  for (let i = 0; i < inner.length; i++) {
+    const ch = inner[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth--;
+    else if (ch === '/' && depth === 0) return inner.slice(i + 1).trim();
+  }
+  const parts = splitTopLevel(inner, ',');
+  return parts.length >= 4 ? parts[parts.length - 1].trim() : undefined;
+}
+// J1-R4: computed-color visibility judged token by token, same
+// path as hasInvisibleColor. gradient stops / light-dark branches
+// must all be visible; color-mix is invisible only when every
+// component is invisible or carries 0% (red 50% + transparent
+// paints at 50% alpha, legal; transparent 100% erases, blocked).
+function computedColorInvisible(name, inner) {
+  if (name === 'light-dark') {
+    const parts = splitTopLevel(inner, ',');
+    return parts.length !== 2 || parts.some((x) => isInvisibleColor(x.trim())
+      || hasInvisibleColor(x));
+  }
+  if (name === 'color-mix') {
+    const parts = splitTopLevel(inner, ',')
+      .filter((x) => !/^in\s/.test(x.trim()));
+    if (!parts.length) return true;
+    return parts.every((part) => {
+      const pct = /(\d*\.?\d+)%\s*$/.exec(part.trim());
+      if (pct && parseFloat(pct[1]) === 0) return true;
+      const color = pct ? part.trim().slice(0, pct.index).trim() : part.trim();
+      return isInvisibleColor(color) || hasInvisibleColor(color);
+    });
+  }
+  // gradient family: every stop token visible. Direction/shape
+  // keywords carry no color and pass; any invisible or unprovable
+  // color token (transparent stop, calc-alpha stop) blocks.
+  return hasInvisibleColor(inner);
+}
+const COMPUTED_COLOR_FNS = new Set(['color-mix', 'light-dark',
+  'linear-gradient', 'radial-gradient', 'conic-gradient',
+  'repeating-linear-gradient', 'repeating-radial-gradient',
+  'repeating-conic-gradient']);
 function isInvisibleColor(value) {
-  if (value === 'transparent') return true;
-  const hex = /^#([0-9a-f]{4}|[0-9a-f]{8})$/.exec(value);
+  const v = value.trim();
+  if (v === 'transparent') return true;
+  const hex = /^#([0-9a-f]{4}|[0-9a-f]{8})$/.exec(v);
   if (hex) {
     const a = hex[1].length === 4
       ? parseInt(hex[1][3] + hex[1][3], 16)
       : parseInt(hex[1].slice(6), 16);
     return a / 255 <= ALPHA_INVISIBLE_MAX;
   }
-  const fn = /^[a-z-]+\(([^)]*)\)$/.exec(value);
-  if (fn) {
-    const alpha = /(?:,|\/)\s*([+-]?[\d.]+(?:e[+-]?\d+)?%?)\s*$/.exec(fn[1])?.[1];
-    if (alphaInvisible(alpha)) return true;
+  const call = fnCalls(v).find((c) => c.start === 0 && c.end === v.length);
+  if (call) {
+    if (COMPUTED_COLOR_FNS.has(call.name)) {
+      return computedColorInvisible(call.name, call.inner);
+    }
+    if (/^(calc|min|max|clamp)$/.test(call.name)) return true;
+    return alphaInvisible(colorFnAlpha(call.inner));
   }
   return false;
 }
 // Any invisible color token inside a shorthand value (background,
-// text-shadow): transparent keyword, near-alpha function, or
-// near-alpha hex, wherever it sits in the value.
+// text-shadow): transparent keyword, near-alpha function (math
+// alpha included), or near-alpha hex, wherever it sits. Computed
+// colors judged by computedColorInvisible and removed before the
+// keyword scan so a legal color-mix transparent component is not
+// double-counted.
 function hasInvisibleColor(value) {
-  if (/(^|[^\w-])transparent([^\w-]|$)/.test(value)) return true;
-  for (const m of value.matchAll(/#[0-9a-f]{4}(?:[0-9a-f]{4})?\b/g)) {
+  let rest = value;
+  for (const c of fnCalls(value)) {
+    if (COMPUTED_COLOR_FNS.has(c.name)
+      && computedColorInvisible(c.name, c.inner)) return true;
+  }
+  for (const c of fnCalls(value).filter((x) => COMPUTED_COLOR_FNS.has(x.name))
+    .sort((a, b) => b.start - a.start)) {
+    rest = rest.slice(0, c.start) + ' ' + rest.slice(c.end);
+  }
+  if (/(^|[^\w-])transparent([^\w-]|$)/.test(rest)) return true;
+  for (const m of rest.matchAll(/#[0-9a-f]{4}(?:[0-9a-f]{4})?\b/g)) {
     if (isInvisibleColor(m[0])) return true;
   }
-  for (const m of value.matchAll(/[a-z-]+\(([^)]*)\)/g)) {
-    const alpha = /(?:,|\/)\s*([+-]?[\d.]+(?:e[+-]?\d+)?%?)\s*$/.exec(m[1])?.[1];
-    if (alphaInvisible(alpha)) return true;
+  for (const c of fnCalls(rest)) {
+    if (/^(calc|min|max|clamp|var)$/.test(c.name)) continue;
+    if (alphaInvisible(colorFnAlpha(c.inner))) return true;
   }
   return false;
 }
@@ -2337,9 +2555,10 @@ function selectionLegalPaint(prop, value) {
   // branch and raw (-webkit-) from the orange branch; both spell.
   if (['color', 'text-fill-color', '-webkit-text-fill-color',
     'text-decoration-color'].includes(prop)) {
-    return !isInvisibleColor(value);
+    return !isInvisibleColor(value) && !hasInvisibleColor(value);
   }
-  if (prop === 'background' || prop === 'background-color') {
+  if (prop === 'background' || prop === 'background-color'
+    || prop === 'background-image') {
     return value !== 'none' && !hasInvisibleColor(value);
   }
   // J1: text-shadow is selection paint too; legal when at least
@@ -2351,20 +2570,44 @@ function selectionLegalPaint(prop, value) {
       return v !== 'none' && v !== '' && !hasInvisibleColor(v);
     });
   }
+  // J1-R3: paint family in one table. Decoration shorthand and
+  // line/style/thickness carry no required color (currentColor);
+  // legal unless an invisible color token rides along. Stroke and
+  // fill paints legal with a visible color or no color token,
+  // blocked on transparent/near-alpha/none-erasure tokens.
+  if (['text-decoration', 'text-decoration-line',
+    'text-decoration-style', 'text-decoration-thickness'].includes(prop)) {
+    return !hasInvisibleColor(value);
+  }
+  if (['-webkit-text-stroke', 'text-stroke',
+    '-webkit-text-stroke-color', 'text-stroke-color',
+    'fill', 'stroke', 'fill-color', 'stroke-color'].includes(prop)) {
+    return !hasInvisibleColor(value);
+  }
   return false;
 }
 // Final pseudo-element of a selector (after :is expansion), or
 // null; a genuinely foreign ancestor chain restricts away first.
 function finalPseudoElement(sel) {
-  for (const expanded of expandSelectorAlternatives(sel)) {
-    const parts = splitCompounds(expanded);
-    if (!parts.length) continue;
+  // J1-R2: selection-final is recursive over :is/:where (and
+  // :matches/:any) alternatives -- EVERY expanded alternative
+  // must end in ::selection/::-moz-selection. A mixed list
+  // (:is(::selection, .probe)) also paints the non-selection
+  // alternative and is not selection-final, same判定 as the
+  // top-level selector list.
+  const expanded = expandSelectorAlternatives(sel);
+  if (!expanded.length) return null;
+  let result = null;
+  for (const alt of expanded) {
+    const parts = splitCompounds(alt);
+    if (!parts.length) return null;
     const parsed = parts.map((x) => parseCompound(x.compound));
     if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
     const final = parsed[parsed.length - 1];
-    if (final.pseudoElement) return final.pseudoElement;
+    if (final.pseudoElement !== 'selection') return final.pseudoElement;
+    result = 'selection';
   }
-  return null;
+  return result;
 }
 function selectorEquivalenceViolations(css) {
   const violations = [];
@@ -3154,5 +3397,83 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     assert.notDeepEqual(orangeViolations(appended(rule)), [],
       'J1 orange/mixed selection caught: ' + rule);
   }
-});
 
+  // 27. J1-R1..R4 (FAIL 6406374506, list 7833516661): math
+  //     alpha evaluated, :is/:where mixed lists judged whole,
+  //     nesting expanded, paint family complete, computed color
+  //     token-judged. Legal paint green under every guard,
+  //     escapes caught.
+  for (const rule of [
+    '::selection { color: rgba(0, 0, 0, calc(0.5)); }',
+    '::selection { color: rgba(0, 0, 0, calc(50%)); }',
+    '::selection { color: oklch(0 0 0 / calc(0.5)); }',
+    ':is(::selection, ::-moz-selection) { color: red; }',
+    ':where(::selection, ::-moz-selection) { color: red; }',
+    ':matches(::selection, ::-moz-selection) { color: red; }',
+    '.sp-cats { &::selection { color: red; } }',
+    '.sp-cats { ::selection { color: red; } }',
+    '::selection { text-decoration: underline; }',
+    '::selection { text-decoration: underline red; }',
+    '::selection { text-decoration: underline #122a5e; }',
+    '::selection { text-decoration-line: underline; }',
+    '::selection { text-decoration-style: wavy; }',
+    '::selection { text-decoration-thickness: 2px; }',
+    '::selection { -webkit-text-stroke-color: red; }',
+    '::selection { -webkit-text-stroke: 1px red; }',
+    '::selection { fill: red; }',
+    '::selection { stroke: red; }',
+    '::selection { fill-color: red; }',
+    '::selection { stroke-color: red; }',
+    '::selection { background: linear-gradient(red, blue); }',
+    '::selection { background: radial-gradient(red, blue); }',
+    '::selection { background: conic-gradient(red, blue); }',
+    '::selection { background-image: linear-gradient(red, blue); }',
+    '::selection { color: color-mix(in srgb, red, blue); }',
+    '::selection { color: color-mix(in srgb, red 50%, transparent); }',
+    '::selection { color: light-dark(red, blue); }',
+    '::selection { color: light-dark(#122a5e, #f1e8d2); }',
+  ]) {
+    for (const guard of [hoverViolations, orangeViolations,
+      motionViolations, reducedMotionViolations]) {
+      assert.deepEqual(guard(appended(rule)), [],
+        'J1-R legal selection paint stays green: ' + rule);
+    }
+  }
+  for (const rule of [
+    '::selection { color: rgba(0, 0, 0, calc(0.01)); }',
+    '::selection { color: rgba(0, 0, 0, calc(1%)); }',
+    '::selection { color: rgba(0, 0, 0, calc(1 / 100)); }',
+    '::selection { color: rgba(0, 0, 0, min(0.01, 1)); }',
+    '::selection { color: rgba(0, 0, 0, max(0.01, 0)); }',
+    '::selection { color: rgba(0, 0, 0, clamp(0, 0.01, 1)); }',
+    '::selection { color: oklch(0 0 0 / calc(0.01)); }',
+    '::selection { background: rgba(0, 0, 0, calc(0.01)); }',
+    '::selection { text-shadow: 0 0 1px rgba(0, 0, 0, calc(0.01)); }',
+    '::selection { color: rgba(0, 0, 0, calc(calc(0.01))); }',
+    '::selection { color: rgba(0, 0, 0, min(max(0.01, 0), 1)); }',
+    ':is(::selection, .probe) { color: red; }',
+    ':is(.probe, ::selection) { color: red; }',
+    ':where(::selection, .probe) { color: red; }',
+    ':is(.sp-cats::selection, .probe) { color: red; }',
+    ':is(::selection, .sp-cats) { color: red; }',
+    ':is(.sp-cats ::selection, .probe) { color: red; }',
+    '.sp-cats { &::selection { color: transparent; } }',
+    '::selection { text-decoration: underline transparent; }',
+    '::selection { -webkit-text-stroke: 1px transparent; }',
+    '::selection { fill: transparent; }',
+    '::selection { stroke: transparent; }',
+    '::selection { color: color-mix(in srgb, transparent 100%, red 0%); }',
+    '::selection { color: light-dark(transparent, transparent); }',
+    '::selection { background: light-dark(transparent, red); }',
+    '::selection { background: linear-gradient(red, rgba(0, 0, 0, calc(0.01))); }',
+    '::selection { background: linear-gradient(red, transparent); }',
+  ]) caught(rule);
+  // Non-selection computed-color ban unchanged (orange branch).
+  for (const rule of [
+    '.probe { background: linear-gradient(red, blue); }',
+    '.sp-cats { color: color-mix(in srgb, red, blue); }',
+  ]) {
+    assert.notDeepEqual(orangeViolations(appended(rule)), [],
+      'J1-R4 non-selection computed ban: ' + rule);
+  }
+});
