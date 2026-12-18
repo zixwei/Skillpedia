@@ -296,7 +296,55 @@ function parseCssRules(css, context = [], baseOffset = 0) {
 // & replaced by each parent selector, bare nested selector is an
 // implicit descendant, leading combinator attaches to the parent.
 // Declarations interleaved with nested rules stay on the parent.
+// J1-R9: the conditional-group family lives in one place.
+// @media/@supports/@layer/@container/@scope/@starting-style (and
+// any other non-descriptor at-rule) nested in a style rule
+// re-enter the same expansion with the parent selector: bare
+// declarations in the group belong to the parent (for @scope,
+// the scope root), nested style rules resolve against it, and
+// groups nest recursively. No declaration node inside a group
+// is silently dropped. Descriptor at-rules (@keyframes,
+// @font-face, ...) are not style groups and keep the old path.
+const CONDITIONAL_GROUP_RE = /^@(media|supports|layer|container|scope|starting-style)\b/i;
+const DESCRIPTOR_AT_RE = /^@(-[a-z]+-)?(keyframes|font-face|page|property|counter-style|font-feature-values|font-palette-values|view-transition|position-try|color-profile)\b/i;
+// Scope root selectors for an @scope prelude. No start selector:
+// the parent element when nested, :root at the top level. A
+// start selector is relative to the parent when nested
+// (.card { @scope (.content) } roots at .card .content); the
+// scope-end selector after `to` only limits descendants and
+// does not change where bare declarations land.
+function scopeRootSelectors(prelude, parents) {
+  const rest = prelude.replace(/^@scope\b/i, '').trim();
+  let start = null;
+  if (rest.startsWith('(')) {
+    let d = 0; let j = 0;
+    while (j < rest.length) {
+      if (rest[j] === '(') d++;
+      else if (rest[j] === ')') { d--; if (d === 0) break; }
+      j++;
+    }
+    start = rest.slice(1, j).trim();
+  }
+  if (!start) return parents?.length ? parents : [':root'];
+  const starts = splitTopLevel(start, ',');
+  if (!parents?.length) {
+    return starts.map((sel) => sel.replaceAll('&', ':root')
+      .replace(/:scope\b/g, ':root'));
+  }
+  return parents.flatMap((par) => starts.map((sel) => sel.includes('&')
+    ? sel.replaceAll('&', par)
+    : /:scope\b/.test(sel) ? sel.replace(/:scope\b/g, par)
+    : /^[>+~]/.test(sel) ? `${par} ${sel}` : `${par} ${sel}`));
+}
 function expandNestedRule(rule) {
+  // Top-level (or group-child) @scope: bare declarations belong
+  // to the scope-start selector, nested rules are its
+  // descendants -- same expansion as a style rule on the root.
+  if (/^@scope\b/i.test(rule.prelude)) {
+    rule = { ...rule,
+      prelude: scopeRootSelectors(rule.prelude, null).join(', '),
+      context: [...rule.context, rule.prelude] };
+  }
   if (!rule.body.includes('{')) return [rule];
   const decls = []; const nested = [];
   let i = 0;
@@ -328,7 +376,15 @@ function expandNestedRule(rule) {
       k++;
     }
     const innerBody = rule.body.slice(j + 1, k - 1);
-    if (/^@(media|supports|layer|container)\b/i.test(prelude)) {
+    if (/^@scope\b/i.test(prelude)) {
+      // J1-R9: nested @scope re-enters with the scope root as
+      // the parent selector (bare declarations apply to it).
+      nested.push(...expandNestedRule({
+        prelude: scopeRootSelectors(prelude, selectorsOf(rule)).join(', '),
+        body: innerBody, context: [...rule.context, prelude],
+        offset: rule.offset, children: null }));
+    } else if (CONDITIONAL_GROUP_RE.test(prelude)
+      || (prelude.startsWith('@') && !DESCRIPTOR_AT_RE.test(prelude))) {
       // J1-R5: conditional group inside a style rule re-enters the
       // same expansion with the parent selector: bare declarations
       // in the group belong to the parent (equivalent to & decls),
@@ -514,6 +570,382 @@ function urlPayloadColors(value, depth) {
   return found;
 }
 
+
+// J1-R10: relative color syntax modeled in the color-judging
+// pipeline, one path for absolute and relative forms.
+// fn(from <origin> <channels> [/ <alpha>]): channel keywords
+// (r/g/b, h/s/l, l/a/b, l/c/h, alpha) are not color words;
+// a missing alpha inherits the origin alpha, the alpha keyword
+// is the origin alpha, and none is a missing component (alpha
+// none = opaque, channel none = 0). The origin may itself be a
+// computed color or a var() fallback, judged recursively.
+const COLOR_FNS = new Set(['rgb', 'rgba', 'hsl', 'hsla', 'hwb',
+  'lab', 'lch', 'oklab', 'oklch', 'color']);
+const CHANNEL_KEYWORDS = {
+  rgb: ['r', 'g', 'b'], rgba: ['r', 'g', 'b'],
+  hsl: ['h', 's', 'l'], hsla: ['h', 's', 'l'],
+  hwb: ['h', 'w', 'b'], lab: ['l', 'a', 'b'], lch: ['l', 'c', 'h'],
+  oklab: ['l', 'a', 'b'], oklch: ['l', 'c', 'h'],
+  color: ['r', 'g', 'b'],
+};
+// First value token of a color origin: a balanced function call
+// or a bare keyword/hex token. Returns [token, rest].
+function firstColorToken(s) {
+  const t = s.trim();
+  const fn = /^[a-z][a-z0-9-]*\(/i.exec(t);
+  if (fn) {
+    let d = 0; let j = fn[0].length - 1;
+    while (j < t.length) {
+      if (t[j] === '(') d++;
+      else if (t[j] === ')') { d--; if (d === 0) { j++; break; } }
+      j++;
+    }
+    return [t.slice(0, j), t.slice(j).trim()];
+  }
+  const m = /^[^\s,]+/.exec(t);
+  return m ? [m[0], t.slice(m[0].length).trim()] : ['', t];
+}
+// Parse a relative color body, or null for the absolute form.
+function parseRelativeColor(inner) {
+  const m = /^from\s+/i.exec(inner.trim());
+  if (!m) return null;
+  const [origin, rest] = firstColorToken(inner.trim().slice(m[0].length));
+  if (!origin) return { origin: '', channels: rest, alpha: undefined };
+  let depth = 0;
+  for (let i = 0; i < rest.length; i++) {
+    const ch = rest[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth--;
+    else if (ch === '/' && depth === 0) {
+      return { origin, channels: rest.slice(0, i).trim(),
+        alpha: rest.slice(i + 1).trim() };
+    }
+  }
+  return { origin, channels: rest, alpha: undefined };
+}
+// Alpha of a relative form given the origin alpha: missing
+// alpha inherits it, none is opaque, the alpha keyword (also
+// inside math) is the origin alpha.
+function relativeAlpha(alpha, originAlpha) {
+  if (alpha === undefined) return originAlpha;
+  const a = alpha.trim().toLowerCase();
+  if (a === 'none') return 1;
+  if (/\balpha\b/.test(a)) {
+    if (typeof originAlpha !== 'number') return originAlpha;
+    return evalAlphaExpr(a.replace(/\balpha\b/g, String(originAlpha)));
+  }
+  return evalAlphaExpr(a);
+}
+// Canonical channel values [c1, c2, c3] for a color function:
+// rgb 0..255, hsl/hwb hue deg + percents 0..100, lab l 0..100,
+// lch/oklch hue deg, oklab/oklch l 0..1, color 0..1. Channel
+// keywords read the origin channels, none is 0, math/var()
+// channels evaluate (percent scales per channel). Null when a
+// channel cannot be proven.
+function channelPercentScale(fn, idx) {
+  if (fn.startsWith('rgb')) return 255;
+  if (fn.startsWith('hsl') || fn === 'hwb') return idx === 0 ? null : 100;
+  if (fn === 'lab') return idx === 0 ? 100 : 125;
+  if (fn === 'lch') return [100, 150, null][idx];
+  if (fn === 'oklab') return idx === 0 ? 1 : 0.4;
+  if (fn === 'oklch') return [1, 0.4, null][idx];
+  return 1; // color()
+}
+function evalChannel(fn, idx, tok, originChannels) {
+  const t = tok.trim().toLowerCase();
+  if (t === 'none') return 0;
+  const kw = CHANNEL_KEYWORDS[fn]?.[idx];
+  if (t === kw || (fn === 'color' && t === ['x', 'y', 'z'][idx])) {
+    return originChannels ? originChannels[idx] : null;
+  }
+  if (/^[a-z][a-z0-9-]*\(/.test(t)) {
+    let expr = t;
+    // Channel keywords inside math read the origin channels.
+    for (const [i, k] of (CHANNEL_KEYWORDS[fn] ?? []).entries()) {
+      if (new RegExp('\\b' + k + '\\b').test(expr)) {
+        if (!originChannels || originChannels[i] === null) return null;
+        expr = expr.replace(new RegExp('\\b' + k + '\\b', 'g'),
+          String(originChannels[i]));
+      }
+    }
+    const v = evalAlphaExpr(expr);
+    if (typeof v !== 'number') return null;
+    return expr.includes('%')
+      ? v * (channelPercentScale(fn, idx) ?? 100) : v;
+  }
+  if (t.endsWith('%')) {
+    const scale = channelPercentScale(fn, idx);
+    return scale === null ? null
+      : (fn.startsWith('hsl') || fn === 'hwb' || (fn === 'lab' && idx === 0)
+        || (fn === 'lch' && idx === 0))
+        ? parseFloat(t) : parseFloat(t) / 100 * scale;
+  }
+  const angle = parseAngle(t);
+  return angle;
+}
+function colorChannels(fn, inner) {
+  const rel = parseRelativeColor(inner);
+  let tokens;
+  let originChannels = null;
+  if (rel) {
+    tokens = valueTokens(rel.channels.replace(/,/g, ' '));
+    if (fn === 'color') tokens = tokens.slice(1); // colorspace
+    if (tokens.some((t, i) => t.toLowerCase() === CHANNEL_KEYWORDS[fn]?.[i]
+      || new RegExp('\\b' + (CHANNEL_KEYWORDS[fn]?.[i] ?? '$^') + '\\b')
+        .test(t.toLowerCase()))) {
+      originChannels = originChannelsFor(fn, rel.origin);
+    }
+  } else {
+    const body = inner.split('/')[0];
+    tokens = body.includes(',')
+      ? splitTopLevel(body, ',').slice(0, 3)
+      : valueTokens(body).slice(0, fn === 'color' ? 4 : 3);
+    if (fn === 'color') tokens = tokens.slice(1); // colorspace
+  }
+  if (tokens.length !== 3) return null;
+  const values = tokens.map((t, i) => evalChannel(fn, i, t, originChannels));
+  return values.some((v) => v === null || Number.isNaN(v)) ? null : values;
+}
+// Orange判定 from canonical channels, same bands as the
+// absolute-form scan has always used.
+function channelsOrange(fn, v) {
+  if (fn.startsWith('rgb')) return isOrangeRgb(v[0], v[1], v[2]);
+  if (fn.startsWith('hsl')) {
+    return isOrangeRgb(...hslToRgb(v[0], v[1] / 100, v[2] / 100));
+  }
+  if (fn === 'hwb') {
+    const h = ((v[0] % 360) + 360) % 360;
+    return h >= 12 && h <= 48 && v[1] < 65 && v[2] < 80;
+  }
+  if (fn === 'oklch' || fn === 'lch') {
+    const h = ((v[2] % 360) + 360) % 360;
+    return h >= 35 && h <= 80 && v[1] >= (fn === 'oklch' ? 0.05 : 12);
+  }
+  if (fn === 'lab' || fn === 'oklab') {
+    const hue = (Math.atan2(v[2], v[1]) * 180 / Math.PI + 360) % 360;
+    return hue >= 35 && hue <= 80
+      && Math.hypot(v[1], v[2]) >= (fn === 'oklab' ? 0.05 : 12);
+  }
+  return isOrangeRgb(v[0] * 255, v[1] * 255, v[2] * 255); // color()
+}
+const COMMON_NAMED_RGB = {
+  blue: [0, 0, 255], green: [0, 128, 0], lime: [0, 255, 0],
+  cyan: [0, 255, 255], aqua: [0, 255, 255],
+  magenta: [255, 0, 255], fuchsia: [255, 0, 255],
+  white: [255, 255, 255], black: [0, 0, 0], gray: [128, 128, 128],
+  grey: [128, 128, 128], navy: [0, 0, 128], teal: [0, 128, 128],
+  purple: [128, 0, 128], olive: [128, 128, 0],
+  silver: [192, 192, 192], transparent: [0, 0, 0],
+};
+// var() fallback text, or null. The orange scan strips var
+// names (var(--c, orange) -> var(, orange)), so the fallback
+// is whatever follows the first top-level comma, empty name
+// included -- splitTopLevel would drop that empty first part.
+function varFallback(inner) {
+  let depth = 0;
+  for (let i = 0; i < inner.length; i++) {
+    const ch = inner[i];
+    if (ch === '(') depth++;
+    else if (ch === ')') depth--;
+    else if (ch === ',' && depth === 0) return inner.slice(i + 1);
+  }
+  return null;
+}
+// sRGB triple of an origin color, or null when unprovable
+// (currentColor, light-dark, gradient, undefined var()).
+function originRgb(origin) {
+  const v = origin.trim().toLowerCase();
+  if (WARM_NAMED[v]) return WARM_NAMED[v];
+  if (COMMON_NAMED_RGB[v]) return COMMON_NAMED_RGB[v];
+  const hex = /^#([0-9a-f]{3,8})$/.exec(v);
+  if (hex) {
+    let h = hex[1];
+    if (h.length === 3 || h.length === 4) h = [...h].map((c) => c + c).join('');
+    if (h.length !== 6 && h.length !== 8) return null;
+    return [0, 2, 4].map((k) => parseInt(h.slice(k, k + 2), 16));
+  }
+  const call = fnCalls(v).find((c) => c.start === 0 && c.end === v.length);
+  if (!call) return null;
+  if (call.name === 'var') {
+    const fb = varFallback(call.inner);
+    return fb === null ? null : originRgb(fb);
+  }
+  if (call.name === 'color-mix' || call.name === 'cross-fade') {
+    let parts = splitTopLevel(call.inner, ',')
+      .filter((x) => !/^in\s/.test(x.trim()));
+    if (parts.length < 2) return null;
+    const comps = parts.map((part) => {
+      const { color, pct } = parseMixComponent(part);
+      return { rgb: originRgb(color), pct };
+    });
+    if (comps.some((c) => !c.rgb || c.pct === null
+      || c.pct === VAR_UNDEFINED_LEGAL)) return null;
+    const specified = comps.filter((c) => c.pct !== undefined);
+    const omitted = comps.length - specified.length;
+    const specSum = specified.reduce((sum, c) => sum + c.pct, 0);
+    const pcts = comps.map((c) => (c.pct !== undefined ? c.pct
+      : specified.length ? (1 - specSum) / omitted : 1 / comps.length));
+    const total = pcts.reduce((sum, x) => sum + x, 0);
+    if (total === 0) return [0, 0, 0];
+    return [0, 1, 2].map((k) => comps.reduce(
+      (sum, c, i) => sum + c.rgb[k] * pcts[i], 0) / Math.max(total, 1)
+      * (total <= 1 ? 1 : 1));
+  }
+  if (COLOR_FNS.has(call.name)) {
+    const rel = parseRelativeColor(call.inner);
+    const tokens = rel
+      ? valueTokens(rel.channels.replace(/,/g, ' '))
+        .slice(call.name === 'color' ? 1 : 0)
+      : null;
+    if (rel && tokens.length === 3 && tokens.every((t, i) =>
+      t.toLowerCase() === CHANNEL_KEYWORDS[call.name]?.[i])) {
+      return originRgb(rel.origin); // identity channels = origin
+    }
+    const ch = colorChannels(call.name, call.inner);
+    if (!ch) return null;
+    if (call.name.startsWith('rgb')) return ch;
+    if (call.name.startsWith('hsl')) {
+      return hslToRgb(ch[0], ch[1] / 100, ch[2] / 100);
+    }
+    if (call.name === 'color') return ch.map((x) => x * 255);
+    if (call.name === 'hwb') {
+      const w = ch[1] / 100; const b = ch[2] / 100;
+      if (w + b >= 1) { const g = w / (w + b) * 255; return [g, g, g]; }
+      return hslToRgb(ch[0], 1, 0.5)
+        .map((x) => (x / 255 * (1 - w - b) + w) * 255);
+    }
+    return null; // lab-family origin: orange判定 uses hue bands
+  }
+  return null;
+}
+// Origin channels in the target function's canonical units.
+function originChannelsFor(fn, origin) {
+  const rgb = originRgb(origin);
+  if (!rgb) {
+    // Lab-family origin into a lab-family target: identity
+    // channels are judged by originOrange, mixed channels
+    // fail closed through the null here.
+    const call = fnCalls(origin.trim().toLowerCase())
+      .find((c) => c.start === 0);
+    if (call && COLOR_FNS.has(call.name)
+      && ['lab', 'lch', 'oklab', 'oklch'].includes(call.name)
+      && ['lab', 'lch', 'oklab', 'oklch'].includes(fn)) {
+      const ch = colorChannels(call.name, call.inner);
+      if (!ch) return null;
+      const lab = call.name === 'lab' ? ch
+        : call.name === 'lch'
+          ? [ch[0], ch[1] * Math.cos(ch[2] * Math.PI / 180),
+            ch[1] * Math.sin(ch[2] * Math.PI / 180)]
+          : null;
+      const oklab = call.name === 'oklab' ? ch
+        : call.name === 'oklch'
+          ? [ch[0], ch[1] * Math.cos(ch[2] * Math.PI / 180),
+            ch[1] * Math.sin(ch[2] * Math.PI / 180)]
+          : null;
+      if (fn === 'lab' && lab) return lab;
+      if (fn === 'lch' && lab) {
+        return [lab[0], Math.hypot(lab[1], lab[2]),
+          (Math.atan2(lab[2], lab[1]) * 180 / Math.PI + 360) % 360];
+      }
+      if (fn === 'oklab' && oklab) return oklab;
+      if (fn === 'oklch' && oklab) {
+        return [oklab[0], Math.hypot(oklab[1], oklab[2]),
+          (Math.atan2(oklab[2], oklab[1]) * 180 / Math.PI + 360) % 360];
+      }
+    }
+    return null;
+  }
+  const [r, g, b] = rgb;
+  if (fn.startsWith('rgb')) return rgb;
+  if (fn === 'color') return rgb.map((x) => x / 255);
+  const { hue, sat, val } = rgbToHueSat(r, g, b);
+  if (fn.startsWith('hsl')) {
+    const l = (Math.max(r, g, b) + Math.min(r, g, b)) / 2 / 255;
+    const s = l === 0 || l === 1 ? 0
+      : (Math.max(r, g, b) - Math.min(r, g, b)) / 255
+        / (1 - Math.abs(2 * l - 1));
+    return [hue, s * 100, l * 100];
+  }
+  if (fn === 'hwb') {
+    return [hue, Math.min(r, g, b) / 255 * 100,
+      (1 - Math.max(r, g, b) / 255) * 100];
+  }
+  // sRGB -> Oklab (Bjorn Ottosson matrices), Lab approximated
+  // from Oklab scaling for hue-band判定 only.
+  const lin = rgb.map((x) => {
+    const c = x / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  const lms = [
+    0.4122214708 * lin[0] + 0.5363325363 * lin[1] + 0.0514459929 * lin[2],
+    0.2119034982 * lin[0] + 0.6806995451 * lin[1] + 0.1073969566 * lin[2],
+    0.0883024619 * lin[0] + 0.2817188376 * lin[1] + 0.6299787005 * lin[2],
+  ].map((x) => Math.cbrt(x));
+  const oklab = [
+    0.2104542553 * lms[0] + 0.7936177850 * lms[1] - 0.0040720468 * lms[2],
+    1.9779984951 * lms[0] - 2.4285922050 * lms[1] + 0.4505937099 * lms[2],
+    0.0259040371 * lms[0] + 0.7827717662 * lms[1] - 0.8086757660 * lms[2],
+  ];
+  if (fn === 'oklab') return oklab;
+  if (fn === 'oklch') {
+    return [oklab[0], Math.hypot(oklab[1], oklab[2]),
+      (Math.atan2(oklab[2], oklab[1]) * 180 / Math.PI + 360) % 360];
+  }
+  const lab = [oklab[0] * 100, oklab[1] * 125, oklab[2] * 125];
+  if (fn === 'lab') return lab;
+  return [lab[0], Math.hypot(lab[1], lab[2]),
+    (Math.atan2(lab[2], lab[1]) * 180 / Math.PI + 360) % 360]; // lch
+}
+// Is an origin color itself orange? Computed origins recurse
+// (color-mix red+yellow is orange although neither token is);
+// an undefined var() origin invalidates the declaration and
+// cannot paint orange; an unprovable origin fails closed.
+function originOrange(origin) {
+  const v = origin.trim().toLowerCase();
+  if (v === 'transparent' || v === 'currentcolor' || v === 'none') {
+    return false;
+  }
+  const call = fnCalls(v).find((c) => c.start === 0 && c.end === v.length);
+  if (call?.name === 'var') {
+    const fb = varFallback(call.inner);
+    return fb === null ? false : originOrange(fb);
+  }
+  if (call && (call.name === 'color-mix' || call.name === 'cross-fade')) {
+    const rgb = originRgb(v);
+    if (rgb) return isOrangeRgb(...rgb);
+    return splitTopLevel(call.inner, ',')
+      .filter((x) => !/^in\s/.test(x.trim()))
+      .some((part) => originOrange(parseMixComponent(part).color));
+  }
+  if (call?.name === 'light-dark') {
+    return splitTopLevel(call.inner, ',').some(originOrange);
+  }
+  if (call && COLOR_FNS.has(call.name)) {
+    return colorFnOrange(call.name, call.inner);
+  }
+  if (/^[a-z-]+$/.test(v)) {
+    if (WARM_NAMED[v]) return isOrangeRgb(...WARM_NAMED[v]);
+    return !OTHER_NAMED.includes(v) && !COMMON_NAMED_RGB[v];
+  }
+  return colorsInValue(v).some((c) => c.orange);
+}
+function colorFnOrange(fn, inner) {
+  const rel = parseRelativeColor(inner);
+  if (rel) {
+    const tokens = valueTokens(rel.channels.replace(/,/g, ' '))
+      .slice(fn === 'color' ? 1 : 0);
+    const identity = tokens.length === 3 && tokens.every((t, i) => {
+      const kw = CHANNEL_KEYWORDS[fn]?.[i];
+      const low = t.toLowerCase();
+      return low === kw || low === `calc(${kw})`
+        || (fn === 'color' && low === ['x', 'y', 'z'][i]);
+    });
+    if (identity) return originOrange(rel.origin);
+  }
+  const ch = colorChannels(fn, inner);
+  return ch === null ? true : channelsOrange(fn, ch);
+}
+
 // Every color literal in a declaration value, as {raw, orange}.
 // var() names are dropped but fallbacks stay (var(--x, orange) counts);
 // url() payloads are decoded and scanned, never stripped unscanned.
@@ -526,53 +958,32 @@ function colorsInValue(value, depth = 0) {
       .replace(/"[^"]*"|'[^']*'/g, ' ')
       .replace(/var\(\s*--[a-z0-9-]+/g, 'var(');
   const found = [...urlPayloadColors(value, depth)];
-  for (const m of v.matchAll(/#[0-9a-f]{3,8}\b/g)) {
+  // J1-R10: outermost color functions are judged whole (relative
+  // forms included) and removed before the hex/keyword scan, so
+  // origin tokens and channel keywords are never double-counted
+  // and a channel override can move the result off the origin.
+  const colorCalls = fnCalls(v).filter((c) => COLOR_FNS.has(c.name));
+  const outermost = colorCalls.filter((c) => !colorCalls.some(
+    (o) => o !== c && c.start >= o.start && c.end <= o.end));
+  for (const c of outermost) {
+    found.push({ raw: v.slice(c.start, c.end).replace(/\s+/g, ''),
+      orange: colorFnOrange(c.name, c.inner) });
+  }
+  let rest = v;
+  for (const c of [...outermost].sort((a, b) => b.start - a.start)) {
+    rest = rest.slice(0, c.start) + ' ' + rest.slice(c.end);
+  }
+  for (const m of rest.matchAll(/#[0-9a-f]{3,8}\b/g)) {
     let h = m[0].slice(1);
     if (h.length === 3 || h.length === 4) h = [...h].map((c) => c + c).join('');
     if (h.length !== 6 && h.length !== 8) { found.push({ raw: m[0], orange: true }); continue; }
     const [r, g, b] = [0, 2, 4].map((k) => parseInt(h.slice(k, k + 2), 16));
     found.push({ raw: m[0], orange: isOrangeRgb(r, g, b) });
   }
-  for (const m of v.matchAll(/\b(rgba?|hsla?|hwb|lab|lch|oklab|oklch|color)\(([^)]*)\)/g)) {
-    const fn = m[1]; const raw = m[0].replace(/\s+/g, '');
-    const args = m[2].split('/')[0].split(/[\s,]+/).filter(Boolean);
-    let orange = true; // unparseable color function fails closed
-    try {
-      if (fn.startsWith('rgb')) {
-        const [r, g, b] = args.slice(0, 3).map(parseChannel);
-        orange = [r, g, b].some(Number.isNaN) ? true : isOrangeRgb(r, g, b);
-      } else if (fn.startsWith('hsl')) {
-        const h = parseAngle(args[0]);
-        const [r, g, b] = hslToRgb(h, parseFloat(args[1]) / 100, parseFloat(args[2]) / 100);
-        orange = h === null ? true : isOrangeRgb(r, g, b);
-      } else if (fn === 'hwb') {
-        const h = parseAngle(args[0]);
-        const w = parseFloat(args[1]); const blk = parseFloat(args[2]);
-        orange = h === null ? true : (h >= 12 && h <= 48 && w < 65 && blk < 80);
-      } else if (fn === 'oklch' || fn === 'lch') {
-        // Perceptual hue: orange sits ~40-80deg here, not at sRGB 30deg.
-        const h = parseAngle(args[2]);
-        const chroma = parseFloat(args[1]);
-        const minChroma = fn === 'oklch' ? 0.05 : 12;
-        orange = h === null || Number.isNaN(chroma) ? true
-          : (((h % 360) + 360) % 360 >= 35 && ((h % 360) + 360) % 360 <= 80 && chroma >= minChroma);
-      } else if (fn === 'lab' || fn === 'oklab') {
-        const a = parseFloat(args[1]); const b = parseFloat(args[2]);
-        const hue = (Math.atan2(b, a) * 180 / Math.PI + 360) % 360;
-        const chroma = Math.hypot(a, b);
-        const minChroma = fn === 'oklab' ? 0.05 : 12;
-        orange = [a, b].some(Number.isNaN) ? true : (hue >= 35 && hue <= 80 && chroma >= minChroma);
-      } else if (fn === 'color') {
-        const [r, g, b] = args.slice(1, 4).map((t) => parseFloat(t) * 255);
-        orange = [r, g, b].some(Number.isNaN) ? true : isOrangeRgb(r, g, b);
-      }
-    } catch { orange = true; }
-    found.push({ raw, orange });
-  }
   // Function names and custom-property names are not color
   // keywords (tan(45deg) is math, var(--tan) is a name); fallback
   // colors stay in the scan (var(--x, tan) counts).
-  const tokenText = v.replace(/[a-z][a-z0-9-]*(?=\()/g, ' ')
+  const tokenText = rest.replace(/[a-z][a-z0-9-]*(?=\()/g, ' ')
     .replace(/--[a-z0-9-]+/g, ' ');
   for (const tok of tokenText.split(/[^a-z-]+/).filter(Boolean)) {
     if (tok === 'transparent') found.push({ raw: tok, orange: false });
@@ -2524,6 +2935,7 @@ function evalAlphaExpr(expr) {
 }
 function alphaInvisible(alpha) {
   if (alpha === undefined) return false;
+  if (alpha.trim().toLowerCase() === 'none') return false;
   const v = evalAlphaExpr(alpha);
   return v === null || alphaAtMostInvisible(v);
 }
@@ -2620,6 +3032,15 @@ function colorAlpha(color) {
         : computedAlpha(call.name, call.inner);
     }
     if (MATH_FNS.has(call.name)) return null;
+    if (COLOR_FNS.has(call.name)) {
+      // J1-R10: relative alpha inherits / reads the origin
+      // alpha; none is a missing (opaque) alpha component.
+      const rel = parseRelativeColor(call.inner);
+      if (rel) return relativeAlpha(rel.alpha, colorAlpha(rel.origin));
+      const alpha = colorFnAlpha(call.inner);
+      return alpha === undefined || alpha.trim().toLowerCase() === 'none'
+        ? 1 : evalAlphaExpr(alpha);
+    }
     const alpha = colorFnAlpha(call.inner);
     return alpha === undefined ? 1 : evalAlphaExpr(alpha);
   }
@@ -2703,11 +3124,22 @@ function isInvisibleColor(value) {
 // nested components -- and removed before the keyword scan so a
 // legal color-mix transparent component is not double-counted.
 function hasInvisibleColor(value) {
-  const computed = fnCalls(value)
-    .filter((c) => COMPUTED_COLOR_FNS.has(c.name));
-  const outermost = computed.filter((c) => !computed.some((o) => o !== c
+  // J1-R10: outermost computed-color and color-function calls
+  // are judged whole (relative origin alpha included) and
+  // removed before the keyword scan, so an origin token whose
+  // alpha is overridden (rgb(from transparent r g b / 1)) is
+  // not double-counted as invisible.
+  const calls = fnCalls(value)
+    .filter((c) => COMPUTED_COLOR_FNS.has(c.name) || COLOR_FNS.has(c.name));
+  const outermost = calls.filter((c) => !calls.some((o) => o !== c
     && c.start >= o.start && c.end <= o.end));
-  if (outermost.some((c) => computedColorInvisible(c.name, c.inner))) {
+  if (outermost.some((c) => {
+    if (COMPUTED_COLOR_FNS.has(c.name)) {
+      return computedColorInvisible(c.name, c.inner);
+    }
+    const alpha = colorAlpha(value.slice(c.start, c.end));
+    return alpha === null || alphaAtMostInvisible(alpha);
+  })) {
     return true;
   }
   let rest = value;
@@ -2745,7 +3177,9 @@ function selectionLegalPaint(prop, value) {
       return v !== 'none' && v !== '' && !hasInvisibleColor(v);
     });
   }
-  // J1-R3/R8: paint family judged structurally in one table.
+  // J1-R3/R8/R11: paint family judged structurally in one
+  // table, shorthands (text-emphasis, text-decoration-skip)
+  // with their longhands under the same token判定.
   // Color-carrying paint (decoration shorthand, stroke/fill
   // paints) is legal with a visible color or no color token
   // (currentColor), blocked on transparent/near-alpha tokens.
@@ -2764,7 +3198,11 @@ function selectionLegalPaint(prop, value) {
     'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit',
     'fill-rule', 'clip-rule', 'paint-order',
     'text-underline-offset', 'text-underline-position',
-    'text-decoration-skip-ink', 'text-emphasis-style',
+    'text-decoration-skip-ink', 'text-decoration-skip',
+    'text-emphasis', 'text-emphasis-style',
+    'background-clip', 'background-origin', 'background-repeat',
+    'background-size', 'background-position',
+    'background-attachment', 'background-blend-mode',
     'text-emphasis-position', 'fill-opacity', 'stroke-opacity',
     'flood-opacity', 'stop-opacity', 'shape-rendering',
     'color-interpolation', 'color-interpolation-filters',
@@ -2774,7 +3212,12 @@ function selectionLegalPaint(prop, value) {
   return false;
 }
 // Final pseudo-element of a selector (after :is expansion), or
-// null; a genuinely foreign ancestor chain restricts away first.
+// null. Ancestor compounds do not change what the final
+// pseudo-element paints: .probe ::selection (incl. the
+// @scope (.probe) expansion) is selection paint exactly like
+// .probe::selection, so a foreign ancestor must not strip the
+// selection modeling and false-block visible paint in the
+// segment branch (J1-R9 sibling).
 function finalPseudoElement(sel) {
   // J1-R2: selection-final is recursive over :is/:where (and
   // :matches/:any) alternatives -- EVERY expanded alternative
@@ -2788,9 +3231,7 @@ function finalPseudoElement(sel) {
   for (const alt of expanded) {
     const parts = splitCompounds(alt);
     if (!parts.length) return null;
-    const parsed = parts.map((x) => parseCompound(x.compound));
-    if (parsed.slice(0, -1).some(compoundRestrictsAway)) continue;
-    const final = parsed[parsed.length - 1];
+    const final = parseCompound(parts[parts.length - 1].compound);
     if (final.pseudoElement !== 'selection') return final.pseudoElement;
     result = 'selection';
   }
@@ -3779,4 +4220,119 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
     '::selection { color: rgba(0, 0, 0, rem(1, 1)); }',
     '::selection { color: rgba(0, 0, 0, atan2(0, 1)); }',
   ]) caught(rule);
+  // 29. J1-R9..R11 (FAIL 6407203111, list 7834973306): @scope
+  //     joins the conditional-group re-entry family (nested
+  //     bare declarations land on the scope root, top-level
+  //     bare declarations on the scope-start selector),
+  //     relative color syntax is modeled in the color-judging
+  //     pipeline (origin alpha inheritance, alpha keyword,
+  //     none components), paint shorthands join their longhands
+  //     in the selectionLegalPaint table. Legal paint green
+  //     under every guard, escapes caught.
+  for (const rule of [
+    '::selection { @scope { color: red; } }',
+    '::selection { @scope { background: red; } }',
+    '.sp-cats { @scope { &::selection { color: red; } } }',
+    '.sp-cats { @scope { ::selection { color: red; } } }',
+    '::selection { @media (min-width: 1px) { @scope { color: red; } } }',
+    '::selection { @scope { @media (min-width: 1px) { color: red; } } }',
+    '@scope (::selection) { color: red; }',
+    '@scope (.probe) { ::selection { color: red; } }',
+    '@scope { ::selection { color: red; } }',
+    '.probe { @scope { opacity: 0; } }',
+    '.probe { @scope (.child) { opacity: 0; } }',
+    '@scope (.probe) { opacity: 0; }',
+    '::selection { color: rgb(from red r g b); }',
+    '::selection { color: hsl(from red h s l); }',
+    '::selection { color: hwb(from red h w b); }',
+    '::selection { color: lab(from red l a b); }',
+    '::selection { color: lch(from red l c h); }',
+    '::selection { color: oklab(from red l a b); }',
+    '::selection { color: oklch(from red l c h); }',
+    '::selection { color: color(from red display-p3 r g b); }',
+    '::selection { color: color(from red srgb r g b); }',
+    '::selection { color: rgb(from red r g b / 0.5); }',
+    '::selection { color: rgb(from red r g b / calc(0.5)); }',
+    '::selection { color: rgb(from red r g b / alpha); }',
+    '::selection { color: rgb(from red r g b / calc(alpha * 0.5)); }',
+    '::selection { color: rgb(from #122a5e r g b); }',
+    '::selection { color: rgb(from blue r g b); }',
+    '::selection { color: rgb(from var(--c, red) r g b); }',
+    '::selection { color: rgb(from var(--c) r g b); }',
+    '::selection { color: rgb(from color-mix(in srgb, red, blue) r g b); }',
+    '::selection { color: rgb(from light-dark(red, blue) r g b); }',
+    '::selection { color: rgb(from rgb(from red r g b) r g b); }',
+    '::selection { background: rgb(from red r g b); }',
+    '::selection { background: linear-gradient(rgb(from red r g b), blue); }',
+    '::selection { color: rgb(255 0 0 / none); }',
+    '::selection { color: rgb(none none none); }',
+    '::selection { color: hsl(none none none); }',
+    '::selection { color: oklch(none none none); }',
+    '::selection { color: rgb(from transparent r g b / 1); }',
+    '::selection { color: rgb(from transparent r g b / none); }',
+    '::selection { color: rgb(from orange 0 0 255); }',
+    '::selection { color: hsl(from orange 240 100% 50%); }',
+    '::selection { color: rgb(from red calc(r) g b); }',
+    '::selection { text-emphasis: filled red; }',
+    '::selection { text-emphasis: open circle red; }',
+    '::selection { text-emphasis: filled; }',
+    '::selection { text-emphasis: filled rgb(from red r g b); }',
+    '::selection { text-decoration-skip: ink; }',
+    '::selection { text-decoration-skip: none; }',
+    '::selection { text-decoration-skip: objects; }',
+  ]) {
+    for (const guard of [hoverViolations, orangeViolations,
+      motionViolations, reducedMotionViolations]) {
+      assert.deepEqual(guard(appended(rule)), [],
+        'J1-R9..R11 legal paint stays green: ' + rule);
+    }
+  }
+  for (const rule of [
+    '.sp-seal { @scope { opacity: 0; } }',
+    '.sp-seal { @scope { color: transparent; } }',
+    '::selection { @scope { color: transparent; } }',
+    '.sp-seal { @media (min-width: 1px) { @scope { opacity: 0; } } }',
+    '.sp-seal { @scope { @media (min-width: 1px) { opacity: 0; } } }',
+    '@scope (.sp-seal) { opacity: 0; }',
+    '@scope (.sp-seal, .probe) { opacity: 0; }',
+    '@scope (.sp-seal) to (.x) { opacity: 0; }',
+    '.sp-seal { @scope to (.x) { opacity: 0; } }',
+    '@scope (.sp-cats) { ::selection { color: transparent; } }',
+    '.sp-cats { @scope (.sp-seal) { opacity: 0; } }',
+    '@scope { .sp-seal { opacity: 0; } }',
+    '.sp-seal { @scope { --x: 1; } }',
+    '.sp-cats li { @scope { opacity: 0; } }',
+    '::selection { color: rgb(from transparent r g b); }',
+    '::selection { color: rgb(from rgba(255, 0, 0, 0.01) r g b); }',
+    '::selection { color: rgb(from red r g b / 0.01); }',
+    '::selection { color: rgb(from red r g b / calc(alpha * 0.01)); }',
+    '::selection { color: rgb(from var(--c, transparent) r g b); }',
+    '::selection { color: rgb(from #ff000002 r g b); }',
+    '::selection { color: rgb(from light-dark(transparent, red) r g b); }',
+    '::selection { color: rgb(from color-mix(in srgb, red 0.5%, transparent) r g b); }',
+    '::selection { background: rgb(from transparent r g b); }',
+    '::selection { color: hsl(from transparent h s l); }',
+    '::selection { color: oklch(from transparent l c h); }',
+    '::selection { text-emphasis: filled transparent; }',
+    '::selection { text-emphasis: filled rgb(0 0 0 / 0.01); }',
+    '::selection { text-emphasis: filled rgb(from transparent r g b); }',
+  ]) caught(rule);
+  // Orange relative paint stays caught by the orange branch
+  // (identity channels inherit the origin hue, literal channels
+  // are judged as the resulting color).
+  for (const rule of [
+    '::selection { color: rgb(from orange r g b); }',
+    '::selection { color: rgb(from #ff8c00 r g b); }',
+    '::selection { color: rgb(from blue 255 140 0); }',
+    '::selection { color: rgb(from red r 140 0); }',
+    '::selection { color: hsl(from blue 30 100% 50%); }',
+    '::selection { color: oklch(from blue 0.7 0.18 50); }',
+    '::selection { color: lab(from blue 65% 45 65); }',
+    '::selection { color: rgb(from var(--c, orange) r g b); }',
+    '::selection { color: rgb(from color-mix(in srgb, red, yellow) r g b); }',
+  ]) {
+    assert.notDeepEqual(orangeViolations(appended(rule)), [],
+      'J1-R10 orange relative paint caught: ' + rule);
+  }
+
 });
