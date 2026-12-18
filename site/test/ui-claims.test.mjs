@@ -329,13 +329,15 @@ function expandNestedRule(rule) {
     }
     const innerBody = rule.body.slice(j + 1, k - 1);
     if (/^@(media|supports|layer|container)\b/i.test(prelude)) {
-      // Conditional group inside a style rule: children keep the
-      // parent selector, context gains the at-rule.
-      for (const child of parseCssRules(innerBody, [...rule.context, prelude], rule.offset)) {
-        nested.push(...expandNestedRule({ ...child, prelude: child.children ? child.prelude
-          : selectorsOf(rule).flatMap((par) => selectorsOf(child).map((sel) =>
-            sel.includes('&') ? sel.replaceAll('&', par) : `${par} ${sel}`)).join(', ') }));
-      }
+      // J1-R5: conditional group inside a style rule re-enters the
+      // same expansion with the parent selector: bare declarations
+      // in the group belong to the parent (equivalent to & decls),
+      // nested style rules resolve against the parent, and a
+      // nested conditional recurses. No declaration node inside a
+      // conditional group is silently dropped.
+      nested.push(...expandNestedRule({ prelude: rule.prelude,
+        body: innerBody, context: [...rule.context, prelude],
+        offset: rule.offset, children: null }));
     } else {
       const sels = selectorsOf(rule).flatMap((par) =>
         splitTopLevel(prelude, ',').map((sel) => sel.includes('&')
@@ -567,7 +569,12 @@ function colorsInValue(value, depth = 0) {
     } catch { orange = true; }
     found.push({ raw, orange });
   }
-  for (const tok of v.split(/[^a-z-]+/).filter(Boolean)) {
+  // Function names and custom-property names are not color
+  // keywords (tan(45deg) is math, var(--tan) is a name); fallback
+  // colors stay in the scan (var(--x, tan) counts).
+  const tokenText = v.replace(/[a-z][a-z0-9-]*(?=\()/g, ' ')
+    .replace(/--[a-z0-9-]+/g, ' ');
+  for (const tok of tokenText.split(/[^a-z-]+/).filter(Boolean)) {
     if (tok === 'transparent') found.push({ raw: tok, orange: false });
     else if (WARM_NAMED[tok]) found.push({ raw: tok, orange: isOrangeRgb(...WARM_NAMED[tok]) });
     else if (OTHER_NAMED.includes(tok)) found.push({ raw: tok, orange: false });
@@ -595,15 +602,16 @@ function orangeViolations(css) {
       // them scans clean; url() loads unscanned external paint.
       // None of these functions appear in the shipped sheet, so
       // they are banned fail-closed everywhere, segment or not.
-      // J1-R4: all-visible computed color is legal selection
-      // paint (token visibility via selectionLegalPaint); the
-      // blanket ban stays for non-selection rules and for
-      // cross-fade/image-set everywhere.
+      // J1-R4/R6: all-visible computed color is legal selection
+      // paint (result-alpha visibility via selectionLegalPaint,
+      // cross-fade included); the blanket ban stays for
+      // non-selection rules and for image-set everywhere
+      // (url() image paint is unprovable, fail-closed).
       const selPaint = selectionLegalPaint(
         d.prop.replace(/^-(webkit|moz|ms|o)-/, ''), normValue(d.value))
         && selectorsOf(rule).every((sel) => finalPseudoElement(sel) === 'selection');
-      if (/cross-fade\s*\(|image-set\s*\(/i.test(d.value)
-        || (!selPaint && /gradient\s*\(|color-mix\s*\(|light-dark\s*\(/i.test(d.value))) {
+      if (/image-set\s*\(/i.test(d.value)
+        || (!selPaint && /gradient\s*\(|color-mix\s*\(|light-dark\s*\(|cross-fade\s*\(/i.test(d.value))) {
         violations.push(`computed-color function banned in ${rule.prelude} { ${d.prop}: ${d.value} }`);
       }
       if (/url\s*\(/i.test(d.value)) {
@@ -2361,25 +2369,40 @@ const CSS_WIDE_VALUES = new Set(['inherit', 'initial', 'unset',
 // rgba(0,0,0,0.01) and rgba(0,0,0,0.5%) are therefore blocked
 // as selection erasure, rgba(0,0,0,0.02) is legal paint.
 const ALPHA_INVISIBLE_MAX = 0.01;
-// J1-R1: one alpha evaluator for every alpha entry point. Literal
-// number/percent and math functions (calc/min/max/clamp, nested)
-// evaluate to a fraction; math that cannot prove > 1% fails closed
-// as invisible. var() alpha stays legal (undefined var invalidates
-// at computed time, cannot erase; defined vars are pinned by the
-// custom-property guard) -- non-blocking定案, review 6406374506.
+// Float guard: pow(0.1, 2) is mathematically 0.01 but evaluates
+// a hair above it; boundary alphas count as invisible.
+const alphaAtMostInvisible = (v) => typeof v === 'number'
+  && v <= ALPHA_INVISIBLE_MAX + 1e-9;
+// J1-R1/R7: one alpha evaluator for every alpha entry point.
+// Literal number/percent and the full CSS math function family
+// (calc/min/max/clamp, abs/sign/round/mod/rem/pow/sqrt/hypot/
+// log/exp, sin/cos/tan/asin/acos/atan/atan2 with angle units
+// normalized to radians, all nestable) evaluate to a fraction;
+// math that cannot prove > 1% fails closed as invisible.
+// var(--x, fallback) evaluates the fallback recursively (an
+// undefined --x renders the fallback); var(--x) with no fallback
+// invalidates the declaration at computed time and cannot erase,
+// so it stays legal (non-blocking定案, review 6406374506), as
+// does any expression containing one. Defined vars are pinned by
+// the custom-property guard.
+const VAR_UNDEFINED_LEGAL = Symbol('var-undefined-legal');
 function evalAlphaExpr(expr) {
   const e = expr.trim().toLowerCase();
-  if (/var\(/.test(e)) return null; // legal, unjudged
   let pos = 0;
   const peek = () => e[pos];
+  const skipWs = () => { while (e[pos] === ' ') pos++; };
+  const combine = (a, b, f) => (a === VAR_UNDEFINED_LEGAL
+    || b === VAR_UNDEFINED_LEGAL) ? VAR_UNDEFINED_LEGAL
+    : (a === null || b === null) ? null : f(a, b);
   function parseExpr() {
     let v = parseTerm();
-    while (peek() === '+' || peek() === '-') {
+    for (;;) {
+      skipWs();
+      if (peek() !== '+' && peek() !== '-') return v;
       const op = e[pos++]; skipWs();
       const rhs = parseTerm();
-      v = (v === null || rhs === null) ? null : (op === '+' ? v + rhs : v - rhs);
+      v = combine(v, rhs, (a, b) => (op === '+' ? a + b : a - b));
     }
-    return v;
   }
   function parseTerm() {
     let v = parseFactor();
@@ -2388,46 +2411,110 @@ function evalAlphaExpr(expr) {
       if (peek() !== '*' && peek() !== '/') return v;
       const op = e[pos++]; skipWs();
       const rhs = parseFactor();
-      v = (v === null || rhs === null || (op === '/' && rhs === 0))
-        ? null : (op === '*' ? v * rhs : v / rhs);
+      v = combine(v, rhs, (a, b) => (op === '/' && b === 0)
+        ? null : (op === '*' ? a * b : a / b));
     }
   }
-  function skipWs() { while (e[pos] === ' ') pos++; }
   function parseFactor() {
     skipWs();
     if (peek() === '+' || peek() === '-') {
       const sign = e[pos++] === '-' ? -1 : 1;
       const v = parseFactor();
-      return v === null ? null : sign * v;
+      return (v === null || v === VAR_UNDEFINED_LEGAL) ? v : sign * v;
     }
     if (peek() === '(') {
       pos++; const v = parseExpr(); skipWs();
       if (peek() !== ')') return null;
       pos++; return v;
     }
-    const fn = /^(calc|min|max|clamp)\(/.exec(e.slice(pos));
+    const fn = /^([a-z][a-z0-9-]*)\(/.exec(e.slice(pos));
     if (fn) {
+      const name = fn[1];
       pos += fn[0].length;
+      if (name === 'var') {
+        let d = 1; const from = pos;
+        while (pos < e.length && d > 0) {
+          if (e[pos] === '(') d++;
+          else if (e[pos] === ')') d--;
+          pos++;
+        }
+        if (d !== 0) return null;
+        const parts = splitTopLevel(e.slice(from, pos - 1), ',');
+        if (parts.length < 2) return VAR_UNDEFINED_LEGAL;
+        return evalAlphaExpr(parts.slice(1).join(','));
+      }
+      let strategy = 'nearest';
+      if (name === 'round') {
+        const strat = /^(nearest|up|down|to-zero)\s*,/.exec(e.slice(pos));
+        if (strat) { strategy = strat[1]; pos += strat[0].length; }
+      }
       const args = [];
-      for (;;) {
-        args.push(parseExpr()); skipWs();
-        if (peek() === ',') { pos++; continue; }
-        break;
+      skipWs();
+      if (peek() !== ')') {
+        for (;;) {
+          args.push(parseExpr()); skipWs();
+          if (peek() === ',') { pos++; continue; }
+          break;
+        }
       }
       if (peek() !== ')') return null;
       pos++;
+      if (args.some((a) => a === VAR_UNDEFINED_LEGAL)) {
+        return VAR_UNDEFINED_LEGAL;
+      }
       if (args.some((a) => a === null)) return null;
-      if (fn[1] === 'calc') return args.length === 1 ? args[0] : null;
-      if (fn[1] === 'min') return Math.min(...args);
-      if (fn[1] === 'max') return Math.max(...args);
-      return args.length === 3
-        ? Math.max(args[0], Math.min(args[1], args[2])) : null;
+      const one = (f) => (args.length === 1 ? f(args[0]) : null);
+      const two = (f) => (args.length === 2 ? f(args[0], args[1]) : null);
+      let v;
+      switch (name) {
+        case 'calc': v = one((a) => a); break;
+        case 'min': v = args.length ? Math.min(...args) : null; break;
+        case 'max': v = args.length ? Math.max(...args) : null; break;
+        case 'clamp': v = args.length === 3
+          ? Math.max(args[0], Math.min(args[1], args[2])) : null; break;
+        case 'abs': v = one(Math.abs); break;
+        case 'sign': v = one((a) => Math.sign(a)); break;
+        case 'sqrt': v = one((a) => (a < 0 ? null : Math.sqrt(a))); break;
+        case 'pow': v = two((a, b) => Math.pow(a, b)); break;
+        case 'hypot': v = args.length ? Math.hypot(...args) : null; break;
+        case 'log': v = args.length === 1 ? Math.log(args[0])
+          : two((a, b) => Math.log(a) / Math.log(b)); break;
+        case 'exp': v = one(Math.exp); break;
+        case 'sin': v = one(Math.sin); break;
+        case 'cos': v = one(Math.cos); break;
+        case 'tan': v = one(Math.tan); break;
+        case 'asin': v = one((a) => (a < -1 || a > 1 ? null : Math.asin(a))); break;
+        case 'acos': v = one((a) => (a < -1 || a > 1 ? null : Math.acos(a))); break;
+        case 'atan': v = one(Math.atan); break;
+        case 'atan2': v = two((a, b) => Math.atan2(a, b)); break;
+        case 'mod': v = two((a, b) => (b === 0 ? null
+          : ((a % b) + b) % b)); break;
+        case 'rem': v = two((a, b) => (b === 0 ? null : a % b)); break;
+        case 'round': {
+          if (args.length < 1 || args.length > 2) { v = null; break; }
+          const interval = args.length === 2 ? args[1] : 1;
+          if (interval === 0) { v = null; break; }
+          const q = args[0] / interval;
+          const r = strategy === 'up' ? Math.ceil(q)
+            : strategy === 'down' ? Math.floor(q)
+            : strategy === 'to-zero' ? Math.trunc(q) : Math.round(q);
+          v = r * interval;
+          break;
+        }
+        default: return null;
+      }
+      return (v === null || !Number.isFinite(v)) ? null : v;
     }
-    const num = /^(\d*\.?\d+(?:e[+-]?\d+)?)(%?)/.exec(e.slice(pos));
+    const num = /^(\d*\.?\d+(?:e[+-]?\d+)?)(%|deg|grad|rad|turn)?/.exec(e.slice(pos));
     if (num) {
       pos += num[0].length;
+      if (/[a-z0-9-]/.test(e[pos] || '')) return null; // stray unit
       const n = parseFloat(num[1]);
-      return num[2] === '%' ? n / 100 : n;
+      if (num[2] === '%') return n / 100;
+      if (num[2] === 'deg') return n * Math.PI / 180;
+      if (num[2] === 'grad') return n * Math.PI / 200;
+      if (num[2] === 'turn') return n * 2 * Math.PI;
+      return n; // bare number, or rad already in radians
     }
     return null;
   }
@@ -2437,9 +2524,8 @@ function evalAlphaExpr(expr) {
 }
 function alphaInvisible(alpha) {
   if (alpha === undefined) return false;
-  if (/var\(/.test(alpha)) return false;
   const v = evalAlphaExpr(alpha);
-  return v === null || v <= ALPHA_INVISIBLE_MAX;
+  return v === null || alphaAtMostInvisible(v);
 }
 // Balanced function calls in a value: [{name, inner, start, end}].
 function fnCalls(value) {
@@ -2473,37 +2559,122 @@ function colorFnAlpha(inner) {
   const parts = splitTopLevel(inner, ',');
   return parts.length >= 4 ? parts[parts.length - 1].trim() : undefined;
 }
-// J1-R4: computed-color visibility judged token by token, same
-// path as hasInvisibleColor. gradient stops / light-dark branches
-// must all be visible; color-mix is invisible only when every
-// component is invisible or carries 0% (red 50% + transparent
-// paints at 50% alpha, legal; transparent 100% erases, blocked).
-function computedColorInvisible(name, inner) {
+// J1-R4/R6: computed-color visibility judged by resulting
+// alpha, one path for color-mix / cross-fade / light-dark.
+// color-mix and cross-fade components carry an optional
+// percentage (literal, math, or var() fallback, evaluated by
+// evalAlphaExpr); resulting alpha is the percentage-weighted
+// sum of component alphas, scaled by the percentage sum when
+// that sum is under 100% and normalized when over. An omitted
+// percentage takes the remainder to 100% (both omitted: even
+// split). Result alpha <= 1% or unprovable is invisible;
+// gradient stops keep the any-invisible-stop token rule.
+const COMPUTED_COLOR_FNS = new Set(['color-mix', 'light-dark',
+  'cross-fade', 'linear-gradient', 'radial-gradient',
+  'conic-gradient', 'repeating-linear-gradient',
+  'repeating-radial-gradient', 'repeating-conic-gradient']);
+const MATH_FNS = new Set(['calc', 'min', 'max', 'clamp', 'abs',
+  'sign', 'round', 'mod', 'rem', 'pow', 'sqrt', 'hypot', 'log',
+  'exp', 'sin', 'cos', 'tan', 'asin', 'acos', 'atan', 'atan2']);
+function parseMixComponent(part) {
+  const tokens = valueTokens(part.trim());
+  const isPct = (tok) => /^[+-]?[\d.]+%$/.test(tok)
+    || (/^([a-z][a-z0-9-]*)\(/.test(tok)
+      && (MATH_FNS.has(/^([a-z][a-z0-9-]*)\(/.exec(tok)[1])
+        || tok.startsWith('var(')));
+  let color = part.trim(); let pct;
+  if (tokens.length >= 2 && isPct(tokens[tokens.length - 1])) {
+    pct = evalAlphaExpr(tokens[tokens.length - 1]);
+    color = tokens.slice(0, -1).join(' ');
+  } else if (tokens.length >= 2 && isPct(tokens[0])) {
+    pct = evalAlphaExpr(tokens[0]);
+    color = tokens.slice(1).join(' ');
+  }
+  if (typeof pct === 'number' && pct < 0) pct = null;
+  return { color, pct };
+}
+// Alpha of a single color: fraction, null when unprovable, or
+// VAR_UNDEFINED_LEGAL for a fallback-less var().
+function colorAlpha(color) {
+  const v = color.trim();
+  if (v === 'transparent') return 0;
+  if (v === 'none') return null;
+  const hex = /^#([0-9a-f]{3,8})$/.exec(v);
+  if (hex) {
+    if (hex[1].length === 3 || hex[1].length === 6) return 1;
+    if (hex[1].length === 4) {
+      return parseInt(hex[1][3] + hex[1][3], 16) / 255;
+    }
+    if (hex[1].length === 8) return parseInt(hex[1].slice(6), 16) / 255;
+    return null;
+  }
+  const call = fnCalls(v).find((c) => c.start === 0 && c.end === v.length);
+  if (call) {
+    if (call.name === 'var') {
+      const parts = splitTopLevel(call.inner, ',');
+      return parts.length < 2 ? VAR_UNDEFINED_LEGAL
+        : colorAlpha(parts.slice(1).join(','));
+    }
+    if (COMPUTED_COLOR_FNS.has(call.name)) {
+      return /gradient/.test(call.name) ? null
+        : computedAlpha(call.name, call.inner);
+    }
+    if (MATH_FNS.has(call.name)) return null;
+    const alpha = colorFnAlpha(call.inner);
+    return alpha === undefined ? 1 : evalAlphaExpr(alpha);
+  }
+  return /^[a-z-]+$/.test(v) ? 1 : null;
+}
+function computedAlpha(name, inner) {
   if (name === 'light-dark') {
     const parts = splitTopLevel(inner, ',');
-    return parts.length !== 2 || parts.some((x) => isInvisibleColor(x.trim())
-      || hasInvisibleColor(x));
+    if (parts.length !== 2) return null;
+    const alphas = parts.map((x) => colorAlpha(x));
+    if (alphas.some((a) => a === VAR_UNDEFINED_LEGAL)) {
+      return VAR_UNDEFINED_LEGAL;
+    }
+    return alphas.some((a) => a === null) ? null : Math.min(...alphas);
   }
+  // color-mix (exactly two colors) and cross-fade (two or more
+  // images; a gradient image is visible only with all stops
+  // visible, url()/image-set() paint is unprovable).
+  let parts = splitTopLevel(inner, ',');
   if (name === 'color-mix') {
-    const parts = splitTopLevel(inner, ',')
-      .filter((x) => !/^in\s/.test(x.trim()));
-    if (!parts.length) return true;
-    return parts.every((part) => {
-      const pct = /(\d*\.?\d+)%\s*$/.exec(part.trim());
-      if (pct && parseFloat(pct[1]) === 0) return true;
-      const color = pct ? part.trim().slice(0, pct.index).trim() : part.trim();
-      return isInvisibleColor(color) || hasInvisibleColor(color);
-    });
-  }
-  // gradient family: every stop token visible. Direction/shape
-  // keywords carry no color and pass; any invisible or unprovable
-  // color token (transparent stop, calc-alpha stop) blocks.
-  return hasInvisibleColor(inner);
+    parts = parts.filter((x) => !/^in\s/.test(x.trim()));
+    if (parts.length !== 2) return null;
+  } else if (parts.length < 2) return null;
+  const comps = parts.map((part) => {
+    const { color, pct } = parseMixComponent(part);
+    let alpha;
+    const call = fnCalls(color).find((c) => c.start === 0
+      && c.end === color.length);
+    if (name === 'cross-fade' && call && /gradient/.test(call.name)) {
+      alpha = hasInvisibleColor(call.inner) ? null : 1;
+    } else if (name === 'cross-fade'
+      && /^(url|image-set)\(/.test(color)) {
+      alpha = null;
+    } else alpha = colorAlpha(color);
+    return { alpha, pct };
+  });
+  if (comps.some((c) => c.alpha === VAR_UNDEFINED_LEGAL
+    || c.pct === VAR_UNDEFINED_LEGAL)) return VAR_UNDEFINED_LEGAL;
+  if (comps.some((c) => c.alpha === null || c.pct === null)) return null;
+  const specified = comps.filter((c) => c.pct !== undefined);
+  const omitted = comps.length - specified.length;
+  const specSum = specified.reduce((sum, c) => sum + c.pct, 0);
+  if (omitted && specSum > 1) return null;
+  const pcts = comps.map((c) => (c.pct !== undefined ? c.pct
+    : specified.length ? (1 - specSum) / omitted : 1 / comps.length));
+  const total = pcts.reduce((sum, x) => sum + x, 0);
+  if (total === 0) return 0;
+  const weighted = comps.reduce((sum, c, i) => sum + c.alpha * pcts[i], 0);
+  return total <= 1 ? weighted : weighted / total;
 }
-const COMPUTED_COLOR_FNS = new Set(['color-mix', 'light-dark',
-  'linear-gradient', 'radial-gradient', 'conic-gradient',
-  'repeating-linear-gradient', 'repeating-radial-gradient',
-  'repeating-conic-gradient']);
+function computedColorInvisible(name, inner) {
+  if (/gradient/.test(name)) return hasInvisibleColor(inner);
+  const alpha = computedAlpha(name, inner);
+  return alpha === null || alphaAtMostInvisible(alpha);
+}
 function isInvisibleColor(value) {
   const v = value.trim();
   if (v === 'transparent') return true;
@@ -2519,25 +2690,28 @@ function isInvisibleColor(value) {
     if (COMPUTED_COLOR_FNS.has(call.name)) {
       return computedColorInvisible(call.name, call.inner);
     }
-    if (/^(calc|min|max|clamp)$/.test(call.name)) return true;
-    return alphaInvisible(colorFnAlpha(call.inner));
+    const alpha = colorAlpha(v);
+    return alpha === null || alphaAtMostInvisible(alpha);
   }
   return false;
 }
 // Any invisible color token inside a shorthand value (background,
 // text-shadow): transparent keyword, near-alpha function (math
-// alpha included), or near-alpha hex, wherever it sits. Computed
-// colors judged by computedColorInvisible and removed before the
-// keyword scan so a legal color-mix transparent component is not
-// double-counted.
+// and var()-fallback alpha included), or near-alpha hex,
+// wherever it sits. Only the outermost computed-color call is
+// judged here -- its resulting-alpha path already accounts for
+// nested components -- and removed before the keyword scan so a
+// legal color-mix transparent component is not double-counted.
 function hasInvisibleColor(value) {
-  let rest = value;
-  for (const c of fnCalls(value)) {
-    if (COMPUTED_COLOR_FNS.has(c.name)
-      && computedColorInvisible(c.name, c.inner)) return true;
+  const computed = fnCalls(value)
+    .filter((c) => COMPUTED_COLOR_FNS.has(c.name));
+  const outermost = computed.filter((c) => !computed.some((o) => o !== c
+    && c.start >= o.start && c.end <= o.end));
+  if (outermost.some((c) => computedColorInvisible(c.name, c.inner))) {
+    return true;
   }
-  for (const c of fnCalls(value).filter((x) => COMPUTED_COLOR_FNS.has(x.name))
-    .sort((a, b) => b.start - a.start)) {
+  let rest = value;
+  for (const c of [...outermost].sort((a, b) => b.start - a.start)) {
     rest = rest.slice(0, c.start) + ' ' + rest.slice(c.end);
   }
   if (/(^|[^\w-])transparent([^\w-]|$)/.test(rest)) return true;
@@ -2545,7 +2719,7 @@ function hasInvisibleColor(value) {
     if (isInvisibleColor(m[0])) return true;
   }
   for (const c of fnCalls(rest)) {
-    if (/^(calc|min|max|clamp|var)$/.test(c.name)) continue;
+    if (MATH_FNS.has(c.name) || c.name === 'var') continue;
     if (alphaInvisible(colorFnAlpha(c.inner))) return true;
   }
   return false;
@@ -2554,7 +2728,8 @@ function selectionLegalPaint(prop, value) {
   // text-fill-color arrives vendor-stripped from the equivalence
   // branch and raw (-webkit-) from the orange branch; both spell.
   if (['color', 'text-fill-color', '-webkit-text-fill-color',
-    'text-decoration-color'].includes(prop)) {
+    'text-decoration-color', 'text-emphasis-color', 'flood-color',
+    'lighting-color', 'stop-color'].includes(prop)) {
     return !isInvisibleColor(value) && !hasInvisibleColor(value);
   }
   if (prop === 'background' || prop === 'background-color'
@@ -2570,18 +2745,30 @@ function selectionLegalPaint(prop, value) {
       return v !== 'none' && v !== '' && !hasInvisibleColor(v);
     });
   }
-  // J1-R3: paint family in one table. Decoration shorthand and
-  // line/style/thickness carry no required color (currentColor);
-  // legal unless an invisible color token rides along. Stroke and
-  // fill paints legal with a visible color or no color token,
-  // blocked on transparent/near-alpha/none-erasure tokens.
+  // J1-R3/R8: paint family judged structurally in one table.
+  // Color-carrying paint (decoration shorthand, stroke/fill
+  // paints) is legal with a visible color or no color token
+  // (currentColor), blocked on transparent/near-alpha tokens.
+  // Non-color paint properties -- widths, dash pattern, line
+  // caps/joins, fill/clip rules, paint order, underline offset,
+  // opacities of sub-paints, rendering hints -- cannot erase
+  // selection paint by themselves and are legal as a category,
+  // unless an invisible color token rides along.
   if (['text-decoration', 'text-decoration-line',
-    'text-decoration-style', 'text-decoration-thickness'].includes(prop)) {
-    return !hasInvisibleColor(value);
-  }
-  if (['-webkit-text-stroke', 'text-stroke',
+    'text-decoration-style', 'text-decoration-thickness',
+    '-webkit-text-stroke', 'text-stroke',
     '-webkit-text-stroke-color', 'text-stroke-color',
-    'fill', 'stroke', 'fill-color', 'stroke-color'].includes(prop)) {
+    'fill', 'stroke', 'fill-color', 'stroke-color',
+    '-webkit-text-stroke-width', 'text-stroke-width',
+    'stroke-width', 'stroke-dasharray', 'stroke-dashoffset',
+    'stroke-linecap', 'stroke-linejoin', 'stroke-miterlimit',
+    'fill-rule', 'clip-rule', 'paint-order',
+    'text-underline-offset', 'text-underline-position',
+    'text-decoration-skip-ink', 'text-emphasis-style',
+    'text-emphasis-position', 'fill-opacity', 'stroke-opacity',
+    'flood-opacity', 'stop-opacity', 'shape-rendering',
+    'color-interpolation', 'color-interpolation-filters',
+    'vector-effect'].includes(prop)) {
     return !hasInvisibleColor(value);
   }
   return false;
@@ -3472,8 +3659,124 @@ test('warm ivory guards reject mutation fixtures (PR #89 review)', () => {
   for (const rule of [
     '.probe { background: linear-gradient(red, blue); }',
     '.sp-cats { color: color-mix(in srgb, red, blue); }',
+    '.probe { background: cross-fade(red, blue); }',
   ]) {
     assert.notDeepEqual(orangeViolations(appended(rule)), [],
       'J1-R4 non-selection computed ban: ' + rule);
   }
+
+  // 28. J1-R5..R8 (FAIL 6406797830, list 7834312381): conditional
+  //     groups nested in style rules expand with the parent
+  //     selector, computed color judged by resulting alpha
+  //     (color-mix/cross-fade), alpha evaluator covers the math
+  //     family and var() fallbacks, non-color paint properties
+  //     legal as a category. Legal paint green under every
+  //     guard, escapes caught.
+  for (const rule of [
+    '::selection { @media (min-width: 1px) { color: red; } }',
+    '::selection { @supports (color: red) { color: red; } }',
+    '::selection { @layer { color: red; } }',
+    '::selection { @media (min-width: 1px) { background: red; } }',
+    '.sp-cats { @media (min-width: 1px) { &::selection { color: red; } } }',
+    '::selection { color: color-mix(in srgb, red 2%, transparent); }',
+    '::selection { color: color-mix(in srgb, red 5%, transparent); }',
+    '::selection { color: color-mix(in srgb, red 30%, blue 30%); }',
+    '::selection { color: color-mix(in srgb, red 0.6%, blue 0.6%); }',
+    '::selection { color: color-mix(in oklch longer hue, red, blue); }',
+    '::selection { color: color-mix(in srgb, red calc(50%), transparent); }',
+    '::selection { color: color-mix(in srgb, red var(--p, 50%), transparent); }',
+    '::selection { background: color-mix(in srgb, red 50%, transparent); }',
+    '::selection { background: cross-fade(red, blue); }',
+    '::selection { background: cross-fade(red 50%, blue); }',
+    '::selection { background: cross-fade(red 50%, blue 50%); }',
+    '::selection { background: linear-gradient(color-mix(in srgb, red, blue), color-mix(in srgb, blue, red)); }',
+    '::selection { color: rgba(0, 0, 0, abs(0.5)); }',
+    '::selection { color: rgba(0, 0, 0, sign(0.01)); }',
+    '::selection { color: rgba(0, 0, 0, round(0.6, 1)); }',
+    '::selection { color: rgba(0, 0, 0, round(up, 0.6, 1)); }',
+    '::selection { color: rgba(0, 0, 0, pow(0.5, 2)); }',
+    '::selection { color: rgba(0, 0, 0, sqrt(0.25)); }',
+    '::selection { color: rgba(0, 0, 0, hypot(0.3, 0.4)); }',
+    '::selection { color: rgba(0, 0, 0, cos(0)); }',
+    '::selection { color: rgba(0, 0, 0, cos(0deg)); }',
+    '::selection { color: rgba(0, 0, 0, sin(90deg)); }',
+    '::selection { color: rgba(0, 0, 0, tan(45deg)); }',
+    '::selection { color: rgba(0, 0, 0, asin(0.5)); }',
+    '::selection { color: rgba(0, 0, 0, acos(0.5)); }',
+    '::selection { color: rgba(0, 0, 0, atan(0.5)); }',
+    '::selection { color: rgba(0, 0, 0, atan2(1, 1)); }',
+    '::selection { color: rgba(0, 0, 0, mod(1.5, 1)); }',
+    '::selection { color: rgba(0, 0, 0, rem(1.5, 1)); }',
+    '::selection { color: rgba(0, 0, 0, calc(sign(0.01) * 0.5)); }',
+    '::selection { color: rgba(0, 0, 0, exp(0)); }',
+    '::selection { color: rgba(0, 0, 0, var(--a, 0.5)); }',
+    '::selection { color: rgba(0, 0, 0, calc(var(--a, 0.5))); }',
+    '::selection { color: rgba(0, 0, 0, var(--a)); }',
+    '::selection { -webkit-text-stroke-width: 1px; }',
+    '::selection { stroke-width: 2px; }',
+    '::selection { stroke-dasharray: 4; }',
+    '::selection { stroke-dashoffset: 2; }',
+    '::selection { stroke-linecap: round; }',
+    '::selection { stroke-linejoin: round; }',
+    '::selection { stroke-miterlimit: 4; }',
+    '::selection { fill-rule: evenodd; }',
+    '::selection { clip-rule: evenodd; }',
+    '::selection { paint-order: stroke; }',
+    '::selection { text-underline-offset: 2px; }',
+    '::selection { text-underline-position: under; }',
+    '::selection { fill-opacity: 0.5; }',
+    '::selection { stroke-opacity: 0.5; }',
+  ]) {
+    for (const guard of [hoverViolations, orangeViolations,
+      motionViolations, reducedMotionViolations]) {
+      assert.deepEqual(guard(appended(rule)), [],
+        'J1-R5..R8 legal selection paint stays green: ' + rule);
+    }
+  }
+  for (const rule of [
+    '.sp-seal { @media (min-width: 1px) { opacity: 0; } }',
+    '.sp-seal { @supports (display: block) { opacity: 0; } }',
+    '.sp-seal { @layer { opacity: 0; } }',
+    '.sp-cats { @media (min-width: 1px) { display: none; } }',
+    '.sp-seal { @media (min-width: 1px) { visibility: hidden; } }',
+    '.sp-seal { @media (min-width: 1px) { color: transparent; } }',
+    '.risk-high { @media (min-width: 1px) { background: transparent; } }',
+    '.sp-seal { @media (min-width: 1px) { --x: 1; } }',
+    '::selection { @media (min-width: 1px) { color: transparent; } }',
+    '::selection { @supports (color: red) { color: rgba(0, 0, 0, 0.01); } }',
+    '.sp-seal { @media (min-width: 1px) { @media (min-width: 2px) { opacity: 0; } } }',
+    '.sp-seal { @media (min-width: 1px) { @supports (display: block) { opacity: 0; } } }',
+    '.sp-seal { &:hover { @media (min-width: 1px) { opacity: 0; } } }',
+    '.sp-cats { @media (min-width: 1px) { &::selection { color: transparent; } } }',
+    '::selection { color: color-mix(in srgb, red 0.5%, transparent); }',
+    '::selection { color: color-mix(in srgb, red 1%, transparent); }',
+    '::selection { color: color-mix(in srgb, transparent, red 0.5%); }',
+    '::selection { color: color-mix(in srgb, red, transparent 99.5%); }',
+    '::selection { color: color-mix(in srgb, red 0.4%, blue 0.4%); }',
+    '::selection { color: color-mix(in srgb, red 0.5%, blue 0.5%); }',
+    '::selection { color: color-mix(in srgb, red calc(0.5%), transparent); }',
+    '::selection { color: color-mix(in oklch, red 0.5%, transparent); }',
+    '::selection { color: color-mix(in oklch longer hue, red 0.5%, transparent); }',
+    '::selection { background: color-mix(in srgb, red 0.5%, transparent); }',
+    '::selection { color: color-mix(in srgb, rgba(255, 0, 0, 0.02) 50%, transparent); }',
+    '::selection { background: linear-gradient(color-mix(in srgb, red 0.5%, transparent), color-mix(in srgb, blue 0.5%, transparent)); }',
+    '::selection { color: color-mix(in srgb, red var(--p, 0.5%), transparent); }',
+    '::selection { background: cross-fade(red 0.5%, transparent); }',
+    '::selection { background: cross-fade(transparent 99.5%, blue); }',
+    '::selection { color: rgba(0, 0, 0, var(--a, 0.01)); }',
+    '::selection { color: rgba(0, 0, 0, calc(var(--a, calc(0.01)))); }',
+    '::selection { color: rgba(0, 0, 0, calc(var(--a, 0.01) * 1)); }',
+    '::selection { color: rgba(0, 0, 0, var(--a, var(--b, 0.01))); }',
+    '::selection { color: rgba(0, 0, 0, abs(-0.01)); }',
+    '::selection { color: rgba(0, 0, 0, sign(0)); }',
+    '::selection { color: rgba(0, 0, 0, round(down, 0.6, 1)); }',
+    '::selection { color: rgba(0, 0, 0, pow(0.1, 2)); }',
+    '::selection { color: rgba(0, 0, 0, sqrt(0.0001)); }',
+    '::selection { color: rgba(0, 0, 0, hypot(0.006, 0.008)); }',
+    '::selection { color: rgba(0, 0, 0, cos(90deg)); }',
+    '::selection { color: rgba(0, 0, 0, sin(0)); }',
+    '::selection { color: rgba(0, 0, 0, mod(1, 1)); }',
+    '::selection { color: rgba(0, 0, 0, rem(1, 1)); }',
+    '::selection { color: rgba(0, 0, 0, atan2(0, 1)); }',
+  ]) caught(rule);
 });
