@@ -153,18 +153,22 @@
      gold tagline row each span 100% of the column at any phone
      width. cqw units measure the brand column itself, so the 28px
      page padding needs no vw correction. Logo track 32% + gap 4% +
-     name track 64%; name font 64cqw/4.28 (Liberation Serif Bold
-     metric: "Skillpedia" is 4.28em wide) fills its track exactly.
-     Tagline font 98cqw/14.48 (English tagline is 14.48em) plus
-     justify spread fills the row in English and Chinese alike,
-     one line, never wraps; 2% headroom absorbs font-metric
-     variance between Times New Roman and Liberation Serif. */
+     name track 64%. Font divisors use the widest fallback serif
+     metric (DejaVu Serif Bold: "Skillpedia" 5.617em, English
+     tagline 18.940em; Noto Serif 5.094/16.910 and Times-metric
+     4.280/14.483 are narrower), so no fallback font overflows:
+     name font 62.72cqw/5.617 (62.72 = 64 x 0.98 headroom) and
+     tagline font 98cqw/18.940 leave every font at or under 98%
+     pre-fill, and inter-character justify spreads the remainder
+     to exactly 100% in English and Chinese alike, one line,
+     never wraps. Without cqw support these declarations drop
+     out and the earlier rem sizes apply (no overflow either). */
   .sp-topbar { flex-direction: column; align-items: stretch; }
   .sp-brand { container-type: inline-size; display: grid; width: 100%; grid-template-columns: 32% minmax(0, 1fr); align-items: center; column-gap: 4%; row-gap: 2px; }
   .sp-brand img { width: 100%; height: auto; max-height: none; }
   .sp-brand-text { display: contents; }
-  .sp-brand-name { grid-column: 2; grid-row: 1; min-width: 0; font-size: calc(64cqw / 4.28); white-space: nowrap; }
-  .sp-brand-tagline { grid-column: 1 / -1; grid-row: 2; width: 100%; font-size: calc(98cqw / 14.48); letter-spacing: 0; white-space: nowrap; text-align: justify; text-align-last: justify; }
+  .sp-brand-name { grid-column: 2; grid-row: 1; min-width: 0; font-size: calc(62.72cqw / 5.617); white-space: nowrap; text-align: justify; text-align-last: justify; text-justify: inter-character; }
+  .sp-brand-tagline { grid-column: 1 / -1; grid-row: 2; width: 100%; font-size: calc(98cqw / 18.940); letter-spacing: 0; white-space: nowrap; text-align: justify; text-align-last: justify; text-justify: inter-character; }
   .sp-topbar nav.sp-nav { width: 100%; margin-left: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .sp-nav-btn { min-height: 52px; justify-content: center; font-size: 1.05rem; padding: 10px 6px; box-sizing: border-box; }
   .sp-nav-btn .sp-icon { width: 1.3em; height: 1.3em; }

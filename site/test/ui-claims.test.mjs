@@ -100,7 +100,7 @@ test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', 
   const css = read('src/styles/custom.css');
   assert.match(css, /@media \(max-width: 640px\)/);
   assert.match(css, /\.sp-brand img \{ width: 100%; height: auto/);
-  assert.match(css, /\.sp-brand-name \{[^}]*font-size: calc\(64cqw \/ 4\.28\)/);
+  assert.match(css, /\.sp-brand-name \{[^}]*font-size: calc\(62\.72cqw \/ 5\.617\)/);
   assert.match(css, /\.sp-nav-btn \{[^}]*display: inline-flex/);
   for (const label of ['Browse skills', 'Categories', 'Search', 'Submit a skill']) {
     assert.match(allPages, new RegExp('sp-nav-btn[^>]*><svg class="sp-icon"[\\s\\S]*?<span[^>]*>' + label + '</span>'));
@@ -113,25 +113,62 @@ test('mobile adaptation: narrow breakpoint, tap targets, no sideways overflow', 
 
 test('mobile hero fills column width, tagline one line (layout guard)', () => {
   const css = read('src/styles/custom.css');
-  // Brand column is the container; logo 32% + gap 4% + name track
-  // 64% = 100% of the column (viewport - 28px page padding) at any
-  // phone width. Name font 64cqw/4.28: "Skillpedia" is 4.28em in
-  // Liberation Serif Bold metrics, so the name fills its track.
-  assert.match(css, /\.sp-brand \{ container-type: inline-size; display: grid; width: 100%; grid-template-columns: 32% minmax\(0, 1fr\);[^}]*column-gap: 4%/);
-  assert.match(css, /\.sp-brand-name \{[^}]*font-size: calc\(64cqw \/ 4\.28\); white-space: nowrap/);
-  // Gold tagline: own row, nowrap, font 98cqw/14.48 (English
-  // tagline 14.48em) + justify spread = one full-width line in
-  // English and Chinese; 2% headroom for font-metric variance.
-  const m = css.match(/\.sp-brand-tagline \{ grid-column: 1 \/ -1; grid-row: 2; width: 100%; font-size: calc\((\d+)cqw \/ ([\d.]+)\); letter-spacing: 0; white-space: nowrap; text-align: justify; text-align-last: justify; \}/);
-  assert.ok(m, 'full-width tagline rule present');
-  const [cqw, em] = [parseFloat(m[1]), parseFloat(m[2])];
+  // Independent pinned metrics (bold serif text width in em, measured
+  // outside this CSS): divisors in the stylesheet must satisfy these
+  // constants, never the other way round. DejaVu is the widest
+  // fallback, Noto Serif the Android fallback, Times-metric the
+  // tuned font. Chinese tagline is 10 CJK chars = 10em in any font.
+  const NAME_EM = { times: 4.280, noto: 5.094, dejavu: 5.617 };
+  const TAG_EM = { times: 14.483, noto: 16.910, dejavu: 18.940 };
+  const TAG_ZH_EM = 10;
+  // Track geometry parsed from the shipped CSS, not hardcoded.
+  const brand = css.match(/\.sp-brand \{ container-type: inline-size; display: grid; width: 100%; grid-template-columns: ([\d.]+)% minmax\(0, 1fr\);[^}]*column-gap: ([\d.]+)%/);
+  assert.ok(brand, 'full-width brand grid rule present');
+  const logoPct = parseFloat(brand[1]);
+  const gapPct = parseFloat(brand[2]);
+  const nameTrackPct = 100 - logoPct - gapPct;
+  assert.ok(nameTrackPct > 0, 'name track is the remainder of the column');
+  const name = css.match(/\.sp-brand-name \{ grid-column: 2; grid-row: 1; min-width: 0; font-size: calc\(([\d.]+)cqw \/ ([\d.]+)\); white-space: nowrap; text-align: justify; text-align-last: justify; text-justify: inter-character; \}/);
+  assert.ok(name, 'full-width name rule with inter-character justify present');
+  const tag = css.match(/\.sp-brand-tagline \{ grid-column: 1 \/ -1; grid-row: 2; width: 100%; font-size: calc\(([\d.]+)cqw \/ ([\d.]+)\); letter-spacing: 0; white-space: nowrap; text-align: justify; text-align-last: justify; text-justify: inter-character; \}/);
+  assert.ok(tag, 'full-width tagline rule with inter-character justify present');
+  const [nameNum, nameDiv] = [parseFloat(name[1]), parseFloat(name[2])];
+  const [tagNum, tagDiv] = [parseFloat(tag[1]), parseFloat(tag[2])];
+  // No-cqw fallback: the earlier rem sizes must ship before the cqw
+  // rules (cascade) and must not overflow on their own.
+  const nameFallback = css.match(/\.sp-brand-name \{ font-size: ([\d.]+)rem; \}/g);
+  const tagFallback = css.match(/\.sp-brand-tagline \{ font-size: ([\d.]+)rem; letter-spacing: 0\.01em; \}/);
+  assert.ok(nameFallback && tagFallback, 'rem fallbacks present for no-cqw browsers');
+  const nameFallbackPx = parseFloat(nameFallback[nameFallback.length - 1].match(/([\d.]+)rem/)[1]) * 16;
+  const tagFallbackPx = parseFloat(tagFallback[1]) * 16;
+  assert.ok(css.indexOf(tagFallback[0]) < css.indexOf(tag[0]), 'tagline fallback precedes cqw rule');
   for (const w of [320, 360, 390, 430, 480]) {
     const col = w - 28;
-    const logoRow = col * (0.32 + 0.04 + 0.64);
-    assert.ok(Math.abs(logoRow - col) < 0.01, `logo row fills ${w}px column`);
-    const fontPx = (cqw / 100) * col / em;
-    assert.ok(fontPx * em <= col, `tagline ${fontPx.toFixed(1)}px font fits ${w}px column ${col}px`);
-    assert.ok(fontPx * em >= col * 0.95, `tagline fills >=95% of ${w}px column before justify spread`);
+    const nameTrack = col * nameTrackPct / 100;
+    for (const [font, em] of Object.entries(NAME_EM)) {
+      const preFill = col * (nameNum / nameDiv) * em / 100;
+      assert.ok(preFill <= nameTrack, `name ${font} pre-fill ${preFill.toFixed(1)}px fits ${nameTrack.toFixed(1)}px track at ${w}px`);
+      assert.ok(nameFallbackPx * em <= nameTrack, `name ${font} no-cqw fallback fits track at ${w}px`);
+    }
+    // Widest font must nearly fill before justify (a too-large
+    // divisor mutation leaves the row visibly short and turns red),
+    // tuned font keeps 98% headroom before justify spreads to 100%.
+    const widestName = col * (nameNum / nameDiv) * NAME_EM.dejavu / 100;
+    assert.ok(widestName >= nameTrack * 0.95, `name widest-font pre-fill >=95% of track at ${w}px`);
+    const tunedName = col * (nameNum / nameDiv) * NAME_EM.times / 100;
+    assert.ok(tunedName <= nameTrack * 0.98, `name tuned-font pre-fill <=98% of track at ${w}px`);
+    for (const [font, em] of Object.entries(TAG_EM)) {
+      const preFill = col * (tagNum / tagDiv) * em / 100;
+      assert.ok(preFill <= col, `tagline EN ${font} pre-fill ${preFill.toFixed(1)}px fits ${col}px column at ${w}px`);
+      assert.ok(tagFallbackPx * em <= col, `tagline EN ${font} no-cqw fallback fits column at ${w}px`);
+    }
+    const zhPreFill = col * (tagNum / tagDiv) * TAG_ZH_EM / 100;
+    assert.ok(zhPreFill <= col, `tagline ZH pre-fill fits column at ${w}px`);
+    assert.ok(tagFallbackPx * TAG_ZH_EM <= col, `tagline ZH no-cqw fallback fits column at ${w}px`);
+    const widestTag = col * (tagNum / tagDiv) * TAG_EM.dejavu / 100;
+    assert.ok(widestTag >= col * 0.95, `tagline widest-font pre-fill >=95% of column at ${w}px`);
+    const tunedTag = col * (tagNum / tagDiv) * TAG_EM.times / 100;
+    assert.ok(tunedTag <= col * 0.98, `tagline tuned-font pre-fill <=98% of column at ${w}px`);
   }
 });
 
@@ -2589,16 +2626,20 @@ pre|mobile|.pagefind-ui__search-input|min-height|48px|0
 pre|mobile|.sp-agent-strip|font-size|0.9rem|0
 pre|mobile|.sp-agent-strip|line-height|1.6|0
 pre|mobile|.sp-brand-name|font-size|1.55rem|0
-pre|mobile|.sp-brand-name|font-size|calc(64cqw / 4.28)|0
+pre|mobile|.sp-brand-name|font-size|calc(62.72cqw / 5.617)|0
 pre|mobile|.sp-brand-name|grid-row|1|0
 pre|mobile|.sp-brand-name|min-width|0|0
 pre|mobile|.sp-brand-name|grid-column|2|0
 pre|mobile|.sp-brand-name|white-space|nowrap|0
+pre|mobile|.sp-brand-name|text-align|justify|0
+pre|mobile|.sp-brand-name|text-align-last|justify|0
+pre|mobile|.sp-brand-name|text-justify|inter-character|0
 pre|mobile|.sp-brand-tagline|font-size|0.92rem|0
-pre|mobile|.sp-brand-tagline|font-size|calc(98cqw / 14.48)|0
+pre|mobile|.sp-brand-tagline|font-size|calc(98cqw / 18.940)|0
 pre|mobile|.sp-brand-tagline|grid-row|2|0
 pre|mobile|.sp-brand-tagline|text-align-last|justify|0
 pre|mobile|.sp-brand-tagline|text-align|justify|0
+pre|mobile|.sp-brand-tagline|text-justify|inter-character|0
 pre|mobile|.sp-brand-tagline|width|100%|0
 pre|mobile|.sp-brand-tagline|grid-column|1 / -1|0
 pre|mobile|.sp-brand-tagline|letter-spacing|0|0
