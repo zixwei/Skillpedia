@@ -130,6 +130,6 @@ export async function searchSkillsRovo(payload) {
 export async function getSkillPackageRovo(payload) {
   return getPackage(payload, 'rovo');
 }
-export async function searchSkillsForIssueRovo(payload) {
+export async function searchIssueRovo(payload) {
   return searchForIssue(payload, 'rovo');
 }
