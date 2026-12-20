@@ -1,6 +1,6 @@
 ---
 name: libreoffice-writer-find-all
-description: Select every occurrence of a search text in the Writer document with Find and Replace. Returns the status bar text showing the selection, such as 'Selected: 2 words, 10 characters'. Works on LibreOffice Writer; returns Status bar text with the selection count.
+description: "Select every occurrence of a search text in the Writer document with Find and Replace. Returns the status bar text showing the selection, such as 'Selected: 2 words, 10 characters'. Works on LibreOffice Writer; returns Status bar text with the selection count."
 ---
 
 # Libreoffice Writer Find All

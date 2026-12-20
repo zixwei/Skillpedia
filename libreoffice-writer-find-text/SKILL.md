@@ -1,6 +1,6 @@
 ---
 name: libreoffice-writer-find-text
-description: Search the document for a word or phrase: opens Find and Replace, enters the search text and selects all matches. Returns the status bar text showing the selection count. Works on LibreOffice Writer; returns Status bar text, e.g. 'Selected: N words, N characters'.
+description: "Search the document for a word or phrase: opens Find and Replace, enters the search text and selects all matches. Returns the status bar text showing the selection count. Works on LibreOffice Writer; returns Status bar text, e.g. 'Selected: N words, N characters'."
 ---
 
 # Libreoffice Writer Find Text

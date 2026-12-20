@@ -1,6 +1,6 @@
 ---
 name: regex101-substitute
-description: Use to replace regex matches in a text with a replacement on the Substitution tab. Type pattern, test string and replacement, then read the substitution result. Returns the resulting text. Works on regex101: Online Regex Tester, Builder, Converter & Debugger; returns The substitution result text with replacements applied.
+description: "Use to replace regex matches in a text with a replacement on the Substitution tab. Type pattern, test string and replacement, then read the substitution result. Returns the resulting text. Works on regex101: Online Regex Tester, Builder, Converter & Debugger; returns The substitution result text with replacements applied."
 ---
 
 # Regex101 Substitute

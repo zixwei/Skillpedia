@@ -1,6 +1,6 @@
 ---
 name: libreoffice-writer-count-words
-description: Count the words in the document using the Word Count dialog status; returns the status bar text with word and character counts. Works on LibreOffice Writer; returns Status bar text such as 'Selected: 5 words, 24 characters'.
+description: "Count the words in the document using the Word Count dialog status; returns the status bar text with word and character counts. Works on LibreOffice Writer; returns Status bar text such as 'Selected: 5 words, 24 characters'."
 ---
 
 # Libreoffice Writer Count Words

@@ -1,7 +1,7 @@
 ---
 name: capability
 description: Search, compare, vet, understand, adopt, and guide agent capabilities such as skills, CLIs, MCP servers, and libraries. Use when someone needs candidates, a tool comparison, a security check before install, a deep tool brief, a verified install, or a durable tool guide.
-argument-hint: [search | compare | vet | understand | adopt | guide] <target>
+argument-hint: "[search | compare | vet | understand | adopt | guide] <target>"
 ---
 
 # Capability
