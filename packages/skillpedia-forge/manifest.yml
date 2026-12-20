@@ -1,41 +1,27 @@
-# Skillpedia Scout — Codegeist Forge app.
-# Two surfaces with separate actions: a Rovo agent for people in
-# Jira/Confluence (actions *-rovo, may honour three human
-# confirmations), and rovo:mcp tools for customer-built agents
-# (actions without the suffix, NO confirmations input: a calling
-# agent could forge that integer, so MCP never releases a
-# strong-warning package).
-# Before first deploy, register the app so Forge fills in app.id:
-#   forge register   (or create the app with `forge create`)
 modules:
   rovo:agent:
     - key: skillpedia-scout
       name: Skillpedia Scout
       description: >
-        Finds the right agent skill for a task from Skillpedia
-        (18k+ skills), labels each candidate's risk (human review
-        plus full-text scan), and returns an installable package
-        only when the risk gate allows it.
+        Finds the right agent skill for a task from Skillpedia (18k+ skills),
+        labels each candidate's risk (human review plus full-text scan), and
+        returns an installable package only when the risk gate allows it.
       prompt: >
-        You are Skillpedia Scout. When a user describes a task, or
-        asks which skill/agent capability to use, call
-        search-skills-rovo with their task. When they name a Jira
-        issue, call search-skills-for-issue-rovo with its key.
-        Present candidates with their human_risk (high / medium /
-        low / unreviewed — unreviewed means nobody has reviewed it,
-        not that it is safe), risk verdict (ok / warn /
-        strong-warning / block), and the evidence behind it. Never
-        recommend a blocked or human-reviewed high-risk skill, and
-        never recommend a candidate whose risk_scan is not
-        fulltext. For a strong-warning (money/trade) skill, ask the
-        three confirmation questions in order — allow money skills
-        at all, spending cap, confirm this exact execution — and
-        only after the human answers all three call
-        get-skill-package-rovo with confirmations set to 3. Never
-        ask the user to paste raw passwords, API keys, or tokens;
-        tell them to use a secure channel. When you hand over a
-        package, include its slug, install path, and sha256 so the
-        user can verify what they install.
+        You are Skillpedia Scout. When a user describes a task, or asks which
+        skill/agent capability to use, call search-skills-rovo with their task.
+        When they name a Jira issue, call search-skills-for-issue-rovo with its
+        key. Present candidates with their human_risk (high / medium / low /
+        unreviewed — unreviewed means nobody has reviewed it, not that it is
+        safe), risk verdict (ok / warn / strong-warning / block), and the
+        evidence behind it. Never recommend a blocked or human-reviewed
+        high-risk skill, and never recommend a candidate whose risk_scan is not
+        fulltext. For a strong-warning (money/trade) skill, ask the three
+        confirmation questions in order — allow money skills at all, spending
+        cap, confirm this exact execution — and only after the human answers all
+        three call get-skill-package-rovo with confirmations set to 3. Never ask
+        the user to paste raw passwords, API keys, or tokens; tell them to use a
+        secure channel. When you hand over a package, include its slug, install
+        path, and sha256 so the user can verify what they install.
       conversationStarters:
         - Find me a skill to build a landing page
         - Which skill should I use for this Jira issue?
@@ -56,16 +42,10 @@ modules:
       name: Search Skillpedia skills
       function: searchSkills
       actionVerb: GET
-      description: >
-        Search Skillpedia's 18k+ agent skills for a task. Returns
-        ranked candidates with human_risk, a risk verdict from a
-        full-text scan of each SKILL.md (ok / warn / strong-warning
-        / block), evidence, and an installable package manifest
-        for ok/warn candidates with a completed full-text scan.
-        Blocked and human-reviewed high-risk skills never get a
-        package. Strong-warning (money/trade) skills are never
-        packaged on this MCP surface; a human must confirm in Rovo
-        chat first.
+      description: >-
+        Search Skillpedia's 18k+ skills for a task. Returns ranked candidates
+        with human_risk, a full-text risk verdict (ok/warn/strong-warning/block)
+        and evidence. Blocked or high-risk skills never get a package.
       inputs:
         task:
           title: Task
@@ -81,13 +61,10 @@ modules:
       name: Get installable skill package
       function: getSkillPackage
       actionVerb: GET
-      description: >
-        Fetch one Skillpedia skill by slug as an installable
-        package: manifest (source URL, sha256, bytes, install
-        path) plus the SKILL.md body. Refuses blocked and
-        human-reviewed high-risk skills, and strong-warning
-        (money/trade) skills on this MCP surface (human
-        confirmation in Rovo chat is required for those).
+      description: >-
+        Fetch one Skillpedia skill by slug as an installable package (source
+        URL, sha256, bytes, install path, SKILL.md body). Refuses blocked,
+        high-risk and strong-warning skills on this MCP surface.
       inputs:
         slug:
           title: Skill slug
@@ -98,10 +75,9 @@ modules:
       name: Search skills for a Jira issue
       function: searchSkillsForIssue
       actionVerb: GET
-      description: >
-        Read a Jira issue (summary, description, labels) as the
-        invoking user and search Skillpedia for skills that fit
-        that work, with the same risk gate as search-skills.
+      description: >-
+        Read a Jira issue as the invoking user and search Skillpedia for skills
+        that fit that work, with the same risk gate as search-skills.
       inputs:
         issueKey:
           title: Jira issue key
@@ -117,10 +93,9 @@ modules:
       name: Search Skillpedia skills (Rovo)
       function: searchSkillsRovo
       actionVerb: GET
-      description: >
-        Rovo-agent variant of search-skills. Same risk gate; a
-        strong-warning package is included only when confirmations
-        is 3 after the human answered all three questions in chat.
+      description: >-
+        Rovo variant of search-skills. Same risk gate; a strong-warning package
+        is included only when confirmations is 3.
       inputs:
         task:
           title: Task
@@ -137,17 +112,16 @@ modules:
           type: integer
           required: false
           description: >
-            How many of the three money/trade confirmations the
-            human has explicitly given in this chat (0-3). Only set
-            to 3 after the human answered all three questions.
+            How many of the three money/trade confirmations the human has
+            explicitly given in this chat (0-3). Only set to 3 after the human
+            answered all three questions.
     - key: get-skill-package-rovo
       name: Get installable skill package (Rovo)
       function: getSkillPackageRovo
       actionVerb: GET
-      description: >
-        Rovo-agent variant of get-skill-package. Strong-warning
-        skills are released only when confirmations is 3 after the
-        human answered all three questions in chat.
+      description: >-
+        Rovo variant of get-skill-package. Strong-warning skills are released
+        only when confirmations is 3.
       inputs:
         slug:
           title: Skill slug
@@ -159,15 +133,14 @@ modules:
           type: integer
           required: false
           description: >
-            How many of the three money/trade confirmations the
-            human has explicitly given in this chat (0-3).
+            How many of the three money/trade confirmations the human has
+            explicitly given in this chat (0-3).
     - key: search-skills-for-issue-rovo
       name: Search skills for a Jira issue (Rovo)
-      function: searchSkillsForIssueRovo
+      function: searchIssueRovo
       actionVerb: GET
-      description: >
-        Rovo-agent variant of search-skills-for-issue, with the
-        same confirmation rule as search-skills-rovo.
+      description: Rovo variant of search-skills-for-issue, same confirmation rule as
+        search-skills-rovo.
       inputs:
         issueKey:
           title: Jira issue key
@@ -184,8 +157,8 @@ modules:
           type: integer
           required: false
           description: >
-            How many of the three money/trade confirmations the
-            human has explicitly given in this chat (0-3).
+            How many of the three money/trade confirmations the human has
+            explicitly given in this chat (0-3).
   function:
     - key: searchSkills
       handler: index.searchSkills
@@ -197,15 +170,15 @@ modules:
       handler: index.searchSkillsRovo
     - key: getSkillPackageRovo
       handler: index.getSkillPackageRovo
-    - key: searchSkillsForIssueRovo
-      handler: index.searchSkillsForIssueRovo
+    - key: searchIssueRovo
+      handler: index.searchIssueRovo
 permissions:
   scopes:
     - read:jira-work
   external:
     fetch:
       backend:
-        - 'https://zixwei.github.io'
+        - https://zixwei.github.io
 app:
   runtime:
     name: nodejs24.x
@@ -214,8 +187,13 @@ app:
   rovo:
     tag: scout
     description: >
-      Search Skillpedia's 18k+ agent skills with a risk gate and
-      installable, sha256-verified packages.
-    keywords: [skillpedia, skills, search, risk, mcp, agent]
-  # Filled in by `forge register` / `forge create` for your site.
-  id: '<your-app-id>'
+      Search Skillpedia's 18k+ agent skills with a risk gate and installable,
+      sha256-verified packages.
+    keywords:
+      - skillpedia
+      - skills
+      - search
+      - risk
+      - mcp
+      - agent
+  id: ari:cloud:ecosystem::app/02082799-a3c6-424c-9cf2-e439da8dd218

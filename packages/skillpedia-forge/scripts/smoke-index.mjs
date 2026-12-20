@@ -9,7 +9,7 @@ import * as handlers from '../src/index.js';
 for (const name of [
   'searchSkills', 'getSkillPackage', 'searchSkillsForIssue',
   'searchSkillsRovo', 'getSkillPackageRovo',
-  'searchSkillsForIssueRovo',
+  'searchIssueRovo',
 ]) {
   assert.equal(typeof handlers[name], 'function', `${name} exported`);
 }
@@ -25,7 +25,7 @@ assert.match(
   (await handlers.searchSkillsForIssue({ issueKey: 'nope' })).error,
   /invalid Jira issue key/);
 assert.match(
-  (await handlers.searchSkillsForIssueRovo({})).error,
+  (await handlers.searchIssueRovo({})).error,
   /invalid Jira issue key/);
 await assert.rejects(
   () => handlers.searchSkills({ task: '  ', confirmations: 3 }),
