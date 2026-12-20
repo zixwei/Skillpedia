@@ -1,6 +1,6 @@
 ---
 name: backlink-outreach
-description: Find, evaluate, pitch and track natural backlink and content partnerships. Prospects come from the GEO citation data rather than a generic blog search: the targets are the pages an AI already cites when answering your category questions. Research runs on the Monid tool layer (web search and scrape, authority metrics, company enrichment, email validation). Triggers "backlink", "link building", "outreach email", "who is citing us", "find link partners", "guest placement", "backlink-outreach". Research and drafting are always allowed; SENDING, PUBLISHING and PROMISING a link are never done without an explicit instruction.
+description: "Find, evaluate, pitch and track natural backlink and content partnerships. Prospects come from the GEO citation data rather than a generic blog search: the targets are the pages an AI already cites when answering your category questions. Research runs on the Monid tool layer (web search and scrape, authority metrics, company enrichment, email validation). Triggers \"backlink\", \"link building\", \"outreach email\", \"who is citing us\", \"find link partners\", \"guest placement\", \"backlink-outreach\". Research and drafting are always allowed; SENDING, PUBLISHING and PROMISING a link are never done without an explicit instruction."
 ---
 
 > 边界:对外发信/外链触达须用户当次同意, API 密钥只走密钥库。

@@ -1,6 +1,6 @@
 ---
 name: libreoffice-writer-find-next
-description: Find the next occurrence of a search text in the Writer document and select it. Returns the status bar text, which shows 'Selected: ...' when a match was found. Works on LibreOffice Writer; returns Status bar text including the selection count of the found match.
+description: "Find the next occurrence of a search text in the Writer document and select it. Returns the status bar text, which shows 'Selected: ...' when a match was found. Works on LibreOffice Writer; returns Status bar text including the selection count of the found match."
 ---
 
 # Libreoffice Writer Find Next

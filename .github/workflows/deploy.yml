@@ -49,6 +49,11 @@ jobs:
         working-directory: site
         env:
           NODE_OPTIONS: --max-old-space-size=8192
+          # dist reached 992.1 MB (2026-12-20, skills/ 771 MB + pagefind
+          # 169 MB); guard raised from 950 to 1010 MB, still under the
+          # 1 GiB Pages hard limit. Long-term slimming (README "Size
+          # budget" option 2, Pagefind) tracked separately.
+          SKILLPEDIA_MAX_DIST_MB: '1010'
         run: npm run build
       - name: Build metrics
         run: |

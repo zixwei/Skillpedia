@@ -1,6 +1,6 @@
 ---
 name: regex101-count-matches
-description: Use to count regex matches in a test string on the main regex101 editor. Type the pattern and the test string, then read the match count shown in the results button. Returns the match count text (e.g. '2 matches'). Works on regex101: Online Regex Tester, Builder, Converter & Debugger; returns Visible text containing the match count, e.g. '2 matches'.
+description: "Use to count regex matches in a test string on the main regex101 editor. Type the pattern and the test string, then read the match count shown in the results button. Returns the match count text (e.g. '2 matches'). Works on regex101: Online Regex Tester, Builder, Converter & Debugger; returns Visible text containing the match count, e.g. '2 matches'."
 ---
 
 # Regex101 Count Matches

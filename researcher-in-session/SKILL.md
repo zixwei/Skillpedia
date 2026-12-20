@@ -1,6 +1,6 @@
 ---
 name: researcher-in-session
-description: Use when a person who has Jason installed asks to find out or check something about an account or a person, in any words - who decides at this company, is this person still in that role, or a list to look into - and wants the researcher's judgement in the conversation: what was established and what was not, what stays a quick look, and what becomes research work items. This is the skill that researches in a session with Jason, and it uses `sdr-operations` as its method.
+description: "Use when a person who has Jason installed asks to find out or check something about an account or a person, in any words - who decides at this company, is this person still in that role, or a list to look into - and wants the researcher's judgement in the conversation: what was established and what was not, what stays a quick look, and what becomes research work items. This is the skill that researches in a session with Jason, and it uses `sdr-operations` as its method."
 metadata:
   status: draft
 ---
