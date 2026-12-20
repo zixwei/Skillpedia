@@ -1,0 +1,112 @@
+# Realistic 3D shots
+
+With `shots` on, a shot is `shots/NAME.json` in the project: the models (`.glb` or `.gltf` files in the project), the light (`world.hdri`: one of Blender's `studio`, `city`, `courtyard`, `forest`, `interior`, `night`, `sunrise`, `sunset`, or a `.exr`/`.hdr` file in the project), the camera (`lens`, `elevation`, `dof` on one asset), its moves between marks (`orbit`, `push_in`, `pull_out`, `crane`, each with an `amount`), what moves the models (`motion`, below), and the marks in order. `start` and `end` are marks every shot has. Nothing else is part of a shot yet; a key it does not know is an error.
+
+```json
+{"assets": {"heart": {"file": "research/assets/heart.glb"}},
+ "world": {"hdri": "studio"},
+ "camera": {"lens": 50, "moves": [{"from": "open", "to": "close", "move": "orbit", "amount": 90}]},
+ "marks": ["open", "close"]}
+```
+
+- `manimvox shots status` lists the render engines (`blender`; `fake`, flat colours for tests) and whether each works here. `series.json` `"shots": {"engine": "blender"}` picks one; `blender` is the default.
+- `manimvox shots check NAME` checks the shot and warns about a model or HDRI with no source or licence in `research/assets.json`: record it before the video is shared.
+- `manimvox shots preview NAME --at MARK` renders one frame (960x540, EEVEE, a few seconds) into `build/shots/NAME/`. Look at it, fix the shot, preview again; an unchanged frame comes from the cache. `--at` also takes seconds.
+- `manimvox shots render NAME` renders every frame as a draft (854x480, 10 fps, EEVEE); `--quality final` is 1920x1080, 30 fps, Cycles with motion blur and depth of field, and takes about a minute a frame on a laptop GPU, so render a final only when the user wants one. Frames go in `build/shots/NAME/<quality>-<engine>-<key>/`, are cached, and an interrupted render goes on from the frames already there.
+- As in any video, the last frame is one frame before `end`, so a move that ends at `end` is a frame short of its amount there; `preview --at end` shows where it arrives. A `.gltf` model's `.bin` and texture files must be in the project too.
+- **Place:** per asset, `"gear": {"file": "...", "at": [1.5, 0, 0], "turn": 30, "size": 0.4}`. `at` stands the model with the middle of its underside at `[right, up, toward the camera]` in metres, `turn` faces it (degrees about the vertical) and `size` scales it so its longest side is that many metres. Places are relative to one another: the camera frames the models together and the lowest stands on the ground. Each is optional: without `at` the model stays where its file places it (a `turn` or `size` keeps the middle of its underside there), so parts exported from one scene still line up. Give models made apart an `at` each, and a `size` when their files' units differ, so they stand side by side instead of one inside another; `shots check` warns when two models without a `size` differ about 100 times or more in size in their files. `shots check` lists where each placed asset stands.
+- On its own (`shots preview`, `shots render`) a shot's marks are 2 s apart unless `--time MARK=SECONDS` (repeatable) or `--length SECONDS` says otherwise; in an episode the narration places them.
+
+## Motion
+
+`motion` moves any asset between two marks: a model's own animations, a motion capture on its skeleton, or the whole model. It is generic: a gear turning, a heart beating, a valve opening, a part sliding out of a machine, a figure walking.
+
+```json
+"motion": [{"asset": "pump", "play": "Spin", "from": "start", "to": "end", "loop": true},
+           {"asset": "lid", "move": [0, 0.6, 0], "turn": 30, "from": "open", "to": "close"},
+           {"asset": "walker", "bvh": "research/assets/walk.bvh", "from": "open", "to": "end"}]
+```
+
+- **`play`** runs one of the model's own glTF animations: its name, `#N` for an unnamed one (from 0), or `true` when it has only one. `shots check` names the ones it has when you name another. Playing them needs Blender 4.4 or later. `speed` (1) plays it faster or slower; `loop` (false) starts it over until `to`, else it plays once and holds its last pose. Before its first clip a model stands in that clip's first pose, and between clips it holds the pose the last one ended in. A model with animations that no `play` runs stands still in its first animation's first pose. Two clips on one asset may follow each other but not overlap; parts one clip leaves alone keep the pose the last clip left them in. A loop that ends on a whole loop holds its last pose. A model with two animations of one name cannot play either: rename one in the model. Morph (shape-key) animation is not played: a model that morphs stands in its first shape.
+- **`bvh`** puts a BVH motion capture on the model's skeleton (a glTF skin). Its joints pair with the model's bones by name, ignoring case, `_` and a prefix such as `mixamorig:`; when the names differ, pair them in `"bones": {"Hips": "torso_joint_1", "LeftUpLeg": "leg_L_1"}`. `shots check` warns about joints that paired by name with no bone, or that share a bone or a loose name with another (`Spine_1`, `Spine1`), since they stay still. A bone Blender renames (two bones of one name, or a name over 63 bytes) cannot be paired: rename it in the model. Each bone first turns to match how its joint stands at rest (a T-pose against legs apart, say), and the root moves as the figure does, scaled to the model's height. `face` (degrees) turns the BVH figure about the vertical when it faces another way than the model. Record a `.bvh` like any asset (`manimvox assets add FILE --licence ... --credit ...`).
+- **`turn`** (degrees about the vertical, through the model's middle), **`move`** (`[right, up, toward the camera]` as the camera starts, in subject radii) and **`scale`** (a factor) move the whole model, eased between the two marks (a scale grows at an even rate); several may overlap, and they add up (scales multiply). They work on any model, animated or not.
+- The camera frames every place the models go during the shot, whether a clip walks them there or `turn`, `move` and `scale` take them, so nothing leaves the picture, and the ground and lamps cover all of it; a model that travels far is framed smaller all through the shot. To follow it close instead, move the camera with it (`dolly`, `pull_out`). Preview a few marks to check.
+
+## Models made in Blender
+
+A model that no file has can be made in Blender from a recipe, `research/models/NAME.json`; `manimvox assets add make:NAME` (tool `fetch_asset`, url `make:NAME`) runs Blender once, saves `research/assets/NAME.glb` and records its licence and credit. Running it again rebuilds it only when the recipe or a file it reads changed; a file changed by hand is never built over. The recipe names its `maker`:
+
+```json
+{"maker": "script", "file": "research/models/gears.py", "addons": ["add_mesh_extra_objects"],
+ "reads": ["research/models/steel.png"], "licence": "CC0-1.0", "credit": "Gear train made for this video"}
+{"maker": "blend", "file": "research/models/robot.blend", "collection": "Robot", "licence": "CC0-1.0", "credit": "..."}
+{"maker": "mpfb", "body": {"sex": "female", "age": 34, "height": 0.55, "african": 1},
+ "hair": "ponytail01", "clothes": ["female_casualsuit01", "shoes02"]}
+```
+
+- **`script`** builds anything Blender can: a Blender Python script of the project, run in an empty scene with the add-ons in `addons` enabled (an extension is `bl_ext.blender_org.NAME`). Keyframed animations it makes are saved with the model, so a shot can `play` them. `reads` lists the other project files it reads (textures, data), so a change to one rebuilds it; the project modules it imports are found and count too, but a file it opens and `reads` does not list does not. It runs as the project's own code.
+- **`blend`** saves one `collection` of a `.blend` made in Blender.
+- **`mpfb`** makes a realistic human from settings: `body` (`sex`, `age` in years, and `height`, `weight`, `muscle`, `proportions`, `african`, `asian`, `caucasian` from 0 to 1), `skin` (by default one for its age, sex and race), `hair`, `eyebrows`, `eyelashes`, `clothes` (names from MakeHuman's system assets; a wrong name lists the ones there are) and `rig` (`cmu_mb` by default, whose bones are named as CMU motion capture's joints, so a CMU `.bvh` pairs by name; `mixamo` for Mixamo's). It needs MPFB installed in Blender (`blender --online-mode --command extension install -s -e mpfb`) and MakeHuman's CC0 system assets; ask the user before installing either. The model is CC0 and credited to MakeHuman; an asset that is not CC0 is refused.
+
+A `script` or `blend` model states its `licence` and `credit` in the recipe (or `--licence` and `--credit`, which win). A model is built again when its recipe or its files change; after a new Blender, MPFB or asset pack, delete the `.glb` to build it again. Models made apart usually stand on one spot, one inside another: place them side by side with `at` (and `size`).
+
+## Presets
+
+Presets are optional: they name a look so you do not tune numbers. `manimvox shots presets` (`list_presets`) lists them.
+
+- **Material**, per asset: `"assets": {"heart": {"file": "...", "material": "muscle", "color": "#a52a2a"}}`. `skin`, `bone`, `muscle`, `blood`, `metal`, `glass`, `plastic`, `xray`; `color` tints it. Without one, the model keeps the materials in its file.
+- **Light**: `"world": {"light": "clinical"}`. `studio`, `clinical`, `dramatic`, `sunset`, `night`: each picks an HDRI, its strength, the background the camera sees and lamps around the subject. `hdri` and `strength` given beside it win. Without one, the HDRI alone lights the shot.
+- **Camera moves** (in `camera.moves`, between two marks): `orbit`, `push_in`, `pull_out`, `crane`, `dolly` (slide sideways, `amount` in subject radii), `handheld` (a gentle shake, `amount` 0 to 1), and `rack_focus`, which moves the depth of field's focus to another asset (`"focus": "valve"`; needs `camera.dof`, and shows in a final only).
+- **The project's own**: `shots/presets.json` adds materials and lights, each starting from a built-in with `like` and changing a few values. A name may not be a built-in's.
+
+```json
+{"materials": {"enamel": {"like": "bone", "color": "#f4f1e8", "roughness": 0.15, "coat": 0.5}},
+ "lights": {"lab": {"like": "clinical", "background": "#ffffff",
+                    "lamps": [{"kind": "area", "azimuth": -40, "elevation": 45, "power": 800, "kelvin": 6500}]}}}
+```
+
+A material takes `like`, `color`, `emission` (#rrggbb), and `roughness`, `metallic`, `transmission`, `subsurface`, `coat`, `sheen` (0 to 1), `ior`, `emission_strength`. A light takes `like`, `hdri`, `strength`, `background` (#rrggbb, or null for the HDRI) and `lamps`, which replace the built-in's: each `kind` (`area` or `sun`), `azimuth` (0 is where the camera starts, positive to its right), `elevation`, `distance` (subject radii), `power` (watts; a sun's strength), `kelvin`, `size` (subject radii; a sun's angle in degrees). Your own models are any glTF in the project, made however you like. To fetch one: `manimvox assets add https://polyhaven.com/a/<id>` (CC0 models and HDRIs), `bodyparts3d:<organ>` (anatomy), a Smithsonian 3D `.glb` link with `--licence`, or a file you downloaded with `--licence` and `--credit`; each is recorded for its credit line and `shots check` stops warning about it.
+
+## In an episode
+
+```python
+heart = self.shot("heart", shown=False)                 # the whole frame, under Manim's picture
+self.say("This is the heart, from the front.", heart.show())
+self.say("Each beat starts here.", heart.mark("beat"))  # the shot's mark "beat" is now
+self.say("Now look inside.", heart.mark("close"), FadeIn(label))
+self.play(heart.hide())
+```
+
+- A shot's own clock starts when it first comes on screen: its `start` mark is the moment of `self.shot(NAME)`, or with `shown=False` the moment its first `show()` begins, so its camera moves are seen from the start. Its `end` is when its last `hide()` has finished (or the episode ends). `mark(NAME)` places one of its marks at the moment the play holding it begins; a mark the episode does not place comes 2 s after the one before it. Place each mark once, in the order the shot lists them.
+- `place="framed", box=MOBJECT` shows the shot inside that mobject's bounds as they are when the shot is made, rendered at the box's own shape, so nothing is cropped; draw the box's border with Manim if you want one. The default is the whole frame.
+- The shot is drawn under Manim's picture, so labels, arrows and equations stay on top and crisp. `show()` and `hide()` fade it like any animation.
+- `manimvox draft` renders the shots as drafts (EEVEE, at the draft's size and 10 fps; a draft without Blender draws them with the fake engine and says so); `manimvox render` renders them as finals (Cycles, 1080p30, about a minute a frame on a laptop GPU: ask the user before a long final). Both reuse a shot's frames while the shot, its files and its marks are unchanged.
+- Before rendering an episode, `shots preview NAME --at MARK` is the quick way to fix how a shot looks.
+
+## Where it renders
+
+A final in Cycles takes about a minute a frame on a laptop, so it can render elsewhere: on a Flamenco render farm the user runs (Blender Studio's open render manager), or on cloud GPUs rented from Modal. Previews and drafts render on this machine unless `--where` says otherwise; `series.json` `"shots": {"where": "flamenco"}` (or `"modal"`) sends finals there.
+
+### On Modal's cloud GPUs
+
+```json
+"shots": {"where": "modal", "modal": {"gpu": "L40S", "gpus": 10}}
+```
+
+- Needs `manimvox[modal]` (Modal's Python SDK; ask the user before installing it) and the user's Modal account with a payment method: `modal token new` logs in, or `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET`. `manimvox shots status` says whether both are there.
+- A render builds one image with Blender's Linux build (`"blender"`, 5.3.1; Modal caches it after its first build, which takes a few minutes), puts the bridge, the job and the project files it reads on a Volume that lasts only for the render, and renders `"chunk"` frames a call (4) on up to `"gpus"` GPUs at once (10, the limit of Modal's Starter plan). A call still running after `"timeout"` minutes (60) is stopped, so a GPU whose Blender hangs is paid for that long at most. A project file that is outside the project, or links outside it, is refused before anything is sent. `"gpu"` is one of Modal's types: `T4`, `L4`, `A10`, `L40S` (the default), `A100-40GB`, `A100-80GB`, `RTX-PRO-6000`, `H100`, `H200`, `B200`.
+- **It costs money.** GPUs are billed by the second; the question before a render says the GPU's hourly price and, from this project's earlier renders, about what the frames cost (with no earlier render, it says the total is not known). Ask the user, and pass `--yes` (tools: `allow_upload=true`) only with their go-ahead, as for a farm.
+- Frames are written into the shot's cache as each call returns, and the app stops when the render ends or manimvox stops, so nothing goes on billing; when one call fails the frames from the others are still kept. The same render run again renders only the frames still missing.
+
+### On a Flamenco farm
+
+```json
+"shots": {"where": "flamenco", "flamenco": {"manager": "http://farm.local:8080"}}
+```
+
+- The farm's shared storage must be mounted on this machine: manimvox copies the bridge, the shot's job and the project files it reads there, and copies each frame back as it lands. The Manager says where its storage is; when this machine sees it at another path, set `"storage"`. Paths go to the farm as this machine sees them, as Flamenco's own Blender add-on sends them, and the Manager's two-way variables give each worker its own; set `"worker_storage"` only to name the workers' path yourself. When this machine reaches the web through a proxy (`HTTPS_PROXY`), add the Manager's host to `no_proxy` so its requests go to it directly. `"chunk"` is the frames each task renders (10); `"wait"` is the minutes a job may wait for a worker (queued or paused) before the render stops (30; 0 for no limit).
+- Once, the user copies the job type (`manimvox/shots/blender/manimvox_shot.js` in the installed package; `shots status` prints its path) into the folder named `scripts` next to `flamenco-manager`. It needs Flamenco 3.5 or later, and every worker needs Blender 4.2 or later.
+- `manimvox shots status` (tool `shots_status`) says whether the farm is reachable, has the job type and its storage is mounted, and which target a final uses.
+- **Ask the user first.** A farm receives the shot's scene and the project files it reads, so a render there stops with the question (what is sent, where, how many frames and about how long, from this project's earlier renders) until the user agrees: `--yes`, or `MANIMVOX_ALLOW_UPLOAD=1`, or the tools' `allow_upload=true`. `MANIMVOX_ASSUME_YES=1` is not that agreement. An episode's `manimvox render` asks once, for its first shot with frames to render; a shot whose frames are all cached sends nothing, asks nothing and needs no farm.
+- `manimvox shots render NAME --quality final --where flamenco` renders one shot there; `manimvox render EPISODE --where flamenco` renders an episode's shots there. `--where local` renders here whatever `series.json` says.
+- A farm job keeps running if manimvox is stopped, or when it waited past `"wait"`; the same render run again waits for it rather than submitting it twice, and renders only the frames still missing. Stop a job in the Manager's web page.
