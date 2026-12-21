@@ -179,6 +179,7 @@ permissions:
     fetch:
       backend:
         - https://zixwei.github.io
+        - https://raw.githubusercontent.com
 app:
   runtime:
     name: nodejs24.x

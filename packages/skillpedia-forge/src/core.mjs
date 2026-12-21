@@ -25,8 +25,12 @@ export const COMPACT_INDEX_URL =
 export const INDEX_URL = COMPACT_INDEX_URL;
 export const COMPACT_SCHEMA = 'skillpedia-compact-index/1';
 export const MAX_INDEX_BYTES = 5_000_000;
+// SKILL.md bodies are served from the pinned raw original at the
+// compact index's commit (site stopped copying api/skills/*.md into
+// dist on 2026-12-16; that prefix 404s). Rebuilt from slug+commit
+// only, never from an index-provided md URL.
 export const SKILL_MD_PREFIX =
-  'https://zixwei.github.io/Skillpedia/api/skills/';
+  'https://raw.githubusercontent.com/zixwei/Skillpedia/';
 export const PAGE_PREFIX = 'https://zixwei.github.io/Skillpedia/skills/';
 
 // task type -> keyword expansion (zh + en; descriptions are mostly en)
@@ -194,7 +198,7 @@ export function riskOf(skill, body) {
   };
 }
 
-export function packageManifest(skill, body, verdict) {
+export function packageManifest(skill, body, verdict, commit) {
   if (!['ok', 'warn', 'strong-warning'].includes(verdict)) {
     throw new Error(`no package for risk verdict ${JSON.stringify(verdict)}`);
   }
@@ -212,7 +216,7 @@ export function packageManifest(skill, body, verdict) {
     format: 'skill-md',
     slug: skill.slug,
     name: skill.name ?? null,
-    source_url: skillMdUrl(skill),
+    source_url: skillMdUrl(skill, commit),
     page_url: pageUrl(skill),
     sha256: createHash('sha256').update(raw).digest('hex'),
     bytes: raw.length,
@@ -228,10 +232,14 @@ export function packageManifest(skill, body, verdict) {
 // URLs are rebuilt from the validated slug only. Index md/url are
 // never trusted: slug A must not package or link slug B's body/page,
 // on-site or off.
-export function skillMdUrl(skill) {
+export function skillMdUrl(skill, commit) {
   const slug = skill && typeof skill === 'object' ? skill.slug : skill;
   if (!validSlug(slug)) throw new Error('unsafe skill slug; no SKILL.md URL');
-  return `${SKILL_MD_PREFIX}${encodeURIComponent(slug)}.md`;
+  if (!/^[0-9a-f]{40}$/.test(commit ?? '')) {
+    throw new Error('no pinned index commit; no SKILL.md URL');
+  }
+  return `${SKILL_MD_PREFIX}${commit}/` +
+    `${encodeURIComponent(slug)}/SKILL.md`;
 }
 
 export function pageUrl(skill) {
@@ -394,7 +402,7 @@ export function buildResult(task, ranking, bodies, confirmations, options) {
     }
     if (fulltext && (verdict === 'ok' || verdict === 'warn' ||
         (verdict === 'strong-warning' && allowConf && conf >= 3))) {
-      c.package = packageManifest(s, body, verdict);
+      c.package = packageManifest(s, body, verdict, options?.commit);
     }
     return c;
   });
@@ -462,7 +470,7 @@ export function gatedPackage(skill, body, confirmations, options) {
   const CAP = 200000;
   return {
     ...base,
-    package: packageManifest(skill, body, verdict),
+    package: packageManifest(skill, body, verdict, options?.commit),
     confirmations: conf,
     skill_md: body.slice(0, CAP),
     skill_md_truncated: body.length > CAP,

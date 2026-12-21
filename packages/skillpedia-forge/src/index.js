@@ -42,9 +42,9 @@ function loadIndex() {
   return indexPromise;
 }
 
-async function fetchBody(skill) {
+async function fetchBody(skill, commit) {
   try {
-    const res = await api.fetch(skillMdUrl(skill));
+    const res = await api.fetch(skillMdUrl(skill, commit));
     if (!res.ok) return null;
     const body = await res.text();
     return body.length > 0 ? body : null;
@@ -62,11 +62,12 @@ async function search(task, limit, confirmations, surface) {
   const bodies = new Map(
     await Promise.all(ranking.ranked.map(async ({ skill }) => [
       skill.slug,
-      await fetchBody(skill),
+      await fetchBody(skill, index.commit),
     ])),
   );
   return buildResult(task, ranking, bodies, confirmations, {
     allowConfirmations: surface === 'rovo',
+    commit: index.commit,
   });
 }
 
@@ -79,9 +80,10 @@ async function getPackage(payload, surface) {
   const index = await loadIndex();
   const skill = findSkill(index, slug);
   if (!skill) return { slug, error: 'skill not found in Skillpedia index' };
-  const body = await fetchBody(skill);
+  const body = await fetchBody(skill, index.commit);
   return gatedPackage(skill, body, confirmations, {
     allowConfirmations: surface === 'rovo',
+    commit: index.commit,
   });
 }
 

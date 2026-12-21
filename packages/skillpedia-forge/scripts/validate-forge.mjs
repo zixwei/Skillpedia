@@ -89,8 +89,9 @@ check(JSON.stringify(manifest?.permissions?.scopes) ===
   'only scope is read:jira-work');
 check(JSON.stringify(
   manifest?.permissions?.external?.fetch?.backend) ===
-  JSON.stringify(['https://zixwei.github.io']),
-  'egress allowlist is only https://zixwei.github.io');
+  JSON.stringify(['https://zixwei.github.io',
+    'https://raw.githubusercontent.com']),
+  'egress allowlist is github.io index + raw SKILL.md bodies');
 check(manifest?.app?.runtime?.name?.startsWith('nodejs'),
   'app runtime is nodejs');
 check(pkg.license === 'UNLICENSED',
@@ -110,5 +111,4 @@ console.log(
   `${agentActions.length} Rovo actions)`);
 console.log(
   'validate-forge: UNKNOWN real forge deploy/install, Rovo ' +
-  'conversation, MCP endpoint (needs an Atlassian site; app.id ' +
-  'is still the register placeholder)');
+  'conversation, MCP endpoint (needs an Atlassian site)');
