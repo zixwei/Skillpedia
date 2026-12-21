@@ -58,9 +58,11 @@ const BODIES = new Map([
   ['landing-medium', '# Landing\nWrite html and css.'],
 ]);
 
+const COMMIT = '1eb3df519eeac139833b967dc685780b1e9a68e4';
 function search(task, confirmations = 0, options) {
   const ranking = rankSkills(INDEX, task, 10);
-  return buildResult(task, ranking, BODIES, confirmations, options);
+  return buildResult(task, ranking, BODIES, confirmations,
+    { commit: COMMIT, ...options });
 }
 
 test('search ranks, skips malformed + duplicate entries, gates risk', () => {
@@ -93,7 +95,7 @@ test('search ranks, skips malformed + duplicate entries, gates risk', () => {
 });
 
 test('strong-warning package only after three confirmations on Rovo', () => {
-  const rovo = { allowConfirmations: true };
+  const rovo = { allowConfirmations: true, commit: COMMIT };
   const r = search('landing page', 3, rovo);
   const shop = r.candidates.find((c) => c.slug === 'shop-checkout');
   assert.ok(shop.package.sha256);
@@ -114,7 +116,7 @@ test('MCP surface: forged confirmations:3 never releases a package', () => {
   assert.equal(shop.package, undefined);
   assert.match(shop.confirmation_note, /MCP surface cannot release/);
   const skill = INDEX.skills[1];
-  const gated = gatedPackage(skill, BODIES.get('shop-checkout'), 3);
+  const gated = gatedPackage(skill, BODIES.get('shop-checkout'), 3, { commit: COMMIT });
   assert.equal(gated.package, undefined);
   assert.equal(gated.skill_md, undefined);
   assert.match(gated.error, /not released on the MCP surface/);
@@ -166,27 +168,34 @@ test('slug and md URL guards', () => {
   // Index md/url are never trusted, off-site or on-site-other-slug:
   // both URLs are rebuilt from the validated slug only.
   assert.equal(
-    skillMdUrl({ slug: 'abc', md: 'https://evil.test/abc.md' }),
-    'https://zixwei.github.io/Skillpedia/api/skills/abc.md');
+    skillMdUrl({ slug: 'abc', md: 'https://evil.test/abc.md' }, COMMIT),
+    `https://raw.githubusercontent.com/zixwei/Skillpedia/${COMMIT}/abc/SKILL.md`);
   assert.equal(
     skillMdUrl({ slug: 'abc',
-      md: 'https://zixwei.github.io/Skillpedia/api/skills/other.md' }),
-    'https://zixwei.github.io/Skillpedia/api/skills/abc.md');
+      md: 'https://raw.githubusercontent.com/zixwei/Skillpedia/x/other/SKILL.md' },
+      COMMIT),
+    `https://raw.githubusercontent.com/zixwei/Skillpedia/${COMMIT}/abc/SKILL.md`);
+  // No pinned commit (or a forged one) -> no body URL at all; the old
+  // api/skills/<slug>.md prefix 404s since 2026-12-16.
+  for (const bad of [undefined, null, '', 'main', '../x', COMMIT + 'x']) {
+    assert.throws(() => skillMdUrl({ slug: 'abc' }, bad),
+      /pinned index commit/, String(bad));
+  }
   assert.equal(
     pageUrl({ slug: 'abc',
       url: 'https://zixwei.github.io/Skillpedia/skills/other/' }),
     'https://zixwei.github.io/Skillpedia/skills/abc/');
   assert.equal(pageUrl({ slug: 'abc', url: 'https://evil.test/' }),
     'https://zixwei.github.io/Skillpedia/skills/abc/');
-  assert.throws(() => skillMdUrl({ slug: '../x' }), /unsafe/);
+  assert.throws(() => skillMdUrl({ slug: '../x' }, COMMIT), /unsafe/);
   assert.throws(() => pageUrl({ slug: 'a/b' }), /unsafe/);
   const manifest = packageManifest(
     { slug: 'abc', name: 'Abc',
-      md: 'https://zixwei.github.io/Skillpedia/api/skills/other.md',
+      md: 'https://evil.test/other.md',
       url: 'https://evil.test/other/' },
-    '# Abc', 'ok');
+    '# Abc', 'ok', COMMIT);
   assert.equal(manifest.source_url,
-    'https://zixwei.github.io/Skillpedia/api/skills/abc.md');
+    `https://raw.githubusercontent.com/zixwei/Skillpedia/${COMMIT}/abc/SKILL.md`);
   assert.equal(manifest.page_url,
     'https://zixwei.github.io/Skillpedia/skills/abc/');
 });
