@@ -1,0 +1,16 @@
+# Accent Airbrush (black-and-white airbrush illustration with one spot colour)
+
+**Type**: custom, tested in production (pass on colour isolation; title lettering faded, see Known failures)
+
+- **Medium phrase**: "Black-and-white airbrushed fashion illustration with one accent colour, a smooth stylised greyscale digital painting built from simplified tonal shapes on a plain off-white backdrop, only the [object] in vivid [colour], widescreen 16:9." Video anchor: "Black-and-white airbrushed fashion illustration animation with one accent colour: smooth stylised greyscale shading with soft airbrushed gradients, simplified tonal shapes, crisp painted edges, a full range of greys from deep black to near white, the [object] the only coloured thing in the frame, vivid [colour], a plain off-white backdrop, painted, not photographed."
+- **Character design**: as `greyscale-airbrush.md`, plus slightly elongated, graceful fashion-illustration proportions and smooth simplified limbs, which pulled the figure away from a black-and-white photograph. Name the accent object once and call it "the only coloured thing in the image".
+- **Materials / rendering**: every material in greys from deep black to near white; the accent object alone in a vivid colour with smooth airbrushed sheen. Tested with a scarlet silk ribbon.
+- **Light**: soft frontal studio key from slightly above, a gentle wrap of fill.
+- **Motion**: the accent object carries the motion (a ribbon sweeping in an arc and settling into a spiral); the figure makes one gesture per segment; locked camera.
+- **Stability line**: "Strictly black-and-white airbrushed fashion illustration, smooth greyscale gradients, crisp painted edges, the [object] the only colour, vivid [colour], everything else greyscale, plain off-white backdrop that stays empty, stable face and hairline, consistent character drawing throughout."
+- **Guards**: no colour on skin, hair, clothes or the backdrop, no [colour] tint spreading, no sepia tint, no photorealism, no black-and-white photograph look, no photographic skin texture, no live-action look, no 3D rendering, no pencil or ink lines, no hatching, no film grain, no studio equipment, no set or furniture, no second [object].
+- **Known failures**: colour isolation held in all six test takes: red stayed on the ribbon only, with no tint on skin, tulle or backdrop. The figure is the weak point: without the simplified-shapes and fashion-proportion wording the dancer read as a black-and-white photograph. A title painted on the backdrop faded out between about 3 and 5 s in all six takes, with the camera near-locked: first soft spray-edged lettering, then solid hard-edged stencil lettering with "stays fully opaque … still fully visible in the very last frame" in the clip prompt. A likely cause, **untested**: the stability line's "backdrop that stays empty" tells VE to empty the backdrop. To test: drop "that stays empty" (or say "the backdrop keeps only the title lettering") when a scene carries lettering on the backdrop.
+
+Sibling styles: `greyscale-airbrush.md`, `colour-airbrush.md`, `retro-airbrush.md`, `pastel-airbrush.md`.
+
+Shared image recipe, video pattern and consistency rules: `README.md` in this folder.
