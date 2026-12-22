@@ -1,6 +1,6 @@
 ---
 name: contribute-production-module
-description: Hướng dẫn developer và cộng đồng mở "cổng sản xuất" (MRP) của open-ketoan — xuất nguyên vật liệu cho sản xuất, nhập kho thành phẩm, tập hợp chi phí và tính giá thành — đúng quy trình đóng góp vào lõi kế toán, không lách ở app. Dùng khi ai đó muốn xây MRP / quản lý sản xuất ghi được vào sổ, gặp thông báo "Cổng Sản xuất / MRP: đã giữ chỗ, Kernel chưa mở", hoặc muốn đóng góp chứng từ sản xuất, giá thành, BOM cho repo. Từ khoá: MRP, sản xuất, production, giá thành, BOM, định mức, thành phẩm, dở dang, WIP, contribute.
+description: "Hướng dẫn developer và cộng đồng mở \"cổng sản xuất\" (MRP) của open-ketoan — xuất nguyên vật liệu cho sản xuất, nhập kho thành phẩm, tập hợp chi phí và tính giá thành — đúng quy trình đóng góp vào lõi kế toán, không lách ở app. Dùng khi ai đó muốn xây MRP / quản lý sản xuất ghi được vào sổ, gặp thông báo \"Cổng Sản xuất / MRP: đã giữ chỗ, Kernel chưa mở\", hoặc muốn đóng góp chứng từ sản xuất, giá thành, BOM cho repo. Từ khoá: MRP, sản xuất, production, giá thành, BOM, định mức, thành phẩm, dở dang, WIP, contribute."
 ---
 
 <!-- [2026-11-03 05:55 PM Johnny Chu - Chu Hoàng Anh] G3-01 — quyết định chủ dự án 2026-11-03: chứng từ sản xuất để sẵn cổng, Nhóm Lõi không làm; skill này giao cho dev và cộng đồng phát triển tiếp -->

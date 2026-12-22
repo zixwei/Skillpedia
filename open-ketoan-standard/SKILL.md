@@ -1,6 +1,6 @@
 ---
 name: open-ketoan-standard
-description: Sáu chuẩn kế toán mà mọi app nối vào open-ketoan phải đạt (POS, bán hàng online, CRM, MRP, kho vật tư, tài sản, ERP): liền mạch mua → kho → bán → giá vốn → lãi lỗ, mã hàng có phiên bản, định khoản đúng quy định, sổ có nguồn chứng từ, làm việc với sổ có nguyên tắc, báo rõ lý do chưa đạt; kiểm theo cả vòng đời đối tượng kế toán. Dùng trước khi thiết kế hoặc sửa tích hợp ghi vào sổ, và khi cần trả lời "app này đã đạt chuẩn kế toán chưa". Từ khoá: accounting standard, chuẩn kế toán, compliance, giá vốn, FIFO, item versioning, vòng đời, lineage.
+description: "Sáu chuẩn kế toán mà mọi app nối vào open-ketoan phải đạt (POS, bán hàng online, CRM, MRP, kho vật tư, tài sản, ERP): liền mạch mua → kho → bán → giá vốn → lãi lỗ, mã hàng có phiên bản, định khoản đúng quy định, sổ có nguồn chứng từ, làm việc với sổ có nguyên tắc, báo rõ lý do chưa đạt; kiểm theo cả vòng đời đối tượng kế toán. Dùng trước khi thiết kế hoặc sửa tích hợp ghi vào sổ, và khi cần trả lời \"app này đã đạt chuẩn kế toán chưa\". Từ khoá: accounting standard, chuẩn kế toán, compliance, giá vốn, FIFO, item versioning, vòng đời, lineage."
 ---
 
 <!-- [2026-12-08 06:10 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — mô tả skill gọn ≤ 600 ký tự, có "Dùng trước khi" cho agent biết lúc nạp -->

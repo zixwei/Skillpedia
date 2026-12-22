@@ -1,6 +1,6 @@
 ---
 name: check-accounting-flow
-description: Kiểm một mặt hàng có liền mạch mua → kho → bán → giá vốn → lãi lỗ → đóng kỳ trong sổ open-ketoan không, bằng báo cáo thật của đơn vị (sổ chi tiết hàng, đơn giá vốn tháng, lãi gộp, bảng kiểm khoá kỳ). Dùng sau khi app đã nộp một chuỗi chứng từ thật, khi tồn kho âm, giá vốn bằng 0, lãi gộp sai, trước khi đóng kỳ, và khi người dùng hỏi "app của tôi đã liền mạch tới lãi lỗ chưa". Từ khoá: inventory flow, giá vốn, COGS, lãi gộp, gross profit, đóng kỳ, kết chuyển, tồn âm.
+description: "Kiểm một mặt hàng có liền mạch mua → kho → bán → giá vốn → lãi lỗ → đóng kỳ trong sổ open-ketoan không, bằng báo cáo thật của đơn vị (sổ chi tiết hàng, đơn giá vốn tháng, lãi gộp, bảng kiểm khoá kỳ). Dùng sau khi app đã nộp một chuỗi chứng từ thật, khi tồn kho âm, giá vốn bằng 0, lãi gộp sai, trước khi đóng kỳ, và khi người dùng hỏi \"app của tôi đã liền mạch tới lãi lỗ chưa\". Từ khoá: inventory flow, giá vốn, COGS, lãi gộp, gross profit, đóng kỳ, kết chuyển, tồn âm."
 ---
 
 <!-- [2026-11-03 04:35 PM Johnny Chu - Chu Hoàng Anh] G3-01 — skill check-accounting-flow: đọc luồng một mặt hàng qua báo cáo thật, chuẩn C1, C2, C5 -->
