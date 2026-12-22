@@ -1,6 +1,6 @@
 ---
 name: business-specification
-description: Viết tài liệu nghiệp vụ hoàn chỉnh (PDF kèm Markdown) cho một tính năng kế toán, kho, mua bán, giá, tài sản… dựa trên repo open-ketoan - hiện trạng, quy trình, mockup có khoanh đỏ phần cần bổ sung, quy tắc, ví dụ số, yêu cầu, nghiệm thu, bảng điểm, bàn giao cho người làm. Dùng khi người dùng đưa link repo và nói "tạo tài liệu nghiệp vụ", "viết đặc tả", "thể hiện flow và mockup", "bôi đỏ phần cần bổ sung", "research repo này". Chỉ cần đọc được web, không cần cài gì. Từ khoá: business specification, đặc tả, BRD, flow, mockup, UAT, Silk.
+description: "Viết tài liệu nghiệp vụ hoàn chỉnh (PDF kèm Markdown) cho một tính năng kế toán, kho, mua bán, giá, tài sản… dựa trên repo open-ketoan - hiện trạng, quy trình, mockup có khoanh đỏ phần cần bổ sung, quy tắc, ví dụ số, yêu cầu, nghiệm thu, bảng điểm, bàn giao cho người làm. Dùng khi người dùng đưa link repo và nói \"tạo tài liệu nghiệp vụ\", \"viết đặc tả\", \"thể hiện flow và mockup\", \"bôi đỏ phần cần bổ sung\", \"research repo này\". Chỉ cần đọc được web, không cần cài gì. Từ khoá: business specification, đặc tả, BRD, flow, mockup, UAT, Silk."
 ---
 
 <!-- [2026-12-14 06:20 PM Johnny Chu - Chu Hoàng Anh] BIZ-SPEC — tài liệu nghiệp vụ Silk-first: người dùng chỉ đưa link repo và một câu yêu cầu -->

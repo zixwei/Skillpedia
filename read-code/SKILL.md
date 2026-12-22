@@ -3,7 +3,7 @@ name: read-code
 description: Verify paper claims with evidence_type "code" against the actual codebase. Use after read-txt to check if code matches what the paper says.
 author: PaperDoctor Research
 license: MIT
-argument-hint: [paper.pdf] [codebase-path]
+argument-hint: "[paper.pdf] [codebase-path]"
 allowed-tools: Read, Grep, Glob, Bash(python *)
 ---
 

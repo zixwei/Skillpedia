@@ -1,6 +1,6 @@
 ---
 name: use-bizcity-library
-description: Dùng thư viện dùng chung bizcity_library@1 của open-ketoan (tham số pháp lý, ngày nghỉ lễ, căn cứ pháp lý, mã chức năng phân quyền…) khi viết module / app — tìm mã đúng thay vì đoán, kiểm ô nhập bằng bộ kiểm của Core, thêm thư viện mới, cập nhật mục / giá trị theo ngày / căn cứ pháp lý đúng phiên bản. Dùng khi code cần lương tối thiểu, thuế suất, ngày nghỉ, mã căn cứ, danh mục mã chuẩn; khi thêm hoặc sửa libraries/*; khi API trả mã LIB-*. Từ khoá: thư viện, library, tham số pháp lý, ngày nghỉ lễ, căn cứ pháp lý, LIB-UNKNOWN, selector, validate.
+description: "Dùng thư viện dùng chung bizcity_library@1 của open-ketoan (tham số pháp lý, ngày nghỉ lễ, căn cứ pháp lý, mã chức năng phân quyền…) khi viết module / app — tìm mã đúng thay vì đoán, kiểm ô nhập bằng bộ kiểm của Core, thêm thư viện mới, cập nhật mục / giá trị theo ngày / căn cứ pháp lý đúng phiên bản. Dùng khi code cần lương tối thiểu, thuế suất, ngày nghỉ, mã căn cứ, danh mục mã chuẩn; khi thêm hoặc sửa libraries/*; khi API trả mã LIB-*. Từ khoá: thư viện, library, tham số pháp lý, ngày nghỉ lễ, căn cứ pháp lý, LIB-UNKNOWN, selector, validate."
 ---
 
 <!-- [2026-11-08 10:30 PM Johnny Chu - Chu Hoàng Anh] PHASE-030 — S030-50 (26 §10.1): skill use-bizcity-library — tìm · kiểm · thêm · cập nhật thư viện, chỉ báo xong khi library check PASS và SC-LIB ĐẠT -->

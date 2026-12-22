@@ -1,6 +1,6 @@
 ---
 name: validate-accounting-event
-description: Kiểm một chứng từ kế toán (bizcity_ledger_intake@1 — sale, sale_return, purchase, customer_payment, transfer…) trước khi nộp vào sổ open-ketoan, bằng đúng hàm và API của cửa nạp, ra PASS / FAIL / SKIP kèm bút toán Kernel dựng thử. Dùng trước mỗi lần nộp, sau khi sửa hàm ánh xạ đơn → chứng từ, khi chứng từ bị từ chối, và trong CI của app tích hợp. Từ khoá: validate accounting document, kiểm chứng từ, tiền kiểm, preflight, dry run, định khoản thử.
+description: "Kiểm một chứng từ kế toán (bizcity_ledger_intake@1 — sale, sale_return, purchase, customer_payment, transfer…) trước khi nộp vào sổ open-ketoan, bằng đúng hàm và API của cửa nạp, ra PASS / FAIL / SKIP kèm bút toán Kernel dựng thử. Dùng trước mỗi lần nộp, sau khi sửa hàm ánh xạ đơn → chứng từ, khi chứng từ bị từ chối, và trong CI của app tích hợp. Từ khoá: validate accounting document, kiểm chứng từ, tiền kiểm, preflight, dry run, định khoản thử."
 ---
 
 <!-- [2026-11-03 02:45 PM Johnny Chu - Chu Hoàng Anh] G3-01 — skill validate-accounting-event: một lệnh, năm lớp, không đổi SKIP thành PASS -->

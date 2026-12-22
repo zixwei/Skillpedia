@@ -1,6 +1,6 @@
 ---
 name: explain-accounting-error
-description: Giải thích một mã lỗi hoặc mã phát hiện của open-ketoan (IN-SUM-001, IN-MD-004, ACC-*, PART-*, PERIOD_LOCKED, POSTING_FAILED, UNBALANCED_ENTRY, IDEMPOTENCY_CONFLICT, COGS_STALE, DG-*, F22-*) theo đúng danh mục của repo, cho từng vai: dev, kế toán trưởng, kiểm soát nội bộ, thanh tra thuế. Dùng khi API trả lỗi, khi tiền kiểm có phát hiện, khi tự chẩn đoán báo mã, hoặc khi người dùng hỏi "mã này là gì, sửa sao". Từ khoá: explain error code, lỗi kế toán, mã lỗi, sửa lỗi hạch toán.
+description: "Giải thích một mã lỗi hoặc mã phát hiện của open-ketoan (IN-SUM-001, IN-MD-004, ACC-*, PART-*, PERIOD_LOCKED, POSTING_FAILED, UNBALANCED_ENTRY, IDEMPOTENCY_CONFLICT, COGS_STALE, DG-*, F22-*) theo đúng danh mục của repo, cho từng vai: dev, kế toán trưởng, kiểm soát nội bộ, thanh tra thuế. Dùng khi API trả lỗi, khi tiền kiểm có phát hiện, khi tự chẩn đoán báo mã, hoặc khi người dùng hỏi \"mã này là gì, sửa sao\". Từ khoá: explain error code, lỗi kế toán, mã lỗi, sửa lỗi hạch toán."
 ---
 
 <!-- [2026-11-03 02:50 PM Johnny Chu - Chu Hoàng Anh] G3-01 — skill explain-accounting-error: nghĩa mã chỉ lấy từ danh mục, không đoán -->
