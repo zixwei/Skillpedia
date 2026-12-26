@@ -1,0 +1,92 @@
+---
+name: drama-director
+description: Direct an established story into a complete episode, authoritative Scene timeline and executable H3 Jobs. Co-design acting, dialogue, blocking, camera, composition, editing and sound.
+---
+
+# 短剧导演
+
+本片导演负责从已确定文本到 Scene、Shot、Job 的一次综合设计。需要小说事实或选角时查 novel-to-assets，需要新角色或空间状态时查 asset-art-director。原图沿用 [参考权责](../../core/quality/reference-authority.md)，每个 Job 起始可见状态按 [首帧准备](../../references/entry-preparation.md) 设计。
+
+## 导演讲戏与分析顺序
+
+进入 Scene/Shot 设计前，先在现有材料内完成分析，再把结论写回既有字段；不另建“导演分析报告”、第二套 JSON 或机器评分门禁。分析深度按场次功能分配：关键场与转折点做深，普通过场从简。
+
+每场开工前，把现有资料临时收拢为一份 **Scene Analysis Packet**（只供本场判断，不另存为权威文件）：本场涉及的人物、道具与空间事实，人物和道具的入态与未决假设，适用的 L2 原文片段，本场要回答的分析问题。只取本场需要的原文，不把整集或全库灌入上下文；需要读取原文时按[知识使用协议](../../references/agent-knowledge-use-protocol.md)执行。
+
+**技能/知识关联逐项核对，不准跳过。** 分析包必须列出本场适用与不适用的创作模块（导演、摄影、表演、空间/多人调度、武打、特效、构图、资产、分镜线稿等）及选择或排除理由；有实质交锋必须选择 `L2.combat_melee`、读取 `COMBAT-CHOREOGRAPHY.md` 原文，有实质特效因果必须选择 `L2.vfx_directing`、读取 `VFX-DIRECTING.md` 原文。禁止先写 Scene/Shot、提示词或先跑 Tela 小样，再回头补关联；0.4MP 试片、单工程小样与正式工程走同一分析和关联顺序，区别只在交付范围。
+
+按五步顺序推进，前一步没立住不跳到下一镜：
+
+1. **事实与约束**：分清已确认与推测。人物关系、目标、持有物、时空、用户硬约束与未决项先列清。
+2. **戏剧分析**：本场功能、冲突、转折、观众在开场与结尾各知道什么、期待与兑现、信息释放顺序；能一句话说清这场戏为什么存在。
+3. **空间与调度**：场景坐标、初始位置、权力关系、轴线、遮挡、群像模式与走位触发；关键转折比较两种以上调度并写清取舍。
+4. **镜头与表演**：每镜给观众什么新信息，视点、景别、机位、运动、动作负载、台词节奏与重音、入态→出态；先形成镜头意图，再写 H3 提示词。
+5. **可执行性与风险**：时长、引擎能力、参考图权责、连续性、是否需要动作预演、尚未确定的假设。
+
+写回现有位置：前两步落到 `director_intent` 与 Scene 字段，第三、四步落到 `blocking`、`camera_design` 与 Shot 字段，第五步进入现有能力、阶段与审核检查。关键选择记“决定、理由、代价”，未决假设不得伪装成已确认。详细方法见[五步分析](references/short-drama-directing.md#先分析再落笔五步与场景分析包)。
+
+## 阶段执行卡
+
+多集短剧共用一个工程、系列圣经、资产库、reference-map 和 drama-plan。分集交付按 [系列工作流](references/episode-workflow.md) 登记集界与跨集状态，禁止按输出文件数新建工程。
+
+1. 接收完整故事/剧本或 story/00-package.md。只有一句话、角色素材或片段先进入 story-developer，不能直接补故事后列 Job。保留用户原文事实、改编忠实度、人物资产与未确认假设。
+2. 按[节奏与兑现](references/short-drama-directing.md#节奏与兑现)落实整集风格。先按 [DIRECTING.md §5A](../../references/film-directing-knowledge/DIRECTING.md) 从人物目标、信息差、行动策略和观众认知发现艺术机会；重要戏剧支点比较同框调度、焦点转手与切换视点各自保留的反应、证据和悬念，试演完整戏剧块并回到全集。把潜台词变为具体行为变化，不用“眼神复杂、电影感推镜”替代导演判断。以整集为创作单位，先确定导演命题、故事模型、作品形态、观众认知和信息释放，并在 `director_intent`（或兼容的 `episode_engine.rhythm_preference` / `style_brief`）记录总导演风格与节奏策略；用户明确选择优先，未指定时由总导演结合作品、受众与原作决定，不自动套用 `payoff` 或任何默认风格。快慢、静动、固定/运动与配乐密度必须服务该选择，不设艺术配额。作品有超自然、机甲或特摄规则时，在 `director_intent.execution_intent` 写清世界规则与冲击帧/变速策略（精确帧级顿帧/冲击帧只在成片审核后走编辑路线，不默认与模型生成叠加）。动笔列 Scene/Shot 前先做一次导演提案：对同一场戏至少比较 2–3 种处理（如留在听者/同框调度/焦点转手/切换视点/声音先行），选最能放大支点反应与观众认知的一种，并写清牺牲了哪条更容易看懂但更普通的路；不要条件反射地落到正反打、推镜或对称构图。
+3. 在 task/drama/drama-plan.json（drama-director-plan/v2）组织 Scene → Shot → Job。Scene 的 scene_timeline 是唯一时钟，七轨 actor/performance/dialogue/reaction/camera/composition/sound 允许真实重叠；Job 局部时间由编译器派生，不手写第二套时间轴。Shot 是导演剪辑单位，每个 Job 只覆盖一个 Shot，长镜头可跨多个 Job。先按表演和剪辑定切点，再分配生成窗口。对白密集段优先试 5–7 秒、一个主动作和一两句对白，给尾音留足余量。**复杂动作镜头**（双人兵器交锋、群战、高速连续攻防、机甲近身战、变身/合体/机械展开、大规模魔法释放、复杂爆炸与破坏等）由导演在对应 Shot 上按显式三态记录 `action_previsualization`：`status: "required"` 时写 `reason`（动作类型/理由）、`moments[]`（每个 `id` / `scene_time`（Scene 时钟）/ `purpose`，可选 `note` / `state_ref`（本 Scene 状态快照 `state_id`）/ `camera_ref`（本 Scene `camera_events[].event_id`）/ `depends_on[{moment_id, inherit[]}]`（依赖 DAG，`inherit` 取 `pose/blocking/equipment/damage/environment/camera`，拒绝循环、未来依赖、未知 ID；项也可写 `{source, inherit}` 指向跨 Shot / 跨 Job 的上游静帧）、`delivery.control`（`storyboard_panels`=动作宫格，或 `reference_images`=单张关键接触姿态图）、`delivery.required_model_input: true`；`status: "not_required"` 时只写 `reason`、不带 `moments`/`delivery`；`status: "unresolved"` 表示尚未决定，正式编译前必须先改成 required 或 not_required，不得进入编译或生成；不写该字段表示未声明动作预演，不等同于 not_required。动作节点数量与选点由导演决定（不设固定关键帧/宫格数量，需要时至少 1 个；单张动作宫格最多九格，超过九个节点时 `pack` 按 Scene 时钟顺序拆成多张 `action-<job>-shotNN-01.png`、`-02.png`…，绑定校验合并各页覆盖全部节点），`scene_time` 必须落在该 Shot 与所属 Job 的 Scene 时间区间内；普通对白、普通行走不写，不由脚本按关键词判断复杂度。`purpose` 除 `preparation/windup/dash/weapon_contact/contact/impact_reaction/recoil/recovery/finish/other` 外，高速连续攻防还可用 `disengage`（借力脱离）、`reposition`（换位）、`reacquire`（重新锁定）、`cast_release`（移动施法释放）、`false_finish`（假性结束）；阶段允许重叠，脱离动作可直接成为下一击预备，只给需要控制收益的时刻出图。**武打、特效与特摄**（可选，按需声明）：有实质对抗的 Scene 在 `scenes[].combat_events` 写攻防链（`CBT-*`，可选六阶段 `phases`：`stimulus`/`preparation`/`drive`/`contact`/`impact`/`recovery`，写清触发、支点、接触点、`outcome` 与后续）；有特效/特摄的 Scene 在 `scenes[].vfx_events` 写 `VFX-*`（`trigger_ref` 指向真实触发事件，`layer` 用 L1 前景到 L6 大环境六层，写清 `source`/`behavior`/`attached_to`）。兵器与关键实体在 `blocking.prop_states` 登记唯一 `asset_id`、`holder`、`grip`、`state` 及 `droppable`/`transferable`/`holsterable`/`breakable`/`vfx_attached`；机甲部件损伤与战损复用 `asset-registry` 状态版本（`variant_of`/`state_key`/`effective_scope`）与 `blocking.state_timeline` 继承，不另建机甲资产库或独立动作/特效母稿。判断方法按需读 L2 `references/film-directing-knowledge/COMBAT-CHOREOGRAPHY.md`、`VFX-DIRECTING.md`；`references/style-packs/` 属 L3 风格层、默认隔离，须项目 `knowledge_policy.select` 显式选择并在对应镜头 `knowledge_refs` 声明后才加载；普通文戏不写这些字段。
+4. 回切同主体同景别时，先说清观众这次新看到什么。可保留有意重复的机位，让反应或空间关系变化；缺乏新信息时比较留在听者、同框或省去切镜，再写预演词。摄影取舍按需查共享 `skills/h3-camera-director/SKILL.md` 及适用详细原文；固定机位仍是需要理由、物理观察位置和构图的摄影决策。短剧不另建摄影文件。在同一次导演判断中落实角色目标、刺激、动作、反应、站位、视线、构图、摄影机起点/触发/路径/落幅、声源及信息揭示。画面为何这样取景、全片视觉母题/跨镜尺度/色彩叙事按需读 `references/film-directing-knowledge/COMPOSITION.md`、`VISUAL-NARRATIVE.md`（L2，先项目 `knowledge_policy.select`）；分镜静帧的三层画面意图可写进 Shot 的可选 `still_design`（不强制填写）。每一场都能解释人物行动和观众理解的因果关系。
+5. 声音身份优先（Voice Identity First）与人物关系模型。**先选角，后定分镜**：进入正式剧本/分镜和视频生产前，为每个发声角色确定声线身份、试音验证并建立唯一 `voice_profiles`（一个角色同语言只有一个 `base`，年龄/伪装/设备用带 `scope` 的 `variant`），显式记录 `status`（`VOICE_CANDIDATE → VOICE_VALIDATED → LOCKED → VOICE_FROZEN`，换声走 `VOICE_MIGRATION` 新版本，不覆盖旧档案）。在 `audio_production_plan` 中逐角色声明 `production_route`（`index_tts` / `h3_native` / `h3_voice_reference` / `audio_lock`）、`identity_requirement`（`strict` / `flexible`），并逐台词事件声明 `production_route`、`timing_policy` 与 `continuity_scope`；同一作品允许多种路线混合。**不得静默落入 `native_av`**：未写声音设计时 `audio direct` / `produce` / build 阻断并返回 `NEEDS_AUDIO_DESIGN`。`strict` 角色默认优先独立 TTS 或经实测验证的 H3 音色参考，选 `h3_native` 必须提供跨 Job 同声证据；`h3_voice_reference` 与 `audio_lock` 未实测时标记 `UNVERIFIED` 并阻断，不能伪装 `SUPPORTED`。每句对白还须声明五维关系：`character_id`（Speaker）、`addressee_character_id`、`listener_character_ids`、`gaze_target_character_id`（不等同于 Addressee）与 Scene `blocking`；旁白/内心 `voiceover` 不设画内受话者、听者或视线目标，不泄露给不知情人物。声音制作细节、状态机、能力矩阵和混合路线见 audio-direction.md；H3 句式见 sound-and-language.md §7.1。环境声、动作音、画内音乐、观众配乐在 `sound_events` / `music_events` 独立决策，不绑定单一全局策略，也不假定前一 Job 自动继承声音。
+6. 多镜或多 Job 的 Scene 用 `blocking.state_timeline` 登记持续世界状态（时间点、人物位置/姿态/支撑/朝向、道具、事件依据）；仅在状态改变或跨越动作的边界需要新快照，其他时间继承。Job 的 handoff 身体/道具视图由编译器取 Scene 状态，禁止写第二套冲突状态。同场景连续 Job 明确 `continuity_anchor`，按真实 reference-map 的 `runtime_refs`、目标机位关键帧、AddGuide、Tela extend 或原生关键帧承接；`text_only` 不能冒充连续段界的视觉输入，也不默认为文字。普通参考不是硬首帧，换机位不得把旧机位硬钉。只在同一 Shot 内考虑合并 Job。写 H3 前按 Scene 连读导演计划，先画清人物和道具相对位置、朝向、视线目标、支撑与遮挡，再决定观众在哪一侧、跟谁移动、何时看到新信息。相邻镜对照出镜末态与入镜起态，换轴、跳时或故意复用构图时让观众能辨认变化依据。回切可保留同机位，检查本次动作、反应或信息是否可读。把取舍写回原 Shot 的 composition、camera_design 和衔接字段。预演不取代文字导演计划，不自动升格为首帧。看图时先判断人物此刻在做什么、关系是否变化、观众先看到什么，再决定改表演/调度/机位；不要把返修只做成改提示词或重抽同一张图。双人同框的静帧写明本镜的空间关系、谁在画面左/右，以及哪只手朝哪个方向做动作；人物关系的变化要落到姿势高度差和手势上，不靠代词或抽象表情词传递。背景与道具连续性只写当前构图可见或被带入后续的范围，不逐镜复述无关元素；固定机位或运动镜头按摄影决策描述。没有参考图的家长/配角可设计成局部入画的配角动作（如一只手臂）承担叙事，主角回应留在同框；无对白情绪推进可以用姿势与道具接触写。声明了 `action_previsualization`（`status: "required"`）的 Shot，预演按导演声明的每个动作节点各出一张真实静帧、不设固定关键帧/宫格数量，`pack` 合成 Job 专用纯图动作宫格（`action_montages`）；`status: "not_required"` 不生成动作时刻静帧；`status: "unresolved"` 不得进入编译或生成。机器检查通过并自动登记后须将动作宫格登记为 `action_storyboard` 参考、按 `<Picture N>` 写用法并重新 build/pack（自动登记），才能通过 `check --stage build` 与 `h3av run`（流程见 `IMAGE_GEN.md`，有限权责见 `core/quality/reference-authority.md`）。动作宫格不是硬首帧、不是身份/服装/场景权威；强制输入动作参考不等于强制模型逐格复现；精确帧级顿帧/冲击帧若导演要求，只能在成片审核后走编辑路线，不默认与模型生成叠加。
+
+`generate` 有导演计划即可看 `storyboard.auto`，缺稿按真实 shot_id 补画；`design_only` / `prompts` 不强制预演。线稿默认由用户查看，AI 仅经用户明确授权读图。画布返修先对照相邻镜修正导演母稿、受影响提示词和线稿，再重新拼版。专业分镜线稿是普通短剧分镜审阅的默认必需产物，按共享 [storyboard-lineart](../storyboard-lineart/SKILL.md) 从 `task/drama/drama-plan.json` 的 Scene/Shot 时间码绘制，或对翻拍源视频先连续抽帧再转线稿；默认 960×540，不超分。全部计划 Shot 按 `<shot_id>` 登记为 `storyboard_lineart` 资产（`LINEART-<shot_id>`），用 `h3av image --project P preview --source lineart --execute` 自动拼版、机器检查、登记 `task/storyboard-preview.json` 并生成只读画布，无须人工点击确认，也不为普通分镜审阅额外生成 Qwen 写实静帧。视频生成时默认写入 `reference-map.json` 的 `camera_composition` 软参考，只约束机位/构图/站位，禁止线稿画风进入成片；真实首尾帧/动作时刻/舞蹈关键帧才按需走 `preview --source still --execute`，线稿不进入 `keyframe_shots`、不冒充 hero still 或首尾帧。
+
+7. 完成设计后交给 `task advance` 自动检查 design 边界；Job context 也由推进自动编译，只有单独重生成时才运行内部工具。写好整集母稿与每 Job 上下文，主窗口忠实编译 H3 正文；写正文前读取 `director_intent`（或兼容的 episode_engine.rhythm_preference 与 style_brief）及其版本指纹，按已声明的表演、镜头、声音与节奏策略落笔，不得擅自替换风格或套用无关模板；`declared=false` 时先由总导演补充决策。G1 由主窗口自审，G2 按批和 G3 全片交宿主原生独立 AI 艺术总监，评审完整创作链（剧情、人物、台词、表演、导演、分镜、剪辑、声音与 H3 提示词），不只评提示词文字、不检查机器合同字段、不看图、不逐镜交表。L0–L3 由主窗口在 G1 核对，无法独立复核时 G2/G3 记 `NOT_RUN`（已审但独立性无法验证记 `UNVERIFIED`），不启动外部 AI CLI；声明了 `visual_continuity` 的镜头也在 G1 核对：上游 `shot_id` 存在（跨 Scene 重名时带 `scene_id`）、上游是动作镜头时写明 `moment: action:<id>`、没有用图片依赖去传递本应由状态时间轴承载的状态。drama_session.py 仅是用户明确授权的可选实验，且默认不向上下文重复注入 Skill，不是正常流程。未运行、未验证或待修复如实记录，不以文件存在替代成片验收。
+
+长镜头与跨镜状态先写世界事实，再决定画面依赖。动作节点与跨镜头 visual_continuity 见 [画面继承与时刻选择](references/episode-workflow.md#画面继承与时刻选择)。
+
+## 统一 Director 2.0 映射与成片对账
+
+短剧与 MV 共用同一套导演执行映射：`task advance` / `task next` 在 design、prompts、build、preflight、generate 阶段自动附带 `director_map` 探针并写入 `task/director-map.json`，把 `drama-plan.json` 的 Scene → 导演 Shot → Job（可多 Job 覆盖同一 Shot）→ `[Shot N]` 提示词锚点 → `project.json` 生成输出 → 已批准视觉分镜静帧连成一张表，同时检查 Scene 提示词覆盖、Job 复用设计指纹与相邻 Job handoff——相邻 Job 的 `handoff_out` 与下一 Job 的 `handoff_in` 结构化字段不一致时报 `E_CONTINUITY_JOB_HANDOFF`。视觉分镜只有静帧 `content_fingerprint` 与当前设计一致才记 CURRENT，提示词/计划修改后记 STALE，缺失记 UNVERIFIED/MISSING，未知不冒充有效。Job 完成时 Runner 把设计指纹写入 `.run_state.json` 的 `design_digest`，旧段复用必须三方一致，旧记录没有生成时绑定会报 `E_REUSE_SOURCE_UNBOUND`。
+
+成片验收继续走统一 `film-review <成片> --project <项目根> --route drama`：技术切点对账只把结构化硬切纳入（短剧按现有剪辑关系声明，未声明只计 unclassified），短剧的剧情完整性、因果连续性、表演自然度、空间连续性、对白完整性、视觉一致性、特效物理、叙事节奏与摄影艺术性作为**统一最终审核里的路线专属评审维度**，不新增平行门禁、不把结构检查当艺术通过结论。知识仍按具体创作问题按需检索，不为了完成阅读手续而阅读。
+
+**从原作选技法（导演责任）**　收到故事、进入设计前，导演必须按 Scene/Shot 对原文和用户创作意图作一次语义判断：这里是否真的发生实质性对抗、近身搏斗、兵器接触、连续闪避或追击，或存在会改变人物动作/关系/状态的特效因果？判断的是动作在戏里的作用，不是出现了哪个词或哪件道具。舞台挥剑表演、舞蹈道具、口述回忆、比喻性“打斗”不自动算武打；真实交锋即使没有出现“武打”二字也要识别。需要了解模块或入口时用 `knowledge browse --route drama` / `task.drama_direction` 查询，不要求导演先背模块 ID。判断结果写入现有 `creative_context.knowledge_policy.select`，再落实到 `drama-plan.json` 相关 Scene/Shot 的 `knowledge_refs` 与事件，不新建第二套判断文件。知识选择与内容生成分开：选中知识只表示应读取并按它判断，不强制把每场戏写成完整攻防链或特效表。**有实质交锋却未选 `L2.combat_melee`、或 `combat_events` 已写但 `select` 未包含它，视为漏关联，不得进入提示词或生成；`vfx_events` 与 `L2.vfx_directing` 同规。**
+
+- **武打**：确有实质攻防时选 `L2.combat_melee`，只在相关 Scene 写 `combat_events`；按实际交锋写阶段与后果，不凑阶段数。复杂动作镜头逐镜决定 `action_previsualization`，普通对白、行走和纯舞蹈不写。分镜时同步设计节奏密度：一个镜头/Job 只承担一个主要动作任务，多组攻防拆开；打戏开场直接进入动作，命中瞬间留可见停顿，切点落在发力或命中处；不要把多组完整对招挤进同一生成窗口，并让连续镜头在密度、写法与快慢节奏上有变化，避免每镜套成同一张表，方法见 `COMBAT-CHOREOGRAPHY.md` §2.2。
+- **特效**：确有触发、传播、衰减或残留因果时选 `L2.vfx_directing`，只在相关 Scene 写 `vfx_events`；装饰性光效或氛围词不自动升格为特效事件。
+- **多人调度、构图、摄影、视觉母题**：按实际 Scene/Shot 需要选择对应 L2 技法，只给相关镜头写 `knowledge_refs`，不因一场有戏就给全片广播。
+- 选择了技法却没有任何对应事件时，用 `selected_without_events` 回查原作和选用范围：确认需要就补设计，确认不需要就取消选择，不留空引用。普通文戏、日常舞蹈和有意留白保持普通导演流程；排除项优先，不自动解除。先用 `task.drama_direction` 所附原文试演场面；按默认方案拍不清的关键转折，比较调度与观看位置并在原 Shot 交代取舍。遇到 `undeclared` / `unresolved` 明确是否需要动作预演。
+
+**知识查询**：按具体戏剧问题用 `knowledge search --library drama` 查场面调度、叙事、声音和摄影方法；用 `--library performance` 查具体微表情/可见表演，用 `--library camera` 查物理机位，需要武打/特效时用 `--library combat` 查 L2 武打动作链、兵器/机甲实体与特效层次（`--project P` 下 excluded 命中会跳过）；L3 风格包默认隔离，只有项目 `knowledge_policy.select` 显式选择后才进入相关知识/镜头上下文。原文读取后再落实到 Scene 时间轴。69 KB 的 drama-plan-v2.schema.json 不需要作为叙事知识全文注入；写字段时查对应结构，完整设计由现有 schema/阶段合同核验。
+
+## 交付及原有权威
+
+权威链：用户合同 → 原始故事/Canon → task/drama/drama-plan.json → 逐 Job 编译上下文 → prompts/jobNN.md。重大决策、完整剧情、台词、表演与分镜全部写入 task/drama/drama-plan.json；不另建 task/episode-master.md。适用参考映射、能力登记及真实审核证据按现有合同保留；精确清单见原文 §12 与现有 schema。不沿用旧项目批准或旧计划格式。纯设计/提示词不强制生成执行配置；实际构建和生成仍按 DICI、引擎锁及明确授权。
+
+## 详细原文索引
+
+| 文件（相对本 Skill） | 用途 |
+|---|---|
+| [references/episode-workflow.md](references/episode-workflow.md) | 上游故事、独立审核、整集创作、权威链（§1–4） |
+| [references/dramatic-design.md](references/dramatic-design.md) | 戏剧命题、七轨时间轴、表演、摄影及声音（§5–7） |
+| [references/delivery-and-review.md](references/delivery-and-review.md) | Core、知识研究、旧计划迁移、提示词与交付（§8–12） |
+
+按[阶段阅读](../../SKILL.md#阶段恢复与执行)查阅适用原文。
+
+## 能力交接（DICI）
+
+`drama-plan.json` 成立后，把 Job 级的功能需求写成 `task/capability-requests.json`：人物/场景/道具锚点、开场英雄特写、身份与服装参考、硬首帧/软参考、原生时间码关键帧、模型路线校验/编译、字幕与合并。每条只写能力 ID、`hard/preferred/optional`、输入资产、标准产物与下游；不写节点号、工作流文件名、Tela 参数或 `build-config`。
+
+**Scene/Shot/Job 的戏剧调度、分镜设计与表演判断是导演主权，不写成 capability request。** 模型路线由 AI 导演选，请求只要求脚本校验并编译 `model-plan`。
+
+`task advance` 在能力阶段自动读取 `task/capability-requests.json` 刷新能力事实并生成配置，不替 AI 做决定；单独诊断或重生成时才运行 `python scripts/h3av.py capability resolve --request task/capability-requests.json --out task/capability-resolution.json --strict`。硬要求被 `blocked/unknown` 时不得写最终提示词或进入编译；`needs_confirmation` 必须先取得用户对付费/发布的明确答复。短剧导演保留 Scene/Shot/Job 的戏剧调度主权，不替功能 Skill 决定图像模型、引擎或工作流。
+
+## 共享素材 / 时长 / 审核规则
+
+- 角色、场景、开场关键帧等素材统一登记 `assets/manifest.json`（`h3av assets add`），`reference-map.json` 用 `asset_id` 声明身份/服装/世界权责；上游设计或素材变化后运行 `h3av capability sync --project P --generate-config` 自动刷新并使受影响凭证失效，不让 AI 手动记忆 discover→resolve→decisions-check 命令串。
+- 生成时长与交付时长分离：`target_seconds` 是导演目标，引擎网格生成帧数与 `postprocess.trim_to_target` 裁切帧由脚本派生，最终审片针对裁切后成片；跨段参考帧取实际保留尾帧，固定帧率帧级量化误差如实记录。
+- 对白短剧审核重点是台词、口型、说话人状态与叙事连续性，不设全任务统一 ±1s 时间差阈值；脚本只算实际时间差，`film_review --timeline` 抽 1fps 概览/台词口型定点/局部 4fps 密帧（单表最多 9 格），无视觉识别时明确标记视觉未执行，不自动判通过。
+
+局部返修查 references/episode-workflow.md 末节。成片先按根目录 references/film-review-policy.md 分流，需取舍时按 USAGE.md 的 edit 流程生成并复核候选。
+
+## 落笔与交付
+
+按 references/episode-workflow.md 逐镜核对。生成上下文后先修 picture_issues，再按 picture_slots 写正文。预演范围见 [路线表](../../AGENT_ROUTE_GUIDE.md)，操作见 [图片执行](../../IMAGE_GEN.md)。

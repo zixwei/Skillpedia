@@ -1,0 +1,50 @@
+---
+name: intent-router
+description: Identify the user's intended deliverable and select story development, music direction, dance, drama, motion transfer, Galgame, image-only or cross-domain orchestration. Do not infer execution authorization.
+---
+
+# 意图路由
+
+## 阶段执行卡
+
+先判断用户要交付什么，而不是先创建工程或安装模型。完整素材不是完整故事；全自动仅改变交互方式，不减少阶段，也不等于用户已确认。
+
+| 用户目的与输入 | 路线及下一步 |
+|---|---|
+| 一句话创意、角色素材、世界观、不完整故事，或原创小说/剧本 | story_seed 预路由 → story-developer，形成故事包后才决定媒介，不建 project.json |
+| 只写歌词 / 改写歌词 / 原曲填词 / 多语填词 / 空耳 | **music-director**（作词·填词交付）：交付歌词即止，不启动模型、不建视频工程 |
+| 原创歌曲、纯音乐、编曲设计、Suno 或 ACE 提示词 | **music-director**：先判终点——只要设计或平台提示词时交付即止；要成品音频时用户授权后走适配层（当前 ACE，见 `references/ace-music.md`） |
+| 短剧配乐、舞蹈原创曲、Galgame BGM/主题曲/角色歌、看图配乐 | **music-director** 专业实现；总导演确定情绪节奏与业务用途，配乐不擅改上游意图。独立歌曲不建视频工程；只有确需视频/Galgame 交付时才进入对应路线 |
+| 已有音乐，要 BPM / 节拍 / 结构 / 歌词时间轴分析 | **music-analysis**（`skills/music-analysis/SKILL.md`）：只调用分析能力，不重新生成 |
+| 已有母带，要交接给编舞 / 短剧 / Galgame / 游戏 | **不重新生成**：登记后按目标交接（舞蹈先实测分析；短剧绑 audio_asset_id；Galgame 用 bgm_file/sfx_file）；先作曲再编舞才进 music-director |
+| 舞蹈、已有音乐或歌词驱动编舞、卡点或无音乐的正向编舞 | dance → dance-director 依据全曲与素材统一编舞和摄影 |
+| 小说只改编剧本 | story-developer 交付完整剧本即停，不进入视频工程 |
+| 完整故事/短剧剧本要制作视频或明确的角色短片创作 | drama → drama-director 统一整集设计，原文事实与选角按需查 novel-to-assets |
+| 参考视频反推、动作迁移、换人替换，或翻拍/重制 | motion_transfer → video-reverse：先判「动作迁移 vs 翻拍」——原动作/分镜/剪辑不改、只换人换景走 §6B 固定动作迁移模板；要改动作/表情/分镜/剪辑走逐镜翻拍提示词规范。全部源视频逐个分析、联合分析后再编译提示词 |
+| 原创/翻拍的统一专业分镜线稿 | storyboard-lineart：原创依导演 Shot Timeline，翻拍先真实抽帧再转线稿；默认 960×540，只读画布审核；正式线稿默认按 Shot 绑定为 H3 `camera_composition` 镜头/站位软参考 |
+| 仅定妆/场景/道具图片或图片分析 | image_only → asset-art-director 或只分析，按交付目标停止 |
+| 视觉小说、可点击分支、互动阅读、存档 | galgame → galgame-director / runtime，独立 galgame.json 与 launcher |
+| 多领域交付、明确项目化管理 | creative_os → creative-orchestrator，使用共享 Core |
+| 玩法型游戏 | game 能力未就绪，如实说明，不误入 Galgame |
+
+- 若有实质歧义，只确认会改变结果的问题。无人值守可记录假设并自决；故事种子仍须比较方向、形成完整故事包，user_confirmation 不得伪造。
+- 音乐是独立业务路线：**不写 `project.json`、不判视频引擎、不建视频工程**；需要落导演意图时写 `music-plan.json`（视频/Galgame 工程内为 `task/music/music-plan.json`）。纯歌词、纯设计、纯提示词不启动任何模型或音频服务。
+- 跨路线音乐发现：已进入舞蹈/短剧/Galgame 工程但总导演决定做原创音乐或配乐时，`director_opportunities` 的 `cross_domain` 含 `creative.music_direction`，按需加载 `skills/music-director/SKILL.md`；`knowledge browse` 的 `cross_route_libraries` 与 `knowledge search --library music` 可跨路线检索音乐知识。**路线隔离只是默认加载顺序，不是能力隔离，也不改变当前工程主业务路线。**
+- 只有完整小说/剧本原文才触发 novel-to-assets；只有参考视频才触发 video-reverse。故事层不列 Scene/Shot/Job 或写 H3。已有完整小说/剧本、用户只要求把现成角色图库标记并选角提取时，按 drama → novel-to-assets 的 P0 处理；图库本身不是故事，不能代替 story-developer。
+- 视频工程按现有项目入口登记 mode 与交付范围 design_only/prompts/build/generate；已有工程先 inspect，不重建或切换引擎。纯设计、提示词、反推报告、图片、Galgame 纯文本不判定视频执行引擎、不探测、不安装。
+- 真正视频执行前确定 ComfyUI 或 Tela，并保持工程引擎锁。按实际引擎、模型与 Job 需求决策，不凭自然语言直接推断某个节点、模板或模型。不因权重缺失自动切引擎。模型路线和 LoRA、采样在锁定引擎内按现有 DICI 处理；试跑和真实验收分开。
+- 建项前区分连续剧集与互不相关的独立作品。连续剧集用同一 drama 工程，创建时传 `--episodes N`，先确定共享人物造型、场景布局、道具来源和跨集知情状态。每集时长只约束交付，不预设一个生成任务。
+- 分镜预演按 `IMAGE_GEN.md` 与 `AGENT_ROUTE_GUIDE.md` 的 scope 边界执行：`generate` 短剧按预演合同自动完成真实图片拼版、机器检查与 `task/storyboard-preview.json` 自动登记（用户可随时查看，不等待人工确认），不自动把预演图用于视频输入或首帧；`design_only`/`prompts` 不强制且不启动引擎，用户明确请求图片预览时按授权范围执行；舞蹈/Galgame 按现有需求。用户许可图片预演不等于视频生成授权。用户授权之外的下载、付费、覆盖和生成须明确确认。
+- 三层分镜默认流程：第一层专业分镜线稿按 `skills/storyboard-lineart/SKILL.md` 处理（原创从导演镜头计划画，翻拍从真实视频抽帧转线稿；默认 960×540、不超分），按 Shot 登记为 `storyboard_lineart` 后用 `h3av image --project P preview --source lineart --execute` 自动拼版、登记 `storyboard-preview.json` 与只读画布；普通分镜审阅不调用 Qwen 写实静帧。第二层真实画面锚点（原始抽帧、身份/场景、真实首尾帧、动作时刻、keyframe_shots）按需走 `preview --source still --execute`，线稿不冒充 hero still 或关键帧。第三层 H3 输入自动编译：线稿按 Shot 写入 `reference-map.json` 的 `camera_composition` 软参考并映射到实际 `<Picture N>`，只控机位/构图/站位，禁止画风进入成片。
+- 涉及导演设计时先读 `references/KNOWLEDGE_INDEX.md`：按实际路线加载 L1 导演判断，L2 技法按镜头需求选择，L3 风格/案例默认隔离（须项目 `knowledge_policy.select` 显式选择）；不要因为知识存在就默认全读。工作区、私人资料、真实输出与阶段合同使用根 SKILL.md 的流程。
+
+## 详细原文索引
+
+| 文件（相对本 Skill） | 用途 |
+|---|---|
+| [references/routing-and-interaction.md](references/routing-and-interaction.md) | 故事预路由、意图引导、判定表、跨路线规则 |
+| [references/engine-and-model.md](references/engine-and-model.md) | 执行引擎锁与逐 Job 模型路线 |
+
+按[阶段阅读](../../SKILL.md#阶段恢复与执行)查阅适用原文。
+
+只交付一镜或一场时，沿用短剧路线的局部设计或提示词范围。确认上下文、角色、可见性与进出状态即可，不强建全集或发起生成。明确要求工程构建时再走对应阶段检查。
