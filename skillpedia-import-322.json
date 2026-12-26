@@ -10,7 +10,7 @@
    "skill_path": "skills/academy-guide/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/academy-guide/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -31,7 +31,7 @@
    "skill_path": "skills/algorithmic-art/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/algorithmic-art/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -52,7 +52,7 @@
    "skill_path": "skills/brand-guidelines/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -73,7 +73,7 @@
    "skill_path": "skills/canvas-design/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -94,7 +94,7 @@
    "skill_path": "skills/claude-api/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -115,7 +115,7 @@
    "skill_path": "skills/discernment-nudge/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/discernment-nudge/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -136,7 +136,7 @@
    "skill_path": "skills/doc-coauthoring/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -157,7 +157,7 @@
    "skill_path": "skills/docx/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/docx/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -178,7 +178,7 @@
    "skill_path": "skills/frontend-design/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -199,7 +199,7 @@
    "skill_path": "skills/internal-comms/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/internal-comms/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -220,7 +220,7 @@
    "skill_path": "skills/mcp-builder/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/mcp-builder/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -241,7 +241,7 @@
    "skill_path": "skills/pdf/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pdf/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -262,7 +262,7 @@
    "skill_path": "skills/pptx/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -283,7 +283,7 @@
    "skill_path": "skills/skill-creator/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -304,7 +304,7 @@
    "skill_path": "skills/slack-gif-creator/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/slack-gif-creator/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -325,7 +325,7 @@
    "skill_path": "skills/theme-factory/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/theme-factory/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -346,7 +346,7 @@
    "skill_path": "skills/web-artifacts-builder/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/web-artifacts-builder/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -367,7 +367,7 @@
    "skill_path": "skills/webapp-testing/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/webapp-testing/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -388,7 +388,7 @@
    "skill_path": "skills/xlsx/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/skills/xlsx/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -409,7 +409,7 @@
    "skill_path": "template/SKILL.md",
    "skill_url": "https://github.com/anthropics/skills/blob/main/template/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "719bc4d77075",
+   "head_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
    "pushed_at": "2026-12-22T19:50:01Z",
    "stars": 211161,
    "agent_platform": [
@@ -430,7 +430,7 @@
    "skill_path": "skills/brainstorming/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/brainstorming/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -451,7 +451,7 @@
    "skill_path": "skills/diagnosing-superpowers/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/diagnosing-superpowers/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -472,7 +472,7 @@
    "skill_path": "skills/dispatching-parallel-agents/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/dispatching-parallel-agents/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -493,7 +493,7 @@
    "skill_path": "skills/executing-plans/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/executing-plans/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -514,7 +514,7 @@
    "skill_path": "skills/finishing-a-development-branch/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/finishing-a-development-branch/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -535,7 +535,7 @@
    "skill_path": "skills/receiving-code-review/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/receiving-code-review/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -556,7 +556,7 @@
    "skill_path": "skills/requesting-code-review/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/requesting-code-review/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -577,7 +577,7 @@
    "skill_path": "skills/subagent-driven-development/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/subagent-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -598,7 +598,7 @@
    "skill_path": "skills/systematic-debugging/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -619,7 +619,7 @@
    "skill_path": "skills/test-driven-development/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/test-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -640,7 +640,7 @@
    "skill_path": "skills/using-git-worktrees/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -661,7 +661,7 @@
    "skill_path": "skills/using-superpowers/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/using-superpowers/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -682,7 +682,7 @@
    "skill_path": "skills/verification-before-completion/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/verification-before-completion/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -703,7 +703,7 @@
    "skill_path": "skills/writing-plans/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-plans/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -724,7 +724,7 @@
    "skill_path": "skills/writing-skills/SKILL.md",
    "skill_url": "https://github.com/obra/superpowers/blob/main/skills/writing-skills/SKILL.md",
    "license": "MIT",
-   "head_sha": "522986dabe61",
+   "head_sha": "522986dabe61efd8bee711a6ffe30df679cf6195",
    "pushed_at": "2026-12-18T17:52:18Z",
    "stars": 342709,
    "agent_platform": [
@@ -745,7 +745,7 @@
    "skill_path": "skills/accessibility-engineering/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -766,7 +766,7 @@
    "skill_path": "skills/api-and-interface-design/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/api-and-interface-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -787,7 +787,7 @@
    "skill_path": "skills/browser-testing-with-devtools/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -808,7 +808,7 @@
    "skill_path": "skills/ci-cd-and-automation/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/ci-cd-and-automation/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -829,7 +829,7 @@
    "skill_path": "skills/code-review-and-quality/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -850,7 +850,7 @@
    "skill_path": "skills/code-simplification/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/code-simplification/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -871,7 +871,7 @@
    "skill_path": "skills/constraint-driven-development/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/constraint-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -892,7 +892,7 @@
    "skill_path": "skills/context-engineering/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/context-engineering/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -913,7 +913,7 @@
    "skill_path": "skills/debugging-and-error-recovery/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -934,7 +934,7 @@
    "skill_path": "skills/deprecation-and-migration/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -955,7 +955,7 @@
    "skill_path": "skills/documentation-and-adrs/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -976,7 +976,7 @@
    "skill_path": "skills/doubt-driven-development/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/doubt-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -997,7 +997,7 @@
    "skill_path": "skills/frontend-ui-engineering/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/frontend-ui-engineering/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1018,7 +1018,7 @@
    "skill_path": "skills/git-workflow-and-versioning/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/git-workflow-and-versioning/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1039,7 +1039,7 @@
    "skill_path": "skills/idea-refine/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/idea-refine/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1060,7 +1060,7 @@
    "skill_path": "skills/incremental-implementation/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/incremental-implementation/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1081,7 +1081,7 @@
    "skill_path": "skills/interview-me/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/interview-me/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1102,7 +1102,7 @@
    "skill_path": "skills/observability-and-instrumentation/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/observability-and-instrumentation/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1123,7 +1123,7 @@
    "skill_path": "skills/performance-optimization/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1144,7 +1144,7 @@
    "skill_path": "skills/planning-and-task-breakdown/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/planning-and-task-breakdown/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1165,7 +1165,7 @@
    "skill_path": "skills/security-and-hardening/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1186,7 +1186,7 @@
    "skill_path": "skills/shipping-and-launch/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/shipping-and-launch/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1207,7 +1207,7 @@
    "skill_path": "skills/source-driven-development/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/source-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1228,7 +1228,7 @@
    "skill_path": "skills/spec-driven-development/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1249,7 +1249,7 @@
    "skill_path": "skills/test-driven-development/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1270,7 +1270,7 @@
    "skill_path": "skills/using-agent-skills/SKILL.md",
    "skill_url": "https://github.com/addyosmani/agent-skills/blob/main/skills/using-agent-skills/SKILL.md",
    "license": "MIT",
-   "head_sha": "702dac3bb228",
+   "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
    "pushed_at": "2026-12-22T22:03:09Z",
    "stars": 126403,
    "agent_platform": [
@@ -1291,7 +1291,7 @@
    "skill_path": "plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/screen-reader-testing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1312,7 +1312,7 @@
    "skill_path": "plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/accessibility-compliance/skills/wcag-audit-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1333,7 +1333,7 @@
    "skill_path": "plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/multi-reviewer-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1354,7 +1354,7 @@
    "skill_path": "plugins/agent-teams/skills/parallel-debugging/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-debugging/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1375,7 +1375,7 @@
    "skill_path": "plugins/agent-teams/skills/parallel-feature-development/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/parallel-feature-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1396,7 +1396,7 @@
    "skill_path": "plugins/agent-teams/skills/task-coordination-strategies/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/task-coordination-strategies/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1417,7 +1417,7 @@
    "skill_path": "plugins/agent-teams/skills/team-communication-protocols/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-communication-protocols/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1438,7 +1438,7 @@
    "skill_path": "plugins/agent-teams/skills/team-composition-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/agent-teams/skills/team-composition-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1459,7 +1459,7 @@
    "skill_path": "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1480,7 +1480,7 @@
    "skill_path": "plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1501,7 +1501,7 @@
    "skill_path": "plugins/backend-development/skills/api-design-principles/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/api-design-principles/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1522,7 +1522,7 @@
    "skill_path": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/architecture-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1543,7 +1543,7 @@
    "skill_path": "plugins/backend-development/skills/cqrs-implementation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/cqrs-implementation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1564,7 +1564,7 @@
    "skill_path": "plugins/backend-development/skills/event-store-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/event-store-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1585,7 +1585,7 @@
    "skill_path": "plugins/backend-development/skills/microservices-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/microservices-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1606,7 +1606,7 @@
    "skill_path": "plugins/backend-development/skills/projection-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/projection-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1627,7 +1627,7 @@
    "skill_path": "plugins/backend-development/skills/saga-orchestration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/saga-orchestration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1648,7 +1648,7 @@
    "skill_path": "plugins/backend-development/skills/temporal-python-testing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/temporal-python-testing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1669,7 +1669,7 @@
    "skill_path": "plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/backend-development/skills/workflow-orchestration-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1690,7 +1690,7 @@
    "skill_path": "plugins/before-you-build/skills/before-you-build/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/before-you-build/skills/before-you-build/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1711,7 +1711,7 @@
    "skill_path": "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1732,7 +1732,7 @@
    "skill_path": "plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/defi-protocol-templates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1753,7 +1753,7 @@
    "skill_path": "plugins/blockchain-web3/skills/nft-standards/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/nft-standards/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1774,7 +1774,7 @@
    "skill_path": "plugins/blockchain-web3/skills/solidity-security/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/solidity-security/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1795,7 +1795,7 @@
    "skill_path": "plugins/blockchain-web3/skills/web3-testing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/blockchain-web3/skills/web3-testing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1816,7 +1816,7 @@
    "skill_path": "plugins/business-analytics/skills/data-storytelling/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/data-storytelling/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1837,7 +1837,7 @@
    "skill_path": "plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/business-analytics/skills/kpi-dashboard-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1858,7 +1858,7 @@
    "skill_path": "plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/deployment-pipeline-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1879,7 +1879,7 @@
    "skill_path": "plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/github-actions-templates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1900,7 +1900,7 @@
    "skill_path": "plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/gitlab-ci-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1921,7 +1921,7 @@
    "skill_path": "plugins/cicd-automation/skills/secrets-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cicd-automation/skills/secrets-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1942,7 +1942,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/cost-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1963,7 +1963,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/hybrid-cloud-networking/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -1984,7 +1984,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/istio-traffic-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2005,7 +2005,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/linkerd-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2026,7 +2026,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/mtls-configuration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2047,7 +2047,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/multi-cloud-architecture/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2068,7 +2068,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/service-mesh-observability/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2089,7 +2089,7 @@
    "skill_path": "plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/cloud-infrastructure/skills/terraform-module-library/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2110,7 +2110,7 @@
    "skill_path": "plugins/conductor/skills/context-driven-development/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/context-driven-development/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2131,7 +2131,7 @@
    "skill_path": "plugins/conductor/skills/track-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/track-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2152,7 +2152,7 @@
    "skill_path": "plugins/conductor/skills/workflow-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/conductor/skills/workflow-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2173,7 +2173,7 @@
    "skill_path": "plugins/content-marketing/skills/social-evidence-research/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/content-marketing/skills/social-evidence-research/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2194,7 +2194,7 @@
    "skill_path": "plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/airflow-dag-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2215,7 +2215,7 @@
    "skill_path": "plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/data-quality-frameworks/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2236,7 +2236,7 @@
    "skill_path": "plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/dbt-transformation-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2257,7 +2257,7 @@
    "skill_path": "plugins/data-engineering/skills/spark-optimization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/data-engineering/skills/spark-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2278,7 +2278,7 @@
    "skill_path": "plugins/database-design/skills/postgresql-table-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/database-design/skills/postgresql-table-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2299,7 +2299,7 @@
    "skill_path": "plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2320,7 +2320,7 @@
    "skill_path": "plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/bazel-build-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2341,7 +2341,7 @@
    "skill_path": "plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/code-review-excellence/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2362,7 +2362,7 @@
    "skill_path": "plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/debugging-strategies/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2383,7 +2383,7 @@
    "skill_path": "plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/e2e-testing-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2404,7 +2404,7 @@
    "skill_path": "plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/error-handling-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2425,7 +2425,7 @@
    "skill_path": "plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/git-advanced-workflows/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2446,7 +2446,7 @@
    "skill_path": "plugins/developer-essentials/skills/monorepo-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/monorepo-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2467,7 +2467,7 @@
    "skill_path": "plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/nx-workspace-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2488,7 +2488,7 @@
    "skill_path": "plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/sql-optimization-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2509,7 +2509,7 @@
    "skill_path": "plugins/developer-essentials/skills/turborepo-caching/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/developer-essentials/skills/turborepo-caching/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2530,7 +2530,7 @@
    "skill_path": "plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-environment-setup/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2551,7 +2551,7 @@
    "skill_path": "plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-memory-thermal-ops/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2572,7 +2572,7 @@
    "skill_path": "plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/dgx-spark-ops/skills/spark-training-gotchas/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2593,7 +2593,7 @@
    "skill_path": "plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/architecture-decision-records/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2614,7 +2614,7 @@
    "skill_path": "plugins/documentation-generation/skills/changelog-automation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/changelog-automation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2635,7 +2635,7 @@
    "skill_path": "plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/skills/openapi-spec-generation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2656,7 +2656,7 @@
    "skill_path": "plugins/documentation-standards/skills/grounded-vault/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/grounded-vault/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2677,7 +2677,7 @@
    "skill_path": "plugins/documentation-standards/skills/hads/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/documentation-standards/skills/hads/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2698,7 +2698,7 @@
    "skill_path": "plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/dotnet-contribution/skills/dotnet-backend-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2719,7 +2719,7 @@
    "skill_path": "plugins/file-conversion/skills/file-conversion/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/file-conversion/skills/file-conversion/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2740,7 +2740,7 @@
    "skill_path": "plugins/framework-migration/skills/angular-migration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/angular-migration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2761,7 +2761,7 @@
    "skill_path": "plugins/framework-migration/skills/database-migration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/database-migration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2782,7 +2782,7 @@
    "skill_path": "plugins/framework-migration/skills/dependency-upgrade/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/dependency-upgrade/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2803,7 +2803,7 @@
    "skill_path": "plugins/framework-migration/skills/react-modernization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/framework-migration/skills/react-modernization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2824,7 +2824,7 @@
    "skill_path": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2845,7 +2845,7 @@
    "skill_path": "plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-native-architecture/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2866,7 +2866,7 @@
    "skill_path": "plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/react-state-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2887,7 +2887,7 @@
    "skill_path": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2908,7 +2908,7 @@
    "skill_path": "plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2929,7 +2929,7 @@
    "skill_path": "plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/game-development/skills/unity-ecs-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2950,7 +2950,7 @@
    "skill_path": "plugins/hermes-tweet/skills/hermes-tweet/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/hermes-tweet/skills/hermes-tweet/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2971,7 +2971,7 @@
    "skill_path": "plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/employment-contract-templates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -2992,7 +2992,7 @@
    "skill_path": "plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/hr-legal-compliance/skills/gdpr-data-handling/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3013,7 +3013,7 @@
    "skill_path": "plugins/incident-response/skills/connectivity-triage/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/connectivity-triage/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3034,7 +3034,7 @@
    "skill_path": "plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/incident-runbook-templates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3055,7 +3055,7 @@
    "skill_path": "plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/on-call-handoff-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3076,7 +3076,7 @@
    "skill_path": "plugins/incident-response/skills/postmortem-writing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/incident-response/skills/postmortem-writing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3097,7 +3097,7 @@
    "skill_path": "plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/javascript-testing-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3118,7 +3118,7 @@
    "skill_path": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3139,7 +3139,7 @@
    "skill_path": "plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/nodejs-backend-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3160,7 +3160,7 @@
    "skill_path": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3181,7 +3181,7 @@
    "skill_path": "plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/gitops-workflow/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3202,7 +3202,7 @@
    "skill_path": "plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/helm-chart-scaffolding/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3223,7 +3223,7 @@
    "skill_path": "plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-manifest-generator/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3244,7 +3244,7 @@
    "skill_path": "plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/kubernetes-operations/skills/k8s-security-policies/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3265,7 +3265,7 @@
    "skill_path": "plugins/llm-application-dev/skills/embedding-strategies/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/embedding-strategies/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3286,7 +3286,7 @@
    "skill_path": "plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/hybrid-search-implementation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3307,7 +3307,7 @@
    "skill_path": "plugins/llm-application-dev/skills/langchain-architecture/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/langchain-architecture/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3328,7 +3328,7 @@
    "skill_path": "plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/llm-evaluation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3349,7 +3349,7 @@
    "skill_path": "plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3370,7 +3370,7 @@
    "skill_path": "plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/rag-implementation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3391,7 +3391,7 @@
    "skill_path": "plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/similarity-search-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3412,7 +3412,7 @@
    "skill_path": "plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/skills/vector-index-tuning/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3433,7 +3433,7 @@
    "skill_path": "plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/checkpoint-promotion/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3454,7 +3454,7 @@
    "skill_path": "plugins/llm-finetuning/skills/dataset-curation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/dataset-curation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3475,7 +3475,7 @@
    "skill_path": "plugins/llm-finetuning/skills/eval-harness-first/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/eval-harness-first/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3496,7 +3496,7 @@
    "skill_path": "plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/finetuning-method-selection/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3517,7 +3517,7 @@
    "skill_path": "plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/grpo-rlvr-training/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3538,7 +3538,7 @@
    "skill_path": "plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/lora-qlora-recipes/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3559,7 +3559,7 @@
    "skill_path": "plugins/llm-finetuning/skills/preference-optimization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/preference-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3580,7 +3580,7 @@
    "skill_path": "plugins/llm-finetuning/skills/quantized-export/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/quantized-export/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3601,7 +3601,7 @@
    "skill_path": "plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/trace-to-training-data/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3622,7 +3622,7 @@
    "skill_path": "plugins/llm-finetuning/skills/vision-sft/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/llm-finetuning/skills/vision-sft/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3643,7 +3643,7 @@
    "skill_path": "plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3664,7 +3664,7 @@
    "skill_path": "plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/machine-learning-ops/skills/recsys-pipeline-architect/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3685,7 +3685,7 @@
    "skill_path": "plugins/motion-design/skills/shot-sheet-qc/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/motion-design/skills/shot-sheet-qc/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3706,7 +3706,7 @@
    "skill_path": "plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/distributed-tracing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3727,7 +3727,7 @@
    "skill_path": "plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/grafana-dashboards/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3748,7 +3748,7 @@
    "skill_path": "plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/prometheus-configuration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3769,7 +3769,7 @@
    "skill_path": "plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/observability-monitoring/skills/slo-implementation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3790,7 +3790,7 @@
    "skill_path": "plugins/payment-processing/skills/billing-automation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/billing-automation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3811,7 +3811,7 @@
    "skill_path": "plugins/payment-processing/skills/paypal-integration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/paypal-integration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3832,7 +3832,7 @@
    "skill_path": "plugins/payment-processing/skills/pci-compliance/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/pci-compliance/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3853,7 +3853,7 @@
    "skill_path": "plugins/payment-processing/skills/stripe-integration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/payment-processing/skills/stripe-integration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3874,7 +3874,7 @@
    "skill_path": "plugins/plugin-eval/skills/evaluation-methodology/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/plugin-eval/skills/evaluation-methodology/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3895,7 +3895,7 @@
    "skill_path": "plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-deck-context/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3916,7 +3916,7 @@
    "skill_path": "plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-quality-gates/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3937,7 +3937,7 @@
    "skill_path": "plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-reference-deck-analysis/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3958,7 +3958,7 @@
    "skill_path": "plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -3979,7 +3979,7 @@
    "skill_path": "plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/pptx-deck-creation/skills/pptx-visual-assets/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4000,7 +4000,7 @@
    "skill_path": "plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/protect-mcp/skills/protect-mcp-setup/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4021,7 +4021,7 @@
    "skill_path": "plugins/python-development/skills/async-python-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/async-python-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4042,7 +4042,7 @@
    "skill_path": "plugins/python-development/skills/python-anti-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-anti-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4063,7 +4063,7 @@
    "skill_path": "plugins/python-development/skills/python-background-jobs/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-background-jobs/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4084,7 +4084,7 @@
    "skill_path": "plugins/python-development/skills/python-code-style/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-code-style/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4105,7 +4105,7 @@
    "skill_path": "plugins/python-development/skills/python-configuration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-configuration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4126,7 +4126,7 @@
    "skill_path": "plugins/python-development/skills/python-design-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-design-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4147,7 +4147,7 @@
    "skill_path": "plugins/python-development/skills/python-error-handling/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-error-handling/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4168,7 +4168,7 @@
    "skill_path": "plugins/python-development/skills/python-observability/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-observability/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4189,7 +4189,7 @@
    "skill_path": "plugins/python-development/skills/python-packaging/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-packaging/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4210,7 +4210,7 @@
    "skill_path": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-performance-optimization/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4231,7 +4231,7 @@
    "skill_path": "plugins/python-development/skills/python-project-structure/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-project-structure/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4252,7 +4252,7 @@
    "skill_path": "plugins/python-development/skills/python-resilience/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resilience/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4273,7 +4273,7 @@
    "skill_path": "plugins/python-development/skills/python-resource-management/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-resource-management/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4294,7 +4294,7 @@
    "skill_path": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-testing-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4315,7 +4315,7 @@
    "skill_path": "plugins/python-development/skills/python-type-safety/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/python-type-safety/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4336,7 +4336,7 @@
    "skill_path": "plugins/python-development/skills/uv-package-manager/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/python-development/skills/uv-package-manager/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4357,7 +4357,7 @@
    "skill_path": "plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/backtesting-frameworks/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4378,7 +4378,7 @@
    "skill_path": "plugins/quantitative-trading/skills/forecast-audit/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/forecast-audit/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4399,7 +4399,7 @@
    "skill_path": "plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4420,7 +4420,7 @@
    "skill_path": "plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/anti-reversing-techniques/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4441,7 +4441,7 @@
    "skill_path": "plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/binary-analysis-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4462,7 +4462,7 @@
    "skill_path": "plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/memory-forensics/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4483,7 +4483,7 @@
    "skill_path": "plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/reverse-engineering/skills/protocol-reverse-engineering/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4504,7 +4504,7 @@
    "skill_path": "plugins/review-agent-governance/skills/review-agent-setup/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/review-agent-governance/skills/review-agent-setup/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4525,7 +4525,7 @@
    "skill_path": "plugins/security-scanning/skills/attack-tree-construction/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/attack-tree-construction/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4546,7 +4546,7 @@
    "skill_path": "plugins/security-scanning/skills/sast-configuration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/sast-configuration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4567,7 +4567,7 @@
    "skill_path": "plugins/security-scanning/skills/security-requirement-extraction/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/security-requirement-extraction/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4588,7 +4588,7 @@
    "skill_path": "plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/stride-analysis-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4609,7 +4609,7 @@
    "skill_path": "plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/security-scanning/skills/threat-mitigation-mapping/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4630,7 +4630,7 @@
    "skill_path": "plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bash-defensive-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4651,7 +4651,7 @@
    "skill_path": "plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/bats-testing-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4672,7 +4672,7 @@
    "skill_path": "plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/shell-scripting/skills/shellcheck-configuration/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4693,7 +4693,7 @@
    "skill_path": "plugins/ship-mate/skills/scan/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ship-mate/skills/scan/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4714,7 +4714,7 @@
    "skill_path": "plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/signed-audit-trails/skills/signed-audit-trails-recipe/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4735,7 +4735,7 @@
    "skill_path": "plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/ai-debt-detector/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4756,7 +4756,7 @@
    "skill_path": "plugins/skill-forge-essentials/skills/session-guard/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/session-guard/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4777,7 +4777,7 @@
    "skill_path": "plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/skill-forge-essentials/skills/visual-edit-precision/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4798,7 +4798,7 @@
    "skill_path": "plugins/social-publishing/skills/social-publishing/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/social-publishing/skills/social-publishing/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4819,7 +4819,7 @@
    "skill_path": "plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/competitive-landscape/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4840,7 +4840,7 @@
    "skill_path": "plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/market-sizing-analysis/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4861,7 +4861,7 @@
    "skill_path": "plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-financial-modeling/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4882,7 +4882,7 @@
    "skill_path": "plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/startup-metrics-framework/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4903,7 +4903,7 @@
    "skill_path": "plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/startup-business-analyst/skills/team-composition-analysis/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4924,7 +4924,7 @@
    "skill_path": "plugins/superself/skills/superself/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/superself/skills/superself/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4945,7 +4945,7 @@
    "skill_path": "plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/go-concurrency-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4966,7 +4966,7 @@
    "skill_path": "plugins/systems-programming/skills/memory-safety-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/memory-safety-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -4987,7 +4987,7 @@
    "skill_path": "plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/systems-programming/skills/rust-async-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5008,7 +5008,7 @@
    "skill_path": "plugins/ui-design/skills/accessibility-compliance/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/accessibility-compliance/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5029,7 +5029,7 @@
    "skill_path": "plugins/ui-design/skills/design-system-patterns/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/design-system-patterns/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5050,7 +5050,7 @@
    "skill_path": "plugins/ui-design/skills/interaction-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/interaction-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5071,7 +5071,7 @@
    "skill_path": "plugins/ui-design/skills/mobile-android-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-android-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5092,7 +5092,7 @@
    "skill_path": "plugins/ui-design/skills/mobile-ios-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/mobile-ios-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5113,7 +5113,7 @@
    "skill_path": "plugins/ui-design/skills/react-native-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/react-native-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5134,7 +5134,7 @@
    "skill_path": "plugins/ui-design/skills/responsive-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/responsive-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5155,7 +5155,7 @@
    "skill_path": "plugins/ui-design/skills/visual-design-foundations/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/visual-design-foundations/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5176,7 +5176,7 @@
    "skill_path": "plugins/ui-design/skills/web-component-design/SKILL.md",
    "skill_url": "https://github.com/wshobson/agents/blob/main/plugins/ui-design/skills/web-component-design/SKILL.md",
    "license": "MIT",
-   "head_sha": "1296653646d8",
+   "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
    "pushed_at": "2026-12-23T14:05:27Z",
    "stars": 44057,
    "agent_platform": [
@@ -5197,7 +5197,7 @@
    "skill_path": ".automations/pr-labeling/skills/pr-labeling/SKILL.md",
    "skill_url": "https://github.com/vercel-labs/skills/blob/main/.automations/pr-labeling/skills/pr-labeling/SKILL.md",
    "license": "MIT",
-   "head_sha": "cf40f6eb937e",
+   "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "pushed_at": "2026-12-23T06:25:26Z",
    "stars": 44784,
    "agent_platform": [
@@ -5218,7 +5218,7 @@
    "skill_path": ".automations/triage/skills/triage/SKILL.md",
    "skill_url": "https://github.com/vercel-labs/skills/blob/main/.automations/triage/skills/triage/SKILL.md",
    "license": "MIT",
-   "head_sha": "cf40f6eb937e",
+   "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "pushed_at": "2026-12-23T06:25:26Z",
    "stars": 44784,
    "agent_platform": [
@@ -5239,7 +5239,7 @@
    "skill_path": ".vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
    "skill_url": "https://github.com/vercel-labs/skills/blob/main/.vc/automations/workflows/pr-labeling/skills/pr-labeling/SKILL.md",
    "license": "MIT",
-   "head_sha": "cf40f6eb937e",
+   "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "pushed_at": "2026-12-23T06:25:26Z",
    "stars": 44784,
    "agent_platform": [
@@ -5260,7 +5260,7 @@
    "skill_path": ".vc/automations/workflows/triage/skills/triage/SKILL.md",
    "skill_url": "https://github.com/vercel-labs/skills/blob/main/.vc/automations/workflows/triage/skills/triage/SKILL.md",
    "license": "MIT",
-   "head_sha": "cf40f6eb937e",
+   "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "pushed_at": "2026-12-23T06:25:26Z",
    "stars": 44784,
    "agent_platform": [
@@ -5281,7 +5281,7 @@
    "skill_path": "skills/find-skills/SKILL.md",
    "skill_url": "https://github.com/vercel-labs/skills/blob/main/skills/find-skills/SKILL.md",
    "license": "MIT",
-   "head_sha": "cf40f6eb937e",
+   "head_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802",
    "pushed_at": "2026-12-23T06:25:26Z",
    "stars": 44784,
    "agent_platform": [
@@ -5302,7 +5302,7 @@
    "skill_path": "skills/automation/iphone-duo-dual-pane/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/iphone-duo-dual-pane/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5323,7 +5323,7 @@
    "skill_path": "skills/automation/profiling-electron-startup/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/profiling-electron-startup/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5344,7 +5344,7 @@
    "skill_path": "skills/automation/react-rerender-audit/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/react-rerender-audit/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5365,7 +5365,7 @@
    "skill_path": "skills/automation/session-handoff/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/session-handoff/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5386,7 +5386,7 @@
    "skill_path": "skills/automation/session-to-skill-and-blog/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/session-to-skill-and-blog/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5407,7 +5407,7 @@
    "skill_path": "skills/automation/working-summary/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/automation/working-summary/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5428,7 +5428,7 @@
    "skill_path": "skills/content/acg-character-settei/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/acg-character-settei/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5449,7 +5449,7 @@
    "skill_path": "skills/content/app-store-listing/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/app-store-listing/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5470,7 +5470,7 @@
    "skill_path": "skills/content/chibi-sticker-sheet/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/chibi-sticker-sheet/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5491,7 +5491,7 @@
    "skill_path": "skills/content/gemini-image-generation/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/gemini-image-generation/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5512,7 +5512,7 @@
    "skill_path": "skills/content/gemini-seo-image-assets/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/gemini-seo-image-assets/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5533,7 +5533,7 @@
    "skill_path": "skills/content/product-visuals/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/content/product-visuals/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5554,7 +5554,7 @@
    "skill_path": "skills/infrastructure/capture-output-via-sidechannel/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/capture-output-via-sidechannel/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5575,7 +5575,7 @@
    "skill_path": "skills/infrastructure/ci-smoke-needs-real-deps/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/ci-smoke-needs-real-deps/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5596,7 +5596,7 @@
    "skill_path": "skills/infrastructure/cloudflare-r2-upload/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/cloudflare-r2-upload/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5617,7 +5617,7 @@
    "skill_path": "skills/infrastructure/dokploy-api-cli/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/dokploy-api-cli/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5638,7 +5638,7 @@
    "skill_path": "skills/infrastructure/dokploy-internal-oneshot/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/dokploy-internal-oneshot/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5659,7 +5659,7 @@
    "skill_path": "skills/infrastructure/dokploy-traefik-traffic-split/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/dokploy-traefik-traffic-split/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5680,7 +5680,7 @@
    "skill_path": "skills/infrastructure/edge-canary-split/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/edge-canary-split/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5701,7 +5701,7 @@
    "skill_path": "skills/infrastructure/electron-native-lib-extraction/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/electron-native-lib-extraction/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5722,7 +5722,7 @@
    "skill_path": "skills/infrastructure/mx-space-remote-db-access/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/mx-space-remote-db-access/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5743,7 +5743,7 @@
    "skill_path": "skills/infrastructure/mx-space-remote-translation-audit/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/mx-space-remote-translation-audit/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5764,7 +5764,7 @@
    "skill_path": "skills/infrastructure/nextjs-rsc-to-react-router-v8-migration/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/nextjs-rsc-to-react-router-v8-migration/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5785,7 +5785,7 @@
    "skill_path": "skills/infrastructure/vless-reality-aws-lightsail/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/infrastructure/vless-reality-aws-lightsail/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5806,7 +5806,7 @@
    "skill_path": "skills/research/chat-export-report/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/research/chat-export-report/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5827,7 +5827,7 @@
    "skill_path": "skills/research/codebase-value-audit/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/research/codebase-value-audit/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5848,7 +5848,7 @@
    "skill_path": "skills/writing/co-write-blog-post/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/writing/co-write-blog-post/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5869,7 +5869,7 @@
    "skill_path": "skills/writing/generate-design-md/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/writing/generate-design-md/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5890,7 +5890,7 @@
    "skill_path": "skills/writing/holding-analytical-judgment/SKILL.md",
    "skill_url": "https://github.com/Innei/SKILL/blob/main/skills/writing/holding-analytical-judgment/SKILL.md",
    "license": "UNKNOWN",
-   "head_sha": "58c52db5d6d1",
+   "head_sha": "58c52db5d6d116c3ff60d9a216da750543994ac2",
    "pushed_at": "2026-11-25T19:20:36Z",
    "stars": 96,
    "agent_platform": [
@@ -5911,7 +5911,7 @@
    "skill_path": "skills/free-helpers/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/free-helpers/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -5932,7 +5932,7 @@
    "skill_path": "skills/gitmoji-commit/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/gitmoji-commit/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -5953,7 +5953,7 @@
    "skill_path": "skills/grill-me/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/grill-me/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -5974,7 +5974,7 @@
    "skill_path": "skills/humanizer/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/humanizer/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -5995,7 +5995,7 @@
    "skill_path": "skills/learn-from-video/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/learn-from-video/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6016,7 +6016,7 @@
    "skill_path": "skills/markdownlint-fix/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/markdownlint-fix/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6037,7 +6037,7 @@
    "skill_path": "skills/omni-ui/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/omni-ui/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6058,7 +6058,7 @@
    "skill_path": "skills/polish-push/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/polish-push/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6079,7 +6079,7 @@
    "skill_path": "skills/probe-my-brain/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/probe-my-brain/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6100,7 +6100,7 @@
    "skill_path": "skills/setup-agent-context/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/setup-agent-context/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6121,7 +6121,7 @@
    "skill_path": "skills/upgrade/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/upgrade/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6142,7 +6142,7 @@
    "skill_path": "skills/web-seo-optimization/SKILL.md",
    "skill_url": "https://github.com/AbdulDevHub/Agent-Skills-Factory/blob/main/skills/web-seo-optimization/SKILL.md",
    "license": "NOASSERTION",
-   "head_sha": "d3616ed41fc7",
+   "head_sha": "732344405f4f7a7353685d903f68729edde2a3d8",
    "pushed_at": "2026-12-12T23:05:18Z",
    "stars": 1,
    "agent_platform": [
@@ -6163,7 +6163,7 @@
    "skill_path": "design/html-output/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/design/html-output/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6184,7 +6184,7 @@
    "skill_path": "design/marp-slides/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/design/marp-slides/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6205,7 +6205,7 @@
    "skill_path": "engineering/debriefing-code-changes/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/engineering/debriefing-code-changes/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6226,7 +6226,7 @@
    "skill_path": "engineering/fix-from-logs/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/engineering/fix-from-logs/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6247,7 +6247,7 @@
    "skill_path": "engineering/security-mindset-master/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/engineering/security-mindset-master/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6268,7 +6268,7 @@
    "skill_path": "legal/compliance-check/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/legal/compliance-check/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6289,7 +6289,7 @@
    "skill_path": "marketing/analyzing-dtc-stores/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/marketing/analyzing-dtc-stores/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6310,7 +6310,7 @@
    "skill_path": "marketing/audit-brand/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/marketing/audit-brand/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6331,7 +6331,7 @@
    "skill_path": "marketing/marketing-plan/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/marketing/marketing-plan/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6352,7 +6352,7 @@
    "skill_path": "operations/analysis-quality-review/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/analysis-quality-review/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6373,7 +6373,7 @@
    "skill_path": "operations/auto-research/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/auto-research/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6394,7 +6394,7 @@
    "skill_path": "operations/humanizer/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/humanizer/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6415,7 +6415,7 @@
    "skill_path": "operations/librarian/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/librarian/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6436,7 +6436,7 @@
    "skill_path": "operations/morning-brief/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/morning-brief/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6457,7 +6457,7 @@
    "skill_path": "operations/prompt-engineer-master/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/prompt-engineer-master/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6478,7 +6478,7 @@
    "skill_path": "operations/stress-test/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/stress-test/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6499,7 +6499,7 @@
    "skill_path": "operations/write-report/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/operations/write-report/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6520,7 +6520,7 @@
    "skill_path": "product/analyzing-feedback/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/product/analyzing-feedback/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6541,7 +6541,7 @@
    "skill_path": "product/find-my-business/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/product/find-my-business/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6562,7 +6562,7 @@
    "skill_path": "strategy/industry-analysis/analyze-demand/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/analyze-demand/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6583,7 +6583,7 @@
    "skill_path": "strategy/industry-analysis/analyze-industry/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/analyze-industry/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6604,7 +6604,7 @@
    "skill_path": "strategy/industry-analysis/analyze-trajectory/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/analyze-trajectory/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6625,7 +6625,7 @@
    "skill_path": "strategy/industry-analysis/assess-moat-sources/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/assess-moat-sources/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6646,7 +6646,7 @@
    "skill_path": "strategy/industry-analysis/assess-strategic-environment/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/assess-strategic-environment/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6667,7 +6667,7 @@
    "skill_path": "strategy/industry-analysis/map-competitive-arena/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/map-competitive-arena/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6688,7 +6688,7 @@
    "skill_path": "strategy/industry-analysis/map-five-forces/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/map-five-forces/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6709,7 +6709,7 @@
    "skill_path": "strategy/industry-analysis/map-value-chain-profit-pools/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/map-value-chain-profit-pools/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6730,7 +6730,7 @@
    "skill_path": "strategy/industry-analysis/reimagine-industry/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/reimagine-industry/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
@@ -6751,7 +6751,7 @@
    "skill_path": "strategy/industry-analysis/size-market/SKILL.md",
    "skill_url": "https://github.com/Agent-Engineer-Master/skill-engineer/blob/main/strategy/industry-analysis/size-market/SKILL.md",
    "license": "MIT",
-   "head_sha": "e0ca439b2890",
+   "head_sha": "e0ca439b28906402998496f40889f00caffa54d0",
    "pushed_at": "2026-12-09T23:25:49Z",
    "stars": 8,
    "agent_platform": [
