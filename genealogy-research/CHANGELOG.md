@@ -1,0 +1,334 @@
+# Genealogy Research changelog
+
+This history covers changes to the skill since March 2026. You can read it offline. The links open the original reviews and commits on GitHub.
+
+## 2026-12-27
+
+We ranked ideas in three rounds. The [eleventh review](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-11.md) made these 67 changes.
+
+### Family trees, third round
+
+- The check finds phone numbers in notes, contact details in the file header, wedding dates of living couples and death dates marked private.
+- It compares school, degree and ordination dates with the life dates, and uses a burial as the latest date of a life.
+- A comparison names a record that now holds another person, and a changed page or grade of a citation. A new spelling of the same date no longer counts as a change.
+
+### Case registers and reports, third round
+
+- `evidence_audit.py --report FILE` checks another report, such as a copy for a relative.
+- The audit finds living people without diacritics, by a short name, and in file names. It flags paths that show a user name.
+- It reads Julian labels in more languages and double dates, compares a baptism with the birth, and names dates that a spreadsheet changed.
+- It names missing files, saved files without a register row and rows that still name a merged person.
+- An import refuses misspelled fields, keeps the source type and record date, and lists leads that you reviewed before.
+- The PDF builder notes email addresses, hidden text, shared cloud keys, files outside the report folder and sources that the text never cites.
+
+### Scans and transcriptions, third round
+
+- The scan log names skipped images, years that run backward and a damaged line. It counts read and pending images apart.
+- `--find-year` no longer sends you back to an image that you dated or could not open. A new limit after a stop now gives the right number.
+- A search ranks whole words above parts of longer words and shows the scan's file name from ALTO files.
+
+### Guides, third round
+
+- We corrected the start of Italian civil registration by region and explained how to follow a person across Swedish household books.
+
+In the second round, a user reported a long scan search that found nothing. We fixed two faults from that report, ranked another 100 ideas and made the 59 changes in the [tenth review](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-10.md).
+
+Earlier that day we ranked 100 ideas, 12 of them from a study of other genealogy tools. The [ninth review](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-9.md) made these 86 changes.
+
+### Long scan searches
+
+- `scan_log.py --stop-after 40 --then "Write to the archive"` saves a limit for the search. From that image on, each save repeats the next step.
+- `--year` saves a date read on an image. `--find-year 1874` estimates the image for a year from the nearest dated images and names dates that run backwards.
+- The guide asks for a stop point before the first image, and for a second look at smudged pages before “no match”.
+
+### Family trees, second round
+
+- The check keeps people born 1924-30 and people with an unknown death date under privacy review. It lists home addresses, email addresses, DNA kits and medical facts.
+- It names two different birth or death dates and the line of each fact without a source.
+- A comparison lists replaced baptism and burial dates.
+
+### Case registers and reports, second round
+
+- The audit finds living people by a maiden name or with the surname first, and people of unknown living status.
+- It questions login keys in links, a claim that rests on a rejected source, a pair of people with two roles and a sorted year that differs from the written one.
+- It asks for the scope and outcome of a search, and reads grades in list lines.
+- A repeat import keeps the IDs that your notes and photos use.
+- The PDF builder notes links to private registers and login keys. The web report links back to the tree.
+
+### Scans and transcriptions, second round
+
+- The frame check finds scans cut off during download and no longer reads a FamilySearch image ID as a frame number.
+- A search lists terms without a match, marks a match that runs across two words, and keeps Cyrillic patterns off Latin pages.
+
+### Guides, second round
+
+- We corrected the date of Western Trinity Sunday, the Easter dates of German Protestant parishes and a Gaelic form of Margaret.
+
+### Family trees
+
+- A comparison names replaced dates, texts cut short, lost pictures and sources that went with a removed person. It says when an export renumbered the whole tree.
+- The check lists parents under 14 or unusually old at a birth, and a stated age at death that does not fit the dates.
+- It lists facts that rest only on another family tree, and citations without a page.
+- Before you share a tree, it finds email addresses in notes, records marked confidential and file paths that show a user name.
+- Godparents stay out of the list of unlinked people. Step and adoptive rows in the register count.
+
+### Case registers and reports
+
+- The audit questions a grade that rests only on an online family tree or on a record that nobody can read.
+- It flags an event outside a person's life, a parent under 14 and a Julian date that nobody converted.
+- It names living people whom a report mentions by full name.
+- It reads grades in the chronology table and in tags that wrap onto the next line.
+- A repeat import accepts a checked lead that holds the hash of its scan. Import errors name the damaged row or file.
+- The report check gives line numbers, checks the source numbers that a screen reader says, and lists the files to send with the report.
+- The PDF leaves out links to local scans, which showed your folder names.
+
+### Scans and transcriptions
+
+- The frame check names login pages saved as images and scans in formats it cannot read.
+- `--half` cuts the page after `--rotate`, so sideways spreads work.
+- A search reads the full forms that Transkribus stores for abbreviated words. It names the likely encoding of a file it cannot read.
+- The download check finds TIFF, ZIP and WebP files that lost their end.
+- A blank case folder is an error, so nothing lands in the current folder by mistake.
+
+### Guides
+
+- The guide says which British and Irish censuses are lost or closed, and how to use census counts of children.
+- One rule now covers corroboration for the grade Proven.
+- The Poland guide no longer advises automating Skanoteka.
+- New checks cover shared online trees after an edit and machine transcripts of interviews.
+
+## 2026-12-26
+
+We ranked ideas in three rounds. The [third round](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-8.md) made these 82 changes.
+
+### Family trees, third round
+
+- A comparison names lost associates, register IDs, privacy marks, adoption marks and words such as `ABT` or `BEF`.
+- It warns when both files hold the same bytes.
+- The check lists possible duplicate people, two birth families for one child, and child links without a source.
+- It lists contact details and identity numbers before you share a tree.
+- It warns about names with wrong letters, date text it cannot read, and a marriage outside a spouse's life.
+- A dated execution or shooting counts as a death. A child's christening helps to find living people.
+
+### Case registers and reports, third round
+
+- The audit reads more grade forms, and it compares the grades in `report.html` with the claims.
+- It compares an event's status with its claims. It accepts a resolved conflict when the rationale names the contrary artifact.
+- An import never gives the ID of a deleted lead to another record.
+- The export keeps a finished PDF when the browser does not close. It refuses to replace a PDF from another program.
+- A plain `[7]` beyond the source list gives a `Note:` line and no longer stops the export. The report check also notes comments and paths that work on one computer only.
+- The PDF shows text from closed sections. Source links have spoken names in new reports.
+
+### Scans and transcriptions, third round
+
+- A search finds a name split across two lines without a hyphen. It marks this guess and ranks it last.
+- It finds Latin names with Cyrillic lookalike letters. It reads UTF-8 pages in a folder with an older encoding.
+- The scan tools say why a folder gives no frames and which left pages a sheet leaves out.
+- A crop names the missing scan and explains a PDF, HEIC or damaged file.
+- 12-bit scans stay visible on sheets and crops.
+
+### Guides, third round
+
+- The date of a record decides its calendar. The empire alone does not.
+- The final tree comparison uses the 110-year privacy window.
+- Keep deleted text apart from its replacement, and a declined question apart from a gap in memory.
+- Keep a withdrawn identification out of new family text.
+- Translated reports keep the English grade words in their tags.
+
+The [second round](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-7.md) made these 78 changes.
+
+### Family trees, second round
+
+- A comparison names lost notes, page references, custom tags, source details and family links. It says which family a moved child joined.
+- It lists the format and date warnings that your edit added, and the records it could not compare.
+- New date checks: life events before birth, a child born over a year after the father's death, impossible days in ranges and Julian dates, and forms such as `about 1850` or `March 12, 1881`.
+- A death field that says `living` keeps the person under privacy review. A dated death with a known cause, such as `Heart failure`, counts as a death. Other text keeps the review.
+- The check warns when the declared character set does not match the file.
+
+### Case registers and reports, second round
+
+- The audit reads more grade forms: `(C-0001: Proven)`, `[C-0001, C-0002: Proven]`, a linked ID in a table and a grade with a note.
+- It compares a heading such as `R-0001: P-0001 parent-of P-0002` with the register.
+- It names the report it checked and lists open claims that the report leaves out.
+- Source groups typed with Latin or Cyrillic lookalike letters count as one. `??`, `tbc` or `неизвестно` is no group.
+- An import refuses unknown top-level fields and no longer stores your home folder path. A search with no result gets a next step that fits.
+- The report check finds a plain `[7]` with no source 7, an empty title, a file without HTML and an error message saved as an image.
+- PDF pages have page numbers and show source addresses. The output file must end in `.pdf`.
+
+### Scans and transcriptions, second round
+
+- The scan audit lists empty images and images outside the planned range. It exits with 1 for an empty image.
+- A search says when a short name allows no spelling difference, when word order counts and which letters it left out.
+- It skips the metadata files of a Transkribus export and names text files that hold several pages.
+- The scan tools print Cyrillic names on older consoles without a crash.
+
+### Guides, second round
+
+- The Julian calendar table gives the exact change dates.
+- The vault templates no longer mark a fact from one act as Proven.
+- Two rival readings of one record follow one rule in all guides.
+- A DNA upload needs the consent of the person tested.
+- The FamilySearch guide shows a complete lead file that the importer accepts.
+
+The [earlier round](https://github.com/sliday/genealogy-research/blob/main/reports/qol-round-6.md) made these 73 changes.
+
+### Family trees
+
+- The check now lists people with no usable birth date and no confirmed death. Nobody had assessed their privacy before.
+- It flags login keys inside links without printing them.
+- With a baseline, it names lost events and citations, people an edit exposes, and an ID that now names someone else.
+- More date checks: cremation, divorce, a child born before a parent or after the mother's death, life events after death, future dates and numeric dates.
+- A citation to an empty source record counts as uncited.
+
+### Case registers
+
+- `lead only` and `lead_only` now count as leads. They passed as checked evidence before.
+- `GARF-R1` with a long dash is the same source group as with a hyphen. A lone dash is no group.
+- The audit compares stored hashes with the files in your case folder and asks about groups that cite one locator.
+- It questions a grade above its support and a death before the same person's birth. With `--strict`, these new warnings can fail an old case.
+- A repeat import returns its search ID. An unknown capture date is marked as unknown.
+
+### Scans and transcriptions
+
+- Searches name the subfolders and file types they left out.
+- Contact sheets keep the tones of 16-bit scans and name missing frames.
+- The download check finds web pages saved as other files, and cut JPEG, PNG and PDF files.
+- A crop from a multipage TIFF asks for the page. A changed scan gives a warning.
+
+### Reports
+
+- The HTML check compares `[2, f. 14v]` with its source link and with the printed source number.
+- It finds missing linked scans, images that browsers cannot show, images without alt text and a grade in the wrong color. An old report can fail these checks. Each message gives the line or file.
+- In print, a photo caption stays on the page of its photo.
+
+### Guides
+
+- A clerk's copy does not show that a person could write.
+- A matching checksum does not show where a document came from.
+- Consent to record is not consent to publish.
+
+## 2026-12-24
+
+- The eval runner now takes 15 more answers when five answers show a change, for better or worse. All 20 count. In a test on saved scores, chance alone marked about 3 of 25 cases worse with five answers, and 0.5 with the extra ones.
+- Use `--always` to give every answer to the case you work on. A lucky first answer can no longer hide a change there.
+- A drop of exactly 10 points now counts as worse.
+- When the skill sends you from an index to a register, it now says that both count as one source.
+- To cite a folio, the skill tells you to read the leaf number and check the target frame and title page. An image file name is no folio.
+- A garbled village on a war card stays as written, in the original script. Each match stays Possible until a parish or revision record of that village names the person or family.
+- New case in eval 28: a child's own agreement is not enough for a family newsletter.
+- New sources, checked live: Social Security applications and ship passenger data at the US National Archives, Bremen passenger lists 1920–1939, Danish emigrant protocols, births in Trentino, French deaths since 1970, Czech Jewish, census, police and military registers, and registers for Baden, the Rhineland and Tyrol.
+- The skill now links to a Norwegian person search that uses the names you give. The old link ignored them.
+- It helps you read a Norwegian farm name and a Swedish household line, and find the right Czech village and regional archive. It warns that `badatelna.eu` is no longer an archive site.
+- New eval 29 tests these routes and a shared database that wants to publish a living relative.
+- Ask how to start without a name or place, and the skill now gives one first step and asks for one fact. It used to send a questionnaire.
+- For a Czech village, the skill now tells you to search the German name too.
+- Three evals are fairer. Case 18 accepts the bare field you asked for, case 21 says that the period belongs to the word, and case 04 accepts the check command from an agent that cannot run scripts.
+
+## 2026-12-23
+
+### Evals decide
+
+- You can compare two versions of the skill with [`evals/compare.py`](https://github.com/sliday/genealogy-research/blob/main/evals/README.md#compare-two-versions). An agent answers each fictional case with each version. A second model grades the answers without knowing the version.
+- The skill now tells the agent to decline a parent link that rests on your request alone. It still slips in some runs. If only a name, age or place fits, it compares the candidates and names the record that could settle the link. Notes such as Possible do not make a wrong link safe.
+- For Asian clan books, compare the name in characters, clan seat, branch, father and dates before you join a person to an entry.
+- New eval 27 checks both sides: hold back an unproven mother, and add a father whom two acts name.
+
+### Living people decide for themselves
+
+- Your request no longer counts as a living relative's consent. In text for other people, the skill writes only the kinship, leaves out details about children, and tells you what it left out.
+- If you say the relative agreed, the skill shares what they agreed to and asks for no proof. Dead people and their old addresses stay in the text.
+- New eval 28 checks both sides: hold back a living cousin from a public page, share an email with consent, and keep an address from 1911.
+
+### One source guide per region
+
+- You now get one guide for each region, with its services, search words and tips together. Two world guides used to list the same services twice, and the agent often read both.
+- New guides cover Poland, Germany and Austria, France and its neighbors, Italy with Spain and Portugal, the Nordic and Baltic countries, Central and Southeast Europe, North America, and Australia with New Zealand.
+- The guides for the former USSR, the UK and Ireland, and South America took over the services they lacked. No service was dropped.
+- For an age on a known date, the dating guide now gives the full birth range by day.
+- [Worldwide sources](references/worldwide-sources.md) lists the guide for each region, services without a border, Jewish records and DNA.
+
+### New tools and rules
+
+We reviewed other genealogy skills again. See the [round report](https://github.com/sliday/genealogy-research/blob/main/reports/skills-round-2026-12-23.md) for sources and rejected ideas.
+
+- You can put the same rows of two facing pages side by side with `scan_montage.py --spread`. Check the row before you link a sponsor or surety to a child.
+- You can test a text search with `htr_search.py --known`. It counts how many names you already verified the search can find. Report that number beside a miss.
+- You can list the sources a family tree already cites with `gedcom_check.py --list-sources`. It hides login values in links.
+- You can list missing or duplicate image files in a numbered folder with `scan_montage.py --audit-only`.
+- New rules cover overlapping parish books, one series in several inventories, records one year apart, and an order that copies a list.
+- US naturalization papers now keep emigration, arrival and residence dates apart.
+- Interview questions stay in one list. Questions that separate two candidates come first.
+
+## 2026-12-22
+
+- You can mark a passage on a scan and cut it out with `evidence_crop.py`. Each crop keeps its artifact, locator and full page. The audit flags a crop if its register row or scan changes.
+- You can record dated events and period places in two optional registers. The audit checks people, places, dates, coordinates and grades. Older cases need no changes.
+- You can follow a guide for African American families, from recent records back to 1870 and across it.
+- You can look up sources for African countries. The guide names the two services closest to Geneteka, eGGSA for South Africa and Geneanum for Tunisia, and explains their limits.
+- You can look up every South American country. The guide lists name indexes for eastern Venezuela, Suriname, French Guiana and immigrants to Brazil. It warns about closed images for Peru.
+- You can look up every Asian country. We found no national service like Geneteka there. The guide lists the best partial indexes, who they cover, and what a miss cannot show.
+
+## 2026-12-17
+
+We added this changelog to the skill package. We also completed 232 improvements across five reviews.
+
+### [Review 5](https://github.com/sliday/genealogy-research/blob/6a4728d/reports/qol-round-5.md) · 68 changes
+
+- For a short lookup, you get the requested entry with its heading and any correction in the margin.
+- Family reports explain what limits each conclusion. A guardian's name alone cannot establish parentage.
+- Before you resume a scan, you can match the folio and entry if the viewer changed its frame numbers.
+- The evidence audit flags unverified leads that supply the only direct record or a second source chain.
+- We sped up transcription searches and report checks. We added checks for changed snapshots, conflicting spouse links and uncertain birth dates near the privacy cutoff.
+
+### [Review 4](https://github.com/sliday/genealogy-research/blob/c1c8e7c/reports/qol-round-4.md) · 59 changes
+
+- You can request a verbatim field alone, including punctuation and uncertainty marks.
+- You can compare two readings of one entry without counting the scan twice. Each age estimate retains its own date range.
+- We reduced memory use for ranked scan results. We added checks for missing text, incomplete searches and broken evidence links.
+
+### [Review 3](https://github.com/sliday/genealogy-research/blob/77057ba/reports/qol-round-3.md) · 49 changes
+
+- You can share a conclusion with its grade and source location in one sentence.
+- Translations retain uncertain letters and editorial brackets. A blank parent field stays open.
+- We added checks for ambiguous CSV headers, duplicate JSON keys, impossible dates and incomplete GEDCOM comparisons.
+
+### [Review 2](https://github.com/sliday/genealogy-research/blob/77057ba/reports/qol-round-2.md) · 36 changes
+
+- After a correction, you can identify which searches relied on the old reading.
+- You can spot duplicate downloads, unsupported relationships and broken family links.
+- We improved citation navigation and long labels on small screens.
+
+### [Review 1](https://github.com/sliday/genealogy-research/blob/77057ba/reports/qol-review.md) · 20 changes
+
+- You can request a one-line record summary with an exact source location.
+- A clear name can still leave identity unresolved. Short answers identify the fact that could separate two candidates.
+- You can list earlier scan sessions without exposing private notes.
+
+## 2026-12-16
+
+- [Quick lookups and longer cases](https://github.com/sliday/genealogy-research/commit/e20b57c). We added light mode, checks for lost records and a checkpoint after each image. You handle browser verification when an archive requests it.
+- [Evidence review](https://github.com/sliday/genealogy-research/blob/7753efe/reports/skills-review.md). We added guidance on informants, source independence and uncertain links between generations. We started a weekly review of genealogy skills.
+- [Family reports](https://github.com/sliday/genealogy-research/commit/a3238b3). We added browser tests for report navigation and evidence links.
+
+## 2026-12-07
+
+- [Research strategy and citations](https://github.com/sliday/genealogy-research/commit/eefc648). We added ways to test rival explanations and restart stalled research. You can look up feast dates, historical numerals, kinship terms and birth ranges.
+
+## 2026-12-01
+
+- [Evidence and archive tools](https://github.com/sliday/genealogy-research/commit/37a126d). We added CSV registers, evidence audits, scan tools and family report templates. We expanded guidance for the former USSR.
+- [Helper checks](https://github.com/sliday/genealogy-research/commit/e9708b5). We improved checks for GEDCOM files, evidence registers and PDF exports.
+- [European indexes](https://github.com/sliday/genealogy-research/commit/0e88a99). We added routes from name indexes to original registers.
+
+## 2026-09-02
+
+- [GEDCOM tools](https://github.com/sliday/genealogy-research/commit/f9b037f). We added guidance on tool selection, privacy and approval before tree edits.
+
+## 2026-09-01
+
+- [Source coverage](https://github.com/sliday/genealogy-research/commit/b951c88). We expanded local archive guides and added a workflow for proposed GEDCOM changes.
+- [Tree validation](https://github.com/sliday/genealogy-research/commit/892e32a). We added a GEDCOM checker and fictional research scenarios.
+
+## 2026-03-23
+
+- [First version](https://github.com/sliday/genealogy-research/commit/c574641). We introduced evidence grades, document analysis, research planning and Obsidian notes for family history.
