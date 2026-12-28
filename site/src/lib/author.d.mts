@@ -1,6 +1,7 @@
 export declare function normalizeAuthor(
   data: Record<string, unknown>,
 ): string | undefined;
+export declare const AUTHOR_SLUG_MAX: number;
 export declare function authorSlugBase(name: string): string;
 export interface AuthorSkill {
   slug: string;

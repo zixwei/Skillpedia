@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {
   normalizeAuthor,
   authorSlugBase,
+  AUTHOR_SLUG_MAX,
   buildAuthorIndex,
   sumAuthorStars,
   extractSkillSlug,
@@ -39,6 +40,39 @@ test('authorSlugBase is ASCII, deterministic, hash fallback for CJK', () => {
   assert.match(cjk, /^author-[0-9a-f]{8}$/);
   assert.equal(cjk, authorSlugBase('成都大衍千机科技有限公司'));
   assert.notEqual(cjk, authorSlugBase('另一家公司'));
+});
+
+test('authorSlugBase caps overlong bylines with hash, keeps existing slugs', () => {
+  // Regression: a credits/license paragraph in metadata.author
+  // slugified to 256 chars and broke the build (ENAMETOOLONG on
+  // dist/authors/<slug>/). The cap must bound it well under 255.
+  const credits =
+    'wrapper written in December 2026; engines Docling (MIT), MinerU (OpenDataLab, MinerU Open Source License), RapidOCR (Apache-2.0), LightOnOCR-2 (LightOn, Apache-2.0), Marker (Datalab, Apache-2.0 code, model weights under a modified OpenRAIL-M licence) and AnyDoc (Firecrawl, MIT)';
+  const capped = authorSlugBase(credits);
+  assert.ok(capped.length <= AUTHOR_SLUG_MAX, capped);
+  assert.match(capped, /^wrapper-written-in-december-2026-engines-docling-mit-mineru-opendatalab-mineru-open-source-license-rapidocr-[0-9a-f]{8}$/);
+  assert.equal(capped, authorSlugBase(credits)); // stable
+  // Same long prefix, different tail: hash keeps bases distinct.
+  const other = authorSlugBase(credits.replace('AnyDoc', 'OtherDoc'));
+  assert.notEqual(capped, other);
+  assert.ok(other.length <= AUTHOR_SLUG_MAX);
+  // No hyphen before the budget: hard cut, still capped + hashed.
+  const solid = authorSlugBase('a'.repeat(300));
+  assert.equal(solid.length, AUTHOR_SLUG_MAX);
+  assert.match(solid, /^a+-[0-9a-f]{8}$/);
+  // Longest legitimate existing base (103) is unchanged by the cap.
+  const existing =
+    'Parsifal (IAmTheParsifal/Low-Poly-Modeling-Skill); psx-shader contributors (lferreira457/threejs-psx-shader)';
+  assert.equal(
+    authorSlugBase(existing),
+    'parsifal-iamtheparsifal-low-poly-modeling-skill-psx-shader-contributors-lferreira457-threejs-psx-shader',
+  );
+  // Collision suffixes on capped bases stay far under 255.
+  const { authors } = buildAuthorIndex([
+    { slug: 's1', author: credits },
+    { slug: 's2', author: `${credits}!` },
+  ]);
+  for (const slug of authors.keys()) assert.ok(slug.length <= 255, slug);
 });
 
 test('buildAuthorIndex groups case-insensitively, resolves collisions', () => {

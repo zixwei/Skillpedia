@@ -280,7 +280,7 @@ test('build-api fails on a bad risk review', () => {
 });
 
 test('buildCompactIndexDocument: tuple rows under the 5 MB ceiling', () => {
-  const skills = Array.from({ length: 18435 }, (_, i) => ({
+  const skills = Array.from({ length: 25013 }, (_, i) => ({
     slug: `skill-${i}`,
     name: `skill-${i}`,
     description: 'x'.repeat(500),
@@ -294,7 +294,7 @@ test('buildCompactIndexDocument: tuple rows under the 5 MB ceiling', () => {
   });
   assert.equal(doc.schema, COMPACT_SCHEMA);
   assert.equal(doc.skills[0][1], ''); // name === slug
-  assert.equal(Array.from(doc.skills[0][2]).length, 160);
+  assert.equal(Array.from(doc.skills[0][2]).length, 130);
   assert.equal(doc.risks[doc.skills[0][4]], 'high');
   const bytes = Buffer.byteLength(JSON.stringify(doc));
   assert.ok(bytes < COMPACT_MAX_BYTES, `${bytes} bytes at live scale`);

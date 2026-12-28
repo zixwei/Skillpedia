@@ -16,8 +16,14 @@ import { normalizeAuthor } from './author.mjs';
 
 export const API_SCHEMA = 'skillpedia-index/1';
 export const COMPACT_SCHEMA = 'skillpedia-compact-index/1';
-/** Compact rows keep at most this many description code points. */
-export const COMPACT_DESCRIPTION_MAX = 160;
+/**
+ * Compact rows keep at most this many description code points.
+ * 160 -> 130 on 2026-12-28: at 25013 skills the compact index hit
+ * 5276144 bytes, over the 5 MB ceiling below; 130 measures
+ * ~4.68 MB, leaving headroom for growth. The full description
+ * stays in index.json (DESCRIPTION_MAX) and the SKILL.md itself.
+ */
+export const COMPACT_DESCRIPTION_MAX = 130;
 /** Hard ceiling: Rovo action data limit is 5 MB; stay under it. */
 export const COMPACT_MAX_BYTES = 5_000_000;
 

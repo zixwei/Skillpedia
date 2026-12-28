@@ -68,11 +68,25 @@ function fnv1a(str) {
 }
 
 /**
+ * Hard cap on an author slug base. Author pages are written to
+ * dist/authors/<slug>/, so an unbounded byline (e.g. a whole
+ * credits/license paragraph mistakenly put in `author`) slugifies
+ * past the 255-byte filesystem component limit and breaks the
+ * build with ENAMETOOLONG. 120 keeps every existing author slug
+ * (longest legitimate base today is 103) unchanged while leaving
+ * room for the -2/-3 collision suffixes from buildAuthorIndex.
+ */
+export const AUTHOR_SLUG_MAX = 120;
+
+/**
  * URL slug base for an author name. Diacritics are stripped; a name
  * with no Latin letters or digits at all (e.g. pure Chinese) falls
  * back to `author-<hash of the name>` so the URL stays ASCII and
- * stable. Collisions between different names are resolved in
- * buildAuthorIndex, not here.
+ * stable. A slug longer than AUTHOR_SLUG_MAX is truncated at a
+ * hyphen boundary (hard cut when there is none) and suffixed with
+ * `-<hash of the full lowercased name>`, so two different long
+ * bylines sharing a prefix still get different bases. Collisions
+ * between different names are resolved in buildAuthorIndex, not here.
  */
 export function authorSlugBase(name) {
   const slug = String(name ?? '')
@@ -81,8 +95,14 @@ export function authorSlugBase(name) {
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
-  if (slug) return slug;
-  return `author-${fnv1a(String(name ?? '').toLowerCase())}`;
+  if (!slug) return `author-${fnv1a(String(name ?? '').toLowerCase())}`;
+  if (slug.length <= AUTHOR_SLUG_MAX) return slug;
+  const hash = fnv1a(String(name ?? '').toLowerCase());
+  const budget = AUTHOR_SLUG_MAX - hash.length - 1;
+  let head = slug.slice(0, budget);
+  const boundary = head.lastIndexOf('-');
+  if (boundary > 0) head = head.slice(0, boundary);
+  return `${head}-${hash}`;
 }
 
 /**
