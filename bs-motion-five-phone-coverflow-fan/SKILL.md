@@ -1,0 +1,56 @@
+---
+name: bs-motion-five-phone-coverflow-fan
+description: "Produce the Five Phone Fan motion graphic. Five phones fan out from a hero screen, each ticking off its own job. Shows parallel work. Five device views open from a central phone. Choose the leading view first and preserve all five screen identities. Use for the requested action or for five phones, device fan."
+---
+
+# Five Phone Fan
+
+Five phones fan out from a hero screen, each ticking off its own job. Shows parallel work.
+
+## What to preserve
+
+Five device views open from a central phone. Choose the leading view first and preserve all five screen identities.
+
+Start close to one phone with a running clock. The hand moves back and four more phones flick open behind it like a fan, all turning around one far pivot and cropped by the lower edge. A light runs through them from left to right, every screen it reaches wakes and reports its job. The clock and the voice line never stop. The second half of the headline lands after the last report.
+
+Remove punctuation at the end of each final display line, including questions, translated captions and calls to action. Keep internal punctuation, amounts, units, URLs and the unedited source intact. Recheck the actual line breaks in both aspects.
+
+## Visual beat
+
+Watch for the moment described as “outside devices come to rest”. Match it to the corresponding action in the supplied material. Keep the final subject sharp through the reading pause.
+
+On a ruled surface, the light moves out from the center. Its reference cue is at 40% of the shot, about 2.72 seconds at native speed. Check the actual source at contact and the time left to read. Preserve a clean field when the subject needs it.
+
+## Bind the creator’s content
+
+Run `node scripts/create.mjs --schema` from this skill directory. Read the field definitions before building. Use the creator’s approved words, units and local assets. Strip out all example claims. If a required part is unavailable, identify the missing item before using the shot.
+
+Supply `headline1`, `headline2`, `centerTimer`, `phones` in `content.json`. A dotted key names a field inside its parent object.
+
+Keep `phones` at 1 to 5 entries. Split a longer passage at a meaningful break.
+
+## Frame and export
+
+At native speed the action lasts 6.8 seconds. Use `16:9`, `9:16`, `4:3`, `3:4`. Review the main subject and the longest label after changing aspect. Maintain the original action and the intended reading order.
+
+Use the selected style for the entire shot. Night Elf (`pitch-neon-lime`) is the dark default. Use `--style light` for Frosted White. All 16 looks are in `references/styles-16.json`. The default setting uses `plain`. Keep `--background auto` unless an explicit surface improves legibility. Check available overrides with `--schema`.
+
+Use Node.js 22 or later and FFmpeg with ffprobe. Run from this directory. Replace file names with the provided sources.
+
+```bash
+node scripts/create.mjs --authored --data content.json --out shot --aspect 16:9 --resolution 4k
+node scripts/demo-player.mjs --authored --data content.json --out proof.html
+```
+
+The first command builds a local editable project. Add `--duration` only to match a spoken cue. Check the last hold when shortening the shot. Add `--render` for `output.mp4` with HyperFrames 0.8.30. The renderer uses npx, which can fetch missing packages. For offline rendering use an already installed CLI on the project. The proof embeds the supplied files for local review.
+
+Check the original wording, source order and actual video frames before, during and after the handoff. Scrub back through the active moment. Return the editable project and verified export. Mention any fallback in the handoff.
+---
+
+## Part of Skillry · Skillry Motion
+
+This standalone Skill is one of **20 free MIT-licensed Skillry Motion shots** from **[yihui-dev/skillry-skills](https://github.com/yihui-dev/skillry-skills)** (out of **505 shots across 16 visual styles** in the complete **[Skillry Motion](https://skillry.dev/motion-skill)** library).
+
+- **Browse all 505 Skillry Motion shots**: https://skillry.dev/motion-skill
+- **Explore 1,000+ curated creative Agent Skills**: https://skillry.dev/skills
+- **Install via Skillry MCP**: `npx --yes skillry-cli@latest mcp`
