@@ -1,6 +1,6 @@
 ---
 name: style-pack
-description: Build, extend or review a style pack (a "style kit" in a shared kit's `styles/`) that agents use to make films in one consistent look - the library, figure skin, motion helper, set materials, controls, demo build.py, render recipe, README with measured costs, tests and lab stage, and how it plugs into the shared kit (rig, scene, materials, helpers) by registration. Use when inventing a new style, deciding what belongs to a style and what to a scene, adding a look variant, escalation knob or scene building block to an existing one, changing shared kit code that styles depend on, or making a film in a pack with Baku (fast path, per-shot review at strip size, production template, sound cue sheet). Generic: no style, story or production content.
+description: "Build, extend or review a style pack (a \"style kit\" in a shared kit's `styles/`) that agents use to make films in one consistent look - the library, figure skin, motion helper, set materials, controls, demo build.py, render recipe, README with measured costs, tests and lab stage, and how it plugs into the shared kit (rig, scene, materials, helpers) by registration. Use when inventing a new style, deciding what belongs to a style and what to a scene, adding a look variant, escalation knob or scene building block to an existing one, changing shared kit code that styles depend on, or making a film in a pack with Baku (fast path, per-shot review at strip size, production template, sound cue sheet). Generic: no style, story or production content."
 ---
 
 # Style packs

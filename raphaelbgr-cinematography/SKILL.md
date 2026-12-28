@@ -1,6 +1,6 @@
 ---
 name: cinematography
-description: Use when choosing the shot, lens, aperture, camera move, lighting or colour grade for a generated clip - or when a clip technically rendered but feels flat, the wrong character is in focus, or a listener's face appears where it should not. The director-of-photography layer: what each choice does emotionally, and the exact phrasing that survives a video model.
+description: "Use when choosing the shot, lens, aperture, camera move, lighting or colour grade for a generated clip - or when a clip technically rendered but feels flat, the wrong character is in focus, or a listener's face appears where it should not. The director-of-photography layer: what each choice does emotionally, and the exact phrasing that survives a video model."
 ---
 
 # Cinematography for generated video
