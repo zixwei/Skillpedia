@@ -32,15 +32,32 @@ const hash = (s, n = 12) => createHash('sha256').update(s).digest('hex').slice(0
 
 const BLOCK_RE = /<(script|style|svg)\b([^>]*)>([\s\S]*?)<\/\1>/gi;
 
+const STYLE_KEEP_ATTRS = /\b(?:media|title|data-astro-cid[-\w]*)\s*=\s*(?:"[^"]*"|'[^']*')/gi;
+
 function eligible(tag, attrs, inner) {
   if (tag === 'script') {
     if (/\bsrc\s*=/.test(attrs)) return false;
     if (/type\s*=\s*["'](application\/ld\+json|importmap|application\/json)/.test(attrs)) return false;
     if (inner.includes('document.write')) return false;
+    // Externalizing to _shared/ rebases relative module specifiers and
+    // import.meta.url; keep such scripts inline (r3 B-MODULE-REBASE).
+    if (/\bimport\s*\.\s*meta\b/.test(inner)) return false;
+    if (/(?:\bfrom\s*|\bimport\s*(?:\(\s*)?|\bexport\b[^;]*?\bfrom\s*)['"`]\.\.?\//.test(inner)) return false;
     return inner.length >= 100;
   }
-  if (tag === 'style') return inner.length >= 60;
+  if (tag === 'style') {
+    // Only media/title/data-astro-cid may ride onto the <link>; any other
+    // attribute (nonce, ...) keeps the style inline (r3 B-STYLE-ATTRS-DROPPED).
+    if (attrs.replace(STYLE_KEEP_ATTRS, '').trim() !== '') return false;
+    return inner.length >= 60;
+  }
   // svg: keep small icons inline; sprite <use> overhead must pay off.
+  // Title/desc (a11y), defs/symbol/use/style and any id/url(#)/href="#"
+  // internal reference lose semantics in an external sprite (r3
+  // B-SVG-SPRITE-SEMANTICS), so those stay inline.
+  if (/<(?:title|desc|defs|symbol|use|style)\b/i.test(inner)) return false;
+  if (/\bid\s*=/i.test(inner) || /url\s*\(/i.test(inner)) return false;
+  if (/\b(?:xlink:)?href\s*=\s*["']#/i.test(inner)) return false;
   return inner.length >= 110 && !/<svg\b/i.test(inner);
 }
 
@@ -57,8 +74,11 @@ export function minifyHtml(html) {
   return parts
     .map((part, i) => {
       if (i % 2 === 1) return part; // protected region, verbatim
+      // Collapse inter-tag whitespace to one space, never delete it:
+      // <span>a</span>\n<span>b</span> renders with a space (r3
+      // B-MINIFY-INLINE-SPACE).
       return part
-        .replace(/>[ \t]*\n[ \t\n]*</g, '><')
+        .replace(/>[ \t]*\n[ \t\n]*</g, '> <')
         .replace(/\n[ \t]+/g, '\n');
     })
     .join('');
@@ -131,7 +151,10 @@ export async function externalize(dist = DIST, base = siteBase()) {
         if (!rec) return whole;
         replaced++;
         if (t === 'script') return `<script${attrs} src="${rec.url}"></script>`;
-        if (t === 'style') return `<link rel="stylesheet" href="${rec.url}">`;
+        if (t === 'style') {
+          const keep = attrs.match(STYLE_KEEP_ATTRS)?.join(' ');
+          return `<link rel="stylesheet" href="${rec.url}"${keep ? ' ' + keep : ''}>`;
+        }
         return `<svg${attrs}><use href="${rec.url}"></use></svg>`;
       }),
     );
