@@ -1,6 +1,6 @@
 ---
 name: admin-mail-providers
-description: Setting up people's mail for an organization - its own native mail server (`open-workspace-mail`: the local test or a connected instance, mailboxes for people, shared mailboxes), and the mailboxes people connect at Gmail, Microsoft 365 or by IMAP, with the organization's own applications there and the region each provider keeps mail in. For an administrator's agent; read it before changing a mail.* setting.
+description: "Setting up people's mail for an organization - its own native mail server (`open-workspace-mail`: the local test or a connected instance, mailboxes for people, shared mailboxes), and the mailboxes people connect at Gmail, Microsoft 365 or by IMAP, with the organization's own applications there and the region each provider keeps mail in. For an administrator's agent; read it before changing a mail.* setting."
 metadata:
   version: "{{version}}"
   audience: administrators

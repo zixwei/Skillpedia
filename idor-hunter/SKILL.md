@@ -1,6 +1,6 @@
 ---
 name: idor-hunter
-description: Elite IDOR/BOLA hunting skill for authorized bug bounty and CTFs. ALWAYS activate for IDOR, BOLA, BFLA, cross-tenant access, privilege escalation, sequential ID enumeration, SaaS authorization bypass, GraphQL auth gaps, JWT sub manipulation, PII dump, or "test for IDOR on $target". Drives the full kill chain: surface mapping → ID scheme analysis → cross-tenant probe → body diff → enumeration → escalation → report. Handles WAF bypass. P1/P2 focus.
+description: "Elite IDOR/BOLA hunting skill for authorized bug bounty and CTFs. ALWAYS activate for IDOR, BOLA, BFLA, cross-tenant access, privilege escalation, sequential ID enumeration, SaaS authorization bypass, GraphQL auth gaps, JWT sub manipulation, PII dump, or \"test for IDOR on $target\". Drives the full kill chain: surface mapping → ID scheme analysis → cross-tenant probe → body diff → enumeration → escalation → report. Handles WAF bypass. P1/P2 focus."
 ---
 
 # IDOR-HUNTER — Authorization Bypass Hunter
