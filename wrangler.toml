@@ -1,0 +1,9 @@
+# Cloudflare Pages project config (card #h2ce84).
+# The Pages check failed instantly on every commit including base main
+# (started_at == completed_at): the repo root had no package.json and no
+# wrangler config, so Pages could not resolve a buildable project at /.
+# Root package.json delegates the build to site/; this file declares the
+# output directory. Project name must match the Pages project.
+name = "skillpedia"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "site/dist"

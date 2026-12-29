@@ -225,7 +225,9 @@ async function main() {
   if (reviewErrors.length > 0) fail(reviewErrors.join('; '));
 
   // The API must list exactly the skills the site publishes.
-  const missingPages = skills
+  // CF Pages lite mirror serves detail pages via one shell rewrite, so
+  // per-skill HTML intentionally does not exist there (card #h2ce84).
+  const missingPages = process.env.SKILLPEDIA_CF_LITE ? [] : skills
     .map((s) => s.slug)
     .filter((slug) => !existsSync(join(DIST, 'skills', slug, 'index.html')));
   if (missingPages.length > 0) {

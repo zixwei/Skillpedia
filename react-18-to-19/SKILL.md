@@ -2,7 +2,7 @@
 name: react-18-to-19
 description: Migrate JavaScript and TypeScript codebases from React 18 to React 19 without leaving removed APIs or deprecated patterns behind. Use when upgrading react and react-dom from 18.x to 19.x.
 license: MIT
-compatibility: Requires python3 (3.10+). Optional: Node.js/npx for official react/19 codemods.
+compatibility: "Requires python3 (3.10+). Optional: Node.js/npx for official react/19 codemods."
 metadata:
   ecosystem: js
   from_version: "18.x"

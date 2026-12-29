@@ -2,7 +2,7 @@
 name: pydantic-v1-to-v2
 description: Migrate Python codebases from Pydantic v1 to v2 without hallucinating deprecated APIs or leaving half-migrated models. Use when upgrading pydantic 1.x to 2.x or fixing Pydantic v1 deprecation warnings.
 license: MIT
-compatibility: Requires python3 (3.10+). Optional: bump-pydantic (pipx/uvx) for mechanical rewrites.
+compatibility: "Requires python3 (3.10+). Optional: bump-pydantic (pipx/uvx) for mechanical rewrites."
 metadata:
   ecosystem: python
   from_version: "1.x"

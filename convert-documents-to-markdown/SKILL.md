@@ -4,7 +4,7 @@ description: Convert PDF (born-digital or scanned), photos and images of pages (
 license: Apache-2.0
 metadata:
   version: 2.1.0
-  author: wrapper written in December 2026; engines Docling (MIT), MinerU (OpenDataLab, MinerU Open Source License), RapidOCR (Apache-2.0), LightOnOCR-2 (LightOn, Apache-2.0), Marker (Datalab, Apache-2.0 code, model weights under a modified OpenRAIL-M licence) and AnyDoc (Firecrawl, MIT)
+  credits: wrapper written in December 2026; engines Docling (MIT), MinerU (OpenDataLab, MinerU Open Source License), RapidOCR (Apache-2.0), LightOnOCR-2 (LightOn, Apache-2.0), Marker (Datalab, Apache-2.0 code, model weights under a modified OpenRAIL-M licence) and AnyDoc (Firecrawl, MIT)
 ---
 
 # Convert documents to Markdown

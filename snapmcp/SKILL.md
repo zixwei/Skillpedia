@@ -1,6 +1,6 @@
 ---
 name: snapmcp
-description: Use snapmcp when a task needs a visual artifact for a human reader: terminal output screenshots, syntax-highlighted code images, git diff images, web page screenshots or PDFs, rendered Markdown/HTML, animated GIF/MP4 sequences, or captioned documents (Markdown, HTML, PDF, PowerPoint, Word). Use it for PR evidence, tutorials, release notes, and visual QA records. Do not use it to drive a browser (click/fill/login) - that is Playwright MCP territory.
+description: "Use snapmcp when a task needs a visual artifact for a human reader: terminal output screenshots, syntax-highlighted code images, git diff images, web page screenshots or PDFs, rendered Markdown/HTML, animated GIF/MP4 sequences, or captioned documents (Markdown, HTML, PDF, PowerPoint, Word). Use it for PR evidence, tutorials, release notes, and visual QA records. Do not use it to drive a browser (click/fill/login) - that is Playwright MCP territory."
 ---
 
 # snapmcp - visual documentation artifacts
