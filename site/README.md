@@ -38,10 +38,13 @@ One standard, used by the site, the audit and the static API (shared code:
 > (templates / self-tests).
 
 Always report the number with the commit it was measured at, e.g.
-"16,777 skills @ 73c6223". `npm run audit` prints it on the
-`skills (count standard ...)` line. Other figures are different things and
-must be named as such: `SKILLS-INDEX.md` entries (include 123 aliases),
-distinct index targets, nested sub-skill `SKILL.md` files, and site pages
+"25,411 skills @ 39a1cad5" (the live static API `count`, 2026-12-29).
+`npm run audit` prints it on the `skills (count standard ...)` line. Other
+figures are different things and must be named as such: `SKILLS-INDEX.md`
+entries (25,531 entries including 122 aliases at the same commit — an entry
+count, not a skill count), distinct index targets (25,409; the 2-skill gap
+to 25,411 is the unindexed skill directories `humanizer-zh` and
+`self-improving-agent`), nested sub-skill `SKILL.md` files, and site pages
 (skill pages plus browse/category pages).
 
 ## Develop
