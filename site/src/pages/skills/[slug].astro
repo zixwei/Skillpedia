@@ -19,6 +19,10 @@ import { sanitizeHtml } from '../../lib/sanitize-html.mjs';
 import { buildStarCreateUrl } from '../../lib/star.mjs';
 
 export async function getStaticPaths() {
+  // CF Pages lite mirror (card #h2ce84): detail pages are served by one
+  // shell + _redirects rewrite; generating 25k pages would blow the
+  // 20,000-file deployment limit and the build timeout.
+  if (process.env.SKILLPEDIA_CF_LITE) return [];
   const skills = await getCollection('skills');
   // Author slugs are collision-resolved over the whole library (same
   // buildAuthorIndex as the author pages and api/authors.json).

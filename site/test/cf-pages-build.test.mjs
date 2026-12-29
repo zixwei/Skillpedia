@@ -13,7 +13,7 @@ test('pruneDist drops pagefind+skills, writes shell/redirect/search', () => {
   }
   const { files } = pruneDist(dist);
   assert.ok(files <= MAX_FILES);
-  assert.equal(existsSync(join(dist, 'skills')), false);
+  assert.equal(existsSync(join(dist, 'skills/a')), false);
   assert.equal(existsSync(join(dist, 'pagefind')), false);
   assert.match(readFileSync(join(dist, '_redirects'), 'utf8'), /\/skills\/\* \/skills-shell\.html\?slug=:splat 200/);
   assert.match(readFileSync(join(dist, 'skills-shell.html'), 'utf8'), /index-compact\.json/);

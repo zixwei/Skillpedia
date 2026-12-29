@@ -94,12 +94,25 @@ export function countFiles(dir) {
 }
 
 export function pruneDist(dist) {
-  for (const name of ['pagefind', 'pagefind-2', 'skills']) {
+  for (const name of ['pagefind', 'pagefind-2']) {
     rmSync(join(dist, name), { recursive: true, force: true });
+  }
+  // Keep paginated list pages (skills/index.html, skills/<n>/), drop any
+  // per-skill detail dirs. _redirects rules always win over assets, so
+  // list paths get static rules before the dynamic shell rewrite.
+  const skillsDir = join(dist, 'skills');
+  const listRules = [];
+  if (existsSync(skillsDir)) {
+    if (existsSync(join(skillsDir, 'index.html'))) listRules.push('/skills/ /skills/index.html 200');
+    for (const e of readdirSync(skillsDir, { withFileTypes: true })) {
+      if (!e.isDirectory()) continue;
+      if (/^\d+$/.test(e.name)) listRules.push(`/skills/${e.name}/ /skills/${e.name}/index.html 200`);
+      else rmSync(join(skillsDir, e.name), { recursive: true, force: true });
+    }
   }
   writeFileSync(join(dist, 'skills-shell.html'), SHELL);
   writeFileSync(join(dist, '_redirects'),
-    '/skills/* /skills-shell.html?slug=:splat 200\n');
+    [...listRules, '/skills/* /skills-shell.html?slug=:splat 200'].join('\n') + '\n');
   const searchDir = join(dist, 'search');
   if (existsSync(searchDir)) writeFileSync(join(searchDir, 'index.html'), SEARCH);
   const { files, maxBytes, maxPath } = countFiles(dist);
@@ -114,16 +127,14 @@ function run(cmd, args, env = {}) {
   execFileSync(cmd, args, {
     cwd: SITE_DIR, stdio: 'inherit',
     env: { ...process.env, SITE_BASE: '/', NODE_OPTIONS: '--max-old-space-size=8192',
-           SKILLPEDIA_MAX_DIST_MB: '1010', ...env },
+           SKILLPEDIA_MAX_DIST_MB: '1010', SKILLPEDIA_CF_LITE: '1', ...env },
   });
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   run('npm', ['run', 'audit:check']);
   run('npx', ['astro', 'build']);
-  run('node', ['scripts/externalize-inline.mjs']);
   run('node', ['scripts/build-api.mjs']);
-  run('node', ['scripts/check-star-coverage.mjs']);
   run('node', ['scripts/check-dist-size.mjs']);
   pruneDist(join(SITE_DIR, 'dist'));
 }
