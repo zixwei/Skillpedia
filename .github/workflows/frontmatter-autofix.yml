@@ -1,0 +1,113 @@
+name: Frontmatter autofix
+
+# Trendshift batches push straight to main with no PR gate; one SKILL.md
+# with unparseable frontmatter fails the audit gate and silently stops
+# every Deploy until a human repairs it (2026-12-26..28: 18 files, #98;
+# 2026-12-29: 2 more files, 5 failed Deploys, #99). This workflow is the
+# automatic fallback: on push to main, if audit fails, run the existing
+# fix script, re-run audit, and open a fix PR. The audit gate itself is
+# NOT relaxed -- if the script cannot fix everything, no partial PR is
+# opened; an alert issue is filed instead and the job fails loudly.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '*/SKILL.md'
+      - 'site/scripts/fix-frontmatter.mjs'
+      - '.github/workflows/frontmatter-autofix.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: frontmatter-autofix
+  cancel-in-progress: false
+
+jobs:
+  autofix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install dependencies
+        working-directory: site
+        run: npm ci
+      - name: Audit frontmatter
+        id: audit
+        working-directory: site
+        continue-on-error: true
+        run: npm run audit:check 2>&1 | tee /tmp/audit-before.txt; exit ${PIPESTATUS[0]}
+      - name: Nothing to fix
+        if: steps.audit.outcome == 'success'
+        run: echo "audit green on ${GITHUB_SHA}, no autofix needed" >> "$GITHUB_STEP_SUMMARY"
+      - name: Run frontmatter fix script
+        if: steps.audit.outcome == 'failure'
+        working-directory: site
+        continue-on-error: true
+        run: node scripts/fix-frontmatter.mjs --write 2>&1 | tee /tmp/fix-report.json; exit ${PIPESTATUS[0]}
+      - name: Re-audit after fix
+        id: reaudit
+        if: steps.audit.outcome == 'failure'
+        working-directory: site
+        continue-on-error: true
+        run: npm run audit:check 2>&1 | tee /tmp/audit-after.txt; exit ${PIPESTATUS[0]}
+      - name: Alert issue when not auto-fixable
+        if: steps.audit.outcome == 'failure' && steps.reaudit.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Frontmatter autofix needs manual fix"
+          gh label create frontmatter-alert --force --color B60205 \
+            --description "Deploy blocked by unparseable SKILL.md frontmatter" || true
+          body=$(printf 'Audit still fails after running fix-frontmatter.mjs on %s.\n\nRun: %s\n\nFix report (leftovers need a human):\n```\n%s\n```\n\nAudit output:\n```\n%s\n```\n' \
+            "$GITHUB_SHA" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            "$(tail -c 3000 /tmp/fix-report.json)" "$(tail -c 3000 /tmp/audit-after.txt)")
+          existing=$(gh issue list --state open --label frontmatter-alert \
+            --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body "$body"
+          else
+            gh issue create --title "$title" --label frontmatter-alert --body "$body"
+          fi
+          echo "::error::frontmatter not auto-fixable, alert issue filed"
+          exit 1
+      - name: Open or update fix PR
+        if: steps.audit.outcome == 'failure' && steps.reaudit.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- '*/SKILL.md'; then
+            echo "::error::audit failed before fix but no SKILL.md changed; not opening an empty PR"
+            exit 1
+          fi
+          branch="autofix/frontmatter"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add -- '*/SKILL.md'
+          git commit -m "fix(frontmatter): quote plain scalars containing ': ' (autofix)"
+          git fetch origin "$branch" || true
+          # Bot-owned branch: reset to current main + this fix each run.
+          git push --force-with-lease origin "$branch"
+          body=$(printf 'Automatic fallback for the Deploy audit gate: a pushed batch contained SKILL.md frontmatter that js-yaml cannot parse (unquoted plain scalar containing ": ").\n\n- Base commit: %s\n- Fix: site/scripts/fix-frontmatter.mjs --write (quotes the value, re-parses to verify)\n- Audit before fix: FAIL; audit after fix: PASS (same unrelaxed gate)\n- Run: %s\n\nFix report:\n```\n%s\n```\n\nNote: PRs opened with GITHUB_TOKEN do not trigger other workflows, so Deploy checks will not run on this PR by themselves. The audit evidence above is from this run; close/reopen the PR or push a commit if PR checks are required before merge. Merging to main re-triggers Deploy.\n' \
+            "$GITHUB_SHA" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" \
+            "$(tail -c 3000 /tmp/fix-report.json)")
+          existing=$(gh pr list --state open --head "$branch" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh pr comment "$existing" --body "Updated autofix for $GITHUB_SHA; audit after fix: PASS. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "updated existing PR #$existing" >> "$GITHUB_STEP_SUMMARY"
+          else
+            gh pr create --base main --head "$branch" \
+              --title "fix(frontmatter): autofix unparseable SKILL.md frontmatter" \
+              --body "$body"
+          fi
