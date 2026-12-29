@@ -22,6 +22,7 @@
     "check:size": "node scripts/check-dist-size.mjs",
     "check:stars": "node scripts/check-star-coverage.mjs",
     "externalize": "node scripts/externalize-inline.mjs",
+    "fix:frontmatter": "node scripts/fix-frontmatter.mjs",
     "pagefind": "node scripts/build-pagefind-batches.mjs",
     "dev": "astro dev",
     "prebuild": "node scripts/audit-frontmatter.mjs --check",

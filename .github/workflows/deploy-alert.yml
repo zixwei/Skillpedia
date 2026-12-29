@@ -1,0 +1,56 @@
+name: Deploy failure alert
+
+# Deploy failures used to be silent: five consecutive failures on
+# 2026-12-29 were only found by a manual weekly check. This workflow
+# files (or updates) one alert issue on the first failure and closes it
+# when Deploy succeeds again, so a blocked site is visible immediately.
+
+on:
+  workflow_run:
+    workflows: ["Deploy Skillpedia site"]
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: File or update alert issue on failure
+        if: github.event.workflow_run.conclusion == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          title="Deploy failed: Skillpedia site not updating"
+          gh label create deploy-alert --force --repo "$GITHUB_REPOSITORY" --color B60205 \
+            --description "Deploy Skillpedia site workflow is failing" || true
+          body=$(printf 'Deploy failed for %s on branch %s.\n\nRun: %s\n\nFirst checks: the "Audit frontmatter" step (a pushed batch may contain unparseable SKILL.md frontmatter; the Frontmatter autofix workflow should open a fix PR, or file its own alert issue if it cannot). The live site keeps serving the previous build until a Deploy succeeds.\n' \
+            "$HEAD_SHA" "$HEAD_BRANCH" "$RUN_URL")
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label deploy-alert \
+            --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --label deploy-alert --body "$body"
+          fi
+      - name: Close alert issue on recovery
+        if: github.event.workflow_run.conclusion == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          title="Deploy failed: Skillpedia site not updating"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label deploy-alert \
+            --search "in:title \"$title\"" --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue close "$existing" --repo "$GITHUB_REPOSITORY" \
+              --comment "Deploy succeeded again for $HEAD_SHA. Run: $RUN_URL"
+          else
+            echo "no open deploy alert issue"
+          fi
