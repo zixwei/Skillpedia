@@ -1,6 +1,6 @@
 ---
 name: contribuir
-description: Manda para o repositório público os métodos, arquivos, livros, jornais e fontes novas que esta pesquisa descobriu. Junta, compara com a lista, tira dado de família, mostra o texto e, com o sim, abre o pull request. Use em "manda isso para o repositório", "contribuir", "abre um PR com o que a gente achou", e, por conta própria, sempre que a pesquisa descobrir algo que ainda não está na lista: anote na hora e pergunte se pode mandar em uma pausa boa da conversa. Use também quando a pessoa trabalha num fork e melhorou algo que serve a todos.
+description: "Manda para o repositório público os métodos, arquivos, livros, jornais e fontes novas que esta pesquisa descobriu. Junta, compara com a lista, tira dado de família, mostra o texto e, com o sim, abre o pull request. Use em \"manda isso para o repositório\", \"contribuir\", \"abre um PR com o que a gente achou\", e, por conta própria, sempre que a pesquisa descobrir algo que ainda não está na lista: anote na hora e pergunte se pode mandar em uma pausa boa da conversa. Use também quando a pessoa trabalha num fork e melhorou algo que serve a todos."
 argument-hint: "[o que mandar, ou vazio para tudo o que é novo]"
 ---
 
