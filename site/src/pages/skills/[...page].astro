@@ -9,7 +9,7 @@ import { readFileSync } from 'node:fs';
 import { RISK_REVIEWS_YML_PATH } from '../../lib/site-paths.mjs';
 import type { Page } from 'astro';
 import '../../styles/custom.css';
-import logoImg from '../../assets/logo-globe.webp';
+import logoImg from '../../assets/logo.svg';
 import LangToggle from '../../components/LangToggle.astro';
 import { listDesc } from '../../lib/list-desc.mjs';
 
@@ -36,7 +36,7 @@ const siteUrl = resolveSiteUrl(process.env);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <link rel="icon" type="image/png" href={`${base}favicon.svg`} />
     <title>Browse skills — {BRAND.name}</title>
   </head>
   <body class="sp-body" data-i18n-title="list.browseTitle" data-i18n-title-suffix="Skillpedia">

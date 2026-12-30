@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import { BRAND } from '../lib/brand.mjs';
 import '../styles/custom.css';
-import logoImg from '../assets/logo-globe.webp';
+import logoImg from '../assets/logo.svg';
 import LangToggle from '../components/LangToggle.astro';
 
 // Search page (A skeleton, card #pmwz33). Pagefind is generated at
@@ -23,7 +23,7 @@ filterValues.uncategorized = 'uncategorized (not yet classified)';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <link rel="icon" type="image/png" href={`${base}favicon.svg`} />
     <title>Search — {BRAND.name}</title>
     <link href={`${base}pagefind/pagefind-ui.css`} rel="stylesheet" />
   </head>

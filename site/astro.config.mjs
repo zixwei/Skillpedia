@@ -11,10 +11,10 @@ export default defineConfig({
   integrations: [
     starlight({
       title: BRAND.name,
-      favicon: '/favicon.png',
+      favicon: '/favicon.svg',
       description: BRAND.tagline,
       logo: {
-        src: './src/assets/logo-globe.webp',
+        src: './src/assets/logo.svg',
         alt: BRAND.name,
       },
       social: [
