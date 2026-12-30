@@ -9,7 +9,7 @@ import yaml from 'js-yaml';
 import { readFileSync } from 'node:fs';
 import { CATEGORIES_YML_PATH } from '../lib/site-paths.mjs';
 import '../styles/custom.css';
-import logoImg from '../assets/logo-globe.webp';
+import logoImg from '../assets/logo.svg';
 import LangToggle from '../components/LangToggle.astro';
 
 // A Reference Desk home (card #pmwz33): one-line what-this-is, search
@@ -43,7 +43,7 @@ const uncategorizedCount = counts.get('uncategorized') ?? 0;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <title>{BRAND.name} — {BRAND.tagline}</title>
     <meta name="description" content={`${BRAND.name} is the skill encyclopedia for agents: searchable, categorized, reusable skills with visible risk labels.`} />
   </head>

@@ -4,7 +4,7 @@ import { normalizeSkill, authorUrl } from '../../lib/skills';
 import { buildAuthorIndex } from '../../lib/author.mjs';
 import { BRAND } from '../../lib/brand.mjs';
 import '../../styles/custom.css';
-import logoImg from '../../assets/logo-globe.webp';
+import logoImg from '../../assets/logo.svg';
 import LangToggle from '../../components/LangToggle.astro';
 
 // Author index (author ecosystem #1). Only authors stated in SKILL.md
@@ -26,7 +26,7 @@ const withoutAuthor = norms.length - withAuthor;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" type="image/png" href={`${base}favicon.png`} />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <title>Authors — {BRAND.name}</title>
     <meta
       name="description"
