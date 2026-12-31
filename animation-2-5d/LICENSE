@@ -1,0 +1,35 @@
+LISENSI KISALORA ANIMATION
+Versi 2.0, 28 Desember 2026
+Hak cipta (c) 2026 Kisalora (github.com/fxrnands)
+
+Lisensi ini berlaku untuk semua karya asli Kisalora di repo ini: skill, mesin, tekstur, lokasi, properti, tokoh, gambar, musik, efek suara, dan dokumen ("Skill"). "Video" berarti animasi, gambar, dan suara yang kamu hasilkan dengan Skill. Dengan memakai, menyalin, atau mengubah Skill, kamu menyetujui syarat berikut.
+
+1. VIDEO: BEBAS DIPAKAI
+   a. Kamu boleh membuat Video untuk keperluan apa saja, termasuk komersial: konten yang dimonetisasi, iklan, konten merek, dan pesanan klien. Video boleh dijual.
+   b. Tidak ada royalti, tidak wajib mencantumkan nama Kisalora, dan tidak ada tanda yang harus dipasang.
+   c. Video yang kamu buat adalah milikmu. Bahan dari Skill, seperti lokasi, properti, tekstur, dan efek suara, boleh tampil di dalamnya.
+   d. Tokoh milik channel Kisalora dan film contoh di repo ini tetap milik Kisalora. Buat tokoh utamamu sendiri.
+
+2. SKILL: TETAP MILIK KISALORA
+   a. Kamu boleh memakai Skill secara gratis dan mengubahnya untuk membuat Videomu sendiri.
+   b. Skill, asli maupun hasil ubahan, seluruhnya maupun sebagian, tidak boleh diperjualbelikan. Ini termasuk menjual, menyewakan, atau memasukkannya ke kelas, paket, templat, aplikasi, atau layanan berbayar. Menerima bayaran untuk membuat Video tidak termasuk larangan ini.
+   c. Skill tidak boleh dibagikan ulang tanpa izin tertulis, walaupun gratis. Membagikan tautan ke repo ini selalu boleh. Fork di GitHub sebagaimana diizinkan Ketentuan Layanan GitHub juga boleh, selama lisensi ini ikut utuh.
+   d. Kamu tidak boleh mengaku sebagai pembuat atau pemilik Skill.
+
+3. VERSI SEBELUMNYA
+   Lisensi ini menggantikan versi 1.0. Kewajiban memasang tanda "KISALORA ANIMATION" sudah tidak berlaku, termasuk untuk Skill dan Video yang dibuat dengan versi lama. Tandanya boleh dihapus.
+
+4. MINTA IZIN
+   Untuk pemakaian di luar lisensi ini, minta izin tertulis lebih dulu lewat https://github.com/fxrnands/kisalora-animation/issues
+
+5. PELANGGARAN
+   Izin di lisensi ini berakhir otomatis kalau syaratnya dilanggar, dan berlaku lagi kalau pelanggarannya diperbaiki dalam 14 hari sejak diberi tahu.
+
+6. BAHAN PIHAK KETIGA
+   three.js, toon.ts, Lilita One, dan Fredoka tetap mengikuti lisensinya masing-masing (lihat LICENSES.txt). Lisensi ini tidak membatasi hak yang diberikan lisensi tersebut.
+
+7. TANPA JAMINAN
+   Skill diberikan apa adanya, tanpa jaminan apa pun. Sejauh diizinkan hukum, Kisalora tidak bertanggung jawab atas kerugian yang timbul dari pemakaiannya.
+
+---
+English summary (the Indonesian text above prevails): videos you make with this skill are yours to use for any purpose, including commercial work, with no royalty, credit or watermark required. The skill itself remains the property of Kisalora: you may use and modify it to make your own videos, but you may not sell, rent or bundle it into a paid product, modified or not, or redistribute it without written permission. GitHub forks are fine if this license stays intact. Kisalora's own characters and the example film remain Kisalora's. Third-party parts keep their own licenses. Provided as is, without warranty.
