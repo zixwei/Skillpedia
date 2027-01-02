@@ -1,0 +1,4 @@
+./bittersecurity-subdomain-takeover/SKILL.md
+./evertrustai-subdomain-takeover/SKILL.md
+./subdomain-takeover/SKILL.md
+./web-recon/subdomain-takeover/SKILL.md
